@@ -131,16 +131,22 @@ async def proxy(path: str, request: Request):
     return Response(data, status_code=resp.status_code, headers=out_headers)
 
 
-# ZeroGPU hardware refuses to start a Space with no @spaces.GPU function. TruthRadar runs entirely on CPU,
-# so declare a no-op one; on CPU hardware (or locally) the `spaces` package is absent and this is skipped.
+# ZeroGPU hardware refuses to start a Space unless it declares a @spaces.GPU function and sends a startup
+# report when the web server boots (Gradio normally does both). TruthRadar runs entirely on CPU, so declare a
+# no-op GPU function and attach the `spaces` middleware that sends the report. On CPU hardware or locally,
+# `spaces` is absent or inactive and this does nothing.
 try:
     import spaces
+    from spaces.zero.gradio import setup_middleware
 
     @spaces.GPU
     def _zerogpu_placeholder():
         return None
-except Exception:
-    pass
+
+    setup_middleware(app)
+except Exception as e:  # noqa: BLE001
+    if os.environ.get("SPACES_ZERO_GPU"):
+        log(f"ZeroGPU setup failed: {e}")
 
 
 if __name__ == "__main__":
