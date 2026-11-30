@@ -1,0 +1,2532 @@
+{
+ "id": "f14",
+ "claim": "Did Cristiano Ronaldo join Inter Miami?",
+ "label": false,
+ "ms": 56334,
+ "verdict": "MIXED",
+ "truth_score": 48,
+ "confidence": 42,
+ "counts": {
+  "read": 28,
+  "words": 14109,
+  "sentences": 201,
+  "supports": 12,
+  "refutes": 10,
+  "neutral": 43
+ },
+ "statement": "Cristiano Ronaldo joined Inter Miami",
+ "units": [
+  {
+   "support": 0.0037228449930577306,
+   "refute": 0.2525070574179059,
+   "stance": "neutral",
+   "quote": "Cristiano Ronaldo dos Santos Aveiro (born 5 February 1985) is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr.",
+   "quoteProb": 0.29611735900710023,
+   "read": true,
+   "aid": "A50",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Cristiano Ronaldo",
+   "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+   "date": "",
+   "words": 250,
+   "maxSim": 0.5906155009901675,
+   "allSents": [
+    {
+     "text": "Cristiano Ronaldo",
+     "entail": 0.005824289821910919,
+     "contradict": 0.11353208348044495,
+     "sim": 0.5906155009901675
+    },
+    {
+     "text": "Cristiano Ronaldo dos Santos Aveiro (born 5 February 1985) is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr.",
+     "entail": 0.0001762283939927273,
+     "contradict": 0.997416239343895,
+     "sim": 0.5090653312007094
+    },
+    {
+     "text": "Ronaldo began his career with Sporting CP before signing with Manchester United in 2003.",
+     "entail": 0.00019634892701042946,
+     "contradict": 0.9981071910769402,
+     "sim": 0.4565720697350261
+    },
+    {
+     "text": "Ronaldo is one of the most decorated players in the history of professional football.",
+     "entail": 0.0014904837286178006,
+     "contradict": 0.05988917825837124,
+     "sim": 0.38996829296851904
+    },
+    {
+     "text": "For his performances in 2007–08, Ronaldo was awarded his first Ballon d'Or at age 23.…",
+     "entail": 0.000875056675396961,
+     "contradict": 0.3661401080120752,
+     "sim": 0.3857330009612517
+    }
+   ]
+  },
+  {
+   "support": 0.0035026995860623703,
+   "refute": 0.5111079112956236,
+   "stance": "refutes",
+   "quote": "Cristiano Ronaldo (born 1985) is a Portuguese professional footballer.",
+   "quoteProb": 0.540751693470238,
+   "read": true,
+   "aid": "A44",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Cristiano Ronaldo (disambiguation)",
+   "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo_(disambiguation)",
+   "date": "",
+   "words": 63,
+   "maxSim": 0.6152771768277027,
+   "allSents": [
+    {
+     "text": "Cristiano Ronaldo (born 1985) is a Portuguese professional footballer.",
+     "entail": 0.0012272191745493098,
+     "contradict": 0.8307448452319981,
+     "sim": 0.6152771768277027
+    },
+    {
+     "text": "Cristiano Ronaldo (disambiguation)",
+     "entail": 0.005029146709995884,
+     "contradict": 0.8325888773284909,
+     "sim": 0.5721194588113195
+    },
+    {
+     "text": "(born 2010), son of the Portuguese international footballer, and forward for Al-Nassr's youth academy Cristiano Ronaldo: The World at His Feet, 2014 Spanish documentary film Cristiano Ronaldo International Airport, an international airport in Madeira, Portugal Cristiano Ronaldo Campus Futebol, the campus of Estádio da Madeira",
+     "entail": 0.00018188103304954208,
+     "contradict": 0.9966941532120877,
+     "sim": 0.49288614895333016
+    },
+    {
+     "text": "Cristiano Ronaldo may also refer to: Cristiano Ronaldo Jr.",
+     "entail": 0.004339871241507882,
+     "contradict": 0.37430896494082433,
+     "sim": 0.48392098130302175
+    }
+   ]
+  },
+  {
+   "support": 0.8674086468301738,
+   "refute": 0.8345903299988988,
+   "stance": "mixed",
+   "quote": "Here's The TruthLast Updated:March 29, 2025, 15:12 ISTCan Al Nassr star Cristiano Ronaldo join Lionel Messi at Inter Miami for the FIFA Club World Cup?Rapid ReadRapid ReadSummarized by AI.+Rumors of Cristiano Ronaldo joining Lionel Messi at Inter Miami for the 2025 FIFA Club World Cup have been debunked by Fabrizio Romano.",
+   "quoteProb": 0.9061701906667786,
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Cristiano Ronaldo Joining Lionel Messi At Inter Miami For Club World Cup? Here's The Truth",
+   "url": "https://www.news18.com/football/cristiano-ronaldo-joining-lionel-messi-at-inter-miami-for-club-world-cup-heres-the-truth-9279598.html",
+   "date": "Sat, 29 Mar 2025 02:43:00 GMT",
+   "words": 654,
+   "maxSim": 0.7665306788569894,
+   "allSents": [
+    {
+     "text": "News sports football Cristiano Ronaldo Joining Lionel Messi At Inter Miami For Club World Cup?",
+     "entail": 0.777147688446534,
+     "contradict": 0.041081660483218395,
+     "sim": 0.7665306788569894
+    },
+    {
+     "text": "Cristiano Ronaldo Joining Lionel Messi At Inter Miami For Club World Cup? Here's The Truth",
+     "entail": 0.7183495445837919,
+     "contradict": 0.11549661731626719,
+     "sim": 0.7647815798958073
+    },
+    {
+     "text": "Here's The TruthLast Updated:March 29, 2025, 15:12 ISTCan Al Nassr star Cristiano Ronaldo join Lionel Messi at Inter Miami for the FIFA Club World Cup?Rapid ReadRapid ReadSummarized by AI.+Rumors of Cristiano Ronaldo joining Lionel Messi at Inter Miami for the 2025 FIFA Club World Cup have been debunked by Fabrizio Romano.",
+     "entail": 0.008618763261707105,
+     "contradict": 0.9478041433012829,
+     "sim": 0.7068219759550249
+    },
+    {
+     "text": "Now, Fabrizio Romano, known for sharing major football updates, has shut all those rumours via a social media post.“Reports of Cristiano Ronaldo and Leo Messi to play together at Inter Miami for Club World Cup on short-term deal are wide of the mark.",
+     "entail": 0.2345696604646046,
+     "contradict": 0.11608063746174044,
+     "sim": 0.7003975344434841
+    },
+    {
+     "text": "He confirmed there is no truth to the reports of Ronaldo signing a short-term deal with Inter Miami.Got Question about the News?Cristiano Ronaldo and Lionel Messi (AP/PTI)It might be a dream for many fans to see Cristiano Ronaldo and Lionel Messi play together for the same team.",
+     "entail": 0.8831086054527789,
+     "contradict": 0.005952964098895282,
+     "sim": 0.6720691432959358
+    },
+    {
+     "text": "Inter Miami, co-owned by England legend David Beckham, might be able to afford his wages but Ronaldo is likely to extend his stay at Al Nassr for a few more seasons.Ronaldo has featured in the Club World Cup four times, representing Manchester United and Real Madrid.",
+     "entail": 0.8203087709623588,
+     "contradict": 0.019797842315869108,
+     "sim": 0.6694099189578935
+    },
+    {
+     "text": "It led to the speculation of Inter Miami potentially offering a short-term deal to the Portuguese forward that would allow him to share the dressing room with Messi.Ronaldo will become a free agent at the end of this season when his current Al Nassr contract expires.",
+     "entail": 0.043898239385962996,
+     "contradict": 0.8495567741179663,
+     "sim": 0.638884988106465
+    }
+   ]
+  },
+  {
+   "support": 0.7313113731665614,
+   "refute": 0.004104870127685203,
+   "stance": "supports",
+   "quote": "‘Very complementary’ - Why Cristiano Ronaldo & Lionel Messi at Inter Miami could work as ex-Man Utd coach backs for CR7 for MLS move if Saudi title is captured",
+   "quoteProb": 0.975070716979415,
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "‘Very complementary’ - Why Cristiano Ronaldo & Lionel Messi at Inter Miami could work as ex-Man Utd coach backs for CR7 for MLS move if Saudi title is captured",
+   "url": "https://www.goal.com/en/lists/cristiano-ronaldo-lionel-messi-inter-miami-man-utd-cr7-mls-saudi-title/blt7565f26eb6053d9e",
+   "date": "Fri, 15 May 2026 09:00:00 GMT",
+   "words": 289,
+   "maxSim": 0.658370950575377,
+   "allSents": [
+    {
+     "text": "‘Very complementary’ - Why Cristiano Ronaldo & Lionel Messi at Inter Miami could work as ex-Man Utd coach backs for CR7 for MLS move if Saudi title is captured",
+     "entail": 0.975070716979415,
+     "contradict": 0.006888205324980944,
+     "sim": 0.658370950575377
+    },
+    {
+     "text": "When those questions were put to Meulensteen, a man who worked with Ronaldo at Manchester United, the Dutchman - speaking exclusively to GOAL courtesy of Best Betting Bonuses - said: “It could be.",
+     "entail": 0.0002399525010048458,
+     "contradict": 0.9943775939256648,
+     "sim": 0.34863297840688157
+    }
+   ]
+  },
+  {
+   "support": 0.00014995504069793974,
+   "refute": 0.306285605844282,
+   "stance": "neutral",
+   "quote": "Houston Dynamo midfielder Hector Herrera wants Cristiano Ronaldo in MLS alongside Lionel Messi after the Portuguese superstar retires from Portugal.",
+   "quoteProb": 0.3080069238156321,
+   "read": false,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "Could Cristiano Ronaldo Join Lionel Messi in Major League Soccer?",
+   "url": "https://sports.yahoo.com/articles/could-cristiano-ronaldo-join-lionel-134400306.html",
+   "date": "Fri, 06 Nov 2026 05:44:00 GMT",
+   "words": 0,
+   "maxSim": 0.5133785988646834,
+   "allSents": [
+    {
+     "text": "Houston Dynamo midfielder Hector Herrera wants Cristiano Ronaldo in MLS alongside Lionel Messi after the Portuguese superstar retires from Portugal.",
+     "entail": 0.00023514876116159279,
+     "contradict": 0.9895423391240975,
+     "sim": 0.5133785988646834
+    },
+    {
+     "text": "Could Cristiano Ronaldo Join Lionel Messi in Major League Soccer?.",
+     "entail": 0.0002517500208359502,
+     "contradict": 0.9869134258007518,
+     "sim": 0.5115343668628007
+    }
+   ]
+  },
+  {
+   "support": 0.00025976125715821563,
+   "refute": 0.19925706552270084,
+   "stance": "neutral",
+   "quote": "Messi has now led Inter Miami to the MLS title for the first time.",
+   "quoteProb": 0.2656760873636011,
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Casemiro makes Lionel Messi vs Cristiano Ronaldo feelings clear - 'he's a God'",
+   "url": "https://www.mirror.co.uk/sport/football/news/casemiro-inter-miami-messi-ronaldo-37499932",
+   "date": "Fri, 31 Jul 2026 07:50:00 GMT",
+   "words": 537,
+   "maxSim": 0.5012554650426541,
+   "allSents": [
+    {
+     "text": "Messi has now led Inter Miami to the MLS title for the first time.",
+     "entail": 0.000499423923581887,
+     "contradict": 0.9808918842226956,
+     "sim": 0.5012554650426541
+    },
+    {
+     "text": "Casemiro makes Lionel Messi vs Cristiano Ronaldo feelings clear - 'he's a God'",
+     "entail": 0.0006023395579707163,
+     "contradict": 0.9140677517986827,
+     "sim": 0.4031484271913346
+    },
+    {
+     "text": "Now, given he has no club connection to Ronaldo, nor are they compatriots, Casemiro has admitted that he sees Messi as \"the God of football\".The Brazilian said: \"For me, without a doubt, I am coming only to play with the best player of all time.",
+     "entail": 0.0008748550047113583,
+     "contradict": 0.9373646106130594,
+     "sim": 0.36320330999760614
+    },
+    {
+     "text": "That came at a time when Ronaldo and Messi were playing in the same league, vying for the same titles and individual accolades.‌The rivalry became tribal, both on and off the pitch, and no one ever spoke against their team-mate.",
+     "entail": 0.00010639120057855003,
+     "contradict": 0.990563598004706,
+     "sim": 0.3493372249892308
+    }
+   ]
+  },
+  {
+   "support": 0.6030226987268313,
+   "refute": 0.00384582207166784,
+   "stance": "supports",
+   "quote": "Doubts cast over Lionel Messi & Cristiano Ronaldo GOAT union at Inter Miami but MLS backed to create its own future superstars. 'The links are somewhat inevitable' - Juventus midfielder Weston McKennie refuses to rule out USMNT stars following Mauricio Pochettino to Manchester United Juventus midfielder Weston McKennie has ...",
+   "quoteProb": 0.8040302649691085,
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo UK & Ireland",
+   "title": "American dream? Doubts cast over Lionel Messi & Cristiano Ronaldo GOAT union at Inter Miami but MLS backed to create its own future superstars",
+   "url": "https://uk.sports.yahoo.com/news/american-dream-doubts-cast-over-122318672.html",
+   "date": "Mon, 25 May 2026 05:23:00 GMT",
+   "words": 0,
+   "maxSim": 0.5930202559327756,
+   "allSents": [
+    {
+     "text": "Doubts cast over Lionel Messi & Cristiano Ronaldo GOAT union at Inter Miami but MLS backed to create its own future superstars. 'The links are somewhat inevitable' - Juventus midfielder Weston McKennie refuses to rule out USMNT stars following Mauricio Pochettino to Manchester United Juventus midfielder Weston McKennie has ...",
+     "entail": 0.9603793152230023,
+     "contradict": 0.008891033135824454,
+     "sim": 0.5930202559327756
+    }
+   ]
+  },
+  {
+   "support": 0.2029903943405884,
+   "refute": 0.6984084941244876,
+   "stance": "refutes",
+   "quote": "Messi joined Inter Miami in July 2023 and instantly won the Leagues Cup, later adding a Supporters' Shield and an MLS Cup, racking up 87 goals and 47 assists in 101 matches.",
+   "quoteProb": 0.7257021334158029,
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Cristiano Ronaldo told Saudi Pro League title triumph ‘can never be compared’ to Lionel Messi’s MLS Cup-winning exploits at Inter Miami",
+   "url": "https://www.goal.com/en-ae/lists/cristiano-ronaldo-saudi-pro-league-title-compared-lionel-messi-mls-cup-inter-miami/blt6e4e22af86ac97cf",
+   "date": "Tue, 12 May 2026 08:43:00 GMT",
+   "words": 480,
+   "maxSim": 0.6396530648738439,
+   "allSents": [
+    {
+     "text": "Messi joined Inter Miami in July 2023 and instantly won the Leagues Cup, later adding a Supporters' Shield and an MLS Cup, racking up 87 goals and 47 assists in 101 matches.",
+     "entail": 0.001060689212798804,
+     "contradict": 0.9911568506898885,
+     "sim": 0.6396530648738439
+    },
+    {
+     "text": "Cristiano Ronaldo told Saudi Pro League title triumph ‘can never be compared’ to Lionel Messi’s MLS Cup-winning exploits at Inter Miami",
+     "entail": 0.010733435758471133,
+     "contradict": 0.9437524155592966,
+     "sim": 0.6159817742723874
+    },
+    {
+     "text": "Getty/GOAL12 May 2026 11:43-04:00Former France defender Frank Leboeuf has harshly criticised Cristiano Ronaldo, insisting that an impending Saudi Pro League title with Al-Nassr cannot match Lionel Messi's transformative impact at Inter Miami.",
+     "entail": 0.28180349878111616,
+     "contradict": 0.5565333890285213,
+     "sim": 0.5268873772381315
+    },
+    {
+     "text": "Ronaldo winning a title in Saudi Arabia can never be equated to what Lionel Messi did by winning his first trophy with Inter Miami.",
+     "entail": 0.3318075092088962,
+     "contradict": 0.20269839918836577,
+     "sim": 0.5212617147282875
+    },
+    {
+     "text": "In contrast, Ronaldo joined Al-Nassr in January 2023, boasting 121 goals in 139 games, but has yet to win the league.",
+     "entail": 0.00017584383120007187,
+     "contradict": 0.9979081971157306,
+     "sim": 0.46400569990574425
+    },
+    {
+     "text": "He concluded: \"If they win, it will be the result of the efforts of his team-mates and the strength of the recruitment, not the individual greatness of Cristiano Ronaldo.",
+     "entail": 0.0012884214645691127,
+     "contradict": 0.008646466099454523,
+     "sim": 0.44356430945708003
+    }
+   ]
+  },
+  {
+   "support": 0.04190106746487692,
+   "refute": 0.37636233505547045,
+   "stance": "neutral",
+   "quote": "Beckham wants Ronaldo to join Messi at Inter Miami - Paper Round.",
+   "quoteProb": 0.5018164467406273,
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TNT Sports",
+   "title": "Beckham wants Ronaldo to join Messi at Inter Miami - Paper Round",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOcGFrc0ZoSlFSLXpTS3EyMEt5S1NDbVRYTFNqb2l6RlhnbDNPb0NfWjBBRHF2Tjk5aUpmOUdvS0tKZVJrZzJXdHhUTEo2Vnd4VEV0Qmxmam8tSTNNOGlWaTE1QXhmRlM2ckJBckVVX1o4QXpEbnF5UHhPRnU4TDI3cWFQeGRFaWc5MzJPaWZDaDhma09URUxiTS1najlBUU9Yd0FmUFhfeWMzZjJNUm5Cb0RadkljR21Ka3pyUlJRWUNNZ3c3MEVLSkRCcUxJSGxWSkdrQlloVFlkNzZ0TEhqRG9MREJYS1g3NERzZENOSzVjQkZzbFA5M01WeDNLcndQVEhUanQwVkg2c0loRTBuUVVwLW9xYjFJOUdrbVNtWQ?oc=5",
+   "date": "Thu, 12 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6303074707748317,
+   "allSents": [
+    {
+     "text": "Beckham wants Ronaldo to join Messi at Inter Miami - Paper Round.",
+     "entail": 0.059198877451182255,
+     "contradict": 0.7158325544382157,
+     "sim": 0.6303074707748317
+    }
+   ]
+  },
+  {
+   "support": 0.9281696634895987,
+   "refute": 0.02453800034605745,
+   "stance": "supports",
+   "quote": "‘Very complementary’ - Why Cristiano Ronaldo & Lionel Messi at Inter Miami could work as ex-Man Utd coach backs for CR7 for MLS move if Saudi title is captured.",
+   "quoteProb": 0.9737459065531084,
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "‘Very complementary’ - Why Cristiano Ronaldo & Lionel Messi at Inter Miami could work as ex-Man Utd coach backs for CR7 for MLS move if Saudi title is captured",
+   "url": "https://www.goal.com/en/lists/cristiano-ronaldo-lionel-messi-inter-miami-man-utd-cr7-mls-saudi-title/blt7565f26eb6053d9e",
+   "date": "Sat, 07 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6744923445794238,
+   "allSents": [
+    {
+     "text": "‘Very complementary’ - Why Cristiano Ronaldo & Lionel Messi at Inter Miami could work as ex-Man Utd coach backs for CR7 for MLS move if Saudi title is captured.",
+     "entail": 0.9737459065531084,
+     "contradict": 0.004940175283184072,
+     "sim": 0.6744923445794238
+    },
+    {
+     "text": "Cristiano Ronaldo and Lionel Messi would be “very complementary” in the same team, Rene Meulensteen has told GOAL, with CR7 being backed for a move to MLS Cup winners Inter Miami if he lands the Saudi ...",
+     "entail": 0.8066409334516598,
+     "contradict": 0.04205873538925486,
+     "sim": 0.6434047486523624
+    }
+   ]
+  },
+  {
+   "support": 0.710037519611562,
+   "refute": 0.002326833553679179,
+   "stance": "supports",
+   "quote": "Cristiano Ronaldo Could Play Alongside Lionel Messi at Inter Miami Thanks to David Beckham Amid the Al-Nassr Issue.",
+   "quoteProb": 0.946716692815416,
+   "read": false,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "beIN SPORTS",
+   "title": "Cristiano Ronaldo Could Play Alongside Lionel Messi at Inter Miami Thanks to David Beckham Amid the Al-Nassr Issue",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSnkxZUxiajNOc3RtZ0ZnYXdRRktKanNWenJlNlhoZWN5UVZicFo3aHhUWTFjQ3lIaHU1NElhb2hGUXJYTDdxSDNEVVFYUnNQUWtxTFpQc0x0Q3M3QkF6ZjNnZko3eXlTby1PSnUyTzBLcVlBWjlIMjNtLWFLRmlSZ2htaXNzQ0x4UDM2azBNVEw1QS00elpMQ3dNMGdGU3pBa3BUTk5DNndpNUsxV0JiSGZ0UXZad1JaYnAtcWRpZkg4c1BmanFoOGROTFlUYlNGNjlVNmdxUlNTbjM1SjE0aW1LSV92N1lrZ0p2TDRjRmEyWWUxQkhHS2tzd2huaXdSd1FXczMzMUJPZw?oc=5",
+   "date": "Wed, 04 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7374041935989084,
+   "allSents": [
+    {
+     "text": "Cristiano Ronaldo Could Play Alongside Lionel Messi at Inter Miami Thanks to David Beckham Amid the Al-Nassr Issue.",
+     "entail": 0.946716692815416,
+     "contradict": 0.003102444738238905,
+     "sim": 0.7374041935989084
+    }
+   ]
+  },
+  {
+   "support": 0.00009182613424919054,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Will Lionel Messi or Cristiano Ronaldo grace the 2030 World Cup? Future prediction made by former MLS & Premier League star in ‘winning trophies’ admission",
+   "quoteProb": 0.00010513710607903692,
+   "read": true,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Will Lionel Messi or Cristiano Ronaldo grace the 2030 World Cup? Future prediction made by former MLS & Premier League star in ‘winning trophies’ admission",
+   "url": "https://www.goal.com/en/lists/lionel-messi-cristiano-ronaldo-2030-world-cup-future-prediction-mls-premier-league-trophies/blt3b591159906aabc4",
+   "date": "Tue, 16 Jun 2026 07:00:00 GMT",
+   "words": 786,
+   "maxSim": 0.3650569377709556,
+   "allSents": [
+    {
+     "text": "Will Lionel Messi or Cristiano Ronaldo grace the 2030 World Cup? Future prediction made by former MLS & Premier League star in ‘winning trophies’ admission",
+     "entail": 0.0005656274086741787,
+     "contradict": 0.9643586620536301,
+     "sim": 0.3650569377709556
+    },
+    {
+     "text": "Getty/GOALJul 23, 2026 09:43-04:00Lionel Messi and Cristiano Ronaldo are likely to have taken in their “last dance” at the World Cup finals, former France international Mikael Silvestre has told GOAL.",
+     "entail": 0.00012759136146563022,
+     "contradict": 0.9956542925193308,
+     "sim": 0.3615620979426146
+    },
+    {
+     "text": "Responding to that question, Ronaldo’s former Manchester United team-mate and ex-MLS star Silvestre - speaking in association with BetVictor Online Casino - told GOAL: “I think the legacy, they need to think about it.",
+     "entail": 0.00032191479548991,
+     "contradict": 0.9817412446267325,
+     "sim": 0.35642060203612874
+    }
+   ]
+  },
+  {
+   "support": 0.9281696634895987,
+   "refute": 0.02453800034605745,
+   "stance": "supports",
+   "quote": "‘Very complementary’ - Why Cristiano Ronaldo & Lionel Messi at Inter Miami could work as ex-Man Utd coach backs for CR7 for MLS move if Saudi title is captured.",
+   "quoteProb": 0.9737459065531084,
+   "read": false,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "‘Very complementary’ - Why Cristiano Ronaldo & Lionel Messi at Inter Miami could work as ex-Man Utd coach backs for CR7 for MLS move if Saudi title is captured",
+   "url": "https://www.goal.com/en/lists/cristiano-ronaldo-lionel-messi-inter-miami-man-utd-cr7-mls-saudi-title/blt7565f26eb6053d9e",
+   "date": "Tue, 17 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6744923445794238,
+   "allSents": [
+    {
+     "text": "‘Very complementary’ - Why Cristiano Ronaldo & Lionel Messi at Inter Miami could work as ex-Man Utd coach backs for CR7 for MLS move if Saudi title is captured.",
+     "entail": 0.9737459065531084,
+     "contradict": 0.004940175283184072,
+     "sim": 0.6744923445794238
+    },
+    {
+     "text": "Cristiano Ronaldo and Lionel Messi would be “very complementary” in the same team, Rene Meulensteen has told GOAL, with CR7 being backed for a move to MLS Cup winners Inter Miami if he lands the Saudi ...",
+     "entail": 0.8066409334516598,
+     "contradict": 0.04205873538925486,
+     "sim": 0.6434047486523624
+    }
+   ]
+  },
+  {
+   "support": 0.7097403095983787,
+   "refute": 0.0009255033105703761,
+   "stance": "supports",
+   "quote": "Sir David Beckham ‘the one’ to unite Lionel Messi & Cristiano Ronaldo at Inter Miami as MLS transfer talk resurfaces on the back of CR7’s Al-Nassr strike action",
+   "quoteProb": 0.9462014974922086,
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Sir David Beckham ‘the one’ to unite Lionel Messi & Cristiano Ronaldo at Inter Miami as MLS transfer talk resurfaces on the back of CR7’s Al-Nassr strike action",
+   "url": "https://www.goal.com/en-ng/lists/sir-david-beckham-unite-lionel-messi-cristiano-ronaldo-inter-miami-mls-transfer-cr7-al-nassr-strike/blt9720afd25485148b",
+   "date": "Mon, 06 Apr 2026 07:00:00 GMT",
+   "words": 310,
+   "maxSim": 0.6379202723613409,
+   "allSents": [
+    {
+     "text": "Sir David Beckham ‘the one’ to unite Lionel Messi & Cristiano Ronaldo at Inter Miami as MLS transfer talk resurfaces on the back of CR7’s Al-Nassr strike action",
+     "entail": 0.9800256190849352,
+     "contradict": 0.0016987924997372767,
+     "sim": 0.6379202723613409
+    },
+    {
+     "text": "Quizzed on whether that could happen, with ex-England captain Beckham involved, former MLS star Rob Earnshaw - speaking via bookmaker Betfree - told GOAL: “If there was a place that could happen, it would be somewhere like Inter Miami.",
+     "entail": 0.0016707995708012458,
+     "contradict": 0.8826251063941678,
+     "sim": 0.3747313280977911
+    }
+   ]
+  },
+  {
+   "support": 0.0002497331256169788,
+   "refute": 0.09274481403821455,
+   "stance": "neutral",
+   "quote": "Messi Joins Ronaldo in Billionaire Football Ranks After US Deals.",
+   "quoteProb": 0.12365975205095274,
+   "read": false,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Bloomberg.com",
+   "title": "Messi Joins Ronaldo in Billionaire Football Ranks After US Deals",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOemNxVzlBQjdGYklwSWM2NXFLMkJld2ZZU0dRYk0yb1RFVnlxb0tQLTRpTjRheEI2OUp4UjJYU2tURmFZc3VUaHZsdGplQzJvQ0lNMTBPV0h4dFEzUHRNZk4zWE5XZUVJVF81NUIxeHowRDBMUVRTMmZqZWxfMDB4dnZPb01GNlA0dDJ3WXpMcmtHaTZSbW9tekxmZlQ2NkJyRDJ5NUdHeXZ4R2JkeGpUMW5nSTRyVVpBZWVOSEhUNTI?oc=5",
+   "date": "Thu, 21 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45822881009082717,
+   "allSents": [
+    {
+     "text": "Messi Joins Ronaldo in Billionaire Football Ranks After US Deals.",
+     "entail": 0.0007365417538122511,
+     "contradict": 0.9704180048279161,
+     "sim": 0.45822881009082717
+    }
+   ]
+  },
+  {
+   "support": 0.6714733776031871,
+   "refute": 0.003982194582245054,
+   "stance": "supports",
+   "quote": "Cristiano Ronaldo in 2025: Inter Miami star poised to surpass Al-Nassr ace in another hist....",
+   "quoteProb": 0.8952978368042496,
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Soccer Talk",
+   "title": "Lionel Messi vs. Cristiano Ronaldo in 2025: Inter Miami star poised to surpass Al-Nassr ace in another hist...",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQc0NIUTVtakdhMU5wQV9LWFZnY0NmbmYybC1XaGVsNUFlSVhKdjRuZ2lEdW9rTjU0Mi1EUmFqSk90OXBjVVE3MVVqOWJmR2tPalRYMEJSbTRrcXk3cjBXSFZpbE4wVm1FeFNSU1A5N2dYNGZHVHZobjlaZFBqY3psNmx6ZWNuSG54cFN6cWUyaDF4b1k4UjMzRF9wdkVaczNDX2JnZmhpakZFaVVXbnZtaFNwQ21uV1Z5cFdYbmZiaUlodTJ1dDlDMm1YOVBUVmphbDlPUlZYbFRob1pWem9GU2NLSzZIOFRiM25RMVNJbm1KbVltXzgxWGc5cjFwbksxOHdocmR6clB5VDBD0gGQAkFVX3lxTFA1cWZPTm84M0NSZnJKTG11QWxKYUExRGxfUDZGTk9EcmhxQ190QUpBN21xcFB6TmFfdWRaZmZlT0Frclo0aDJRYkdUN1BfLUtsME5FSXZhc3VZU2JHZUk4ZWl5NjEzT0VWN1hoTDI2Ty1yRFRjWGFaVV9iTTYtUGxwT3loeC1YUmlpVWZHWlJLMTduYklsdXVfSnoxTnpFNTBBd05HZDREenRRcmpTUTJZckl2MU1JbXNQaFJuVlNYSV9SS3llUnZTY1lDOGtLMmdNejIxdVJOUVJJV2JvczBjNGpjN1JFS1BGN1U0cmlPOEZLSmRud0VhbGhqX19OTDdjdzFJMEdPWDdxMXlMMVNH?oc=5",
+   "date": "Tue, 02 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6956408416352542,
+   "allSents": [
+    {
+     "text": "Cristiano Ronaldo in 2025: Inter Miami star poised to surpass Al-Nassr ace in another hist....",
+     "entail": 0.8952978368042496,
+     "contradict": 0.005778816460754464,
+     "sim": 0.6956408416352542
+    }
+   ]
+  },
+  {
+   "support": 0.036625011765897254,
+   "refute": 0.23384813360718135,
+   "stance": "neutral",
+   "quote": "Without their Argentine star, Inter Miami had to play twice.",
+   "quoteProb": 0.264612816327289,
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Between discipline and reluctance: why did Messi return to Inter Miami while Ronaldo is absent from Al-Nassr?",
+   "url": "https://www.goal.com/en/lists/between-discipline-and-reluctance-why-did-messi-return-to-inter-miami-while-ronaldo-is-absent-from-al-nassr/blt3bdae2727883a5be",
+   "date": "Tue, 03 Feb 2026 08:00:00 GMT",
+   "words": 653,
+   "maxSim": 0.5640860678686136,
+   "allSents": [
+    {
+     "text": "Between discipline and reluctance: why did Messi return to Inter Miami while Ronaldo is absent from Al-Nassr?",
+     "entail": 0.0033605582270958513,
+     "contradict": 0.9877534332633175,
+     "sim": 0.5640860678686136
+    },
+    {
+     "text": "Without their Argentine star, Inter Miami had to play twice.",
+     "entail": 0.0016748833219474976,
+     "contradict": 0.9311279535006409,
+     "sim": 0.505255570515027
+    },
+    {
+     "text": "Between discipline and dereliction: Messi returned and Ronaldo was absentMessi wrapped up his World Cup journey just 10 days ago, on 19 July, and was back in Inter Miami training on Wednesday.",
+     "entail": 0.094255222623837,
+     "contradict": 0.670449173987531,
+     "sim": 0.47890665278434263
+    },
+    {
+     "text": "Inter Miami's official account posted a picture of the Argentine star on his return to training.",
+     "entail": 0.003973004533157681,
+     "contradict": 0.8049671248272791,
+     "sim": 0.4727552297780725
+    },
+    {
+     "text": "Ronaldo, meanwhile, shared a snap of himself enjoying his summer holiday on the beach.",
+     "entail": 0.0010728694006989215,
+     "contradict": 0.7857912929973441,
+     "sim": 0.42776074572750994
+    },
+    {
+     "text": "Ronaldo bowed out of the World Cup on 6 July, 13 days before Messi and more than three weeks ago, yet he still hasn't joined Al-Nassr's camp.Some might read this as proof that Messi is the model of commitment and discipline while Ronaldo has gone soft.",
+     "entail": 0.0016107202461522003,
+     "contradict": 0.21128411396988328,
+     "sim": 0.4229092906537788
+    },
+    {
+     "text": "Why did Messi return so quickly?Messi was forced into a swift return to Inter Miami, with the American league's competitions resuming immediately after the end of the 2026 World Cup.",
+     "entail": 0.0032669181104454724,
+     "contradict": 0.9835793092302993,
+     "sim": 0.4095792715616776
+    }
+   ]
+  },
+  {
+   "support": 0.0038503780000423,
+   "refute": 0.5873312557246297,
+   "stance": "refutes",
+   "quote": "Cristiano Ronaldo’s Al-Nassr absence and Lionel Messi’s Inter Miami comeback reveal one key difference in p....",
+   "quoteProb": 0.783108340966173,
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Soccer Talk",
+   "title": "Cristiano Ronaldo’s Al-Nassr absence and Lionel Messi’s Inter Miami comeback reveal one key difference in p...",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ2o3UnNWMDZJZHRFWGxtZEZGNUM4WDJOQTh0VkV2QXhwejBpV2hoaGNyTlNIUmVzLW5jdmZwdVUtbF9Ta0tsUUJvYnJqQ1lLT1MzekhyTGJLMHgwd0dlOVZkN0xuUFVWUjk2SXAyNnQ1d2JWaUpkdkdrTktudUJoNFBwLVdZa2x4Tnk1V2JmRHh4VGFQNVBUc3pEY1p3Q0lNd2Q3aWRZY0N6Wm5QVXNoOUY3Q1B3SlRKRW9OWGdLQnFfTzBPV2NndUZpTjU4QkMxSDZRLTJhNHF1T2VwOWx4OFlZb1ZFTHNGZ2dpWTdEX3lIVm5zaThR0gH7AUFVX3lxTE1semotZTdMQ1FsNTcydVpQZ3VUamhPX09YRkZDQnFaN0JabmtoMlE2Qm9CVV8tak9fNU9HQmpmMkRBYUF1SDcySGw2NmRGZmVBSzd3U3hWdFg1X0QzZFZtQ1Q4WWdoX2hEbThLWVdzSmNzU0d0cHQ3MFpmakxYWWdwMGhKTFFMMzZwdDl1RWtKdWRZRURQTmF1QXlHSHBwNV82anZfbUdIdjV5dEpBTzdlbmJIVjZvd2NNYVNkZURSenRWM3E1TkdmSnk2bFIzQUQyM2NaODU2RDhRUXNLZ3l5OFJoSTBYbTU3MDFuRlFhYUVMZlRVTVkyNUMw?oc=5",
+   "date": "Thu, 30 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.662209368342382,
+   "allSents": [
+    {
+     "text": "Cristiano Ronaldo’s Al-Nassr absence and Lionel Messi’s Inter Miami comeback reveal one key difference in p....",
+     "entail": 0.005133837333389734,
+     "contradict": 0.9699562981302867,
+     "sim": 0.662209368342382
+    }
+   ]
+  },
+  {
+   "support": 0.6824608324740404,
+   "refute": 0.0012921683960522784,
+   "stance": "supports",
+   "quote": "Sir David Beckham ‘the one’ to unite Lionel Messi & Cristiano Ronaldo at Inter Miami as MLS transfer talk resurfaces on the back of CR7’s Al-Nassr strike action.",
+   "quoteProb": 0.9099477766320538,
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal.com",
+   "title": "Sir David Beckham ‘the one’ to unite Lionel Messi & Cristiano Ronaldo at Inter Miami as MLS transfer talk resurfaces on the back of CR7’s Al-Nassr strike action",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQkktV2ttcDVaZzRzWVV5cGhQVnVodjZZQm1UZkRQdTZhZTltT25CMEVhbk45VlBwYzl3YUV1cjBscU5EM1o2M05sZTk0Rm9oVFBSWEtlbTlBbGdUamp6OG05UnQ3MFU1a1ROc0V4a2R4UExENnpra3RjNFAyaHBQcThFVUhIb3l1bVlmbmdPbnBOWFVmZW91dzVYR1JHQmEtcjJxQVMyVVJWYWVpbEFMZ1lyc3BBY1pqa1Vab0drX3hTUUY2ZXdRalJ2ZC1TRV9TQjdqYWJyc29adnItTUYyalR4SQ?oc=5",
+   "date": "Wed, 04 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6251377891170142,
+   "allSents": [
+    {
+     "text": "Sir David Beckham ‘the one’ to unite Lionel Messi & Cristiano Ronaldo at Inter Miami as MLS transfer talk resurfaces on the back of CR7’s Al-Nassr strike action.",
+     "entail": 0.9795284721782986,
+     "contradict": 0.0025196106511905566,
+     "sim": 0.6251377891170142
+    }
+   ]
+  },
+  {
+   "support": 0.0064762051508712665,
+   "refute": 0.1434889207909113,
+   "stance": "neutral",
+   "quote": "Casemiro to join elite group of 27 players who have played alongside both Messi and Ronaldo amid Inter Miam....",
+   "quoteProb": 0.1913185610545484,
+   "read": false,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Soccer Talk",
+   "title": "Casemiro to join elite group of 27 players who have played alongside both Messi and Ronaldo amid Inter Miam...",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeGpxcXFqYTA2NGhYZzBNcWdLSVRadlEwUDNuU2VMZzNpZG9qZlJvdGtrR1ZmYk5NMjdTMWdDd0NtRDI0MERiLWhaMGQ5bUd6NjY4U0o4ejdOazh4QWtUczVWZU5DazJ4NHpTZmxXRDVpWEJQWFVlUVFxLV80TlZ1UUtDeWNBUkVrdmNoUFZqMmU0OW1wTjYxdzlnWnlTTjdpRHJ2Yl8yRFNvSXFUdTFnYXpQd2l5R3VkRUQ2RnNlZ2drdnhLMWF2NmNnWlJNOExza2YtbTV4N0w3Rm5FNDkyYtIB5AFBVV95cUxOQ3hLNmNnSWwtNUlfQmRnbkZNMDVNU3B5R0ZqX0M5d09CbDZyMkdPVUlyUzBTU0dGWmRTdlBSZGU5VUZXc3FXeDd6b3Q3YTdsMnpGbWwzZzlMelc5cUJfUXpXNXFxcFhJN0o0WnhzQ3FnM2p6X0FVZzh3Qy1kcmMtblZ6SUotY0JkNDhGb0VlMEdiZzQtR0t5c0dWSVdWTVNoNXRCYy1ubDhhdVZCRFh6WGdybmxWclI3RjViVWtVMzBjVzZ0QVpFTWUxY2tBN3dzMjlPV1ZDSks3Ulk3RTRSblBad1E?oc=5",
+   "date": "Sat, 20 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.48219911075672894,
+   "allSents": [
+    {
+     "text": "Casemiro to join elite group of 27 players who have played alongside both Messi and Ronaldo amid Inter Miam....",
+     "entail": 0.016587507248824344,
+     "contradict": 0.9227715254780428,
+     "sim": 0.48219911075672894
+    }
+   ]
+  },
+  {
+   "support": 0.004649952782659239,
+   "refute": 0.10456890798759297,
+   "stance": "neutral",
+   "quote": "‘Shared legacy’ - No way Lionel Messi lets Cristiano Ronaldo reach 1,000 goals alone as former MLS star precincts another GOAT battle",
+   "quoteProb": 0.13908764282535738,
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "‘Shared legacy’ - No way Lionel Messi lets Cristiano Ronaldo reach 1,000 goals alone as former MLS star precincts another GOAT battle",
+   "url": "https://www.goal.com/en/lists/shared-legacy-lionel-messi-cristiano-ronaldo-1000-goals-mls-goat-battle/blta370b50190ea2bd9",
+   "date": "Thu, 05 Mar 2026 08:00:00 GMT",
+   "words": 237,
+   "maxSim": 0.46430884094213154,
+   "allSents": [
+    {
+     "text": "‘Shared legacy’ - No way Lionel Messi lets Cristiano Ronaldo reach 1,000 goals alone as former MLS star precincts another GOAT battle",
+     "entail": 0.000491933908924085,
+     "contradict": 0.9417148352425373,
+     "sim": 0.46430884094213154
+    },
+    {
+     "text": "I think where he's at, he's at Miami until 2028, I'm sure that he'll get there.”Dutch legend Wesley Sneijder - who left Real Madrid in the summer of 2009 that saw CR7 move to Santiago Bernabeu - has said of two icons pursuing the same target: “I think that's the next goal for both of them, 100%.",
+     "entail": 0.016504556304706028,
+     "contradict": 0.035793584541660185,
+     "sim": 0.4284878630117727
+    },
+    {
+     "text": "Quizzed on whether the former will be overly concerned about what the latter is up to, another one-time star of MLS and former Manchester United team-mate of Ronaldo, Giuseppe Rossi, previously told GOAL: “I'm not sure.",
+     "entail": 0.0018869931060986102,
+     "contradict": 0.03188337205636155,
+     "sim": 0.3784467026387352
+    },
+    {
+     "text": "Cristiano won’t stop before reaching the thousand goals.",
+     "entail": 0.001460893043435819,
+     "contradict": 0.30154725273558836,
+     "sim": 0.34402107144817834
+    }
+   ]
+  },
+  {
+   "support": 0.6495549204638645,
+   "refute": 0.012998844539566304,
+   "stance": "supports",
+   "quote": "Lionel Messi vs Cristiano Ronaldo: The incredible assist stat that separates the Inter Miami star from Al-N....",
+   "quoteProb": 0.8660732272851527,
+   "read": false,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Soccer Talk",
+   "title": "Lionel Messi vs Cristiano Ronaldo: The incredible assist stat that separates the Inter Miami star from Al-N...",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWVlUTHNwSFIwbGFoMml6NFN5VFZJVlZuRjBaWWxINkZPY2tZeG1sQ2Y3MHJuLW9zYkxvTnZqNFNsQlpwbkxWc2xpWklJdXFRN3RFc3NGVENGb3JhX2pPOHhSNDc5THJkaUl3ZVpxWk9OalNLUWJoaWp5RkppWDlvTzNuNElDa1h5MlB3MGt0WTdCRFJZa0tON0J0ZkV1aUlTVHlER3BMR0ppUzdYaXZGaTV0WjdUSU1qSDNhTWl2U1J4MERpYTl5MVplZGFVTDh1cS1OMVhtdkd0UmhtRmxNSldEUHfSAegBQVVfeXFMTUIzQTdhcXItRnhWaTd0WDMxeHIzclpJZjhkQmZ3Z0h6US1heEFTaU55eUdOODJvbTdYR0c2Z0lvVjJxZFZUY25yTzFScXVjNy03TTdqWnlDekFibUZucGhHbDVFV0RyY1J2VG9hazEyYXZHejVwM0JJZm1YbC10SmVpNWZhdDR0eFY2SjEwYUVQWmUzcHJoRGl5bEFhX200NkY0eWZPRUxXemM1MXBJdVA1MEJOMUY0WE5TWHlycjNKYUNXN1RQd0JGV25QN3lzVFRDTWItQk15UHgxQ0pSRDJXN3pXNmtWNw?oc=5",
+   "date": "Fri, 16 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.664255395959348,
+   "allSents": [
+    {
+     "text": "Lionel Messi vs Cristiano Ronaldo: The incredible assist stat that separates the Inter Miami star from Al-N....",
+     "entail": 0.8660732272851527,
+     "contradict": 0.02128729969466833,
+     "sim": 0.664255395959348
+    }
+   ]
+  },
+  {
+   "support": 0.1122820992444376,
+   "refute": 0.44638598999670975,
+   "stance": "neutral",
+   "quote": "'Lionel Messi wants to bring everyone to MLS!' - Inter Miami superstar told he's making his 'own private league' as Kleberson makes wild Cristiano Ronaldo & Neymar in America claim.",
+   "quoteProb": 0.595181319995613,
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal.com",
+   "title": "'Lionel Messi wants to bring everyone to MLS!' - Inter Miami superstar told he's making his 'own private league' as Kleberson makes wild Cristiano Ronaldo & Neymar in America claim",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZmFlYUJrbmhrdXhkWFE0S2pNaXByTXlEVTFUWGtKdnlGRkJfN0t2VlVQQTNybnBhd3JaZ2I0d2dzclpuS2NmNjJha0lOV2RGSTdOZVVWZ2ZpazJpYlB0ZFVwWjNoaC1Fb1hOeWtWdzR0VEZWTHhDVE9WR3FQTUhZbVpTZlIzdWZKRnRWaWJjV3gxWnBnTXVsSk84b2ZDMi1faDVFNThtelc1ejQzMjdwblUwR1BVY2FDcDFEWXl5UmUtY3VuWV96VndjRTdlSjhLRWJ5WnJJdXk1SWtjdkRXNDNJc1lYM21RNGxIYWtydGtzSHQ4TV9V?oc=5",
+   "date": "Mon, 19 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6530932850582232,
+   "allSents": [
+    {
+     "text": "'Lionel Messi wants to bring everyone to MLS!' - Inter Miami superstar told he's making his 'own private league' as Kleberson makes wild Cristiano Ronaldo & Neymar in America claim.",
+     "entail": 0.14970946565925014,
+     "contradict": 0.7660211917047876,
+     "sim": 0.6530932850582232
+    }
+   ]
+  },
+  {
+   "support": 0.7220186402099578,
+   "refute": 0.0021815922723458737,
+   "stance": "supports",
+   "quote": "Lionel Messi joins fellow GOAT Cristiano Ronaldo in billionaire club as net worth of Inter Miami & Argentina superstar is revealed.",
+   "quoteProb": 0.9626915202799438,
+   "read": false,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal.com",
+   "title": "Lionel Messi joins fellow GOAT Cristiano Ronaldo in billionaire club as net worth of Inter Miami & Argentina superstar is revealed",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbVVvb2k4YzExQ2o4eElta3p0MndtUnFsUnUwd0hEMTFSV2o3cWZZTVVHMGxuRTNycTdSR3BjR0ZNdFdvTnJGSXdtOVMxZUg5R3FZSHM1MVFidnBXQmtaODJNSEZRS01LZXZ3eDZySzl1SFpPLW84R2trbnhrOXRqMWlCeEx0WkRnLXV6SVlKS1JyZk5lMnd0azVHQ2FQbHZTQkt6cFhHUmt4RjBMRWRzWVRYdmpadEtCRUloQk5mRVE5ejZlVHhOb2J4NDdvbGVwQWhLdkRxVTk?oc=5",
+   "date": "Mon, 25 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6888909629739974,
+   "allSents": [
+    {
+     "text": "Lionel Messi joins fellow GOAT Cristiano Ronaldo in billionaire club as net worth of Inter Miami & Argentina superstar is revealed.",
+     "entail": 0.9626915202799438,
+     "contradict": 0.003245318843321395,
+     "sim": 0.6888909629739974
+    }
+   ]
+  },
+  {
+   "support": 0.16802978716556555,
+   "refute": 0.025074033198499206,
+   "stance": "neutral",
+   "quote": "Cristiano Ronaldo salaries: Who earns more between Inter Miami and Al-Nassr stars?.",
+   "quoteProb": 0.22403971622075405,
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Soccer Talk",
+   "title": "Lionel Messi vs. Cristiano Ronaldo salaries: Who earns more between Inter Miami and Al-Nassr stars?",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXFhOUE1cHhuTW02bUdIWk8zbE0ySHJqOURRYmw1Y0xPRUlTQ1c2STNQZjFwRVVTLU1VT3VoYXJReTV3c1daOUd4UG1lOXZTZ29DZlNaTVM0eEdKNjNSeE1Ma3A1T0d3bHBmbUdLZ3lJOGI4UVI5U2t3ZUZGRDlGTkp1Nk1fSnB4ZEk1d1dwSzRzRzY5dHc4TUtUYUV4aHp4SFhNa1pYVjFNaU15QU1uSXFIMUJLRmo3b0VMNHhtS0FCTGpNaHBEMklB0gHOAUFVX3lxTE5melRkeU4zaUpPSzh4SW1hVjhqc1lpSFVGNG41U1ZoNWFqb0wtZ0NzRW93c1ZaY21Qa0cxUDdKTHhZOHNVbzJiYXJFdzBBa0dHeUM3WjZmYXJXTXlGSU1XZ045bU1qU3h0QklGaHY4cWMyYnd4RVg0LWYxYU9RM0NBMlk4NlZ4S3lsOC1HN3BaenlySWZROXROYzA0enNhd2s3Wk56MEVCVFctWUgzQ29kaG8xeFNfNmVPY2tzQ0d6VFc1SUxBYlJpUUJCa1FR?oc=5",
+   "date": "Tue, 10 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.691258037366516,
+   "allSents": [
+    {
+     "text": "Cristiano Ronaldo salaries: Who earns more between Inter Miami and Al-Nassr stars?.",
+     "entail": 0.22403971622075405,
+     "contradict": 0.03697443724348694,
+     "sim": 0.691258037366516
+    }
+   ]
+  },
+  {
+   "support": 0.00045008074712146485,
+   "refute": 0.014580664401511022,
+   "stance": "neutral",
+   "quote": "Lionel Messi and Cristiano Ronaldo return to club action with strong performances after contrasting interna....",
+   "quoteProb": 0.019440885868681364,
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Soccer Talk",
+   "title": "Lionel Messi and Cristiano Ronaldo return to club action with strong performances after contrasting interna...",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ0Y5dERKc21XMzZyc2ZISVpvRXc3Sm5HbjNINjhYSGFjNTVjakhuQ3RoNkNDdlVVYXR0RVNwSl9MR1B5YmFENVFWQ2I5VXNPSkUzWkFGM0FQNUlEMEdvQzVUTWxPNGd0cWI5YVV0bkV2Y2toYnRBMU9tMHdocW5JNWtmRzEyd01CcTFXY203R1pSa3pyMXlVb1ZVa0dFUlBWckpoV2g3SnUxcFIwMmxRRGRMN05sNXFfZWRNenlUdjFPVUh1NTRLSkNJRG8tY0Y3ZEdmd3dpUnh4MUVVX1FDbEhQZGdtRkFBeEHSAe4BQVVfeXFMUE9qOTVQVDN0aC1QakViQXlob2pYQUJFa0Zoc1JudVFpZDB1Q2NKQUtxQXM1clVCNmR4WTc4Y3hxVVM5Q0R4MFJNR3FkcEJ3OWU2THU2SDFUbFp1bFZFLVFuVEg5RkVBWXk4UmtIYU1TWDdtZzFKRlRjdXI2RlZ1SHhydk5VT0hOVHNadERnQzdEd1k3N3BoYW85VGtnZHpIRzdpNDBBdzRSLVpwVWZMdkROSlFYVXQ4REJTYUJMSmhMZlByRklpV1d2TUxKOVRQNkNDSlpoTGhWWWd4RDRYWTVhRkNSVHdmbi1ubjhGdw?oc=5",
+   "date": "Sat, 10 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4558077957025968,
+   "allSents": [
+    {
+     "text": "Lionel Messi and Cristiano Ronaldo return to club action with strong performances after contrasting interna....",
+     "entail": 0.0013480563090112205,
+     "contradict": 0.16287698380108473,
+     "sim": 0.4558077957025968
+    }
+   ]
+  },
+  {
+   "support": 0.0004546082802476322,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Ronaldo will become a free agent at the end of this season when his current Al Nassr contract expires.",
+   "quoteProb": 0.0006061443736635096,
+   "read": false,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Cristiano Ronaldo Joining Lionel Messi At Inter Miami For Club World Cup? Here's The Truth",
+   "url": "https://www.news18.com/football/cristiano-ronaldo-joining-lionel-messi-at-inter-miami-for-club-world-cup-heres-the-truth-9279598.html",
+   "date": "Wed, 25 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7859735368491936,
+   "allSents": [
+    {
+     "text": "Cristiano Ronaldo Joining Lionel Messi At Inter Miami For Club World Cup?",
+     "entail": 0.8145989131264173,
+     "contradict": 0.031172100277781577,
+     "sim": 0.7859735368491936
+    },
+    {
+     "text": "Ronaldo will become a free agent at the end of this season when his current Al Nassr contract expires.",
+     "entail": 0.0018314149185325013,
+     "contradict": 0.04779305792487024,
+     "sim": 0.4158396869193481
+    }
+   ]
+  },
+  {
+   "support": 0.013734649914246007,
+   "refute": 0.48124026851300283,
+   "stance": "refutes",
+   "quote": "Lionel Messi reaches 100 Inter Miami games in all competitions: How his stats compare with Cristiano Ronald....",
+   "quoteProb": 0.6416536913506704,
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Soccer Talk",
+   "title": "Lionel Messi reaches 100 Inter Miami games in all competitions: How his stats compare with Cristiano Ronald...",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZmxYOWtxRW9VQmNZUHVxbUwyZWJBaVByTFJNRnl4Ums3Z0lEbGVRWnFhUWIyaklhOXkzSTJvRVJsMW9wYUNEanBrenZwOVZEUUFWUm04SmRHaVZvWV9fbVl1SmJkOUtMeGMzUEphMHdBeW9TYWdONXlVTmZHU0lmWGhYZTBuVFpOSWpRcmpneUNjdjRoSGpmU0dqNmZTWDRBdm5xVVV5ZWNVMmoxdnpJcHVvZFA2YkFsbmlTR3BobFBXLW9rbmpCYXFSWU94YkFiOGVIaVpCWHNYZHFrTUFJOHQ2YzZpNEhibUtLMWVqWjZKbm16WEhSSUZ2UWZldmliRzNGUVByZ9IBiwJBVV95cUxPYWtTdDVrbnRzVXlrVVAzaXh4cTdKSHQ3NGpIRWZPUG5KemtSOHQwcGNteUlwNjBaTENIakJrVWJ2UFBvMnhsRWk3U053dHk4Z3cycElxbm5FR3dXWXNfZElpRnhlWjY0bjM2dGM3aXc2UkRURWtHRUhjMVVLbTlxbW9xLTY4WDFicG5KemVmYWhQQlAzblpMaTVRNTZySzVpWlluOGtRZlRVRWRyRUhjcUdGYUtqcmhQa0hOSzZFWkJNNGdXZ2xNalN0S1RHQlFzYjVrWnFKVmxJMnlSdno0YWE2dzQybEhzUDNkdUxLcEJ5V0hzaHFJMG1xQ01SUk9tMkwyakpFclJIdjg?oc=5",
+   "date": "Sat, 02 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6359703506958877,
+   "allSents": [
+    {
+     "text": "Lionel Messi reaches 100 Inter Miami games in all competitions: How his stats compare with Cristiano Ronald....",
+     "entail": 0.01907758610258002,
+     "contradict": 0.8913080280925173,
+     "sim": 0.6359703506958877
+    }
+   ]
+  },
+  {
+   "support": 0.293224503241458,
+   "refute": 0.16636559167111067,
+   "stance": "neutral",
+   "quote": "Lionel Messi scores 100th Inter Miami goal in 115 games: How long did it take Cristiano Ronaldo with Al Nassr?.",
+   "quoteProb": 0.390966004321944,
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Soccer Talk",
+   "title": "Lionel Messi scores 100th Inter Miami goal in 115 games: How long did it take Cristiano Ronaldo with Al Nassr?",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFNBSzdOMktmTlc5YnAtamV3QzdUWW1UR0paY1dzbG8wa0R3bzBPYzFYaHAtdElJUl9pSVR3ZGJrVzIxMHZacGh0dk9uamZoTUdCU0JSQm1TN0FESE1kYkhfUFgwb2lGWVFCSUVEQm1XbXRMazZGS0ZFX2traEFjazBDWVpfY0JXWGNidEVqa1c4T3IwQ2hiWkdPQVJ1dENXLTVRak1aWF9wNzh0SU1zRzNDQ3ZWbG9tUEhFbEg4ZWdYOXZxd0RpWnlhX1Z4VE9PdTEwQ1FNc1A5QdIB3gFBVV95cUxONVZIX1ZMSEFnVXhVTDFlRWtyU19zNzNYcHZoaENlejYtY0trb3FQSWNZSzNhY1o4XzlCVGMzWmozdXF3T3FUcHpqWDN2RlNUTU0zY1Z3Tkk0U1hFYUowSnVDZ28wRHNpQThzeWIydzRXNUpRZW9rVW1DQzVITFEtUDg2aXhNMkxfM2ZCcldrX2ppWUNoM1E3OGlXc0Nsd196NXR1ZDAxYThIS2d0b3FOY2U4SllaUGhBV0FDVnNRc19wSlVyRGl6WVozLU1VZUItTjZZdDVwRVA1NlFDbUE?oc=5",
+   "date": "Thu, 17 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.622189879548102,
+   "allSents": [
+    {
+     "text": "Lionel Messi scores 100th Inter Miami goal in 115 games: How long did it take Cristiano Ronaldo with Al Nassr?.",
+     "entail": 0.4247126002362556,
+     "contradict": 0.32912743613664686,
+     "sim": 0.622189879548102
+    }
+   ]
+  },
+  {
+   "support": 0.7420142320185091,
+   "refute": 0.00044093079394919694,
+   "stance": "supports",
+   "quote": "Cristiano Ronaldo had joined Inter Miami.",
+   "quoteProb": 0.9893523093580122,
+   "read": false,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Indian Express",
+   "title": "2025 Reimagined: What if… Cristiano Ronaldo had joined Inter Miami",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZGc2QWR5ODVDMzM4TnVybFU2Wkl2U3ZNdE5rUWxtTWlaLWRMM1c2VVQ2UWY4TGVDME5pdzllQnl1UU9SaTJvNmptYXFjSkZoalBnT2pSVG5aZTdkazYwUWdqNkE5UWhOaXpQMi1QSzlHSHFwVXZ6WHJ4dUtKTUFxSVdjZE1VVkk0OEgyV3hKOXAwQnowenlscXpMWUw0aVJrVUd4SGQtZ3ZsN2VidTlOOUk3X0RXY0hKSk1BUW1UZUc2QdIByAFBVV95cUxNcklidE11Uy16M3piQWQ1alZhSk5heko4bnVJaFFHcENxVlJDd2FhWjA2cWJyVlFQMi1lTXJlSlQ0R1VRYlhjR25EcDRNVDRlVXFxbXM0Mmk4a3dmaC1tMUN5UGVVNE5POEgtOGFGQ3R3T3FQdzNHZGhjSTJWYkhvdDNKMWNGMlE2aFg3Y2NZV0F6QTJES3dScVVxNHBXcUh5OFdUM24tOWZfQ1g1cWxrR2pYckVtOFdLRS1pTzJlVXJKN1lPZERlaQ?oc=5",
+   "date": "Mon, 29 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.9685402293282614,
+   "allSents": [
+    {
+     "text": "Cristiano Ronaldo had joined Inter Miami.",
+     "entail": 0.9893523093580122,
+     "contradict": 0.0005879077252655959,
+     "sim": 0.9685402293282614
+    }
+   ]
+  },
+  {
+   "support": 0.006138222033133982,
+   "refute": 0.4088817361669027,
+   "stance": "neutral",
+   "quote": "Al Nassr Demolish Inter Miami 6-0 Without Cristiano Ronaldo vs Lionel Messi Face-Off",
+   "quoteProb": 0.545175648222537,
+   "read": true,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "CNN-News18",
+   "title": "Al Nassr Demolish Inter Miami 6-0 Without Cristiano Ronaldo vs Lionel Messi Face-Off",
+   "url": "https://www.news18.com/football/al-nassr-demolish-inter-miami-6-0-without-cristiano-ronaldo-vs-lionel-messi-face-off-8762973.html",
+   "date": "Thu, 01 Feb 2024 18:38:00 GMT",
+   "words": 556,
+   "maxSim": 0.5867728700628749,
+   "allSents": [
+    {
+     "text": "Al Nassr Demolish Inter Miami 6-0 Without Cristiano Ronaldo vs Lionel Messi Face-Off",
+     "entail": 0.009988753869340856,
+     "contradict": 0.9806912503520517,
+     "sim": 0.5867728700628749
+    }
+   ]
+  },
+  {
+   "support": 0.3714472844148904,
+   "refute": 0.39308610445061,
+   "stance": "neutral",
+   "quote": "Lionel Messi breaks silence on friendship with Cristiano Ronaldo; Inter Miami star says ‘we're not friends, we don't…’",
+   "quoteProb": 0.49377665297664125,
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Lionel Messi breaks silence on friendship with Cristiano Ronaldo; Inter Miami star says ‘we're not friends, we don't…’",
+   "url": "https://www.livemint.com/sports/football-news/lionel-messi-breaks-silence-on-friendship-with-cristiano-ronaldo-inter-miami-star-says-were-not-friends-we-dont-11750426188791.html",
+   "date": "Fri, 20 Jun 2025 07:28:00 GMT",
+   "words": 308,
+   "maxSim": 0.5821393018602157,
+   "allSents": [
+    {
+     "text": "Lionel Messi breaks silence on friendship with Cristiano Ronaldo; Inter Miami star says ‘we're not friends, we don't…’",
+     "entail": 0.6125407818136873,
+     "contradict": 0.04325464710787819,
+     "sim": 0.5821393018602157
+    },
+    {
+     "text": "Messi played for Ligue 1 side Paris Saint-Germain from 2021 to 2023, the 2022 FIFA World Cup winner joined for Inter Miami in Major League Soccer.",
+     "entail": 0.0059716726545702365,
+     "contradict": 0.8672356234383667,
+     "sim": 0.5613526637597531
+    },
+    {
+     "text": "Notably, Inter Miami are co-owned by England great David Beckham.",
+     "entail": 0.0019511806084526707,
+     "contradict": 0.9186341131190553,
+     "sim": 0.5331518277137729
+    },
+    {
+     "text": "Two of the best footballers in modern-day game, the Messi vs Ronaldo rivalry started around 2010 when the duo headlined the Spanish La Liga for Real Madrid and Barcelona.While Messi graduated into the senior Barcelona side through the La Masia academy, Ronaldo joined Real Madrid in 2010 to enthrall the fans around the world for the next decade.",
+     "entail": 0.00012135982624962299,
+     "contradict": 0.9918112896072173,
+     "sim": 0.5208766895885848
+    },
+    {
+     "text": "Now at the fag end of their careers, Messi and Ronaldo do not play for any top clubs but USA's Inter Miami and Saudi Arabia's Al Nassr respectively.There has been a several debates as to who among Messi and Ronaldo is the best.",
+     "entail": 0.004682819924937033,
+     "contradict": 0.002780457987627089,
+     "sim": 0.5181123931731286
+    },
+    {
+     "text": "Ronaldo, after he left Real Madrid, played for Italian side Juventus and returned to Manchester United before joining Al Nassr.",
+     "entail": 0.0009530472173244543,
+     "contradict": 0.9948633582788072,
+     "sim": 0.4856828873727351
+    },
+    {
+     "text": "Lionel Messi holds a special mutual respect for one-time rival Cristiano Ronaldo but the Argentinean isn't ‘friends’ with the Portuguese talisman.",
+     "entail": 0.0019488660075361976,
+     "contradict": 0.06762498004645993,
+     "sim": 0.44884196842760626
+    }
+   ]
+  },
+  {
+   "support": 0.12845326355765674,
+   "refute": 0.16551092284834903,
+   "stance": "neutral",
+   "quote": "The viral clip appears to combine footage of Ronaldo and Georgina with separate footage connected to Messi and his Inter Miami fixture against Nashville.",
+   "quoteProb": 0.16659460054486436,
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Fact Check: Did Cristiano Ronaldo & Georgina Rodriguez Watch Lionel Messi During Inter Miami's MLS Match?",
+   "url": "https://www.freepressjournal.in/sports/fact-check-did-cristiano-ronaldo-georgina-rodriguez-watch-lionel-messi-during-inter-miamis-mls-match",
+   "date": "Sun, 16 Aug 2026 00:18:00 GMT",
+   "words": 215,
+   "maxSim": 0.6110093154944254,
+   "allSents": [
+    {
+     "text": "Fact Check: Did Cristiano Ronaldo & Georgina Rodriguez Watch Lionel Messi During Inter Miami's MLS Match?",
+     "entail": 0.12382456474746724,
+     "contradict": 0.22893104715166784,
+     "sim": 0.6110093154944254
+    },
+    {
+     "text": "A video claiming to show newlywed Cristiano Ronaldo and Georgina Rodriguez watching Lionel Messi play for Inter Miami against Nashville SC has gone viral on social media.",
+     "entail": 0.22911586370565648,
+     "contradict": 0.08278329124336851,
+     "sim": 0.5504610685862141
+    },
+    {
+     "text": "The viral clip appears to combine footage of Ronaldo and Georgina with separate footage connected to Messi and his Inter Miami fixture against Nashville.",
+     "entail": 0.03619163051509364,
+     "contradict": 0.5419198628112254,
+     "sim": 0.5122246693527618
+    },
+    {
+     "text": "The viral video is edited and does not prove that Cristiano Ronaldo and Georgina Rodriguez attended Lionel Messi’s MLS match against Nashville SC.",
+     "entail": 0.0008181461566431876,
+     "contradict": 0.9830709885782896,
+     "sim": 0.46951622771213974
+    },
+    {
+     "text": "There is no credible evidence showing the Portuguese superstar and his wife sitting together at the stadium to watch Messi’s match.Ronaldo and Messi have been at the centre of football’s biggest rivalry for years, making videos that seemingly show the two superstars connected away from the pitch particularly attractive to social media users.",
+     "entail": 0.0025406004611914033,
+     "contradict": 0.2577046569284143,
+     "sim": 0.3934998655216064
+    },
+    {
+     "text": "The footage circulating online is an edited video and does not establish that Ronaldo and Georgina were actually present at Messi’s MLS match.",
+     "entail": 0.0018609567193419326,
+     "contradict": 0.9146911064048624,
+     "sim": 0.3601300545243055
+    },
+    {
+     "text": "Ronaldo and Georgina officially married in an intimate civil ceremony in Cascais, Portugal, on August 11, 2026.",
+     "entail": 0.00023230902842752012,
+     "contradict": 0.9959988566420623,
+     "sim": 0.3433491668697821
+    }
+   ]
+  },
+  {
+   "support": 0.1354824206491487,
+   "refute": 0.0757054375737838,
+   "stance": "neutral",
+   "quote": "Beckham To Unite Messi-Ronaldo At Inter Miami? Or Will Argentine Return To Barcelona - Rumours Round-Up",
+   "quoteProb": 0.1764783341301661,
+   "read": true,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "Beckham To Unite Messi-Ronaldo At Inter Miami? Or Will Argentine Return To Barcelona - Rumours Round-Up",
+   "url": "https://www.outlookindia.com/sports/football/lionel-messi-cristiano-ronaldo-transfer-rumours-inter-miami-link-up-report",
+   "date": "Tue, 10 Feb 2026 13:31:00 GMT",
+   "words": 709,
+   "maxSim": 0.7054366978265714,
+   "allSents": [
+    {
+     "text": "HomeSportsFootballLionel messi cristiano ronaldo transfer rumours inter miami link up reportThe idea of Messi and Ronaldo playing together always feels nice to discuss about and this isn't even the first time the duo are being linked to play football together.",
+     "entail": 0.012494680206096533,
+     "contradict": 0.003189543302340296,
+     "sim": 0.7054366978265714
+    },
+    {
+     "text": "Beckham To Unite Messi-Ronaldo At Inter Miami? Or Will Argentine Return To Barcelona - Rumours Round-Up",
+     "entail": 0.340813805038167,
+     "contradict": 0.48956749175244896,
+     "sim": 0.4812350791912344
+    },
+    {
+     "text": "The club is hopeful that Ronaldo will see out his entire contract until 2027 with a number of UEFA Champions League-playing Turkish clubs monitoring this situation.David Beckham To Bring Messi-Ronaldo Together?The idea of Messi and Ronaldo playing together always feels nice to discuss about.",
+     "entail": 0.017776538100373142,
+     "contradict": 0.19329359626317832,
+     "sim": 0.392890770873029
+    }
+   ]
+  },
+  {
+   "support": 0.46338387322130065,
+   "refute": 0.6339280647405461,
+   "stance": "mixed",
+   "quote": "But things are not that simple, as another option has come up, a reunion with Ronaldo.Cristiano Ronaldo pushes for Casemiro reunion as Lionel Messi’s Inter Miami move faces financial doubtsReports from Spanish outlet MARCA say Ronaldo has already spoken to Casemiro.",
+   "quoteProb": 0.7166877712679607,
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Cristiano Ronaldo makes move for Casemiro as Lionel Messi Inter Miami interest sets up fresh rivalry talk: Report",
+   "url": "https://timesofindia.indiatimes.com/sports/international-sports/cristiano-ronaldo-makes-move-for-casemiro-as-lionel-messi-inter-miami-interest-sets-up-fresh-rivalry-talk-report/articleshow/129931524.cms",
+   "date": "Tue, 31 Mar 2026 09:20:00 GMT",
+   "words": 475,
+   "maxSim": 0.6538505209694485,
+   "allSents": [
+    {
+     "text": "Cristiano Ronaldo makes move for Casemiro as Lionel Messi Inter Miami interest sets up fresh rivalry talk: Report",
+     "entail": 0.6087240642113545,
+     "contradict": 0.20793867528040932,
+     "sim": 0.6538505209694485
+    },
+    {
+     "text": "But things are not that simple, as another option has come up, a reunion with Ronaldo.Cristiano Ronaldo pushes for Casemiro reunion as Lionel Messi’s Inter Miami move faces financial doubtsReports from Spanish outlet MARCA say Ronaldo has already spoken to Casemiro.",
+     "entail": 0.004102123567194087,
+     "contradict": 0.9334683341443245,
+     "sim": 0.6503306106012439
+    },
+    {
+     "text": "Cristiano Ronaldo makes move for Casemiro as Lionel Messi Inter Miami interest sets up fresh rivalry talk: Report (Image via Getty)Cristiano Ronaldo and Lionel Messi have been rivals for many years.",
+     "entail": 0.02912504423890202,
+     "contradict": 0.0406317458480466,
+     "sim": 0.6288288597723946
+    },
+    {
+     "text": "Reports say Ronaldo is trying to bring his former teammate Casemiro to Al-Nassr, while Messi’s club Inter Miami is also interested in signing him.",
+     "entail": 0.00546083665514549,
+     "contradict": 0.9555624648084838,
+     "sim": 0.5410749561732509
+    },
+    {
+     "text": "This makes Inter Miami an attractive option for him.However, there is a problem.",
+     "entail": 0.005741259896942337,
+     "contradict": 0.008629449687277645,
+     "sim": 0.4817290990579769
+    },
+    {
+     "text": "In this world I’m talking about, it’s Messi, Cristiano Ronaldo and Neymar.",
+     "entail": 0.0004589883414942599,
+     "contradict": 0.9691521464100307,
+     "sim": 0.45087745326779705
+    },
+    {
+     "text": "Inter Miami may not have enough money right now to match his salary expectations.",
+     "entail": 0.03144649263050458,
+     "contradict": 0.015745395215842884,
+     "sim": 0.44696336579976614
+    }
+   ]
+  },
+  {
+   "support": 0.0052695248803950115,
+   "refute": 0.7537625599299734,
+   "stance": "refutes",
+   "quote": "Cristiano Ronaldo is trying to convince former teammate to snub potential move to Lionel Messi's Inter Miami: Reports",
+   "quoteProb": 0.7802487237878222,
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "Cristiano Ronaldo is trying to convince former teammate to snub potential move to Lionel Messi's Inter Miami: Reports",
+   "url": "https://www.sportskeeda.com/football/rumor-cristiano-ronaldo-trying-convince-former-teammate-snub-potential-move-lionel-messi-s-inter-miami-reports",
+   "date": "Tue, 31 Mar 2026 07:53:00 GMT",
+   "words": 427,
+   "maxSim": 0.6596482308422202,
+   "allSents": [
+    {
+     "text": "Cristiano Ronaldo is trying to convince former teammate to snub potential move to Lionel Messi's Inter Miami: Reports",
+     "entail": 0.006352463645776579,
+     "contradict": 0.9767425209596344,
+     "sim": 0.6596482308422202
+    },
+    {
+     "text": "Cristiano Ronaldo is allegedly trying to persuade Manchester United star Casemiro to join Al-Nassr rather than Lionel Messi's Inter Miami in the summer window.",
+     "entail": 0.0010149280676399683,
+     "contradict": 0.9871454341414149,
+     "sim": 0.6249254481766144
+    },
+    {
+     "text": "However, Spanish newspaper MARCA has recently insisted Ronaldo has been in touch with his ex-Real Madrid teammate to gauge his interest in a reunion.",
+     "entail": 0.0011860996599553338,
+     "contradict": 0.7916488007050066,
+     "sim": 0.45121372520830444
+    },
+    {
+     "text": "On the other hand, he could earn an exorbitant amount of money should he reunite with Ronaldo, who played alongside him 122 times at Real Madrid.",
+     "entail": 0.00041390401044352955,
+     "contradict": 0.9612600924525788,
+     "sim": 0.4484399296794031
+    },
+    {
+     "text": "In this world I'm talking about, it's Messi, Cristiano Ronaldo and Neymar.",
+     "entail": 0.0004353769242243225,
+     "contradict": 0.974335932263608,
+     "sim": 0.4442095547225724
+    },
+    {
+     "text": "Zico claims Brazil star is not a professional like Cristiano Ronaldo and Lionel Messi During a recent interview with ESPN, Brazil legend Zico stated that Santos forward Neymar is not as dedicated to football like Lionel Messi and Cristiano Ronaldo.",
+     "entail": 0.001534844189993379,
+     "contradict": 0.01422539408763416,
+     "sim": 0.382169912727773
+    },
+    {
+     "text": "So far this campaign, the Al-Nassr and Inter Miami transfer target has started 28 of his 30 overall appearances for Manchester United.",
+     "entail": 0.010194976727380645,
+     "contradict": 0.04032399892378453,
+     "sim": 0.3693722039196179
+    }
+   ]
+  },
+  {
+   "support": 0.016814944262136297,
+   "refute": 0.2322025885666762,
+   "stance": "neutral",
+   "quote": "Lionel Messi has been on a spectacular form since joining Inter Miami with 52 goals, and 25 assists in 64 matches at the MLS club since the start of the season in 2023.",
+   "quoteProb": 0.23803999449788624,
+   "read": true,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "Lionel Messi could reignite rivalry with Cristiano Ronaldo in Saudi Arabia amid uncertain future with Inter Miami",
+   "url": "https://www.india.com/sports/lionel-messi-could-reignite-rivalry-with-cristiano-ronaldo-in-saudi-arabia-amid-uncertain-future-with-inter-miami-7935166/",
+   "date": "Wed, 09 Jul 2025 19:19:00 GMT",
+   "words": 427,
+   "maxSim": 0.6446339757479074,
+   "allSents": [
+    {
+     "text": "Lionel Messi could reignite rivalry with Cristiano Ronaldo in Saudi Arabia amid uncertain future with Inter Miami",
+     "entail": 0.021694266103441343,
+     "contradict": 0.07299067175413948,
+     "sim": 0.6446339757479074
+    },
+    {
+     "text": "Lionel Messi has been on a spectacular form since joining Inter Miami with 52 goals, and 25 assists in 64 matches at the MLS club since the start of the season in 2023.",
+     "entail": 0.0010713934959269095,
+     "contradict": 0.9910568958681575,
+     "sim": 0.4920564062942214
+    },
+    {
+     "text": "Cristiano Ronaldo (L) and Lionel Messi (R).",
+     "entail": 0.0003970974957177669,
+     "contradict": 0.9491377226928979,
+     "sim": 0.4878585517064664
+    },
+    {
+     "text": "The last time Messi played was at the FIFA Club World Cup with Inter Miami where his team lost 4-0 in the last-16 against his old club and current winners of the UEFA-Champions League, Paris Saint-Germain (PSG).",
+     "entail": 0.000908743225626394,
+     "contradict": 0.9860858747021017,
+     "sim": 0.4741734704997793
+    },
+    {
+     "text": "Lionel Messi to play against Cristiano Ronaldo again?",
+     "entail": 0.00026173069979851184,
+     "contradict": 0.9871163755114063,
+     "sim": 0.46956171965036264
+    },
+    {
+     "text": "Though the 38-year-old is still under contract with Inter Miami until the end of 2025, speculation of a potential transfer is now again on the agenda, making the headlines.",
+     "entail": 0.007785212153947971,
+     "contradict": 0.01908835437710618,
+     "sim": 0.44272937082917696
+    },
+    {
+     "text": "A successful deal would see the Argentine icon reunite with his legendary rival Cristiano Ronaldo, currently starring for Al-Nassr.",
+     "entail": 0.00039416001940257683,
+     "contradict": 0.9928056075255226,
+     "sim": 0.4359770028261979
+    }
+   ]
+  },
+  {
+   "support": 0.00038864726262250365,
+   "refute": 0.17923448666754555,
+   "stance": "neutral",
+   "quote": "Lionel Messi Scripts History, Joins Cristiano Ronaldo In Exclusive List - Video",
+   "quoteProb": 0.2389793155567274,
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Lionel Messi Scripts History, Joins Cristiano Ronaldo In Exclusive List - Video",
+   "url": "https://sports.ndtv.com/football/lionel-messi-scripts-history-joins-cristiano-ronaldo-in-exclusive-list-video-11235862",
+   "date": "Wed, 18 Mar 2026 19:48:00 GMT",
+   "words": 593,
+   "maxSim": 0.4967061500697153,
+   "allSents": [
+    {
+     "text": "Lionel Messi Scripts History, Joins Cristiano Ronaldo In Exclusive List - Video",
+     "entail": 0.0007519559608685623,
+     "contradict": 0.9346551039500541,
+     "sim": 0.4967061500697153
+    },
+    {
+     "text": "Lionel Messi in action© AFPArgentine superstar Lionel Messi bagged the 900th goal of his glittering career on Wednesday but could not prevent Inter Miami from crashing out of the CONCACAF Champions Cup on away goals after a 1-1 draw with Nashville.",
+     "entail": 0.00022198297342799285,
+     "contradict": 0.9864908844900101,
+     "sim": 0.4166843250240334
+    },
+    {
+     "text": "Messi, 38, scored his milestone goal after just seven minutes to put Miami 1-0 up in the second leg of their last-16 clash in the regional club competition.",
+     "entail": 0.00023094338619248893,
+     "contradict": 0.9953388716446673,
+     "sim": 0.4126757976865164
+    },
+    {
+     "text": "The team will move into a new purpose-built 26,700-seat facility next month.Messi is strongly expected to play in his sixth World Cup later this year, when Argentina defend their title in the 48-team tournament being staged in the United States, Canada and Mexico.The Argentine star has already extended his Inter Miami contract through to the end of the 2028 season.Messi's prolific goalscoring has been a hallmark of his career.",
+     "entail": 0.0010650352589367464,
+     "contradict": 0.07325631749262845,
+     "sim": 0.39423451531399534
+    },
+    {
+     "text": "Miami's exit was a bittersweet ending to what had promised to be a night of celebration after Messi's early opener in what was the club's final game at their Chase Stadium home in Fort Lauderdale.El gol número 900 en la carrera de Leo Messi.",
+     "entail": 0.0002716622039120706,
+     "contradict": 0.988501577024515,
+     "sim": 0.35408419638752187
+    }
+   ]
+  },
+  {
+   "support": 0.003546313972789305,
+   "refute": 0.339108269216824,
+   "stance": "neutral",
+   "quote": "When it comes to their current clubs, the gap is even wider: Ronaldo has eight hat-tricks with Al-Nassr, while Messi has three with Inter Miami.",
+   "quoteProb": 0.4269479448363599,
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Soy F&#250;tbol",
+   "title": "Cristiano Ronaldo hits 8 hat-tricks with Al-Nassr and doubles Messi’s tally at Inter Miami: How many does the Argentine have?",
+   "url": "https://www.soyfutbol.com/en/news/cristiano-ronaldo-hits-8-hat-tricks-with-al-nassr-and-doubles-messis-tally-at-inter-miami-how-many-does-the-argentine-have-20261030-0009.html",
+   "date": "Fri, 30 Oct 2026 09:26:00 GMT",
+   "words": 513,
+   "maxSim": 0.5732165331577476,
+   "allSents": [
+    {
+     "text": "When it comes to their current clubs, the gap is even wider: Ronaldo has eight hat-tricks with Al-Nassr, while Messi has three with Inter Miami.",
+     "entail": 0.005882596066557518,
+     "contradict": 0.835969727359878,
+     "sim": 0.5732165331577476
+    },
+    {
+     "text": "Cristiano Ronaldo hits 8 hat-tricks with Al-Nassr and doubles Messi’s tally at Inter Miami: How many does the Argentine have?",
+     "entail": 0.2093872238893001,
+     "contradict": 0.6150868275298458,
+     "sim": 0.5288926100993014
+    },
+    {
+     "text": "Cristiano Ronaldo Hits 8 Hat-Tricks with Al-Nassr and Doubles Messi’s Tally at Inter Miami: How Many Does the Argentine Have?",
+     "entail": 0.7051037260007607,
+     "contradict": 0.07616045089741663,
+     "sim": 0.5288926100993014
+    },
+    {
+     "text": "Special Recognition for Cristiano Ronaldo from Real Madrid This latest hat-trick came during a special week for Ronaldo, who was also honored for his incredible international career.",
+     "entail": 0.00009934776700654875,
+     "contradict": 0.994352208268559,
+     "sim": 0.4428055738388226
+    },
+    {
+     "text": "Who’s catching up?Cristiano Ronaldo just keeps breaking records, even after hitting the big 4-0!",
+     "entail": 0.001476214073250445,
+     "contradict": 0.36313752934003557,
+     "sim": 0.3969859688256707
+    },
+    {
+     "text": "Messi has two more regular season games to try for another hat-trick before heading into the playoffs, where Inter Miami will be fighting to defend their title.",
+     "entail": 0.001369767325977328,
+     "contradict": 0.9756093539534326,
+     "sim": 0.3955708693413035
+    },
+    {
+     "text": "Cristiano Ronaldo has racked up 68 official hat-tricks in his career, while the Argentine captain has 62.",
+     "entail": 0.000682819632304319,
+     "contradict": 0.24749077497403246,
+     "sim": 0.3878622943134399
+    }
+   ]
+  },
+  {
+   "support": 0.05314484437186177,
+   "refute": 0.6938763611065117,
+   "stance": "refutes",
+   "quote": "Inter Miami stars Luis Suarez and Lionel Messi train for a friendly against Cristiano Ronaldo's Al-Nassr.",
+   "quoteProb": 0.6938763611065117,
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Naija Gist - Latest",
+   "title": "Luis Suarez and Lionel Messi vs Cristiano Ronaldo: Inter Miami stars train for friendly against Al-Nassr",
+   "url": "https://www.pulse.ng/story/luis-suarez-and-lionel-messi-vs-cristiano-ronaldo-inter-miami-stars-train-for-friendly-against-al-nassr-2026102204194466547",
+   "date": "Sat, 13 Jan 2024 10:26:00 GMT",
+   "words": 64,
+   "maxSim": 0.6503124404397069,
+   "allSents": [
+    {
+     "text": "Inter Miami stars Luis Suarez and Lionel Messi train for a friendly against Cristiano Ronaldo's Al-Nassr.",
+     "entail": 0.05314484437186177,
+     "contradict": 0.9038283296140404,
+     "sim": 0.6503124404397069
+    },
+    {
+     "text": "Inter Miami stars Luis Suarez and Lionel Messi train for a friendly against Cristiano Ronaldo's Al-Nassr.",
+     "entail": 0.05314484437186177,
+     "contradict": 0.9038283296140404,
+     "sim": 0.6503124404397069
+    },
+    {
+     "text": "Inter Miami stars Luis Suarez and Lionel Messi train for a friendly against Cristiano Ronaldo's Al-Nassr.",
+     "entail": 0.05314484437186177,
+     "contradict": 0.9038283296140404,
+     "sim": 0.6503124404397069
+    },
+    {
+     "text": "Inter Miami stars Luis Suarez and Lionel Messi train for a friendly against Cristiano Ronaldo's Al-Nassr.",
+     "entail": 0.05314484437186177,
+     "contradict": 0.9038283296140404,
+     "sim": 0.6503124404397069
+    },
+    {
+     "text": "Luis Suarez and Lionel Messi vs Cristiano Ronaldo: Inter Miami stars train for friendly against Al-Nassr",
+     "entail": 0.02944007345473178,
+     "contradict": 0.9207745762166032,
+     "sim": 0.6277744554893561
+    }
+   ]
+  },
+  {
+   "support": 0.09264050246724698,
+   "refute": 0.15109625594833961,
+   "stance": "neutral",
+   "quote": "He believes that the duo playing together would be a dream come true: \"If Cristiano Ronaldo joined Inter Miami, it would be amazing for the fans and incredible for football in America.",
+   "quoteProb": 0.15608857439764479,
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "\"If Cristiano Ronaldo joined Inter Miami, it would be amazing\" - Pundit wants Portugal star to link up with Lionel Messi at MLS side",
+   "url": "https://www.sportskeeda.com/football/news-if-cristiano-ronaldo-joined-inter-miami-amazing-pundit-wants-portugal-star-link-lionel-messi-mls-side",
+   "date": "Sun, 07 Jul 2024 12:20:00 GMT",
+   "words": 354,
+   "maxSim": 0.8518146616021414,
+   "allSents": [
+    {
+     "text": "He believes that the duo playing together would be a dream come true: \"If Cristiano Ronaldo joined Inter Miami, it would be amazing for the fans and incredible for football in America.",
+     "entail": 0.0631059193617952,
+     "contradict": 0.15608857439764479,
+     "sim": 0.8518146616021414
+    },
+    {
+     "text": "\"If Cristiano Ronaldo joined Inter Miami, it would be amazing\" - Pundit wants Portugal star to link up with Lionel Messi at MLS side",
+     "entail": 0.10248536350239756,
+     "contradict": 0.1361193006004241,
+     "sim": 0.7916598799731782
+    },
+    {
+     "text": "Former Portugal star Pedro Mendes has urged Cristiano Ronaldo to join Lionel Messi at Inter Miami.",
+     "entail": 0.05151284463451035,
+     "contradict": 0.13048339351395044,
+     "sim": 0.6916433353938769
+    },
+    {
+     "text": "Cristiano Ronaldo took shots at Lionel Messi for MLS move Cristiano Ronaldo took shots at MLS and Lionel Messi and said that the Saudi Pro League is better.",
+     "entail": 0.00028893140543624504,
+     "contradict": 0.9625857532651112,
+     "sim": 0.445913822171639
+    },
+    {
+     "text": "Cristiano Ronaldo and Lionel Messi have dominated the world of football for nearly two decades.",
+     "entail": 0.00016984402089731678,
+     "contradict": 0.9920690543566147,
+     "sim": 0.4240067557189734
+    },
+    {
+     "text": "They're way ahead of all the other leagues.\"Ronaldo is unlikely to join Lionel Messi in the MLS, as he's in contract talks with Al Nassr.",
+     "entail": 0.004305009940986349,
+     "contradict": 0.6837132491107787,
+     "sim": 0.3884665667960401
+    },
+    {
+     "text": "Ronaldo has ruled out a move back to Europe and added that the quality has reduced in most leagues.",
+     "entail": 0.0005564465883650271,
+     "contradict": 0.9590343714120607,
+     "sim": 0.36981074392050994
+    }
+   ]
+  },
+  {
+   "support": 0.4226554272042695,
+   "refute": 0.760594875937231,
+   "stance": "refutes",
+   "quote": "Lionel Messi joins Cristiano Ronaldo as he reaches incredible goalscoring milestone after latest Inter Miami brace",
+   "quoteProb": 0.9113448119110803,
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "Lionel Messi joins Cristiano Ronaldo as he reaches incredible goalscoring milestone after latest Inter Miami brace",
+   "url": "https://www.sportskeeda.com/football/news-lionel-messi-joins-cristiano-ronaldo-reaches-incredible-goalscoring-milestone-latest-inter-miami-brace",
+   "date": "Sun, 03 Mar 2024 01:16:00 GMT",
+   "words": 301,
+   "maxSim": 0.7688351130987103,
+   "allSents": [
+    {
+     "text": "Lionel Messi has now joined Cristiano Ronaldo in the 500 league goals club after netting a brace in Inter Miami's 5-0 MLS win over Orlando City on Saturday, March 2.",
+     "entail": 0.5559470762787838,
+     "contradict": 0.30834506801568284,
+     "sim": 0.7688351130987103
+    },
+    {
+     "text": "Lionel Messi joins Cristiano Ronaldo as he reaches incredible goalscoring milestone after latest Inter Miami brace",
+     "entail": 0.022780479980726697,
+     "contradict": 0.9113448119110803,
+     "sim": 0.7505809893996818
+    },
+    {
+     "text": "Messi scored 474 La Liga goals with Barcelona, 22 Ligue 1 goals with PSG, and now has four MLS goals with Inter Miami.",
+     "entail": 0.0018061163399039353,
+     "contradict": 0.9642499104692503,
+     "sim": 0.4913279361313707
+    },
+    {
+     "text": "Cristiano Ronaldo and Lionel Messi are on Ronaldo Nazario's GOAT list Back in 2021, Brazilian legend Ronaldo Nazario was asked to name his four greatest footballer picks of all time.",
+     "entail": 0.0003079927845491129,
+     "contradict": 0.9152297656724269,
+     "sim": 0.4232939771263371
+    },
+    {
+     "text": "Cristiano Ronaldo's portfolio, though, is much more diversified than Messi's.",
+     "entail": 0.0004380182840165027,
+     "contradict": 0.007820605195809082,
+     "sim": 0.4078639545102749
+    },
+    {
+     "text": "Ronaldo currently has 534 league goals in 687 appearances and his overall career tally is 877 for club and country.",
+     "entail": 0.001059616923597585,
+     "contradict": 0.09779040104691122,
+     "sim": 0.37851975234036
+    },
+    {
+     "text": "Speaking at an event, Ronaldo said (via GOAL): \"For me, in the classification of the best in history, the four names would be Pele, [Diego] Maradona, Lionel Messi and Cristiano Ronaldo.",
+     "entail": 0.0008012815459428505,
+     "contradict": 0.879711382437841,
+     "sim": 0.37040142499321194
+    }
+   ]
+  },
+  {
+   "support": 0.0003831084882961607,
+   "refute": 0.15265699071367428,
+   "stance": "neutral",
+   "quote": "NBA Star Giannis Antetokounmpo Scores and Breaks into Cristiano Ronaldo-like Celebration | WATCH",
+   "quoteProb": 0.20354265428489904,
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "NBA Star Giannis Antetokounmpo Scores and Breaks into Cristiano Ronaldo-like Celebration | WATCH",
+   "url": "https://www.news18.com/football/nba-giannis-antetokounmpo-cristiano-ronaldo-sui-lionel-messi-inter-miami-leagues-cup-final-8543204.html",
+   "date": "Sun, 20 Aug 2023 00:19:00 GMT",
+   "words": 527,
+   "maxSim": 0.4861418800925956,
+   "allSents": [
+    {
+     "text": "NBA Star Giannis Antetokounmpo Scores and Breaks into Cristiano Ronaldo-like Celebration | WATCH",
+     "entail": 0.0009604714485313006,
+     "contradict": 0.9232092616657488,
+     "sim": 0.4861418800925956
+    }
+   ]
+  },
+  {
+   "support": 0.014768391036008723,
+   "refute": 0.5877158780171942,
+   "stance": "refutes",
+   "quote": "Messi Joins Ronaldo In 900‑Goal Club With Landmark Strike For Inter Miami",
+   "quoteProb": 0.782953681355653,
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "Messi Joins Ronaldo In 900‑Goal Club With Landmark Strike For Inter Miami",
+   "url": "https://www.outlookindia.com/sports/football/inter-miami-vs-nashville-sc-concacaf-champions-cup-2026-lionel-messi-900th-goal-update-cristiano-ronaldo",
+   "date": "Thu, 19 Mar 2026 02:45:00 GMT",
+   "words": 717,
+   "maxSim": 0.6670326736774275,
+   "allSents": [
+    {
+     "text": "Messi Joins Ronaldo In 900‑Goal Club With Landmark Strike For Inter Miami",
+     "entail": 0.018399920029243393,
+     "contradict": 0.9508301104873582,
+     "sim": 0.6670326736774275
+    },
+    {
+     "text": "He joined Inter Miami in 2023, was under contract through the end of last season originally and now has a new deal stretching into 2028.Stay updated with the latest football news, live scores, match schedules, and exclusive coverage from all the football tournaments.",
+     "entail": 0.0044267475888644,
+     "contradict": 0.003224904329444926,
+     "sim": 0.6062816192902616
+    },
+    {
+     "text": "He took a pass in the middle of the box in the seventh minute, controlled the ball, spun and lined a low shot through a maze of defenders and into the far corner of the net.Cristiano Ronaldo is the only other men’s player with more than 900 goals — at least, by official counts.",
+     "entail": 0.000467929847659738,
+     "contradict": 0.9691274518663047,
+     "sim": 0.40559926529145696
+    },
+    {
+     "text": "He is likely to play again for Argentina this summer when the World Cup is held in the U.S., Canada and Mexico.“The reality,” Inter Miami coach Javier Mascherano said late last season, “is that Leo clears all doubts.”More than half of Messi’s goals came with Barcelona, the place he played for nearly two decades.",
+     "entail": 0.0010624358016129544,
+     "contradict": 0.0825110033764687,
+     "sim": 0.38867153876248484
+    },
+    {
+     "text": "Nashville tied Inter Miami 1-1, advancing to the tournament quarterfinals on an away-goal tiebreaker.",
+     "entail": 0.001594443805586078,
+     "contradict": 0.6126666918005812,
+     "sim": 0.3786179087421394
+    },
+    {
+     "text": "It took Ronaldo about 100 more matches to get to the milestone than Messi needed; Ronaldo was 39 when he got to 900 goals in September 2024, while Messi doesn’t turn 39 until June.The historic goal drew the attention of stars names from even outside the soccer world.",
+     "entail": 0.000689893407255333,
+     "contradict": 0.09297905308514622,
+     "sim": 0.33163244992097424
+    }
+   ]
+  },
+  {
+   "support": 0.12884482546013526,
+   "refute": 0.4946530878766835,
+   "stance": "refutes",
+   "quote": "Inter Miami's Lionel Messi scores milestone 900th goal, joining Ronaldo.",
+   "quoteProb": 0.6595374505022447,
+   "read": false,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NBC News",
+   "title": "Inter Miami's Lionel Messi scores milestone 900th goal, joining Ronaldo",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0ZoblA4aEg2UFRLQ2NOVzZKNUxVTXY1dGg1NHdKcDF2cjZDZFp3ZWNwdUNtTlN4TWhWbi1yNWRWRGlhWTh6VGVzTGtQTTZmVVU2dFJPUWw2d2FkalA0cHlhNTBpX2hPME5WYTFaTTE5dXhUMEJldVM1X0M5SGlaSy1WcHVCcXZVN2d3R0FsS2N0aFBvV2hsTXFuZHBudnhlOG5xQ2otVkl4YWhOQjBBM05iVmZ2WHotNmc?oc=5",
+   "date": "Wed, 18 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6712549932336207,
+   "allSents": [
+    {
+     "text": "Inter Miami's Lionel Messi scores milestone 900th goal, joining Ronaldo.",
+     "entail": 0.17179310061351366,
+     "contradict": 0.7874917533149242,
+     "sim": 0.6712549932336207
+    }
+   ]
+  },
+  {
+   "support": 0.00006623439707957356,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Lionel Messi scores 900th goal, but Miami bounced from CCC.",
+   "quoteProb": 0.00008831252943943141,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Lionel Messi scores 900th goal, but Miami bounced from CCC",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMTJyTU9oUWpENEkwZnEtbDNMT2kwdGxONmQ3bVBYRzdpaXZGYjJsMlkybTlKSUNxN2ZvOHlNRzlEbkVWeUtwcV8ybjdBd1dzU1dBQjJTdnYxM19rVHNlT0NfMGItZ3hUX1NBZ0t2WHRxWUJVeEYxc1lTcDdfWHZuU2hUblNVb3oydHB4cVZWZWtfdXRWT0owT0pZRQ?oc=5",
+   "date": "Wed, 18 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.38169595249782723,
+   "allSents": [
+    {
+     "text": "Lionel Messi scores 900th goal, but Miami bounced from CCC.",
+     "entail": 0.00037834659317575184,
+     "contradict": 0.9888362049680711,
+     "sim": 0.38169595249782723
+    }
+   ]
+  },
+  {
+   "support": 0.21628382962916742,
+   "refute": 0.5164377429121164,
+   "stance": "refutes",
+   "quote": "Inter Miami's crisis won't stop Messi from “giving Cristiano Ronaldo a run for his money” in their race for the 1,000th goal",
+   "quoteProb": 0.5734152402305774,
+   "read": true,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Marca",
+   "title": "Inter Miami's crisis won't stop Messi from “giving Cristiano Ronaldo a run for his money” in their race for the 1,000th goal",
+   "url": "https://www.marca.com/en/football/mls/2026/08/24/inter-miami-s-crisis-won-t-stop-messi-from-giving-cristiano-ronaldo-run-for-his-money-in-their-race-for-the-1-000th-goal.html",
+   "date": "Mon, 24 Aug 2026 07:00:00 GMT",
+   "words": 659,
+   "maxSim": 0.6488503557491438,
+   "allSents": [
+    {
+     "text": "SAM Updated 24/08/2026 - 04:37CDTLionel Messi's pursuit of 1,000 career goals has taken another twist, with the Inter Miami superstar continuing to close in on Cristiano Ronaldo despite his club's increasingly difficult run of form.Inter Miami's problems have become impossible to ignore.",
+     "entail": 0.26685322656336047,
+     "contradict": 0.452922937120703,
+     "sim": 0.6488503557491438
+    },
+    {
+     "text": "Inter Miami's crisis won't stop Messi from “giving Cristiano Ronaldo a run for his money” in their race for the 1,000th goal",
+     "entail": 0.02336412893294659,
+     "contradict": 0.9219567563287749,
+     "sim": 0.6065863782528953
+    },
+    {
+     "text": "Messi has also rediscovered his club scoring touch since joining Inter Miami, scoring 90 goals in 104 appearances for the Herons according to the outlet's figures.That productivity is particularly important because Messi does not need to match Ronaldo goal for goal to make the chase interesting.",
+     "entail": 0.15365198900505983,
+     "contradict": 0.016846995802160605,
+     "sim": 0.45308511510224736
+    },
+    {
+     "text": "Cristiano Ronaldo, meanwhile, is considerably closer to the landmark, having reached 978 after scoring against Al-Riyadh on August 21.",
+     "entail": 0.00036470081897742475,
+     "contradict": 0.9810231736696408,
+     "sim": 0.4508801713028222
+    },
+    {
+     "text": "His father, Jorge Messi, died on August 8 at the age of 68, yet Messi returned to action and scored his first goal since the loss against the Philadelphia Union, dedicating the moment to his father.The latest Toronto goal showed the same pattern: Messi continues to deliver individually even when Miami cannot find a way to win.Ronaldo therefore remains firmly in control of the 1,000-goal race.",
+     "entail": 0.0015717681012894112,
+     "contradict": 0.9056394168294977,
+     "sim": 0.435265353191842
+    },
+    {
+     "text": "He simply needs to maintain a high enough scoring rate and continue playing for several more seasons.The Inter Miami situation could make that more difficult.",
+     "entail": 0.005447648804057659,
+     "contradict": 0.06098067641816255,
+     "sim": 0.4069438213330516
+    },
+    {
+     "text": "But the Argentine has already demonstrated that counting him out is dangerous.Inter Miami may be in crisis, but Messi's scoring production has not disappeared.",
+     "entail": 0.0029607282113433453,
+     "contradict": 0.843516689239613,
+     "sim": 0.3737333288656648
+    }
+   ]
+  },
+  {
+   "support": 0.00007786088785875851,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Transfer rumors, news: Casemiro to join Messi or Ronaldo when he leaves Man United?.",
+   "quoteProb": 0.00010381451714501134,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Transfer rumors, news: Casemiro to join Messi or Ronaldo when he leaves Man United?",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQk1Va3NKU0hnRjE5X3NwQlBKd0NYMnd5OE9fZVFJM2hZVWdVMEZLaWNxOWJPVFVYd2gydGN4dTRNMUhDWnRCczJoTVBWekVpVXdLM0tvMlVfRE5zeEk2eUZoS1lTY19YMTMyRmpJT0xPWmZQU3I1bHl4Rm9WM0dSR0p5SVV5RU9ZNEZhMF9senhsaUVDWFByVXkzc0JSMmZFbmt2a0h5cTc5czV2YzlQWmF2d3kzeVQzUlE3WFB2aG5SUjBMZ3c1a0FJSQ?oc=5",
+   "date": "Sat, 21 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37514730018813625,
+   "allSents": [
+    {
+     "text": "Transfer rumors, news: Casemiro to join Messi or Ronaldo when he leaves Man United?.",
+     "entail": 0.0004835181158842258,
+     "contradict": 0.9884602181641647,
+     "sim": 0.37514730018813625
+    }
+   ]
+  },
+  {
+   "support": 0.25625557564308366,
+   "refute": 0.2512203360644349,
+   "stance": "neutral",
+   "quote": "Cristiano Ronaldo makes move for Casemiro as Lionel Messi Inter Miami interest sets up fresh rivalry talk: Report.",
+   "quoteProb": 0.34102971956053413,
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Cristiano Ronaldo makes move for Casemiro as Lionel Messi Inter Miami interest sets up fresh rivalry talk: Report",
+   "url": "https://timesofindia.indiatimes.com/sports/international-sports/cristiano-ronaldo-makes-move-for-casemiro-as-lionel-messi-inter-miami-interest-sets-up-fresh-rivalry-talk-report/articleshow/129931524.cms",
+   "date": "Sun, 29 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6347784412187318,
+   "allSents": [
+    {
+     "text": "Cristiano Ronaldo makes move for Casemiro as Lionel Messi Inter Miami interest sets up fresh rivalry talk: Report.",
+     "entail": 0.3565355087133621,
+     "contradict": 0.4353203012065043,
+     "sim": 0.6347784412187318
+    },
+    {
+     "text": "Cristiano Ronaldo and Lionel Messi have been rivals for many years.",
+     "entail": 0.0008114533629925853,
+     "contradict": 0.750590210364636,
+     "sim": 0.4479408868057686
+    },
+    {
+     "text": "Reports say Ronaldo is trying to bring his former teammate ...",
+     "entail": 0.005467461749668972,
+     "contradict": 0.4183095999659047,
+     "sim": 0.4237503603563823
+    }
+   ]
+  },
+  {
+   "support": 0.0018910724431861839,
+   "refute": 0.3486498724584453,
+   "stance": "neutral",
+   "quote": "Between discipline and reluctance: why did Messi return to Inter Miami while Ronaldo is absent from Al-Nassr?.",
+   "quoteProb": 0.4648664966112604,
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Between discipline and reluctance: why did Messi return to Inter Miami while Ronaldo is absent from Al-Nassr?",
+   "url": "https://www.goal.com/en/lists/between-discipline-and-reluctance-why-did-messi-return-to-inter-miami-while-ronaldo-is-absent-from-al-nassr/blt3bdae2727883a5be",
+   "date": "Wed, 29 Jul 2026 13:04:00 GMT",
+   "words": 0,
+   "maxSim": 0.5614174652891234,
+   "allSents": [
+    {
+     "text": "Between discipline and reluctance: why did Messi return to Inter Miami while Ronaldo is absent from Al-Nassr?.",
+     "entail": 0.0033758282848885203,
+     "contradict": 0.9861578886190385,
+     "sim": 0.5614174652891234
+    }
+   ]
+  },
+  {
+   "support": 0.0007687515490076317,
+   "refute": 0.022058332970746754,
+   "stance": "neutral",
+   "quote": "Lionel Messi and Cristiano Ronaldo Combine For Three Hat-Tricks In 2026: Full Match Breakdown And Stats.",
+   "quoteProb": 0.022407878650019378,
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Bolavip on MSN",
+   "title": "Lionel Messi and Cristiano Ronaldo Combine For Three Hat-Tricks In 2026: Full Match Breakdown And Stats",
+   "url": "https://www.msn.com/en-us/news/other/lionel-messi-and-cristiano-ronaldo-combine-for-three-hat-tricks-in-2026-full-match-breakdown-and-stats/ar-AA2gq1eM",
+   "date": "Fri, 30 Oct 2026 07:27:17 GMT",
+   "words": 0,
+   "maxSim": 0.48048199915622036,
+   "allSents": [
+    {
+     "text": "Cristiano Ronaldo continues to do what he does best: ...",
+     "entail": 0.0019285725873369939,
+     "contradict": 0.10421131688452843,
+     "sim": 0.48048199915622036
+    },
+    {
+     "text": "Lionel Messi and Cristiano Ronaldo Combine For Three Hat-Tricks In 2026: Full Match Breakdown And Stats.",
+     "entail": 0.00025271000160553733,
+     "contradict": 0.9940015794189259,
+     "sim": 0.4267629304964843
+    },
+    {
+     "text": "As Cristiano Ronaldo and Lionel Messi chase the perfect final chapter, 2026 has brought another vintage flurry of goals and signature hat-tricks.",
+     "entail": 0.0003627851268530274,
+     "contradict": 0.98306091197609,
+     "sim": 0.3420475657681209
+    }
+   ]
+  },
+  {
+   "support": 0.03822982909039005,
+   "refute": 0.37769906094699135,
+   "stance": "neutral",
+   "quote": "Ronaldo is chasing the 1,000-goal milestone in Saudi Arabia, while Messi is pursuing another MLS title with Inter Miami.",
+   "quoteProb": 0.3860938032129363,
+   "read": true,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Times of India",
+   "title": "Cristiano Ronaldo in Saudi Pro League vs Lionel Messi in MLS: Who leads the 2026 club season awards race?",
+   "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/cristiano-ronaldo-in-saudi-pro-league-vs-lionel-messi-in-mls-who-leads-the-2026-club-season-awards-race/articleshow/135573888.cms",
+   "date": "Thu, 05 Nov 2026 05:12:00 GMT",
+   "words": 1014,
+   "maxSim": 0.5723738763150393,
+   "allSents": [
+    {
+     "text": "Ronaldo is chasing the 1,000-goal milestone in Saudi Arabia, while Messi is pursuing another MLS title with Inter Miami.",
+     "entail": 0.06521344864857515,
+     "contradict": 0.760157474266792,
+     "sim": 0.5723738763150393
+    },
+    {
+     "text": "Ronaldo has five Saudi Pro League Man of the Match awards, while Messi has three MLS Player of the Matchday honours in 2026.Cristiano Ronaldo has now joined Lionel Messi in bringing his international career to an end, but neither has called time on his playing days.",
+     "entail": 0.00025738577373203873,
+     "contradict": 0.9921720523717327,
+     "sim": 0.5265888219608149
+    },
+    {
+     "text": "Messi, meanwhile, is still leading the charge for Inter Miami in MLS, with his own collection of honours this season.",
+     "entail": 0.0007378395168533857,
+     "contradict": 0.9809913931530145,
+     "sim": 0.5244934542972812
+    },
+    {
+     "text": "Inter Miami sit second in the Eastern Conference with 59 points after beating New England 2-1 on November 1.",
+     "entail": 0.0013336140355243752,
+     "contradict": 0.004123531745816594,
+     "sim": 0.4757939939507013
+    },
+    {
+     "text": "Cristiano Ronaldo in Saudi Pro League vs Lionel Messi in MLS: Who leads the 2026 club season awards race?",
+     "entail": 0.00022476467257268585,
+     "contradict": 0.9934344453134165,
+     "sim": 0.46990178386461934
+    },
+    {
+     "text": "Only Landon Donovan, who leads the historical list, has won the award more often.Inter Miami's Lionel Messi holds the Superior Player of the Match trophy after Inter Miami defeated Cruz Azul in the Campeones Cup soccer match, in Miami.",
+     "entail": 0.00027316727184677767,
+     "contradict": 0.9902802344270104,
+     "sim": 0.4637993013045748
+    },
+    {
+     "text": "His most recent recognition came after a particularly productive performance against CF Montreal, when he scored four goals and provided an assist in Inter Miami's 7-1 victory.That award was the 15th MLS Player of the Matchday honour of Messi's career, taking him past Jeff Cunningham into second place in the competition's all-time standings.",
+     "entail": 0.0006570156399241178,
+     "contradict": 0.928907123920684,
+     "sim": 0.4381844366521024
+    }
+   ]
+  },
+  {
+   "support": 0.0000720360452665713,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "How Ronaldo, Modric, Neymar missed MLS moves – Report.",
+   "quoteProb": 0.0000960480603554284,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Punch Newspapers",
+   "title": "How Ronaldo, Modric, Neymar missed MLS moves – Report",
+   "url": "https://punchng.com/how-ronaldo-modric-neymar-missed-mls-moves-report/",
+   "date": "Fri, 04 Sep 2026 03:55:00 GMT",
+   "words": 0,
+   "maxSim": 0.3869612084196054,
+   "allSents": [
+    {
+     "text": "How Ronaldo, Modric, Neymar missed MLS moves – Report.",
+     "entail": 0.0003865726078942231,
+     "contradict": 0.8981825975418244,
+     "sim": 0.3869612084196054
+    }
+   ]
+  },
+  {
+   "support": 0.00011046841142552783,
+   "refute": 0.2137303740190296,
+   "stance": "neutral",
+   "quote": "Soccer's two-decade defining rivalry between Lionel Messi and Cristiano Ronaldo is nearing ...",
+   "quoteProb": 0.2849738320253728,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Forbes",
+   "title": "Messi, Ronaldo And The End Of Soccer’s Greatest Rivalry",
+   "url": "https://www.forbes.com/sites/clementelisi/2026/08/17/messi-ronaldo-and-the-end-of-soccers-greatest-rivalry/",
+   "date": "Sun, 16 Aug 2026 21:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5070337211841054,
+   "allSents": [
+    {
+     "text": "Soccer's two-decade defining rivalry between Lionel Messi and Cristiano Ronaldo is nearing ...",
+     "entail": 0.00022618159181843437,
+     "contradict": 0.9822876517800194,
+     "sim": 0.5070337211841054
+    },
+    {
+     "text": "Messi, Ronaldo And The End Of Soccer’s Greatest Rivalry.",
+     "entail": 0.0003417505459075893,
+     "contradict": 0.9810839606449836,
+     "sim": 0.34147506511087494
+    }
+   ]
+  },
+  {
+   "support": 0.6518672084246728,
+   "refute": 0.03852871865893244,
+   "stance": "supports",
+   "quote": "Lionel Messi joins Cristiano Ronaldo in billionaire football ranks as Inter Miami gamble delivers massive.",
+   "quoteProb": 0.8691562778995637,
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Times of India",
+   "title": "Lionel Messi joins Cristiano Ronaldo in billionaire football ranks as Inter Miami gamble delivers massive",
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNc0V2ZnJkYTdveU9vdmo0Mko1YW45VjJhaXhWMC13VGd3OXVfRHNoVzVOdUJCUXdiRDZrRzN6VFVQdWlQQnR4a2JVaFRmak9EZW5LNjQzaEUzVXN5dXNlb2FwTFAxLVVKYXA5bFhwaDNNUU9QWm9uVThHWjUwVmhqV1RZZG9JX25UcEgzUDVERXZmMWJjYVRuNFEyY3dienJ0bHZCU1NOdm9acEV2ZzdHTDd2bFhjSjFpeUJKZkZFNGRiN2E3R1RRUW1XYXAxLXMyVGRGMUhyTDNwLVE4NXl3Q29DMUFIcktQV0VUMVB0b0lzQ2VIUk9ONGtzR0ZhZXYyUnd4aGVnNHRpTk16LWU1RWc0WFlpNmszMXczSjVSY1k3WkxxcW54RlBFeGFzbTFXcTE5WGd30gG7AkFVX3lxTE5YdjRBYkRxdVRNSzVoVGxRbk1DX1docUQ1NmpkNENUeFBsU3QtNkpOSlpJcTg5eGc0NkthdVdMWFlMUUE2NFVJRlpqN05WaEFQdkt6MTRkUVdIOHBuQ1puM1NCeDRjOUI4ai1CS3NCRmp3STdqb1N1ZWphRWZHNWxfY1hfTUdzNFBUb2xiamRlbEY2cFB5SkdpZEU3X1ZwUFY0TzhyVTFxbEVWc293Mk5YVHZjYTVkNGQtV0JnNW5TZnNzb0V4eUt3V05Yd180TG8xVUFrYnZOUnBvNHlnemxCSHU1NU1xYXBzbmJ0R0VsUzNsRTdsd0tBbW0yblFlNmoycE9mWTJRMW1xaWp2YnBGQVVTUFRjSEYtMEpxcWhZbm1TdXFnRnVQVk1Xdl81cWp2OE9oazREeUU4NA?oc=5",
+   "date": "Fri, 22 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7567509449125849,
+   "allSents": [
+    {
+     "text": "Lionel Messi joins Cristiano Ronaldo in billionaire football ranks as Inter Miami gamble delivers massive.",
+     "entail": 0.8691562778995637,
+     "contradict": 0.051371624878576584,
+     "sim": 0.7567509449125849
+    }
+   ]
+  },
+  {
+   "support": 0.00004199569959511257,
+   "refute": 0.03622390696221989,
+   "stance": "neutral",
+   "quote": "Cristiano Ronaldo tastes first Saudi Pro League defeat with Al-Nassr: How many MLS losses does Lionel Messi...",
+   "quoteProb": 0.04829854261629318,
+   "read": true,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Soccer Talk",
+   "title": "Cristiano Ronaldo tastes first Saudi Pro League defeat with Al-Nassr: How many MLS losses does Lionel Messi...",
+   "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-to-achieve-the-unthinkable-in-saudi-pro-league-as-al-nassr-closes-in-on-100-game-scoring-streak-record-when-could-history-be-made/",
+   "date": "Sat, 05 Sep 2026 07:00:00 GMT",
+   "words": 656,
+   "maxSim": 0.43452237908820834,
+   "allSents": [
+    {
+     "text": "Cristiano Ronaldo tastes first Saudi Pro League defeat with Al-Nassr: How many MLS losses does Lionel Messi...",
+     "entail": 0.0001251410133535474,
+     "contradict": 0.9977402942643846,
+     "sim": 0.43452237908820834
+    },
+    {
+     "text": "Every fixture between now and that target represents another opportunity to extend a streak that has already made soccer history.Cristiano Ronaldo of Al Nassr.According to the reported fixture projection, Al-Nassr’s 100th consecutive scoring game could come against Al-Qadsiah on November 20, 2026, provided the club scores in each of its intervening league matches.",
+     "entail": 0.00012943594863918268,
+     "contradict": 0.9832653713593352,
+     "sim": 0.36405623018057254
+    },
+    {
+     "text": "© XCristiano Ronaldo of team Al Nassr FCCristiano Ronaldo continues to make history with Al-Nassr, as the Saudi Pro League side approaches a milestone that could further cement its place in soccer folklore.",
+     "entail": 0.00014908919495308496,
+     "contradict": 0.9968604053945357,
+     "sim": 0.34750588942833943
+    }
+   ]
+  },
+  {
+   "support": 0.00015011075434017465,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Casemiro forgets the past and puts Messi above Cristiano Ronaldo: \"He is still the best\".",
+   "quoteProb": 0.0002001476724535662,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "MARCA",
+   "title": "Casemiro forgets the past and puts Messi above Cristiano Ronaldo: \"He is still the best\"",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ09DQ1d0YmhHUEpyNjJPMk9MNUVIcDZyeVFGR3pqb21sYnUwOTJkQlVfbk9UYWE3a09nY3JoTXFBald0Z18tWmdmQVAtNkE0VmNPNEd0VHQtandVejBSTUhiUHB5Mmg5bE9najBkS1BiZGIwWUhndUhLalBVMy1PdU1SUk5Sb013X0MzYTctdTN6d3NIM1c0eWZDUVpfRWdIVkpYem9QNjRoa2RSTWFjQ2dlYUNIa0lBSTAtbTNqdlVzVXhjbHpoT2gwQmFIT3pkVk9jM0l30gHWAUFVX3lxTE5BY0hvOGpWQnhsa0wwVS1kV0FMdmZUOFdHMEN1b0pvdkF0SXdMSXp6Qk81OFE3c0lMemd2akZhLUt0X1Ftajk3a2ZhMHZpd195enVXLUVzYXVOQkhjdTBwSHpXdlpIVTc3OFNaNzE1eVdwdEEzU3d5VXJ2VzFjVi1CSHlmLU5zZVRLLU1pOUhBYVpQNHVhOW1EZU9fNXFUY285NzJEWEkxMWNOb0plUUZSRHR4Q2hHaktPWW53ZlhZTE4taG5sbENmZGJrOEVGNXd0b1FEb1E?oc=5",
+   "date": "Sun, 30 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36694861209064833,
+   "allSents": [
+    {
+     "text": "Casemiro forgets the past and puts Messi above Cristiano Ronaldo: \"He is still the best\".",
+     "entail": 0.0010463500761434498,
+     "contradict": 0.17827351448686543,
+     "sim": 0.36694861209064833
+    }
+   ]
+  },
+  {
+   "support": 0.0009106522237592226,
+   "refute": 0.058516903435877336,
+   "stance": "neutral",
+   "quote": "Cristiano Ronaldo in ‘different franchise’ to Lionel Messi would ‘make sense’ if Portuguese GOAT fancies MLS adventure alongside eternal rival.",
+   "quoteProb": 0.07802253791450312,
+   "read": false,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "Cristiano Ronaldo in ‘different franchise’ to Lionel Messi would ‘make sense’ if Portuguese GOAT fancies MLS adventure alongside eternal rival",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR1REMGxhNFctR1pxZEdGNnFJU3lKRzZqd0tJOEN4YWZUcS1zaE5ROFk3akJOOXpwdGNEVDhxbGw1aUFGMW5fY0ZIaFk2c1dNd1p1NEZONUxQUXhfQVRreVdqaEQzQUdoN1lvWHlCVDNuRGFrZm5zOF94bDhKLWkzT2s5X01FNHUtVDlSX1BxZVRYcVQ1SGxB?oc=5",
+   "date": "Thu, 23 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4498930088027967,
+   "allSents": [
+    {
+     "text": "Cristiano Ronaldo in ‘different franchise’ to Lionel Messi would ‘make sense’ if Portuguese GOAT fancies MLS adventure alongside eternal rival.",
+     "entail": 0.0028351625012305094,
+     "contradict": 0.7830179132774703,
+     "sim": 0.4498930088027967
+    }
+   ]
+  },
+  {
+   "support": 0.17122224147599147,
+   "refute": 0.3489350265019199,
+   "stance": "neutral",
+   "quote": "Lionel Messi challenges Cristiano Ronaldo’s Saudi Pro League milestone with Al-Nassr as Inter Miami extends...",
+   "quoteProb": 0.46524670200255985,
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Soccer Talk",
+   "title": "Lionel Messi challenges Cristiano Ronaldo’s Saudi Pro League milestone with Al-Nassr as Inter Miami extends...",
+   "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-and-al-nassrs-key-obstacle-to-defend-saudi-pro-league-title-traced-back-to-one-major-source-in-explosive-verdict/",
+   "date": "Thu, 23 Apr 2026 07:00:00 GMT",
+   "words": 641,
+   "maxSim": 0.6548090034089861,
+   "allSents": [
+    {
+     "text": "Lionel Messi challenges Cristiano Ronaldo’s Saudi Pro League milestone with Al-Nassr as Inter Miami extends...",
+     "entail": 0.22828374156890358,
+     "contradict": 0.5944150717153739,
+     "sim": 0.6548090034089861
+    },
+    {
+     "text": "They’re the ones who appoint the officials, they’re the ones who approve the deals and contracts, and they’re the ones who reject them,” Al-Otaibi wrote on X (formerly Twitter).Cristiano Ronaldo of Al Nassr celebrates with the Saudi Pro League Trophy.His comments reflect growing criticism of the Public Investment Fund (PIF), which holds full ownership of Al-Nassr.",
+     "entail": 0.00021127829480640977,
+     "contradict": 0.9953692558840225,
+     "sim": 0.3623512557825539
+    },
+    {
+     "text": "Ronaldo opened the scoring but subsequently missed a penalty, allowing Al-Ahli to recover and eventually secure all three points.Former Al-Nassr player Fuad Anwar criticized the Portuguese forward’s contribution, arguing that his missed spot-kick helped shift the momentum.",
+     "entail": 0.0002557090368771651,
+     "contradict": 0.9637738192389539,
+     "sim": 0.3516580063053361
+    },
+    {
+     "text": "© Getty ImagesCristiano Ronaldo of Al Nassr reactsCristiano Ronaldo’s future at Al-Nassr has come under renewed scrutiny as the Saudi club faces growing financial pressure and questions over its ability to compete for major honors.",
+     "entail": 0.00010918621902755175,
+     "contradict": 0.9957640874361435,
+     "sim": 0.333403838528533
+    }
+   ]
+  },
+  {
+   "support": 0.0023330828838845925,
+   "refute": 0.09059446223660146,
+   "stance": "neutral",
+   "quote": "‘Messi is one of the gods, if not the god of football’: Casemiro hails Lionel Messi at Inter Miami presenta....",
+   "quoteProb": 0.12079261631546861,
+   "read": false,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Soccer Talk",
+   "title": "‘Messi is one of the gods, if not the god of football’: Casemiro hails Lionel Messi at Inter Miami presenta...",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOckxzMEdOa2JyRkpOXzRCZjhIUFI5aDB1aHRBOUNNZUlfUG1vUEhxdnRSRXFoWlR2WTdrQ0c4VlU5ZkN5NGhRRFVtV0xETnJvcC1lWmVFQi1GU2doNVEtejdPOFA4U3dPRkczLXRjRnpSS3R0WjBkY1BxUGtfSGNWeUVRNHVFR0hreUxJV2JvdTZJNEdseTg2SFNrVHhCQ29HYUFfeUZWTWttZ2hYUl93Z2JjYU1SVHN5cDBaVWJ2ZlVnM2p6ZkNQUWNrbVlGSkgtZklnYXdMY0HSAdwBQVVfeXFMTXVJaGlabF9LY3JSU05BUlBrODZOWDZaRWR1dWJ0b3BDLTdxLVE5LU9Hb0tOOUpHSy10QW10amxMUW1KS1RVN0tJZ1JQTElZU2g4LTZHM3dXOGxPbXlSLWtvSUhCcVhCZzItNkxVcjA4czU1RWV2MldtYTJzQWI3OVcxRDNULUJDa1JEelFvVTlTX3d6dFlzams1T3hkYVF0OFg4NXJJODJEMHRiYWdHZGxLcmpCOFhaY3NYS19hRk8wa29KYU5IVnBMV201MHNMeXlDSEpacXh3T1gzMA?oc=5",
+   "date": "Thu, 30 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.457951744886787,
+   "allSents": [
+    {
+     "text": "‘Messi is one of the gods, if not the god of football’: Casemiro hails Lionel Messi at Inter Miami presenta....",
+     "entail": 0.006893067330530986,
+     "contradict": 0.9548384403073078,
+     "sim": 0.457951744886787
+    }
+   ]
+  },
+  {
+   "support": 0.0014452134395289246,
+   "refute": 0.34972140005143904,
+   "stance": "neutral",
+   "quote": "Between discipline and reluctance: why did Messi return to Inter Miami while Ronaldo is absent from Al-Nassr?.",
+   "quoteProb": 0.4662952000685854,
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Between discipline and reluctance: why did Messi return to Inter Miami while Ronaldo is absent from Al-Nassr?",
+   "url": "https://www.goal.com/en/lists/between-discipline-and-reluctance-why-did-messi-return-to-inter-miami-while-ronaldo-is-absent-from-al-nassr/blt3bdae2727883a5be",
+   "date": "Thu, 30 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5614174652891234,
+   "allSents": [
+    {
+     "text": "Between discipline and reluctance: why did Messi return to Inter Miami while Ronaldo is absent from Al-Nassr?.",
+     "entail": 0.0025799077261380366,
+     "contradict": 0.9891887097154372,
+     "sim": 0.5614174652891234
+    }
+   ]
+  },
+  {
+   "support": 0.4302500063382984,
+   "refute": 0.1104658426548937,
+   "stance": "neutral",
+   "quote": "Lionel Messi hits eight total direct free-kick goals for Inter Miami: How many has Cristiano Ronaldo scored...",
+   "quoteProb": 0.5725524942011212,
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Soccer Talk",
+   "title": "Lionel Messi hits eight total direct free-kick goals for Inter Miami: How many has Cristiano Ronaldo scored...",
+   "url": "https://worldsoccertalk.com/news/video-lionel-messi-strikes-precision-free-kick-equalizer-for-inter-miami-against-columbus-crew/",
+   "date": "Sat, 02 May 2026 07:00:00 GMT",
+   "words": 323,
+   "maxSim": 0.6547437929445443,
+   "allSents": [
+    {
+     "text": "Lionel Messi hits eight total direct free-kick goals for Inter Miami: How many has Cristiano Ronaldo scored...",
+     "entail": 0.5725524942011212,
+     "contradict": 0.07693497380735496,
+     "sim": 0.6547437929445443
+    },
+    {
+     "text": "© Sam Navarro/Getty ImagesLionel Messi #10 of Inter Miami CF.Five minutes after Josef Martinez’s opener, Lionel Messi scored the equalizer for Inter Miami through a stunning free kick in Matchday 28 of the 2026 MLS season.Near the right corner, Lionel Messi and Inter Miami were awarded a free kick following a foul.",
+     "entail": 0.005342089270895093,
+     "contradict": 0.38553864201430693,
+     "sim": 0.5189948357498199
+    },
+    {
+     "text": "His contract runs through December 2028, and he intends to fulfill it while bringing more titles to the club.see alsoLionel Messi’s Ballon d’Or stance takes fresh twist as Argentina boss Lionel Scaloni reveals what Inter Miami star really thinks about his chancesIn a few days, Messi will retire from international soccer when Argentina faces Benin in his farewell match.",
+     "entail": 0.0016667004772184847,
+     "contradict": 0.9707714912602359,
+     "sim": 0.3514942499182927
+    }
+   ]
+  },
+  {
+   "support": 0.000039347896556250276,
+   "refute": 0.0418694981596346,
+   "stance": "neutral",
+   "quote": "Lionel Messi scores four goals in one game: When was the last time Cristiano Ronaldo did it?.",
+   "quoteProb": 0.05582599754617947,
+   "read": false,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Soccer Talk",
+   "title": "Lionel Messi scores four goals in one game: When was the last time Cristiano Ronaldo did it?",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUUlwN240Rk5ZT1dfV2oxY1g0MWljMUZsX1dkOUIwVU5zQzJPZFBLZzZZdmNhUERwNzN0NUloeVZDd25SX2toa01HaUpTYlJFQ0ItbXBPVkdDdU5vRkZKZXlPWGZOYVphZEsya2JGTER1ZGdnSVlUd0p1TnpPNnAySEhiYWgyb0VrNVp5VW4taFhaMUFRX3lzSGNoeWF4djJCZFo4QldQN2RsaElvQndUMDUzaW5RQ3BaTE1iVDI3VlJTd9IBxgFBVV95cUxQNnB5Zjlva0R1OEcwb1V6dWkyT1BRZDlVMFozanVDaDhRaEMwbGY5Ujl4bWY3SUt1WmhQMFBTQzg1YTBma01EcVJwMThCVWFRV2J5cG1ma0RTWHNIX3JHMklOUmJWcXpGSEJST25YOUlOWExab0ZqSVQ5eUQ4d1JBazAyZ2dENlJDZWZwZjhHNWVHWTd6MDFLZTJISnZpWk16ajVPREYwZzNGU0l5VVViRGk0U0xabWJzN2c3enF3LTBPdGt1Q0E?oc=5",
+   "date": "Sun, 30 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4368898560680795,
+   "allSents": [
+    {
+     "text": "Lionel Messi scores four goals in one game: When was the last time Cristiano Ronaldo did it?.",
+     "entail": 0.0001341396086874251,
+     "contradict": 0.9915892235165842,
+     "sim": 0.4368898560680795
+    }
+   ]
+  },
+  {
+   "support": 0.00013033460477862842,
+   "refute": 0.07956227400596184,
+   "stance": "neutral",
+   "quote": "Fans react as Lionel Messi clinches Inter Miami Goal of the Month award.",
+   "quoteProb": 0.10608303200794912,
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "HITC",
+   "title": "Fans react as Lionel Messi clinches Inter Miami Goal of the Month award",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSDM2TW5xTGxYREtBaXM3Snk0SVF1LVVuSFByanFqdEEzZXdUZmxrY0ZLcHZWRmlVNnhrSlV5Z2QycmtiYlZSTEI2LXFybkpTUmNJR0JvZWpOemhZXzYxamJXNVpiblFHSkduclY0MnN5TDZyTDIwck5TMEgxOV83SzE4b2RtRjBRSDdZazJvMTlrVXZHQzRONw?oc=5",
+   "date": "Sat, 07 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45199985865368564,
+   "allSents": [
+    {
+     "text": "Fans react as Lionel Messi clinches Inter Miami Goal of the Month award.",
+     "entail": 0.0004001504744944387,
+     "contradict": 0.994532817997908,
+     "sim": 0.45199985865368564
+    }
+   ]
+  },
+  {
+   "support": 0.5226576518601973,
+   "refute": 0.5559601846973179,
+   "stance": "mixed",
+   "quote": "Lionel Messi could welcome Cristiano Ronaldo’s Saudi Pro League rival Karim Benzema at Inter Miami, but the...",
+   "quoteProb": 0.6951045095420824,
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Soccer Talk",
+   "title": "Lionel Messi could welcome Cristiano Ronaldo’s Saudi Pro League rival Karim Benzema at Inter Miami, but the...",
+   "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-beats-lionel-messi-in-another-major-battle-as-saudi-pro-league-stars-salary-and-net-worth-hit-astonishing-levels/",
+   "date": "Thu, 20 Aug 2026 07:00:00 GMT",
+   "words": 684,
+   "maxSim": 0.6403173497133253,
+   "allSents": [
+    {
+     "text": "The Inter Miami captain’s estimated $145 million in annual earnings is less than half of Ronaldo’s $300 million, reflecting the difference between their current club contracts and commercial income.Lionel Messi of Inter Miami.The Argentine continues to benefit from his MLS contract, which was extended in October 2025 and is expected to keep him at Inter Miami through the end of 2028.",
+     "entail": 0.005468359419986586,
+     "contradict": 0.942347286222057,
+     "sim": 0.6403173497133253
+    },
+    {
+     "text": "Lionel Messi could welcome Cristiano Ronaldo’s Saudi Pro League rival Karim Benzema at Inter Miami, but the...",
+     "entail": 0.742678151637427,
+     "contradict": 0.17256666465907497,
+     "sim": 0.6275800934810595
+    },
+    {
+     "text": "© Getty ImagesLionel Messi and Cristiano Ronaldo.Cristiano Ronaldo has strengthened his position at the top of soccer’s financial hierarchy, widening the gap between himself and longtime rival Lionel Messi in another major comparison between the two superstars.",
+     "entail": 0.0008654370190260494,
+     "contradict": 0.80218740381145,
+     "sim": 0.4752312983179565
+    },
+    {
+     "text": "His commercial portfolio, global following and long-standing partnerships continue to generate substantial revenue alongside his Saudi Pro League salary.Cristiano Ronaldo reaches historic financial milestoneRonaldo’s latest earnings have also brought him into unprecedented territory financially.",
+     "entail": 0.0019768386229024777,
+     "contradict": 0.04915662827568049,
+     "sim": 0.4540989798606907
+    },
+    {
+     "text": "The figures demonstrate the enormous financial value of his move to Saudi Arabia, which has helped maintain his position at the summit of soccer’s earnings rankings.Cristiano Ronaldo of Al Nassr.The 41-year-old’s commercial success stretches well beyond his playing contract, with partnerships involving international brands such as Nike, LEGO, Panini and Whoop.",
+     "entail": 0.000266285897385421,
+     "contradict": 0.9968781029844225,
+     "sim": 0.4530878892394008
+    }
+   ]
+  },
+  {
+   "support": 0.005441565073915573,
+   "refute": 0.6465272769353168,
+   "stance": "refutes",
+   "quote": "@FabrizioRomano: 🚨❌ Reports of Cristiano Ronaldo and Leo Messi to play together at Inter Miami for Club W…. 🚨❌ Reports of Cristiano Ronaldo and Leo Messi to play together at Inter Miami for Club World Cup on short term deal are wide of mark.There’s absolutely nothing into those stories. pic.twitter.com/RSCZANvwqq",
+   "quoteProb": 0.862036369247089,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@FabrizioRomano: 🚨❌ Reports of Cristiano Ronaldo and Leo Messi to play together at Inter Miami for Club W…",
+   "url": "https://x.com/FabrizioRomano/status/1905724672374866381",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.7062653785819533,
+   "allSents": [
+    {
+     "text": "@FabrizioRomano: 🚨❌ Reports of Cristiano Ronaldo and Leo Messi to play together at Inter Miami for Club W…. 🚨❌ Reports of Cristiano Ronaldo and Leo Messi to play together at Inter Miami for Club World Cup on short term deal are wide of mark.There’s absolutely nothing into those stories. pic.twitter.com/RSCZANvwqq",
+     "entail": 0.0072554200985540974,
+     "contradict": 0.9033956954738431,
+     "sim": 0.7062653785819533
+    }
+   ]
+  },
+  {
+   "support": 0.0004324651966983486,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@InterMiamiCF: 🎶CAMPEONES, CAMPEONES, OLÉ, OLÉ, OLÉ🎶 pic.twitter.com/rncPqTKDbu— Inter Miami CF (@Inte…. 🎶CAMPEONES, CAMPEONES, OLÉ, OLÉ, OLÉ🎶 pic.twitter.com/rncPqTKDbu— Inter Miami CF (@InterMiamiCF) August 20, 2023",
+   "quoteProb": 0.0005766202622644648,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@InterMiamiCF: 🎶CAMPEONES, CAMPEONES, OLÉ, OLÉ, OLÉ🎶 pic.twitter.com/rncPqTKDbu— Inter Miami CF (@Inte…",
+   "url": "https://x.com/InterMiamiCF/status/1693130991085248989",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.40651056218879233,
+   "allSents": [
+    {
+     "text": "@InterMiamiCF: 🎶CAMPEONES, CAMPEONES, OLÉ, OLÉ, OLÉ🎶 pic.twitter.com/rncPqTKDbu— Inter Miami CF (@Inte…. 🎶CAMPEONES, CAMPEONES, OLÉ, OLÉ, OLÉ🎶 pic.twitter.com/rncPqTKDbu— Inter Miami CF (@InterMiamiCF) August 20, 2023",
+     "entail": 0.0018948082485456925,
+     "contradict": 0.023390450077925718,
+     "sim": 0.40651056218879233
+    }
+   ]
+  },
+  {
+   "support": 0.00014668809802764263,
+   "refute": 0.02330785647520192,
+   "stance": "neutral",
+   "quote": "This is pure football from Al Nassr, Inter Miami have no idea what it is because they play ‘soccer’ over there pic.twitter.com/xSHooDj2is— V.",
+   "quoteProb": 0.031077141966935895,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@ValvRmfc: This is pure football from Al Nassr, Inter Miami have no idea what it is because they pla…",
+   "url": "https://x.com/ValvRmfc/status/1753120101518152185",
+   "date": "",
+   "foundIn": "CNN-News18",
+   "words": 0,
+   "maxSim": 0.4293742677182947,
+   "allSents": [
+    {
+     "text": "This is pure football from Al Nassr, Inter Miami have no idea what it is because they play ‘soccer’ over there pic.twitter.com/xSHooDj2is— V.",
+     "entail": 0.00043204224005940757,
+     "contradict": 0.9945462269960404,
+     "sim": 0.4293742677182947
+    },
+    {
+     "text": "@ValvRmfc: This is pure football from Al Nassr, Inter Miami have no idea what it is because they pla….",
+     "entail": 0.0004411480252988293,
+     "contradict": 0.990287263056853,
+     "sim": 0.3854087285554648
+    }
+   ]
+  },
+  {
+   "support": 0.616540007306154,
+   "refute": 0.006139980468561786,
+   "stance": "supports",
+   "quote": "In my FM27 save, a 42-year-old Ronaldo who can never retire just joined Messi at Inter Miami.",
+   "quoteProb": 0.8218329505153773,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/InterMiami",
+   "title": "In my FM27 save, a 42-year-old Ronaldo who can never retire just joined Messi at Inter Miami",
+   "url": "https://www.reddit.com/r/InterMiami/comments/1xyzlbr/in_my_fm27_save_a_42yearold_ronaldo_who_can_never/",
+   "date": "2026-11-17T23:23:09.000Z",
+   "score": 3,
+   "numComments": 2,
+   "words": 0,
+   "maxSim": 0.6178227484399119,
+   "allSents": [
+    {
+     "text": "In my FM27 save, a 42-year-old Ronaldo who can never retire just joined Messi at Inter Miami.",
+     "entail": 0.9050375849190166,
+     "contradict": 0.01241511508051216,
+     "sim": 0.6178227484399119
+    },
+    {
+     "text": "We arrive halfway through the MLS season, 13th in the East, and the first person to welcome Cristiano to the club is Messi.",
+     "entail": 0.0025676478996562906,
+     "contradict": 0.9056028596813351,
+     "sim": 0.3901261374272876
+    },
+    {
+     "text": "Ronaldo is never allowed to retire, he follows me to every club, and the goal is to win the league in all 59 playable countries with him in the squad for every title.",
+     "entail": 0.0026167947196439035,
+     "contradict": 0.047340496532934075,
+     "sim": 0.37829362152347473
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3392 @@
+{
+ "id": "T008",
+ "claim": "Did Bashar al-Assad's government fall in December 2024?",
+ "label": true,
+ "cat": "politics",
+ "type": "event",
+ "ms": 37780,
+ "verdict": "TRUE",
+ "truth_score": 89,
+ "confidence": 87,
+ "counts": {
+  "read": 36,
+  "words": 28290,
+  "sentences": 249,
+  "supports": 16,
+  "refutes": 0,
+  "neutral": 67
+ },
+ "statement": "Bashar al-Assad's government falled in December 2024",
+ "units": [
+  {
+   "support": 0.529809484805031,
+   "refute": 0.46856188990742753,
+   "stance": "mixed",
+   "quote": "Bashar al-Assad claimed he stayed in Damascus until December 8, fleeing to Russia after the government fell to rebel forces.",
+   "quoteProb": 0.6921234135491542,
+   "supQuote": "Bashar al-Assad claimed he stayed in Damascus until December 8, fleeing to Russia after the government fell to rebel forces.",
+   "refQuote": "However, his rule met an unfortunate end after rebel fighters overthrew him on December 8.Who is Al-Assad?Bashar al-Assad became Syria's president after his father Hafez's demise in 2000.",
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Bashar al-Assad reveals his final hours in Syria as rebels advanced: ‘Didn't consider stepping down or fleeing’",
+   "url": "https://www.livemint.com/news/world/bashar-al-assad-on-his-final-hours-in-syria-as-rebels-advanced-didnt-consider-stepping-down-or-fleeing-russia-11734398951737.html",
+   "date": "Mon, 16 Dec 2024 18:22:00 GMT",
+   "words": 401,
+   "maxSim": 0.5896974544203677,
+   "allSents": [
+    {
+     "text": "Bashar al-Assad claimed he stayed in Damascus until December 8, fleeing to Russia after the government fell to rebel forces.",
+     "entail": 0.8361937291678618,
+     "contradict": 0.0005440221954667685,
+     "sim": 0.5896974544203677
+    },
+    {
+     "text": "However, his rule met an unfortunate end after rebel fighters overthrew him on December 8.Who is Al-Assad?Bashar al-Assad became Syria's president after his father Hafez's demise in 2000.",
+     "entail": 0.0038512789485618216,
+     "contradict": 0.981884654315389,
+     "sim": 0.5863353233769578
+    },
+    {
+     "text": "Bashar al-Assad reveals his final hours in Syria as rebels advanced: ‘Didn't consider stepping down or fleeing’",
+     "entail": 0.06294087404359079,
+     "contradict": 0.6108247114880764,
+     "sim": 0.5383776000638384
+    },
+    {
+     "text": "Rejecting speculations about his early exit to the Russia, he said that his departure was neither “planned” nor did it occur during the “final hours of the battles.”“My departure from Syria was neither planned nor did it occur during the final hours of the battles, as some have claimed,” the statement read.\"On the contrary, I remained in Damascus, carrying out my duties until the early hours of Sunday, December 8, 2024.\"",
+     "entail": 0.004610172721392964,
+     "contradict": 0.0050942861752541835,
+     "sim": 0.3884530166035193
+    },
+    {
+     "text": "The conflict started in 2011 as Syrians took to the streets to protest against the government as part of the \"Arab Spring\" pro-democracy uprisings that swept the Middle East that year.",
+     "entail": 0.0005987535896272888,
+     "contradict": 0.7850039415909968,
+     "sim": 0.3486238209755559
+    }
+   ]
+  },
+  {
+   "support": 0.9273459339422877,
+   "refute": 0.19854708391631956,
+   "stance": "supports",
+   "quote": "The fall of Syrian President Bashar Assad's government Sunday (December 8, 2024) brought to a dramatic close his nearly 14-year struggle to hold onto power as his country fragmented amid a brutal civil war that became a proxy battlefield for regional and international powers.Mr.",
+   "quoteProb": 0.9943491749504874,
+   "supQuote": "The fall of Syrian President Bashar Assad's government Sunday (December 8, 2024) brought to a dramatic close his nearly 14-year struggle to hold onto power as his country fragmented amid a brutal civil war that became a proxy battlefield for regional and international powers.Mr.",
+   "refQuote": "Assad's government regaining control of most of Syria's territory while the northwest remained under the control of opposition groups and the northeast under Kurdish control.While Damascus remained under crippling Western sanctions, neighbouring countries had begun to resign themselves to Mr.",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Bashar Assad’s fall after 14 years of war in Syria brings to an end a decades-long dynasty",
+   "url": "https://www.thehindu.com/news/international/bashar-assads-fall-after-14-years-of-war-in-syria-brings-to-an-end-a-decades-long-dynasty/article68961251.ece",
+   "date": "Sun, 08 Dec 2024 02:56:00 GMT",
+   "words": 1344,
+   "maxSim": 0.7368610285692618,
+   "allSents": [
+    {
+     "text": "The fall of Syrian President Bashar Assad's government Sunday (December 8, 2024) brought to a dramatic close his nearly 14-year struggle to hold onto power as his country fragmented amid a brutal civil war that became a proxy battlefield for regional and international powers.Mr.",
+     "entail": 0.9943491749504874,
+     "contradict": 0.00037597474196016356,
+     "sim": 0.7368610285692618
+    },
+    {
+     "text": "Bashar Assad’s fall after 14 years of war in Syria brings to an end a decades-long dynasty",
+     "entail": 0.8276748696055738,
+     "contradict": 0.0008324544858321239,
+     "sim": 0.6071467833043401
+    },
+    {
+     "text": "Assad's whereabouts were not clear Sunday (December 8, 2024), amid reports he had left the country as insurgents took control of the Syrian capital.He came to power in 2000 by a twist of fate.",
+     "entail": 0.18787012392464167,
+     "contradict": 0.2699892250417655,
+     "sim": 0.5436879962901152
+    },
+    {
+     "text": "Assad's government regaining control of most of Syria's territory while the northwest remained under the control of opposition groups and the northeast under Kurdish control.While Damascus remained under crippling Western sanctions, neighbouring countries had begun to resign themselves to Mr.",
+     "entail": 0.0010561565271054994,
+     "contradict": 0.9916666325226201,
+     "sim": 0.48886120386146115
+    },
+    {
+     "text": "Assad’s downfall came as a stark contrast to his first months as Syria’s unlikely president in 2000, when many hoped he would be a young reformer after three decades of his father’s iron grip.",
+     "entail": 0.0007823129287836427,
+     "contradict": 0.04262956580087102,
+     "sim": 0.4702139805988557
+    },
+    {
+     "text": "Assad’s authoritarian rule.Ironically, on February 26, 2011, two days after the fall of Egypt’s Hosni Mubarak to protesters and just before the wave of Arab Spring protests swept into Syria — in an email released by Wikileaks as part of a cache in 2012 — Mr.",
+     "entail": 0.00012109787265536939,
+     "contradict": 0.9957868713275034,
+     "sim": 0.41040618695723285
+    },
+    {
+     "text": "Bashar was brought home from his ophthalmology practice in London, put through military training and elevated to the rank of colonel to establish his credentials so he could one day rule.When Hafez Assad died in 2000, Parliament quickly lowered the presidential age requirement from 40 to 34.",
+     "entail": 0.0007194550819873854,
+     "contradict": 0.4881862894032678,
+     "sim": 0.3988766643798397
+    }
+   ]
+  },
+  {
+   "support": 0.0478211813497642,
+   "refute": 0.00010499249743013148,
+   "stance": "neutral",
+   "quote": "Exiled Syrian leader Bashar al-Assad was recently hospitalised in critical condition after being poisoned while staying in Russia, according to a report from the Syrian Observatory for Human Rights.",
+   "quoteProb": 0.061139462256251706,
+   "supQuote": "Exiled Syrian leader Bashar al-Assad was recently hospitalised in critical condition after being poisoned while staying in Russia, according to a report from the Syrian Observatory for Human Rights.",
+   "refQuote": "Former Syrian President Bashar al-Assad ‘poisoned’ in Russia?.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Former Syrian President Bashar al-Assad ‘poisoned’ in Russia?",
+   "url": "https://www.livemint.com/news/world/former-syrian-president-bashar-al-assad-poisoned-in-russia-west-asia-death-iran-us-turkey-11759629114656.html",
+   "date": "Sun, 05 Oct 2025 01:27:00 GMT",
+   "words": 0,
+   "maxSim": 0.42171759338219433,
+   "allSents": [
+    {
+     "text": "Former Syrian President Bashar al-Assad ‘poisoned’ in Russia?.",
+     "entail": 0.02261972525171824,
+     "contradict": 0.02445107171896436,
+     "sim": 0.42171759338219433
+    },
+    {
+     "text": "Exiled Syrian leader Bashar al-Assad was recently hospitalised in critical condition after being poisoned while staying in Russia, according to a report from the Syrian Observatory for Human Rights.",
+     "entail": 0.2222932801680422,
+     "contradict": 0.12460491369379542,
+     "sim": 0.3962638716452054
+    }
+   ]
+  },
+  {
+   "support": 0.5173358529803432,
+   "refute": 0.00018478935084258492,
+   "stance": "supports",
+   "quote": "Syrian President Bashar al-Assad has fled Syria, marking the end of a fifty-year regime.",
+   "quoteProb": 0.5213418970211319,
+   "supQuote": "Syrian President Bashar al-Assad has fled Syria, marking the end of a fifty-year regime.",
+   "refQuote": "US Airstrike Syria: Hours after fall of Bashar al-Assad government, deadly US B-52 bombers rain bombs on…",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "US Airstrike Syria: Hours after fall of Bashar al-Assad government, deadly US B-52 bombers rain bombs on…",
+   "url": "https://www.india.com/news/world/us-airstrike-syria-hours-after-fall-of-bashar-al-assad-government-deadly-us-b-52-bombers-rain-bombs-on-7452400/",
+   "date": "Mon, 09 Dec 2024 05:31:00 GMT",
+   "words": 315,
+   "maxSim": 0.5231178490756745,
+   "allSents": [
+    {
+     "text": "Syrian President Bashar al-Assad has fled Syria, marking the end of a fifty-year regime.",
+     "entail": 0.8178174212118199,
+     "contradict": 0.0004362425286972674,
+     "sim": 0.5231178490756745
+    },
+    {
+     "text": "US Airstrike Syria: Hours after fall of Bashar al-Assad government, deadly US B-52 bombers rain bombs on…",
+     "entail": 0.8399329026359837,
+     "contradict": 0.0006121158590386497,
+     "sim": 0.5105658698989453
+    },
+    {
+     "text": "US Airstrike Syria: Hours after fall of Bashar al-Assad government, deadly US B-52 bombers rain bombs on…",
+     "entail": 0.8399329026359837,
+     "contradict": 0.0006121158590386497,
+     "sim": 0.5105658698989453
+    },
+    {
+     "text": "US President Joe Biden stated that the fall of Assad’s government marks a “moment of risk and uncertainty” for the Middle East countries, highlighting that ISIS could exploit the situation to reestablish itself.",
+     "entail": 0.8124472840072563,
+     "contradict": 0.0017586894648305746,
+     "sim": 0.44321584257673763
+    },
+    {
+     "text": "Following the fall of Assad’s government, the United States conducted dozens of airstrikes, coinciding with the day Islamic rebels overthrew his regime and captured the capital city, Damascus.",
+     "entail": 0.8397841276942206,
+     "contradict": 0.0003967915329989508,
+     "sim": 0.3608559166542268
+    },
+    {
+     "text": "In an official statement, the US Central Command confirmed the airstrikes on December 8, in which it targeted ISIS hideouts in central Syria.",
+     "entail": 0.0016764344946273875,
+     "contradict": 0.6623555738663962,
+     "sim": 0.3334712488230259
+    }
+   ]
+  },
+  {
+   "support": 0.632604216209196,
+   "refute": 0.0005149694156034195,
+   "stance": "supports",
+   "quote": "Bashar al-Assad's fall followed years of bloodshed and division",
+   "quoteProb": 0.7704728082635345,
+   "supQuote": "Bashar al-Assad's fall followed years of bloodshed and division",
+   "refQuote": "Bashar al-Assad's fall followed years of bloodshed and division",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Bashar al-Assad's fall followed years of bloodshed and division",
+   "url": "https://www.moneycontrol.com/news/world/bashar-al-assad-s-fall-followed-years-of-bloodshed-and-division-12885415.html",
+   "date": "Sat, 07 Dec 2024 23:56:00 GMT",
+   "words": 664,
+   "maxSim": 0.7083087887520234,
+   "allSents": [
+    {
+     "text": "Bashar al-Assad's fall followed years of bloodshed and division",
+     "entail": 0.7704728082635345,
+     "contradict": 0.0007144692575381024,
+     "sim": 0.7083087887520234
+    },
+    {
+     "text": "7 triggers fighting between Israel and Hezbollah in Lebanon, ultimately reducing the group's presence in Syria and fatally undermining Assad.* 2024 – Rebels launch a new assault on Aleppo.",
+     "entail": 0.0059373212624794875,
+     "contradict": 0.026370413591507227,
+     "sim": 0.4046006061086096
+    },
+    {
+     "text": "With Assad's allies focused elsewhere his army quickly collapses.",
+     "entail": 0.8149707267263043,
+     "contradict": 0.001746248566955367,
+     "sim": 0.3940517879998712
+    },
+    {
+     "text": "Eight days after the fall of Aleppo the rebels have taken most major cities and enter Damascus, driving Assad from power.",
+     "entail": 0.8168988952532877,
+     "contradict": 0.0031246184195551376,
+     "sim": 0.3455749281623519
+    },
+    {
+     "text": "Eight days after the fall of Aleppo the rebels have taken most major cities and enter Damascus, driving Assad from power.",
+     "entail": 0.8168988952532877,
+     "contradict": 0.0031246184195551376,
+     "sim": 0.3455749281623519
+    }
+   ]
+  },
+  {
+   "support": 0.2834935750816342,
+   "refute": 0.021104715404347784,
+   "stance": "neutral",
+   "quote": "Assad fled Syria on Sunday (December 8) after rebel forces fighting against his government forces gained entry in Damascus following a week of dramatic and lightning offensive.",
+   "quoteProb": 0.3668524005334527,
+   "supQuote": "Assad fled Syria on Sunday (December 8) after rebel forces fighting against his government forces gained entry in Damascus following a week of dramatic and lightning offensive.",
+   "refQuote": "Syria: Bashar Al-Assad Gets Asylum In Russia, Says Russian Media",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Syria: Bashar Al-Assad Gets Asylum In Russia, Says Russian Media",
+   "url": "https://www.freepressjournal.in/world/syria-bashar-al-assad-gets-asylum-in-russia-says-russian-media",
+   "date": "Sun, 08 Dec 2024 20:34:00 GMT",
+   "words": 376,
+   "maxSim": 0.4836625859467982,
+   "allSents": [
+    {
+     "text": "Assad fled Syria on Sunday (December 8) after rebel forces fighting against his government forces gained entry in Damascus following a week of dramatic and lightning offensive.",
+     "entail": 0.6990990545232864,
+     "contradict": 0.01506813447151575,
+     "sim": 0.4836625859467982
+    },
+    {
+     "text": "Syria: Bashar Al-Assad Gets Asylum In Russia, Says Russian Media",
+     "entail": 0.00048080788292054785,
+     "contradict": 0.9900837886534056,
+     "sim": 0.42820347474917814
+    },
+    {
+     "text": "Russia even maintains military and naval bases on Syrian territory.On December 8, when Assad escaped from Syrian capital Damascus, the plane believed to be carrying him first travelled westwards before taking an abrupt U-turn and heading in the direction of Moscow.",
+     "entail": 0.0014262886754275363,
+     "contradict": 0.9645857265401233,
+     "sim": 0.3907850468731384
+    },
+    {
+     "text": "Deposed Syrian President Bashat al-Assad and his family has been given political asylum in Russia, said multiple reports in Russian media.",
+     "entail": 0.12966165504526678,
+     "contradict": 0.4559739495781999,
+     "sim": 0.3902038814025579
+    },
+    {
+     "text": "Russian news agency TASS has reported citing Kremlin sources that Assad and his family have been granted political asylum in the country.\"Russia has always spoken in favour of a political settlement of the Syrian crisis.",
+     "entail": 0.0005158638543792859,
+     "contradict": 0.9748814465429524,
+     "sim": 0.35218312298622
+    },
+    {
+     "text": "Rebel forces of Hayat Tahrir al-Sham (HTS) are currently in control of Damascus.The Assad regime has for over a decade, got strong backing from Russia and Iran while a faction of rebels enjoys support from the US.",
+     "entail": 0.0003365529454917974,
+     "contradict": 0.9935629962024961,
+     "sim": 0.3353747369830742
+    }
+   ]
+  },
+  {
+   "support": 0.008552615337151407,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Ousted Syrian President Bashar-Al Assad's wife, Asma al-Assad, is diagnosed with leukaemia, a cancer of the bone marrow and blood.",
+   "quoteProb": 0.01077164844990082,
+   "supQuote": "Ousted Syrian President Bashar-Al Assad's wife, Asma al-Assad, is diagnosed with leukaemia, a cancer of the bone marrow and blood.",
+   "refQuote": "Ousted Syrian President Bashar-Al Assad's wife, Asma al-Assad, is diagnosed with leukaemia, a cancer of the bone marrow and blood.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "Asma, Bashar-Al Assad's wife diagnosed with blood cancer, has 50 per cent survival chance",
+   "url": "https://www.indiatvnews.com/news/world/asma-bashar-al-assad-wife-diagnosed-with-blood-cancer-has-50-per-cent-survival-chance-2024-12-26-968012",
+   "date": "Thu, 26 Dec 2024 03:38:00 GMT",
+   "words": 0,
+   "maxSim": 0.37488639942170043,
+   "allSents": [
+    {
+     "text": "Ousted Syrian President Bashar-Al Assad's wife, Asma al-Assad, is diagnosed with leukaemia, a cancer of the bone marrow and blood.",
+     "entail": 0.0503439474534651,
+     "contradict": 0.09801102819581502,
+     "sim": 0.37488639942170043
+    },
+    {
+     "text": "Asma, Bashar-Al Assad's wife diagnosed with blood cancer, has 50 per cent survival chance.",
+     "entail": 0.011114878258210888,
+     "contradict": 0.4846703352734187,
+     "sim": 0.35968851697732385
+    }
+   ]
+  },
+  {
+   "support": 0.8727282157797771,
+   "refute": 0.0017305476787317737,
+   "stance": "supports",
+   "quote": "Bashar remained in power until his government collapsed in December 2024.Shaped in its early years by the Iraq war and crisis in Lebanon, Assad's rule was defined by civil war, which spiralled out of the 2011 Arab Spring, when Syrians demanding democracy took to the streets, to be met with deadly force.",
+   "quoteProb": 0.9946823583676105,
+   "supQuote": "Bashar remained in power until his government collapsed in December 2024.Shaped in its early years by the Iraq war and crisis in Lebanon, Assad's rule was defined by civil war, which spiralled out of the 2011 Arab Spring, when Syrians demanding democracy took to the streets, to be met with deadly force.",
+   "refQuote": "Syria court sentences ousted ruler Bashar al-Assad to death in absentia",
+   "read": true,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Syria court sentences ousted ruler Bashar al-Assad to death in absentia",
+   "url": "https://www.hindustantimes.com/world-news/syria-court-sentences-in-absentia-ousted-ruler-bashar-al-assad-to-death-101786437111621.html",
+   "date": "Tue, 11 Aug 2026 02:34:00 GMT",
+   "words": 599,
+   "maxSim": 0.7435338132347031,
+   "allSents": [
+    {
+     "text": "Bashar remained in power until his government collapsed in December 2024.Shaped in its early years by the Iraq war and crisis in Lebanon, Assad's rule was defined by civil war, which spiralled out of the 2011 Arab Spring, when Syrians demanding democracy took to the streets, to be met with deadly force.",
+     "entail": 0.9946823583676105,
+     "contradict": 0.00043331698017100355,
+     "sim": 0.7435338132347031
+    },
+    {
+     "text": "Syria court sentences ousted ruler Bashar al-Assad to death in absentia",
+     "entail": 0.7453582173279151,
+     "contradict": 0.005493180465505359,
+     "sim": 0.5380104246273433
+    },
+    {
+     "text": "Assad fled with his family to Moscow as Islamist-led forces closed in on Damascus at the end of his rule.“Bashar Assad used state agencies to commit war crimes and crimes against humanity,” said judge Fakhareddine al-Aryan during a court session that was aired live on state TV.The court also sentenced Atef Najib, the former head of political security in southern Syria’s Deraa province, to death.",
+     "entail": 0.06324087429537023,
+     "contradict": 0.0027300252374612335,
+     "sim": 0.46831440193353063
+    },
+    {
+     "text": "He was detained and became one of the highest-ranking officials to be put on trial.The Assad family ruleBashar al-Assad took power in 2000 after the death of his father, Hafez al-Assad, who had ruled Syria for nearly 30 years.",
+     "entail": 0.0008702840525715256,
+     "contradict": 0.14315622405357867,
+     "sim": 0.41958079720092456
+    },
+    {
+     "text": "The Syrian security forces violently suppressed anti-government protests in Deraa and other places.The unrest quickly spread across the country, turning into a prolonged conflict involving government forces, rebel groups and foreign powers.",
+     "entail": 0.0033699835369537675,
+     "contradict": 0.5574861551550012,
+     "sim": 0.37324103019902966
+    }
+   ]
+  },
+  {
+   "support": 0.004162738390967636,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "An image of Syrian President Bashar Assad, riddled with bullets, is seen on the facade of the provincial government office in Hama, Syria, Friday, Dec.",
+   "quoteProb": 0.005550317854623514,
+   "supQuote": "An image of Syrian President Bashar Assad, riddled with bullets, is seen on the facade of the provincial government office in Hama, Syria, Friday, Dec.",
+   "refQuote": "An image of Syrian President Bashar Assad, riddled with bullets, is seen on the facade of the provincial government office in Hama, Syria, Friday, Dec.",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "EXPLAINED: What led to the fall of Syria's Bashar al-Assad?",
+   "url": "https://www.newindianexpress.com/world/2024/Dec/08/explained-what-led-to-the-fall-of-syrias-bashar-al-assad",
+   "date": "Sun, 08 Dec 2024 08:07:00 GMT",
+   "words": 722,
+   "maxSim": 0.6518516673459133,
+   "allSents": [
+    {
+     "text": "EXPLAINED: What led to the fall of Syria's Bashar al-Assad?",
+     "entail": 0.7649126890952161,
+     "contradict": 0.0036910722004667297,
+     "sim": 0.6518516673459133
+    },
+    {
+     "text": "An image of Syrian President Bashar Assad, riddled with bullets, is seen on the facade of the provincial government office in Hama, Syria, Friday, Dec.",
+     "entail": 0.016818063933661257,
+     "contradict": 0.11061483268872185,
+     "sim": 0.41550742444438593
+    }
+   ]
+  },
+  {
+   "support": 0.05022626083448236,
+   "refute": 0.06452510771894122,
+   "stance": "neutral",
+   "quote": "A 2022 extradition treaty gives Damascus a route to request his surrender, while its provisions on the death penalty and convictions in absentia could make the process far more complicatedA woman uses her mobile phone near a damaged picture of ousted Syrian ruler Bashar al-Assad as people celebrate, after the Syrian opposition announced that they have ousted President Bashar al-Assad, in Qamishli, Syria December 8, 2024.",
+   "quoteProb": 0.07852386315046919,
+   "supQuote": "A 2022 extradition treaty gives Damascus a route to request his surrender, while its provisions on the death penalty and convictions in absentia could make the process far more complicatedA woman uses her mobile phone near a damaged picture of ousted Syrian ruler Bashar al-Assad as people celebrate, after the Syrian opposition announced that they have ousted President Bashar al-Assad, in Qamishli, Syria December 8, 2024.",
+   "refQuote": "A 2022 extradition treaty gives Damascus a route to request his surrender, while its provisions on the death penalty and convictions in absentia could make the process far more complicatedA woman uses her mobile phone near a damaged picture of ousted Syrian ruler Bashar al-Assad as people celebrate, after the Syrian opposition announced that they have ousted President Bashar al-Assad, in Qamishli, Syria December 8, 2024.",
+   "read": true,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "Where is Bashar al-Assad? Can Syria Bring Him Home to Face a Death Sentence?",
+   "url": "https://www.outlookindia.com/international/where-is-bashar-al-assad-can-syria-bring-him-home-to-face-a-death-sentence",
+   "date": "Tue, 11 Aug 2026 10:55:00 GMT",
+   "words": 1827,
+   "maxSim": 0.5669904222346541,
+   "allSents": [
+    {
+     "text": "A 2022 extradition treaty gives Damascus a route to request his surrender, while its provisions on the death penalty and convictions in absentia could make the process far more complicatedA woman uses her mobile phone near a damaged picture of ousted Syrian ruler Bashar al-Assad as people celebrate, after the Syrian opposition announced that they have ousted President Bashar al-Assad, in Qamishli, Syria December 8, 2024.",
+     "entail": 0.07815136135020619,
+     "contradict": 0.16026322386865674,
+     "sim": 0.5669904222346541
+    },
+    {
+     "text": "Where is Bashar al-Assad? Can Syria Bring Him Home to Face a Death Sentence?",
+     "entail": 0.008535110916655528,
+     "contradict": 0.2336607587801951,
+     "sim": 0.5158375133826066
+    },
+    {
+     "text": "HomeInternationalWhere is bashar al assad can syria bring him home to face a death sentenceSyria now has a judicial sentence against its former president, but bringing Bashar al-Assad back from Russia is a separate legal and political challenge.",
+     "entail": 0.009691997368007362,
+     "contradict": 0.08173041937634423,
+     "sim": 0.49128415643843365
+    },
+    {
+     "text": "Putin's December 2024 remarks showed that those discussions were already underway.The extradition of Assad could therefore become part of the broader relationship between Moscow and Damascus.The question has also acquired a wider dimension with other former Syrian security figures reportedly remaining in Russia.",
+     "entail": 0.03285146028106643,
+     "contradict": 0.2819182953558367,
+     "sim": 0.4439737985744289
+    },
+    {
+     "text": "Photo: | REUTERS/Orhan QeremanBashar al-Assad has been sentenced to death in Syria.",
+     "entail": 0.043916268722553664,
+     "contradict": 0.04969342524413014,
+     "sim": 0.40609787190523294
+    },
+    {
+     "text": "That relationship is central to the extradition question because Russia is not simply the country where Assad happens to be living: it was the foreign power most closely associated with preserving his government during the war.Moscow's relationship with Syria also did not end with Assad's fall.",
+     "entail": 0.07576470179346363,
+     "contradict": 0.694702797283864,
+     "sim": 0.40189138332525665
+    },
+    {
+     "text": "In December 2024, Russian President Vladimir Putin said Moscow was maintaining contacts with the different groups controlling the situation in Syria and discussed the future of Russia's military facilities there, including the Hmeimim air base and Tartus naval facility.That leaves Assad's fate connected to a much larger relationship between Moscow and the authorities that replaced him.Does Russia Have To Extradite Him?No.",
+     "entail": 0.043647153252886456,
+     "contradict": 0.5068902380256164,
+     "sim": 0.3883949691322958
+    }
+   ]
+  },
+  {
+   "support": 0.2999018583241101,
+   "refute": 0.0006916993623050753,
+   "stance": "neutral",
+   "quote": "‘Advocate a peaceful and inclusive...’: India calls for stability in Syria after Bashar al-Assad's departure",
+   "quoteProb": 0.33129554749276785,
+   "supQuote": "‘Advocate a peaceful and inclusive...’: India calls for stability in Syria after Bashar al-Assad's departure",
+   "refQuote": "‘Advocate a peaceful and inclusive...’: India calls for stability in Syria after Bashar al-Assad's departure",
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Business Today",
+   "title": "‘Advocate a peaceful and inclusive...’: India calls for stability in Syria after Bashar al-Assad's departure",
+   "url": "https://www.businesstoday.in/india/story/advocate-a-peaceful-and-inclusive-india-calls-for-stability-in-syria-after-bashar-al-assads-departure-456708-2024-12-09",
+   "date": "Mon, 09 Dec 2024 04:25:00 GMT",
+   "words": 350,
+   "maxSim": 0.5837084478428656,
+   "allSents": [
+    {
+     "text": "Syria’s government collapsed on December 8 after rebels took control of the capital, Damascus.",
+     "entail": 0.06184967844813132,
+     "contradict": 0.0003202003699388187,
+     "sim": 0.5837084478428656
+    },
+    {
+     "text": "‘Advocate a peaceful and inclusive...’: India calls for stability in Syria after Bashar al-Assad's departure",
+     "entail": 0.552881393803308,
+     "contradict": 0.0028888774786405918,
+     "sim": 0.5097257077595201
+    },
+    {
+     "text": "Assad fled to an unknown location, thus bringing an end to his family's 50-year reign.“We are closely following the situation in Syria in light of the developments.",
+     "entail": 0.5778919402139449,
+     "contradict": 0.0031458004748940943,
+     "sim": 0.4245947066845948
+    }
+   ]
+  },
+  {
+   "support": 0.013043850883312428,
+   "refute": 0.39966454482167457,
+   "stance": "neutral",
+   "quote": "Syria Crisis: The Rise and Ruthlessness of Bashar al-Assad",
+   "quoteProb": 0.5003466079851698,
+   "supQuote": "President Barack Obama condemned Assad’s regime for its violent suppression of dissent, urging him to either embrace democratic reforms or step down.",
+   "refQuote": "Syria Crisis: The Rise and Ruthlessness of Bashar al-Assad",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "Syria Crisis: The Rise and Ruthlessness of Bashar al-Assad",
+   "url": "https://www.india.com/news/world/syria-crisis-the-rise-and-ruthlessness-of-bashar-al-assad-7451411/",
+   "date": "Sun, 08 Dec 2024 18:56:00 GMT",
+   "words": 573,
+   "maxSim": 0.5726172860334047,
+   "allSents": [
+    {
+     "text": "Syria Crisis: The Rise and Ruthlessness of Bashar al-Assad",
+     "entail": 0.001621492321412484,
+     "contradict": 0.9835319857718894,
+     "sim": 0.5726172860334047
+    },
+    {
+     "text": "When Bashar al-Assad assumed the presidency of Syria in 2000, his authority was unquestioned.",
+     "entail": 0.0004596860605502772,
+     "contradict": 0.27921407948445015,
+     "sim": 0.5248854937882442
+    },
+    {
+     "text": "Initially, Bashar al-Assad was welcomed by Europe and the United States as a young, modernizing leader.",
+     "entail": 0.000707397334375076,
+     "contradict": 0.3208388587562766,
+     "sim": 0.42707638709199336
+    },
+    {
+     "text": "The Syrian civil war, which erupted after the 2011 protests, became a defining feature of Assad’s presidency.",
+     "entail": 0.0001606021627730273,
+     "contradict": 0.9402144109095238,
+     "sim": 0.4168161298836291
+    },
+    {
+     "text": "Following Hafez’s death, Syria’s parliament swiftly amended the constitution, reducing the minimum age for the presidency to 34, enabling Bashar to take office without opposition.",
+     "entail": 0.0013104873855490763,
+     "contradict": 0.960522028123729,
+     "sim": 0.38272985647060925
+    },
+    {
+     "text": "Despite mounting evidence and international outrage, Assad’s grip on power remains firm.",
+     "entail": 0.00033301508321391035,
+     "contradict": 0.99619548443436,
+     "sim": 0.36772115443572245
+    },
+    {
+     "text": "President Barack Obama condemned Assad’s regime for its violent suppression of dissent, urging him to either embrace democratic reforms or step down.",
+     "entail": 0.11626941613123677,
+     "contradict": 0.2393221827240813,
+     "sim": 0.3510863618699082
+    }
+   ]
+  },
+  {
+   "support": 0.5350326710761676,
+   "refute": 0.014870754237127679,
+   "stance": "supports",
+   "quote": "Syria crisis: President Bashar al-Assad’s rule ends as rebels storm Damascus, people celebrate",
+   "quoteProb": 0.547653953982387,
+   "supQuote": "Syria crisis: President Bashar al-Assad’s rule ends as rebels storm Damascus, people celebrate",
+   "refQuote": "Meanwhile, former allies of Assad's government began distancing themselves from the regime.",
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "Syria crisis: President Bashar al-Assad’s rule ends as rebels storm Damascus, people celebrate",
+   "url": "https://www.indiatvnews.com/news/world/syria-crisis-president-bashar-al-assad-s-rule-ends-as-rebels-storm-damascus-people-celebrate-2024-12-08-965262",
+   "date": "Sun, 08 Dec 2024 05:05:00 GMT",
+   "words": 668,
+   "maxSim": 0.5527966476855903,
+   "allSents": [
+    {
+     "text": "Syria crisis: President Bashar al-Assad’s rule ends as rebels storm Damascus, people celebrate",
+     "entail": 0.7582334878595043,
+     "contradict": 0.0034582949748120607,
+     "sim": 0.5527966476855903
+    },
+    {
+     "text": "New Delhi: In a shocking turn of events, claims of rebels infiltrating Damascus and President Bashar al-Assad fleeing the country have marked the unexpected end of the Assad family's 50-year rule over Syria.",
+     "entail": 0.7920436660121511,
+     "contradict": 0.0009875981398866861,
+     "sim": 0.5196963315182407
+    },
+    {
+     "text": "Meanwhile, former allies of Assad's government began distancing themselves from the regime.",
+     "entail": 0.03340571298370762,
+     "contradict": 0.3155703999961271,
+     "sim": 0.43836426473607115
+    },
+    {
+     "text": "On Sunday morning, people took to the streets to celebrate the fall of the government, with footage from Syrian state television showing a group of individuals claiming that President Assad had been ousted and all prisoners released from jail.",
+     "entail": 0.6354189005622248,
+     "contradict": 0.000455597099750365,
+     "sim": 0.3991692712810825
+    },
+    {
+     "text": "Assad leaves capital Rami Abdulrahman from the Syrian Observatory for Human Rights confirmed to the Associated Press that President Assad fled Damascus early on Sunday morning.",
+     "entail": 0.45931032305691233,
+     "contradict": 0.005920387700301106,
+     "sim": 0.3877627592951166
+    },
+    {
+     "text": "Iranian state TV, a staunch ally of Assad's regime during the war, also confirmed that Assad had left the capital, citing Qatar’s Al Jazeera news network, although no further details were provided.",
+     "entail": 0.03521643774498352,
+     "contradict": 0.3681732294466928,
+     "sim": 0.3866422519193151
+    },
+    {
+     "text": "Media’s role in Assad's regime questioned Pro-government newspaper Al-Watan wrote that Syria was witnessing the beginning of a new chapter and expressed gratitude that more bloodshed had been avoided.",
+     "entail": 0.001122000774818326,
+     "contradict": 0.9863182041872801,
+     "sim": 0.3763554913885842
+    }
+   ]
+  },
+  {
+   "support": 0.039756911315959736,
+   "refute": 0.0011931217931488132,
+   "stance": "neutral",
+   "quote": "But coming after the fall of Syria’s largest city, Aleppo last week, which gave government forces the time to prepare their defence lines, it “will absolutely encourage Assad’s enemies and discourage his supporters.”",
+   "quoteProb": 0.041099446899352576,
+   "supQuote": "But coming after the fall of Syria’s largest city, Aleppo last week, which gave government forces the time to prepare their defence lines, it “will absolutely encourage Assad’s enemies and discourage his supporters.”",
+   "refQuote": "Yearender 2024: The Fall of Assad's Government in Syria and its global impact",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "Yearender 2024: The Fall of Assad's Government in Syria and its global impact",
+   "url": "https://www.indiatvnews.com/news/world/yearender-2024-the-fall-of-bashar-al-assad-government-in-syria-and-its-global-impact-2024-12-23-967569",
+   "date": "Mon, 23 Dec 2024 01:32:00 GMT",
+   "words": 1065,
+   "maxSim": 0.6819549885536155,
+   "allSents": [
+    {
+     "text": "Yearender 2024: The Fall of Assad's Government in Syria and its global impact",
+     "entail": 0.007422743072438771,
+     "contradict": 0.0018218729862510127,
+     "sim": 0.6819549885536155
+    },
+    {
+     "text": "Now Islamist insurgents have captured the city, tearing down a poster of Hafez Assad’s son, President Bashar Assad, and swarming security and government offices — scenes unimaginable 40 years ago.",
+     "entail": 0.12920618563005995,
+     "contradict": 0.08690508642759215,
+     "sim": 0.39678527801933705
+    },
+    {
+     "text": "More than four decades ago, Hafez Assad, then president of Syria, launched what came to be known as the Hama Massacre.",
+     "entail": 0.04431478325294616,
+     "contradict": 0.07977070043783882,
+     "sim": 0.3590655870606613
+    },
+    {
+     "text": "Between 10,000 to 40,000 people were killed or disappeared in the government attack on the central Syrian city.",
+     "entail": 0.020918390782485,
+     "contradict": 0.012435480303049891,
+     "sim": 0.3508081794804012
+    },
+    {
+     "text": "(With inputs from agency) Also Read: Putin breaks silence on Syria crisis: 'Haven't met Assad since granting him asylum in Moscow' Read all the Breaking News Live on indiatvnews.com and Get Latest English News & Updates from World",
+     "entail": 0.002259207300371596,
+     "contradict": 0.8465054072549743,
+     "sim": 0.3391962980073584
+    },
+    {
+     "text": "But coming after the fall of Syria’s largest city, Aleppo last week, which gave government forces the time to prepare their defence lines, it “will absolutely encourage Assad’s enemies and discourage his supporters.”",
+     "entail": 0.38200294430580106,
+     "contradict": 0.022630661393102172,
+     "sim": 0.3376562710554871
+    },
+    {
+     "text": "The epicentre of protests In 2011, Hama and surrounding towns became the epicentre of some of the biggest protests against Bashar Assad, which started in 2011 during a wave of Arab uprisings.",
+     "entail": 0.0007565480643116244,
+     "contradict": 0.3895421216574663,
+     "sim": 0.33186569374229347
+    }
+   ]
+  },
+  {
+   "support": 0.5618010682941955,
+   "refute": 0.0002865635498819576,
+   "stance": "supports",
+   "quote": "Bashar al-Assad is the former president of Syria who held power for decades before his government was overthrown during a rebel offensive.",
+   "quoteProb": 0.7465401419935442,
+   "supQuote": "Bashar al-Assad is the former president of Syria who held power for decades before his government was overthrown during a rebel offensive.",
+   "refQuote": "Bashar al-Assad is the former president of Syria who held power for decades before his government was overthrown during a rebel offensive.",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Wall Street Journal",
+   "title": "Bashar al-Assad",
+   "url": "https://www.wsj.com/topics/person/bashar-al-assad",
+   "date": "Mon, 10 Aug 2026 17:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6109060440119979,
+   "allSents": [
+    {
+     "text": "Bashar al-Assad is the former president of Syria who held power for decades before his government was overthrown during a rebel offensive.",
+     "entail": 0.8404116122221712,
+     "contradict": 0.0006004284492196547,
+     "sim": 0.6109060440119979
+    },
+    {
+     "text": "Assad fled to Moscow and was granted political asylum after ...",
+     "entail": 0.04573758315351195,
+     "contradict": 0.15496954112133607,
+     "sim": 0.358034254012578
+    }
+   ]
+  },
+  {
+   "support": 0.0003653338884797966,
+   "refute": 0.4071601089389345,
+   "stance": "neutral",
+   "quote": "Syrian President Bashar al-Assad Issues Decree Forming New Government: Presidency Twitter",
+   "quoteProb": 0.44244592918711806,
+   "supQuote": "Syrian President Bashar al-Assad Issues Decree Forming New Government: Presidency Twitter",
+   "refQuote": "Syrian President Bashar al-Assad Issues Decree Forming New Government: Presidency Twitter",
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Syrian President Bashar al-Assad Issues Decree Forming New Government: Presidency Twitter",
+   "url": "https://www.ndtv.com/world-news/syrian-president-assad-issues-decree-forming-new-government-presidency-twitter-2507217",
+   "date": "Tue, 10 Aug 2021 04:23:00 GMT",
+   "words": 117,
+   "maxSim": 0.5542097968660753,
+   "allSents": [
+    {
+     "text": "Syrian President Bashar al-Assad Issues Decree Forming New Government: Presidency Twitter",
+     "entail": 0.000648179383471004,
+     "contradict": 0.9890021582298288,
+     "sim": 0.5542097968660753
+    },
+    {
+     "text": "This Article is From Aug 10, 2021 Syrian President Bashar al-Assad issued a decree on Tuesday forming a new government under Prime Minister Hussein Arnous.",
+     "entail": 0.00008111969532301495,
+     "contradict": 0.9892129183362443,
+     "sim": 0.5113764800103332
+    }
+   ]
+  },
+  {
+   "support": 0.38573282984518426,
+   "refute": 0.006916369660208457,
+   "stance": "neutral",
+   "quote": "Armed men move Syrian PM to hotel after Bashar al-Assad's fall; US worried about ISIS resurgence",
+   "quoteProb": 0.41737672080123195,
+   "supQuote": "Armed men move Syrian PM to hotel after Bashar al-Assad's fall; US worried about ISIS resurgence",
+   "refQuote": "With the unexpected reversal of fortune for Assad, the civil war in Syria, which destroyed the country's economy and forced millions to seek refuge in the West and neighbouring countries, will likely end.Earlier today, PM Ghazi al-Jalali called for free elections.",
+   "read": true,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Armed men move Syrian PM to hotel after Bashar al-Assad's fall; US worried about ISIS resurgence",
+   "url": "https://www.hindustantimes.com/world-news/syrian-pm-moved-to-hotel-after-bashar-assads-fall-us-worried-about-isis-resurgence-101733653644577.html",
+   "date": "Sun, 08 Dec 2024 05:41:00 GMT",
+   "words": 444,
+   "maxSim": 0.49407037454677105,
+   "allSents": [
+    {
+     "text": "With the unexpected reversal of fortune for Assad, the civil war in Syria, which destroyed the country's economy and forced millions to seek refuge in the West and neighbouring countries, will likely end.Earlier today, PM Ghazi al-Jalali called for free elections.",
+     "entail": 0.029003364594120878,
+     "contradict": 0.031406102931955227,
+     "sim": 0.49407037454677105
+    },
+    {
+     "text": "(Reuters)The Syrian government collapsed early Sunday, falling to a lightning rebel offensive that seized control of the capital of Damascus.",
+     "entail": 0.12844709254266454,
+     "contradict": 0.0002597340138723651,
+     "sim": 0.48574774104664387
+    },
+    {
+     "text": "Armed men move Syrian PM to hotel after Bashar al-Assad's fall; US worried about ISIS resurgence",
+     "entail": 0.8347596107988717,
+     "contradict": 0.0010381806881095978,
+     "sim": 0.4749987066823102
+    },
+    {
+     "text": "Assad's whereabouts are unknown; however, some reports suggest he might have boarded a plane to flee the country.People hold Syrian opposition and Lebanese flags as they celebrate, after Syrian rebels announced that they have ousted President Bashar al-Assad, in Tripoli.",
+     "entail": 0.035778853571300145,
+     "contradict": 0.029259754576337258,
+     "sim": 0.46514248973384204
+    },
+    {
+     "text": "Hours after Syrian rebels overthrew the Bashar al-Assad government, a purported video showed a group of armed men escorting Prime Minister Mohammad Ghazi al-Jalali out of his office and to the Four Seasons hotel.",
+     "entail": 0.839837172119304,
+     "contradict": 0.0004634563067389234,
+     "sim": 0.42119064066326645
+    },
+    {
+     "text": "However, his whereabouts now - and those of his wife Asma and their two children - remain unknown.Two Syrian sources said there was a very high probability that Assad may have been killed if he was on the plane, as it took a surprise U-turn and disappeared off the map.With inputs from AFP, Reuters, AP",
+     "entail": 0.019820449987608887,
+     "contradict": 0.3570635057816823,
+     "sim": 0.3728622168933103
+    }
+   ]
+  },
+  {
+   "support": 0.2709708580028226,
+   "refute": 0.17156277495878855,
+   "stance": "neutral",
+   "quote": "Syrian President Bashar al-Assad fled to an unknown location as insurgents claimed control of parts of Damascus.",
+   "quoteProb": 0.31995553653788766,
+   "supQuote": "Syrian President Bashar al-Assad fled to an unknown location as insurgents claimed control of parts of Damascus.",
+   "refQuote": "Gunfire and explosions were reported, while the government confirmed the evacuation of Damascus airport amid escalating violence, particularly after losing Homs, a strategic city.TOPSHOT - This aerial picture shows a bullet-riddled portrait of Syrian President Bashar al-Assad adorning Hama's municipality building after it was defaced following the capture of the city by anti government fighters, on December 6, 2024.",
+   "read": true,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Syria's Bashar al-Assad has fled Damascus to unknown destination as rebel militants enter Damascus: Report",
+   "url": "https://www.livemint.com/news/world/bashar-al-assad-has-left-damascus-for-unknown-destination-syria-rebels-hezbollah-united-states-west-asia-crisis-homs-11733624502316.html",
+   "date": "Sat, 07 Dec 2024 18:25:00 GMT",
+   "words": 529,
+   "maxSim": 0.568721183118402,
+   "allSents": [
+    {
+     "text": "Gunfire and explosions were reported, while the government confirmed the evacuation of Damascus airport amid escalating violence, particularly after losing Homs, a strategic city.TOPSHOT - This aerial picture shows a bullet-riddled portrait of Syrian President Bashar al-Assad adorning Hama's municipality building after it was defaced following the capture of the city by anti government fighters, on December 6, 2024.",
+     "entail": 0.1615276002266053,
+     "contradict": 0.375508054639247,
+     "sim": 0.568721183118402
+    },
+    {
+     "text": "The rapid gains by the rebels, combined with diminished support from Assad’s allies, presented the most severe threat to his regime since the start of the war.Who is Bashar al-Assad?Assad belongs to Syria's Alawite minority, a sect of Islam that has held considerable political power in Syria for decades.",
+     "entail": 0.012134363885003585,
+     "contradict": 0.42092505068394276,
+     "sim": 0.5110787405476069
+    },
+    {
+     "text": "Syrian President Bashar al-Assad fled to an unknown location as insurgents claimed control of parts of Damascus.",
+     "entail": 0.7327586211459315,
+     "contradict": 0.001744614838725967,
+     "sim": 0.4528258208864643
+    },
+    {
+     "text": "Syria's Bashar al-Assad has fled Damascus to unknown destination as rebel militants enter Damascus: Report",
+     "entail": 0.061151365910229356,
+     "contradict": 0.044270485852245606,
+     "sim": 0.43368975760205086
+    },
+    {
+     "text": "(Photo by Omar HAJ KADOUR / AFP)(AFP)Syrian President Bashar al-Assad boarded a plane and left to an unknown destination, two senior army officers familiar with the incident told Reuters on Sunday.As reported by the Associated Press, Syrian insurgents claimed on Sunday morning that they had entered Damascus.Meanwhile, residents of the capital reported hearing gunfire and explosions.",
+     "entail": 0.0029844887182051867,
+     "contradict": 0.5577478201602337,
+     "sim": 0.4273006455606216
+    },
+    {
+     "text": "Rebel forces pressing a lightning offensive in Syria aim to overthrow President Bashar al-Assad's rule, their Islamist leader said in an interview published on December 6.",
+     "entail": 0.0077369657690295746,
+     "contradict": 0.04663512588183453,
+     "sim": 0.3751051870220631
+    },
+    {
+     "text": "He assumed his charge as President in 2000 after the death of his father, Hafez al-Assad, who had ruled since 1971.",
+     "entail": 0.00106154470261937,
+     "contradict": 0.6518301876708122,
+     "sim": 0.37497804056196316
+    }
+   ]
+  },
+  {
+   "support": 0.44322661904565025,
+   "refute": 0.0031279682473587716,
+   "stance": "neutral",
+   "quote": "Syria: Bashar al-Assad regime overthrown, claim rebel forces",
+   "quoteProb": 0.5902417939845587,
+   "supQuote": "Syria: Bashar al-Assad regime overthrown, claim rebel forces",
+   "refQuote": "More than 14 million persons in Syria are in need of humanitarian aid.A coalition of opposition forces mounted a surprise offensive against the Bashar al-Assad government in the past week.",
+   "read": true,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Scroll",
+   "title": "Syria: Bashar al-Assad regime overthrown, claim rebel forces",
+   "url": "https://scroll.in/latest/1076560/syria-bashar-al-assad-regime-overthrown-claim-rebel-leaders",
+   "date": "Sun, 08 Dec 2024 08:42:00 GMT",
+   "words": 600,
+   "maxSim": 0.5447962829224263,
+   "allSents": [
+    {
+     "text": "Syria: Bashar al-Assad regime overthrown, claim rebel forces",
+     "entail": 0.8439042677786912,
+     "contradict": 0.00044366162052895166,
+     "sim": 0.5447962829224263
+    },
+    {
+     "text": "More than 14 million persons in Syria are in need of humanitarian aid.A coalition of opposition forces mounted a surprise offensive against the Bashar al-Assad government in the past week.",
+     "entail": 0.005834669814441759,
+     "contradict": 0.11376598158935042,
+     "sim": 0.4308356778363447
+    }
+   ]
+  },
+  {
+   "support": 0.3736659238417899,
+   "refute": 0.04203134099134663,
+   "stance": "neutral",
+   "quote": "Ongoing clashes between the two sides have marked the worst violence since Assad’s government was toppled in early December by insurgent groups led by the Islamist group Hayat Tahrir al-Sham.",
+   "quoteProb": 0.39301719641227345,
+   "supQuote": "Ongoing clashes between the two sides have marked the worst violence since Assad’s government was toppled in early December by insurgent groups led by the Islamist group Hayat Tahrir al-Sham.",
+   "refQuote": "Fighters siding with Syria's new government stormed several villages near the country's coast, killing dozens of men in response to recent attacks on government security forces by loyalists of ousted President Bashar Assad, a war monitor said.Syrian army personnel gather as they head towards Latakia to join the fight against the fighters linked to Syria's ousted leader Bashar al-Assad, in Aleppo, Syria.",
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Syrian government forces clash with Bashar Al Assad loyalists, more than 200 killed",
+   "url": "https://www.hindustantimes.com/world-news/syrian-government-forces-clash-with-bashar-al-assad-loyalists-more-than-200-killed-101741394184089.html",
+   "date": "Fri, 07 Mar 2025 16:46:00 GMT",
+   "words": 1038,
+   "maxSim": 0.517965828187736,
+   "allSents": [
+    {
+     "text": "Syrian government forces clash with Bashar Al Assad loyalists, more than 200 killed",
+     "entail": 0.5067961251727722,
+     "contradict": 0.029704261961246637,
+     "sim": 0.517965828187736
+    },
+    {
+     "text": "Ongoing clashes between the two sides have marked the worst violence since Assad’s government was toppled in early December by insurgent groups led by the Islamist group Hayat Tahrir al-Sham.",
+     "entail": 0.8348437075815321,
+     "contradict": 0.0005495810103391295,
+     "sim": 0.4647685878148177
+    },
+    {
+     "text": "Fighters siding with Syria's new government stormed several villages near the country's coast, killing dozens of men in response to recent attacks on government security forces by loyalists of ousted President Bashar Assad, a war monitor said.Syrian army personnel gather as they head towards Latakia to join the fight against the fighters linked to Syria's ousted leader Bashar al-Assad, in Aleppo, Syria.",
+     "entail": 0.005520450242050405,
+     "contradict": 0.8416860737283112,
+     "sim": 0.4388223804770623
+    },
+    {
+     "text": "“We expect that all states that have influence on the situation in Syria will contribute to its normalization.”A warning from TurkeyTurkey, which backed the insurgents when Assad was still in power, warned on Friday that the current fighting poses a serious threat to the new government.“Intensive efforts are underway to establish security and stability in Syria,\" Turkish Foreign Ministry spokesperson Oncu Keceli said in a post on X.",
+     "entail": 0.004264793611814073,
+     "contradict": 0.03435765428731384,
+     "sim": 0.3913791131346074
+    },
+    {
+     "text": "Russia joined Syria's conflict in 2015, siding with Assad, although it has since established links with the new government.",
+     "entail": 0.00014057074465795373,
+     "contradict": 0.9805006157137527,
+     "sim": 0.3912365608726507
+    },
+    {
+     "text": "Assad has been living in Moscow since leaving Syria in December.Russia’s foreign ministry said in a written statement that Moscow is “closely coordinating efforts with foreign partners in the interests of a speedy de-escalation of the situation.”“We reaffirm our principled position in support of the sovereignty, unity and territorial integrity of the Syrian Arab Republic,” the statement said.",
+     "entail": 0.0010753796521386072,
+     "contradict": 0.9774398225179453,
+     "sim": 0.3910167719933543
+    },
+    {
+     "text": "The new government has pledged to unite Syria after 14 years of civil war.More than 200 people have been killed since the fighting broke out, according to the Britain-based Syrian Observatory for Human Rights.",
+     "entail": 0.001469237323231235,
+     "contradict": 0.9604377209277492,
+     "sim": 0.36713038739114995
+    }
+   ]
+  },
+  {
+   "support": 0.5670912800517757,
+   "refute": 0.00031949899816576725,
+   "stance": "supports",
+   "quote": "Syria To Hold Parliamentary Elections In September, 1st Since Bashar Al-Assad's Regime Fall",
+   "quoteProb": 0.7558937619440012,
+   "supQuote": "Syria To Hold Parliamentary Elections In September, 1st Since Bashar Al-Assad's Regime Fall",
+   "refQuote": "Syria To Hold Parliamentary Elections In September, 1st Since Bashar Al-Assad's Regime Fall",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Syria To Hold Parliamentary Elections In September, 1st Since Bashar Al-Assad's Regime Fall",
+   "url": "https://www.ndtv.com/world-news/syria-to-hold-parliamentary-elections-in-september-1st-since-bashar-al-assads-regime-fall-8962439",
+   "date": "Mon, 08 Dec 2025 08:00:00 GMT",
+   "words": 317,
+   "maxSim": 0.615259260197969,
+   "allSents": [
+    {
+     "text": "Syria To Hold Parliamentary Elections In September, 1st Since Bashar Al-Assad's Regime Fall",
+     "entail": 0.8391912628173605,
+     "contradict": 0.0006545123603189613,
+     "sim": 0.615259260197969
+    },
+    {
+     "text": "Syria will hold parliamentary elections in September, the head of a body tasked with organising the election process told state media Sunday.Mohammed Taha al-Ahmad, chairman of the Higher Committee for People's Assembly Elections, told state news agency SANA that elections will take place between September 15 and 20.",
+     "entail": 0.001228864747788544,
+     "contradict": 0.008040598880472264,
+     "sim": 0.3774913165505247
+    },
+    {
+     "text": "The fighting killed hundreds of people and threatened to unravel Syria's fragile postwar transition.The violent clashes, which broke out two weeks ago, were sparked by tit-for-tat kidnappings between armed Bedouin clans and fighters from the Druze religious minority.Syrian government forces intervened, ostensibly to end the fighting, but effectively sided with the clans.",
+     "entail": 0.005184539380818413,
+     "contradict": 0.13166009851671068,
+     "sim": 0.34616457002338286
+    }
+   ]
+  },
+  {
+   "support": 0.5674007000615354,
+   "refute": 0.00015810920360596973,
+   "stance": "supports",
+   "quote": "Since the fall of Bashar al-Assad’s regime in December 2024, Syria's new president, Ahmed al-Sharaa, has sought to reshape the country’s foreign ties.",
+   "quoteProb": 0.7565342667487139,
+   "supQuote": "Since the fall of Bashar al-Assad’s regime in December 2024, Syria's new president, Ahmed al-Sharaa, has sought to reshape the country’s foreign ties.",
+   "refQuote": "Since the fall of Bashar al-Assad’s regime in December 2024, Syria's new president, Ahmed al-Sharaa, has sought to reshape the country’s foreign ties.",
+   "read": false,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Facebook",
+   "title": "DW News. . Since the fall of Bashar al-Assad’s regime in December 2024, Syria's new president, Ahmed al-Sharaa, has sought to reshape the country’s foreign ties. While longtime ally Iran has lost ground, Russia is working to maintain its foothold. In the mean",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYWxwRmIzdzJnRDNySE1YbkVVT2lGUzhMSzJKUVkwT0lDWEZuYTBmMFR2TTVqcTRKYXFsNl9wR29rQjJQQlFoMFRPelRtdzlLZFhyeEdXaFNIRHRmb29CeHBGaXFhb2V2RTJJYlBFRGxxTWgwbDZ1aHh6WEhpaTFJazJhVE9id1RFa2xFeDlYRC1UODJUbmxqU1FzbTlMOEIwZTZWZXpVRV8zZ1JwVjFkczRxcExXMV9NN0VLcnlGQjZYRDJCR3hjSVV4aU5LZGprdnQydVBDQncxX0FBbUdZ?oc=5",
+   "date": "Tue, 08 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5666570149959614,
+   "allSents": [
+    {
+     "text": "Since the fall of Bashar al-Assad’s regime in December 2024, Syria's new president, Ahmed al-Sharaa, has sought to reshape the country’s foreign ties.",
+     "entail": 0.9929871650519303,
+     "contradict": 0.0004312352971600401,
+     "sim": 0.5666570149959614
+    }
+   ]
+  },
+  {
+   "support": 0.13806231545853345,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "A year after Assad’s fall, Syrian journalists enjoy freedom but also new risks.",
+   "quoteProb": 0.1840830872780446,
+   "supQuote": "A year after Assad’s fall, Syrian journalists enjoy freedom but also new risks.",
+   "refQuote": "A year after Assad’s fall, Syrian journalists enjoy freedom but also new risks.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Committee to Protect Journalists",
+   "title": "A year after Assad’s fall, Syrian journalists enjoy freedom but also new risks",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVVJwMDJmNFVuUC05amhUWVhSMzJlSnE3djZYM2E5LUQwR0FSdzlTclBmd3FfdmpHZkJqcVJMeXhkYUxuR0FiU0c5eU1weTJFTEJEWW5jczBQXzJRM1U2cUNsN2c0SXhnYWhVTDY3dzA5SDFQTEhOeGhsWHBfUF8zTndQZFdGcVlINjF0dlpMak1zUFlHWFlibW1YalVqcTg0NmNB0gGoAUFVX3lxTE1UQTh1cmNscmVuc1NHeWx3RTZDalUxdjk2LTF5dE5sSVZnYUN4VFZEODVTSlJ1U0pxUllKUjdSWXNoOW9YY3BqbUZYUFQyTXBDdjItYWRfM3U0NEFIRGltRWZnd3VlVkd2QWRFZ1l3NmNLaWctQnh0WjBQZmk3NnMyRktmMGtldDZub2gxOWphWGZ3a0xfQkhvaVBadGEyd2tfblR2YU1Gag?oc=5",
+   "date": "Fri, 05 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37741333801732413,
+   "allSents": [
+    {
+     "text": "A year after Assad’s fall, Syrian journalists enjoy freedom but also new risks.",
+     "entail": 0.8322736391098028,
+     "contradict": 0.000641952607731362,
+     "sim": 0.37741333801732413
+    }
+   ]
+  },
+  {
+   "support": 0.3339847432650816,
+   "refute": 0.08256270804721198,
+   "stance": "neutral",
+   "quote": "One year after Assad’s fall, Syria is on a knife edge.",
+   "quoteProb": 0.44526356135834544,
+   "supQuote": "One year after Assad’s fall, Syria is on a knife edge.",
+   "refQuote": "For more than half a century, the Assad family held such a vampire grip on Syria that it felt as if Bashar al-Assad’s survival was inevitable.",
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL.co.uk",
+   "title": "One year after Assad’s fall, Syria is on a knife edge",
+   "url": "https://www.aol.co.uk/articles/one-assad-fall-syria-knife-113843729.html",
+   "date": "Sun, 07 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4909894589288255,
+   "allSents": [
+    {
+     "text": "One year after Assad’s fall, Syria is on a knife edge.",
+     "entail": 0.8159730246342932,
+     "contradict": 0.0007539457070882182,
+     "sim": 0.4909894589288255
+    },
+    {
+     "text": "For more than half a century, the Assad family held such a vampire grip on Syria that it felt as if Bashar al-Assad’s survival was inevitable.",
+     "entail": 0.0003225088482404068,
+     "contradict": 0.8064439979127318,
+     "sim": 0.4609293671621498
+    }
+   ]
+  },
+  {
+   "support": 0.1342003765064827,
+   "refute": 0.001730096559265168,
+   "stance": "neutral",
+   "quote": "Former Syrian President Bashar al-Assad sentenced to death in absentia over war crimes",
+   "quoteProb": 0.17893383534197693,
+   "supQuote": "Former Syrian President Bashar al-Assad sentenced to death in absentia over war crimes",
+   "refQuote": "Former Syrian President Bashar al-Assad sentenced to death in absentia over war crimes",
+   "read": true,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Former Syrian President Bashar al-Assad sentenced to death in absentia over war crimes",
+   "url": "https://www.moneycontrol.com/world/former-syrian-president-bashar-al-assad-sentenced-to-death-in-absentia-over-war-crimes-article-14001741.html",
+   "date": "Wed, 12 Aug 2026 07:00:00 GMT",
+   "words": 309,
+   "maxSim": 0.47100782442435696,
+   "allSents": [
+    {
+     "text": "Former Syrian President Bashar al-Assad sentenced to death in absentia over war crimes",
+     "entail": 0.3662220870916586,
+     "contradict": 0.013567303281721791,
+     "sim": 0.47100782442435696
+    }
+   ]
+  },
+  {
+   "support": 0.0014567547457790342,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Assad's exiled spy chief and billionaire cousin plot Syrian uprisings from Russia.",
+   "quoteProb": 0.0019423396610387122,
+   "supQuote": "Assad's exiled spy chief and billionaire cousin plot Syrian uprisings from Russia.",
+   "refQuote": "Assad's exiled spy chief and billionaire cousin plot Syrian uprisings from Russia.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Assad's exiled spy chief and billionaire cousin plot Syrian uprisings from Russia",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUDEyTXhYNERoek1BOVdESHN1ODBOTXBUUC1ZWlRFclBubzFQSWVJUzZ3WnNKOHhrZU5acGdaM2l2UVRFVUxKZUVkb1FpRDlJamIxQjdrSFh4QjlxaHozMUpIbUxpVC1HUlNaTmpRWjdjdDhWNk96aGZKWWV0ZkZQUXNrRFoyU0tITGswTkp0OGktQS1iOUtwZ2hRRmFKTC0xTlJLanRhUUFLSlpwbmMwelRxallHaWgtdDRZM3JlQQ?oc=5",
+   "date": "Fri, 05 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37898517469077236,
+   "allSents": [
+    {
+     "text": "Assad's exiled spy chief and billionaire cousin plot Syrian uprisings from Russia.",
+     "entail": 0.008606917488314053,
+     "contradict": 0.8604500645880211,
+     "sim": 0.37898517469077236
+    }
+   ]
+  },
+  {
+   "support": 0.00007859331623420368,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Syria in 2026: Interim government and Kurdish integration.",
+   "quoteProb": 0.00010479108831227158,
+   "supQuote": "Syria in 2026: Interim government and Kurdish integration.",
+   "refQuote": "Syria in 2026: Interim government and Kurdish integration.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The House of Commons Library",
+   "title": "Syria in 2026: Interim government and Kurdish integration",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vUHkxaDRFcV9OeGpOOW9lV3hOOXBIeDRzQ2xLWk5Lai1ZdVNpb3RJblJ3V3RBSXZnZm1Mdi1xSGZOeUR1MXFSaTNMT203aGpsZDFVU001Y1MzMzVWY25JVnF3Ym1MejI4b3llajRoRk15OFAy?oc=5",
+   "date": "Wed, 02 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41580027472468073,
+   "allSents": [
+    {
+     "text": "Syria in 2026: Interim government and Kurdish integration.",
+     "entail": 0.0003167253358983442,
+     "contradict": 0.993570777566769,
+     "sim": 0.41580027472468073
+    }
+   ]
+  },
+  {
+   "support": 0.3358460741537261,
+   "refute": 0.0825564174804163,
+   "stance": "neutral",
+   "quote": "One year after Assad’s fall, Syria is on a knife edge.",
+   "quoteProb": 0.4477453358765381,
+   "supQuote": "One year after Assad’s fall, Syria is on a knife edge.",
+   "refQuote": "For more than half a century, the Assad family held such a vampire grip on Syria that it felt as if Bashar al-Assad’s survival was inevitable.",
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL.co.uk",
+   "title": "One year after Assad’s fall, Syria is on a knife edge",
+   "url": "https://www.aol.co.uk/articles/one-assad-fall-syria-knife-113843729.html",
+   "date": "Mon, 08 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4909894589288255,
+   "allSents": [
+    {
+     "text": "One year after Assad’s fall, Syria is on a knife edge.",
+     "entail": 0.8205210299862071,
+     "contradict": 0.0006476104811444503,
+     "sim": 0.4909894589288255
+    },
+    {
+     "text": "For more than half a century, the Assad family held such a vampire grip on Syria that it felt as if Bashar al-Assad’s survival was inevitable.",
+     "entail": 0.0003225088482404068,
+     "contradict": 0.8064439979127318,
+     "sim": 0.4609293671621498
+    }
+   ]
+  },
+  {
+   "support": 0.054370456659306385,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Former Syrian President Assad sentenced to death in absentia.",
+   "quoteProb": 0.07249394221240851,
+   "supQuote": "Former Syrian President Assad sentenced to death in absentia.",
+   "refQuote": "Former Syrian President Assad sentenced to death in absentia.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NBC News",
+   "title": "Former Syrian President Assad sentenced to death in absentia",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS2xSanpLV29HaUUwY29jbmhjdWdfOUREX1NFamVIZ1VmeDhnOGNubDNscENfeUhXOG9maGlMcXo1S3pQX3JpcWdKblRfajd4U2JXVUswOWdXQ05uYmIwSEtHM0NPWk5iNmJKbjdLM1J1ZGtRTDFQcm1PWExXNkl3LTRFQ21WSWVkbmN5aHVCV09uSEpvOVdrMDhyY3d6RDNGLTUw?oc=5",
+   "date": "Tue, 11 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37153646993550693,
+   "allSents": [
+    {
+     "text": "Former Syrian President Assad sentenced to death in absentia.",
+     "entail": 0.3546845377919496,
+     "contradict": 0.049109290800040624,
+     "sim": 0.37153646993550693
+    }
+   ]
+  },
+  {
+   "support": 0.2782656856358237,
+   "refute": 0.000102043301327294,
+   "stance": "neutral",
+   "quote": "One year after the fall of al-Assad, a reporter returns to Damascus.",
+   "quoteProb": 0.3710209141810983,
+   "supQuote": "One year after the fall of al-Assad, a reporter returns to Damascus.",
+   "refQuote": "One year after the fall of al-Assad, a reporter returns to Damascus.",
+   "read": false,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Al Jazeera",
+   "title": "One year after the fall of al-Assad, a reporter returns to Damascus",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHFIdUZ5aWM2cnBnYTY5Unc0WG5SUlE1WU1QejBpZHZ4ODNfWldhN0JyUzdPTzZFaE5RZzV1YlZERW9WSnFTeVRrblRDdjE2cDFEdFFNNjRhSXAtZUxWS3l2OTQ5TU5yMi1GVGloSTNwVlpKVTJvM2Y5Y3VXMzl5a0lKY0xLSzlmaTdIYk0wZHFWTWJRck0zcERIUlkzZU1uS29QMHlKdEpCa2d5YmV2Z3Z30gG3AUFVX3lxTE1uZEkyMlRRNlZYLUVobW9kMThDQVFzZ3RnZnhJOVF5TGVBellFWDBqM1N0cnlrNTZEVU9BaTMzd3pVZEUyVm8zaDg5UnVXRzEzanhHNWVFbVdNR1NQNDZBazRVZGdUMXQ3R3JvdnZRU0ZhbDNqRnAzcXI2Q1o0N0s4eERSc094NE8tVGQ4NTh4Nm01Nkw1d1k4SktBaVdITDlzbGkydmxjXzEtM2NsaDlYMy1RZnMydw?oc=5",
+   "date": "Wed, 10 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4657754910822368,
+   "allSents": [
+    {
+     "text": "One year after the fall of al-Assad, a reporter returns to Damascus.",
+     "entail": 0.7833324402517717,
+     "contradict": 0.0008916850385632838,
+     "sim": 0.4657754910822368
+    }
+   ]
+  },
+  {
+   "support": 0.34763511658833,
+   "refute": 0.0003597714640197546,
+   "stance": "neutral",
+   "quote": "Syria marks a year since fall of Assad as divisions remain.",
+   "quoteProb": 0.46351348878444,
+   "supQuote": "Syria marks a year since fall of Assad as divisions remain.",
+   "refQuote": "Syria marks a year since fall of Assad as divisions remain.",
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "DW.com",
+   "title": "Syria marks a year since fall of Assad as divisions remain",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeXIwbXpuYnBPOFV1RkpTTWZqY0RiaW1mclJTNzV2dVNrVnpab2lVWlN5NUIwVXZINlZtaHUwUW5Nc2dGYkc1bkNXTGlfWWZXeGxzUmoxZVJxWXk1SFBLekhKSXNiWGdxSDl2bURQZ1p3d09jWGtyem12SGlPTDNmS3pVX1o2dVZPV3ptalJXMGdFdmZ2SmfSAZYBQVVfeXFMUGdGakRpOW50dmcwOFZ5aUwtckllYXQ4XzRRT28yU01rSXNmOVdybXRLM25oZVFwWUNVVjNVdGFIOUM5YnB6eEFmVUZQNElSSm00aWlLbTV6cFhLR0k2Wm9vSTdrZk5HOU5sajlTX1hWYlhodlljZ3BFUHlUZE5ONHA2bXZEOWdmcWlJWEtBZ3o2bUF3SzlR?oc=5",
+   "date": "Mon, 08 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5017224465172064,
+   "allSents": [
+    {
+     "text": "Syria marks a year since fall of Assad as divisions remain.",
+     "entail": 0.8042224545433331,
+     "contradict": 0.0017609431893060403,
+     "sim": 0.5017224465172064
+    }
+   ]
+  },
+  {
+   "support": 0.19874574054513303,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Syria’s transition after the fall of Bashar al-Assad is raising difficult questions about justice and free speech.",
+   "quoteProb": 0.26499432072684403,
+   "supQuote": "Syria’s transition after the fall of Bashar al-Assad is raising difficult questions about justice and free speech.",
+   "refQuote": "Syria’s transition after the fall of Bashar al-Assad is raising difficult questions about justice and free speech.",
+   "read": false,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Facebook",
+   "title": "DW News. . Syria’s transition after the fall of Bashar al-Assad is raising difficult questions about justice and free speech. From political activists to stand-up comedians, many are testing boundaries in the new Syria. #dwcurrentaffairs",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbUZFN3pMWGFIYVBXM3hTWmNINWVWaW0ySERPQlg0eW9aX2lZY3BoVGJUVUNmYWtSdDROS0NYWGdhRE1LRlBNY2FaSXk4RV9ZX2taMjMxSTJiOU5lVGI3cDJUbU45ZndPOThIaTlCeTNneGxKRlBQZlJWcmJCd1ZlQ1Q3TlpCLTVaTEtteGZlSTRKZElMS1FWZVd6Rl9pWHJITmFwQ1htazg3ZWM?oc=5",
+   "date": "Mon, 28 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4130774406143179,
+   "allSents": [
+    {
+     "text": "Syria’s transition after the fall of Bashar al-Assad is raising difficult questions about justice and free speech.",
+     "entail": 0.8202167625170995,
+     "contradict": 0.0007490456500390824,
+     "sim": 0.4130774406143179
+    }
+   ]
+  },
+  {
+   "support": 0.18962556311579098,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Car bomb kills 20 in northern Syria, deadliest since Assad toppled",
+   "quoteProb": 0.2001188050263112,
+   "supQuote": "Car bomb kills 20 in northern Syria, deadliest since Assad toppled",
+   "refQuote": "Car bomb kills 20 in northern Syria, deadliest since Assad toppled",
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Car bomb kills 20 in northern Syria, deadliest since Assad toppled",
+   "url": "https://www.hindustantimes.com/world-news/car-bomb-kills-20-in-northern-syria-deadliest-since-assad-toppled-101738596939674.html",
+   "date": "Mon, 08 Dec 2025 08:00:00 GMT",
+   "words": 285,
+   "maxSim": 0.3851672631545833,
+   "allSents": [
+    {
+     "text": "Car bomb kills 20 in northern Syria, deadliest since Assad toppled",
+     "entail": 0.8224002881492103,
+     "contradict": 0.0006069580375778706,
+     "sim": 0.3851672631545833
+    },
+    {
+     "text": "DAMASCUS -A car bomb killed at least 20 people in the northern Syrian city of Manbij on Monday, the Syrian presidency said, marking the second attack there in three days and the country's deadliest since Bashar al-Assad was toppled from power in December.",
+     "entail": 0.8207954479757781,
+     "contradict": 0.0013927067223434867,
+     "sim": 0.3674358553291027
+    },
+    {
+     "text": "8 after a lightning offensive by the Islamist Hayat Tahrir al-Sham group, whose leader, Ahmed al-Sharaa, was declared Syria's transitional president last week.",
+     "entail": 0.0010214039188723883,
+     "contradict": 0.9363740701562142,
+     "sim": 0.36094882713119364
+    }
+   ]
+  },
+  {
+   "support": 0.00010022199712229814,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Al-Assad inner circle plotting Syrian uprisings from Russian exile: Report.",
+   "quoteProb": 0.00013362932949639752,
+   "supQuote": "Al-Assad inner circle plotting Syrian uprisings from Russian exile: Report.",
+   "refQuote": "Al-Assad inner circle plotting Syrian uprisings from Russian exile: Report.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Al Jazeera",
+   "title": "Al-Assad inner circle plotting Syrian uprisings from Russian exile: Report",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1U3cUtQTGx0S091RjhzSmFoZFBxMUNFLTcwWDg4bHNVbEp6c21vQl9TX2hweXFBOGh4c2plVkhEbnNTX3ZiQ2t4MjliT2d5cE5ueFFVd2dFN013OUxnRjZpdGR1THFWYkliTHZtY1dMNUxweHg1Z1EwekpicW44UVIzNGhoenBMOFVTcnRQTXZtUHlqazZCSm1PbE9KbVVjWXFSdm9yVlZOZWNJZm96UHFabVLSAboBQVVfeXFMUHJqdWgzV0lpRXJuZkNBZTlqanpETHRyeWNZaXNwUUZVRGZKYko2T3BrR3JFWmZ1VEFqVzJDdTBxbzhQZVV5Tjk3OGFKaXdBQXczbmlsSVI1N0s5TDgybWhLRjdtaUYzaGt6OUo0d3dnR1d1U0NkcGx4UFhlS1YzMlM5YmsybFpiTldFa0tEQ0diZ1RlSkpzRE9rSFRnUzNCcDBsZkFqTVlrZURFVWt2bTV6SzFnaUUxaDBn?oc=5",
+   "date": "Fri, 05 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3977137524915194,
+   "allSents": [
+    {
+     "text": "Al-Assad inner circle plotting Syrian uprisings from Russian exile: Report.",
+     "entail": 0.0004786456781280437,
+     "contradict": 0.9913431301606652,
+     "sim": 0.3977137524915194
+    }
+   ]
+  },
+  {
+   "support": 0.00017166668733213663,
+   "refute": 0.11523571685000492,
+   "stance": "neutral",
+   "quote": "Picture of ‘Bashar al-Assad in Moscow’ is from 2023 visit to earthquake victims in Aleppo.",
+   "quoteProb": 0.1536476224666732,
+   "supQuote": "Picture of ‘Bashar al-Assad in Moscow’ is from 2023 visit to earthquake victims in Aleppo.",
+   "refQuote": "Picture of ‘Bashar al-Assad in Moscow’ is from 2023 visit to earthquake victims in Aleppo.",
+   "read": false,
+   "aid": "A54",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Picture of ‘Bashar al-Assad in Moscow’ is from 2023 visit to earthquake victims in Aleppo",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMUVjOWJSTWNpakEzMUg0M1ZmNmV1UzZGRk9zRGZlWjlLcUUtbGNNcWh1cERNQmhubWpDakVic3RmYk9HN1hsaDBaR2RFc2ZEdmlhZEpuSWdDMUMtMlZ3QklYaVhfeEhQakpwbzZndF9Jdkx4RlNEbGFaRnBORDB5UlRydjU?oc=5",
+   "date": "Mon, 09 Dec 2024 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.46889068616108615,
+   "allSents": [
+    {
+     "text": "Picture of ‘Bashar al-Assad in Moscow’ is from 2023 visit to earthquake victims in Aleppo.",
+     "entail": 0.00047433711459131584,
+     "contradict": 0.9428030236296836,
+     "sim": 0.46889068616108615
+    }
+   ]
+  },
+  {
+   "support": 0.02899875519187586,
+   "refute": 0.004008834823130033,
+   "stance": "neutral",
+   "quote": "Syria sentences absent Bashar al-Assad to death over killings and torture.",
+   "quoteProb": 0.03865409799122598,
+   "supQuote": "Syria sentences absent Bashar al-Assad to death over killings and torture.",
+   "refQuote": "Syria sentences absent Bashar al-Assad to death over killings and torture.",
+   "read": false,
+   "aid": "A45",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Syria sentences absent Bashar al-Assad to death over killings and torture",
+   "url": "https://www.reuters.com/world/syria-sentences-absent-bashar-al-assad-death-over-killings-torture-2026-08-11/",
+   "date": "Tue, 11 Aug 2026 02:27:00 GMT",
+   "words": 0,
+   "maxSim": 0.4772300028678562,
+   "allSents": [
+    {
+     "text": "Syria sentences absent Bashar al-Assad to death over killings and torture.",
+     "entail": 0.07633546283366226,
+     "contradict": 0.02801911320805914,
+     "sim": 0.4772300028678562
+    },
+    {
+     "text": "Sentence is first to be handed down by Syria to toppled president Syrians celebrate in Deraa, birthplace of anti-Assad protests in 2011 Court also sentences Assad's brother Maher, ex-security official ...",
+     "entail": 0.00021665010555447134,
+     "contradict": 0.9835859880243888,
+     "sim": 0.3528704004533457
+    }
+   ]
+  },
+  {
+   "support": 0.8426592502140837,
+   "refute": 0.0005182159929069328,
+   "stance": "supports",
+   "quote": "Syria's political landscape changed dramatically in December 2024 when rebel forces captured Damascus and Bashar al-Assad fled to Russia, ending more than five decades of Assad family rule.",
+   "quoteProb": 0.9732951289028322,
+   "supQuote": "Syria's political landscape changed dramatically in December 2024 when rebel forces captured Damascus and Bashar al-Assad fled to Russia, ending more than five decades of Assad family rule.",
+   "refQuote": "Syria's political landscape changed dramatically in December 2024 when rebel forces captured Damascus and Bashar al-Assad fled to Russia, ending more than five decades of Assad family rule.",
+   "read": false,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Geography Now on MSN",
+   "title": "Syria's Assad dynasty ruled for 54 years – but rebels toppled the government in just 11 days",
+   "url": "https://www.msn.com/en-us/news/other/syrias-assad-dynasty-ruled-for-54-years-but-rebels-toppled-the-government-in-just-11-days/vi-AA2i3Mlf",
+   "date": "Mon, 23 Nov 2026 07:32:58 GMT",
+   "words": 0,
+   "maxSim": 0.6473423445057009,
+   "allSents": [
+    {
+     "text": "Syria's political landscape changed dramatically in December 2024 when rebel forces captured Damascus and Bashar al-Assad fled to Russia, ending more than five decades of Assad family rule.",
+     "entail": 0.9807422000354469,
+     "contradict": 0.0008189817107522252,
+     "sim": 0.6473423445057009
+    },
+    {
+     "text": "Syria's Assad dynasty ruled for 54 years – but rebels toppled the government in just 11 days.",
+     "entail": 0.8185117621635467,
+     "contradict": 0.000870060780228132,
+     "sim": 0.4927437970283203
+    }
+   ]
+  },
+  {
+   "support": 0.2563333571777362,
+   "refute": 0.0014231924759288842,
+   "stance": "neutral",
+   "quote": "What the death sentence for former Syrian dictator Bashar al-Assad tells us about the future of the country.",
+   "quoteProb": 0.3409800136548131,
+   "supQuote": "What the death sentence for former Syrian dictator Bashar al-Assad tells us about the future of the country.",
+   "refQuote": "What the death sentence for former Syrian dictator Bashar al-Assad tells us about the future of the country.",
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNN",
+   "title": "What the death sentence for former Syrian dictator Bashar al-Assad tells us about the future of the country",
+   "url": "https://www.cnn.com/2026/08/16/middleeast/syria-bashar-al-assad-death-absentia-intl",
+   "date": "Sat, 15 Aug 2026 21:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5026908665908333,
+   "allSents": [
+    {
+     "text": "What the death sentence for former Syrian dictator Bashar al-Assad tells us about the future of the country.",
+     "entail": 0.5887932040869862,
+     "contradict": 0.006884399859883205,
+     "sim": 0.5026908665908333
+    },
+    {
+     "text": "The judge who sentenced Syrian President Bashar al-Assad to death in absentia last week was himself sentenced to death in absentia by the same regime years earlier.",
+     "entail": 0.008506100039084261,
+     "contradict": 0.19520076438005696,
+     "sim": 0.3984805853949319
+    }
+   ]
+  },
+  {
+   "support": 0.01304208026381616,
+   "refute": 0.06579355690588067,
+   "stance": "neutral",
+   "quote": "He was succeeded by his son Bashar after he died in 2000.",
+   "quoteProb": 0.0874542099410576,
+   "supQuote": "Syrian court sentences Bashar al-Assad, brother to death for war crimes",
+   "refQuote": "He was succeeded by his son Bashar after he died in 2000.",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Al-Monitor",
+   "title": "Syrian court sentences Bashar al-Assad, brother to death for war crimes",
+   "url": "https://www.al-monitor.com/originals/2026/08/syrian-court-sentences-bashar-al-assad-brother-death-war-crimes",
+   "date": "Tue, 11 Aug 2026 03:56:00 GMT",
+   "words": 528,
+   "maxSim": 0.4464119963401162,
+   "allSents": [
+    {
+     "text": "He was succeeded by his son Bashar after he died in 2000.",
+     "entail": 0.00043842949596786,
+     "contradict": 0.9933464568321172,
+     "sim": 0.4464119963401162
+    },
+    {
+     "text": "Syrian court sentences Bashar al-Assad, brother to death for war crimes",
+     "entail": 0.04778528480998817,
+     "contradict": 0.03611876132772332,
+     "sim": 0.4267410766913001
+    },
+    {
+     "text": "In 2011, anti-regime protests began in southern Syria, to which government forces responded violently, triggering a long and brutal civil war across the country.",
+     "entail": 0.0004558292823095278,
+     "contradict": 0.6319322486967618,
+     "sim": 0.3471113842386011
+    },
+    {
+     "text": "Why it matters: The landmark ruling against Assad is the first since Syria’s authorities began trying figures linked to the former regime.",
+     "entail": 0.001989502970049739,
+     "contradict": 0.974193223911488,
+     "sim": 0.34515551383438586
+    }
+   ]
+  },
+  {
+   "support": 0.2518767682330886,
+   "refute": 0.00813461694595044,
+   "stance": "neutral",
+   "quote": "Nearly two years after Bashar al-Assad‘s brutal, bloody reign over Syria came to an end, a Syrian court convicted the disgraced ruler in absentia of crimes against humanity, sentencing him and his ...",
+   "quoteProb": 0.3294783027248333,
+   "supQuote": "Nearly two years after Bashar al-Assad‘s brutal, bloody reign over Syria came to an end, a Syrian court convicted the disgraced ruler in absentia of crimes against humanity, sentencing him and his ...",
+   "refQuote": "Syria sentences Bashar al-Assad to death in absentia for war crimes and crimes against humanity.",
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Euronews (Spain)",
+   "title": "Syria sentences Bashar al-Assad to death in absentia for war crimes and crimes against humanity",
+   "url": "https://www.euronews.com/2026/08/11/syria-sentences-bashar-al-assad-to-death-in-absentia-for-war-crimes-and-crimes-against-hum",
+   "date": "Tue, 11 Aug 2026 05:02:00 GMT",
+   "words": 0,
+   "maxSim": 0.49281359514397766,
+   "allSents": [
+    {
+     "text": "Syria sentences Bashar al-Assad to death in absentia for war crimes and crimes against humanity.",
+     "entail": 0.03462026451124718,
+     "contradict": 0.04397642439175835,
+     "sim": 0.49281359514397766
+    },
+    {
+     "text": "Nearly two years after Bashar al-Assad‘s brutal, bloody reign over Syria came to an end, a Syrian court convicted the disgraced ruler in absentia of crimes against humanity, sentencing him and his ...",
+     "entail": 0.7523567766143558,
+     "contradict": 0.004667051554035664,
+     "sim": 0.4532748950207186
+    }
+   ]
+  },
+  {
+   "support": 0.42580769897067006,
+   "refute": 0.015887483482499833,
+   "stance": "neutral",
+   "quote": "They are mostly symbolic, however, because Assad and his brother Maher had fled to Russia, where they received asylum after the Syrian government’s stunning collapse in December 2024.",
+   "quoteProb": 0.4258638085295153,
+   "supQuote": "They are mostly symbolic, however, because Assad and his brother Maher had fled to Russia, where they received asylum after the Syrian government’s stunning collapse in December 2024.",
+   "refQuote": "SJAC said Najib’s lawyer “lacked the capacity and willingness to meaningfully engage with the case or mount an adequate defense.” ___ Associated Press writers Kareem Chehayeb and Bassem Mroue contributed to this report from Beirut. ___ This story has been edited to correct that Bashar and Maher Assad fled to Russia following the collapse of their government in December 2024, not December 2014.",
+   "read": true,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Hill",
+   "title": "Former Syrian President Assad sentenced to death in absentia for war crimes",
+   "url": "https://thehill.com/homenews/ap/ap-international/ap-former-syrian-president-assad-sentenced-to-death-in-absentia/",
+   "date": "Tue, 11 Aug 2026 01:43:00 GMT",
+   "words": 807,
+   "maxSim": 0.6167016629579488,
+   "allSents": [
+    {
+     "text": "SJAC said Najib’s lawyer “lacked the capacity and willingness to meaningfully engage with the case or mount an adequate defense.” ___ Associated Press writers Kareem Chehayeb and Bassem Mroue contributed to this report from Beirut. ___ This story has been edited to correct that Bashar and Maher Assad fled to Russia following the collapse of their government in December 2024, not December 2014.",
+     "entail": 0.4703915294020023,
+     "contradict": 0.030830738575890432,
+     "sim": 0.6167016629579488
+    },
+    {
+     "text": "They are mostly symbolic, however, because Assad and his brother Maher had fled to Russia, where they received asylum after the Syrian government’s stunning collapse in December 2024.",
+     "entail": 0.9904081814558939,
+     "contradict": 0.000517243967310123,
+     "sim": 0.45049586198513053
+    },
+    {
+     "text": "DAMASCUS, Syria (AP) — A Syrian court on Tuesday sentenced ousted President Bashar Assad and his brother in absentia for murder, torture and crimes against humanity committed before and during the country’s 14-year civil war that left about half a million people dead.",
+     "entail": 0.5883559569462046,
+     "contradict": 0.034396905458853,
+     "sim": 0.4453397078334317
+    },
+    {
+     "text": "Even though Assad is unlikely to ever face justice, the verdicts will be popular among many Syrians, especially those who have expressed frustration that the new government hasn’t moved with enough speed or strength against Assad-era figures.",
+     "entail": 0.02614024042298616,
+     "contradict": 0.7895337568431167,
+     "sim": 0.4058319739037596
+    },
+    {
+     "text": "Former Syrian President Assad sentenced to death in absentia for war crimes",
+     "entail": 0.32792519277556664,
+     "contradict": 0.07668210202547501,
+     "sim": 0.37558088293923114
+    },
+    {
+     "text": "“Bashar Assad used state agencies to commit war crimes and crimes against humanity,” said judge Fakhareddine al-Aryan during a court session that was aired live on state TV — a contrast with Assad-era trials, which were conducted in secret.",
+     "entail": 0.0038633613687458004,
+     "contradict": 0.49172252899344454,
+     "sim": 0.3569846479270039
+    },
+    {
+     "text": "The protests were met by a brutal government crackdown in 2011 that spiraled into the civil war that ended with Assad’s ouster in a lightning rebel offensive.",
+     "entail": 0.0016221458831440956,
+     "contradict": 0.9578809198235188,
+     "sim": 0.33818109124313245
+    }
+   ]
+  },
+  {
+   "support": 0.7682762352414133,
+   "refute": 0.0007157994849827542,
+   "stance": "supports",
+   "quote": "DAMASCUS, Aug 11 (Reuters) - Bashar al-Assad's 24-year rule of Syria ended abruptly in December 2024 following a lightning advance by rebel forces who struck while the Russian and Iranian allies who ...",
+   "quoteProb": 0.9726421496116348,
+   "supQuote": "DAMASCUS, Aug 11 (Reuters) - Bashar al-Assad's 24-year rule of Syria ended abruptly in December 2024 following a lightning advance by rebel forces who struck while the Russian and Iranian allies who ...",
+   "refQuote": "DAMASCUS, Aug 11 (Reuters) - Bashar al-Assad's 24-year rule of Syria ended abruptly in December 2024 following a lightning advance by rebel forces who struck while the Russian and Iranian allies who ...",
+   "read": false,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Assad ruled Syria with iron fist before defeat in civil war",
+   "url": "https://www.reuters.com/world/assad-ruled-syria-with-iron-fist-before-defeat-civil-war-2026-08-11/",
+   "date": "Tue, 11 Aug 2026 07:37:00 GMT",
+   "words": 0,
+   "maxSim": 0.6972194537601663,
+   "allSents": [
+    {
+     "text": "DAMASCUS, Aug 11 (Reuters) - Bashar al-Assad's 24-year rule of Syria ended abruptly in December 2024 following a lightning advance by rebel forces who struck while the Russian and Iranian allies who ...",
+     "entail": 0.9726421496116348,
+     "contradict": 0.001032827206422564,
+     "sim": 0.6972194537601663
+    },
+    {
+     "text": "Assad ruled Syria with iron fist before defeat in civil war.",
+     "entail": 0.7722482258572719,
+     "contradict": 0.005257358924404811,
+     "sim": 0.3703303295847264
+    }
+   ]
+  },
+  {
+   "support": 0.03283799379004125,
+   "refute": 0.00637499098931937,
+   "stance": "neutral",
+   "quote": "Syria's Bashar al-Assad, 8 other officials sentenced to death.",
+   "quoteProb": 0.0386732214545863,
+   "supQuote": "Syria's Bashar al-Assad, 8 other officials sentenced to death.",
+   "refQuote": "Syria's Bashar al-Assad, 8 other officials sentenced to death.",
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "UPI",
+   "title": "Syria's Bashar al-Assad, 8 other officials sentenced to death",
+   "url": "https://www.upi.com/Top_News/World-News/2026/08/11/Syria-Assad-receives-death-sentence/6761786444656/",
+   "date": "Tue, 11 Aug 2026 02:45:00 GMT",
+   "words": 0,
+   "maxSim": 0.438754832059407,
+   "allSents": [
+    {
+     "text": "Syria's Bashar al-Assad, 8 other officials sentenced to death.",
+     "entail": 0.09755067487170471,
+     "contradict": 0.13596476831413284,
+     "sim": 0.438754832059407
+    },
+    {
+     "text": "11 (UPI) --A court in Damascus on Tuesday sentenced the exiled former dictator Bashar al-Assad and eight ex-officials to death after finding them guilty of premeditated murder, torture, arbitrary ...",
+     "entail": 0.05021522251667333,
+     "contradict": 0.02774407150954337,
+     "sim": 0.406866175430375
+    }
+   ]
+  },
+  {
+   "support": 0.006721772666692538,
+   "refute": 0.00436611691670608,
+   "stance": "neutral",
+   "quote": "Syrian Court Sentences Bashar al-Assad to Death in Absentia for War Crimes.",
+   "quoteProb": 0.00896236355559005,
+   "supQuote": "Syrian Court Sentences Bashar al-Assad to Death in Absentia for War Crimes.",
+   "refQuote": "Syrian Court Sentences Bashar al-Assad to Death in Absentia for War Crimes.",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "nytimes.com",
+   "title": "Syrian Court Sentences Bashar al-Assad to Death in Absentia for War Crimes",
+   "url": "https://www.nytimes.com/2026/08/11/world/middleeast/syria-bashar-al-assad-death-sentence.html",
+   "date": "Tue, 11 Aug 2026 04:41:00 GMT",
+   "words": 0,
+   "maxSim": 0.4636043846360486,
+   "allSents": [
+    {
+     "text": "Syrian Court Sentences Bashar al-Assad to Death in Absentia for War Crimes.",
+     "entail": 0.01917324680163461,
+     "contradict": 0.04005209066151137,
+     "sim": 0.4636043846360486
+    }
+   ]
+  },
+  {
+   "support": 0.06568671191206309,
+   "refute": 0.0011100478744729826,
+   "stance": "neutral",
+   "quote": "Former Syrian President Assad sentenced to death in absentia for crimes against humanity.",
+   "quoteProb": 0.08327105688154314,
+   "supQuote": "Former Syrian President Assad sentenced to death in absentia for crimes against humanity.",
+   "refQuote": "DAMASCUS, Syria (TNND) — Former Syrian President Bashar Assad and his younger brother were sentenced to death in absentia by a Syrian court on Tuesday for crimes against humanity and war crimes during ...",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WBFF",
+   "title": "Former Syrian President Assad sentenced to death in absentia for crimes against humanity",
+   "url": "https://foxbaltimore.com/news/nation-world/former-syrian-president-bashar-assad-sentenced-to-death-in-absentia-crimes-against-humanity-war-crimes-civil-deaths-damascus-atef-nejib-reaction-courthouse-victims-human-rights",
+   "date": "Tue, 11 Aug 2026 01:46:00 GMT",
+   "words": 0,
+   "maxSim": 0.42253786641046964,
+   "allSents": [
+    {
+     "text": "DAMASCUS, Syria (TNND) — Former Syrian President Bashar Assad and his younger brother were sentenced to death in absentia by a Syrian court on Tuesday for crimes against humanity and war crimes during ...",
+     "entail": 0.03694194361198096,
+     "contradict": 0.17495765260040727,
+     "sim": 0.42253786641046964
+    },
+    {
+     "text": "Former Syrian President Assad sentenced to death in absentia for crimes against humanity.",
+     "entail": 0.4487842504227114,
+     "contradict": 0.029993365983139487,
+     "sim": 0.3649418286873669
+    }
+   ]
+  },
+  {
+   "support": 0.34294589469129966,
+   "refute": 0.005437595873427451,
+   "stance": "neutral",
+   "quote": "Ousted dictator Bashar al-Assad sentenced to death almost two years after fleeing Syria.",
+   "quoteProb": 0.4391420821535365,
+   "supQuote": "Ousted dictator Bashar al-Assad sentenced to death almost two years after fleeing Syria.",
+   "refQuote": "In December 2024, Syria’s 14-year civil war came to an end and ...",
+   "read": false,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Ousted dictator Bashar al-Assad sentenced to death almost two years after fleeing Syria",
+   "url": "https://www.msn.com/en-nz/politics/government/ousted-dictator-bashar-al-assad-sentenced-to-death-almost-two-years-after-fleeing-syria/ar-AA29RBvR",
+   "date": "Tue, 11 Aug 2026 11:15:00 GMT",
+   "words": 0,
+   "maxSim": 0.5456700993671932,
+   "allSents": [
+    {
+     "text": "In December 2024, Syria’s 14-year civil war came to an end and ...",
+     "entail": 0.06067860567158352,
+     "contradict": 0.0151987328181517,
+     "sim": 0.5456700993671932
+    },
+    {
+     "text": "Ousted dictator Bashar al-Assad sentenced to death almost two years after fleeing Syria.",
+     "entail": 0.729407284244529,
+     "contradict": 0.008763756197957228,
+     "sim": 0.51071866441933
+    },
+    {
+     "text": "Former Syrian dictator Bashar al-Assad has been sentenced to death for crimes against humanity and war crimes during his time in office.",
+     "entail": 0.143400426028459,
+     "contradict": 0.0134237363308023,
+     "sim": 0.4326709190029218
+    }
+   ]
+  },
+  {
+   "support": 0.1432529580952182,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "A drone view shows the site of a mass grave from the rule of Syria's Bashar al-Assad, according to residents, after the ousting of ...",
+   "quoteProb": 0.1910039441269576,
+   "supQuote": "A drone view shows the site of a mass grave from the rule of Syria's Bashar al-Assad, according to residents, after the ousting of ...",
+   "refQuote": "A drone view shows the site of a mass grave from the rule of Syria's Bashar al-Assad, according to residents, after the ousting of ...",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "Exclusive-Assad government secretly moved mass grave to cover up killings, Reuters investigation finds",
+   "url": "https://www.yahoo.com/news/articles/exclusive-assad-government-secretly-moved-173228737.html",
+   "date": "Tue, 14 Oct 2025 10:31:00 GMT",
+   "words": 0,
+   "maxSim": 0.38891524668376554,
+   "allSents": [
+    {
+     "text": "A drone view shows the site of a mass grave from the rule of Syria's Bashar al-Assad, according to residents, after the ousting of ...",
+     "entail": 0.7518550860258829,
+     "contradict": 0.004037871107423022,
+     "sim": 0.38891524668376554
+    }
+   ]
+  },
+  {
+   "support": 0.15000695901104252,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Few women lawmakers elected in Syria’s first parliamentary election since ousting of Bashar al-Assad.",
+   "quoteProb": 0.1573962156172289,
+   "supQuote": "Few women lawmakers elected in Syria’s first parliamentary election since ousting of Bashar al-Assad.",
+   "refQuote": "Just seven women have been elected in Syria’s first elections since the ousting of Bashar al-Assad, in an indirect parliamentary election marred by concerns about representation of minorities and the ...",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNN",
+   "title": "Few women lawmakers elected in Syria’s first parliamentary election since ousting of Bashar al-Assad",
+   "url": "https://www.cnn.com/2025/10/04/middleeast/syria-elections-first-post-assad-intl-hnk",
+   "date": "Fri, 03 Oct 2025 17:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4021970981008199,
+   "allSents": [
+    {
+     "text": "Just seven women have been elected in Syria’s first elections since the ousting of Bashar al-Assad, in an indirect parliamentary election marred by concerns about representation of minorities and the ...",
+     "entail": 0.4378178739794395,
+     "contradict": 0.004285641669213509,
+     "sim": 0.4021970981008199
+    },
+    {
+     "text": "Few women lawmakers elected in Syria’s first parliamentary election since ousting of Bashar al-Assad.",
+     "entail": 0.7078567274072693,
+     "contradict": 0.001553992580692857,
+     "sim": 0.3778246124294225
+    }
+   ]
+  },
+  {
+   "support": 0.010161971101459466,
+   "refute": 0.004073086502978262,
+   "stance": "neutral",
+   "quote": "Syria’s interim leader has called days of violent clashes between pro-government forces and supporters of ousted former President Bashar al-Assad “expected challenges” as a monitor said the death toll ...",
+   "quoteProb": 0.013549294801945956,
+   "supQuote": "Syria’s interim leader has called days of violent clashes between pro-government forces and supporters of ousted former President Bashar al-Assad “expected challenges” as a monitor said the death toll ...",
+   "refQuote": "Syria’s interim leader has called days of violent clashes between pro-government forces and supporters of ousted former President Bashar al-Assad “expected challenges” as a monitor said the death toll ...",
+   "read": false,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNN",
+   "title": "Syria’s interim president calls clashes ‘expected challenges’ as death toll tops 600",
+   "url": "https://www.cnn.com/2025/03/09/middleeast/syria-president-violence-assad-intl",
+   "date": "Sun, 09 Mar 2025 03:57:00 GMT",
+   "words": 0,
+   "maxSim": 0.4983145239951809,
+   "allSents": [
+    {
+     "text": "Syria’s interim leader has called days of violent clashes between pro-government forces and supporters of ousted former President Bashar al-Assad “expected challenges” as a monitor said the death toll ...",
+     "entail": 0.02391278805578719,
+     "contradict": 0.020803734966090837,
+     "sim": 0.4983145239951809
+    }
+   ]
+  },
+  {
+   "support": 0.7155165203063393,
+   "refute": 0.0753570493575706,
+   "stance": "supports",
+   "quote": "After al-Assad fell in December 2024, the new Syrian government uncovered a network of tunnels around Al-Qusayr in Homs province linking Syrian territory to Lebanon, which Damascus said Hezbollah used for weapons smuggling throughout the war.",
+   "quoteProb": 0.8410528636344261,
+   "supQuote": "After al-Assad fell in December 2024, the new Syrian government uncovered a network of tunnels around Al-Qusayr in Homs province linking Syrian territory to Lebanon, which Damascus said Hezbollah used for weapons smuggling throughout the war.",
+   "refQuote": "Moscow and Tehran-backed war criminals Bashar and Maher al-Assad fled to Russia after opposition fighters led by interim President Ahmed al-Sharaa marched into Damascus in December 2024, effectively ending the war in the country.",
+   "read": true,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Euronews (Spain)",
+   "title": "Syria sentences Bashar al-Assad to death in absentia for war crimes and crimes against humanity",
+   "url": "https://www.euronews.com/2026/08/11/syria-sentences-bashar-al-assad-to-death-in-absentia-for-war-crimes-and-crimes-against-hum",
+   "date": "Tue, 11 Aug 2026 08:13:00 GMT",
+   "words": 1240,
+   "maxSim": 0.5993436940856653,
+   "allSents": [
+    {
+     "text": "After al-Assad fell in December 2024, the new Syrian government uncovered a network of tunnels around Al-Qusayr in Homs province linking Syrian territory to Lebanon, which Damascus said Hezbollah used for weapons smuggling throughout the war.",
+     "entail": 0.9833796672122566,
+     "contradict": 0.0006491055855156879,
+     "sim": 0.5993436940856653
+    },
+    {
+     "text": "Moscow and Tehran-backed war criminals Bashar and Maher al-Assad fled to Russia after opposition fighters led by interim President Ahmed al-Sharaa marched into Damascus in December 2024, effectively ending the war in the country.",
+     "entail": 0.07462730945960529,
+     "contradict": 0.1842934705955608,
+     "sim": 0.5751768773925005
+    },
+    {
+     "text": "Syria sentences Bashar al-Assad to death in absentia for war crimes and crimes against humanity",
+     "entail": 0.024514751431473417,
+     "contradict": 0.05284716022356913,
+     "sim": 0.5076906788736156
+    },
+    {
+     "text": "The Kremlin sided with al-Assad during the war, providing diplomatic and military support to his forces between September 2015 and December 2024.",
+     "entail": 0.002290149388176987,
+     "contradict": 0.03746352695769565,
+     "sim": 0.5018936758790304
+    },
+    {
+     "text": "A Syrian court sentenced ousted dictator Bashar al-Assad to death in absentia for crimes against humanity and war crimes during the country's 14-year war that left about half a million people dead and millions displaced or seeking refuge abroad.",
+     "entail": 0.6598139270604307,
+     "contradict": 0.015004118124355533,
+     "sim": 0.4797743526590697
+    },
+    {
+     "text": "After al-Assad's fall, the new Syrian authorities began destroying production facilities they found on former Fourth Division bases, although UN experts reported in late 2025 that significant stockpiles remained in circulation across the region.",
+     "entail": 0.0025908795003797822,
+     "contradict": 0.002939891252936045,
+     "sim": 0.4269845305073664
+    },
+    {
+     "text": "Years of well-documented atrocities The al-Assad regime's documented atrocities over 14 years include the use of chemical weapons, most notably a sarin attack on the Ghouta suburb of Damascus in August 2013 that killed an estimated 1,400 people, according to US intelligence reports.",
+     "entail": 0.0002806775680243034,
+     "contradict": 0.10295747869975447,
+     "sim": 0.4151530703422416
+    }
+   ]
+  },
+  {
+   "support": 0.3219192590599743,
+   "refute": 0.006626751521451806,
+   "stance": "neutral",
+   "quote": "Deposed Syrian Dictator Bashar Al-Assad Poisoned While Under Russian Protection, Report Claims",
+   "quoteProb": 0.3944053910650484,
+   "supQuote": "Deposed Syrian Dictator Bashar Al-Assad Poisoned While Under Russian Protection, Report Claims",
+   "refQuote": "Deposed Syrian dictator Bashar al-Assad was the target of a poisoning operation in Russia last month and nearly died under the watch of his longtime patron Vladimir Putin, according to the UK-based Syrian Observatory for Human Rights.",
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Yeshiva World News",
+   "title": "Deposed Syrian Dictator Bashar Al-Assad Poisoned While Under Russian Protection, Report Claims",
+   "url": "https://www.theyeshivaworld.com/news/general/2456449/deposed-syrian-dictator-bashar-al-assad-poisoned-while-under-russian-protection-report-claims.html",
+   "date": "Fri, 03 Oct 2025 03:19:00 GMT",
+   "words": 346,
+   "maxSim": 0.4915453319482946,
+   "allSents": [
+    {
+     "text": "Deposed Syrian Dictator Bashar Al-Assad Poisoned While Under Russian Protection, Report Claims",
+     "entail": 0.7206747638727615,
+     "contradict": 0.009999600774676239,
+     "sim": 0.4915453319482946
+    },
+    {
+     "text": "Deposed Syrian dictator Bashar al-Assad was the target of a poisoning operation in Russia last month and nearly died under the watch of his longtime patron Vladimir Putin, according to the UK-based Syrian Observatory for Human Rights.",
+     "entail": 0.26854258134657427,
+     "contradict": 0.1493903563460592,
+     "sim": 0.43614713123829746
+    }
+   ]
+  },
+  {
+   "support": 0.12982625617883395,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The choice of cabinet officials was seen as a litmus test for whether the rebels who ousted Bashar al-Assad would deliver on a pledge to create a government representative of all Syrians.",
+   "quoteProb": 0.16072492373724212,
+   "supQuote": "The choice of cabinet officials was seen as a litmus test for whether the rebels who ousted Bashar al-Assad would deliver on a pledge to create a government representative of all Syrians.",
+   "refQuote": "The choice of cabinet officials was seen as a litmus test for whether the rebels who ousted Bashar al-Assad would deliver on a pledge to create a government representative of all Syrians.",
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "nytimes.com",
+   "title": "Syria’s Leader Announces New Government After Ousting Dictator",
+   "url": "https://www.nytimes.com/2025/03/29/world/middleeast/syria-government-al-shara.html",
+   "date": "Sat, 29 Mar 2025 15:58:00 GMT",
+   "words": 0,
+   "maxSim": 0.4016489462361789,
+   "allSents": [
+    {
+     "text": "The choice of cabinet officials was seen as a litmus test for whether the rebels who ousted Bashar al-Assad would deliver on a pledge to create a government representative of all Syrians.",
+     "entail": 0.5534117705197901,
+     "contradict": 0.019247446625526632,
+     "sim": 0.4016489462361789
+    },
+    {
+     "text": "Syria’s Leader Announces New Government After Ousting Dictator.",
+     "entail": 0.14725164005701225,
+     "contradict": 0.5864263219746095,
+     "sim": 0.38825428851747745
+    }
+   ]
+  },
+  {
+   "support": 0.0021622000829473517,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "What is the 'endgame' in Syria, as Israeli rivals look for new government?.",
+   "quoteProb": 0.002699380107056266,
+   "supQuote": "What is the 'endgame' in Syria, as Israeli rivals look for new government?.",
+   "refQuote": "What is the 'endgame' in Syria, as Israeli rivals look for new government?.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Al Jazeera on MSN",
+   "title": "What is the 'endgame' in Syria, as Israeli rivals look for new government?",
+   "url": "https://www.msn.com/en-us/news/other/what-is-the-endgame-in-syria-as-israeli-rivals-look-for-new-government/ar-AA2hHNEI",
+   "date": "Wed, 18 Nov 2026 05:42:56 GMT",
+   "words": 0,
+   "maxSim": 0.3727991004447068,
+   "allSents": [
+    {
+     "text": "What is the 'endgame' in Syria, as Israeli rivals look for new government?.",
+     "entail": 0.012977949338636198,
+     "contradict": 0.06334123965033024,
+     "sim": 0.3727991004447068
+    },
+    {
+     "text": "As Israel intensifies its incursions into southern Syria, analysts say there will be little change in the future.",
+     "entail": 0.0034351343063189154,
+     "contradict": 0.49508161244820753,
+     "sim": 0.35610581320290297
+    }
+   ]
+  },
+  {
+   "support": 0.03771095145325957,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "How Syria’s Dictator Buried His Victims.",
+   "quoteProb": 0.049029366617413125,
+   "supQuote": "How Syria’s Dictator Buried His Victims.",
+   "refQuote": "A cemetery near Damascus was transformed into an industrial-scale mass grave for Syrians who opposed President Bashar al-Assad.",
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "nytimes.com",
+   "title": "How Syria’s Dictator Buried His Victims",
+   "url": "https://www.nytimes.com/interactive/2025/07/03/world/middleeast/syria-mass-grave-assad-regime.html",
+   "date": "Thu, 03 Jul 2025 08:39:00 GMT",
+   "words": 0,
+   "maxSim": 0.39592134748963165,
+   "allSents": [
+    {
+     "text": "A cemetery near Damascus was transformed into an industrial-scale mass grave for Syrians who opposed President Bashar al-Assad.",
+     "entail": 0.013703905550552342,
+     "contradict": 0.28441558420219787,
+     "sim": 0.39592134748963165
+    },
+    {
+     "text": "How Syria’s Dictator Buried His Victims.",
+     "entail": 0.5116383962970074,
+     "contradict": 0.04465262792862297,
+     "sim": 0.3335398563522449
+    }
+   ]
+  },
+  {
+   "support": 0.05377858878980179,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Syria imposes curfew after its worst clashes since the Assad regime ouster.",
+   "quoteProb": 0.07121202747241,
+   "supQuote": "Syria imposes curfew after its worst clashes since the Assad regime ouster.",
+   "refQuote": "DAMASCUS, Syria — Syria's new government sent in security reinforcements and imposed curfews on a key coastal area after some of the biggest clashes since the fall of the regime with fighters loyal to ...",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NPR",
+   "title": "Syria imposes curfew after its worst clashes since the Assad regime ouster",
+   "url": "https://www.npr.org/2025/03/07/g-s1-52583/syria-clashes-alewite-assad-loyalists-latakia-tartous-curfew",
+   "date": "Fri, 07 Mar 2025 11:02:00 GMT",
+   "words": 0,
+   "maxSim": 0.35977083885026273,
+   "allSents": [
+    {
+     "text": "DAMASCUS, Syria — Syria's new government sent in security reinforcements and imposed curfews on a key coastal area after some of the biggest clashes since the fall of the regime with fighters loyal to ...",
+     "entail": 0.00865631919585715,
+     "contradict": 0.9593096531517671,
+     "sim": 0.35977083885026273
+    },
+    {
+     "text": "Syria imposes curfew after its worst clashes since the Assad regime ouster.",
+     "entail": 0.7893350448838191,
+     "contradict": 0.0016435298680854732,
+     "sim": 0.33157621060523423
+    }
+   ]
+  },
+  {
+   "support": 0.0016057529950974044,
+   "refute": 0.008541975645276962,
+   "stance": "neutral",
+   "quote": "Bashar Assad",
+   "quoteProb": 0.011389300860369283,
+   "supQuote": "Bashar Assad",
+   "refQuote": "Bashar Assad",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Jerusalem Post",
+   "title": "Bashar Assad",
+   "url": "https://www.jpost.com/tags/bashar-assad",
+   "date": "Wed, 04 Nov 2026 08:42:00 GMT",
+   "words": 589,
+   "maxSim": 0.49257985059489173,
+   "allSents": [
+    {
+     "text": "Bashar Assad",
+     "entail": 0.0038911204645622408,
+     "contradict": 0.0470762922506107,
+     "sim": 0.49257985059489173
+    }
+   ]
+  },
+  {
+   "support": 0.7458307846156897,
+   "refute": 0.010839171812944637,
+   "stance": "supports",
+   "quote": "ON DECEMBER 8, 2024, the government of Bashar al-Assad collapsed as the army of the former al-Qaida leader Ahmad al-Sharaa entered Damascus and seized the institutions of the Syrian state.The Syrian Arab Army, which had remained loyal to the Assad government, appeared to dissolve.",
+   "quoteProb": 0.9815735036891401,
+   "supQuote": "ON DECEMBER 8, 2024, the government of Bashar al-Assad collapsed as the army of the former al-Qaida leader Ahmad al-Sharaa entered Damascus and seized the institutions of the Syrian state.The Syrian Arab Army, which had remained loyal to the Assad government, appeared to dissolve.",
+   "refQuote": "But there is a very clear indication of the kind of violence experienced in the country by those who had either been part of the Assad government in even the most modest capacity and to those communities (Alawites, Christians) seen to have benefited by it.When Assad left Syria in December, Alawite residents from the village of Anz rushed to safety elsewhere and waited to see what might happen.",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Morning Star",
+   "title": "Syria after Bashar al-Assad",
+   "url": "https://morningstaronline.co.uk/article/syria-after-bashar-al-assad",
+   "date": "Thu, 04 Sep 2025 16:59:00 GMT",
+   "words": 1390,
+   "maxSim": 0.7805797520119896,
+   "allSents": [
+    {
+     "text": "ON DECEMBER 8, 2024, the government of Bashar al-Assad collapsed as the army of the former al-Qaida leader Ahmad al-Sharaa entered Damascus and seized the institutions of the Syrian state.The Syrian Arab Army, which had remained loyal to the Assad government, appeared to dissolve.",
+     "entail": 0.9815735036891401,
+     "contradict": 0.0005580816706629634,
+     "sim": 0.7805797520119896
+    },
+    {
+     "text": "Syria after Bashar al-Assad",
+     "entail": 0.02898906223415169,
+     "contradict": 0.00811493726870689,
+     "sim": 0.5798996006021852
+    },
+    {
+     "text": "But there is a very clear indication of the kind of violence experienced in the country by those who had either been part of the Assad government in even the most modest capacity and to those communities (Alawites, Christians) seen to have benefited by it.When Assad left Syria in December, Alawite residents from the village of Anz rushed to safety elsewhere and waited to see what might happen.",
+     "entail": 0.10295390215796957,
+     "contradict": 0.34748013957845547,
+     "sim": 0.4312327100301433
+    },
+    {
+     "text": "Rebel forces took over military functions, rebranding themselves as the General Security forces.Between December 2024 and January 2025, leading figures from the former al-Qaida-affiliated Hay’at Tahrir al-Sham took over the ministries of defence and interior.",
+     "entail": 0.0030039485703268346,
+     "contradict": 0.37340518430076985,
+     "sim": 0.41475500037460616
+    },
+    {
+     "text": "Talks via the United Arab Emirates (UAE) led to the return of the archive of the Israeli/Mossad spy Eli Cohen, who had been executed in Damascus in 1965 under the presidency of Amin al-Hafez.Sharaa told the media in August 2025 that “chances are high” that his government will seek a security pact with Israel.",
+     "entail": 0.000389146027985602,
+     "contradict": 0.9753790504336041,
+     "sim": 0.3414461303913404
+    }
+   ]
+  },
+  {
+   "support": 0.013211608798198656,
+   "refute": 0.011812818102405134,
+   "stance": "neutral",
+   "quote": "Bashar al Assad sentenced to death in absentia by Syrian court for war crimes.",
+   "quoteProb": 0.014356732831760775,
+   "supQuote": "Bashar al Assad sentenced to death in absentia by Syrian court for war crimes.",
+   "refQuote": "Bashar al Assad sentenced to death in absentia by Syrian court for war crimes.",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sky",
+   "title": "Bashar al Assad sentenced to death in absentia by Syrian court for war crimes",
+   "url": "https://news.sky.com/story/bashar-al-assad-sentenced-to-death-in-absentia-by-syrian-court-for-war-crimes-13571874",
+   "date": "Tue, 11 Aug 2026 05:18:00 GMT",
+   "words": 0,
+   "maxSim": 0.4818450026221026,
+   "allSents": [
+    {
+     "text": "Bashar al Assad sentenced to death in absentia by Syrian court for war crimes.",
+     "entail": 0.027362276893378897,
+     "contradict": 0.06964216455524827,
+     "sim": 0.4818450026221026
+    },
+    {
+     "text": "Former Syrian president Bashar al Assad has been sentenced to death in absentia for crimes against humanity and war crimes, following a ruling by a court in the country.",
+     "entail": 0.02571956616166514,
+     "contradict": 0.06681646499999395,
+     "sim": 0.43877265093718404
+    }
+   ]
+  },
+  {
+   "support": 0.20833662468831832,
+   "refute": 0.13580549671279873,
+   "stance": "neutral",
+   "quote": "One year after Syria ouster, al-Assad lives under strict Russian supervision in Moscow exile.",
+   "quoteProb": 0.2771897159559978,
+   "supQuote": "One year after Syria ouster, al-Assad lives under strict Russian supervision in Moscow exile.",
+   "refQuote": "Bashar al-Assad is living in Moscow under tight restrictions imposed by Russia nearly a year after fleeing Syria, with his ...",
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "One year after Syria ouster, al-Assad lives under strict Russian supervision in Moscow exile",
+   "url": "https://uk.news.yahoo.com/one-syria-ouster-al-assad-110014490.html",
+   "date": "Tue, 09 Dec 2025 20:53:00 GMT",
+   "words": 0,
+   "maxSim": 0.48137175698572376,
+   "allSents": [
+    {
+     "text": "Bashar al-Assad is living in Moscow under tight restrictions imposed by Russia nearly a year after fleeing Syria, with his ...",
+     "entail": 0.0034298218211390283,
+     "contradict": 0.8848596831694293,
+     "sim": 0.48137175698572376
+    },
+    {
+     "text": "One year after Syria ouster, al-Assad lives under strict Russian supervision in Moscow exile.",
+     "entail": 0.7559731541035228,
+     "contradict": 0.00605003562448568,
+     "sim": 0.42833312936839263
+    }
+   ]
+  },
+  {
+   "support": 0.4582858101920578,
+   "refute": 0.024330531696365332,
+   "stance": "supports",
+   "quote": "In aftermath of Assad's fall, al-Sharaa vowed to govern for all Syrianspublished at 16:58 GMT 8 December 2025Jeremy BowenInternational Editor, in Damascus We've just heard the Syrian president vow to build a Syria for all Syrians during a speech in Damascus, he told our international editor similar in the immediate aftermath of Assad's fall.",
+   "quoteProb": 0.45880756550156904,
+   "supQuote": "In aftermath of Assad's fall, al-Sharaa vowed to govern for all Syrianspublished at 16:58 GMT 8 December 2025Jeremy BowenInternational Editor, in Damascus We've just heard the Syrian president vow to build a Syria for all Syrians during a speech in Damascus, he told our international editor similar in the immediate aftermath of Assad's fall.",
+   "refQuote": "Image source, Getty ImagesImage caption, Among the scenes of jubilation in December 2024, students in Syria toppled a statue of the late president Hafez al-Assad, father of Bashar al-Assad Al-Sharaa set to address Syriapublished at 14:53 GMT 8 December 2025 As a reminder, we're due to hear from President Ahmed al-Sharaa who will give a speech at the palace outside Damascus.",
+   "read": true,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Victory only the start, Syrian president says year after toppling of Assad regime",
+   "url": "https://www.bbc.com/news/live/cm2vk47mg5vt",
+   "date": "Mon, 08 Dec 2025 09:28:00 GMT",
+   "words": 3438,
+   "maxSim": 0.6486369322766912,
+   "allSents": [
+    {
+     "text": "How has Syria changed since Assad's fall?published at 15:13 GMT 8 December 2025 While we're waiting for Ahmed al-Sharaa to begin his speech in Damascus, we've taken a look at the ways life in Syria has altered since the downfall of Bashar al-Assad a year ago.People have returned from exile: Prominent figures, including journalists and activists, have been able to return to Syria.",
+     "entail": 0.04211915433276161,
+     "contradict": 0.018252864776297468,
+     "sim": 0.6486369322766912
+    },
+    {
+     "text": "Image source, Getty ImagesImage caption, Among the scenes of jubilation in December 2024, students in Syria toppled a statue of the late president Hafez al-Assad, father of Bashar al-Assad Al-Sharaa set to address Syriapublished at 14:53 GMT 8 December 2025 As a reminder, we're due to hear from President Ahmed al-Sharaa who will give a speech at the palace outside Damascus.",
+     "entail": 0.46984538066810355,
+     "contradict": 0.05080531309403651,
+     "sim": 0.5841780980767914
+    },
+    {
+     "text": "Less than two hours later, they declare that Bashar al-Assad has fled.",
+     "entail": 0.3660086226263151,
+     "contradict": 0.0007950847798924007,
+     "sim": 0.5580403967079931
+    },
+    {
+     "text": "In aftermath of Assad's fall, al-Sharaa vowed to govern for all Syrianspublished at 16:58 GMT 8 December 2025Jeremy BowenInternational Editor, in Damascus We've just heard the Syrian president vow to build a Syria for all Syrians during a speech in Damascus, he told our international editor similar in the immediate aftermath of Assad's fall.",
+     "entail": 0.752445175306696,
+     "contradict": 0.012474090641973043,
+     "sim": 0.5134144163527872
+    },
+    {
+     "text": "Victory only the start, Syrian president says year after toppling of Assad regime",
+     "entail": 0.8420820496998024,
+     "contradict": 0.0006845197883623474,
+     "sim": 0.48982970905177214
+    },
+    {
+     "text": "Syrians have more freedom after Assad, but could they soon lose it?",
+     "entail": 0.04513030527413804,
+     "contradict": 0.5100820445359497,
+     "sim": 0.45917532711252623
+    },
+    {
+     "text": "\"After one year of a new government, Syria is still at a crossroads,\" he declared.",
+     "entail": 0.048348063873884996,
+     "contradict": 0.023578747736657777,
+     "sim": 0.40340198015377615
+    }
+   ]
+  },
+  {
+   "support": 0.23155331451655126,
+   "refute": 0.012712066552222963,
+   "stance": "neutral",
+   "quote": "Ousted Syrian dictator Bashar al-Assad sentenced to death in absentia",
+   "quoteProb": 0.27418585989711786,
+   "supQuote": "Ousted Syrian dictator Bashar al-Assad sentenced to death in absentia",
+   "refQuote": "Ousted Syrian dictator Bashar al-Assad sentenced to death in absentia",
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Ousted Syrian dictator Bashar al-Assad sentenced to death in absentia",
+   "url": "https://www.bbc.co.uk/news/articles/ce34dkpnyg7o",
+   "date": "Tue, 11 Aug 2026 02:43:00 GMT",
+   "words": 642,
+   "maxSim": 0.48923700516847296,
+   "allSents": [
+    {
+     "text": "Ousted Syrian dictator Bashar al-Assad sentenced to death in absentia",
+     "entail": 0.5071156715810207,
+     "contradict": 0.05606078244468969,
+     "sim": 0.48923700516847296
+    },
+    {
+     "text": "\"God willing we will see Bashar al-Assad and all his aides hanging on the gallows.\"Another woman told the BBC everyone is feeling a mix of \"victory and liberation.\"\"The voices of the victims are finally heard.",
+     "entail": 0.23523382858300998,
+     "contradict": 0.10547234794783036,
+     "sim": 0.45422733902575413
+    },
+    {
+     "text": "The second son of Hafez al-Assad, he was not destined to be Syria's ruler until his brother, Basil, died in a car crash in 1994.Part of the Alawite minority, he continued to favour their dominance in many roles in the military, security and intelligence agencies.",
+     "entail": 0.00044134689677814096,
+     "contradict": 0.9191773631064105,
+     "sim": 0.38277258005550086
+    }
+   ]
+  },
+  {
+   "support": 0.3726539020256411,
+   "refute": 0.03947232459662938,
+   "stance": "neutral",
+   "quote": "The court said Assad had been sentenced to death for crimes of “premeditated and intentional murder of more than one person and of children” as well as “torture, arbitrary arrest and crimes against humanity”.‌He fled his homeland in December 2024 after his blood-soaked regime was toppled in a lightning uprising by rebel forces.",
+   "quoteProb": 0.49097206570248486,
+   "supQuote": "The court said Assad had been sentenced to death for crimes of “premeditated and intentional murder of more than one person and of children” as well as “torture, arbitrary arrest and crimes against humanity”.‌He fled his homeland in December 2024 after his blood-soaked regime was toppled in a lightning uprising by rebel forces.",
+   "refQuote": "Syria court sentences Bashar al-Assad to death for crimes against humanity",
+   "read": true,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Syria court sentences Bashar al-Assad to death for crimes against humanity",
+   "url": "https://www.mirror.co.uk/news/world-news/bashar-al-ashad-sentenced-death-37536358",
+   "date": "Tue, 11 Aug 2026 15:12:00 GMT",
+   "words": 443,
+   "maxSim": 0.4856774663182423,
+   "allSents": [
+    {
+     "text": "Syria court sentences Bashar al-Assad to death for crimes against humanity",
+     "entail": 0.033363196790238796,
+     "contradict": 0.2392373276961635,
+     "sim": 0.4856774663182423
+    },
+    {
+     "text": "The court said Assad had been sentenced to death for crimes of “premeditated and intentional murder of more than one person and of children” as well as “torture, arbitrary arrest and crimes against humanity”.‌He fled his homeland in December 2024 after his blood-soaked regime was toppled in a lightning uprising by rebel forces.",
+     "entail": 0.9840521863046962,
+     "contradict": 0.0007869248907520108,
+     "sim": 0.47462511174449246
+    },
+    {
+     "text": "He was convicted of crimes including murder, “the intentional killing of children under 15” and “torture leading to death”.‌Assad’s Syria was almost destroyed by civil war which raged from 2011 until 2024, first triggered by the Arab Spring uprisings.",
+     "entail": 0.008474301831292346,
+     "contradict": 0.004520041246822415,
+     "sim": 0.470726289416759
+    },
+    {
+     "text": "His regime is accused of killing between 350,000 and 580,000 from 2011 to 2021, according to figures from the UN and Global Centre For The Responsibility To Protect.‌Assad’s government allegedly used chemical weapons including sarin, chlorine, and mustard gas on his own people.",
+     "entail": 0.0005897573218543463,
+     "contradict": 0.32479671934876003,
+     "sim": 0.4127460728673157
+    },
+    {
+     "text": "He went on to become Isis’ beheader-in-chief, recording vile videos of his killings, before he was killed by a US missile in 2015.Article continues belowWhen Assad fled Damascus, taking as much of his fortune with him as possible, it ended his family’s five-decade iron grip on Syria.",
+     "entail": 0.0011859006591349805,
+     "contradict": 0.04087006301217096,
+     "sim": 0.39959254626718316
+    }
+   ]
+  },
+  {
+   "support": 0.00004373592210533058,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "France’s highest court upholds some of Bashar Assad’s legal protections.",
+   "quoteProb": 0.00005831456280710745,
+   "supQuote": "France’s highest court upholds some of Bashar Assad’s legal protections.",
+   "refQuote": "France’s highest court upholds some of Bashar Assad’s legal protections.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Irish News",
+   "title": "France’s highest court upholds some of Bashar Assad’s legal protections",
+   "url": "https://www.irishnews.com/news/world/frances-highest-court-upholds-some-of-bashar-assads-legal-protections-CUKG7PO5IJON5C6UBUUY4UY4MI/",
+   "date": "Fri, 25 Jul 2025 09:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.33935219822122786,
+   "allSents": [
+    {
+     "text": "France’s highest court upholds some of Bashar Assad’s legal protections.",
+     "entail": 0.0005186520170422837,
+     "contradict": 0.990366406914004,
+     "sim": 0.33935219822122786
+    }
+   ]
+  },
+  {
+   "support": 0.2058280644401999,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Syrians celebrate death sentences for Bashar Assad, former regime officials.",
+   "quoteProb": 0.22080071396810977,
+   "supQuote": "Syrians celebrate death sentences for Bashar Assad, former regime officials.",
+   "refQuote": "Syrians celebrate death sentences for Bashar Assad, former regime officials.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Middle East Monitor",
+   "title": "Syrians celebrate death sentences for Bashar Assad, former regime officials",
+   "url": "https://www.middleeastmonitor.com/20260811-syrians-celebrate-death-sentences-for-bashar-assad-former-regime-officials/",
+   "date": "Tue, 11 Aug 2026 07:56:00 GMT",
+   "words": 0,
+   "maxSim": 0.40328513539832267,
+   "allSents": [
+    {
+     "text": "Syrians celebrate death sentences for Bashar Assad, former regime officials.",
+     "entail": 0.748222380604958,
+     "contradict": 0.003535456761801101,
+     "sim": 0.40328513539832267
+    },
+    {
+     "text": "Syrians gathered outside the Palace of Justice in Damascus on Tuesday, to celebrate death sentences issued against ousted Syrian president Bashar al-Assad and his brother as well as other former ...",
+     "entail": 0.6609693762402898,
+     "contradict": 0.008662638850292032,
+     "sim": 0.38520597560830183
+    }
+   ]
+  },
+  {
+   "support": 0.4830352722449504,
+   "refute": 0.27021280985459617,
+   "stance": "supports",
+   "quote": "Who Is Bashar Al-Assad? The Legacy and Downfall of the Syrian Dictator",
+   "quoteProb": 0.6430014447120732,
+   "supQuote": "Who Is Bashar Al-Assad? The Legacy and Downfall of the Syrian Dictator",
+   "refQuote": "The fall of Bashar al‑Assad marks the end of one of the Middle East's longest modern‑day dynasties, spanning nearly 60 years of family rule in Syria.From Accidental Heir To Syrian PresidentAssad's father, Hafez al‑Assad, ruled Syria from 1971 until his death in 2000.",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "IBTimes UK",
+   "title": "Who Is Bashar Al-Assad? The Legacy and Downfall of the Syrian Dictator",
+   "url": "https://www.ibtimes.co.uk/bashar-al-assad-sentenced-death-syrian-dynasty-end-1813646",
+   "date": "Tue, 11 Aug 2026 11:58:00 GMT",
+   "words": 532,
+   "maxSim": 0.5800093924307941,
+   "allSents": [
+    {
+     "text": "Who Is Bashar Al-Assad? The Legacy and Downfall of the Syrian Dictator",
+     "entail": 0.803724845425848,
+     "contradict": 0.0009836614379025934,
+     "sim": 0.5800093924307941
+    },
+    {
+     "text": "That changed in late 2024, when forces led by Ahmed al‑Sharaa launched a rapid offensive.Damascus fell after an 11‑day campaign, forcing Assad and members of his family to flee to Russia.",
+     "entail": 0.003167347618199771,
+     "contradict": 0.0013029885424133483,
+     "sim": 0.5772960500093802
+    },
+    {
+     "text": "Bashar returned to Syria and entered politics, eventually becoming president in 2000 following his father's death.Initially portrayed by some as a potential moderniser, Assad soon consolidated power around the ruling Ba'ath Party and the country's military, security and intelligence services.",
+     "entail": 0.0002668323803164493,
+     "contradict": 0.21034857780931546,
+     "sim": 0.5456175291333578
+    },
+    {
+     "text": "The fall of Bashar al‑Assad marks the end of one of the Middle East's longest modern‑day dynasties, spanning nearly 60 years of family rule in Syria.From Accidental Heir To Syrian PresidentAssad's father, Hafez al‑Assad, ruled Syria from 1971 until his death in 2000.",
+     "entail": 0.001406259948324127,
+     "contradict": 0.8815574922852419,
+     "sim": 0.5326157986785903
+    },
+    {
+     "text": "Bashar al-Assad has been sentenced to death in absentia by a Syrian court, which convicted the former president of war crimes and crimes against humanity committed during the country's 14‑year civil war.The ruling is the first conviction against Assad, who ruled Syria for 24 years and was long seen as likely to hold power for life.",
+     "entail": 0.0019487240660072613,
+     "contradict": 0.032318916883804824,
+     "sim": 0.5103094139537282
+    },
+    {
+     "text": "He fled Damascus in 2024, when his regime was toppled, and was granted refuge in Moscow.Six former security and military officials were also sentenced to death in absentia, including Assad's younger brother Maher.",
+     "entail": 0.006349994952607427,
+     "contradict": 0.00098634457253899,
+     "sim": 0.47289213667845664
+    },
+    {
+     "text": "As a member of Syria's Alawite minority, he continued a system in which many key positions across the security apparatus were held by members of that community.The Uprising That Changed SyriaThe defining period of Assad's presidency began in March 2011, when anti‑government protests erupted in the southern city of Deraa.The detention and alleged torture of teenagers accused of writing anti‑government graffiti helped trigger demonstrations.",
+     "entail": 0.00047249982216949506,
+     "contradict": 0.01897315405137656,
+     "sim": 0.43087830285415696
+    }
+   ]
+  },
+  {
+   "support": 0.49309437140409784,
+   "refute": 0.03959890278112862,
+   "stance": "supports",
+   "quote": "He was subsequently placed on US sanctions lists targeting officials from Assad's government.Assad, who had ruled Syria since succeeding his father in 2000, was ousted when rebel forces seized Damascus in December 2024, ending more than five decades of Assad family rule.He fled to Russia with members of his family, where they were granted asylum.",
+   "quoteProb": 0.5834279929145263,
+   "supQuote": "He was subsequently placed on US sanctions lists targeting officials from Assad's government.Assad, who had ruled Syria since succeeding his father in 2000, was ousted when rebel forces seized Damascus in December 2024, ending more than five decades of Assad family rule.He fled to Russia with members of his family, where they were granted asylum.",
+   "refQuote": "09:43, Tue, Aug 11, 2026 Updated: 11:49, Tue, Aug 11, 2026 Bashar al-Assad fled to Russia in late 2024 (Image: Getty)Syria’s ex-president Bashar al-Assad and Atef Najib, the former head of political security in southern Syria’s Deraa province, have been sentenced to death.",
+   "read": true,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "Ousted ex-president of Syria Bashar al-Assad sentenced to death",
+   "url": "https://www.express.co.uk/news/world/2237973/syria-bashar-al-assad-sentenced-death",
+   "date": "Tue, 11 Aug 2026 02:43:00 GMT",
+   "words": 593,
+   "maxSim": 0.6307162825317923,
+   "allSents": [
+    {
+     "text": "09:43, Tue, Aug 11, 2026 Updated: 11:49, Tue, Aug 11, 2026 Bashar al-Assad fled to Russia in late 2024 (Image: Getty)Syria’s ex-president Bashar al-Assad and Atef Najib, the former head of political security in southern Syria’s Deraa province, have been sentenced to death.",
+     "entail": 0.00911306685100577,
+     "contradict": 0.07357856823844966,
+     "sim": 0.6307162825317923
+    },
+    {
+     "text": "He was subsequently placed on US sanctions lists targeting officials from Assad's government.Assad, who had ruled Syria since succeeding his father in 2000, was ousted when rebel forces seized Damascus in December 2024, ending more than five decades of Assad family rule.He fled to Russia with members of his family, where they were granted asylum.",
+     "entail": 0.7743769717296192,
+     "contradict": 0.002797115897808962,
+     "sim": 0.5636955965567922
+    },
+    {
+     "text": "Ousted ex-president of Syria Bashar al-Assad sentenced to death",
+     "entail": 0.40601542780317346,
+     "contradict": 0.014080321633834717,
+     "sim": 0.4914526446102618
+    },
+    {
+     "text": "The Syrian Arab News Agency (SANA), the country's state news agency, announced the verdict in a breaking news update on Tuesday.The Fourth Criminal Court in Damascus sentenced Assad to death in absentia after convicting him of the premeditated murder of more than one person, including children, as well as torture, arbitrary arrest and crimes against humanity.",
+     "entail": 0.023289900891577866,
+     "contradict": 0.4969861925472569,
+     "sim": 0.33316506675341084
+    }
+   ]
+  },
+  {
+   "support": 0.20616569795221995,
+   "refute": 0.11773401946077217,
+   "stance": "neutral",
+   "quote": "Now Maher could be one of those pursued by the new leaders of Syria after HTS has vowed to track Assad’s kill squads, mass murderers and prison torturers even if they are abroad.Syrians celebrating the toppling of Bashar al-Assad’s appalling regime say anything is better than him - even though the country could still descend into a cauldron of violence.",
+   "quoteProb": 0.23328092191567582,
+   "supQuote": "Now Maher could be one of those pursued by the new leaders of Syria after HTS has vowed to track Assad’s kill squads, mass murderers and prison torturers even if they are abroad.Syrians celebrating the toppling of Bashar al-Assad’s appalling regime say anything is better than him - even though the country could still descend into a cauldron of violence.",
+   "refQuote": "Bashar al-Assad's secret family lairs exposed as new Syrian government takes shape",
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Bashar al-Assad's secret family lairs exposed as new Syrian government takes shape",
+   "url": "https://www.mirror.co.uk/news/world-news/bashar-al-assads-secret-family-34297157",
+   "date": "Tue, 10 Dec 2024 16:00:00 GMT",
+   "words": 947,
+   "maxSim": 0.513875834617828,
+   "allSents": [
+    {
+     "text": "Bashar al-Assad's secret family lairs exposed as new Syrian government takes shape",
+     "entail": 0.20426341853773286,
+     "contradict": 0.5016584723430546,
+     "sim": 0.513875834617828
+    },
+    {
+     "text": "It is believed Israel has bombed Syria 350 times in just 48 hours in a desperate bid to destroy any chance of jihad against it.‌Life in Damascus is slowly returning to normal after jihadi-led Syrian insurgents ousted President Bashar Assad over the weekend.",
+     "entail": 0.40772549612366743,
+     "contradict": 0.042416485780483196,
+     "sim": 0.4041561462809553
+    },
+    {
+     "text": "Now Maher could be one of those pursued by the new leaders of Syria after HTS has vowed to track Assad’s kill squads, mass murderers and prison torturers even if they are abroad.Syrians celebrating the toppling of Bashar al-Assad’s appalling regime say anything is better than him - even though the country could still descend into a cauldron of violence.",
+     "entail": 0.796320317602153,
+     "contradict": 0.00877771100614719,
+     "sim": 0.40253200987806337
+    },
+    {
+     "text": "Cameras have revealed the labyrinth of escape tunnels beneath the home of Bashar al-Assad’s hated brother Maher’s home and witnesses saw abandoned tanks in the grounds.‌And as Syria faces a new dawn the focus is switching the macabre personalities involved in Assad’s cruel war on his own people - the latest being Maher.",
+     "entail": 0.021301574828785724,
+     "contradict": 0.4371306810965121,
+     "sim": 0.3872902563164562
+    },
+    {
+     "text": "There can be no one more unjust than Bashar.",
+     "entail": 0.006737492498138829,
+     "contradict": 0.0046934630606376634,
+     "sim": 0.3833459257976743
+    },
+    {
+     "text": "A man who spent 32 years in a Syrian prison has finally returned to his home in Lebanon after an offensive by insurgents toppled the government of Bashar Assad.‌In 1992, Suheil Hamwi worked as a merchant, selling various goods in the town of Chekka in northern Lebanon.",
+     "entail": 0.0008757725415931363,
+     "contradict": 0.9346816361389649,
+     "sim": 0.3743597329727463
+    },
+    {
+     "text": "New PM Mohammed al-Bashir led the so-called \"salvation government\" in areas controlled by rebel groups - led by Hayat Tahrir al-Sham, or HTS, which led the Turkish-sponsored rebellion.But there are fears for the western-backed Kurdish Syrian Democratic Forces who defeated Islamic State in 2018 and have now been driven out of Deir el-Zour by Sharaa’s fighters.",
+     "entail": 0.00012119407221684948,
+     "contradict": 0.9882959552549718,
+     "sim": 0.35704220004912757
+    }
+   ]
+  },
+  {
+   "support": 0.6351225362535616,
+   "refute": 0.0002718528412566236,
+   "stance": "supports",
+   "quote": "ABNA24 - Over the past 15 years, Turkey has been one of the key Syria developments actors and after fall of Bashar al-Assad government in December 2024, it pushed further to maintain its role in this country's equations.",
+   "quoteProb": 0.8465677833501138,
+   "supQuote": "ABNA24 - Over the past 15 years, Turkey has been one of the key Syria developments actors and after fall of Bashar al-Assad government in December 2024, it pushed further to maintain its role in this country's equations.",
+   "refQuote": "ABNA24 - Over the past 15 years, Turkey has been one of the key Syria developments actors and after fall of Bashar al-Assad government in December 2024, it pushed further to maintain its role in this country's equations.",
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AhluBayt News Agency",
+   "title": "Turkey Discontent with Israeli and American Actions in Syria: Turkish Politician",
+   "url": "https://en.abna24.com/news/1895583/Turkey-Discontent-with-Israeli-and-American-Actions-in-Syria",
+   "date": "Sat, 28 Nov 2026 02:29:00 GMT",
+   "words": 1209,
+   "maxSim": 0.5988350624832045,
+   "allSents": [
+    {
+     "text": "ABNA24 - Over the past 15 years, Turkey has been one of the key Syria developments actors and after fall of Bashar al-Assad government in December 2024, it pushed further to maintain its role in this country's equations.",
+     "entail": 0.9915125812560659,
+     "contradict": 0.000608052665918698,
+     "sim": 0.5988350624832045
+    },
+    {
+     "text": "Concerning Syria, I should tell you that although we are not in power at present and sit in the opposition, we know full well that the Turkish government, too, is unhappy with the current situation vis-à-vis Israel's and America's actions in Syria, a situation in which Turkey appears effectively hand-tied or displays a kind of impotence.",
+     "entail": 0.005476702391832705,
+     "contradict": 0.037885194276072655,
+     "sim": 0.3502817603851399
+    }
+   ]
+  },
+  {
+   "support": 0.00010622377332046112,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "A pair of US lawmakers aim to counter normalisation with Bashar al-Assad's government with sweeping new legislation, as Syria continues to be welcomed back to the world stage.",
+   "quoteProb": 0.00014163169776061483,
+   "supQuote": "A pair of US lawmakers aim to counter normalisation with Bashar al-Assad's government with sweeping new legislation, as Syria continues to be welcomed back to the world stage.",
+   "refQuote": "A pair of US lawmakers aim to counter normalisation with Bashar al-Assad's government with sweeping new legislation, as Syria continues to be welcomed back to the world stage.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Middle East Eye",
+   "title": "New sanctions bill targets US allies normalising Assad government",
+   "url": "https://www.middleeasteye.net/news/new-sanctions-bill-targets-us-allies-normalising-bashar-assad-government",
+   "date": "Wed, 27 Sep 2023 08:01:00 GMT",
+   "words": 0,
+   "maxSim": 0.340778697963543,
+   "allSents": [
+    {
+     "text": "A pair of US lawmakers aim to counter normalisation with Bashar al-Assad's government with sweeping new legislation, as Syria continues to be welcomed back to the world stage.",
+     "entail": 0.0012156124813139638,
+     "contradict": 0.9815988089638967,
+     "sim": 0.340778697963543
+    }
+   ]
+  },
+  {
+   "support": 0.06800428813414164,
+   "refute": 0.0042028595180371485,
+   "stance": "neutral",
+   "quote": "Rebels say Damascus is ‘free’ of the ‘tyrant’ Bashar al-Assad after lightning advance across the country This live blog is now closed.",
+   "quoteProb": 0.07171456596603364,
+   "supQuote": "Rebels say Damascus is ‘free’ of the ‘tyrant’ Bashar al-Assad after lightning advance across the country This live blog is now closed.",
+   "refQuote": "Rebels say Damascus is ‘free’ of the ‘tyrant’ Bashar al-Assad after lightning advance across the country This live blog is now closed.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Syrian rebels say Bashar al-Assad has fled Damascus and claim to have captured capital – as it happened",
+   "url": "https://www.theguardian.com/world/live/2024/dec/07/syria-rebels-reach-damascus-bashar-al-assad",
+   "date": "Sun, 08 Dec 2024 01:23:00 GMT",
+   "words": 0,
+   "maxSim": 0.49384561683828093,
+   "allSents": [
+    {
+     "text": "Syrian rebels say Bashar al-Assad has fled Damascus and claim to have captured capital – as it happened.",
+     "entail": 0.10268846646179083,
+     "contradict": 0.01029546770963195,
+     "sim": 0.49384561683828093
+    },
+    {
+     "text": "Rebels say Damascus is ‘free’ of the ‘tyrant’ Bashar al-Assad after lightning advance across the country This live blog is now closed.",
+     "entail": 0.17654330635517573,
+     "contradict": 0.0643832802372802,
+     "sim": 0.442175303081809
+    },
+    {
+     "text": "You can read the latest coverage here: Syrian rebels claim to ...",
+     "entail": 0.008056474012977387,
+     "contradict": 0.06532875905626867,
+     "sim": 0.33253616068472847
+    }
+   ]
+  },
+  {
+   "support": 0.10481640647640143,
+   "refute": 0.01736290636493193,
+   "stance": "neutral",
+   "quote": "Exiled figures close to Syria's former strongman Bashar al-Assad are plotting to \"undermine the fledgling government that ousted them\" and seize control of coastal areas, The New York Times (NYT) reported.",
+   "quoteProb": 0.13915841093109013,
+   "supQuote": "Exiled figures close to Syria's former strongman Bashar al-Assad are plotting to \"undermine the fledgling government that ousted them\" and seize control of coastal areas, The New York Times (NYT) reported.",
+   "refQuote": "Exiled figures close to Syria's former strongman Bashar al-Assad are plotting to \"undermine the fledgling government that ousted them\" and seize control of coastal areas, The New York Times (NYT) reported.",
+   "read": true,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Middle East Eye",
+   "title": "Exiled Assad loyalists plot to destabilise Syria's new government, report says",
+   "url": "https://www.middleeasteye.net/news/exiled-assad-loyalists-plot-destabilise-syria-new-government",
+   "date": "Fri, 26 Dec 2025 04:43:00 GMT",
+   "words": 748,
+   "maxSim": 0.4691125565011152,
+   "allSents": [
+    {
+     "text": "Exiled figures close to Syria's former strongman Bashar al-Assad are plotting to \"undermine the fledgling government that ousted them\" and seize control of coastal areas, The New York Times (NYT) reported.",
+     "entail": 0.288006076151775,
+     "contradict": 0.14141317497522374,
+     "sim": 0.4691125565011152
+    },
+    {
+     "text": "Exiled Assad loyalists plot to destabilise Syria's new government, report says",
+     "entail": 0.006049921628481484,
+     "contradict": 0.9190052141728227,
+     "sim": 0.40357780278794364
+    },
+    {
+     "text": "Others cautioned that resentment towards Assad's rule remains strong after years of war.",
+     "entail": 0.000951601049784379,
+     "contradict": 0.9566896502741411,
+     "sim": 0.350003469495448
+    },
+    {
+     "text": "Since the new government seized power, Israeli authorities have sought to exploit Syria’s political transition by weakening the central control and encouraging fragmentation.",
+     "entail": 0.015290383444463122,
+     "contradict": 0.6869133401523907,
+     "sim": 0.33155328836298537
+    }
+   ]
+  },
+  {
+   "support": 0.0006096858339285084,
+   "refute": 0.0008836819107488924,
+   "stance": "neutral",
+   "quote": "In power since 2000, the despot drove his nation into decades of despair BASHAR al-Assad’s 24-year rule over Syria has finally crumbled, marking the end of a regime infamous for its heinous crimes and ...",
+   "quoteProb": 0.0011782425476651898,
+   "supQuote": "In power since 2000, the despot drove his nation into decades of despair BASHAR al-Assad’s 24-year rule over Syria has finally crumbled, marking the end of a regime infamous for its heinous crimes and ...",
+   "refQuote": "In power since 2000, the despot drove his nation into decades of despair BASHAR al-Assad’s 24-year rule over Syria has finally crumbled, marking the end of a regime infamous for its heinous crimes and ...",
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Sun",
+   "title": "Inside depraved world of Assad from gassing children to mass murder as tyrant’s brutal 24-year reign ends",
+   "url": "https://www.thesun.co.uk/news/32187408/inside-bashar-al-assad-rule-syria-ends/",
+   "date": "Sun, 08 Dec 2024 12:51:00 GMT",
+   "words": 0,
+   "maxSim": 0.5989162910854126,
+   "allSents": [
+    {
+     "text": "In power since 2000, the despot drove his nation into decades of despair BASHAR al-Assad’s 24-year rule over Syria has finally crumbled, marking the end of a regime infamous for its heinous crimes and ...",
+     "entail": 0.0009518385725989251,
+     "contradict": 0.0019756320799809842,
+     "sim": 0.5989162910854126
+    }
+   ]
+  },
+  {
+   "support": 0.007712784431452705,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Syrian rebel fighters set fire to tomb of Bashar al-Assad's father.",
+   "quoteProb": 0.010283712575270273,
+   "supQuote": "Syrian rebel fighters set fire to tomb of Bashar al-Assad's father.",
+   "refQuote": "Syrian rebel fighters set fire to tomb of Bashar al-Assad's father.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Syrian rebel fighters set fire to tomb of Bashar al-Assad's father",
+   "url": "https://www.bbc.co.uk/news/live/c8781yyqddrt?page=3",
+   "date": "Tue, 10 Dec 2024 15:55:00 GMT",
+   "words": 0,
+   "maxSim": 0.3815694668236458,
+   "allSents": [
+    {
+     "text": "Syrian rebel fighters set fire to tomb of Bashar al-Assad's father.",
+     "entail": 0.0441255722453884,
+     "contradict": 0.013054294563847017,
+     "sim": 0.3815694668236458
+    }
+   ]
+  },
+  {
+   "support": 0.3996300512115989,
+   "refute": 0.0006056460620224017,
+   "stance": "neutral",
+   "quote": "Syria marks one year since Assad’s fall - survivors demand truth and justice",
+   "quoteProb": 0.47020242927024725,
+   "supQuote": "Syria marks one year since Assad’s fall - survivors demand truth and justice",
+   "refQuote": "Syria marks one year since Assad’s fall - survivors demand truth and justice",
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Amnesty UK",
+   "title": "Syria marks one year since Assad’s fall - survivors demand truth and justice",
+   "url": "https://www.amnesty.org.uk/latest/syria-marks-one-year-assads-fall-survivors-demand-truth-and-justice/",
+   "date": "Mon, 08 Dec 2025 08:00:00 GMT",
+   "words": 1674,
+   "maxSim": 0.506950421497473,
+   "allSents": [
+    {
+     "text": "Syria marks one year since Assad’s fall - survivors demand truth and justice",
+     "entail": 0.7952187246286715,
+     "contradict": 0.002786167342685062,
+     "sim": 0.506950421497473
+    },
+    {
+     "text": "The vast majority were forcibly disappeared by the Assad government, vanishing into its notorious network of detention facilities, but thousands of others were also abducted by armed opposition groups.",
+     "entail": 0.8011592280384898,
+     "contradict": 0.00687511992963855,
+     "sim": 0.3820929456476524
+    },
+    {
+     "text": "They also expressed their anguish at seeing former suspects of crimes roaming free, the lack of guidance regarding the legal status of the disappeared, delays in uncovering the truth about what happened to their loved ones, and the financial struggles they continued to face.Since its establishment at the end of March, the new Syrian government has taken some key first steps towards truth, justice and reparation.",
+     "entail": 0.00036960827785669474,
+     "contradict": 0.9934308320266556,
+     "sim": 0.3556332458705453
+    }
+   ]
+  },
+  {
+   "support": 0.1576877171527564,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Germany deports second Syrian offender since Assad's fall.",
+   "quoteProb": 0.21025028953700853,
+   "supQuote": "Germany deports second Syrian offender since Assad's fall.",
+   "refQuote": "Germany deports second Syrian offender since Assad's fall.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "InfoMigrants",
+   "title": "Germany deports second Syrian offender since Assad's fall",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQUFQcy1iS2JwUE80ZTFLaUZTZWJaOFFpX3FZRXFUMWZHVHQxajA1TGtLQU5kbnB1YW5zU3BBSkVfcUNKZG5oaGkzalRubktMSXRuZGFwWmJYT2F1VW9MNS1fZ2tqVW1zSHA4c2FlUUxJTkRSd3FnTkhCRDVWdU43ZlRFbFhDcEpPTFdSNVl1RkZucVZFWjRfTGR3WWZ6aHAw?oc=5",
+   "date": "Thu, 08 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3924393060501568,
+   "allSents": [
+    {
+     "text": "Germany deports second Syrian offender since Assad's fall.",
+     "entail": 0.7960639741066959,
+     "contradict": 0.0016490426339751145,
+     "sim": 0.3924393060501568
+    }
+   ]
+  },
+  {
+   "support": 0.018389385593294554,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Syrian people must not be failed again.",
+   "quoteProb": 0.024519180791059407,
+   "supQuote": "Syrian people must not be failed again.",
+   "refQuote": "Syrian people must not be failed again.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Al Jazeera",
+   "title": "Syrian people must not be failed again",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHp0X2c0TDduOGdLQmdXSWNXRWRuT2Zsd3FCQUZIaldzUUV4QXVvLXFRNWo3QWloVG1fWk1FaUg0TEVFVHlMV01GLUtnLW01c1BhS2FjS2luUjhoM0txVGp3MFVVUGJzMGJQdXBSeFdweC1LallIbFV4MlVQdXMtOHN5U2lNTXRFY3o40gGQAUFVX3lxTE1vNkVreV9kTGJYWm1JdkJVcGNiMHQ4S0tRYXZkTzYzblJKTy02VUZqX3BmbE1sYm1MSHZjd1laWmh1blBra1cxWHFsb0xOYVI0OXNfTVVVMW12eFV4VjFWWTJady1fMmtmeVFscExPWDZLeGM4N3F3WWpnRU0zRnc0VVk4Nlo0dXFMWG5WRXZyMg?oc=5",
+   "date": "Wed, 22 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37635830818323823,
+   "allSents": [
+    {
+     "text": "Syrian people must not be failed again.",
+     "entail": 0.11238742032205741,
+     "contradict": 0.0027563376087994867,
+     "sim": 0.37635830818323823
+    }
+   ]
+  },
+  {
+   "support": 0.3888503331885002,
+   "refute": 0.0001456932496603524,
+   "stance": "neutral",
+   "quote": "Syrians mark first Eid al-Fitr after the fall of Bashar al-Assad",
+   "quoteProb": 0.5182986476349215,
+   "supQuote": "Syrians mark first Eid al-Fitr after the fall of Bashar al-Assad",
+   "refQuote": "Syrians mark first Eid al-Fitr after the fall of Bashar al-Assad",
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Middle East Eye",
+   "title": "Syrians mark first Eid al-Fitr after the fall of Bashar al-Assad",
+   "url": "https://www.middleeasteye.net/news/syrians-mark-first-eid-al-fitr-after-assad-fall",
+   "date": "Mon, 08 Dec 2025 08:00:00 GMT",
+   "words": 621,
+   "maxSim": 0.5196385367149259,
+   "allSents": [
+    {
+     "text": "Syrians mark first Eid al-Fitr after the fall of Bashar al-Assad",
+     "entail": 0.8259230342062959,
+     "contradict": 0.0005848871509512142,
+     "sim": 0.5196385367149259
+    },
+    {
+     "text": "Despite ongoing security concerns, this Eid carries a sense of renewal for Syria's population Thousands of worshippers performed Eid prayers at the Tomb of the Unknown Soldier in Damascus on Monday (MEE/Ayah El-Khaldi) Published date: 31 March 2025 13:19 BST | Last update: 1 year 8 months ago Syrians across the country gathered in mosques and public spaces on Monday morning to mark the first Eid al-Fitr since the fall of Bashar al-Assad.",
+     "entail": 0.002730305421707005,
+     "contradict": 0.006083847047170091,
+     "sim": 0.36478632237490727
+    }
+   ]
+  },
+  {
+   "support": 0.23687941468342966,
+   "refute": 0.000021549590358654333,
+   "stance": "neutral",
+   "quote": "UNSC delegation visits Syria on first trip a year after al-Assad’s fall.",
+   "quoteProb": 0.3158392195779062,
+   "supQuote": "UNSC delegation visits Syria on first trip a year after al-Assad’s fall.",
+   "refQuote": "UNSC delegation visits Syria on first trip a year after al-Assad’s fall.",
+   "read": false,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Al Jazeera",
+   "title": "UNSC delegation visits Syria on first trip a year after al-Assad’s fall",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSktZRlpaSXZ1bUpKaWRwWVZRT0VTblh6bk5zdWVSaF9VUEhqdngxbGFIbWp6UFBGN3BBck1xc2RuN2N3NElJaThZZ3U4LTZsbHdNQUhHNHB4VGhHSmVUalp1cGRTWWJLZlpoZ2g2Qks5cVdwWXMtTzZSOWxxdlByNVczQlY4RnpkRGtYX2JsdWgxdDUyODZlbGtYcXBiT0JxdmZfTEhwdHhrLWt4Nkw5TdIBtgFBVV95cUxNWlV4SDYwdFdtekVKeXpQeFROSFY5aFZMU3JsN1J3a0ZyZkxUVzB4N1BUYmUzbHpfXzctSUN1c1B2YzJQc0ZpTzhoWEg3WlptV0VtS3lFS3dIMk5HeXY5aTBBSVJHS1pjbjA2WnJZVHdUZE9HSDk1LUR5OC16UFR6ZG5hYy1SZHAtNTUwcjE0LUdDNGpNMlduNXVGTmUzQzMzMkk3LTRUQlIzNGpsaXY3OFRYSEJBZw?oc=5",
+   "date": "Thu, 04 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4372163352320718,
+   "allSents": [
+    {
+     "text": "UNSC delegation visits Syria on first trip a year after al-Assad’s fall.",
+     "entail": 0.8056163769809644,
+     "contradict": 0.0005006777590740728,
+     "sim": 0.4372163352320718
+    }
+   ]
+  },
+  {
+   "support": 0.19409466394443242,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Syria to mark first anniversary of Assad's fall with holiday.",
+   "quoteProb": 0.2587928852592432,
+   "supQuote": "Syria to mark first anniversary of Assad's fall with holiday.",
+   "refQuote": "Syria to mark first anniversary of Assad's fall with holiday.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Arab",
+   "title": "Syria to mark first anniversary of Assad's fall with holiday",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWUdtV3NiWlQ1UTJwUlBZTE9wVlV6dU5ZMHp6V1VDcC15WXlUZ0p3OXBOa3NlVGZRYlo2S2paNEVXME9KN3JOR01nSTBfd09Yb0xoMW5GSUtrTkl6ZEhhSTFZVDVKeV9QaGVuaVo5d2tOdmVsdDg3c3pZMTR4akpiS1UtONIBiAFBVV95cUxObUZZSXAtZ1psVlQ1VnpfazVtVkZOcUZ0SHBMdTJ1b0llQ0ZaTHNuTzhFRVJsa3dvMG45V3NOTmhrNW9QV25CN1N4YlNlczF0RG5KbkkwLWpUQVhadE5TVWsxMWczWUtuYWIwWEZzSGs3bzN6Z2RwRFFEZ05vYlM4ZDB6SW95ZGZp?oc=5",
+   "date": "Thu, 04 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41331149385186616,
+   "allSents": [
+    {
+     "text": "Syria to mark first anniversary of Assad's fall with holiday.",
+     "entail": 0.7993673612594718,
+     "contradict": 0.0008613938403003998,
+     "sim": 0.41331149385186616
+    }
+   ]
+  },
+  {
+   "support": 0.22511972114865786,
+   "refute": 0.00019355103606998064,
+   "stance": "neutral",
+   "quote": "Taking stock of Sharaa’s rule in Syria, one year after the fall of Assad.",
+   "quoteProb": 0.30015962819821046,
+   "supQuote": "Taking stock of Sharaa’s rule in Syria, one year after the fall of Assad.",
+   "refQuote": "Taking stock of Sharaa’s rule in Syria, one year after the fall of Assad.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "France 24",
+   "title": "Taking stock of Sharaa’s rule in Syria, one year after the fall of Assad",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSF9vdlRiUHQ4LWNyOG54WnFXb1dJSmdpRktUdXE3TWhERmZ1NW9DWWN5amhQT296a21nQ3RoTUgxS1E5eHNuMTNHUkQxTlpNMmFlSVJkcUc3eDVIckxSeDQ0T01kVEFmakZIMlAtY1FZbFhobkptZTVsOFdrTkNNUnVHSzlhZXNHdGdXSEI2UWxtdHdBT2o3TjhrbTB0akIxNnk4MjlVNmZ3S1pG?oc=5",
+   "date": "Mon, 08 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4305244462375222,
+   "allSents": [
+    {
+     "text": "Taking stock of Sharaa’s rule in Syria, one year after the fall of Assad.",
+     "entail": 0.8048750475309274,
+     "contradict": 0.007356245894626722,
+     "sim": 0.4305244462375222
+    }
+   ]
+  },
+  {
+   "support": 0.21066825570955894,
+   "refute": 0.000045570151258855836,
+   "stance": "neutral",
+   "quote": "Syria’s Hama full of ‘hope, joy’ one year after al-Assad forces’ exit.",
+   "quoteProb": 0.28089100761274527,
+   "supQuote": "Syria’s Hama full of ‘hope, joy’ one year after al-Assad forces’ exit.",
+   "refQuote": "Syria’s Hama full of ‘hope, joy’ one year after al-Assad forces’ exit.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Al Jazeera",
+   "title": "Syria’s Hama full of ‘hope, joy’ one year after al-Assad forces’ exit",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOell3eWZjZFU5S2Z6cFYxLUVNNEtPdE1ERlMyanQ1cXU4a1pEeDhoNko4LWVmbW9KaHItbTdkMkxoX0ltX3ZVdDVxYUJJU1J4MW5RcUd5TnY4cEJwWEZMZGdHTmdFUnNKNE56bXNjM0JMdEJnbFhPVXNGVV95SUNoQ3ZKUEF1el9neXpGeF9VS2RybTRaVkV1UFFJY2xCLWdqS2fSAacBQVVfeXFMTjRxckwzQ2FWcUkyX0Z6NnFJZTNseFZvd2xXbEdrSEE5UzJldXJEd2l3clM3MFlud1BYd1RjZEMwclhDSXA0VlJlbXE1ZllyNU02VEVhT25ub0lpaUxrNUtxR1ZaYTllVkpQTHl0SkhqODZjcVlDaTdhNm96cUhrV3NfTldaLWJpWFNmRDBoekxYTHVDSlJtelk2UUtmeldZQlB2XzQ2MWs?oc=5",
+   "date": "Fri, 05 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.42702184927046793,
+   "allSents": [
+    {
+     "text": "Syria’s Hama full of ‘hope, joy’ one year after al-Assad forces’ exit.",
+     "entail": 0.7739759201200508,
+     "contradict": 0.0025959059788145497,
+     "sim": 0.42702184927046793
+    }
+   ]
+  },
+  {
+   "support": 0.002874853075966139,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "As Syria marks 15 years since anti-Assad uprising, security issues remain.",
+   "quoteProb": 0.003833137434621519,
+   "supQuote": "As Syria marks 15 years since anti-Assad uprising, security issues remain.",
+   "refQuote": "As Syria marks 15 years since anti-Assad uprising, security issues remain.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Al Jazeera",
+   "title": "As Syria marks 15 years since anti-Assad uprising, security issues remain",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMTNOa1V5ZGZsUVNXRkhmMjVDeUpESnBXZ0xCd2FXVjhZYjNPM3p6X0xjQ0UyR19LdkgycEpSSTBZb29NT2RZUmlUZnZZaW1vNExjckJqc2E5cVNGQzBsaV9zNjNfMVdTVEJ5ZGZzWS1EUDBDdlNYOHBCd0k2ZmR6YlM3TnVwWFQ1RHVLRWtjQmVOZjZvelBQM0wxbWNvc09GZG96SUdHRWhqbERvdlViVnFneEtGR3B1?oc=5",
+   "date": "Sun, 15 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.39003490877256797,
+   "allSents": [
+    {
+     "text": "As Syria marks 15 years since anti-Assad uprising, security issues remain.",
+     "entail": 0.01490086590198548,
+     "contradict": 0.4218738968723411,
+     "sim": 0.39003490877256797
+    }
+   ]
+  },
+  {
+   "support": 0.0006509665644911917,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Claim checked: \"Image shows Bashar al-Assad in Russia\" — Multiple authors.",
+   "quoteProb": 0.000867955419321589,
+   "supQuote": "Claim checked: \"Image shows Bashar al-Assad in Russia\" — Multiple authors.",
+   "refQuote": "Claim checked: \"Image shows Bashar al-Assad in Russia\" — Multiple authors.",
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Posts falsely claim to show image of Assad in Moscow",
+   "url": "https://factcheck.afp.com/doc.afp.com.36PW3N9",
+   "date": "2024-12-10T17:06:00Z",
+   "words": 0,
+   "maxSim": 0.41427162218806063,
+   "rating": "False",
+   "claimText": "Image shows Bashar al-Assad in Russia",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Claim checked: \"Image shows Bashar al-Assad in Russia\" — Multiple authors.",
+     "entail": 0.0026584412730450958,
+     "contradict": 0.311068451122789,
+     "sim": 0.41427162218806063
+    }
+   ],
+   "fcSim": 0.4734055730720303,
+   "fcLink": {
+    "fwd": 0.0002961532078394696,
+    "back": 0.035283911519274624
+   }
+  },
+  {
+   "support": 0.00012856569120696696,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@thelevantfiles: #Syria: From #Bashar to al-#Jolani*https://www.thelevantfiles.org/2026/09/syria-from-bash…. #Syria: From #Bashar to al-#Jolani*https://www.thelevantfiles.org/2026/09/syria-from-bashar-to-al-jolani.html",
+   "quoteProb": 0.0001714209216092893,
+   "supQuote": "@thelevantfiles: #Syria: From #Bashar to al-#Jolani*https://www.thelevantfiles.org/2026/09/syria-from-bash…. #Syria: From #Bashar to al-#Jolani*https://www.thelevantfiles.org/2026/09/syria-from-bashar-to-al-jolani.html",
+   "refQuote": "@thelevantfiles: #Syria: From #Bashar to al-#Jolani*https://www.thelevantfiles.org/2026/09/syria-from-bash…. #Syria: From #Bashar to al-#Jolani*https://www.thelevantfiles.org/2026/09/syria-from-bashar-to-al-jolani.html",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@thelevantfiles: #Syria: From #Bashar to al-#Jolani*https://www.thelevantfiles.org/2026/09/syria-from-bash…",
+   "url": "https://mastodon.social/@thelevantfiles/117194314771579778",
+   "date": "2026-09-01T06:15:28.430Z",
+   "score": 1,
+   "words": 0,
+   "maxSim": 0.3324539542488608,
+   "allSents": [
+    {
+     "text": "@thelevantfiles: #Syria: From #Bashar to al-#Jolani*https://www.thelevantfiles.org/2026/09/syria-from-bash…. #Syria: From #Bashar to al-#Jolani*https://www.thelevantfiles.org/2026/09/syria-from-bashar-to-al-jolani.html",
+     "entail": 0.0018486906742760701,
+     "contradict": 0.82385202889468,
+     "sim": 0.3324539542488608
+    }
+   ]
+  },
+  {
+   "support": 0.2168813398373952,
+   "refute": 0.000005654702101975337,
+   "stance": "neutral",
+   "quote": "@Lon@tardigram.com: Condenan al expresidente sirio Bashar al-Assad a muerte en ausencia Condenan al expreside….",
+   "quoteProb": 0.2826503459688499,
+   "supQuote": "@Lon@tardigram.com: Condenan al expresidente sirio Bashar al-Assad a muerte en ausencia Condenan al expreside….",
+   "refQuote": "@Lon@tardigram.com: Condenan al expresidente sirio Bashar al-Assad a muerte en ausencia Condenan al expreside….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@Lon@tardigram.com: Condenan al expresidente sirio Bashar al-Assad a muerte en ausencia Condenan al expreside…",
+   "url": "https://tardigram.com/m/Actualidad/t/51381",
+   "date": "2026-08-11T11:26:05.000Z",
+   "score": 5,
+   "words": 0,
+   "maxSim": 0.42279533628340177,
+   "allSents": [
+    {
+     "text": "@Lon@tardigram.com: Condenan al expresidente sirio Bashar al-Assad a muerte en ausencia Condenan al expreside….",
+     "entail": 0.8056301166094815,
+     "contradict": 0.0008091623373619792,
+     "sim": 0.42279533628340177
+    },
+    {
+     "text": "Condenan al expresidente sirio Bashar al-Assad a muerte en ausencia Condenan al expresidente sirio Bashar al-Assad a muerte en... #tardigram #siria #bashar #al-asad #condena #muerte #Actualidad https://tardigram.com/m/Actualidad/t/51381",
+     "entail": 0.0752790117013016,
+     "contradict": 0.009976147813237454,
+     "sim": 0.39100826844333275
+    }
+   ]
+  },
+  {
+   "support": 0.014475586793069761,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@osazuwaakonedo: Video ~ Why I Fled Syria – Ousted President Al-Assad Speaks From MoscowWhy I Fled Syria -….",
+   "quoteProb": 0.01930078239075968,
+   "supQuote": "@osazuwaakonedo: Video ~ Why I Fled Syria – Ousted President Al-Assad Speaks From MoscowWhy I Fled Syria -….",
+   "refQuote": "@osazuwaakonedo: Video ~ Why I Fled Syria – Ousted President Al-Assad Speaks From MoscowWhy I Fled Syria -….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@osazuwaakonedo: Video ~ Why I Fled Syria – Ousted President Al-Assad Speaks From MoscowWhy I Fled Syria -…",
+   "url": "https://mastodon.social/@osazuwaakonedo/115343924440013972",
+   "date": "2025-10-09T11:16:52.676Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.40281945556244747,
+   "allSents": [
+    {
+     "text": "@osazuwaakonedo: Video ~ Why I Fled Syria – Ousted President Al-Assad Speaks From MoscowWhy I Fled Syria -….",
+     "entail": 0.06570034629937392,
+     "contradict": 0.021270234628963575,
+     "sim": 0.40281945556244747
+    }
+   ]
+  },
+  {
+   "support": 0.000464354635492615,
+   "refute": 0.10745013808670383,
+   "stance": "neutral",
+   "quote": "@naveed360: For years, the tentacles of #Bashar al-#Assad’s security state extended well beyond #Syri….",
+   "quoteProb": 0.12310797447537652,
+   "supQuote": "@naveed360: For years, the tentacles of #Bashar al-#Assad’s security state extended well beyond #Syri….",
+   "refQuote": "@naveed360: For years, the tentacles of #Bashar al-#Assad’s security state extended well beyond #Syri….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@naveed360: For years, the tentacles of #Bashar al-#Assad’s security state extended well beyond #Syri…",
+   "url": "https://mastodon.social/@naveed360/114880222792285889",
+   "date": "2025-07-19T13:51:27.046Z",
+   "score": 2,
+   "words": 0,
+   "maxSim": 0.4947152161814545,
+   "allSents": [
+    {
+     "text": "@naveed360: For years, the tentacles of #Bashar al-#Assad’s security state extended well beyond #Syri….",
+     "entail": 0.0009087586449919266,
+     "contradict": 0.4943088467136118,
+     "sim": 0.4947152161814545
+    },
+    {
+     "text": "For years, the tentacles of #Bashar al-#Assad’s security state extended well beyond #Syria’s borders, ensnaring not only political opponents, but also ordinary civilians caught up in its machinery of suspicion. #Sednayahttps://www.nytimes.com/2025/07/19/world/middleeast/lebanon-syrian-occupation-detainees.html",
+     "entail": 0.000732236467215032,
+     "contradict": 0.4233479677931855,
+     "sim": 0.4628559720524487
+    }
+   ]
+  },
+  {
+   "support": 0.0033363021806198743,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@naveed360: #Bashar al-#Assad’s intelligence forces initially used empty, existing tombs that had not…. #Bashar al-#Assad’s intelligence forces initially used empty, existing tombs that had not yet been taken for civilian burials, and then began dumping bodies into crudely dug pits.",
+   "quoteProb": 0.004448402907493165,
+   "supQuote": "@naveed360: #Bashar al-#Assad’s intelligence forces initially used empty, existing tombs that had not…. #Bashar al-#Assad’s intelligence forces initially used empty, existing tombs that had not yet been taken for civilian burials, and then began dumping bodies into crudely dug pits.",
+   "refQuote": "@naveed360: #Bashar al-#Assad’s intelligence forces initially used empty, existing tombs that had not…. #Bashar al-#Assad’s intelligence forces initially used empty, existing tombs that had not yet been taken for civilian burials, and then began dumping bodies into crudely dug pits.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@naveed360: #Bashar al-#Assad’s intelligence forces initially used empty, existing tombs that had not…",
+   "url": "https://mastodon.social/@naveed360/114791221914357500",
+   "date": "2025-07-03T20:37:21.419Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.39176347995434846,
+   "allSents": [
+    {
+     "text": "@naveed360: #Bashar al-#Assad’s intelligence forces initially used empty, existing tombs that had not…. #Bashar al-#Assad’s intelligence forces initially used empty, existing tombs that had not yet been taken for civilian burials, and then began dumping bodies into crudely dug pits.",
+     "entail": 0.016966891604341644,
+     "contradict": 0.07957476637448452,
+     "sim": 0.39176347995434846
+    }
+   ]
+  },
+  {
+   "support": 0.0004942380549699058,
+   "refute": 0.0791472218078965,
+   "stance": "neutral",
+   "quote": "For fans of #Iran, #Khamenei and #Bashar al-Assadhttps://www.nytimes.com/interactive/2025/07/03/world/middleeast/syria-mass-grave-assad-regime.html",
+   "quoteProb": 0.10552962907719533,
+   "supQuote": "For fans of #Iran, #Khamenei and #Bashar al-Assadhttps://www.nytimes.com/interactive/2025/07/03/world/middleeast/syria-mass-grave-assad-regime.html",
+   "refQuote": "For fans of #Iran, #Khamenei and #Bashar al-Assadhttps://www.nytimes.com/interactive/2025/07/03/world/middleeast/syria-mass-grave-assad-regime.html",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@naveed360: For fans of #Iran, #Khamenei and #Bashar al-Assadhttps://www.nytimes.com/interactive/2025…",
+   "url": "https://mastodon.social/@naveed360/114791204411356706",
+   "date": "2025-07-03T20:32:54.355Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.4655745434611588,
+   "allSents": [
+    {
+     "text": "For fans of #Iran, #Khamenei and #Bashar al-Assadhttps://www.nytimes.com/interactive/2025/07/03/world/middleeast/syria-mass-grave-assad-regime.html",
+     "entail": 0.0013081209614194125,
+     "contradict": 0.6946616755500818,
+     "sim": 0.4655745434611588
+    },
+    {
+     "text": "@naveed360: For fans of #Iran, #Khamenei and #Bashar al-Assadhttps://www.nytimes.com/interactive/2025….",
+     "entail": 0.000728825400005877,
+     "contradict": 0.8971165669401496,
+     "sim": 0.3578446964397154
+    }
+   ]
+  },
+  {
+   "support": 0.057870861219325,
+   "refute": 0.001990717537866883,
+   "stance": "neutral",
+   "quote": "@fingolas@procial.tchncs.de: Good morning 👇Syrian President Bashar al-Assad is believed to have fled the country his ….",
+   "quoteProb": 0.07716114829243333,
+   "supQuote": "@fingolas@procial.tchncs.de: Good morning 👇Syrian President Bashar al-Assad is believed to have fled the country his ….",
+   "refQuote": "@fingolas@procial.tchncs.de: Good morning 👇Syrian President Bashar al-Assad is believed to have fled the country his ….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@fingolas@procial.tchncs.de: Good morning 👇Syrian President Bashar al-Assad is believed to have fled the country his …",
+   "url": "https://procial.tchncs.de/notes/a1iskfapv3lv0vhx",
+   "date": "2024-12-08T06:33:16.657Z",
+   "score": 5,
+   "words": 0,
+   "maxSim": 0.5099927617039645,
+   "allSents": [
+    {
+     "text": "@fingolas@procial.tchncs.de: Good morning 👇Syrian President Bashar al-Assad is believed to have fled the country his ….",
+     "entail": 0.21434391105683057,
+     "contradict": 0.008848345134313998,
+     "sim": 0.5099927617039645
+    }
+   ]
+  }
+ ]
+}

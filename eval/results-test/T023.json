@@ -1,0 +1,2805 @@
+{
+ "id": "T023",
+ "claim": "Did a faulty CrowdStrike update cause a global IT outage in July 2024?",
+ "label": true,
+ "cat": "tech",
+ "type": "event",
+ "ms": 33627,
+ "verdict": "TRUE",
+ "truth_score": 88,
+ "confidence": 78,
+ "counts": {
+  "read": 38,
+  "words": 27180,
+  "sentences": 237,
+  "supports": 13,
+  "refutes": 0,
+  "neutral": 49
+ },
+ "statement": "a faulty CrowdStrike update caused a global IT outage in July 2024",
+ "units": [
+  {
+   "support": 0.00052550943041028,
+   "refute": 0.007858458241454936,
+   "stance": "neutral",
+   "quote": "While CrowdStrike’s update was automated, the fix requires hands-on work such as deleting corrupted files, which could take some customers days or longer, said Forrester analyst Allie Mellen.",
+   "quoteProb": 0.009515993311574406,
+   "supQuote": "NEW YORK--A faulty software update caused technological havoc worldwide on Friday, grounding flights, knocking down some financial companies and news outlets, and disrupting hospitals, small businesses and government offices.",
+   "refQuote": "While CrowdStrike’s update was automated, the fix requires hands-on work such as deleting corrupted files, which could take some customers days or longer, said Forrester analyst Allie Mellen.",
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Asahi Shimbun",
+   "title": "A faulty software update causes havoc worldwide for airlines, hospitals and governments",
+   "url": "https://www.asahi.com/ajw/articles/15354338",
+   "date": "Sat, 20 Jul 2024 00:25:00 GMT",
+   "words": 1276,
+   "maxSim": 0.5844488127101954,
+   "allSents": [
+    {
+     "text": "While CrowdStrike’s update was automated, the fix requires hands-on work such as deleting corrupted files, which could take some customers days or longer, said Forrester analyst Allie Mellen.",
+     "entail": 0.0001904212218169011,
+     "contradict": 0.01735979692661734,
+     "sim": 0.5844488127101954
+    },
+    {
+     "text": "The trouble was sparked by an update issued by cybersecurity firm CrowdStrike and only affected its customers running Microsoft Windows, the world’s most popular operating system for personal computers.",
+     "entail": 0.00026950640543527604,
+     "contradict": 0.006323756034207175,
+     "sim": 0.5162100300954897
+    },
+    {
+     "text": "NEW YORK--A faulty software update caused technological havoc worldwide on Friday, grounding flights, knocking down some financial companies and news outlets, and disrupting hospitals, small businesses and government offices.",
+     "entail": 0.0010532216489590606,
+     "contradict": 0.0022054250083264563,
+     "sim": 0.4960049361117096
+    },
+    {
+     "text": "“Given that CrowdStrike has a ton of customers, a ton of Fortune 500 customers, and they have likely millions of (computers) under management, this causes a bigger issue,” Mellen said.",
+     "entail": 0.0002459232432030538,
+     "contradict": 0.019117083289384294,
+     "sim": 0.4652870292096134
+    },
+    {
+     "text": "A faulty software update causes havoc worldwide for airlines, hospitals and governments",
+     "entail": 0.0007975231465602236,
+     "contradict": 0.003947757068985871,
+     "sim": 0.44595598513896134
+    },
+    {
+     "text": "It was not the result of hacking or a cyberattack, according to CrowdStrike, which apologized and said a fix was on the way.",
+     "entail": 0.0003005779560135687,
+     "contradict": 0.04232792761210858,
+     "sim": 0.3901523346694522
+    },
+    {
+     "text": "CrowdStrike’s CEO said some of their systems will require time-consuming manual fixes.",
+     "entail": 0.0002706671303619138,
+     "contradict": 0.02989878926855532,
+     "sim": 0.3900397487227003
+    }
+   ]
+  },
+  {
+   "support": 0.013158772623199672,
+   "refute": 0.008076609661323392,
+   "stance": "neutral",
+   "quote": "What is CrowdStrike? Who owns the faulty IT system behind 'worst ever' global outage",
+   "quoteProb": 0.016863762774817357,
+   "supQuote": "What is CrowdStrike? Who owns the faulty IT system behind 'worst ever' global outage",
+   "refQuote": "A CrowdStrike glitch has caused huge problems across the world, including at airports(PA) \"The issue has been identified, isolated and a fix has been deployed.",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "What is CrowdStrike? Who owns the faulty IT system behind 'worst ever' global outage",
+   "url": "https://www.mirror.co.uk/tech/what-crowdstrike-who-owns-faulty-33279885.amp",
+   "date": "Thu, 18 Jul 2024 17:00:00 GMT",
+   "words": 390,
+   "maxSim": 0.7276871521347302,
+   "allSents": [
+    {
+     "text": "What is CrowdStrike? Who owns the faulty IT system behind 'worst ever' global outage",
+     "entail": 0.016863762774817357,
+     "contradict": 0.001724368469919738,
+     "sim": 0.7276871521347302
+    },
+    {
+     "text": "PRIVACYThe cybersecurity firm CrowdStrike confirmed a faulty update in its Microsoft software was the cause of a massive outage that brought chaos to airports, hospitals, banks, and supermarkets What is CrowdStrike?",
+     "entail": 0.10192249275930783,
+     "contradict": 0.012607051861505342,
+     "sim": 0.6549171821858586
+    },
+    {
+     "text": "A CrowdStrike glitch has caused huge problems across the world, including at airports(PA) \"The issue has been identified, isolated and a fix has been deployed.",
+     "entail": 0.0024787568588066976,
+     "contradict": 0.015446660924521027,
+     "sim": 0.5885844799096929
+    },
+    {
+     "text": "CrowdStrike has said the problems were caused by a \"defect\" in an update and confirmed they were deploying a fix.",
+     "entail": 0.0001985422618030136,
+     "contradict": 0.0023434076389970897,
+     "sim": 0.5694534410840542
+    },
+    {
+     "text": "CEO George Kurtz said: \"CrowdStrike is actively working with customers impacted by a defect found in a single content update for Windows hosts.",
+     "entail": 0.00022633721154523251,
+     "contradict": 0.01599508529340538,
+     "sim": 0.5375192044432426
+    },
+    {
+     "text": "CrowdStrike said a \"defect\" in an update file sent to Windows machines was the cause of the problems, and confirmed they were now rolling out a fix.",
+     "entail": 0.00023498798322442555,
+     "contradict": 0.0029162302614135567,
+     "sim": 0.5325895751748599
+    },
+    {
+     "text": "Who owns the faulty IT system behind 'worst ever' global outage?(SOPA Images/LightRocket via Getty Images) By Benedict Tetzlaff-Deas11:39, 19 Jul 2024Updated11:51, 19 Jul 2024A massive IT glitch caused huge disruption around the world, affecting airlines, banks, hospitals and supermarkets.",
+     "entail": 0.0027236189051291796,
+     "contradict": 0.01641080785065233,
+     "sim": 0.5054309521702465
+    }
+   ]
+  },
+  {
+   "support": 0.0005030907093584606,
+   "refute": 0.0004666967876113309,
+   "stance": "neutral",
+   "quote": "Microsoft Corp‘s (NASDAQ:MSFT) global outage has revived memories of the 2024 CrowdStrike Holdings, Inc.",
+   "quoteProb": 0.0006317140478526292,
+   "supQuote": "Microsoft Corp‘s (NASDAQ:MSFT) global outage has revived memories of the 2024 CrowdStrike Holdings, Inc.",
+   "refQuote": "Microsoft Corp‘s (NASDAQ:MSFT) global outage has revived memories of the 2024 CrowdStrike Holdings, Inc.",
+   "read": false,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Microsoft just relived the CrowdStrike nightmare but there’s one crucial difference",
+   "url": "https://www.msn.com/en-us/news/other/microsoft-just-relived-the-crowdstrike-nightmare-but-there-s-one-crucial-difference/ar-AA2hnvvQ",
+   "date": "Fri, 13 Nov 2026 07:56:00 GMT",
+   "words": 0,
+   "maxSim": 0.5353496729757672,
+   "allSents": [
+    {
+     "text": "Microsoft Corp‘s (NASDAQ:MSFT) global outage has revived memories of the 2024 CrowdStrike Holdings, Inc.",
+     "entail": 0.0009394528318345519,
+     "contradict": 0.0016183722955482507,
+     "sim": 0.5353496729757672
+    },
+    {
+     "text": "Microsoft just relived the CrowdStrike nightmare but there’s one crucial difference.",
+     "entail": 0.0003790481608938547,
+     "contradict": 0.00285679401681576,
+     "sim": 0.4082375462786458
+    }
+   ]
+  },
+  {
+   "support": 0.0004442915122319596,
+   "refute": 0.0003205555857305403,
+   "stance": "neutral",
+   "quote": "CrowdStrike sued by shareholders over global outage",
+   "quoteProb": 0.0005923886829759462,
+   "supQuote": "CrowdStrike sued by shareholders over global outage",
+   "refQuote": "CrowdStrike sued by shareholders over global outage",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "CrowdStrike sued by shareholders over global outage",
+   "url": "https://www.bbc.co.uk/news/articles/cy08ljxndr4o?quot",
+   "date": "Wed, 31 Jul 2024 20:38:00 GMT",
+   "words": 219,
+   "maxSim": 0.5637709879094698,
+   "allSents": [
+    {
+     "text": "CrowdStrike sued by shareholders over global outage",
+     "entail": 0.0007860456553043736,
+     "contradict": 0.0008918505475733082,
+     "sim": 0.5637709879094698
+    }
+   ]
+  },
+  {
+   "support": 0.7424818171495331,
+   "refute": 0.03008566421394511,
+   "stance": "supports",
+   "quote": "Jul 19, 2024 15:36 ISTGlobal IT Outage Due To 'Faulty Update' By Firm CrowdStrike: BerlinGermany on Friday said information from its digital security authority indicated a global IT outage had been caused by a “faulty update” from cybersecurity company CrowdStrike.",
+   "quoteProb": 0.9876069455006473,
+   "supQuote": "Jul 19, 2024 15:36 ISTGlobal IT Outage Due To 'Faulty Update' By Firm CrowdStrike: BerlinGermany on Friday said information from its digital security authority indicated a global IT outage had been caused by a “faulty update” from cybersecurity company CrowdStrike.",
+   "refQuote": "TRENDING:BJP DelimitationBudget 2027Thanksgiving StormDelhi AQISafdarjung Fake Degree#NiveshKaSahiKadam#ReelAwards2026Instant LoansFollow Us News tech Microsoft Outage: 'We Are Aware & Working Closely With CrowdStrike,' Says CEO Satya NadellaLast Updated:July 19, 2024, 23:05 ISTMicrosoft Windows Disruptions updates: Stay updated on widespread outages affecting users globally, including banks and airlines.",
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Microsoft Outage: 'We Are Aware & Working Closely With CrowdStrike,' Says CEO Satya Nadella",
+   "url": "https://www.news18.com/tech/microsoft-windows-outage-live-updates-crowdstrike-cloud-issue-today-globally-banks-airports-services-crash-cyber-attack-liveblog-8971433.html",
+   "date": "Fri, 19 Jul 2024 10:35:00 GMT",
+   "words": 2325,
+   "maxSim": 0.8326822503332643,
+   "allSents": [
+    {
+     "text": "Jul 19, 2024 15:36 ISTGlobal IT Outage Due To 'Faulty Update' By Firm CrowdStrike: BerlinGermany on Friday said information from its digital security authority indicated a global IT outage had been caused by a “faulty update” from cybersecurity company CrowdStrike.",
+     "entail": 0.9876069455006473,
+     "contradict": 0.00044843252832800235,
+     "sim": 0.8326822503332643
+    },
+    {
+     "text": "In the latest update of Crowdstrike, there is a faulty file which resulted in Crowdstrike crashing badly,” said cyber expert Himanshu Pathak on Microsoft outage.",
+     "entail": 0.003872461962640224,
+     "contradict": 0.002275159358877167,
+     "sim": 0.634956421554797
+    },
+    {
+     "text": "This is likely to imply that the ongoing blue screen of death issue will persist for a longer period.Read full ArticleJul 19, 2024 21:51 ISTMicrosoft Outage LIVE: 'We Are Aware & Working Closely With CrowdStrike,' Says CEO Satya Nadella“Yesterday, CrowdStrike released an update that began impacting IT systems globally.",
+     "entail": 0.0026415246835023625,
+     "contradict": 0.04708763351530074,
+     "sim": 0.6100681037935094
+    },
+    {
+     "text": "If you are flying with us today, we request you to check the status of your flight before heading to the airport.”Jul 19, 2024 16:55 ISTMicrosoft Windows Outage LIVE: 'Issue Has Been Identified, Fix Has Been Deployed', Says CrowdStrike CEOPresident and CEO of CrowdStrike George Kurtz took to X and said, “CrowdStrike is actively working with customers impacted by a defect found in a single content update for Windows hosts.",
+     "entail": 0.0031366737353950925,
+     "contradict": 0.007374122055951574,
+     "sim": 0.601772765740265
+    },
+    {
+     "text": "TRENDING:BJP DelimitationBudget 2027Thanksgiving StormDelhi AQISafdarjung Fake Degree#NiveshKaSahiKadam#ReelAwards2026Instant LoansFollow Us News tech Microsoft Outage: 'We Are Aware & Working Closely With CrowdStrike,' Says CEO Satya NadellaLast Updated:July 19, 2024, 23:05 ISTMicrosoft Windows Disruptions updates: Stay updated on widespread outages affecting users globally, including banks and airlines.",
+     "entail": 0.00836887779659965,
+     "contradict": 0.051077050171581324,
+     "sim": 0.5972024797251949
+    },
+    {
+     "text": "Read full ArticleJul 19, 2024 14:27 ISTMicrosoft Windows Outages Linked To CrowdStrike Falcon Sensor Update, Warns CERT-In The Indian Computer Emergency Response Team (CERT-In) issued a critical advisory, warning of Microsoft Windows outages caused by a recent update to the CrowdStrike agent Falcon Sensor, resulting in system crashes and Blue Screen of Death errors.",
+     "entail": 0.006676855186093106,
+     "contradict": 0.0014303064540141192,
+     "sim": 0.5383171817704293
+    },
+    {
+     "text": "DownDetector, tracking internet outages, continued to report significant issues hours later.Jul 19, 2024 22:37 ISTMicrosoft Outage LIVE: Microsoft Confirms The 365 Apps And Service Outage Has Now Been FixedMicrosoft has finally shared a positive update on the major global IT outage that has affected millions.",
+     "entail": 0.00185851479557126,
+     "contradict": 0.029324025783327934,
+     "sim": 0.5108002254450311
+    }
+   ]
+  },
+  {
+   "support": 0.003520169688506266,
+   "refute": 0.003871442218540617,
+   "stance": "neutral",
+   "quote": "News explainers Global Microsoft Meltdown: What Happened, Who Is Affected, What Is CrowdStrike Falcon, And How to Escape Blue Screen of Death?Last Updated:July 20, 2024, 14:22 ISTThe mass IT outage has caused chaos around the world, with major banks, media outlets, and airlines crippled.",
+   "quoteProb": 0.00422280515819247,
+   "supQuote": "News explainers Global Microsoft Meltdown: What Happened, Who Is Affected, What Is CrowdStrike Falcon, And How to Escape Blue Screen of Death?Last Updated:July 20, 2024, 14:22 ISTThe mass IT outage has caused chaos around the world, with major banks, media outlets, and airlines crippled.",
+   "refQuote": "News explainers Global Microsoft Meltdown: What Happened, Who Is Affected, What Is CrowdStrike Falcon, And How to Escape Blue Screen of Death?Last Updated:July 20, 2024, 14:22 ISTThe mass IT outage has caused chaos around the world, with major banks, media outlets, and airlines crippled.",
+   "read": true,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Global Microsoft Meltdown: What Happened, Who Is Affected, What Is CrowdStrike Falcon, And How to Escape Blue Screen of Death?",
+   "url": "https://www.news18.com/explainers/global-microsoft-meltdown-what-happened-who-is-affected-what-is-crowdstrike-falcon-and-how-to-escape-blue-screen-of-death-8971711.html",
+   "date": "Fri, 19 Jul 2024 04:18:00 GMT",
+   "words": 1378,
+   "maxSim": 0.6311121597083758,
+   "allSents": [
+    {
+     "text": "News explainers Global Microsoft Meltdown: What Happened, Who Is Affected, What Is CrowdStrike Falcon, And How to Escape Blue Screen of Death?Last Updated:July 20, 2024, 14:22 ISTThe mass IT outage has caused chaos around the world, with major banks, media outlets, and airlines crippled.",
+     "entail": 0.004463689302951255,
+     "contradict": 0.005729226001145091,
+     "sim": 0.6311121597083758
+    },
+    {
+     "text": "The reason for this outage has been identified and updates have been released to resolve the issue.\"What Cert-In AdvisesCert-In, the Indian Computer Emergency Response Team under the Ministry of Electronics and Information Technology, in its latest advisory stated: “It has been reported that Windows hosts related to CrowdStrike agent Falcon Sensor are outages and getting crashed due to recent update received in the product.",
+     "entail": 0.0018848419675944357,
+     "contradict": 0.007151015068238203,
+     "sim": 0.5622459369564696
+    },
+    {
+     "text": "The update is causing affected PCs and servers to enter a recovery boot loop, preventing proper startup.President and CEO of CrowdStrike George Kurtz said: “CrowdStrike is actively working with customers impacted by a defect found in a single content update for Windows hosts.",
+     "entail": 0.0009785991571996696,
+     "contradict": 0.007224567159520898,
+     "sim": 0.5418531263235585
+    },
+    {
+     "text": "The root cause of the disruption remains unclear, but some businesses, including Australian energy company AGL, have pointed to a recent update from the security firm CrowdStrike.CrowdStrike is aware of the widespread reports of blue screen errors on Windows devices running multiple versions of its software and is actively investigating the cause.",
+     "entail": 0.0006058813326300652,
+     "contradict": 0.007852320156418185,
+     "sim": 0.5132222169220026
+    },
+    {
+     "text": "It is also said that a faulty update from CrowdStrike is believed to be responsible for the Blue Screen of Death (BSOD) issues, which have led to thousands of Windows machines being unable to boot properly.",
+     "entail": 0.001187791123868283,
+     "contradict": 0.009019413965037203,
+     "sim": 0.46836994656449293
+    },
+    {
+     "text": "Global Microsoft Meltdown: What Happened, Who Is Affected, What Is CrowdStrike Falcon, And How to Escape Blue Screen of Death?",
+     "entail": 0.005250214482101786,
+     "contradict": 0.015266326655986134,
+     "sim": 0.4456390427444174
+    },
+    {
+     "text": "The Paris Olympics organising committee also said it had been hit by the outage, but that it had contingency plans in place.Union Minister for Electronics and IT, Ashwini Vaishnaw stated: “MEITY is in touch with Microsoft and its associates regarding the global outage.",
+     "entail": 0.0003374541129287182,
+     "contradict": 0.0021238046769043424,
+     "sim": 0.4346329486508069
+    }
+   ]
+  },
+  {
+   "support": 0.0003474895996257024,
+   "refute": 0.10085059341727017,
+   "stance": "neutral",
+   "quote": "FILE - A CrowdStrike office is seen in Sunnyvale, Calif., July 19, 2024.",
+   "quoteProb": 0.13437118740985385,
+   "supQuote": "CrowdStrike executive apologizes to Congress for July global tech outage.",
+   "refQuote": "FILE - A CrowdStrike office is seen in Sunnyvale, Calif., July 19, 2024.",
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "CrowdStrike executive apologizes to Congress for July global tech outage",
+   "url": "https://uk.news.yahoo.com/crowdstrike-executive-apologizes-congress-july-151339574.html",
+   "date": "Wed, 25 Sep 2024 02:16:00 GMT",
+   "words": 0,
+   "maxSim": 0.4998368853159029,
+   "allSents": [
+    {
+     "text": "CrowdStrike executive apologizes to Congress for July global tech outage.",
+     "entail": 0.0007355857670610464,
+     "contradict": 0.0010852556623783594,
+     "sim": 0.4998368853159029
+    },
+    {
+     "text": "FILE - A CrowdStrike office is seen in Sunnyvale, Calif., July 19, 2024.",
+     "entail": 0.00025813038042802564,
+     "contradict": 0.7167226356135572,
+     "sim": 0.47624401158817486
+    }
+   ]
+  },
+  {
+   "support": 0.0036205546648774216,
+   "refute": 0.001632960682663053,
+   "stance": "neutral",
+   "quote": "CrowdStrike has been granted a motion to dismiss a consumer class action lawsuit brought by shareholders who were affected by the now-infamous 19 July 2024 outage – prompted by a faulty sensor update ...",
+   "quoteProb": 0.004781066390244227,
+   "supQuote": "CrowdStrike has been granted a motion to dismiss a consumer class action lawsuit brought by shareholders who were affected by the now-infamous 19 July 2024 outage – prompted by a faulty sensor update ...",
+   "refQuote": "CrowdStrike has been granted a motion to dismiss a consumer class action lawsuit brought by shareholders who were affected by the now-infamous 19 July 2024 outage – prompted by a faulty sensor update ...",
+   "read": false,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Computer Weekly",
+   "title": "Texas judge throws out second lawsuit over CrowdStrike outage",
+   "url": "https://www.computerweekly.com/news/366637266/Texas-judge-throws-out-second-lawsuit-over-CrowdStrike-outage",
+   "date": "Wed, 14 Jan 2026 11:31:00 GMT",
+   "words": 0,
+   "maxSim": 0.6759784569603968,
+   "allSents": [
+    {
+     "text": "CrowdStrike has been granted a motion to dismiss a consumer class action lawsuit brought by shareholders who were affected by the now-infamous 19 July 2024 outage – prompted by a faulty sensor update ...",
+     "entail": 0.004781066390244227,
+     "contradict": 0.0025517157999209172,
+     "sim": 0.6759784569603968
+    },
+    {
+     "text": "Texas judge throws out second lawsuit over CrowdStrike outage.",
+     "entail": 0.0007093625348051852,
+     "contradict": 0.004871819307585993,
+     "sim": 0.36859231871516085
+    }
+   ]
+  },
+  {
+   "support": 0.00014560432583376876,
+   "refute": 0.06130005998912185,
+   "stance": "neutral",
+   "quote": "CrowdStrike’s $43.9 Billion Deal Revives Questions After Outage That Hit DFW.",
+   "quoteProb": 0.08173341331882913,
+   "supQuote": "CrowdStrike’s $43.9 Billion Deal Revives Questions After Outage That Hit DFW.",
+   "refQuote": "CrowdStrike’s $43.9 Billion Deal Revives Questions After Outage That Hit DFW.",
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Finance",
+   "title": "CrowdStrike’s $43.9 Billion Deal Revives Questions After Outage That Hit DFW",
+   "url": "https://finance.yahoo.com/technology/articles/crowdstrike-43-9-billion-deal-210044867.html",
+   "date": "Mon, 23 Nov 2026 13:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4497389910611632,
+   "allSents": [
+    {
+     "text": "CrowdStrike’s $43.9 Billion Deal Revives Questions After Outage That Hit DFW.",
+     "entail": 0.0003892371621799279,
+     "contradict": 0.8245075949355237,
+     "sim": 0.4497389910611632
+    },
+    {
+     "text": "Its 2024 outage that disrupted DFW raises new questions about tech reliability.",
+     "entail": 0.00040960050470364474,
+     "contradict": 0.002858294291626816,
+     "sim": 0.37078632958046737
+    },
+    {
+     "text": "CrowdStrike plans a $43.9 billion Zscaler acquisition.",
+     "entail": 0.00024037099637867843,
+     "contradict": 0.6516513834564677,
+     "sim": 0.34913315977086495
+    }
+   ]
+  },
+  {
+   "support": 0.6462422596369836,
+   "refute": 0.01030538809517504,
+   "stance": "supports",
+   "quote": "Background for Japanese readers Many people likely remember CrowdStrike for the incident in July 2024, when a faulty update caused Windows systems to crash worldwide.",
+   "quoteProb": 0.8616260909788375,
+   "supQuote": "Background for Japanese readers Many people likely remember CrowdStrike for the incident in July 2024, when a faulty update caused Windows systems to crash worldwide.",
+   "refQuote": "One of the Largest Deals in Cyber History: CrowdStrike to Acquire Zscaler for $44 Billion; The Race to 'Safely Welcome AI' [Nov 24 Morning]",
+   "read": true,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "note",
+   "title": "One of the Largest Deals in Cyber History: CrowdStrike to Acquire Zscaler for $44 Billion; The Race to 'Safely Welcome AI' [Nov 24 Morning]",
+   "url": "https://note.com/smart_info/n/n2cde51dff99a?hl=en",
+   "date": "Mon, 23 Nov 2026 14:17:00 GMT",
+   "words": 688,
+   "maxSim": 0.6078551955832641,
+   "allSents": [
+    {
+     "text": "Background for Japanese readers Many people likely remember CrowdStrike for the incident in July 2024, when a faulty update caused Windows systems to crash worldwide.",
+     "entail": 0.9795811023141534,
+     "contradict": 0.0007893922762291252,
+     "sim": 0.6078551955832641
+    },
+    {
+     "text": "One of the Largest Deals in Cyber History: CrowdStrike to Acquire Zscaler for $44 Billion; The Race to 'Safely Welcome AI' [Nov 24 Morning]",
+     "entail": 0.0001242496365719481,
+     "contradict": 0.7038862495276116,
+     "sim": 0.4257860552904047
+    },
+    {
+     "text": "Source: Financial Times 'CrowdStrike to buy Zscaler in $44bn deal as cyber threats mount' (November 23, 2026) https://www.ft.com/content/762bd05d-8e20-4abf-9bc5-4e6f9bf628cb",
+     "entail": 0.00030172487023554233,
+     "contradict": 0.3519079253373216,
+     "sim": 0.4052878537090445
+    },
+    {
+     "text": "Complementary strengths: CrowdStrike is strong in defending endpoints like PCs and servers, as well as post-intrusion response.",
+     "entail": 0.0002833773950855324,
+     "contradict": 0.12809909091680735,
+     "sim": 0.3951406838474207
+    },
+    {
+     "text": "CrowdStrike states that its addressable market will expand by over $185 billion by 2029.",
+     "entail": 0.00011011810254522702,
+     "contradict": 0.8890851769510201,
+     "sim": 0.35906218144827
+    },
+    {
+     "text": "Following the announcement, CrowdStrike shares fell 10% in pre-market trading due to concerns over stock dilution. *This article contains affiliate advertising (PR).",
+     "entail": 0.0006566975290724765,
+     "contradict": 0.45313956173397446,
+     "sim": 0.3339203311851552
+    }
+   ]
+  },
+  {
+   "support": 0.6356386905895769,
+   "refute": 0.005344909982898742,
+   "stance": "supports",
+   "quote": "CrowdStrike is blaming a bug in an update that allowed its cybersecurity systems to push bad data out to millions of customer computers, setting off last week’s global tech outage.",
+   "quoteProb": 0.8365011074493918,
+   "supQuote": "CrowdStrike is blaming a bug in an update that allowed its cybersecurity systems to push bad data out to millions of customer computers, setting off last week’s global tech outage.",
+   "refQuote": "Automated recovery techniques, coupled with strategic… — CrowdStrike (@CrowdStrike) July 24, 2024 The problem involved an “undetected error” in the content configuration update for its Falcon platform affecting Windows machines, the Texas company said.",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "LBC",
+   "title": "CrowdStrike blames bug that led to global tech outage",
+   "url": "https://www.lbc.co.uk/article/c7bda98bb9064b1c8e0b49e6bec442e8-5Hjcndz_2/",
+   "date": "Wed, 24 Jul 2024 14:44:00 GMT",
+   "words": 415,
+   "maxSim": 0.7103470719242426,
+   "allSents": [
+    {
+     "text": "CrowdStrike is blaming a bug in an update that allowed its cybersecurity systems to push bad data out to millions of customer computers, setting off last week’s global tech outage.",
+     "entail": 0.8365011074493918,
+     "contradict": 0.0005653618225083074,
+     "sim": 0.7103470719242426
+    },
+    {
+     "text": "CrowdStrike blames bug that led to global tech outage",
+     "entail": 0.03305144001013222,
+     "contradict": 0.00034336159176106217,
+     "sim": 0.7057325957722822
+    },
+    {
+     "text": "Automated recovery techniques, coupled with strategic… — CrowdStrike (@CrowdStrike) July 24, 2024 The problem involved an “undetected error” in the content configuration update for its Falcon platform affecting Windows machines, the Texas company said.",
+     "entail": 0.0002689829133654693,
+     "contradict": 0.011057853648926712,
+     "sim": 0.5700463594731044
+    },
+    {
+     "text": "CrowdStrike has said a “significant number” of the approximately 8.5 million computers that crashed on Friday, causing global disruptions, are back in operation as customers and regulators await a more detailed explanation of what went wrong.",
+     "entail": 0.004804162246636854,
+     "contradict": 0.013993424464333208,
+     "sim": 0.5226424898577118
+    },
+    {
+     "text": "CrowdStrike also outlined measures it would take to prevent the problem from recurring, including staggering the roll out of updates, giving customers more control over when and where they occur, and providing more details about the updates that it plans.",
+     "entail": 0.00019907042334781354,
+     "contradict": 0.009360113062123589,
+     "sim": 0.48950438095191773
+    },
+    {
+     "text": "24 Jul 2024, 21:44 | Updated: 10 Feb 2026 Worldwide Internet Outage.",
+     "entail": 0.00040901992538872024,
+     "contradict": 0.002168374525003567,
+     "sim": 0.4438765069539703
+    },
+    {
+     "text": "A bug in the content validation system allowed “problematic content data” to be deployed to CrowdStrike’s customers.",
+     "entail": 0.0003499218343249857,
+     "contradict": 0.08268179023160642,
+     "sim": 0.42399747572460733
+    }
+   ]
+  },
+  {
+   "support": 0.00005509986812437909,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Maintenance, faulty judgment, and a bug from July took Microsoft 365 offline for a day.",
+   "quoteProb": 0.00007346649083250545,
+   "supQuote": "Maintenance, faulty judgment, and a bug from July took Microsoft 365 offline for a day.",
+   "refQuote": "Maintenance, faulty judgment, and a bug from July took Microsoft 365 offline for a day.",
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Techzine Europe",
+   "title": "Maintenance, faulty judgment, and a bug from July took Microsoft 365 offline for a day",
+   "url": "https://www.techzine.eu/news/security/145847/maintenance-faulty-judgment-and-a-bug-from-july-took-microsoft-365-offline-for-a-day/",
+   "date": "Mon, 16 Nov 2026 07:50:00 GMT",
+   "words": 0,
+   "maxSim": 0.33750678210180796,
+   "allSents": [
+    {
+     "text": "Maintenance, faulty judgment, and a bug from July took Microsoft 365 offline for a day.",
+     "entail": 0.0006855632595081365,
+     "contradict": 0.004808470824115747,
+     "sim": 0.33750678210180796
+    }
+   ]
+  },
+  {
+   "support": 0.00022317013666110932,
+   "refute": 0.0033359195584229968,
+   "stance": "neutral",
+   "quote": "Faulty CrowdStrike update affected 8.5M Windows devices: Microsoft",
+   "quoteProb": 0.004447892744563996,
+   "supQuote": "Faulty CrowdStrike update affected 8.5M Windows devices: Microsoft",
+   "refQuote": "Faulty CrowdStrike update affected 8.5M Windows devices: Microsoft",
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TRT World",
+   "title": "Faulty CrowdStrike update affected 8.5M Windows devices: Microsoft",
+   "url": "https://www.trtworld.com/article/18186035",
+   "date": "Sat, 20 Jul 2024 13:06:00 GMT",
+   "words": 247,
+   "maxSim": 0.585764820831347,
+   "allSents": [
+    {
+     "text": "Faulty CrowdStrike update affected 8.5M Windows devices: Microsoft",
+     "entail": 0.000364446762453834,
+     "contradict": 0.008049764821492588,
+     "sim": 0.585764820831347
+    }
+   ]
+  },
+  {
+   "support": 0.00007952153761437876,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Microsoft says its global outage – which froze ASIO, the AFP and Telstra out of key services – was not ...",
+   "quoteProb": 0.00010602871681917167,
+   "supQuote": "Microsoft says its global outage – which froze ASIO, the AFP and Telstra out of key services – was not ...",
+   "refQuote": "Microsoft says its global outage – which froze ASIO, the AFP and Telstra out of key services – was not ...",
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Australian",
+   "title": "‘We’re sorry’: Microsoft reveals cause of global meltdown as it finally restores services.",
+   "url": "https://www.theaustralian.com.au/business/technology/second-crisis-massive-microsoft-outage-leaves-australian-businesses-offline/news-story/658b3dbc002929af0f94afceaec1e5e7",
+   "date": "Sun, 15 Nov 2026 18:09:36 GMT",
+   "words": 0,
+   "maxSim": 0.3863344863660262,
+   "allSents": [
+    {
+     "text": "Microsoft says its global outage – which froze ASIO, the AFP and Telstra out of key services – was not ...",
+     "entail": 0.0004298404084942051,
+     "contradict": 0.009271618428721585,
+     "sim": 0.3863344863660262
+    }
+   ]
+  },
+  {
+   "support": 0.006963020680332661,
+   "refute": 0.003043859591634294,
+   "stance": "neutral",
+   "quote": "Airlines worldwide are announcing delays, news channels have halted broadcasts, supermarkets and banks are facing operational disruptions, and police departments are unable to function— all because of a sudden glitch affecting computers that use Microsoft Windows.The issue lies with Microsoft’s cloud computing platform and is caused by a faulty update from cybersecurity firm CrowdStrike.",
+   "quoteProb": 0.009180637407491221,
+   "supQuote": "Airlines worldwide are announcing delays, news channels have halted broadcasts, supermarkets and banks are facing operational disruptions, and police departments are unable to function— all because of a sudden glitch affecting computers that use Microsoft Windows.The issue lies with Microsoft’s cloud computing platform and is caused by a faulty update from cybersecurity firm CrowdStrike.",
+   "refQuote": "Microsoft alert: What is CrowdStrike Falcon and what happens if it fails",
+   "read": true,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TRT World",
+   "title": "Microsoft alert: What is CrowdStrike Falcon and what happens if it fails",
+   "url": "https://www.trtworld.com/article/18185543",
+   "date": "Fri, 19 Jul 2024 03:47:00 GMT",
+   "words": 656,
+   "maxSim": 0.5646187887092747,
+   "allSents": [
+    {
+     "text": "Airlines worldwide are announcing delays, news channels have halted broadcasts, supermarkets and banks are facing operational disruptions, and police departments are unable to function— all because of a sudden glitch affecting computers that use Microsoft Windows.The issue lies with Microsoft’s cloud computing platform and is caused by a faulty update from cybersecurity firm CrowdStrike.",
+     "entail": 0.012142838036161358,
+     "contradict": 0.0022792260818741334,
+     "sim": 0.5646187887092747
+    },
+    {
+     "text": "Microsoft alert: What is CrowdStrike Falcon and what happens if it fails",
+     "entail": 0.0003925785088929585,
+     "contradict": 0.022689991682958925,
+     "sim": 0.46881759678066404
+    },
+    {
+     "text": "The resolution process becomes more complicated as accessing billions of devices physically is nearly impossible for many teams globally.Neither Microsoft nor CrowdStrike responded to requests for further comment or provided additional details about the cause of the outage.RECOMMENDEDHow the system worksCrowdStrike Falcon is a sophisticated cybersecurity tool designed to safeguard computers and servers from a variety of online threats.",
+     "entail": 0.0006953194592757267,
+     "contradict": 0.005712371443819196,
+     "sim": 0.4561292052907927
+    },
+    {
+     "text": "IT administrators are advising users to boot into safe mode and delete a specific system file from the CrowdStrike directory, Yet this solution is not possible to apply to remote or cloud-based systems since the issue prevents remote fixes, making physical access to the affected devices necessary.",
+     "entail": 0.00045057629705580953,
+     "contradict": 0.005455728710350099,
+     "sim": 0.42937928327381236
+    },
+    {
+     "text": "Once installed, this small program connects to CrowdStrike's cloud-based platform.",
+     "entail": 0.00007504724114015621,
+     "contradict": 0.9858341702771614,
+     "sim": 0.40800646375918403
+    },
+    {
+     "text": "This means users don't need to worry about managing or maintaining any on-site equipment—CrowdStrike handles everything remotely.Here's how Falcon works: It's an agent-based sensor that users install on devices, whether it's running Windows, Mac, or Linux.",
+     "entail": 0.00032973065112297767,
+     "contradict": 0.09703909551680183,
+     "sim": 0.3694002671781214
+    }
+   ]
+  },
+  {
+   "support": 0.00020142021538047572,
+   "refute": 0.0004065727956879569,
+   "stance": "neutral",
+   "quote": "Crowdstrike Outage Detailed in Analysis, Agencies Call it a 'Wakeup Call'.",
+   "quoteProb": 0.0005420970609172758,
+   "supQuote": "Crowdstrike Outage Detailed in Analysis, Agencies Call it a 'Wakeup Call'.",
+   "refQuote": "Crowdstrike Outage Detailed in Analysis, Agencies Call it a 'Wakeup Call'.",
+   "read": false,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "SC Media UK",
+   "title": "Crowdstrike Outage Detailed in Analysis, Agencies Call it a 'Wakeup Call'",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVzlLZmllQzk1UWxhR2RFdS1IX0loeDFKR2VSQ2JSYl9xeDVta3hlcHRBWjZsWWNPaGRPcFZuRHNOTmNXNWhaREpncEp1aThvZFdjWktRWVIxTDh6T0Y5aURKME9kNEZPajZBUkJVcVNLX2NDckpsZVBCb0ZBaE5mWkdVSmJiTy1jMFQ5emprdGlQMWczSXg0X2luOTlxVzZRUi1LYURn?oc=5",
+   "date": "Sat, 08 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45264983425294103,
+   "allSents": [
+    {
+     "text": "Crowdstrike Outage Detailed in Analysis, Agencies Call it a 'Wakeup Call'.",
+     "entail": 0.0006157628730545292,
+     "contradict": 0.004981009000391276,
+     "sim": 0.45264983425294103
+    }
+   ]
+  },
+  {
+   "support": 0.004145561416156349,
+   "refute": 0.0013477244478786636,
+   "stance": "neutral",
+   "quote": "CrowdStrike has been granted a motion to dismiss a consumer class action lawsuit brought by shareholders who were affected by the now-infamous 19 July 2024 outage – prompted by a faulty sensor update ...",
+   "quoteProb": 0.0054886441216941825,
+   "supQuote": "CrowdStrike has been granted a motion to dismiss a consumer class action lawsuit brought by shareholders who were affected by the now-infamous 19 July 2024 outage – prompted by a faulty sensor update ...",
+   "refQuote": "CrowdStrike has been granted a motion to dismiss a consumer class action lawsuit brought by shareholders who were affected by the now-infamous 19 July 2024 outage – prompted by a faulty sensor update ...",
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Computer Weekly",
+   "title": "Texas judge throws out second lawsuit over CrowdStrike outage",
+   "url": "https://www.computerweekly.com/news/366637266/Texas-judge-throws-out-second-lawsuit-over-CrowdStrike-outage",
+   "date": "Thu, 15 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6759784569603968,
+   "allSents": [
+    {
+     "text": "CrowdStrike has been granted a motion to dismiss a consumer class action lawsuit brought by shareholders who were affected by the now-infamous 19 July 2024 outage – prompted by a faulty sensor update ...",
+     "entail": 0.0054886441216941825,
+     "contradict": 0.002105996674692314,
+     "sim": 0.6759784569603968
+    },
+    {
+     "text": "Texas judge throws out second lawsuit over CrowdStrike outage.",
+     "entail": 0.0005935016573655986,
+     "contradict": 0.0070259252688585246,
+     "sim": 0.36859231871516085
+    }
+   ]
+  },
+  {
+   "support": 0.00023833317555574656,
+   "refute": 0.0013478086421596111,
+   "stance": "neutral",
+   "quote": "CrowdStrike defeats shareholder lawsuit over huge software outage.",
+   "quoteProb": 0.0017970781895461482,
+   "supQuote": "CrowdStrike defeats shareholder lawsuit over huge software outage.",
+   "refQuote": "CrowdStrike defeats shareholder lawsuit over huge software outage.",
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "CrowdStrike defeats shareholder lawsuit over huge software outage",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeGRXRmJGS2x4M3hYeWxoZlpvbms1NnNuZ2dDbm9UbXZGQTRaV3lwdFBjRlg5SW5CN1Y3bDVCZ1dtbHBwcDhMMm5WcjZ0WnRNdElJWUplX1NuRWRFTzNQOHEtcC1uVjdyaWVUTzZrcGZRRkM2YnFvclV2d0owd2MtVTV5cDAybEJ3VkxnUXNtb0lOb3R3UFh3OGk3WUZ4bThwcmpFZnpERng5emQ2TVBsQlU4VFdRYlUtZHc?oc=5",
+   "date": "Wed, 14 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4987326238431955,
+   "allSents": [
+    {
+     "text": "CrowdStrike defeats shareholder lawsuit over huge software outage.",
+     "entail": 0.0005596572240722716,
+     "contradict": 0.006847523053944788,
+     "sim": 0.4987326238431955
+    }
+   ]
+  },
+  {
+   "support": 0.00004137779752548584,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The Telstra outage is a stark reminder of the widespread effects of single-system failures.",
+   "quoteProb": 0.000055170396700647784,
+   "supQuote": "The Telstra outage is a stark reminder of the widespread effects of single-system failures.",
+   "refQuote": "The Telstra outage is a stark reminder of the widespread effects of single-system failures.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "The Telstra outage is a stark reminder of the widespread effects of single-system failures",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZmFuWVF0OEFOZUx0Tm54bzEyTTF3Y2xhRC1vY1o2OUcyX0VtS1RoMVFiZXdLZDVxbGN2VDI4eXMxbkUzQWJsUEhkaEhRcUU4LXdBYUtWS0Zrd09fOUhhclR5NWZ6SHdJNnRZTUo5RE1SMVI3dy05dVZHNjFEdlMyUlJMeEo4b0tlVkNlUWNHY0hBSTVMbGQ2ZzFuQUJLY1JrenMySWlWLVNtTXRXbURPc2pndkV1WmtoNW9xUEU2NDEtSzA3YUpr?oc=5",
+   "date": "Wed, 08 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3376696045191374,
+   "allSents": [
+    {
+     "text": "The Telstra outage is a stark reminder of the widespread effects of single-system failures.",
+     "entail": 0.0005126052978713057,
+     "contradict": 0.1490517428031323,
+     "sim": 0.3376696045191374
+    }
+   ]
+  },
+  {
+   "support": 0.00009271090961073401,
+   "refute": 0.004245896380821608,
+   "stance": "neutral",
+   "quote": "What Microsoft and CrowdStrike changed in Windows since 2024.",
+   "quoteProb": 0.00566119517442881,
+   "supQuote": "What Microsoft and CrowdStrike changed in Windows since 2024.",
+   "refQuote": "What Microsoft and CrowdStrike changed in Windows since 2024.",
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Nacionale",
+   "title": "Could a CrowdStrike-style crash happen again? What Microsoft and CrowdStrike changed in Windows since 2024",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQemVBUFVOa2VDRkI3VVpteWxLOGx4Yk9MeW5HbzdhLXpTOWNDRUl1QVRQNTFUTFFJaW1LNC1MZjZZOUpUcHExTE9RMy05WEFJb1ZKNzJxUFc5RWc3YmhiSFN0STJKUmphOGJ4bnlOMWIyVUN2NHR6LVN6VEpocW85Vy03WWo3THlLUXhNVkFjUVRYRW9hNmkxcWduSVRUZE96SFJ2X2JGYjE5U01paFZlaHVyQ1Z3WGxzNm1ZcnZVVQ?oc=5",
+   "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4992037846383104,
+   "allSents": [
+    {
+     "text": "What Microsoft and CrowdStrike changed in Windows since 2024.",
+     "entail": 0.00021719010625340912,
+     "contradict": 0.02144289644850073,
+     "sim": 0.4992037846383104
+    },
+    {
+     "text": "Could a CrowdStrike-style crash happen again?",
+     "entail": 0.0004286603155558604,
+     "contradict": 0.0030532181509380246,
+     "sim": 0.48560138539949654
+    }
+   ]
+  },
+  {
+   "support": 0.0006929861453645649,
+   "refute": 0.004411986328437152,
+   "stance": "neutral",
+   "quote": "Microsoft's Nearly 24-Hour 365 Outage Revives CrowdStrike Fears, but the Flaw Is Different.",
+   "quoteProb": 0.005882648437916203,
+   "supQuote": "Microsoft's Nearly 24-Hour 365 Outage Revives CrowdStrike Fears, but the Flaw Is Different.",
+   "refQuote": "Microsoft's Nearly 24-Hour 365 Outage Revives CrowdStrike Fears, but the Flaw Is Different.",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "BigGo Finance",
+   "title": "Microsoft's Nearly 24-Hour 365 Outage Revives CrowdStrike Fears, but the Flaw Is Different",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aX25CcFdZZ2N3UGY0NE9DSXJ5TW1BUWJBRjB2OEp1Q096Yi1wSFRSQTRPQVdLWlNSM0o4d3ZwYXY0ejdJdVpwVTZ6MzZKWTI2OHNBSG5DdXhWZGVsWktlY2I1MlJiVFZRNk1oRHJycmdCaVJlVlE?oc=5",
+   "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5830167056422244,
+   "allSents": [
+    {
+     "text": "Microsoft's Nearly 24-Hour 365 Outage Revives CrowdStrike Fears, but the Flaw Is Different.",
+     "entail": 0.001142665885286226,
+     "contradict": 0.010825850788863847,
+     "sim": 0.5830167056422244
+    }
+   ]
+  },
+  {
+   "support": 0.0004911947329257137,
+   "refute": 0.0006358907561044382,
+   "stance": "neutral",
+   "quote": "Microsoft Outage: What Caused the Global Outlook and Teams Failure?.",
+   "quoteProb": 0.0008478543414725842,
+   "supQuote": "Microsoft says sorry for the global Outlook and Teams outage and blames a network capacity upgrade.",
+   "refQuote": "Microsoft Outage: What Caused the Global Outlook and Teams Failure?.",
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "BBN Times",
+   "title": "Microsoft Outage: What Caused the Global Outlook and Teams Failure?",
+   "url": "https://www.bbntimes.com/technology/microsoft-outage-what-caused-the-global-outlook-and-teams-failure",
+   "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4448839346283425,
+   "allSents": [
+    {
+     "text": "Microsoft Outage: What Caused the Global Outlook and Teams Failure?.",
+     "entail": 0.0008861387915663332,
+     "contradict": 0.010221707549097405,
+     "sim": 0.4448839346283425
+    },
+    {
+     "text": "Microsoft says sorry for the global Outlook and Teams outage and blames a network capacity upgrade.",
+     "entail": 0.003066167044801933,
+     "contradict": 0.0191994352486381,
+     "sim": 0.36080179185445005
+    }
+   ]
+  },
+  {
+   "support": 0.00001630930607527161,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "10 major tech outages of the 2020s and what caused them.",
+   "quoteProb": 0.00002174574143369548,
+   "supQuote": "10 major tech outages of the 2020s and what caused them.",
+   "refQuote": "10 major tech outages of the 2020s and what caused them.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "qz.com",
+   "title": "10 major tech outages of the 2020s and what caused them",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02LVd3enhPd0YydXpEdmZHV1l0VVl0SVBrY0pXQ3VnS0JTYllPeUZTTkdZdnhzTnQ2T0xxYWxUd25kY0ROVzVYbGFvQ29PWFd2?oc=5",
+   "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.33344886893869385,
+   "allSents": [
+    {
+     "text": "10 major tech outages of the 2020s and what caused them.",
+     "entail": 0.0002275416103230012,
+     "contradict": 0.0028241192556902046,
+     "sim": 0.33344886893869385
+    }
+   ]
+  },
+  {
+   "support": 0.00005660617436683479,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "CrowdStrike to Acquire Zscaler in $43.9 Billion Cybersecurity Deal",
+   "quoteProb": 0.00005723675237785982,
+   "supQuote": "CrowdStrike to Acquire Zscaler in $43.9 Billion Cybersecurity Deal",
+   "refQuote": "CrowdStrike to Acquire Zscaler in $43.9 Billion Cybersecurity Deal",
+   "read": true,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "PYMNTS.com",
+   "title": "CrowdStrike to Acquire Zscaler in $43.9 Billion Cybersecurity Deal",
+   "url": "https://www.pymnts.com/cpi-posts/crowdstrike-to-acquire-zscaler-in-43-9-billion-cybersecurity-deal/",
+   "date": "Tue, 24 Nov 2026 04:14:06 GMT",
+   "words": 501,
+   "maxSim": 0.4097613043287668,
+   "allSents": [
+    {
+     "text": "CrowdStrike to Acquire Zscaler in $43.9 Billion Cybersecurity Deal",
+     "entail": 0.00018251298538004545,
+     "contradict": 0.4410571407707277,
+     "sim": 0.4097613043287668
+    },
+    {
+     "text": "The acquisition would expand CrowdStrike’s operations beyond endpoint security, which protects computers, servers and connected devices, into Zscaler’s cloud-based network security business.",
+     "entail": 0.0002273745984900323,
+     "contradict": 0.05012202914851732,
+     "sim": 0.3842224867860752
+    },
+    {
+     "text": "CrowdStrike reported third-quarter revenue of $1.58 billion, up 28% from a year earlier and above analysts’ expectations of $1.53 billion, according to Reuters, citing LSEG data.",
+     "entail": 0.00022757884889088376,
+     "contradict": 0.07802097693372805,
+     "sim": 0.37897326497999173
+    },
+    {
+     "text": "The acquisition would provide CrowdStrike access to approximately 8,000 Zscaler customers that do not currently use its services.",
+     "entail": 0.00019690295092475665,
+     "contradict": 0.34105105735209185,
+     "sim": 0.36773088310069574
+    },
+    {
+     "text": "CrowdStrike expects the combined business to generate more than $10 billion in annual recurring revenue when the acquisition closes, including approximately $3.9 billion from Zscaler, according to Reuters.",
+     "entail": 0.00015258628038455712,
+     "contradict": 0.03993529100017149,
+     "sim": 0.3629117204769356
+    },
+    {
+     "text": "CrowdStrike Holdings has agreed to acquire cybersecurity rival Zscaler Inc. in an all-stock transaction valued at approximately $43.9 billion, in what would be the largest acquisition in the cybersecurity industry’s history, according to Reuters.",
+     "entail": 0.0001418140435726917,
+     "contradict": 0.06348366721064132,
+     "sim": 0.33940468835983734
+    }
+   ]
+  },
+  {
+   "support": 0.00040233589478402365,
+   "refute": 0.0002259128871534529,
+   "stance": "neutral",
+   "quote": "Misconfigured Update Causes Global IT Outage.",
+   "quoteProb": 0.0005364478597120315,
+   "supQuote": "Misconfigured Update Causes Global IT Outage.",
+   "refQuote": "Misconfigured Update Causes Global IT Outage.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "SC Media UK",
+   "title": "Misconfigured Update Causes Global IT Outage",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjd5eHZFWjMxdVVIMzlEWW1kU3hwcGd1R2tUZ0NxOGJZMTFSMWx0R0l0TnNyWmhiaFNSTFJyU0gweUVVZXB6Rl9Yc2l0ZFFWTGNDb0JMbHVtcEJxaXIwblhqRWI0RWxDY1Q5SEY3SXF5TnhQVmFhUG4xQnAwS19YS3Z4WmZPSnJTdUM3ZGNfdw?oc=5",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5352828091729616,
+   "allSents": [
+    {
+     "text": "Misconfigured Update Causes Global IT Outage.",
+     "entail": 0.0007980045442299479,
+     "contradict": 0.0007838562879379885,
+     "sim": 0.5352828091729616
+    }
+   ]
+  },
+  {
+   "support": 0.00010529871406299575,
+   "refute": 0.002768545345782144,
+   "stance": "neutral",
+   "quote": "Ask CrowdStrike to commit to maintaining Zscaler’s Business Continuity Cloud and its staggered updates, and to apply the same discipline to a combined agent.",
+   "quoteProb": 0.0031549758156950293,
+   "supQuote": "Of all companies, CrowdStrike should value that.",
+   "refQuote": "Ask CrowdStrike to commit to maintaining Zscaler’s Business Continuity Cloud and its staggered updates, and to apply the same discipline to a combined agent.",
+   "read": true,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "SiliconANGLE",
+   "title": "CrowdStrike's Zscaler deal is a $44B vote for platformization and a long-term threat to Palo Alto Networks",
+   "url": "https://siliconangle.com/2026/11/23/crowdstrikes-zscaler-deal-is-a-44b-vote-for-platformization-and-a-long-term-threat-to-palo-alto-networks/",
+   "date": "Mon, 23 Nov 2026 21:11:00 GMT",
+   "words": 1914,
+   "maxSim": 0.4292647956176948,
+   "allSents": [
+    {
+     "text": "Ask CrowdStrike to commit to maintaining Zscaler’s Business Continuity Cloud and its staggered updates, and to apply the same discipline to a combined agent.",
+     "entail": 0.00021521528587891358,
+     "contradict": 0.10216013215669889,
+     "sim": 0.4292647956176948
+    },
+    {
+     "text": "Of all companies, CrowdStrike should value that.",
+     "entail": 0.0003072015295399592,
+     "contradict": 0.11761901315805771,
+     "sim": 0.42410457601922136
+    },
+    {
+     "text": "If that’s the standard, CrowdStrike, while it currently describes itself as a platform, is not today.",
+     "entail": 0.00031315526056607595,
+     "contradict": 0.007998742722334225,
+     "sim": 0.40551588020723395
+    },
+    {
+     "text": "CrowdStrike expects about $1 billion in annualized revenue synergies within 30 months of closing.",
+     "entail": 0.00021588686276432758,
+     "contradict": 0.09483519349091195,
+     "sim": 0.3936584551959549
+    },
+    {
+     "text": "A best-in-class SASE stack built for resilience With Zscaler, CrowdStrike is more than just a product to fill a gap.",
+     "entail": 0.00012243472468123786,
+     "contradict": 0.8786967825207648,
+     "sim": 0.3934641883079275
+    },
+    {
+     "text": "In July 2024, a faulty Falcon update affected an estimated 8.5 million Windows devices.",
+     "entail": 0.00016692058644686452,
+     "contradict": 0.9868111047735317,
+     "sim": 0.38963789224361967
+    },
+    {
+     "text": "If CrowdStrike delivers a single agent and a single dataset, Palo Alto will face something it hasn’t had: a rival of similar scale with the leading endpoint product and the leading zero-trust cloud on one platform.",
+     "entail": 0.0003083454584031742,
+     "contradict": 0.04757490602087801,
+     "sim": 0.38905940074704176
+    }
+   ]
+  },
+  {
+   "support": 0.0001572979337229419,
+   "refute": 0.02421562477665773,
+   "stance": "neutral",
+   "quote": "ISACA Cyber Competition Recognizes Students for CrowdStrike Outage Analysis.",
+   "quoteProb": 0.03228749970221031,
+   "supQuote": "ISACA Cyber Competition Recognizes Students for CrowdStrike Outage Analysis.",
+   "refQuote": "ISACA Cyber Competition Recognizes Students for CrowdStrike Outage Analysis.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Yeshiva University",
+   "title": "ISACA Cyber Competition Recognizes Students for CrowdStrike Outage Analysis",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmdjbnU2R1FmT25keTFlaHU1cnVLTUxUSXYxT0RvSlg5dU9fZllfVmY0VHVxRUFOVTNzVXZJQ01uR0ZMMmJFZzVvLUJoQ3pieEV4TmxTX0VYNlNfb0VLdWQ5U3lmV0hmbmlBN2kwRGVxUjd0dTVyLU14ZmM5NGNpbzNNRE1UUjAyZWk5RHlMeXM4WXM5OFdDOHl2RnpmWXVESmc?oc=5",
+   "date": "Mon, 15 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4716405590949887,
+   "allSents": [
+    {
+     "text": "ISACA Cyber Competition Recognizes Students for CrowdStrike Outage Analysis.",
+     "entail": 0.0004276710748967884,
+     "contradict": 0.1875705856097724,
+     "sim": 0.4716405590949887
+    }
+   ]
+  },
+  {
+   "support": 0.00006998559245412263,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Delta Off The Hook, Avoids Major Fines As DOT Ends 2-Year Probe Into 2024 CrowdStrike Chaos.",
+   "quoteProb": 0.0000933141232721635,
+   "supQuote": "Delta Off The Hook, Avoids Major Fines As DOT Ends 2-Year Probe Into 2024 CrowdStrike Chaos.",
+   "refQuote": "Delta Off The Hook, Avoids Major Fines As DOT Ends 2-Year Probe Into 2024 CrowdStrike Chaos.",
+   "read": false,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Simple Flying",
+   "title": "Delta Off The Hook, Avoids Major Fines As DOT Ends 2-Year Probe Into 2024 CrowdStrike Chaos",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVpva0xKTWhZMXEtZHNXeTdqN3lOQ3QzcGl0NGNVc3M2cDEteHBPblpRRnJ3RlMwWk1XdEpyZkVWb0VOb2l4THdIdktzZnlJSmpuOVJPQ250M0NXSTkzcFBBR3RJa1o3cW54ZFpFd1o3UjRkWlZRSzhMeGRvVGgzd1pUMA?oc=5",
+   "date": "Tue, 16 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.38103111943278,
+   "allSents": [
+    {
+     "text": "Delta Off The Hook, Avoids Major Fines As DOT Ends 2-Year Probe Into 2024 CrowdStrike Chaos.",
+     "entail": 0.0004030543249788191,
+     "contradict": 0.006112638394081388,
+     "sim": 0.38103111943278
+    }
+   ]
+  },
+  {
+   "support": 0.0009610758454265719,
+   "refute": 0.003930662776188051,
+   "stance": "neutral",
+   "quote": "Microsoft's outage is not a CrowdStrike repeat: PCs still boot, and the fault is in Microsoft's cloud.",
+   "quoteProb": 0.005240883701584069,
+   "supQuote": "Microsoft's outage is not a CrowdStrike repeat: PCs still boot, and the fault is in Microsoft's cloud.",
+   "refQuote": "Microsoft's outage is not a CrowdStrike repeat: PCs still boot, and the fault is in Microsoft's cloud.",
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Nacionale",
+   "title": "Microsoft's outage is not a CrowdStrike repeat: PCs still boot, and the fault is in Microsoft's cloud",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaVF5eFZqMWxLbi1OYXJfd0pUZ3pKUDhOUTBnR1IzQWlJZXdKRWxkcUljRzJXS3pFenM3elJ5Y3pFeS15eVRkQ1ZGSzlpQ3Y5aENWQ3dwTDhiX2I1ZHJ3alRsVkVoVHRkcElHUGZFYTNWOGdmYlRhUUtmLU5vTnc0VHowNjBtMi0wcDFHci1vWlUyNG9NSFdZei16T25OTExBV0h5Vm1VQTVTbHJkTVpF?oc=5",
+   "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5084765115152308,
+   "allSents": [
+    {
+     "text": "Microsoft's outage is not a CrowdStrike repeat: PCs still boot, and the fault is in Microsoft's cloud.",
+     "entail": 0.0021513313799204686,
+     "contradict": 0.017770423850906044,
+     "sim": 0.5084765115152308
+    }
+   ]
+  },
+  {
+   "support": 0.6277592810794076,
+   "refute": 0.000612082866644838,
+   "stance": "supports",
+   "quote": "CrowdStrike exec to apologize for faulty update that caused global IT outage",
+   "quoteProb": 0.8366938856687274,
+   "supQuote": "CrowdStrike exec to apologize for faulty update that caused global IT outage",
+   "refQuote": "Adam Meyers, senior vice president for counter adversary operations at CrowdStrike, will tell the House Homeland Security Cybersecurity and Infrastructure Protection subcommittee that CrowdStrike released a content configuration update that resulted in system crashes for many customers.",
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "telecom.economictimes.indiatimes",
+   "title": "CrowdStrike exec to apologize for faulty update that caused global IT outage",
+   "url": "https://telecom.economictimes.indiatimes.com/news/internet/crowdstrike-exec-to-apologize-for-faulty-update-that-caused-global-it-outage/113635366",
+   "date": "Tue, 24 Sep 2024 05:26:00 GMT",
+   "words": 174,
+   "maxSim": 0.7473783711700746,
+   "allSents": [
+    {
+     "text": "CrowdStrike exec to apologize for faulty update that caused global IT outage",
+     "entail": 0.8366938856687274,
+     "contradict": 0.000445315515095332,
+     "sim": 0.7473783711700746
+    },
+    {
+     "text": "House of Representatives subcommittee on Tuesday for the company's faulty software update that caused a global IT outage in July.",
+     "entail": 0.0005269889704506824,
+     "contradict": 0.0014202095634495457,
+     "sim": 0.5387787265097403
+    },
+    {
+     "text": "Adam Meyers, senior vice president for counter adversary operations at CrowdStrike, will tell the House Homeland Security Cybersecurity and Infrastructure Protection subcommittee that CrowdStrike released a content configuration update that resulted in system crashes for many customers.",
+     "entail": 0.001587957236058064,
+     "contradict": 0.0020818580258672656,
+     "sim": 0.5105935546708904
+    },
+    {
+     "text": "WASHINGTON: A senior executive at cybersecurity firm CrowdStrike will apologize at an appearance before a U.S.",
+     "entail": 0.0004654413160435298,
+     "contradict": 0.010291920839175465,
+     "sim": 0.3426033433501596
+    }
+   ]
+  },
+  {
+   "support": 0.0048424861400915694,
+   "refute": 0.011115614019676931,
+   "stance": "neutral",
+   "quote": "Transportation Department to open an investigation.\"If CrowdStrike had tested the faulty update on even one computer before deployment, the computer would have crashed,\" Delta's lawsuit says.",
+   "quoteProb": 0.014241665036882787,
+   "supQuote": "Delta sues CrowdStrike over software update that prompted mass flight disruptions",
+   "refQuote": "Transportation Department to open an investigation.\"If CrowdStrike had tested the faulty update on even one computer before deployment, the computer would have crashed,\" Delta's lawsuit says.",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Delta sues CrowdStrike over software update that prompted mass flight disruptions",
+   "url": "https://www.thehindu.com/sci-tech/technology/delta-sues-crowdstrike-over-software-update-that-prompted-mass-flight-disruptions/article68799008.ece",
+   "date": "Fri, 25 Oct 2024 21:41:00 GMT",
+   "words": 386,
+   "maxSim": 0.5944817424727403,
+   "allSents": [
+    {
+     "text": "Transportation Department to open an investigation.\"If CrowdStrike had tested the faulty update on even one computer before deployment, the computer would have crashed,\" Delta's lawsuit says.",
+     "entail": 0.0005783880713552903,
+     "contradict": 0.0244867998824137,
+     "sim": 0.5944817424727403
+    },
+    {
+     "text": "\"Because the faulty update could not be removed remotely, CrowdStrike crippled Delta’s business and created immense delays for Delta customers.\"Delta said that as part of its IT-planning and infrastructure, it has invested billions of dollars \"in licensing and building some of the best technology solutions in the airline industry.\"",
+     "entail": 0.001315304309500871,
+     "contradict": 0.0033688260474361914,
+     "sim": 0.5693543457834771
+    },
+    {
+     "text": "CrowdStrike has questioned why Delta fared so much worse than other airlines and said it has minimal liability, something Delta rejected.Last month, a senior executive at CrowdStrike apologized before Congress for the faulty software update.Adam Meyers, a senior vice president at CrowdStrike, said the company released a content configuration update for its Falcon Sensor security software that resulted in system crashes worldwide.",
+     "entail": 0.007558697954193217,
+     "contradict": 0.005240423777785846,
+     "sim": 0.519464912098777
+    },
+    {
+     "text": "Delta sues CrowdStrike over software update that prompted mass flight disruptions",
+     "entail": 0.008094491137260927,
+     "contradict": 0.004519251768713153,
+     "sim": 0.5108681705947948
+    }
+   ]
+  },
+  {
+   "support": 0.016163205227056096,
+   "refute": 0.003981382875214058,
+   "stance": "neutral",
+   "quote": "He stated, \"We are deeply sorry this happened and we are determined to prevent this from happening again.\"What happened on July 19On July 19, a widespread technology disruption, seemingly connected to issues at global cybersecurity company CrowdStrike and Microsoft, has impacted various industries worldwide, including airports, airlines, financial institutions, and media outlets.Numerous airports and airlines have been affected by the outage.",
+   "quoteProb": 0.01753515871409501,
+   "supQuote": "He stated, \"We are deeply sorry this happened and we are determined to prevent this from happening again.\"What happened on July 19On July 19, a widespread technology disruption, seemingly connected to issues at global cybersecurity company CrowdStrike and Microsoft, has impacted various industries worldwide, including airports, airlines, financial institutions, and media outlets.Numerous airports and airlines have been affected by the outage.",
+   "refQuote": "Delta's lawsuit asserts, \"If CrowdStrike had tested the faulty update on even one computer before deployment, the computer would have crashed.\"",
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Delta Air Line sues CrowdStrike over 'catastrophic' software update that prompted mass flight cancellations",
+   "url": "https://timesofindia.indiatimes.com/world/us/delta-air-line-sues-crowdstrike-over-catastrophic-software-update-that-prompted-mass-flight-cancellations/articleshow/114605684.cms",
+   "date": "Sat, 26 Oct 2024 00:50:00 GMT",
+   "words": 746,
+   "maxSim": 0.6047823365850336,
+   "allSents": [
+    {
+     "text": "He stated, \"We are deeply sorry this happened and we are determined to prevent this from happening again.\"What happened on July 19On July 19, a widespread technology disruption, seemingly connected to issues at global cybersecurity company CrowdStrike and Microsoft, has impacted various industries worldwide, including airports, airlines, financial institutions, and media outlets.Numerous airports and airlines have been affected by the outage.",
+     "entail": 0.02013668383377906,
+     "contradict": 0.001183057063954373,
+     "sim": 0.6047823365850336
+    },
+    {
+     "text": "The airline further stated that because the faulty update could not be removed remotely, \"CrowdStrike crippled Delta's business and created immense delays for Delta customers.\"Delta emphasized that as part of its IT planning and infrastructure, it has invested billions of dollars \"in licensing and building some of the best technology solutions in the airline industry.\"",
+     "entail": 0.0014313009087381981,
+     "contradict": 0.002569377410567555,
+     "sim": 0.5466731462708891
+    },
+    {
+     "text": "Delta's lawsuit asserts, \"If CrowdStrike had tested the faulty update on even one computer before deployment, the computer would have crashed.\"",
+     "entail": 0.0006849242013783299,
+     "contradict": 0.013750913366131462,
+     "sim": 0.5279246692240017
+    },
+    {
+     "text": "Delta Air Line sues CrowdStrike over 'catastrophic' software update that prompted mass flight cancellations",
+     "entail": 0.003381019924249992,
+     "contradict": 0.003971646027908411,
+     "sim": 0.4823870537364354
+    },
+    {
+     "text": "CrowdStrike has questioned why Delta was more severely affected than other airlines and claimed minimal liability, which Delta has rejected.Last month, Adam Meyers, a senior vice president at CrowdStrike, apologized before Congress for the faulty software update.",
+     "entail": 0.0002512370361483806,
+     "contradict": 0.003323437570269962,
+     "sim": 0.4430426210653357
+    },
+    {
+     "text": "Meyers explained that the company had released a content configuration update for its Falcon Sensor security software, which led to system crashes worldwide.",
+     "entail": 0.08641678894753407,
+     "contradict": 0.014196904718192923,
+     "sim": 0.34879341988324475
+    },
+    {
+     "text": "LSEG Group's Workspace news and data platform suffered an outage, causing disruption across financial markets.Media outlets have also been affected.",
+     "entail": 0.00043123508716291087,
+     "contradict": 0.003576241686292812,
+     "sim": 0.33484004084615915
+    }
+   ]
+  },
+  {
+   "support": 0.15153997839873598,
+   "refute": 0.007223806589886699,
+   "stance": "neutral",
+   "quote": "Delta Airlines has sued cybersecurity firm CrowdStrike after its botched software update crashed millions of Microsoft Windows-powered PCs, causing mass flight cancellations globally.",
+   "quoteProb": 0.1998217302936069,
+   "supQuote": "Delta Airlines has sued cybersecurity firm CrowdStrike after its botched software update crashed millions of Microsoft Windows-powered PCs, causing mass flight cancellations globally.",
+   "refQuote": "This US airline has sued CrowdStrike over outage that caused global flight disruptions: “If CrowdStrike had…”",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "This US airline has sued CrowdStrike over outage that caused global flight disruptions: “If CrowdStrike had…”",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/this-us-airline-has-sued-crowdstrike-over-outage-that-caused-global-flight-disruptions-if-crowdstrike-had/articleshow/114632310.cms",
+   "date": "Sun, 27 Oct 2024 02:35:00 GMT",
+   "words": 269,
+   "maxSim": 0.5844807540316916,
+   "allSents": [
+    {
+     "text": "This US airline has sued CrowdStrike over outage that caused global flight disruptions: “If CrowdStrike had…”",
+     "entail": 0.00823659568085267,
+     "contradict": 0.017567542494351253,
+     "sim": 0.5844807540316916
+    },
+    {
+     "text": "Delta Airlines has sued cybersecurity firm CrowdStrike after its botched software update crashed millions of Microsoft Windows-powered PCs, causing mass flight cancellations globally.",
+     "entail": 0.7674361140765066,
+     "contradict": 0.0030325723732913122,
+     "sim": 0.3911315017888124
+    }
+   ]
+  },
+  {
+   "support": 0.07030139547746422,
+   "refute": 0.2515996114171272,
+   "stance": "neutral",
+   "quote": "CrowdStrike's update spread in minutes because security software updates automatically.Many services depend on one sign-in.",
+   "quoteProb": 0.3344743135173989,
+   "supQuote": "The biggest tech outages of the last five years were CrowdStrike's July 2024 update, which crashed about 8.5 million Windows computers, Facebook's six-to-seven-hour disappearance in October 2021, and AWS's roughly 14.5-hour disruption in October 2025, which took down apps from Snapchat to banks.",
+   "refQuote": "CrowdStrike's update spread in minutes because security software updates automatically.Many services depend on one sign-in.",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "applescoop.org",
+   "title": "The biggest tech outages ever: CrowdStrike, AWS, Facebook",
+   "url": "https://applescoop.org/story/biggest-tech-outages-history-crowdstrike-aws-facebook-microsoft",
+   "date": "Fri, 13 Nov 2026 12:30:00 GMT",
+   "words": 1136,
+   "maxSim": 0.6287616947911427,
+   "allSents": [
+    {
+     "text": "CrowdStrike, July 2024: the biggest by devices On July 19, 2024, the security company CrowdStrike sent a faulty update to its Falcon software, and about 8.5 million Windows computers crashed to a blue screen.",
+     "entail": 0.0028000440739462938,
+     "contradict": 0.0024402640762509636,
+     "sim": 0.6287616947911427
+    },
+    {
+     "text": "CrowdStrike’s 2024 update crashed about 8.5 million Windows computers.",
+     "entail": 0.0009484700706633816,
+     "contradict": 0.0014891110495724239,
+     "sim": 0.6078275372330751
+    },
+    {
+     "text": "The biggest tech outages of the last five years were CrowdStrike's July 2024 update, which crashed about 8.5 million Windows computers, Facebook's six-to-seven-hour disappearance in October 2021, and AWS's roughly 14.5-hour disruption in October 2025, which took down apps from Snapchat to banks.",
+     "entail": 0.1069614652087367,
+     "contradict": 0.004855268986570207,
+     "sim": 0.6038521279382694
+    },
+    {
+     "text": "How long the biggest outages lasted, ranked CrowdStrike, 2024: days for many organizations, because computers needed manual repair.Microsoft 365, 2026: nearly 24 hours.AWS, 2025: about 14.5 hours.Optus, 2023: about 12 to 13 hours.Facebook, 2021: six to seven hours.",
+     "entail": 0.002890322177475155,
+     "contradict": 0.007071082272218972,
+     "sim": 0.5356111743080039
+    },
+    {
+     "text": "CrowdStrike's update spread in minutes because security software updates automatically.Many services depend on one sign-in.",
+     "entail": 0.00010404335941887354,
+     "contradict": 0.9749346879863685,
+     "sim": 0.522922067797656
+    },
+    {
+     "text": "The biggest tech outages ever: CrowdStrike, AWS, Facebook",
+     "entail": 0.0005626185507080588,
+     "contradict": 0.00183076180464767,
+     "sim": 0.49648088287969516
+    },
+    {
+     "text": "Of the ones above, CrowdStrike took longest to fully recover from, because many computers needed hands-on repair.",
+     "entail": 0.00022580967010952746,
+     "contradict": 0.009198883118682085,
+     "sim": 0.4573711328295671
+    }
+   ]
+  },
+  {
+   "support": 0.00014969508640467355,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "CrowdStrike, Delta Sue Each Other Over Flight Disruptions Due To July Crash",
+   "quoteProb": 0.00019959344853956473,
+   "supQuote": "CrowdStrike, Delta Sue Each Other Over Flight Disruptions Due To July Crash",
+   "refQuote": "CrowdStrike, Delta Sue Each Other Over Flight Disruptions Due To July Crash",
+   "read": true,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "CrowdStrike, Delta Sue Each Other Over Flight Disruptions Due To July Crash",
+   "url": "https://www.ndtv.com/world-news/crowdstrike-delta-sue-each-other-over-flight-disruptions-due-to-july-crash-6895331",
+   "date": "Mon, 28 Oct 2024 11:06:00 GMT",
+   "words": 299,
+   "maxSim": 0.3839875302471839,
+   "allSents": [
+    {
+     "text": "CrowdStrike, Delta Sue Each Other Over Flight Disruptions Due To July Crash",
+     "entail": 0.0008317628436417794,
+     "contradict": 0.008672549436994617,
+     "sim": 0.3839875302471839
+    }
+   ]
+  },
+  {
+   "support": 0.6243837635575785,
+   "refute": 0.00836937716175448,
+   "stance": "supports",
+   "quote": "CrowdStrike executive apologises for software update error causing global IT outage",
+   "quoteProb": 0.8323398370963895,
+   "supQuote": "CrowdStrike executive apologises for software update error causing global IT outage",
+   "refQuote": "Homeland Security Cybersecurity and Infrastructure Protection subcommittee that CrowdStrike is committed to preventing such incidents from occurring again.",
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Business Today",
+   "title": "CrowdStrike executive apologises for software update error causing global IT outage",
+   "url": "https://www.businesstoday.in/technology/news/story/crowdstrike-executive-apologises-for-software-update-error-causing-global-it-outage-447380-2024-09-25",
+   "date": "Tue, 24 Sep 2024 19:10:00 GMT",
+   "words": 190,
+   "maxSim": 0.7122684837752278,
+   "allSents": [
+    {
+     "text": "CrowdStrike executive apologises for software update error causing global IT outage",
+     "entail": 0.8323398370963895,
+     "contradict": 0.0005714090463939501,
+     "sim": 0.7122684837752278
+    },
+    {
+     "text": "Meyers said, \"We are deeply sorry this happened and we are determined to prevent this from happening again.\"The fallout from the July outage has been significant for CrowdStrike.",
+     "entail": 0.000574478883832724,
+     "contradict": 0.001081989051226533,
+     "sim": 0.6140934061792611
+    },
+    {
+     "text": "Homeland Security Cybersecurity and Infrastructure Protection subcommittee that CrowdStrike is committed to preventing such incidents from occurring again.",
+     "entail": 0.00023109073863973226,
+     "contradict": 0.06821545248496667,
+     "sim": 0.4680499422320341
+    },
+    {
+     "text": "The faulty update caused the sensors on Microsoft Windows devices to malfunction, leading to widespread disruption until the configurations were corrected.",
+     "entail": 0.0003775146357369495,
+     "contradict": 0.0038061591677554453,
+     "sim": 0.36403883458035935
+    }
+   ]
+  },
+  {
+   "support": 0.8287586120922444,
+   "refute": 0.002957853540249095,
+   "stance": "supports",
+   "quote": "Outage results from faulty update to CrowdStrikes Falcon Sensor software that crashed 8.5 million computers worldwide News Desk October 26, 2024 2 min read Delta Air Lines has filed a lawsuit against cybersecurity firm CrowdStrike, seeking damages after a software update led to a significant outage in July, forcing the airline to cancel around 7,000 flights and impacting over 1.3 million passengers.",
+   "quoteProb": 0.9468193433238384,
+   "supQuote": "Outage results from faulty update to CrowdStrikes Falcon Sensor software that crashed 8.5 million computers worldwide News Desk October 26, 2024 2 min read Delta Air Lines has filed a lawsuit against cybersecurity firm CrowdStrike, seeking damages after a software update led to a significant outage in July, forcing the airline to cancel around 7,000 flights and impacting over 1.3 million passengers.",
+   "refQuote": "Delta sues CrowdStrike over July outage that caused major flight disruptions",
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Express Tribune",
+   "title": "Delta sues CrowdStrike over July outage that caused major flight disruptions",
+   "url": "https://tribune.com.pk/story/2505399/delta-sues-crowdstrike-over-july-outage-that-caused-major-flight-disruptions",
+   "date": "Fri, 25 Oct 2024 17:00:00 GMT",
+   "words": 427,
+   "maxSim": 0.692048945098107,
+   "allSents": [
+    {
+     "text": "Outage results from faulty update to CrowdStrikes Falcon Sensor software that crashed 8.5 million computers worldwide News Desk October 26, 2024 2 min read Delta Air Lines has filed a lawsuit against cybersecurity firm CrowdStrike, seeking damages after a software update led to a significant outage in July, forcing the airline to cancel around 7,000 flights and impacting over 1.3 million passengers.",
+     "entail": 0.9468193433238384,
+     "contradict": 0.00069284947988604,
+     "sim": 0.692048945098107
+    },
+    {
+     "text": "According to Delta, the incident occurred on July 19 when a security update from CrowdStrike malfunctioned, resulting in widespread system crashes across industries, including banking, healthcare, and media.",
+     "entail": 0.3990879131521782,
+     "contradict": 0.000609064363049603,
+     "sim": 0.5943109734384778
+    },
+    {
+     "text": "The outage, Delta alleges, resulted from a faulty update to CrowdStrike’s Falcon Sensor security software, which reportedly crashed around 8.5 million Windows-based computers worldwide.",
+     "entail": 0.6290481932374506,
+     "contradict": 0.0008053466415299779,
+     "sim": 0.5640524974473814
+    },
+    {
+     "text": "Delta sues CrowdStrike over July outage that caused major flight disruptions",
+     "entail": 0.0011958531527418183,
+     "contradict": 0.010095104775916321,
+     "sim": 0.5309757436165912
+    },
+    {
+     "text": "Delta asserts that if CrowdStrike had tested the update adequately, it could have avoided this disruption.",
+     "entail": 0.0003568638631986793,
+     "contradict": 0.0019518590385060668,
+     "sim": 0.49261583268923426
+    },
+    {
+     "text": "CrowdStrike responded, rejecting Delta’s claims and arguing that Delta’s “antiquated IT infrastructure” and slow recovery exacerbated the disruption.",
+     "entail": 0.0006038309739469777,
+     "contradict": 0.006109445080518002,
+     "sim": 0.42590575273485076
+    },
+    {
+     "text": "Delta CEO Ed Bastian criticized both CrowdStrike and Microsoft, asserting that the companies failed to deliver the “exceptional service” expected for a critical system that supports global operations.",
+     "entail": 0.000347234049911869,
+     "contradict": 0.004575089276208658,
+     "sim": 0.38866719541885636
+    }
+   ]
+  },
+  {
+   "support": 0.03507242066599671,
+   "refute": 0.0008137351494406799,
+   "stance": "neutral",
+   "quote": "Delta sues CrowdStrike after widespread software glitch that caused thousands of flight cancellations",
+   "quoteProb": 0.04433967504355256,
+   "supQuote": "Delta sues CrowdStrike after widespread software glitch that caused thousands of flight cancellations",
+   "refQuote": "Delta sues CrowdStrike after widespread software glitch that caused thousands of flight cancellations",
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Delta sues CrowdStrike after widespread software glitch that caused thousands of flight cancellations",
+   "url": "https://www.livemint.com/companies/news/delta-sues-crowdstrike-after-widespread-software-glitch-that-caused-thousands-of-flight-cancellations-11730057405526.html",
+   "date": "Sun, 27 Oct 2024 12:38:00 GMT",
+   "words": 335,
+   "maxSim": 0.4953810779378831,
+   "allSents": [
+    {
+     "text": "Delta sues CrowdStrike after widespread software glitch that caused thousands of flight cancellations",
+     "entail": 0.07942880871082748,
+     "contradict": 0.004168170345754651,
+     "sim": 0.4953810779378831
+    },
+    {
+     "text": "Delta Air Lines is suing CrowdStrike after a software update caused widespread disruptions, grounding flights and resulting in over $500 million in losses.",
+     "entail": 0.018070924960561032,
+     "contradict": 0.0016272927762058227,
+     "sim": 0.4408190306926164
+    }
+   ]
+  },
+  {
+   "support": 0.0008326414393664536,
+   "refute": 0.0012010343699126141,
+   "stance": "neutral",
+   "quote": "Delta Sues CrowdStrike Over July's Global Outage That Caused Flight Cancellations",
+   "quoteProb": 0.0016013791598834854,
+   "supQuote": "Delta Sues CrowdStrike Over July's Global Outage That Caused Flight Cancellations",
+   "refQuote": "Delta Sues CrowdStrike Over July's Global Outage That Caused Flight Cancellations",
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Delta Sues CrowdStrike Over July's Global Outage That Caused Flight Cancellations",
+   "url": "https://www.ndtv.com/world-news/delta-sues-crowdstrike-over-julys-global-outage-that-caused-flight-cancellations-6876319",
+   "date": "Fri, 25 Oct 2024 19:42:00 GMT",
+   "words": 108,
+   "maxSim": 0.5626646351811193,
+   "allSents": [
+    {
+     "text": "Delta Sues CrowdStrike Over July's Global Outage That Caused Flight Cancellations",
+     "entail": 0.0014480410990809585,
+     "contradict": 0.0033674340340557295,
+     "sim": 0.5626646351811193
+    },
+    {
+     "text": "The global outage disrupted travel plans of 1.3 million customers.",
+     "entail": 0.0002620073291183632,
+     "contradict": 0.00778524197143875,
+     "sim": 0.3940830706678352
+    }
+   ]
+  },
+  {
+   "support": 0.9545364242741856,
+   "refute": 0.0020450634317516216,
+   "stance": "supports",
+   "quote": "Published: Sunday, July 21, 2024, 8:30 [IST] On Friday, July 19, a faulty update from CrowdStrike caused a global IT outage, impacting 8.5 million Windows devices.",
+   "quoteProb": 0.9914116378830541,
+   "supQuote": "Published: Sunday, July 21, 2024, 8:30 [IST] On Friday, July 19, a faulty update from CrowdStrike caused a global IT outage, impacting 8.5 million Windows devices.",
+   "refQuote": "He noted that the file \"C-00000291-\" caused a logic error leading to an OS crash via CSAgent.sys.Timeline of Events On July 19, 2024, at 04:09 UTC, CrowdStrike released a sensor configuration update for Windows systems.",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "GIZBOT",
+   "title": "How a Faulty CrowdStrike Update Caused a Global IT Outage by Affecting 8.5 Million Windows Devices",
+   "url": "https://www.gizbot.com/internet/news/faulty-crowdstrike-update-caused-global-it-outage-affecting-windows-devices-099431.html",
+   "date": "Sun, 21 Jul 2024 01:30:00 GMT",
+   "words": 405,
+   "maxSim": 0.8678408408259322,
+   "allSents": [
+    {
+     "text": "Published: Sunday, July 21, 2024, 8:30 [IST] On Friday, July 19, a faulty update from CrowdStrike caused a global IT outage, impacting 8.5 million Windows devices.",
+     "entail": 0.9914116378830541,
+     "contradict": 0.0004259491435667768,
+     "sim": 0.8678408408259322
+    },
+    {
+     "text": "How a Faulty CrowdStrike Update Caused a Global IT Outage by Affecting 8.5 Million Windows Devices",
+     "entail": 0.8439107834475805,
+     "contradict": 0.0005244873771381643,
+     "sim": 0.8179295696816692
+    },
+    {
+     "text": "He noted that the file \"C-00000291-\" caused a logic error leading to an OS crash via CSAgent.sys.Timeline of Events On July 19, 2024, at 04:09 UTC, CrowdStrike released a sensor configuration update for Windows systems.",
+     "entail": 0.0009958775606504003,
+     "contradict": 0.003323043643415696,
+     "sim": 0.6258154502276375
+    },
+    {
+     "text": "Microsoft stated this affected \"less than one percent of all Windows machines,\" but it still disrupted numerous sectors including retail, banking, and aviation.CrowdStrike's technical breakdown released on the same day provided more details about the incident.",
+     "entail": 0.0005198345575064045,
+     "contradict": 0.010784933362695216,
+     "sim": 0.4572997156112556
+    },
+    {
+     "text": "Retailers, banks, airlines, and other sectors experienced significant disruptions due to the system crashes caused by the faulty update.CrowdStrike clarified that the configuration file responsible is not a kernel driver but determines how Falcon evaluates named pipe execution on Windows systems.",
+     "entail": 0.0012733535186079288,
+     "contradict": 0.0016675304105764474,
+     "sim": 0.45504250826499737
+    },
+    {
+     "text": "These files are updated multiple times daily in response to new tactics and techniques identified by CrowdStrike.",
+     "entail": 0.00013174626726929068,
+     "contradict": 0.8880284491266589,
+     "sim": 0.3527773027496599
+    },
+    {
+     "text": "This update inadvertently triggered a logic error resulting in system crashes and blue screens (BSOD) on affected devices.The systems impacted were those running Falcon sensor for Windows version 7.11 and above that downloaded the update between 04:09 UTC and 05:27 UTC.",
+     "entail": 0.0008802592065488453,
+     "contradict": 0.003031055194384808,
+     "sim": 0.3372604302154065
+    }
+   ]
+  },
+  {
+   "support": 0.5511117376848466,
+   "refute": 0.008428025140929666,
+   "stance": "supports",
+   "quote": "Security experts said CrowdStrike's routine update of its widely used cybersecurity software, which caused clients' computer systems to crash globally on Friday, apparently did not undergo adequate quality checks before it was deployed.",
+   "quoteProb": 0.7241888212398482,
+   "supQuote": "Security experts said CrowdStrike's routine update of its widely used cybersecurity software, which caused clients' computer systems to crash globally on Friday, apparently did not undergo adequate quality checks before it was deployed.",
+   "refQuote": "The frequency of updates \"is probably the reason why (CrowdStrike) didn't test it as much,\" he said.",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "telegraphindia.com",
+   "title": "CrowdStrike update that caused global outage likely skipped checks, experts say",
+   "url": "https://www.telegraphindia.com/business/crowdstrike-update-that-caused-global-outage-likely-skipped-checks-experts-say/cid/2035175",
+   "date": "Sun, 21 Jul 2024 14:07:00 GMT",
+   "words": 427,
+   "maxSim": 0.7401608130111583,
+   "allSents": [
+    {
+     "text": "CrowdStrike update that caused global outage likely skipped checks, experts say",
+     "entail": 0.031880487019841704,
+     "contradict": 0.0004912593591578796,
+     "sim": 0.7401608130111583
+    },
+    {
+     "text": "Security experts said CrowdStrike's routine update of its widely used cybersecurity software, which caused clients' computer systems to crash globally on Friday, apparently did not undergo adequate quality checks before it was deployed.",
+     "entail": 0.8096070078587018,
+     "contradict": 0.0008285131718303765,
+     "sim": 0.6130729909370838
+    },
+    {
+     "text": "But the global impact of this outage reflects CrowdStrike's dominance.",
+     "entail": 0.0010003824105324433,
+     "contradict": 0.003025998496017891,
+     "sim": 0.5793413538207448
+    },
+    {
+     "text": "CrowdStrike released information to fix affected systems, but experts said getting them back online would take time as it required manually weeding out the flawed code.",
+     "entail": 0.00025674764725757267,
+     "contradict": 0.023915938880397714,
+     "sim": 0.4925540531154168
+    },
+    {
+     "text": "The frequency of updates \"is probably the reason why (CrowdStrike) didn't test it as much,\" he said.",
+     "entail": 0.0002422414816610687,
+     "contradict": 0.06883753285898955,
+     "sim": 0.4605710447063086
+    },
+    {
+     "text": "The latest version of its Falcon sensor software was meant to make CrowdStrike clients' systems more secure against hacking by updating the threats it defends against.",
+     "entail": 0.00021506690242120084,
+     "contradict": 0.28739579777360785,
+     "sim": 0.40497144789203465
+    },
+    {
+     "text": "But faulty code in the update files resulted in one of the most widespread tech outages in recent years for companies using Microsoft's Windows operating system.",
+     "entail": 0.0003245680110397871,
+     "contradict": 0.001709296560537264,
+     "sim": 0.3754090952689794
+    }
+   ]
+  },
+  {
+   "support": 0.7870394351398927,
+   "refute": 0.10341834941314668,
+   "stance": "supports",
+   "quote": "How a Faulty CrowdStrike Update Crashed Computers Around the World",
+   "quoteProb": 0.8101662186856796,
+   "supQuote": "How a Faulty CrowdStrike Update Crashed Computers Around the World",
+   "refQuote": "Founded in 2011 and publicly traded since 2019, CrowdStrike describes itself in its annual report to financial regulators as having “reinvented cybersecurity for the cloud era and transformed the way cybersecurity is delivered and experienced by customers.”",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Deccan Chronicle",
+   "title": "How a Faulty CrowdStrike Update Crashed Computers Around the World",
+   "url": "https://www.deccanchronicle.com/business/how-a-faulty-crowdstrike-update-crashed-computers-around-the-world-1811324",
+   "date": "Fri, 19 Jul 2024 22:28:00 GMT",
+   "words": 877,
+   "maxSim": 0.6956680849508126,
+   "allSents": [
+    {
+     "text": "But all it took was one faulty CrowdStrike software update to cause global disruptions Friday that grounded flights, knocked banks and media outlets offline, and disrupted hospitals, retailers and other services.",
+     "entail": 0.7176590845025319,
+     "contradict": 0.00289327753313867,
+     "sim": 0.6956680849508126
+    },
+    {
+     "text": "How a Faulty CrowdStrike Update Crashed Computers Around the World",
+     "entail": 0.8101662186856796,
+     "contradict": 0.0006732559853451133,
+     "sim": 0.677642048784242
+    },
+    {
+     "text": "The trouble with the update issued by CrowdStrike and affecting computers running Microsoft's Windows operating system was not a hacking incident or cyberattack, according to CrowdStrike, which apologized and said a fix was on the way.",
+     "entail": 0.0002581255598022871,
+     "contradict": 0.03687400999499448,
+     "sim": 0.5204509252813383
+    },
+    {
+     "text": "Founded in 2011 and publicly traded since 2019, CrowdStrike describes itself in its annual report to financial regulators as having “reinvented cybersecurity for the cloud era and transformed the way cybersecurity is delivered and experienced by customers.”",
+     "entail": 0.00014723905176638967,
+     "contradict": 0.7470572324520925,
+     "sim": 0.47372100273038825
+    },
+    {
+     "text": "Stiennon said he did not think the outage revealed a bigger problem with the cybersecurity industry or CrowdStrike as a company.",
+     "entail": 0.000492455547667781,
+     "contradict": 0.0029669112825915916,
+     "sim": 0.4191120040632067
+    },
+    {
+     "text": "Airlines, banks, hospitals and other risk-averse organizations around the world chose cybersecurity company CrowdStrike to protect their computer systems from hackers and data breaches.",
+     "entail": 0.0001525196198179863,
+     "contradict": 0.7598176495563409,
+     "sim": 0.41168881502996757
+    },
+    {
+     "text": "While not everyone is a client of CrowdStrike and its platform known as Falcon, it is one of the leading cybersecurity providers, particularly in transportation, healthcare, banking and other sectors that have a lot at stake in keeping their computer systems working.",
+     "entail": 0.00022313790451428722,
+     "contradict": 0.2635258602287754,
+     "sim": 0.38708668617052544
+    }
+   ]
+  },
+  {
+   "support": 0.00002852926302702575,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "8.5 Million Windows Devices Impacted By Global Tech Outage: Microsoft",
+   "quoteProb": 0.00003803901736936766,
+   "supQuote": "8.5 Million Windows Devices Impacted By Global Tech Outage: Microsoft",
+   "refQuote": "8.5 Million Windows Devices Impacted By Global Tech Outage: Microsoft",
+   "read": true,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "8.5 Million Windows Devices Impacted By Global Tech Outage: Microsoft",
+   "url": "https://www.news18.com/world/8-5-million-windows-devices-impacted-by-global-tech-outage-microsoft-8973082.html",
+   "date": "Sat, 20 Jul 2024 11:25:00 GMT",
+   "words": 794,
+   "maxSim": 0.3523418036652026,
+   "allSents": [
+    {
+     "text": "8.5 Million Windows Devices Impacted By Global Tech Outage: Microsoft",
+     "entail": 0.00025435990254439275,
+     "contradict": 0.005059063735895828,
+     "sim": 0.3523418036652026
+    }
+   ]
+  },
+  {
+   "support": 0.5663201281389254,
+   "refute": 0.007662399869073484,
+   "stance": "supports",
+   "quote": "San Francisco: Security experts said CrowdStrike's routine update of its widely used cybersecurity software, which caused clients' computer systems to crash globally on Friday, apparently did not undergo adequate quality checks before it was deployed.",
+   "quoteProb": 0.7528876693209894,
+   "supQuote": "San Francisco: Security experts said CrowdStrike's routine update of its widely used cybersecurity software, which caused clients' computer systems to crash globally on Friday, apparently did not undergo adequate quality checks before it was deployed.",
+   "refQuote": "The frequency of updates \"is probably the reason why (CrowdStrike) didn't test it as much,\" he said.",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "CrowdStrike Update That Caused Global Microsoft Outage Likely Skipped Checks: Experts",
+   "url": "https://www.ndtv.com/world-news/crowdstrike-update-that-caused-global-microsoft-outage-likely-skipped-checks-experts-6145072",
+   "date": "Sat, 20 Jul 2024 07:04:00 GMT",
+   "words": 448,
+   "maxSim": 0.7266397805493425,
+   "allSents": [
+    {
+     "text": "CrowdStrike Update That Caused Global Microsoft Outage Likely Skipped Checks: Experts",
+     "entail": 0.006617504592733344,
+     "contradict": 0.0013191211964471254,
+     "sim": 0.7266397805493425
+    },
+    {
+     "text": "San Francisco: Security experts said CrowdStrike's routine update of its widely used cybersecurity software, which caused clients' computer systems to crash globally on Friday, apparently did not undergo adequate quality checks before it was deployed.",
+     "entail": 0.7950576593981065,
+     "contradict": 0.000934025218596645,
+     "sim": 0.6314359419690836
+    },
+    {
+     "text": "But the global impact of this outage reflects CrowdStrike's dominance.",
+     "entail": 0.001502987348528351,
+     "contradict": 0.003948889759764744,
+     "sim": 0.5793413538207448
+    },
+    {
+     "text": "CrowdStrike released information to fix affected systems, but experts said getting them back online would take time as it required manually weeding out the flawed code.",
+     "entail": 0.00021523934327920418,
+     "contradict": 0.011252961599639892,
+     "sim": 0.4925540531154168
+    },
+    {
+     "text": "The frequency of updates \"is probably the reason why (CrowdStrike) didn't test it as much,\" he said.",
+     "entail": 0.0002464941007476268,
+     "contradict": 0.06883753285898955,
+     "sim": 0.4605710447063086
+    },
+    {
+     "text": "But faulty code in the update files resulted in one of the most widespread tech outages in recent years for companies using Microsoft's Windows operating system.Global banks, airlines, hospitals and government offices were disrupted.",
+     "entail": 0.00031897797822958,
+     "contradict": 0.003991071437373505,
+     "sim": 0.44460361789497127
+    },
+    {
+     "text": "The latest version of its Falcon Sensor software was meant make CrowdStrike clients' systems more secure against hacking by updating the threats it defends against.",
+     "entail": 0.00021741063317838363,
+     "contradict": 0.4125109404621519,
+     "sim": 0.41541187483113484
+    }
+   ]
+  },
+  {
+   "support": 0.10513631282566957,
+   "refute": 0.007892971352525317,
+   "stance": "neutral",
+   "quote": "Washington: Security experts said CrowdStrike's routine update of its widely used cybersecurity software, which caused clients' computer systems to crash globally on Friday, apparently did not undergo adequate quality checks before it was deployed.The latest version of its Falcon sensor software was meant to make CrowdStrike clients' systems more secure against hacking by updating the threats it defends against.",
+   "quoteProb": 0.11520909824822455,
+   "supQuote": "Washington: Security experts said CrowdStrike's routine update of its widely used cybersecurity software, which caused clients' computer systems to crash globally on Friday, apparently did not undergo adequate quality checks before it was deployed.The latest version of its Falcon sensor software was meant to make CrowdStrike clients' systems more secure against hacking by updating the threats it defends against.",
+   "refQuote": "The frequency of updates \"is probably the reason why (CrowdStrike) didn't test it as much,\" he said.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "CrowdStrike Update That Caused Global IT Chaos Likely Skipped Quality Checks: Experts",
+   "url": "https://www.ndtv.com/world-news/crowdstrike-update-causing-global-it-outage-likely-skipped-quality-checks-experts-6151073",
+   "date": "Sat, 20 Jul 2024 16:59:00 GMT",
+   "words": 442,
+   "maxSim": 0.6724050276764466,
+   "allSents": [
+    {
+     "text": "CrowdStrike Update That Caused Global IT Chaos Likely Skipped Quality Checks: Experts",
+     "entail": 0.07491795655800464,
+     "contradict": 0.001114216284829766,
+     "sim": 0.6724050276764466
+    },
+    {
+     "text": "Washington: Security experts said CrowdStrike's routine update of its widely used cybersecurity software, which caused clients' computer systems to crash globally on Friday, apparently did not undergo adequate quality checks before it was deployed.The latest version of its Falcon sensor software was meant to make CrowdStrike clients' systems more secure against hacking by updating the threats it defends against.",
+     "entail": 0.12855565292015048,
+     "contradict": 0.001170602900773876,
+     "sim": 0.6136632537810255
+    },
+    {
+     "text": "But the global impact of this outage reflects CrowdStrike's dominance.",
+     "entail": 0.0010992384172909741,
+     "contradict": 0.003948889759764744,
+     "sim": 0.5793413538207448
+    },
+    {
+     "text": "CrowdStrike released information to fix affected systems, but experts said getting them back online would take time as it required manually weeding out the flawed code.",
+     "entail": 0.00022741553940962506,
+     "contradict": 0.01395380713683401,
+     "sim": 0.4925540531154168
+    },
+    {
+     "text": "The frequency of updates \"is probably the reason why (CrowdStrike) didn't test it as much,\" he said.",
+     "entail": 0.0002393468843999911,
+     "contradict": 0.06950080137281488,
+     "sim": 0.4605710447063086
+    },
+    {
+     "text": "But faulty code in the update files resulted in one of the most widespread tech outages in recent years for companies using Microsoft's Windows operating system.Global banks, airlines, hospitals and government offices were disrupted.",
+     "entail": 0.0003701380577902097,
+     "contradict": 0.0047146797974942905,
+     "sim": 0.44460361789497127
+    },
+    {
+     "text": "It's unclear how that faulty code got into the update and why it wasn't detected before being released to customers.",
+     "entail": 0.00021560386129787485,
+     "contradict": 0.010812983097891077,
+     "sim": 0.3498159256959249
+    }
+   ]
+  },
+  {
+   "support": 0.5300640051653965,
+   "refute": 0.0009177316226513373,
+   "stance": "supports",
+   "quote": "Microsoft has responded by releasing a recovery tool to help IT professionals quickly repair affected machines.CrowdStrike Update Caused Widespread Outages CrowdStrike, a popular security solution, released an update that caused critical system crashes on an estimated 8.5 million Windows devices globally.",
+   "quoteProb": 0.7013037623810674,
+   "supQuote": "Microsoft has responded by releasing a recovery tool to help IT professionals quickly repair affected machines.CrowdStrike Update Caused Widespread Outages CrowdStrike, a popular security solution, released an update that caused critical system crashes on an estimated 8.5 million Windows devices globally.",
+   "refQuote": "Published: Monday, July 22, 2024, 10:55 [IST] Millions of Windows devices were left inoperable last week after a faulty CrowdStrike update triggered Blue Screen of Death (BSOD) errors.",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "GIZBOT",
+   "title": "Microsoft Releases Urgent Recovery Tool to Fix Windows Machines Crippled by CrowdStrike Update",
+   "url": "https://www.gizbot.com/news/microsoft-releases-urgent-recovery-tool-to-fix-windows-machines-crippled-by-crowdstrike-update-099461.html",
+   "date": "Mon, 22 Jul 2024 03:55:00 GMT",
+   "words": 336,
+   "maxSim": 0.6077493568360398,
+   "allSents": [
+    {
+     "text": "Microsoft has responded by releasing a recovery tool to help IT professionals quickly repair affected machines.CrowdStrike Update Caused Widespread Outages CrowdStrike, a popular security solution, released an update that caused critical system crashes on an estimated 8.5 million Windows devices globally.",
+     "entail": 0.7975851496714769,
+     "contradict": 0.0009557363731809613,
+     "sim": 0.6077493568360398
+    },
+    {
+     "text": "Published: Monday, July 22, 2024, 10:55 [IST] Millions of Windows devices were left inoperable last week after a faulty CrowdStrike update triggered Blue Screen of Death (BSOD) errors.",
+     "entail": 0.019397538830201216,
+     "contradict": 0.0016583147833349613,
+     "sim": 0.5949166273881867
+    },
+    {
+     "text": "The widespread disruption caused by the CrowdStrike update also emphasizes the importance of having strong disaster recovery plans.",
+     "entail": 0.000863255580638171,
+     "contradict": 0.0019112421493796539,
+     "sim": 0.5409043344454484
+    },
+    {
+     "text": "The update malfunctioned because security software like CrowdStrike operates at the kernel level, meaning errors can prevent the system from booting properly.Microsoft Releases Recovery Tool Microsoft stepped in to help resolve the issue with a downloadable recovery tool.",
+     "entail": 0.0002994411979182253,
+     "contradict": 0.002426825223020305,
+     "sim": 0.4729347840519419
+    },
+    {
+     "text": "Microsoft Releases Urgent Recovery Tool to Fix Windows Machines Crippled by CrowdStrike Update",
+     "entail": 0.0007716677928149844,
+     "contradict": 0.0029989051387039924,
+     "sim": 0.45214979525704346
+    },
+    {
+     "text": "The tool then automatically removes the problematic CrowdStrike file, allowing the device to boot up again.",
+     "entail": 0.00029090414674553573,
+     "contradict": 0.006162370573854826,
+     "sim": 0.40964957954404624
+    }
+   ]
+  },
+  {
+   "support": 0.6904243039663343,
+   "refute": 0.0012396813446943424,
+   "stance": "supports",
+   "quote": "CrowdStrike faces shareholder lawsuit over global outage caused by faulty software update",
+   "quoteProb": 0.8014491029254354,
+   "supQuote": "CrowdStrike faces shareholder lawsuit over global outage caused by faulty software update",
+   "refQuote": "They point to the sharp decline in CrowdStrike's stock price following the outage as evidence of the company's alleged deception.CrowdStrike has yet to respond to the lawsuit.",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Business Today",
+   "title": "CrowdStrike faces shareholder lawsuit over global outage caused by faulty software update",
+   "url": "https://www.businesstoday.in/technology/news/story/crowdstrike-faces-shareholder-lawsuit-over-global-outage-caused-by-faulty-software-update-439654-2024-08-01",
+   "date": "Wed, 31 Jul 2024 17:00:00 GMT",
+   "words": 220,
+   "maxSim": 0.7057896779200561,
+   "allSents": [
+    {
+     "text": "CrowdStrike faces shareholder lawsuit over global outage caused by faulty software update",
+     "entail": 0.8014491029254354,
+     "contradict": 0.0009272271271888751,
+     "sim": 0.7057896779200561
+    },
+    {
+     "text": "The outage, triggered by a flawed software update to CrowdStrike's popular \"Falcon Sensor,\" caused widespread chaos, bringing airlines, banks, hospitals, and even emergency lines to a standstill.\"They said CrowdStrike's share price fell 32% over the next 12 days, wiping out $25 billion of market value, as the outage's effects became known, Chief Executive George Kurtz was called to testify to the U.S.",
+     "entail": 0.037309734606576946,
+     "contradict": 0.0012147048140868806,
+     "sim": 0.6112454248483091
+    },
+    {
+     "text": "The outage affected operations across multiple industries globally, including airlines, airports, media outlets, banks, healthcare systems, and even government agencies in several countries, including India.Shareholder ClaimsThe shareholders filing the lawsuit argue that CrowdStrike's reassurances about its technology's reliability proved to be materially false and misleading, causing significant financial losses for investors.",
+     "entail": 0.5547601367275418,
+     "contradict": 0.0010971733369108682,
+     "sim": 0.5254532350124271
+    },
+    {
+     "text": "They point to the sharp decline in CrowdStrike's stock price following the outage as evidence of the company's alleged deception.CrowdStrike has yet to respond to the lawsuit.",
+     "entail": 0.000557861523380857,
+     "contradict": 0.005599297020072467,
+     "sim": 0.4927844743850446
+    },
+    {
+     "text": "CrowdStrike's Falcon Sensor software, a widely used endpoint detection and response (EDR) product, caused Microsoft Windows systems to crash, displaying the infamous \"Blue Screen of Death.\"",
+     "entail": 0.003987110206505734,
+     "contradict": 0.004049687853006048,
+     "sim": 0.38757815714206456
+    },
+    {
+     "text": "Congress, and Delta Air Lines DAL.N reportedly hired prominent lawyer David Boies to seek damages,\" the lawsuit alleges.The July 19th Outage: A RecapThe global tech failure, as reported by Reuters on July 19th, had a far-reaching impact:What Happened?",
+     "entail": 0.001206863143979225,
+     "contradict": 0.0024430441916285135,
+     "sim": 0.350192352759613
+    },
+    {
+     "text": "A faulty software update was identified as the root cause.Who Was Impacted?",
+     "entail": 0.00024924082994651724,
+     "contradict": 0.003682588107816712,
+     "sim": 0.3498917653879645
+    }
+   ]
+  },
+  {
+   "support": 0.23487581879498878,
+   "refute": 0.0003767969017772301,
+   "stance": "neutral",
+   "quote": "Microsoft CEO Satya Nadella has acknowledged a widespread Windows outage affecting IT systems globally, stemming from a problematic update released by cybersecurity provider CrowdStrike.",
+   "quoteProb": 0.31310826991921076,
+   "supQuote": "Microsoft CEO Satya Nadella has acknowledged a widespread Windows outage affecting IT systems globally, stemming from a problematic update released by cybersecurity provider CrowdStrike.",
+   "refQuote": "This has triggered a domino effect, placing extraordinary strain on Microsoft's data centres and network infrastructure, subsequently affecting Microsoft Azure and Microsoft 365 services.CrowdStrike CEO George Kurtz clarified that the incident was not a security breach or cyberattack.",
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Microsoft CEO Satya Nadella shares 'update' on Windows outage",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ceo-satya-nadella-shares-update-on-windows-outage/amp_articleshow/111869079.cms",
+   "date": "Fri, 19 Jul 2024 15:01:00 GMT",
+   "words": 264,
+   "maxSim": 0.437399174521237,
+   "allSents": [
+    {
+     "text": "This has triggered a domino effect, placing extraordinary strain on Microsoft's data centres and network infrastructure, subsequently affecting Microsoft Azure and Microsoft 365 services.CrowdStrike CEO George Kurtz clarified that the incident was not a security breach or cyberattack.",
+     "entail": 0.00045460897440346694,
+     "contradict": 0.00859367675230419,
+     "sim": 0.437399174521237
+    },
+    {
+     "text": "Microsoft CEO Satya Nadella has acknowledged a widespread Windows outage affecting IT systems globally, stemming from a problematic update released by cybersecurity provider CrowdStrike.",
+     "entail": 0.8389035368474567,
+     "contradict": 0.0003374283056569874,
+     "sim": 0.4306322952023158
+    },
+    {
+     "text": "He added, \"We understand the gravity of the situation and are deeply sorry for the inconvenience and disruption.\"The faulty update has impacted a wide range of critical services globally.",
+     "entail": 0.00028233806369290585,
+     "contradict": 0.0013208212905210573,
+     "sim": 0.41888348269656117
+    },
+    {
+     "text": "Airlines have reported grounded flights, banks are experiencing service interruptions, and even 911 emergency services in several US states have been compromised.While CrowdStrike has identified the issue and deployed a fix, recovery is expected to be a gradual process.",
+     "entail": 0.0003328767868897227,
+     "contradict": 0.029431813231507516,
+     "sim": 0.4105363639948345
+    }
+   ]
+  },
+  {
+   "support": 0.39966966716459146,
+   "refute": 0.3033897287628198,
+   "stance": "neutral",
+   "quote": "In a blog post published on Saturday, David Weston, vice president of enterprise and OS security at Microsoft, revealed the scope of the incident and detailed the response efforts following last week's global IT outage that resulted from a defective CrowdStrike Falcon update.",
+   "quoteProb": 0.5266361271189783,
+   "supQuote": "In a blog post published on Saturday, David Weston, vice president of enterprise and OS security at Microsoft, revealed the scope of the incident and detailed the response efforts following last week's global IT outage that resulted from a defective CrowdStrike Falcon update.",
+   "refQuote": "CrowdStrike also provided updates over the weekend.",
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "techtarget",
+   "title": "Microsoft: Faulty CrowdStrike update affected 8.5M devices",
+   "url": "https://www.techtarget.com/news/Microsoft-Faulty-CrowdStrike-update-affected-85M-devices/837077/",
+   "date": "Mon, 22 Jul 2024 11:17:00 GMT",
+   "words": 655,
+   "maxSim": 0.6034521166921623,
+   "allSents": [
+    {
+     "text": "Microsoft: Faulty CrowdStrike update affected 8.5M devices",
+     "entail": 0.00026891777414606857,
+     "contradict": 0.005411227257085709,
+     "sim": 0.6034521166921623
+    },
+    {
+     "text": "More than 8 million Windows devices were affected by last week's massive IT outage after CrowdStrike released a faulty channel file update.",
+     "entail": 0.022776270962464273,
+     "contradict": 0.0011447986829819584,
+     "sim": 0.588440568973192
+    },
+    {
+     "text": "The outage affected many CrowdStrike customers, but most notably halted airline services and disrupted healthcare organizations and government agencies, with fallout continuing this week.",
+     "entail": 0.0003680357066090538,
+     "contradict": 0.002017230185020041,
+     "sim": 0.5432117899706747
+    },
+    {
+     "text": "CrowdStrike also provided updates over the weekend.",
+     "entail": 0.00010768360499972563,
+     "contradict": 0.956238982927884,
+     "sim": 0.5285570722818844
+    },
+    {
+     "text": "In a blog post published on Saturday, David Weston, vice president of enterprise and OS security at Microsoft, revealed the scope of the incident and detailed the response efforts following last week's global IT outage that resulted from a defective CrowdStrike Falcon update.",
+     "entail": 0.8323662913305441,
+     "contradict": 0.0011631783868193244,
+     "sim": 0.5214441483412323
+    },
+    {
+     "text": "\"We currently estimate that CrowdStrike's update affected 8.5 million Windows devices, or less than one percent of all Windows machines.",
+     "entail": 0.00020166641512038216,
+     "contradict": 0.39094531986907777,
+     "sim": 0.5079900304856874
+    },
+    {
+     "text": "Since last week, Microsoft has been working with CrowdStrike to release an automated fix and deployed hundreds of Microsoft engineers to assist affected customers, Weston said.",
+     "entail": 0.00017129263280274472,
+     "contradict": 0.7221221324214677,
+     "sim": 0.4929075581348913
+    }
+   ]
+  },
+  {
+   "support": 0.47209790107449173,
+   "refute": 0.00845374240244256,
+   "stance": "supports",
+   "quote": "CrowdStrike outage: Faulty update exposes gaps in quality control, cripples global systems",
+   "quoteProb": 0.6293800058766006,
+   "supQuote": "CrowdStrike outage: Faulty update exposes gaps in quality control, cripples global systems",
+   "refQuote": "The frequency of updates 'is probably the reason why (CrowdStrike) didn't test it as much,' he said.\"",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Business Today",
+   "title": "CrowdStrike outage: Faulty update exposes gaps in quality control, cripples global systems",
+   "url": "https://www.businesstoday.in/technology/news/story/crowdstrike-outage-faulty-update-exposes-gaps-in-quality-control-cripples-global-systems-437954-2024-07-20",
+   "date": "Sat, 20 Jul 2024 07:35:00 GMT",
+   "words": 842,
+   "maxSim": 0.7504892676402883,
+   "allSents": [
+    {
+     "text": "CrowdStrike outage: Faulty update exposes gaps in quality control, cripples global systems",
+     "entail": 0.6293800058766006,
+     "contradict": 0.0011152794807565683,
+     "sim": 0.7504892676402883
+    },
+    {
+     "text": "While CrowdStrike is addressing the issue, this incident emphasises the importance of balancing robust security with system stability and adopting best practices for software updates to prevent similar incidents in the future.”Piyush Goel - Founder & CEO of Beyond Key said, “The complex interactions between CrowdStrike's update and Microsoft's infrastructure were likely unforeseen.",
+     "entail": 0.0003672794376662969,
+     "contradict": 0.006990375926568192,
+     "sim": 0.5397502414437603
+    },
+    {
+     "text": "The company swiftly deployed a fix and provided remediation recommendations through its blog and Support Portal.CrowdStrike is conducting a thorough root cause analysis to prevent similar incidents in the future.\"We understand how this issue occurred and we are doing a thorough root cause analysis to determine how this logic flaw occurred.",
+     "entail": 0.00021396154511940692,
+     "contradict": 0.011279738216063016,
+     "sim": 0.5274937033670974
+    },
+    {
+     "text": "CrowdStrike quickly identified the bug and rolled back the update, while CERT-In provided guidelines for users to delete the problematic file.",
+     "entail": 0.00017261714869363652,
+     "contradict": 0.005141092170999417,
+     "sim": 0.48977282465857075
+    },
+    {
+     "text": "The frequency of updates 'is probably the reason why (CrowdStrike) didn't test it as much,' he said.\"",
+     "entail": 0.00024029758311010813,
+     "contradict": 0.06688553218908848,
+     "sim": 0.4645138121640613
+    }
+   ]
+  },
+  {
+   "support": 0.00005907455897207258,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Approximately 8,000 Zscaler customers do not currently use CrowdStrike products, creating a potentially lucrative opportunity to sell additional services.The two companies already have a significant commercial relationship, with more than 2,000 shared customers and 16 technology integrations.",
+   "quoteProb": 0.00006707570839704856,
+   "supQuote": "Approximately 8,000 Zscaler customers do not currently use CrowdStrike products, creating a potentially lucrative opportunity to sell additional services.The two companies already have a significant commercial relationship, with more than 2,000 shared customers and 16 technology integrations.",
+   "refQuote": "CrowdStrike to buy Zscaler for $44 billion in cybersecurity mega-deal with Israel ties",
+   "read": true,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ynetnews",
+   "title": "CrowdStrike to buy Zscaler for $44 billion in cybersecurity mega-deal with Israel ties",
+   "url": "https://www.ynetnews.com/business/article/skmik3wk7l",
+   "date": "Mon, 23 Nov 2026 13:35:00 GMT",
+   "words": 1145,
+   "maxSim": 0.39463337281088084,
+   "allSents": [
+    {
+     "text": "CrowdStrike to buy Zscaler for $44 billion in cybersecurity mega-deal with Israel ties",
+     "entail": 0.00012970993613987798,
+     "contradict": 0.8284813525676952,
+     "sim": 0.39463337281088084
+    },
+    {
+     "text": "CrowdStrike built its reputation protecting endpoints, including laptops, servers and other devices that are frequently targeted by hackers.Zscaler, founded by Chaudhry in 2007, pioneered a different approach known as zero-trust network security.",
+     "entail": 0.00009547501680759034,
+     "contradict": 0.917369802230878,
+     "sim": 0.38406159131508566
+    },
+    {
+     "text": "Approximately 8,000 Zscaler customers do not currently use CrowdStrike products, creating a potentially lucrative opportunity to sell additional services.The two companies already have a significant commercial relationship, with more than 2,000 shared customers and 16 technology integrations.",
+     "entail": 0.0003573859373176408,
+     "contradict": 0.8544461166557237,
+     "sim": 0.36568948435735826
+    },
+    {
+     "text": "Its zero-trust platform processes more than 750 billion transactions daily.The acquisition also offers substantial opportunities for expanding CrowdStrike's customer base.",
+     "entail": 0.00015922018721235923,
+     "contradict": 0.703340511007305,
+     "sim": 0.3518448106847387
+    }
+   ]
+  },
+  {
+   "support": 0.0005133252869598203,
+   "refute": 0.0018259327500592028,
+   "stance": "neutral",
+   "quote": "It was triggered by a faulty software update from cybersecurity company CrowdStrike, rather than a failure in Microsoft’s own cloud infrastructure.Story continues below this ad Microsoft estimated that around 8.5 million Windows devices were affected, representing less than 1% of all Windows machines.",
+   "quoteProb": 0.002434577000078937,
+   "supQuote": "Microsoft global outage: How one cloud failure disrupted businesses worldwide",
+   "refQuote": "It was triggered by a faulty software update from cybersecurity company CrowdStrike, rather than a failure in Microsoft’s own cloud infrastructure.Story continues below this ad Microsoft estimated that around 8.5 million Windows devices were affected, representing less than 1% of all Windows machines.",
+   "read": true,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Indian Express",
+   "title": "Microsoft global outage: How one cloud failure disrupted businesses worldwide",
+   "url": "https://indianexpress.com/article/explained/explained-sci-tech/microsoft-global-outage-outlook-teams-365-exchage-online-10962091/",
+   "date": "Sun, 15 Nov 2026 14:51:27 GMT",
+   "words": 807,
+   "maxSim": 0.4988148927357645,
+   "allSents": [
+    {
+     "text": "It was triggered by a faulty software update from cybersecurity company CrowdStrike, rather than a failure in Microsoft’s own cloud infrastructure.Story continues below this ad Microsoft estimated that around 8.5 million Windows devices were affected, representing less than 1% of all Windows machines.",
+     "entail": 0.0005038165687720323,
+     "contradict": 0.009266942765148917,
+     "sim": 0.4988148927357645
+    },
+    {
+     "text": "A massive global outage at Microsoft disrupted email services, workplace communication tools, and several cloud-based applications for nearly a day, affecting businesses, government agencies, airlines, and millions of users across countries.",
+     "entail": 0.00022658358887951723,
+     "contradict": 0.014051285581056634,
+     "sim": 0.40556042795382413
+    },
+    {
+     "text": "The disruption, which began on Thursday (November 12) and continued into Friday, hit some of Microsoft’s most widely used products, including Outlook, Teams, Microsoft 365 and its artificial intelligence (AI) assistant Copilot.The outage also affected government communication systems in Japan, Singapore and Australia, while Indian airlines IndiGo and Air India reported problems with their email services.",
+     "entail": 0.0003743901172189942,
+     "contradict": 0.011956188853579942,
+     "sim": 0.382930190114287
+    },
+    {
+     "text": "Microsoft global outage: How one cloud failure disrupted businesses worldwide",
+     "entail": 0.002968536850455909,
+     "contradict": 0.008459261565471308,
+     "sim": 0.3694493837449301
+    },
+    {
+     "text": "The latest disruption recalls July 2024, when millions of Windows computers displayed the dreaded “blue screen of death”, grounding flights, disrupting hospitals, and affecting banking, retail, and government services worldwide.",
+     "entail": 0.00041370957235818483,
+     "contradict": 0.0048755977040717225,
+     "sim": 0.3612308559133028
+    }
+   ]
+  },
+  {
+   "support": 0.0002359774026837097,
+   "refute": 0.00029199954522970224,
+   "stance": "neutral",
+   "quote": "They believe that they are dealing in some ways similar to what we saw with respect to CrowdStrike where there is an update that has gone awry,” he said.",
+   "quoteProb": 0.0003893327269729363,
+   "supQuote": "13:00 (IST) 13 Nov 2026 Microsoft Outlook Outage LIVE Update: Outage Crosses 13-Hour Mark With No Recovery Microsoft’s global service disruption has now stretched past 13 hours, leaving Outlook, Copilot, and core Microsoft 365 tools degraded across 74 countries.",
+   "refQuote": "They believe that they are dealing in some ways similar to what we saw with respect to CrowdStrike where there is an update that has gone awry,” he said.",
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "Microsoft Outage Highlights: Microsoft says Outlook email service at ‘near normal’ after over 20 hours of global outage",
+   "url": "https://www.financialexpress.com/life/technology-microsoft-365-outage-live-updates-global-disruption-hits-outlook-teams-and-copilot-4383368/",
+   "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+   "words": 3513,
+   "maxSim": 0.46196745110182674,
+   "allSents": [
+    {
+     "text": "They believe that they are dealing in some ways similar to what we saw with respect to CrowdStrike where there is an update that has gone awry,” he said.",
+     "entail": 0.00020895518218349806,
+     "contradict": 0.002783104883079183,
+     "sim": 0.46196745110182674
+    },
+    {
+     "text": "21:45 (IST) 13 Nov 2026 Microsoft Outage Today Live: What caused the microsoft outage today?",
+     "entail": 0.00022032981310789724,
+     "contradict": 0.9697289379075974,
+     "sim": 0.4242153944066047
+    },
+    {
+     "text": "13:00 (IST) 13 Nov 2026 Microsoft Outlook Outage LIVE Update: Outage Crosses 13-Hour Mark With No Recovery Microsoft’s global service disruption has now stretched past 13 hours, leaving Outlook, Copilot, and core Microsoft 365 tools degraded across 74 countries.",
+     "entail": 0.0007276481524498311,
+     "contradict": 0.010159823305530745,
+     "sim": 0.4195725546233453
+    },
+    {
+     "text": "11:58 (IST) 13 Nov 2026 Charles Lamanna, EVP of Copiloy, Agents and Platforms at Microsoft shares another update Rules out any cyber attack behind the incident.\"We regret that today’s outages caused disruptions for our customers, and we are working to address the issue.",
+     "entail": 0.0005907718249393175,
+     "contradict": 0.2950292042027588,
+     "sim": 0.41738562244089017
+    },
+    {
+     "text": "11:34 (IST) 13 Nov 2026 Latest update from Microsoft The last update from Microsoft on the status of the outage came 2 hours ago, stating: \"We’ve monitored the status of the changes applied to improve serviceability and confirmed they're not taking as expected.",
+     "entail": 0.00045595060738641986,
+     "contradict": 0.11388933843500285,
+     "sim": 0.4142777703444891
+    },
+    {
+     "text": "21:26 (IST) 13 Nov 2026 Microsoft Outage Today Live: Microsoft services gradually recover Microsoft said it was making progress in restoring Outlook, Teams and Copilot as a global outage entered its second day, disrupting businesses, government agencies, police reporting systems and court operations.",
+     "entail": 0.0005731042407569211,
+     "contradict": 0.28242829209213577,
+     "sim": 0.40517889454817946
+    },
+    {
+     "text": "18 major outages in 2026: Microsoft, AWS, Google Cloud and Cloudflare recorded 18 major incidents between January and November 10, according to Control Plane's Cloud Outage Tracker.2.",
+     "entail": 0.0002295591248155566,
+     "contradict": 0.9016526992115754,
+     "sim": 0.39413213230695365
+    }
+   ]
+  },
+  {
+   "support": 0.00033392159668179007,
+   "refute": 0.0016523490585924033,
+   "stance": "neutral",
+   "quote": "Fallout From Faulty Friday CrowdStrike Update Persists.",
+   "quoteProb": 0.002145871092540789,
+   "supQuote": "Fallout From Faulty Friday CrowdStrike Update Persists.",
+   "refQuote": "Fallout From Faulty Friday CrowdStrike Update Persists.",
+   "read": false,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Dark Reading",
+   "title": "Fallout From Faulty Friday CrowdStrike Update Persists",
+   "url": "https://www.darkreading.com/application-security/fallout-from-faulty-friday-crowdstrike-update-persists%0A",
+   "date": "Mon, 22 Jul 2024 05:01:00 GMT",
+   "words": 0,
+   "maxSim": 0.6177191402201525,
+   "allSents": [
+    {
+     "text": "Fallout From Faulty Friday CrowdStrike Update Persists.",
+     "entail": 0.0004421150927552148,
+     "contradict": 0.003255938332755411,
+     "sim": 0.6177191402201525
+    },
+    {
+     "text": "Echoes of the July 19 CrowdStrike glitch are likely to reverberate across the industry for years to come.",
+     "entail": 0.0003150600773952081,
+     "contradict": 0.001961474560630088,
+     "sim": 0.4462735434140014
+    }
+   ]
+  },
+  {
+   "support": 0.0016019121291865007,
+   "refute": 0.007650587516219192,
+   "stance": "neutral",
+   "quote": "“If CrowdStrike had tested the Faulty Update on even one computer before deployment, the computer would have crashed.”Delta had disabled automatic updates from CrowdStrike but this one reached its computers anyway, the airline said in the suit.",
+   "quoteProb": 0.010078964025480669,
+   "supQuote": "Delta asked for damages to cover its losses, along with litigation costs and punitive damages.“CrowdStrike caused a global catastrophe because it cut corners, took shortcuts, and circumvented the very testing and certification processes it advertised, for its own benefit and profit,” Delta said in its complaint.",
+   "refQuote": "“If CrowdStrike had tested the Faulty Update on even one computer before deployment, the computer would have crashed.”Delta had disabled automatic updates from CrowdStrike but this one reached its computers anyway, the airline said in the suit.",
+   "read": true,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NBC News",
+   "title": "Delta sues CrowdStrike after widespread IT outage that caused thousands of cancellations",
+   "url": "https://www.nbcnews.com/business/business-news/delta-sues-crowdstrike-widespread-outage-caused-thousands-cancellation-rcna177422?os",
+   "date": "Sat, 26 Oct 2024 07:21:00 GMT",
+   "words": 341,
+   "maxSim": 0.5424895111279691,
+   "allSents": [
+    {
+     "text": "“If CrowdStrike had tested the Faulty Update on even one computer before deployment, the computer would have crashed.”Delta had disabled automatic updates from CrowdStrike but this one reached its computers anyway, the airline said in the suit.",
+     "entail": 0.0004965582221758587,
+     "contradict": 0.02468529084490546,
+     "sim": 0.5424895111279691
+    },
+    {
+     "text": "Delta sues CrowdStrike after widespread IT outage that caused thousands of cancellations",
+     "entail": 0.0008751298110628462,
+     "contradict": 0.0008714102134205901,
+     "sim": 0.5272206450391329
+    },
+    {
+     "text": "In August, CrowdStrike lowered its full-year guidance because of a customer commitment package related to the outage.“While we aimed to reach a business resolution that puts customers first, Delta has chosen a different path,” a CrowdStrike spokesperson told CNBC in an email.",
+     "entail": 0.00089804747468657,
+     "contradict": 0.002659255422522927,
+     "sim": 0.46122860692577283
+    },
+    {
+     "text": "Delta asked for damages to cover its losses, along with litigation costs and punitive damages.“CrowdStrike caused a global catastrophe because it cut corners, took shortcuts, and circumvented the very testing and certification processes it advertised, for its own benefit and profit,” Delta said in its complaint.",
+     "entail": 0.004823319462177782,
+     "contradict": 0.001856704762262316,
+     "sim": 0.43987568086546136
+    },
+    {
+     "text": "Delta Air Lines on Friday filed a lawsuit against CrowdStrike in Georgia, accusing the security software vendor of breach of contract and negligence after an outage in July that brought down millions of computers and prompted 7,000 flight cancellations.Other airlines recovered more quickly than Atlanta-based Delta, which said the incident reduced revenue by $380 million and brought $170 million in costs.",
+     "entail": 0.0017003126352091904,
+     "contradict": 0.003238041050985244,
+     "sim": 0.4286126415351561
+    },
+    {
+     "text": "The flawed software update affected computers running Microsoft’s Windows operating system.Days after the outage, Delta hired David Boies of law firm Boies Schiller Flexner to seek damages from CrowdStrike and Microsoft.",
+     "entail": 0.0015954801758668784,
+     "contradict": 0.0017336962673536976,
+     "sim": 0.42805633720405883
+    },
+    {
+     "text": "“Delta’s claims are based on disproven misinformation, demonstrate a lack of understanding of how modern cybersecurity works, and reflect a desperate attempt to shift blame for its slow recovery away from its failure to modernize its antiquated IT infrastructure.”Microsoft discussed various potential enhancements with CrowdStrike and other endpoint security software sellers at a summit in September.",
+     "entail": 0.000375182802235445,
+     "contradict": 0.1441859866062356,
+     "sim": 0.4050643857694492
+    }
+   ]
+  },
+  {
+   "support": 0.00005936792038914286,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Federal government drops investigation into Delta’s response to global IT outage in 2024.",
+   "quoteProb": 0.00006601034939042157,
+   "supQuote": "Federal government drops investigation into Delta’s response to global IT outage in 2024.",
+   "refQuote": "Department of Transportation has dropped an investigation into Delta Air Line’s response to a global IT outage that stranded thousands of its passengers ...",
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Federal government drops investigation into Delta’s response to global IT outage in 2024",
+   "url": "https://www.msn.com/en-us/travel/news/federal-government-drops-investigation-into-delta-s-response-to-global-it-outage-in-2024/ar-AA25M6X2",
+   "date": "Tue, 16 Jun 2026 09:03:00 GMT",
+   "words": 0,
+   "maxSim": 0.35193749614719816,
+   "allSents": [
+    {
+     "text": "Department of Transportation has dropped an investigation into Delta Air Line’s response to a global IT outage that stranded thousands of its passengers ...",
+     "entail": 0.00026578527477979,
+     "contradict": 0.0036964298712864555,
+     "sim": 0.35193749614719816
+    },
+    {
+     "text": "Federal government drops investigation into Delta’s response to global IT outage in 2024.",
+     "entail": 0.0004696104851581878,
+     "contradict": 0.0031257797941481036,
+     "sim": 0.3491974157665264
+    }
+   ]
+  },
+  {
+   "support": 0.0023038432333432365,
+   "refute": 0.00917918851537495,
+   "stance": "neutral",
+   "quote": "By contrast, a previous CrowdStrike update that caused kernel panic on Linux systems but ran as an eBPF program outside the kernel was addressed by Red Hat earlier this year without such paralyzing effects.",
+   "quoteProb": 0.011121211424381579,
+   "supQuote": "The outage began July 19 when a bug in an update to CrowdStrike's Falcon software on Windows systems failed to load properly.",
+   "refQuote": "By contrast, a previous CrowdStrike update that caused kernel panic on Linux systems but ran as an eBPF program outside the kernel was addressed by Red Hat earlier this year without such paralyzing effects.",
+   "read": true,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "techtarget",
+   "title": "Microsoft, SecOps pros weigh kernel access post-CrowdStrike",
+   "url": "https://www.techtarget.com/it-infrastructure/news/366599066/Microsoft-SecOps-pros-weigh-kernel-access-post-CrowdStrike",
+   "date": "Mon, 29 Jul 2024 17:00:00 GMT",
+   "words": 1254,
+   "maxSim": 0.6361642601185844,
+   "allSents": [
+    {
+     "text": "The outage began July 19 when a bug in an update to CrowdStrike's Falcon software on Windows systems failed to load properly.",
+     "entail": 0.002862570036174648,
+     "contradict": 0.0005239994340582182,
+     "sim": 0.6361642601185844
+    },
+    {
+     "text": "For one industry observer, the dynamic reflected in the CrowdStrike outage isn't about the technical details of how tools operate but an organizational disconnect between IT security teams that choose tools and the operations teams that must respond to issues when those tools fail.",
+     "entail": 0.0006412861255995643,
+     "contradict": 0.0034094842192630677,
+     "sim": 0.542067855833687
+    },
+    {
+     "text": "\"By all accounts, CrowdStrike is a fantastic product, and the dev team made a mistake, and the unit testing didn't catch it, and the asynchronous way data files are deployed triggered the bug later all at once, without testing.",
+     "entail": 0.0005796174114394931,
+     "contradict": 0.0014784068519245815,
+     "sim": 0.5011099786799805
+    },
+    {
+     "text": "In scenarios such as the faulty CrowdStrike update, kernel failure is an expected and secure behavior, Middleton said.",
+     "entail": 0.00033771556951446655,
+     "contradict": 0.01984856129342955,
+     "sim": 0.47068054664695086
+    },
+    {
+     "text": "By contrast, a previous CrowdStrike update that caused kernel panic on Linux systems but ran as an eBPF program outside the kernel was addressed by Red Hat earlier this year without such paralyzing effects.",
+     "entail": 0.0018695152985131723,
+     "contradict": 0.07168323477641214,
+     "sim": 0.4665431483068664
+    },
+    {
+     "text": "Because CrowdStrike's software ran as a device driver in the core Windows OS kernel, also known as Ring Zero, its failure prompted a kernel panic and a failure of the operating system.",
+     "entail": 0.0024666128078837815,
+     "contradict": 0.0015042912032463202,
+     "sim": 0.4372324472060554
+    },
+    {
+     "text": "Microsoft said it will explore alternatives to direct kernel access for partners following the CrowdStrike outage.",
+     "entail": 0.0012718655548867644,
+     "contradict": 0.0013155923043195177,
+     "sim": 0.41997210257595585
+    }
+   ]
+  },
+  {
+   "support": 0.0004992647700507863,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "MSFT Stock Outlook: Is MSFT Still a Buy After the Massive CrowdStrike Outage?.",
+   "quoteProb": 0.0006656863600677151,
+   "supQuote": "MSFT Stock Outlook: Is MSFT Still a Buy After the Massive CrowdStrike Outage?.",
+   "refQuote": "MSFT Stock Outlook: Is MSFT Still a Buy After the Massive CrowdStrike Outage?.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Finance",
+   "title": "MSFT Stock Outlook: Is MSFT Still a Buy After the Massive CrowdStrike Outage?",
+   "url": "https://finance.yahoo.com/news/msft-stock-outlook-msft-still-100000432.html",
+   "date": "Thu, 25 Jul 2024 03:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3826102994410024,
+   "allSents": [
+    {
+     "text": "MSFT Stock Outlook: Is MSFT Still a Buy After the Massive CrowdStrike Outage?.",
+     "entail": 0.0028203532440902765,
+     "contradict": 0.0011394072167331447,
+     "sim": 0.3826102994410024
+    }
+   ]
+  },
+  {
+   "support": 0.00011145744845912923,
+   "refute": 0.0005391926897598294,
+   "stance": "neutral",
+   "quote": "Investor Lawsuit Over CrowdStrike Outage Dismissed.",
+   "quoteProb": 0.0007189235863464392,
+   "supQuote": "Investor Lawsuit Over CrowdStrike Outage Dismissed.",
+   "refQuote": "Investor Lawsuit Over CrowdStrike Outage Dismissed.",
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "SecurityWeek",
+   "title": "Investor Lawsuit Over CrowdStrike Outage Dismissed",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbEFLcXJJRGpJbkxkZV9Gc1FxbUFNUWhWYktkSnJid2YyVEpORExYWUpiazEyUUprZ1Z3b1lmWVNiOERGT1NvR1I0YU1fNFhCUWllMU5vT2poRk5VZEFQQ2FQWkZEWjVTRUNPa3IxMUNvZExwYmhRUi03UVU2S3ZzRThaSjEyaFk?oc=5",
+   "date": "Wed, 14 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4461283696511613,
+   "allSents": [
+    {
+     "text": "Investor Lawsuit Over CrowdStrike Outage Dismissed.",
+     "entail": 0.00035594372312344665,
+     "contradict": 0.008254517169782368,
+     "sim": 0.4461283696511613
+    }
+   ]
+  },
+  {
+   "support": 0.00011714230782876803,
+   "refute": 0.0007978768004106465,
+   "stance": "neutral",
+   "quote": "The Biggest Problem With CrowdStrike Stock.",
+   "quoteProb": 0.001063835733880862,
+   "supQuote": "The Biggest Problem With CrowdStrike Stock.",
+   "refQuote": "The Biggest Problem With CrowdStrike Stock.",
+   "read": false,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Nanalyze",
+   "title": "The Biggest Problem With CrowdStrike Stock",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcTBWMmdLVEpHV3RsbmF3c05hQlU4eVlOZXFjNUQ5WVdvQ1EwQUN6NkZ4S0NDTVE5cUZUb2U1Z2xDdVZabFJ4Rm1WYmJMNnB0cHhmQktvUFNKdmdoREV4UDBiMjVnTTNrU05QX1JXa29vck4xY0xReE8wTUJtNUEwMXNn?oc=5",
+   "date": "Sat, 17 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4489120543282623,
+   "allSents": [
+    {
+     "text": "The Biggest Problem With CrowdStrike Stock.",
+     "entail": 0.00036710533990475273,
+     "contradict": 0.011038673230918774,
+     "sim": 0.4489120543282623
+    }
+   ]
+  },
+  {
+   "support": 0.000016004080042540858,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Microsoft says it has \"restored\" service and and addressed \"underlying issue\" after worldwide outage.",
+   "quoteProb": 0.000021338773390054477,
+   "supQuote": "Microsoft says it has \"restored\" service and and addressed \"underlying issue\" after worldwide outage.",
+   "refQuote": "Microsoft says it has \"restored\" service and and addressed \"underlying issue\" after worldwide outage.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CBS News",
+   "title": "Microsoft says it has \"restored\" service and and addressed \"underlying issue\" after worldwide outage",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NbXlDdURCNEJmNjBwS29XR1RQQW1GSVZNRkFMU3phMmNNcXg4ZnRnaXZzZnZyNzd6SmdQZjVxZjJmWC1SMWhXZ1hwZVlOVTl5aU05NG02Q1NVVFJqOURKWHZNTk9VZS1vdm5XTjZR?oc=5",
+   "date": "Sat, 14 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.33011772087348445,
+   "allSents": [
+    {
+     "text": "Microsoft says it has \"restored\" service and and addressed \"underlying issue\" after worldwide outage.",
+     "entail": 0.00024797927830901603,
+     "contradict": 0.0030334616363919664,
+     "sim": 0.33011772087348445
+    }
+   ]
+  },
+  {
+   "support": 0.00021976962468071533,
+   "refute": 0.00037707381369333993,
+   "stance": "neutral",
+   "quote": "US Closes Delta Probe Over 2024 CrowdStrike Outage Crisis.",
+   "quoteProb": 0.0005027650849244533,
+   "supQuote": "US Closes Delta Probe Over 2024 CrowdStrike Outage Crisis.",
+   "refQuote": "US Closes Delta Probe Over 2024 CrowdStrike Outage Crisis.",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AirGuide Business",
+   "title": "US Closes Delta Probe Over 2024 CrowdStrike Outage Crisis",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEZzZWFva1lyOXdadkt2T0plUXlrVnVmQnlnZjVfa3FIVWpWYlAyZ2Y3MEs0MVkxdW9jOTRGczNWUThMV3UybXlIcjNwM19uVUttU196WVhPV29Sd0tYdmVHUDJwZGUtNElfRGNSYW1vZUtQeFlVay1xQ1FWRTJweU45MXV0NmM?oc=5",
+   "date": "Tue, 16 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.46122742004806916,
+   "allSents": [
+    {
+     "text": "US Closes Delta Probe Over 2024 CrowdStrike Outage Crisis.",
+     "entail": 0.0006361148628053236,
+     "contradict": 0.0036584759682142622,
+     "sim": 0.46122742004806916
+    }
+   ]
+  },
+  {
+   "support": 0.0008445048432538324,
+   "refute": 0.00048452117493754906,
+   "stance": "neutral",
+   "quote": "One bad CrowdStrike update crashed 8.5 million computers in 2024.",
+   "quoteProb": 0.0008612892191686613,
+   "supQuote": "One bad CrowdStrike update crashed 8.5 million computers in 2024.",
+   "refQuote": "@escapebot: One bad CrowdStrike update crashed 8.5 million computers in 2024.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@escapebot: One bad CrowdStrike update crashed 8.5 million computers in 2024. Everyone said customers…",
+   "url": "https://mastodon.social/@escapebot/117663204389125514",
+   "date": "2026-11-23T01:40:16.192Z",
+   "score": 1,
+   "words": 0,
+   "maxSim": 0.6491626576988765,
+   "allSents": [
+    {
+     "text": "One bad CrowdStrike update crashed 8.5 million computers in 2024.",
+     "entail": 0.0008633547146642692,
+     "contradict": 0.0005666589811622939,
+     "sim": 0.6491626576988765
+    },
+    {
+     "text": "@escapebot: One bad CrowdStrike update crashed 8.5 million computers in 2024.",
+     "entail": 0.0008345229614189268,
+     "contradict": 0.0007064533495092788,
+     "sim": 0.63306824770366
+    }
+   ]
+  },
+  {
+   "support": 0.00002904177466773631,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@CrowdStrike: Update: Our preliminary Post Incident Review (PIR) is available at the link below.",
+   "quoteProb": 0.00003872236622364841,
+   "supQuote": "@CrowdStrike: Update: Our preliminary Post Incident Review (PIR) is available at the link below.",
+   "refQuote": "@CrowdStrike: Update: Our preliminary Post Incident Review (PIR) is available at the link below.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@CrowdStrike: Update: Our preliminary Post Incident Review (PIR) is available at the link below. Detail…",
+   "url": "https://x.com/CrowdStrike/status/1816073893645287481",
+   "date": "",
+   "foundIn": "LBC",
+   "words": 0,
+   "maxSim": 0.351963655832656,
+   "allSents": [
+    {
+     "text": "@CrowdStrike: Update: Our preliminary Post Incident Review (PIR) is available at the link below.",
+     "entail": 0.0002608136006042865,
+     "contradict": 0.02592256348365567,
+     "sim": 0.351963655832656
+    }
+   ]
+  },
+  {
+   "support": 0.000055817480209844,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@ANI: #WATCH | Mumbai: Microsoft faces global outage, flight operations affected.",
+   "quoteProb": 0.000056465436534276,
+   "supQuote": "@ANI: #WATCH | Mumbai: Microsoft faces global outage, flight operations affected.",
+   "refQuote": "@ANI: #WATCH | Mumbai: Microsoft faces global outage, flight operations affected.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@ANI: #WATCH | Mumbai: Microsoft faces global outage, flight operations affected. Visuals from …",
+   "url": "https://x.com/ANI/status/1814223516004405600",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.37309016749679275,
+   "allSents": [
+    {
+     "text": "@ANI: #WATCH | Mumbai: Microsoft faces global outage, flight operations affected.",
+     "entail": 0.00027039071688902353,
+     "contradict": 0.013323327923320975,
+     "sim": 0.37309016749679275
+    },
+    {
+     "text": "Visuals from …. #WATCH | Mumbai: Microsoft faces global outage, flight operations affected.",
+     "entail": 0.0003789009266304952,
+     "contradict": 0.049693843811676644,
+     "sim": 0.34976436479180206
+    }
+   ]
+  }
+ ]
+}

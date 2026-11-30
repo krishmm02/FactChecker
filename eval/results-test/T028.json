@@ -1,0 +1,3572 @@
+{
+ "id": "T028",
+ "claim": "Did the FDA approve Casgevy, a CRISPR-based gene therapy, in 2023?",
+ "label": true,
+ "cat": "health",
+ "type": "event",
+ "ms": 44851,
+ "verdict": "MOSTLY_TRUE",
+ "truth_score": 79,
+ "confidence": 75,
+ "counts": {
+  "read": 35,
+  "words": 28580,
+  "sentences": 286,
+  "supports": 23,
+  "refutes": 2,
+  "neutral": 49
+ },
+ "statement": "the FDA approved Casgevy, a CRISPR-based gene therapy, in 2023",
+ "units": [
+  {
+   "support": 0.001206789667205149,
+   "refute": 0.021567666277623736,
+   "stance": "neutral",
+   "quote": "Some like a bee kind of stinging me,\" Rickey said.However, a new gene therapy treatment just approved by the FDA means many young children won’t have to experience that pain.Previously, the gene therapy was approved for use in people 12 and older; that’s why Rickey was able to receive it.This new approval from the FDA means children as young as 2 years old can receive it.Dr.",
+   "quoteProb": 0.02850753054925233,
+   "supQuote": "A Nashville doctor helped pioneer a gene therapy that can eliminate sickle cell disease — and the FDA just approved it for kids as young as 2.",
+   "refQuote": "Some like a bee kind of stinging me,\" Rickey said.However, a new gene therapy treatment just approved by the FDA means many young children won’t have to experience that pain.Previously, the gene therapy was approved for use in people 12 and older; that’s why Rickey was able to receive it.This new approval from the FDA means children as young as 2 years old can receive it.Dr.",
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WTVF",
+   "title": "FDA approves gene therapy for sickle cell disease in children as young as 2 years old",
+   "url": "https://www.newschannel5.com/news/state/tennessee/davidson-county/fda-approves-gene-therapy-for-sickle-cell-disease-in-children-as-young-as-2-years-old",
+   "date": "Fri, 10 Jul 2026 11:05:00 GMT",
+   "words": 553,
+   "maxSim": 0.5002414914273421,
+   "allSents": [
+    {
+     "text": "A Nashville doctor helped pioneer a gene therapy that can eliminate sickle cell disease — and the FDA just approved it for kids as young as 2.",
+     "entail": 0.002484074327174132,
+     "contradict": 0.0027968328458176056,
+     "sim": 0.5002414914273421
+    },
+    {
+     "text": "FDA approves gene therapy for sickle cell disease in children as young as 2 years old",
+     "entail": 0.001257655812198211,
+     "contradict": 0.0011004829571621662,
+     "sim": 0.45684839039805636
+    },
+    {
+     "text": "Some like a bee kind of stinging me,\" Rickey said.However, a new gene therapy treatment just approved by the FDA means many young children won’t have to experience that pain.Previously, the gene therapy was approved for use in people 12 and older; that’s why Rickey was able to receive it.This new approval from the FDA means children as young as 2 years old can receive it.Dr.",
+     "entail": 0.0009324643816286686,
+     "contradict": 0.774704399839358,
+     "sim": 0.43103938375275663
+    },
+    {
+     "text": "(WTVF) — The Food and Drug Administration has approved a gene therapy that can eliminate complications from sickle cell disease in children as young as 2 years old, expanding access to a treatment previously limited to patients 12 and older.Rickey Buggs, 13, is among the first patients to receive the treatment at TriStar Centennial Children's Hospital in Nashville.\"For him, sickle cell had been all he knows.",
+     "entail": 0.0014172461417516198,
+     "contradict": 0.021772718698909763,
+     "sim": 0.40518524245818394
+    }
+   ]
+  },
+  {
+   "support": 0.002921051125035214,
+   "refute": 0.004038502430246964,
+   "stance": "neutral",
+   "quote": "Casgevy (exagamglogene autotemcel) is a one-time gene therapy that uses a patient's own blood-forming stem cells.",
+   "quoteProb": 0.004259126330770728,
+   "supQuote": "Casgevy: FDA Expands One-Time Gene Therapy for Sickle Cell Disease and Beta Thalassemia to Children as Young as 2 Years",
+   "refQuote": "Casgevy (exagamglogene autotemcel) is a one-time gene therapy that uses a patient's own blood-forming stem cells.",
+   "read": true,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WebMD",
+   "title": "Casgevy: FDA Expands One-Time Gene Therapy for Sickle Cell Disease and Beta Thalassemia to Children as Young as 2 Years",
+   "url": "https://www.webmd.com/drugs/updates/casgevy-gene-therapy-sickle-cell-disease-beta-thalassemia-children-as-young-as-2",
+   "date": "Sun, 05 Jul 2026 16:59:00 GMT",
+   "words": 953,
+   "maxSim": 0.5626737823801571,
+   "allSents": [
+    {
+     "text": "The FDA has now approved Casgevy for children as young as 2 years old.",
+     "entail": 0.000556057569843818,
+     "contradict": 0.000583464996836025,
+     "sim": 0.5626737823801571
+    },
+    {
+     "text": "Casgevy: FDA Expands One-Time Gene Therapy for Sickle Cell Disease and Beta Thalassemia to Children as Young as 2 Years",
+     "entail": 0.004871181832288578,
+     "contradict": 0.008223158645675934,
+     "sim": 0.5431873617244843
+    },
+    {
+     "text": "Casgevy (exagamglogene autotemcel) is a one-time gene therapy that uses a patient's own blood-forming stem cells.",
+     "entail": 0.001569444224594835,
+     "contradict": 0.013913573042473124,
+     "sim": 0.5118339160854473
+    },
+    {
+     "text": "It may also raise total hemoglobin levels and reduce or end the need for frequent transfusions in TDT.The FDA's decision to approve Casgevy in younger children was based on two very small studies in children ages 5-11.",
+     "entail": 0.00044356893673264255,
+     "contradict": 0.0005986005098534238,
+     "sim": 0.4463728372963972
+    },
+    {
+     "text": "A lab then uses a tool called CRISPR/Cas9 to edit the cells.",
+     "entail": 0.003808291459084725,
+     "contradict": 0.0058578313542239375,
+     "sim": 0.4406515247009317
+    },
+    {
+     "text": "Loss of appetite was also common in people with SCD.Since these conditions can be very serious and these results are promising, the FDA granted approval of Casgevy to children as young as 2 years old.",
+     "entail": 0.0006424877228906583,
+     "contradict": 0.0005297270567008519,
+     "sim": 0.4145077176511999
+    },
+    {
+     "text": "People with TDT also need ongoing treatment to remove extra iron and manage their symptoms.Casgevy uses your body's own blood-forming stem cells to treat these conditions.",
+     "entail": 0.0006462089596989015,
+     "contradict": 0.01861205324623711,
+     "sim": 0.3595815467697815
+    }
+   ]
+  },
+  {
+   "support": 0.22619036163423656,
+   "refute": 0.00003915489620752512,
+   "stance": "neutral",
+   "quote": "The US Food and Drug Administration (FDA) has approved expanded use of Vertex Pharmaceuticals' Casgevy (exagamglogene autotemcel) in children with one of two types of inherited blood disorders, ...",
+   "quoteProb": 0.30129687636258934,
+   "supQuote": "The US Food and Drug Administration (FDA) has approved expanded use of Vertex Pharmaceuticals' Casgevy (exagamglogene autotemcel) in children with one of two types of inherited blood disorders, ...",
+   "refQuote": "The US Food and Drug Administration (FDA) has approved expanded use of Vertex Pharmaceuticals' Casgevy (exagamglogene autotemcel) in children with one of two types of inherited blood disorders, ...",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "FDA widens Vertex’s Casgevy use for paediatric patients",
+   "url": "https://www.yahoo.com/news/science/articles/fda-widens-vertex-casgevy-paediatric-111801636.html",
+   "date": "Thu, 02 Jul 2026 04:18:00 GMT",
+   "words": 0,
+   "maxSim": 0.42850653769598096,
+   "allSents": [
+    {
+     "text": "The US Food and Drug Administration (FDA) has approved expanded use of Vertex Pharmaceuticals' Casgevy (exagamglogene autotemcel) in children with one of two types of inherited blood disorders, ...",
+     "entail": 0.8206112203908854,
+     "contradict": 0.0018411672342802578,
+     "sim": 0.42850653769598096
+    },
+    {
+     "text": "FDA widens Vertex’s Casgevy use for paediatric patients.",
+     "entail": 0.0031033826868522695,
+     "contradict": 0.0016392822912685635,
+     "sim": 0.3982109323815107
+    }
+   ]
+  },
+  {
+   "support": 0.5548724110025178,
+   "refute": 0.2291072775957149,
+   "stance": "supports",
+   "quote": "The approval makes CASGEVY the first CRISPR-based gene-editing therapy approved for children aged two years and older with SCD or TDT.",
+   "quoteProb": 0.7382866957287341,
+   "supQuote": "The approval makes CASGEVY the first CRISPR-based gene-editing therapy approved for children aged two years and older with SCD or TDT.",
+   "refQuote": "On July 1, 2026, Vertex Pharmaceuticals announced that the FDA approved an expanded indication for CASGEVY (exagamglogene autotemcel) to treat children aged two years and older with sickle cell disease (SCD) experiencing recurrent vaso-occlusive crises or who have transfusion-dependent beta thalassemia (TDT).",
+   "read": true,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "JD Supra",
+   "title": "FDA Expands Indication for Vertex’s CASGEVY to Children Aged Two Years and Older",
+   "url": "https://www.jdsupra.com/legalnews/fda-expands-indication-for-vertex-s-7420578/",
+   "date": "Tue, 07 Jul 2026 17:00:00 GMT",
+   "words": 346,
+   "maxSim": 0.8029275470748736,
+   "allSents": [
+    {
+     "text": "The approval makes CASGEVY the first CRISPR-based gene-editing therapy approved for children aged two years and older with SCD or TDT.",
+     "entail": 0.7382866957287341,
+     "contradict": 0.0003556636217788132,
+     "sim": 0.8029275470748736
+    },
+    {
+     "text": "CASGEVY is a non-viral, ex vivo CRISPR/Cas9 gene-edited cell therapy for eligible patients with SCD or TDT, in which a patient’s own hematopoietic stem and progenitor cells are edited at the erythroid specific enhancer region of the BCL11A gene through a precise double-strand break.",
+     "entail": 0.0044705204135513585,
+     "contradict": 0.0007191633278938488,
+     "sim": 0.6741745017275793
+    },
+    {
+     "text": "CASGEVY was originally approved in the United States in 2023 for patients 12 years and older.",
+     "entail": 0.0029333251900056463,
+     "contradict": 0.001485107820668427,
+     "sim": 0.5840337166568086
+    },
+    {
+     "text": "On July 1, 2026, Vertex Pharmaceuticals announced that the FDA approved an expanded indication for CASGEVY (exagamglogene autotemcel) to treat children aged two years and older with sickle cell disease (SCD) experiencing recurrent vaso-occlusive crises or who have transfusion-dependent beta thalassemia (TDT).",
+     "entail": 0.0003739363743495942,
+     "contradict": 0.988935621358175,
+     "sim": 0.5125861163008613
+    },
+    {
+     "text": "CASGEVY is currently available at more than 75 independently operated authorized treatment centers throughout the United States. [View source.]",
+     "entail": 0.007266350393770849,
+     "contradict": 0.0016506744463764625,
+     "sim": 0.4136790235911343
+    },
+    {
+     "text": "FDA Expands Indication for Vertex’s CASGEVY to Children Aged Two Years and Older",
+     "entail": 0.015512539003128335,
+     "contradict": 0.024943023438836476,
+     "sim": 0.40445388005325633
+    },
+    {
+     "text": "Vertex also recently submitted regulatory applications in the United Kingdom and the Kingdom of Saudi Arabia seeking to expand CASGEVY’s indication to children aged five years and older.",
+     "entail": 0.0006493984670879609,
+     "contradict": 0.1663604312753726,
+     "sim": 0.3797376718756249
+    }
+   ]
+  },
+  {
+   "support": 0.24965514250458942,
+   "refute": 0.02819825517666151,
+   "stance": "neutral",
+   "quote": "Previously approved for patients aged 12 years and older, Casgevy (exagamglogene autotemcel, Vertex Pharmaceuticals/CRISPR Therapeutics) is now the first and only gene therapy available for use in patients as young as 2 years with sickle cell disease with recurrent vaso-occlusive crises or transfusion-dependent beta thalassemia.",
+   "quoteProb": 0.33232720914296004,
+   "supQuote": "Previously approved for patients aged 12 years and older, Casgevy (exagamglogene autotemcel, Vertex Pharmaceuticals/CRISPR Therapeutics) is now the first and only gene therapy available for use in patients as young as 2 years with sickle cell disease with recurrent vaso-occlusive crises or transfusion-dependent beta thalassemia.",
+   "refQuote": "Previously approved for patients aged 12 years and older, Casgevy (exagamglogene autotemcel, Vertex Pharmaceuticals/CRISPR Therapeutics) is now the first and only gene therapy available for use in patients as young as 2 years with sickle cell disease with recurrent vaso-occlusive crises or transfusion-dependent beta thalassemia.",
+   "read": true,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Healio",
+   "title": "FDA expands Casgevy approval to children 2 years and older with sickle cell disease",
+   "url": "https://www.healio.com/news/hematology-oncology/20260702/fda-expands-casgevy-approval-to-children-2-years-and-older-with-sickle-cell-disease",
+   "date": "Wed, 01 Jul 2026 17:00:00 GMT",
+   "words": 603,
+   "maxSim": 0.6130941449206835,
+   "allSents": [
+    {
+     "text": "Previously approved for patients aged 12 years and older, Casgevy (exagamglogene autotemcel, Vertex Pharmaceuticals/CRISPR Therapeutics) is now the first and only gene therapy available for use in patients as young as 2 years with sickle cell disease with recurrent vaso-occlusive crises or transfusion-dependent beta thalassemia.",
+     "entail": 0.3715001544647285,
+     "contradict": 0.05726821702821167,
+     "sim": 0.6130941449206835
+    },
+    {
+     "text": "FDA expands Casgevy approval to children 2 years and older with sickle cell disease",
+     "entail": 0.0015512785412692305,
+     "contradict": 0.0011645686804612762,
+     "sim": 0.529504859275828
+    },
+    {
+     "text": "The FDA has approved a label expansion for Casgevy to include patients aged 2 years and older with sickle cell disease and transfusion-dependent beta thalassemia.",
+     "entail": 0.0004521499587689056,
+     "contradict": 0.0072987274753453105,
+     "sim": 0.510897217309576
+    },
+    {
+     "text": "The FDA has approved a label expansion for Casgevy to include patients aged 2 years and older with sickle cell disease and transfusion-dependent beta thalassemia.",
+     "entail": 0.0004521499587689056,
+     "contradict": 0.0072987274753453105,
+     "sim": 0.510897217309576
+    },
+    {
+     "text": "The FDA based its decision on data from the ongoing phase 3 CLIMB-141 and CLIMB-151 trials evaluating effectiveness and safety of Casgevy in 11 patients aged 5 to 11 years with sickle cell disease.",
+     "entail": 0.0010601929997655923,
+     "contradict": 0.0019017081509378198,
+     "sim": 0.49764664337840714
+    },
+    {
+     "text": "Key takeaways: The FDA expands first gene therapy for patients aged at least 2 years with sickle cell disease or transfusion-dependent beta thalassemia.",
+     "entail": 0.0039376191862443835,
+     "contradict": 0.006577173440196177,
+     "sim": 0.4456793760862065
+    },
+    {
+     "text": "The FDA also reviewed data from a trial assessing the efficacy and safety of Casgevy in 15 patients aged 5 to 12 years with transfusion-dependent beta thalassemia.",
+     "entail": 0.0010417713650629707,
+     "contradict": 0.0015976557180402752,
+     "sim": 0.4067579095191242
+    }
+   ]
+  },
+  {
+   "support": 0.37467696231256586,
+   "refute": 0.0007924899478828013,
+   "stance": "neutral",
+   "quote": "The FDA has expanded the approval of Vertex Pharmaceuticals’ gene therapy Casgevy (exagamglogene autotemcel) to patients 2 years and older with sickle cell disease with recurrent vaso-occlusive crises ...",
+   "quoteProb": 0.4993788338807471,
+   "supQuote": "The FDA has expanded the approval of Vertex Pharmaceuticals’ gene therapy Casgevy (exagamglogene autotemcel) to patients 2 years and older with sickle cell disease with recurrent vaso-occlusive crises ...",
+   "refQuote": "FDA approves 1st gene therapy for children with sickle cell disease.",
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Becker's Hospital Review",
+   "title": "FDA approves 1st gene therapy for children with sickle cell disease",
+   "url": "https://www.beckershospitalreview.com/pharmacy/fda-approves-1st-gene-therapy-for-children-with-sickle-cell-disease/",
+   "date": "Thu, 02 Jul 2026 08:15:00 GMT",
+   "words": 0,
+   "maxSim": 0.5084500343170935,
+   "allSents": [
+    {
+     "text": "The FDA has expanded the approval of Vertex Pharmaceuticals’ gene therapy Casgevy (exagamglogene autotemcel) to patients 2 years and older with sickle cell disease with recurrent vaso-occlusive crises ...",
+     "entail": 0.8384867502222753,
+     "contradict": 0.002164323745000137,
+     "sim": 0.5084500343170935
+    },
+    {
+     "text": "FDA approves 1st gene therapy for children with sickle cell disease.",
+     "entail": 0.0011097391687416066,
+     "contradict": 0.004205932179508895,
+     "sim": 0.48019699442938457
+    }
+   ]
+  },
+  {
+   "support": 0.6736176602156299,
+   "refute": 0.011550891083223819,
+   "stance": "supports",
+   "quote": "Food and Drug Administration (FDA) on Friday announced that it has approved Casgevy, the first CRISPR gene-editing therapy for sickle cell disease, paving the way for thousands of patients in the U.S. to receive a treatment that has been described as a \"functional cure\" for eligible patients.The FDA also approved a gene therapy called Lyfgenia.",
+   "quoteProb": 0.8456708512093651,
+   "supQuote": "Food and Drug Administration (FDA) on Friday announced that it has approved Casgevy, the first CRISPR gene-editing therapy for sickle cell disease, paving the way for thousands of patients in the U.S. to receive a treatment that has been described as a \"functional cure\" for eligible patients.The FDA also approved a gene therapy called Lyfgenia.",
+   "refQuote": "The BlueBird Bio treatment has a 'black box' warning -- the FDA's highest-level safety alert -- about the potential risk of blood cancer.Fifteen-year-old Jonathan Lubin, who received the CRISPR treatment as part of a clinical trial at New York-Presbyterian/Columbia University Irving Medical Center, says he wasn't intimidated by a treatment that would permanently edit his genes.\"I mean, it was pretty cool,\" said Lubin.",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ABC 7 Chicago",
+   "title": "FDA approves gene therapies for sickle cell disease, a 'functional cure' for many",
+   "url": "https://abc7chicago.com/post/fda-approves-gene-therapies-for-sickle-cell-disease-a-functional-/14155311/?userab=kabc_content_recs-577*variant_c_trending-2482%2Cwls_content_recs-584*variant_a_control_wls-2516%2Cwpvi_content_recs-586*variant_a_control_wpvi-2520%2Cotv_web_content_rec-539*variant_c_trending-2268%2Cotv_search_page_design_unification-546*variant_a_control-2299%2Cabcn_popular_reads_exp-542*variant_b_7days_filter-2288",
+   "date": "Thu, 07 Dec 2023 16:00:00 GMT",
+   "words": 1008,
+   "maxSim": 0.8021479420479276,
+   "allSents": [
+    {
+     "text": "Food and Drug Administration (FDA) on Friday announced that it has approved Casgevy, the first CRISPR gene-editing therapy for sickle cell disease, paving the way for thousands of patients in the U.S. to receive a treatment that has been described as a \"functional cure\" for eligible patients.The FDA also approved a gene therapy called Lyfgenia.",
+     "entail": 0.8456708512093651,
+     "contradict": 0.0005186128490050825,
+     "sim": 0.8021479420479276
+    },
+    {
+     "text": "The researchers behind the system won the Nobel Prize in 2020.Rather than editing out the genetic mutation that causes sickle cell disease, the treatment instead makes another edit that prompts the body to start making healthy red blood cells.The second FDA-approved gene therapy, Lyfgenia, made by BlueBird Bio, works differently, using a virus to deliver new genetic material.",
+     "entail": 0.0005005442149280981,
+     "contradict": 0.013654054301200341,
+     "sim": 0.4961931958180315
+    },
+    {
+     "text": "\"CRISPR used to be science-fiction correct five years ago, and now it is reality.\"Frangoul says the scientific advances wouldn't have happened without volunteers like Lubin and Olaghere.\"The heroes of the story are not the physicians or the basic scientists that discovered this.",
+     "entail": 0.0036243232183207686,
+     "contradict": 0.013249064247255658,
+     "sim": 0.48048536228562655
+    },
+    {
+     "text": "FDA approves gene therapies for sickle cell disease, a 'functional cure' for many",
+     "entail": 0.001339804907046214,
+     "contradict": 0.0014371523335496743,
+     "sim": 0.47874797389064566
+    },
+    {
+     "text": "Often referred to as \"genetic scissors,\" CRISPR technology allows for easier and more precise gene editing than previous methods.",
+     "entail": 0.0009056347819663188,
+     "contradict": 0.0010260798840567211,
+     "sim": 0.4643231123882837
+    },
+    {
+     "text": "The BlueBird Bio treatment has a 'black box' warning -- the FDA's highest-level safety alert -- about the potential risk of blood cancer.Fifteen-year-old Jonathan Lubin, who received the CRISPR treatment as part of a clinical trial at New York-Presbyterian/Columbia University Irving Medical Center, says he wasn't intimidated by a treatment that would permanently edit his genes.\"I mean, it was pretty cool,\" said Lubin.",
+     "entail": 0.3568011544987679,
+     "contradict": 0.12402736907537232,
+     "sim": 0.4544567046299701
+    },
+    {
+     "text": "\"I think it is better described by the fact that patients do not have any symptoms.\"Many of the clinical trial volunteers who have already undergone treatment say they have a new lease on life.\"I'm literally a different person,\" said Jimi Olaghere, an early clinical trial volunteer for the Casgevy CRISPR trial, who was treated at the Sarah Cannon Research Institute in Nashville.",
+     "entail": 0.002267006174794218,
+     "contradict": 0.0023102134829287952,
+     "sim": 0.3873600217613772
+    }
+   ]
+  },
+  {
+   "support": 0.7459134590662818,
+   "refute": 0.0012118081185038578,
+   "stance": "supports",
+   "quote": "First approved by the FDA in December 2023, Casgevy is a one-time gene therapy that edits a patient's own blood stem cells before returning them to the body.The edits are made using the DNA \"scissors\" CRISPR/Cas9, which targets a specific gene sequence.",
+   "quoteProb": 0.994267944315784,
+   "supQuote": "First approved by the FDA in December 2023, Casgevy is a one-time gene therapy that edits a patient's own blood stem cells before returning them to the body.The edits are made using the DNA \"scissors\" CRISPR/Cas9, which targets a specific gene sequence.",
+   "refQuote": "How a CRISPR Gene Therapy Could Change Life for Young Children With Sickle Cell Disease",
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Discover Magazine",
+   "title": "How a CRISPR Gene Therapy Could Change Life for Young Children With Sickle Cell Disease",
+   "url": "https://www.discovermagazine.com/how-a-crispr-gene-therapy-could-change-life-for-young-children-with-sickle-cell-disease-49348",
+   "date": "Wed, 08 Jul 2026 06:31:00 GMT",
+   "words": 764,
+   "maxSim": 0.8187610703428497,
+   "allSents": [
+    {
+     "text": "First approved by the FDA in December 2023, Casgevy is a one-time gene therapy that edits a patient's own blood stem cells before returning them to the body.The edits are made using the DNA \"scissors\" CRISPR/Cas9, which targets a specific gene sequence.",
+     "entail": 0.994267944315784,
+     "contradict": 0.0005023342372277234,
+     "sim": 0.8187610703428497
+    },
+    {
+     "text": "How a CRISPR Gene Therapy Could Change Life for Young Children With Sickle Cell Disease",
+     "entail": 0.001177756484019401,
+     "contradict": 0.003172344181092993,
+     "sim": 0.5525998924718915
+    },
+    {
+     "text": "Food and Drug Administration (FDA) approved the first gene therapy for children aged 2 years and older with sickle cell disease.",
+     "entail": 0.0005641902211283138,
+     "contradict": 0.0018518816442920352,
+     "sim": 0.5237929453573835
+    },
+    {
+     "text": "Review the sources used below for this article:This article references information from the CDC: Data and Statistics on Sickle Cell DiseaseThis article references information from the Manning Family Children's Hospital: Manning Family Children’s makes history as Louisiana’s first Sickle Cell Disease gene therapy patient rings the bell, marking his functional cure and restoring his dream of becoming a pilot",
+     "entail": 0.0002890248230510173,
+     "contradict": 0.4814335658663126,
+     "sim": 0.3328878015846178
+    }
+   ]
+  },
+  {
+   "support": 0.2447074417434582,
+   "refute": 0.0008544314157945035,
+   "stance": "neutral",
+   "quote": "The Food and Drug Administration (FDA) has expanded the approval of Casgevy® (exagamglogene autotemcel) to include patients aged 2 years and older with either sickle cell disease (SCD) with recurrent vaso-occlusive crises (VOCs) or transfusion-dependent beta thalassemia (TDT).",
+   "quoteProb": 0.32551766761005746,
+   "supQuote": "The Food and Drug Administration (FDA) has expanded the approval of Casgevy® (exagamglogene autotemcel) to include patients aged 2 years and older with either sickle cell disease (SCD) with recurrent vaso-occlusive crises (VOCs) or transfusion-dependent beta thalassemia (TDT).",
+   "refQuote": "The Food and Drug Administration (FDA) has expanded the approval of Casgevy® (exagamglogene autotemcel) to include patients aged 2 years and older with either sickle cell disease (SCD) with recurrent vaso-occlusive crises (VOCs) or transfusion-dependent beta thalassemia (TDT).",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Monthly Prescribing Reference",
+   "title": "Gene Therapy Casgevy Approved for Younger SCD and TDT Patients",
+   "url": "https://www.empr.com/news/casgevy-approved-children-sickle-cell-thalassemia/",
+   "date": "Mon, 06 Jul 2026 11:14:00 GMT",
+   "words": 536,
+   "maxSim": 0.6199962175169138,
+   "allSents": [
+    {
+     "text": "Gene Therapy Casgevy Approved for Younger SCD and TDT Patients",
+     "entail": 0.0024902402174146227,
+     "contradict": 0.0002585105578668308,
+     "sim": 0.6199962175169138
+    },
+    {
+     "text": "The Food and Drug Administration (FDA) has expanded the approval of Casgevy® (exagamglogene autotemcel) to include patients aged 2 years and older with either sickle cell disease (SCD) with recurrent vaso-occlusive crises (VOCs) or transfusion-dependent beta thalassemia (TDT).",
+     "entail": 0.7954160505668917,
+     "contradict": 0.013967848941915075,
+     "sim": 0.4432347053876038
+    },
+    {
+     "text": "“The remarkable consistency of results across age groups reinforces the potential of Casgevy to deliver durable, transformative benefits to those who have historically had limited options.”",
+     "entail": 0.0006786988018299633,
+     "contradict": 0.0004750876819907482,
+     "sim": 0.3527299886624091
+    }
+   ]
+  },
+  {
+   "support": 0.0022725036203895613,
+   "refute": 0.0001582923610916826,
+   "stance": "neutral",
+   "quote": "Vertex Announces US FDA Approval for Expanded Use of CASGEVY&#174; for the Treatment of People Ages 2 Years and Older With Sickle Cell Disease or Transfusion-Dependent Beta Thalassemia.",
+   "quoteProb": 0.0026733476473447064,
+   "supQuote": "Vertex Announces US FDA Approval for Expanded Use of CASGEVY&#174; for the Treatment of People Ages 2 Years and Older With Sickle Cell Disease or Transfusion-Dependent Beta Thalassemia.",
+   "refQuote": "Vertex Announces US FDA Approval for Expanded Use of CASGEVY&#174; for the Treatment of People Ages 2 Years and Older With Sickle Cell Disease or Transfusion-Dependent Beta Thalassemia.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Morningstar%2c Inc.",
+   "title": "Vertex Announces US FDA Approval for Expanded Use of CASGEVY&#174; for the Treatment of People Ages 2 Years and Older With Sickle Cell Disease or Transfusion-Dependent Beta Thalassemia",
+   "url": "https://www.morningstar.com/news/business-wire/20260701379449/vertex-announces-us-fda-approval-for-expanded-use-of-casgevy-for-the-treatment-of-people-ages-2-years-and-older-with-sickle-cell-disease-or-transfusion-dependent-beta-thalassemia",
+   "date": "Wed, 01 Jul 2026 16:58:00 GMT",
+   "words": 0,
+   "maxSim": 0.4718654690038605,
+   "allSents": [
+    {
+     "text": "Vertex Announces US FDA Approval for Expanded Use of CASGEVY&#174; for the Treatment of People Ages 2 Years and Older With Sickle Cell Disease or Transfusion-Dependent Beta Thalassemia.",
+     "entail": 0.005444209834551639,
+     "contradict": 0.0009518392590832493,
+     "sim": 0.4718654690038605
+    },
+    {
+     "text": "Vertex Announces US FDA Approval for Expanded Use of CASGEVY® for the Treatment of People Ages 2 Years and Older With Sickle Cell Disease or Transfusion-Dependent Beta Thalassemia - First and only ...",
+     "entail": 0.0026807321086628737,
+     "contradict": 0.0021245986055699684,
+     "sim": 0.4396969274263799
+    }
+   ]
+  },
+  {
+   "support": 0.00010021125147914142,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Five Questions To Ask About Gene Editing For The Prevention Of Common Diseases.",
+   "quoteProb": 0.00013361500197218857,
+   "supQuote": "Five Questions To Ask About Gene Editing For The Prevention Of Common Diseases.",
+   "refQuote": "Five Questions To Ask About Gene Editing For The Prevention Of Common Diseases.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Forbes",
+   "title": "Five Questions To Ask About Gene Editing For The Prevention Of Common Diseases",
+   "url": "https://www.forbes.com/sites/williamhaseltine/2026/11/24/five-questions-to-ask-about-gene-editing-for-the-prevention-of-common-diseases/",
+   "date": "Tue, 24 Nov 2026 06:53:00 GMT",
+   "words": 0,
+   "maxSim": 0.40203694401071516,
+   "allSents": [
+    {
+     "text": "When should gene editing prevent common diseases?",
+     "entail": 0.0020290549868410422,
+     "contradict": 0.008232103416678346,
+     "sim": 0.40203694401071516
+    },
+    {
+     "text": "Five Questions To Ask About Gene Editing For The Prevention Of Common Diseases.",
+     "entail": 0.0008762893290950585,
+     "contradict": 0.0784994219631266,
+     "sim": 0.35336736296738924
+    }
+   ]
+  },
+  {
+   "support": 0.013519400560561,
+   "refute": 0.0006828188929988816,
+   "stance": "neutral",
+   "quote": "Crispr Therapeutics: Casgevy Validates The Platform, Strengthening The Acquisition Case",
+   "quoteProb": 0.018025867414081333,
+   "supQuote": "Crispr Therapeutics: Casgevy Validates The Platform, Strengthening The Acquisition Case",
+   "refQuote": "Crispr Therapeutics: Casgevy Validates The Platform, Strengthening The Acquisition Case",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Seeking Alpha",
+   "title": "Crispr Therapeutics: Casgevy Validates The Platform, Strengthening The Acquisition Case",
+   "url": "https://seekingalpha.com/article/4943323-crispr-therapeutics-casgevy-validates-the-platform-strengthening-the-acquisition-case",
+   "date": "Sat, 05 Sep 2026 04:10:00 GMT",
+   "words": 283,
+   "maxSim": 0.703102800746111,
+   "allSents": [
+    {
+     "text": "Crispr Therapeutics: Casgevy Validates The Platform, Strengthening The Acquisition Case",
+     "entail": 0.018025867414081333,
+     "contradict": 0.0009647645889752103,
+     "sim": 0.703102800746111
+    }
+   ]
+  },
+  {
+   "support": 0.6370958996852912,
+   "refute": 0.017686460384692387,
+   "stance": "supports",
+   "quote": "Medicines and Healthcare products Regulatory Agency (MHRA) approved CASGEVY for children 5 years of age and older with severe SCD or TDT.Building on CASGEVY, CRISPR Therapeutics is advancing an in vivo hematopoietic stem cell editing approach that could extend gene editing to many more patients with SCD and TDT.",
+   "quoteProb": 0.8381913642419677,
+   "supQuote": "Medicines and Healthcare products Regulatory Agency (MHRA) approved CASGEVY for children 5 years of age and older with severe SCD or TDT.Building on CASGEVY, CRISPR Therapeutics is advancing an in vivo hematopoietic stem cell editing approach that could extend gene editing to many more patients with SCD and TDT.",
+   "refQuote": "CRISPR Therapeutics Provides Business Update and Reports Third Quarter 2026 Financial Results",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Business Insider",
+   "title": "CRISPR Therapeutics Provides Business Update and Reports Third Quarter 2026 Financial Results",
+   "url": "https://markets.businessinsider.com/news/stocks/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results-1036702780",
+   "date": "Mon, 02 Nov 2026 08:01:00 GMT",
+   "words": 3241,
+   "maxSim": 0.7143454888011722,
+   "allSents": [
+    {
+     "text": "Medicines and Healthcare products Regulatory Agency (MHRA) approved CASGEVY for children 5 years of age and older with severe SCD or TDT.Building on CASGEVY, CRISPR Therapeutics is advancing an in vivo hematopoietic stem cell editing approach that could extend gene editing to many more patients with SCD and TDT.",
+     "entail": 0.8381913642419677,
+     "contradict": 0.004015369924868642,
+     "sim": 0.7143454888011722
+    },
+    {
+     "text": "CASGEVY is approved for eligible SCD and TDT patients 12 years and older by multiple regulatory bodies around the world, and for younger children in select countries.About the CRISPR Therapeutics – Vertex Collaboration for CASGEVY CRISPR Therapeutics and Vertex established a strategic research collaboration in 2015 to discover and develop therapies leveraging CRISPR/Cas9 technology to address the underlying genetic causes of human disease.",
+     "entail": 0.0008504096127809402,
+     "contradict": 0.015461124408528454,
+     "sim": 0.6980517399734145
+    },
+    {
+     "text": "Founded over a decade ago as an early pioneer in CRISPR/Cas9 gene editing, the Company has evolved from a pioneering research-stage organization into an industry leader, marking a historic milestone with the approval of CASGEVY® (exagamglogene autotemcel [exa-cel]), the world’s first CRISPR-based therapy, for eligible patients with sickle cell disease and transfusion-dependent beta thalassemia.",
+     "entail": 0.0338095060152619,
+     "contradict": 0.0007669318094483483,
+     "sim": 0.6829328694492418
+    },
+    {
+     "text": "In July, the FDA approved CASGEVY for children 2 years of age and older with SCD or TDT, making it the first genetic therapy for SCD and TDT approved for this age group, and multiple children have since initiated treatment in the U.S.",
+     "entail": 0.003083694061294244,
+     "contradict": 0.0014197962033851471,
+     "sim": 0.6119560111176707
+    },
+    {
+     "text": "CRISPR Therapeutics Provides Business Update and Reports Third Quarter 2026 Financial Results",
+     "entail": 0.010577471701952449,
+     "contradict": 0.031995037334614035,
+     "sim": 0.5963269278387322
+    },
+    {
+     "text": "In immuno-oncology, zugo-cel is being investigated in a trial in adult patients with relapsed or refractory B-cell malignancies.About CRISPR Therapeutics CRISPR Therapeutics is a leading biopharmaceutical company focused on developing transformative gene-based medicines for serious human diseases.",
+     "entail": 0.0007820725358749589,
+     "contradict": 0.003638161844442067,
+     "sim": 0.5754660778011923
+    },
+    {
+     "text": "The off-the-shelf therapy leverages CRISPR/Cas9 for targeted gene knockout and CAR insertion, enabling immune evasion and enhanced T effector cell potency, and is administered following a standard lymphodepletion regimen without the need for human leukocyte antigen (HLA) matching.",
+     "entail": 0.004087969019770179,
+     "contradict": 0.0010174108136641428,
+     "sim": 0.5661012342363085
+    }
+   ]
+  },
+  {
+   "support": 0.00032816535434501313,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Vertex Gets FDA Nod for Expanded Use of Casgevy in SCD & TDT.",
+   "quoteProb": 0.00043755380579335086,
+   "supQuote": "Vertex Gets FDA Nod for Expanded Use of Casgevy in SCD & TDT.",
+   "refQuote": "Vertex Gets FDA Nod for Expanded Use of Casgevy in SCD & TDT.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Finance",
+   "title": "Vertex Gets FDA Nod for Expanded Use of Casgevy in SCD & TDT",
+   "url": "https://finance.yahoo.com/healthcare/articles/vertex-gets-fda-nod-expanded-144200647.html",
+   "date": "Thu, 02 Jul 2026 07:42:00 GMT",
+   "words": 0,
+   "maxSim": 0.4070839941192791,
+   "allSents": [
+    {
+     "text": "Vertex Gets FDA Nod for Expanded Use of Casgevy in SCD & TDT.",
+     "entail": 0.0014301281278048742,
+     "contradict": 0.000840152931248954,
+     "sim": 0.4070839941192791
+    }
+   ]
+  },
+  {
+   "support": 0.6188073229926044,
+   "refute": 0.05436900958475725,
+   "stance": "supports",
+   "quote": "That said, Casgevy has already demonstrated that CRISPR can move from a laboratory concept to an FDA-approved medicine.",
+   "quoteProb": 0.8238221788318372,
+   "supQuote": "That said, Casgevy has already demonstrated that CRISPR can move from a laboratory concept to an FDA-approved medicine.",
+   "refQuote": "If just two or three eventually become commercially successful medicines, CRISPR Therapeutics could look dramatically different by 2031.",
+   "read": true,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Motley Fool",
+   "title": "Where Will CRISPR Therapeutics Stock Be in 5 Years?",
+   "url": "https://www.fool.com/investing/2026/09/08/where-will-crispr-therapeutics-stock-be-in-5-years/",
+   "date": "Tue, 08 Sep 2026 09:00:00 GMT",
+   "words": 897,
+   "maxSim": 0.7615867679833013,
+   "allSents": [
+    {
+     "text": "That said, Casgevy has already demonstrated that CRISPR can move from a laboratory concept to an FDA-approved medicine.",
+     "entail": 0.8238221788318372,
+     "contradict": 0.0010497537166196942,
+     "sim": 0.7615867679833013
+    },
+    {
+     "text": "If Casgevy continues to gain adoption while CTX310 progresses into late-stage development and Zugo-cel demonstrates convincing efficacy in autoimmune disease, CRISPR Therapeutics could easily become a $10 billion to $15 billion company by 2031.",
+     "entail": 0.0007430714487448077,
+     "contradict": 0.00409249151755534,
+     "sim": 0.5992183686831731
+    },
+    {
+     "text": "The next five years will determine whether CRISPR Therapeutics could repeat that success across cardiovascular disease, autoimmune disorders, cancer, and other major diseases.",
+     "entail": 0.0011002949838095364,
+     "contradict": 0.001543523875446462,
+     "sim": 0.5665579890348166
+    },
+    {
+     "text": "If just two or three eventually become commercially successful medicines, CRISPR Therapeutics could look dramatically different by 2031.",
+     "entail": 0.005112346832722536,
+     "contradict": 0.15381941813022545,
+     "sim": 0.5576046695008539
+    },
+    {
+     "text": "CRISPR Therapeutics receives 40% of Casgevy's profits and costs, while Vertex handles commercialization and manufacturing.",
+     "entail": 0.0029447608011519575,
+     "contradict": 0.013629680631322185,
+     "sim": 0.5479561102723762
+    },
+    {
+     "text": "Where Will CRISPR Therapeutics Stock Be in 5 Years?",
+     "entail": 0.004244543922244361,
+     "contradict": 0.0272119393663479,
+     "sim": 0.536069798421934
+    },
+    {
+     "text": "CRISPR Therapeutics currently has a market capitalization of roughly $5.4 billion.",
+     "entail": 0.0019421921061992817,
+     "contradict": 0.0017875967674813842,
+     "sim": 0.5283002190402444
+    }
+   ]
+  },
+  {
+   "support": 0.6088357475124608,
+   "refute": 0.06140977685641612,
+   "stance": "supports",
+   "quote": "New CRISPR therapy is poised to gain first FDA approval to alter genes inside the body.",
+   "quoteProb": 0.8010530471590417,
+   "supQuote": "New CRISPR therapy is poised to gain first FDA approval to alter genes inside the body.",
+   "refQuote": "The only approved CRISPR therapy is Casgevy, a treatment for two genetic blood disorders, sickle cell anemia and ß-thalassemia.",
+   "read": false,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Nature",
+   "title": "New CRISPR therapy is poised to gain first FDA approval to alter genes inside the body",
+   "url": "https://www.nature.com/articles/d41586-026-03705-9",
+   "date": "Wed, 11 Nov 2026 16:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.728689007811078,
+   "allSents": [
+    {
+     "text": "The only approved CRISPR therapy is Casgevy, a treatment for two genetic blood disorders, sickle cell anemia and ß-thalassemia.",
+     "entail": 0.032183848572718055,
+     "contradict": 0.07739133278304317,
+     "sim": 0.728689007811078
+    },
+    {
+     "text": "New CRISPR therapy is poised to gain first FDA approval to alter genes inside the body.",
+     "entail": 0.8010530471590417,
+     "contradict": 0.015487243245224276,
+     "sim": 0.6808296814997172
+    },
+    {
+     "text": "To create a dose of Casgevy, physicians first remove blood stem cells ...",
+     "entail": 0.00093249754108608,
+     "contradict": 0.0021640748281639317,
+     "sim": 0.45277229903588767
+    }
+   ]
+  },
+  {
+   "support": 0.13654191517511594,
+   "refute": 0.031011988407072318,
+   "stance": "neutral",
+   "quote": "CRSP CRISPR Therapeutics$42.37-$0.19 (-0.45%)NASDAQ · As of 1:00 PM ET 11/27/26 Bright future Since we're still near the start of the gene-editing revolution in healthcare, it's likely to be some time before medicines developed with the technology become commonly available.",
+   "quoteProb": 0.18162161197848514,
+   "supQuote": "CRSP CRISPR Therapeutics$42.37-$0.19 (-0.45%)NASDAQ · As of 1:00 PM ET 11/27/26 Bright future Since we're still near the start of the gene-editing revolution in healthcare, it's likely to be some time before medicines developed with the technology become commonly available.",
+   "refQuote": "The company had fallen out of investor favor; its recovery was impressive.By Eric Volkman – Sep 8, 2026 at 5:25PM ESTKey PointsThe FDA-approved drug it helped developed saw a nearly 80% sequential rise in sales.It also booked $10 million in upfront payments with a business partner.Pioneering gene-editing company CRISPR Therapeutics (CRSP -0.45%) was a well-performing biotech stock in August.",
+   "read": true,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Motley Fool",
+   "title": "Why CRISPR Therapeutics Stock Rocked the Market Last Month",
+   "url": "https://www.fool.com/investing/2026/09/08/why-crispr-therapeutics-stock-rocked-the-market-la/",
+   "date": "Tue, 08 Sep 2026 15:25:00 GMT",
+   "words": 576,
+   "maxSim": 0.582810685358722,
+   "allSents": [
+    {
+     "text": "CRISPR is a busy company that continues to use its proprietary gene-editing platform to develop new medications.",
+     "entail": 0.0009563503081971099,
+     "contradict": 0.005048144618466542,
+     "sim": 0.582810685358722
+    },
+    {
+     "text": "I should note here that, under the CRISPR/Vertex partnership agreement, CRISPR does not recognize its share of Casgevy sales as revenue.",
+     "entail": 0.0018873382931273806,
+     "contradict": 0.01573579402118612,
+     "sim": 0.5416040989648465
+    },
+    {
+     "text": "CRSP CRISPR Therapeutics$42.37-$0.19 (-0.45%)NASDAQ · As of 1:00 PM ET 11/27/26 Bright future Since we're still near the start of the gene-editing revolution in healthcare, it's likely to be some time before medicines developed with the technology become commonly available.",
+     "entail": 0.27543732266559384,
+     "contradict": 0.07556533349576285,
+     "sim": 0.5307877653517807
+    },
+    {
+     "text": "The company had fallen out of investor favor; its recovery was impressive.By Eric Volkman – Sep 8, 2026 at 5:25PM ESTKey PointsThe FDA-approved drug it helped developed saw a nearly 80% sequential rise in sales.It also booked $10 million in upfront payments with a business partner.Pioneering gene-editing company CRISPR Therapeutics (CRSP -0.45%) was a well-performing biotech stock in August.",
+     "entail": 0.001728566492657608,
+     "contradict": 0.08884902428087658,
+     "sim": 0.5282085477241686
+    },
+    {
+     "text": "Food and Drug Administration (FDA) approved Casgevy's label expansion to cover pediatric patients aged 2 and older.",
+     "entail": 0.0004889257215877123,
+     "contradict": 0.001079191982683623,
+     "sim": 0.517733601990773
+    },
+    {
+     "text": "While there are now numerous gene-editing businesses on the scene, CRISPR is a rare bird that has helped bring an actual product to market.",
+     "entail": 0.001157547662488558,
+     "contradict": 0.0045801280066810265,
+     "sim": 0.48564751662957495
+    },
+    {
+     "text": "While financial figures aren't as meaningful for biotechs, with their typically feast-or-famine business models, CRISPR's have been looking good lately.",
+     "entail": 0.0006433642736152817,
+     "contradict": 0.0014596560973225607,
+     "sim": 0.46785736061357003
+    }
+   ]
+  },
+  {
+   "support": 0.07448841462662398,
+   "refute": 0.23470669883090767,
+   "stance": "neutral",
+   "quote": "First In Vivo CRISPR Therapy Nears Global Approval.",
+   "quoteProb": 0.28718110003007224,
+   "supQuote": "First In Vivo CRISPR Therapy Nears Global Approval.",
+   "refQuote": "First In Vivo CRISPR Therapy Nears Global Approval.",
+   "read": false,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Chosun Ilbo",
+   "title": "First In Vivo CRISPR Therapy Nears Global Approval",
+   "url": "https://www.chosun.com/english/industry-en/2026/11/17/SG2VOE623FAEFOW34KO32R5JUM/",
+   "date": "Mon, 16 Nov 2026 21:10:17 GMT",
+   "words": 0,
+   "maxSim": 0.6366162748851455,
+   "allSents": [
+    {
+     "text": "First In Vivo CRISPR Therapy Nears Global Approval.",
+     "entail": 0.0888219662732871,
+     "contradict": 0.3977278718078893,
+     "sim": 0.6366162748851455
+    },
+    {
+     "text": "A single injection to cut faulty genes in the body, the ‘CRISPR gene-editing technology treatment,’ is on the verge of receiving its first global approval.",
+     "entail": 0.056071157742817145,
+     "contradict": 0.16542791597844156,
+     "sim": 0.560151971527258
+    }
+   ]
+  },
+  {
+   "support": 0.00011214940256711857,
+   "refute": 0.0006965918843165757,
+   "stance": "neutral",
+   "quote": "It has also aggressively invested in gene editing, including its 2025 acquisition of cardiovascular disease gene-editing company Verve Therapeutics and its recent $1.2 billion deal with Seamless ...",
+   "quoteProb": 0.0009287891790887675,
+   "supQuote": "It has also aggressively invested in gene editing, including its 2025 acquisition of cardiovascular disease gene-editing company Verve Therapeutics and its recent $1.2 billion deal with Seamless ...",
+   "refQuote": "It has also aggressively invested in gene editing, including its 2025 acquisition of cardiovascular disease gene-editing company Verve Therapeutics and its recent $1.2 billion deal with Seamless ...",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "U.S. News Money",
+   "title": "7 Top Gene-Editing Stocks to Buy",
+   "url": "https://money.usnews.com/investing/articles/best-crispr-stocks-to-buy",
+   "date": "Fri, 27 Feb 2026 07:19:00 GMT",
+   "words": 0,
+   "maxSim": 0.44613203074202046,
+   "allSents": [
+    {
+     "text": "It has also aggressively invested in gene editing, including its 2025 acquisition of cardiovascular disease gene-editing company Verve Therapeutics and its recent $1.2 billion deal with Seamless ...",
+     "entail": 0.00035814453271404466,
+     "contradict": 0.010662652148138666,
+     "sim": 0.44613203074202046
+    }
+   ]
+  },
+  {
+   "support": 0.0031679321824856286,
+   "refute": 0.0014420729486851233,
+   "stance": "neutral",
+   "quote": "Crispr Therapeutics is a Sell: $40 fair value is 20% below current price; profitability is unlikely before quarterly sales exceed $214 million.",
+   "quoteProb": 0.0031877940243635466,
+   "supQuote": "Crispr Therapeutics is a Sell: $40 fair value is 20% below current price; profitability is unlikely before quarterly sales exceed $214 million.",
+   "refQuote": "Crispr Therapeutics: More Patients, Same Losses.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Seeking Alpha",
+   "title": "Crispr Therapeutics: More Patients, Same Losses",
+   "url": "https://seekingalpha.com/article/4966976-crispr-therapeutics-more-patients-same-losses",
+   "date": "Thu, 12 Nov 2026 05:55:00 GMT",
+   "words": 0,
+   "maxSim": 0.5674193494242473,
+   "allSents": [
+    {
+     "text": "Crispr Therapeutics: More Patients, Same Losses.",
+     "entail": 0.004068222184521971,
+     "contradict": 0.0038022392863128382,
+     "sim": 0.5674193494242473
+    },
+    {
+     "text": "Crispr Therapeutics is a Sell: $40 fair value is 20% below current price; profitability is unlikely before quarterly sales exceed $214 million.",
+     "entail": 0.008595751900825134,
+     "contradict": 0.004991531859943364,
+     "sim": 0.4297999199372121
+    }
+   ]
+  },
+  {
+   "support": 0.6450221866297844,
+   "refute": 0.03387284046828112,
+   "stance": "supports",
+   "quote": "Medicines and Healthcare products Regulatory Agency (MHRA) approved CASGEVY for children 5 years of age and older with severe SCD or TDT.Building on CASGEVY, CRISPR Therapeutics is advancing an in vivo hematopoietic stem cell editing approach that could extend gene editing to many more patients with SCD and TDT.",
+   "quoteProb": 0.8340399208518808,
+   "supQuote": "Medicines and Healthcare products Regulatory Agency (MHRA) approved CASGEVY for children 5 years of age and older with severe SCD or TDT.Building on CASGEVY, CRISPR Therapeutics is advancing an in vivo hematopoietic stem cell editing approach that could extend gene editing to many more patients with SCD and TDT.",
+   "refQuote": "Recent Highlights and Outlook Hemoglobinopathies and CASGEVY® (exagamglogene autotemcel) CASGEVY, the world’s first approved CRISPR-based therapy, has been shown to reduce or eliminate vaso-occlusive crises (VOCs) in eligible patients with sickle cell disease (SCD) and transfusion requirements in eligible patients with transfusion-dependent beta thalassemia (TDT).",
+   "read": true,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Manila Times",
+   "title": "CRISPR Therapeutics Provides Business Update and Reports Third Quarter 2026 Financial Results",
+   "url": "https://www.manilatimes.net/2026/11/03/tmt-newswire/globenewswire/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results/2459988",
+   "date": "Mon, 03 Aug 2026 13:15:00 GMT",
+   "words": 3205,
+   "maxSim": 0.7143454888011722,
+   "allSents": [
+    {
+     "text": "Medicines and Healthcare products Regulatory Agency (MHRA) approved CASGEVY for children 5 years of age and older with severe SCD or TDT.Building on CASGEVY, CRISPR Therapeutics is advancing an in vivo hematopoietic stem cell editing approach that could extend gene editing to many more patients with SCD and TDT.",
+     "entail": 0.8340399208518808,
+     "contradict": 0.007730620998044322,
+     "sim": 0.7143454888011722
+    },
+    {
+     "text": "CASGEVY is approved for eligible SCD and TDT patients 12 years and older by multiple regulatory bodies around the world, and for younger children in select countries.About the CRISPR Therapeutics - Vertex Collaboration for CASGEVYCRISPR Therapeutics and Vertex established a strategic research collaboration in 2015 to discover and develop therapies leveraging CRISPR/Cas9 technology to address the underlying genetic causes of human disease.",
+     "entail": 0.0008368293125023464,
+     "contradict": 0.025751427948036063,
+     "sim": 0.6982850323100983
+    },
+    {
+     "text": "Founded over a decade ago as an early pioneer in CRISPR/Cas9 gene editing, the Company has evolved from a pioneering research-stage organization into an industry leader, marking a historic milestone with the approval of CASGEVY® (exagamglogene autotemcel [exa-cel]), the world’s first CRISPR-based therapy, for eligible patients with sickle cell disease and transfusion-dependent beta thalassemia.",
+     "entail": 0.07796898396349487,
+     "contradict": 0.00134888817320526,
+     "sim": 0.6829328694492418
+    },
+    {
+     "text": "In July, the FDA approved CASGEVY for children 2 years of age and older with SCD or TDT, making it the first genetic therapy for SCD and TDT approved for this age group, and multiple children have since initiated treatment in the U.S.",
+     "entail": 0.002925834322045114,
+     "contradict": 0.0010206490526139056,
+     "sim": 0.6119560111176707
+    },
+    {
+     "text": "Recent Highlights and Outlook Hemoglobinopathies and CASGEVY® (exagamglogene autotemcel) CASGEVY, the world’s first approved CRISPR-based therapy, has been shown to reduce or eliminate vaso-occlusive crises (VOCs) in eligible patients with sickle cell disease (SCD) and transfusion requirements in eligible patients with transfusion-dependent beta thalassemia (TDT).",
+     "entail": 0.045728469415508545,
+     "contradict": 0.058971271514182036,
+     "sim": 0.6092513125103356
+    },
+    {
+     "text": "CRISPR Therapeutics Provides Business Update and Reports Third Quarter 2026 Financial Results",
+     "entail": 0.008546117067794377,
+     "contradict": 0.01525601204406499,
+     "sim": 0.5963269278387322
+    },
+    {
+     "text": "The off-the-shelf therapy leverages CRISPR/Cas9 for targeted gene knockout and CAR insertion, enabling immune evasion and enhanced T effector cell potency, and is administered following a standard lymphodepletion regimen without the need for human leukocyte antigen (HLA) matching.",
+     "entail": 0.0047711506355312405,
+     "contradict": 0.000837040036708205,
+     "sim": 0.5661012342363085
+    }
+   ]
+  },
+  {
+   "support": 0.6243033272048829,
+   "refute": 0.0027742888853884195,
+   "stance": "supports",
+   "quote": "FDA Expands Casgevy Label to Children as Young as 2, Broadening Access to First CRISPR Gene Therapy for Sickle Cell Disease.",
+   "quoteProb": 0.8324044362731772,
+   "supQuote": "FDA Expands Casgevy Label to Children as Young as 2, Broadening Access to First CRISPR Gene Therapy for Sickle Cell Disease.",
+   "refQuote": "FDA Expands Casgevy Label to Children as Young as 2, Broadening Access to First CRISPR Gene Therapy for Sickle Cell Disease.",
+   "read": false,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "BioPharm International",
+   "title": "FDA Expands Casgevy Label to Children as Young as 2, Broadening Access to First CRISPR Gene Therapy for Sickle Cell Disease",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcXpZU0xVVTc0SDlsaE9UX3hxWWxjRTJNWnVQaVVNNzN6SlQ0by1TcDFaSHVFejk5THdzNndsaUo4dl92X2JWX3pTU05aZFByUEcwUUM5TzRMTF9ndjN2X3lRR1lmX2x6V051TmxSOGtZaUJtMzE4VGc3U3VmU21ScWxVa0Z5NVhYRWJ2d1hMNG03MkFVajg1WGpRNDRnTG9lNHdLVlNWSTdvRUtWLWZWOW9RUGtiU2p0a2NBVFZyZFdDU1RtN2VfQnF0SzFaLV81bU5mNFJ3b1Z3cnUwREx5S21KQzZiMXA0aFpSX3h3azF0ZUpjbGFMZQ?oc=5",
+   "date": "Mon, 06 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7016108769489203,
+   "allSents": [
+    {
+     "text": "FDA Expands Casgevy Label to Children as Young as 2, Broadening Access to First CRISPR Gene Therapy for Sickle Cell Disease.",
+     "entail": 0.8324044362731772,
+     "contradict": 0.003940599049931769,
+     "sim": 0.7016108769489203
+    }
+   ]
+  },
+  {
+   "support": 0.40112127708069845,
+   "refute": 0.0004211215775148736,
+   "stance": "neutral",
+   "quote": "FDA Expands Exa-Cel (Casgevy) Approval, Bringing Gene Therapy to Younger Children.",
+   "quoteProb": 0.5348283694409313,
+   "supQuote": "FDA Expands Exa-Cel (Casgevy) Approval, Bringing Gene Therapy to Younger Children.",
+   "refQuote": "FDA Expands Exa-Cel (Casgevy) Approval, Bringing Gene Therapy to Younger Children.",
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "HCPLive",
+   "title": "FDA Expands Exa-Cel (Casgevy) Approval, Bringing Gene Therapy to Younger Children",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNckRObUJMdC1EamYxQkEyZ0FPSlJoRjN2THFUdk5DODVuYjhCc3Rmb0FUZWRMVThPYmRYSDFGZUV4S1FTQnR5cWJUc2FnaE5tcElHQ3B6aFEydTk3bGFfenZ5eGdjczZENm04MFR3aEw2NHMyUzdFazk2cUVJNFVQYnJWZFpqRndUelV0OGRqOEpSTWJNbjNzM3hnRHlMbzJYTjdVdmZTc0QtTXM?oc=5",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5996022539847664,
+   "allSents": [
+    {
+     "text": "FDA Expands Exa-Cel (Casgevy) Approval, Bringing Gene Therapy to Younger Children.",
+     "entail": 0.6247947964832193,
+     "contradict": 0.000937898201546162,
+     "sim": 0.5996022539847664
+    }
+   ]
+  },
+  {
+   "support": 0.0005275861310230709,
+   "refute": 0.00033679251699426764,
+   "stance": "neutral",
+   "quote": "Vertex’s Casgevy becomes first approved gene therapy for young kids with rare blood disorders.",
+   "quoteProb": 0.0007034481746974279,
+   "supQuote": "Vertex’s Casgevy becomes first approved gene therapy for young kids with rare blood disorders.",
+   "refQuote": "Vertex’s Casgevy becomes first approved gene therapy for young kids with rare blood disorders.",
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "BioSpace",
+   "title": "Vertex’s Casgevy becomes first approved gene therapy for young kids with rare blood disorders",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYWxCWU1tTVdyUHhoVVk5NHlXT2FiUG53SGo1M3BjeHYtUUl3WUotMldNbnlEcmJlVzdVc1RScEJ3UzhpYnRqcDhfV3JpSFlwdFhJZV9NT0NkUmtpNnJYQ055X1lHQlc4Yi1fX3ZPOEgzcnhtZUpRNHJqWmNnd3ZsSFp4cWVLUGtCNkZJZ0kxdkVad2lqQ3hjSHJJUEZDY1VvZGI1NGdjUWMwYzdOX3Q3U1habmRDNnZmMFlpQlNB?oc=5",
+   "date": "Thu, 02 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5188321347311825,
+   "allSents": [
+    {
+     "text": "Vertex’s Casgevy becomes first approved gene therapy for young kids with rare blood disorders.",
+     "entail": 0.0011250946367933798,
+     "contradict": 0.0013630891123026859,
+     "sim": 0.5188321347311825
+    }
+   ]
+  },
+  {
+   "support": 0.014358745519156595,
+   "refute": 0.00211434694613584,
+   "stance": "neutral",
+   "quote": "FDA Approves Sickle Cell Gene Therapy for Young Kids.",
+   "quoteProb": 0.019144994025542126,
+   "supQuote": "FDA Approves Sickle Cell Gene Therapy for Young Kids.",
+   "refQuote": "FDA Approves Sickle Cell Gene Therapy for Young Kids.",
+   "read": false,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "MedPage Today",
+   "title": "FDA Approves Sickle Cell Gene Therapy for Young Kids",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zdkx2Z1ZFV1VmQlg1dTN3SjE3YjM4bHhIN3luYWVGUU1RRDNOa2EwTEJhakxWdTRFYTZ6em12ZVZnUWF5YVAtZG5KcVFiV1JLQ2RSQjZ1eFVKZjdLbEV2a3dKeFR0NUI0N3hMemxIQ1d4bms?oc=5",
+   "date": "Thu, 02 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.489385784072238,
+   "allSents": [
+    {
+     "text": "FDA Approves Sickle Cell Gene Therapy for Young Kids.",
+     "entail": 0.03538147248889524,
+     "contradict": 0.012188934516814447,
+     "sim": 0.489385784072238
+    }
+   ]
+  },
+  {
+   "support": 0.6321475323479078,
+   "refute": 0.0006563339772995299,
+   "stance": "supports",
+   "quote": "FDA Expands CRISPR Gene Therapy Casgevy to Children as Young as 2 with Sickle Cell Disease.",
+   "quoteProb": 0.8428633764638771,
+   "supQuote": "FDA Expands CRISPR Gene Therapy Casgevy to Children as Young as 2 with Sickle Cell Disease.",
+   "refQuote": "FDA Expands CRISPR Gene Therapy Casgevy to Children as Young as 2 with Sickle Cell Disease.",
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Medical Daily",
+   "title": "FDA Expands CRISPR Gene Therapy Casgevy to Children as Young as 2 with Sickle Cell Disease",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkJHWHIwc19DMEVhb3J6OGJVbTFLZHhPRWN0N2hVREV1R0R4VEhqejdKc0d3YzFlV0lOQ0RYby1mTUtKQ2lCSlFDTDF1ZFI0dmlGa2swUFpoRVAweUFqbGdqaFVFY0gwc2xTSzJhLTNfai1VZ0xaeGdCTDNzU21zTWM3S18xN2lHRWRlME91ZEhQaWFBckFIdTgzS3RhQWY4?oc=5",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.734256774787599,
+   "allSents": [
+    {
+     "text": "FDA Expands CRISPR Gene Therapy Casgevy to Children as Young as 2 with Sickle Cell Disease.",
+     "entail": 0.8428633764638771,
+     "contradict": 0.0008751119697327065,
+     "sim": 0.734256774787599
+    }
+   ]
+  },
+  {
+   "support": 0.0013952918286105347,
+   "refute": 0.0002669905969236593,
+   "stance": "neutral",
+   "quote": "Vertex gets paediatric FDA okay for Casgevy gene therapy.",
+   "quoteProb": 0.0018603891048140462,
+   "supQuote": "Vertex gets paediatric FDA okay for Casgevy gene therapy.",
+   "refQuote": "Vertex gets paediatric FDA okay for Casgevy gene therapy.",
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "pharmaphorum",
+   "title": "Vertex gets paediatric FDA okay for Casgevy gene therapy",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNUZFeVNOOEdoeGwyUDZ4bEt2YnZPU3I1dmdmSVRfdjVfRzVxR2RycGxoOGt6aGlHVF93NEJYWS1OZ3M5MVpmZFF0c3RiOTNmRndGY2xTeHVoZ2cyWG1RUndOUExjT0xGWnBNZFU1dTJpWVRXc3RfQVdzRVAyX3dLbzktNll0alN0a2c?oc=5",
+   "date": "Thu, 02 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5795945241981243,
+   "allSents": [
+    {
+     "text": "Vertex gets paediatric FDA okay for Casgevy gene therapy.",
+     "entail": 0.002328858866432994,
+     "contradict": 0.0006691723247151288,
+     "sim": 0.5795945241981243
+    }
+   ]
+  },
+  {
+   "support": 0.0025525327866525774,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "TB and sickle cell therapies receive fast-track vouchers under new FDA program.",
+   "quoteProb": 0.0034033770488701032,
+   "supQuote": "TB and sickle cell therapies receive fast-track vouchers under new FDA program.",
+   "refQuote": "TB and sickle cell therapies receive fast-track vouchers under new FDA program.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Drug Discovery News",
+   "title": "TB and sickle cell therapies receive fast-track vouchers under new FDA program",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS3NOVzg1Z0ZFSnFIUm9DUmZnSUVmZjVkVEJJSEpKZ3hPLWI3YmJGb3RJVXhyS0R6YlVVNmdwWEFYeGdRcmhOT29VZkZSQlpMU0VwUFlCUk95OUdaUzFoYzFKOHg0T0xiT0daREk0ZUFiZ2JJOWZLU1dzY3dLU0JqTTIwX1MwaFZFZ3dnZVpZTm42dGVacXVMN3lYWm4tdFRWWktheGN3SlNrOWhUYTRjU3FKNnRMRjIxOUE?oc=5",
+   "date": "Thu, 15 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3337305656985364,
+   "allSents": [
+    {
+     "text": "TB and sickle cell therapies receive fast-track vouchers under new FDA program.",
+     "entail": 0.03531461576276567,
+     "contradict": 0.028578806046170184,
+     "sim": 0.3337305656985364
+    }
+   ]
+  },
+  {
+   "support": 0.6062374986044552,
+   "refute": 0.0044978929356452495,
+   "stance": "supports",
+   "quote": "FDA Set to Approve First CRISPR Therapy That Edits Genes Inside the Body.",
+   "quoteProb": 0.8083166648059403,
+   "supQuote": "FDA Set to Approve First CRISPR Therapy That Edits Genes Inside the Body.",
+   "refQuote": "FDA Set to Approve First CRISPR Therapy That Edits Genes Inside the Body.",
+   "read": false,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "SingularityHub",
+   "title": "FDA Set to Approve First CRISPR Therapy That Edits Genes Inside the Body",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGpDeDRqN2w0SnFFSHZRNG50d1ByanlhdzhldUw3WkNFYWdNOVl4NjRzaWNCRnZ5NElhTWZCc202SWVUV1RmWHBJNHBYMC1TcGt1a21sNzJ6WHNNNml6VTRtc2N3M2E3cXJ0QVphb2JzdlpuZ0hmbnU2dnUwZWh0eld4VlZvSDJRMjVMcG9vTEp5YkhRd0RwT3RVaVdvX2lROXV6NjllMHFmYlgwam5HQQ?oc=5",
+   "date": "Tue, 24 Nov 2026 16:57:26 GMT",
+   "words": 0,
+   "maxSim": 0.6438569305171071,
+   "allSents": [
+    {
+     "text": "FDA Set to Approve First CRISPR Therapy That Edits Genes Inside the Body.",
+     "entail": 0.8227573958059399,
+     "contradict": 0.008037084981474844,
+     "sim": 0.6438569305171071
+    }
+   ]
+  },
+  {
+   "support": 0.0033992948960160333,
+   "refute": 0.024027928345130053,
+   "stance": "neutral",
+   "quote": "Intellia is seeking FDA approval for what could be the first in vivo CRISPR gene editing therapy.",
+   "quoteProb": 0.032037237793506736,
+   "supQuote": "Intellia is seeking FDA approval for what could be the first in vivo CRISPR gene editing therapy.",
+   "refQuote": "Intellia is seeking FDA approval for what could be the first in vivo CRISPR gene editing therapy.",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Quartz",
+   "title": "Intellia is seeking FDA approval for what could be the first in vivo CRISPR gene editing therapy",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbW5KOFpsQXdPWnlTLXdyVG9YU0dMWXpmUVJfU0hZdC1HWEEwZHo4WThrc1VEeG1DV0FVZ2NacTZQakNPclc3YTVYRFN5TjJqZ2llYjctTV9wa01NZkdFUWJycWQxclVSUDN5MGd1THVNczBmWG5ZYnR1MFdseFBuSTladE1iY1BTS3N5cE9B?oc=5",
+   "date": "Mon, 27 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6349365883812591,
+   "allSents": [
+    {
+     "text": "Intellia is seeking FDA approval for what could be the first in vivo CRISPR gene editing therapy.",
+     "entail": 0.00473623268752915,
+     "contradict": 0.04471631103124945,
+     "sim": 0.6349365883812591
+    }
+   ]
+  },
+  {
+   "support": 0.20608816534627616,
+   "refute": 0.0034398010350423025,
+   "stance": "neutral",
+   "quote": "FDA Expands Exa-Cel Gene Therapy Approval to Children 2 Years and Up With SCD or β-Thalassemia.",
+   "quoteProb": 0.27478422046170153,
+   "supQuote": "FDA Expands Exa-Cel Gene Therapy Approval to Children 2 Years and Up With SCD or β-Thalassemia.",
+   "refQuote": "FDA Expands Exa-Cel Gene Therapy Approval to Children 2 Years and Up With SCD or β-Thalassemia.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "HCPLive",
+   "title": "FDA Expands Exa-Cel Gene Therapy Approval to Children 2 Years and Up With SCD or β-Thalassemia",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUzVjMFdyRk9QbEVMajdlVHBWeEF4WWgyWi1oWDBEU01hX0JSMmZrcnBpVGtpWFZZOXBibzExQXVIUVhSaW9XYUFVTlJka3I0V3Y4RXp1MF9yelRLcC1WSXJPQ2FTRGR5eEdEejFBb2djRERSck5uMlRmcXRRZmlXSG00Y2NOU2VybDVQdU1Zc3dmdi1EVXJXSnBKbkVydWEzM01uUy1WMA?oc=5",
+   "date": "Thu, 02 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4622271853761756,
+   "allSents": [
+    {
+     "text": "FDA Expands Exa-Cel Gene Therapy Approval to Children 2 Years and Up With SCD or β-Thalassemia.",
+     "entail": 0.5928382283067062,
+     "contradict": 0.032583758584895164,
+     "sim": 0.4622271853761756
+    }
+   ]
+  },
+  {
+   "support": 0.0001256242905514205,
+   "refute": 0.002850341047597903,
+   "stance": "neutral",
+   "quote": "Sickle Cell Gene Therapies Casgevy and Lyfgenia Still Lacking Traction 2 Years In.",
+   "quoteProb": 0.0038004547301305376,
+   "supQuote": "Sickle Cell Gene Therapies Casgevy and Lyfgenia Still Lacking Traction 2 Years In.",
+   "refQuote": "Sickle Cell Gene Therapies Casgevy and Lyfgenia Still Lacking Traction 2 Years In.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "BioSpace",
+   "title": "Sickle Cell Gene Therapies Casgevy and Lyfgenia Still Lacking Traction 2 Years In",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVTFtXzZ4ci1zRDg3T1hOdUpKXzBtTjVvbEdIelpMOWpZWEZPSTA1WXNsSTlPb3ZPZC10UXFxNzVrTWdJT3Z1Sk5IMUZxU1F3SjBTNm9MTmd6TGFhaXlxSGdqeFhrMklYTnRJVWRSVGRVRmpmVXBvX1RfU1hrZWVKNkVJU0t3RTNCTHQxTDZPUHRFdkdHQ3BfYzRSZVhORm5naHNzY0hYS05XZi1vSVdNNG00c0RjT2dSMjZual82Tkc?oc=5",
+   "date": "Mon, 23 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4212930301694698,
+   "allSents": [
+    {
+     "text": "Sickle Cell Gene Therapies Casgevy and Lyfgenia Still Lacking Traction 2 Years In.",
+     "entail": 0.00048333089578260377,
+     "contradict": 0.8817554655408142,
+     "sim": 0.4212930301694698
+    }
+   ]
+  },
+  {
+   "support": 0.27404011099482334,
+   "refute": 0.1757633865658125,
+   "stance": "neutral",
+   "quote": "The World's First CRISPR Gene Therapy Just Got Approved for Children as Young as 2 with Sickle Cell Disease",
+   "quoteProb": 0.3569932144552745,
+   "supQuote": "The World's First CRISPR Gene Therapy Just Got Approved for Children as Young as 2 with Sickle Cell Disease",
+   "refQuote": "On July 1, 2026, the FDA granted supplemental approval to Casgevy (exagamglogene autotemcel), extending its existing indication from patients aged 12 and older to any patient aged 2 and above with sickle cell disease with recurrent vaso-occlusive crises.Approximately 5,500 additional American children are now eligible for this established one-time therapy, according to Vertex Pharmaceuticals, Casgevy's developer.",
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Medical Daily",
+   "title": "The World's First CRISPR Gene Therapy Just Got Approved for Children as Young as 2 with Sickle Cell Disease",
+   "url": "https://www.medicaldaily.com/fda-casgevy-crispr-gene-therapy-sickle-cell-children-age-2-2026-476202",
+   "date": "Thu, 23 Jul 2026 07:00:00 GMT",
+   "words": 1630,
+   "maxSim": 0.6608212710991187,
+   "allSents": [
+    {
+     "text": "The world's first CRISPR-based gene therapy has been approved for children as young as two years old, opening the possibility of a single, potentially curative treatment to thousands of American children with sickle cell disease before years of organ damage can narrow what medicine can do for them.",
+     "entail": 0.02518080061346992,
+     "contradict": 0.004817481909086451,
+     "sim": 0.6608212710991187
+    },
+    {
+     "text": "The World's First CRISPR Gene Therapy Just Got Approved for Children as Young as 2 with Sickle Cell Disease",
+     "entail": 0.37615861130947487,
+     "contradict": 0.008068927807584296,
+     "sim": 0.6321673924315628
+    },
+    {
+     "text": "Editorial should verify exact trial names and patient numbers against the FDA prescribing information before publication.Where Access Remains ConcentratedThe FDA approval opens the legal pathway, but Casgevy is one of the most logistically complex medical procedures available.",
+     "entail": 0.0002681497006806711,
+     "contradict": 0.002739508811484944,
+     "sim": 0.4981755219858812
+    },
+    {
+     "text": "On July 1, 2026, the FDA granted supplemental approval to Casgevy (exagamglogene autotemcel), extending its existing indication from patients aged 12 and older to any patient aged 2 and above with sickle cell disease with recurrent vaso-occlusive crises.Approximately 5,500 additional American children are now eligible for this established one-time therapy, according to Vertex Pharmaceuticals, Casgevy's developer.",
+     "entail": 0.0003520497206877534,
+     "contradict": 0.9597360819059194,
+     "sim": 0.4899951940602633
+    },
+    {
+     "text": "MedicalDaily will report on expanded access initiatives, insurance coverage developments, and long-term outcomes data as they emerge.The Bottom LineThe FDA's July 1 expansion of Casgevy to children as young as two represents a fundamental shift in what sickle cell disease means for a newly diagnosed toddler.",
+     "entail": 0.0009864855650146191,
+     "contradict": 0.000901756234262902,
+     "sim": 0.4562911699062734
+    },
+    {
+     "text": "Casgevy also carries FDA Orphan Drug, Regenerative Medicine Advanced Therapy (RMAT), and Fast Track designations.The briefing note's reference to \"CLIMB-151 eight evaluable pediatric patients\" refers to a subgroup within the trial data submitted for the pediatric expansion; the primary pediatric trial (CLIMB-SCD-121 pediatric cohort) included 11 patients.",
+     "entail": 0.01570309852663325,
+     "contradict": 0.29717809383274413,
+     "sim": 0.4515814798426305
+    },
+    {
+     "text": "It requires a specialized authorized treatment center capable of stem cell collection, CRISPR editing, myeloablative conditioning, and bone marrow reinfusion.",
+     "entail": 0.0065580692680132745,
+     "contradict": 0.052315086511671584,
+     "sim": 0.41435065953365047
+    }
+   ]
+  },
+  {
+   "support": 0.010423741424402342,
+   "refute": 0.00030210534586815925,
+   "stance": "neutral",
+   "quote": "Crispr Therapeutics: Casgevy's Pediatric Win A Trigger For Bullish Sentiment",
+   "quoteProb": 0.013898321899203122,
+   "supQuote": "Crispr Therapeutics: Casgevy's Pediatric Win A Trigger For Bullish Sentiment",
+   "refQuote": "Crispr Therapeutics: Casgevy's Pediatric Win A Trigger For Bullish Sentiment",
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Seeking Alpha",
+   "title": "Crispr Therapeutics: Casgevy's Pediatric Win A Trigger For Bullish Sentiment",
+   "url": "https://seekingalpha.com/article/4965969-crispr-therapeutics-recent-drop-in-short-interest-indicates-deteriorating-bearish-sentiment",
+   "date": "Fri, 03 Jul 2026 07:00:00 GMT",
+   "words": 281,
+   "maxSim": 0.6224531951721413,
+   "allSents": [
+    {
+     "text": "Crispr Therapeutics: Casgevy's Pediatric Win A Trigger For Bullish Sentiment",
+     "entail": 0.015085639520874435,
+     "contradict": 0.0005968892624515727,
+     "sim": 0.6224531951721413
+    }
+   ]
+  },
+  {
+   "support": 0.9118700245587208,
+   "refute": 0.47638491284184603,
+   "stance": "supports",
+   "quote": "11, 2023, RoslinCT, a UK-based cell and gene therapy contract development and manufacturing organization (CDMO), announced that it will manufacture Vertex Pharmaceuticals’ Casgevy (exagamglogene autotemcel [exa-cel]), a recently approved clustered regularly interspaced short palindromic repeats (CRISPR)-based gene therapy for treating sickle cell disease (SCD) and β thalassemia.FDA approved Casgevy on Dec.",
+   "quoteProb": 0.9683533631154807,
+   "supQuote": "11, 2023, RoslinCT, a UK-based cell and gene therapy contract development and manufacturing organization (CDMO), announced that it will manufacture Vertex Pharmaceuticals’ Casgevy (exagamglogene autotemcel [exa-cel]), a recently approved clustered regularly interspaced short palindromic repeats (CRISPR)-based gene therapy for treating sickle cell disease (SCD) and β thalassemia.FDA approved Casgevy on Dec.",
+   "refQuote": "Vertex and CRISPR Therapeutics Announce Authorization of the First CRISPR/Cas9 Gene-Edited Therapy, CASGEVY (exagamglogene autotemcel), by the United Kingdom MHRA for the Treatment of Sickle Cell Disease and Transfusion-Dependent Beta Thalassemia.",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "PharmTech",
+   "title": "RoslinCT to Manufacture CRISPR-Based Gene Therapy Casgevy",
+   "url": "https://www.pharmtech.com/view/roslinct-to-manufacture-crispr-based-gene-therapy-casgevy",
+   "date": "Thu, 14 Dec 2023 12:03:00 GMT",
+   "words": 577,
+   "maxSim": 0.8044959762075076,
+   "allSents": [
+    {
+     "text": "11, 2023, RoslinCT, a UK-based cell and gene therapy contract development and manufacturing organization (CDMO), announced that it will manufacture Vertex Pharmaceuticals’ Casgevy (exagamglogene autotemcel [exa-cel]), a recently approved clustered regularly interspaced short palindromic repeats (CRISPR)-based gene therapy for treating sickle cell disease (SCD) and β thalassemia.FDA approved Casgevy on Dec.",
+     "entail": 0.9683533631154807,
+     "contradict": 0.00432940485795812,
+     "sim": 0.8044959762075076
+    },
+    {
+     "text": "In its press release, FDA stated that Casgevy is “the first FDA-approved treatment to utilize a type of novel genome editing technology, signaling an innovative advancement in the field of gene therapy.”",
+     "entail": 0.24804931408790154,
+     "contradict": 0.0011253895576094413,
+     "sim": 0.7411200771498612
+    },
+    {
+     "text": "RoslinCT to Manufacture CRISPR-Based Gene Therapy Casgevy",
+     "entail": 0.021342150336548224,
+     "contradict": 0.0037552806567287874,
+     "sim": 0.7360534401692128
+    },
+    {
+     "text": "RoslinCT will manufacture Vertex Pharmaceuticals’ CRISPR-based gene therapy, Casgevy, recently approved for treating sickle cell disease and β thalassemia.",
+     "entail": 0.29198860961500606,
+     "contradict": 0.006809384050802078,
+     "sim": 0.7000912517767501
+    },
+    {
+     "text": "This approval by [FDA] further demonstrates our … capabilities in development, support, and manufactur[ing] … cell and gene therapies such as Casgevy.",
+     "entail": 0.0010922755130803711,
+     "contradict": 0.0005984487912173437,
+     "sim": 0.655404877050664
+    },
+    {
+     "text": "Vertex and CRISPR Therapeutics Announce Authorization of the First CRISPR/Cas9 Gene-Edited Therapy, CASGEVY (exagamglogene autotemcel), by the United Kingdom MHRA for the Treatment of Sickle Cell Disease and Transfusion-Dependent Beta Thalassemia.",
+     "entail": 0.0011752777609328935,
+     "contradict": 0.8582393748787156,
+     "sim": 0.6408011501688271
+    },
+    {
+     "text": "We are proud to have supported Vertex in achieving this significant milestone and look forward to supporting their team as they bring the first approved CRISPR treatment to patients in the US, UK, and beyond.”In addition to Casgevy, FDA also approved bluebird bio’s Lyfgenia (lovotibeglogene autotemcel) for treating SCD in patients 12 years and older on Dec.",
+     "entail": 0.8208485119861569,
+     "contradict": 0.016082559219717362,
+     "sim": 0.616559023153028
+    }
+   ]
+  },
+  {
+   "support": 0.8338147360840452,
+   "refute": 0.013429859278389735,
+   "stance": "supports",
+   "quote": "In a press release, Vertex stated that approximately 16,000 patients with SCD may be eligible for the CRISPR/Cas9 genome-edited cell therapy, which offers the potential of a functional cure for SCD.2“Casgevy’s approval by the FDA is momentous: it is the first CRISPR-based gene-editing therapy to be approved in the US.",
+   "quoteProb": 0.845676116641894,
+   "supQuote": "In a press release, Vertex stated that approximately 16,000 patients with SCD may be eligible for the CRISPR/Cas9 genome-edited cell therapy, which offers the potential of a functional cure for SCD.2“Casgevy’s approval by the FDA is momentous: it is the first CRISPR-based gene-editing therapy to be approved in the US.",
+   "refQuote": "Accessed December 8, 2023. https://news.vrtx.com/news-releases/news-release-details/vertex-and-crispr-therapeutics-announce-us-fda-approval3.",
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Pharm Exec",
+   "title": "FDA Approves Two Landmark Cell-Based Gene Therapies for Sickle Cell Disease",
+   "url": "https://www.pharmexec.com/view/fda-approves-two-landmark-cell-based-gene-therapies-for-sickle-cell-disease",
+   "date": "Fri, 08 Dec 2023 11:13:00 GMT",
+   "words": 722,
+   "maxSim": 0.7720071576463954,
+   "allSents": [
+    {
+     "text": "In a press release, Vertex stated that approximately 16,000 patients with SCD may be eligible for the CRISPR/Cas9 genome-edited cell therapy, which offers the potential of a functional cure for SCD.2“Casgevy’s approval by the FDA is momentous: it is the first CRISPR-based gene-editing therapy to be approved in the US.",
+     "entail": 0.845676116641894,
+     "contradict": 0.0003630824237765987,
+     "sim": 0.7720071576463954
+    },
+    {
+     "text": "Vertex and CRISPR Therapeutics Announce US FDA Approval of CASGEVY™ (exagamglogene autotemcel) for the Treatment of Sickle Cell Disease.",
+     "entail": 0.8443336974917529,
+     "contradict": 0.0013001423567673837,
+     "sim": 0.630888970644694
+    },
+    {
+     "text": "FDA approval of bluebird bio’s Lyfgenia and Vertex Pharmaceuticals' and CRISPR Therapeutics’ Casgevy marks significant milestone in the treatment of sickle cell disease.",
+     "entail": 0.8438481862551995,
+     "contradict": 0.0009181935077237887,
+     "sim": 0.5767385364123
+    },
+    {
+     "text": "Accessed December 8, 2023. https://news.vrtx.com/news-releases/news-release-details/vertex-and-crispr-therapeutics-announce-us-fda-approval3.",
+     "entail": 0.2888877586143351,
+     "contradict": 0.035365752642878695,
+     "sim": 0.5660127255987635
+    },
+    {
+     "text": "Accessed December 8, 2023. https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease2.",
+     "entail": 0.08575996822683295,
+     "contradict": 0.005912547124050888,
+     "sim": 0.5255858519610056
+    },
+    {
+     "text": "October 31, 2023. https://www.fda.gov/advisory-committees/advisory-committee-calendar/cellular-tissue-and-gene-therapies-advisory-committee-october-31-2023-meeting-announcement-10312023 Related to this article",
+     "entail": 0.001452001468537357,
+     "contradict": 0.001335887474179087,
+     "sim": 0.5080491856229562
+    },
+    {
+     "text": "The FDA has approved a pair of landmark treatments for sickle cell disease (SCD) in patients 12 years of age and older, marking the first cell-based gene therapies for SCD.",
+     "entail": 0.0022997218605103177,
+     "contradict": 0.006271136971537291,
+     "sim": 0.4788316523065247
+    }
+   ]
+  },
+  {
+   "support": 0.41193981887411235,
+   "refute": 0.00582823596254671,
+   "stance": "neutral",
+   "quote": "CRISPR (CRSP), Vertex Fall Despite FDA Nod to SCD Drug Casgevy.",
+   "quoteProb": 0.4124057041715967,
+   "supQuote": "CRISPR (CRSP), Vertex Fall Despite FDA Nod to SCD Drug Casgevy.",
+   "refQuote": "CRISPR Therapeutics CRSP and Vertex Pharmaceuticals Inc.",
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Finance",
+   "title": "CRISPR (CRSP), Vertex Fall Despite FDA Nod to SCD Drug Casgevy",
+   "url": "https://uk.finance.yahoo.com/news/crispr-crsp-vertex-fall-despite-145100025.html",
+   "date": "Mon, 11 Dec 2023 06:50:00 GMT",
+   "words": 0,
+   "maxSim": 0.5928821276176698,
+   "allSents": [
+    {
+     "text": "CRISPR (CRSP), Vertex Fall Despite FDA Nod to SCD Drug Casgevy.",
+     "entail": 0.4928330643940275,
+     "contradict": 0.007171195147677849,
+     "sim": 0.5928821276176698
+    },
+    {
+     "text": "CRISPR Therapeutics CRSP and Vertex Pharmaceuticals Inc.",
+     "entail": 0.009141756407140947,
+     "contradict": 0.015760134347945792,
+     "sim": 0.5417018322586824
+    },
+    {
+     "text": "VRTX announced that the FDA has approved Casgevy (exagamglogene autotemcel [exa-cel]) for the treatment of sickle cell disease (SCD) for ...",
+     "entail": 0.7877894383519976,
+     "contradict": 0.00498628180409526,
+     "sim": 0.4823961455286454
+    }
+   ]
+  },
+  {
+   "support": 0.782702248807793,
+   "refute": 0.01398593044463208,
+   "stance": "supports",
+   "quote": "The FDA has granted another approval to Vertex Pharmaceuticals' and CRISPR Therapeutics’ gene-editing therapy Casgevy (exagamglogene autotemcel [exa-cel]) as a one-time treatment for transfusion-dependent beta thalassemia (TDT) in patients 12 years of age and older.1 Last month, Casgevy became the first FDA-approved novel genome editing technology for sickle cell disease (SCD), which was a significant advancement in gene therapy.",
+   "quoteProb": 0.8451770135640511,
+   "supQuote": "The FDA has granted another approval to Vertex Pharmaceuticals' and CRISPR Therapeutics’ gene-editing therapy Casgevy (exagamglogene autotemcel [exa-cel]) as a one-time treatment for transfusion-dependent beta thalassemia (TDT) in patients 12 years of age and older.1 Last month, Casgevy became the first FDA-approved novel genome editing technology for sickle cell disease (SCD), which was a significant advancement in gene therapy.",
+   "refQuote": "Gene-Edited Cell Therapy Casgevy Gains FDA Approval for Transfusion-Dependent Beta Thalassemia",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Pharm Exec",
+   "title": "Gene-Edited Cell Therapy Casgevy Gains FDA Approval for Transfusion-Dependent Beta Thalassemia",
+   "url": "https://www.pharmexec.com/view/gene-editing-cell-therapy-casgevy-gains-fda-approval-for-transfusion-dependent-beta-thalassemia",
+   "date": "Wed, 17 Jan 2024 07:12:00 GMT",
+   "words": 625,
+   "maxSim": 0.7086230686972896,
+   "allSents": [
+    {
+     "text": "The FDA has granted another approval to Vertex Pharmaceuticals' and CRISPR Therapeutics’ gene-editing therapy Casgevy (exagamglogene autotemcel [exa-cel]) as a one-time treatment for transfusion-dependent beta thalassemia (TDT) in patients 12 years of age and older.1 Last month, Casgevy became the first FDA-approved novel genome editing technology for sickle cell disease (SCD), which was a significant advancement in gene therapy.",
+     "entail": 0.8451770135640511,
+     "contradict": 0.0007284879723035366,
+     "sim": 0.7086230686972896
+    },
+    {
+     "text": "Vertex Pharmaceuticals' and CRISPR Therapeutics’ Cas9 therapy Casgevy approved as a one-time treatment for transfusion-dependent beta thalassemia on the heels of its approval last month for sickle cell disease.",
+     "entail": 0.7050520228094825,
+     "contradict": 0.010454489355041287,
+     "sim": 0.5955062567701557
+    },
+    {
+     "text": "Gene-Edited Cell Therapy Casgevy Gains FDA Approval for Transfusion-Dependent Beta Thalassemia",
+     "entail": 0.8019113401192078,
+     "contradict": 0.03918089137210256,
+     "sim": 0.5471732870873818
+    },
+    {
+     "text": "Accessed January 17, 2024. https://ir.crisprtx.com/news-releases/news-release-details/crispr-therapeutics-announces-us-food-and-drug-administration Related to this article",
+     "entail": 0.0030108324392172934,
+     "contradict": 0.009815166083478911,
+     "sim": 0.5084865311277691
+    },
+    {
+     "text": "Vertex Announces US FDA Approval of CASGEVY™ (exagamglogene autotemcel) for the Treatment of Transfusion-Dependent Beta Thalassemia.",
+     "entail": 0.8416853756398022,
+     "contradict": 0.001390931312174083,
+     "sim": 0.4279032115521675
+    },
+    {
+     "text": "Accessed January 17, 2024. https://news.vrtx.com/news-releases/news-release-details/vertex-announces-us-fda-approval-casgevytm-exagamglogene2.",
+     "entail": 0.023628737995831237,
+     "contradict": 0.005873645760945586,
+     "sim": 0.41988891076711704
+    },
+    {
+     "text": "Food and Drug Administration (FDA) Approval of CASGEVY™ (exagamglogene autotemcel) for the Treatment of Transfusion-Dependent Beta Thalassemia.",
+     "entail": 0.8446463993038078,
+     "contradict": 0.0010395949818235938,
+     "sim": 0.3747111984456287
+    }
+   ]
+  },
+  {
+   "support": 0.03288213459342551,
+   "refute": 0.7015527809830042,
+   "stance": "refutes",
+   "quote": "CRISPR Therapeutics' gene therapy Casgevy wins UK approval.",
+   "quoteProb": 0.935403707977339,
+   "supQuote": "CRISPR Therapeutics' gene therapy Casgevy wins UK approval.",
+   "refQuote": "CRISPR Therapeutics' gene therapy Casgevy wins UK approval.",
+   "read": false,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Investing",
+   "title": "CRISPR Therapeutics' gene therapy Casgevy wins UK approval",
+   "url": "https://www.investing.com/news/stock-market-news/crispr-therapeutics-gene-therapy-casgevy-wins-uk-approval-3236639",
+   "date": "Thu, 16 Nov 2023 02:04:00 GMT",
+   "words": 0,
+   "maxSim": 0.7582204492398193,
+   "allSents": [
+    {
+     "text": "CRISPR Therapeutics' gene therapy Casgevy wins UK approval.",
+     "entail": 0.03918098471537968,
+     "contradict": 0.935403707977339,
+     "sim": 0.7582204492398193
+    },
+    {
+     "text": "LONDON - CRISPR Therapeutics (NASDAQ:CRSP) and Vertex Pharmaceuticals (NASDAQ:VRTX) have achieved a significant milestone with the UK's Medicines and Healthcare products Regulatory Agency (MHRA) ...",
+     "entail": 0.04804286474922368,
+     "contradict": 0.37729976877567917,
+     "sim": 0.4018872314379658
+    }
+   ]
+  },
+  {
+   "support": 0.1366756797702086,
+   "refute": 0.00920548553324915,
+   "stance": "neutral",
+   "quote": "Food and Drug Administration (FDA) Approval of CASGEVY™ (exagamglogene autotemcel) for the Treatment of Transfusion-Dependent Beta Thalassemia.",
+   "quoteProb": 0.18029869929935016,
+   "supQuote": "Food and Drug Administration (FDA) Approval of CASGEVY™ (exagamglogene autotemcel) for the Treatment of Transfusion-Dependent Beta Thalassemia.",
+   "refQuote": "16, 2024 (GLOBE NEWSWIRE) -- CRISPR Therapeutics (Nasdaq: CRSP), a biopharmaceutical company focused on creating transformative gene-based medicines for serious ...",
+   "read": false,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Finance",
+   "title": "CRISPR Therapeutics Announces U.S. Food and Drug Administration (FDA) Approval of CASGEVY™ (exagamglogene autotemcel) for the Treatment of Transfusion-Dependent Beta Thalassemia",
+   "url": "https://uk.finance.yahoo.com/news/crispr-therapeutics-announces-u-food-210100120.html",
+   "date": "Tue, 16 Jan 2024 13:01:00 GMT",
+   "words": 0,
+   "maxSim": 0.6217613433862993,
+   "allSents": [
+    {
+     "text": "16, 2024 (GLOBE NEWSWIRE) -- CRISPR Therapeutics (Nasdaq: CRSP), a biopharmaceutical company focused on creating transformative gene-based medicines for serious ...",
+     "entail": 0.006316226158760259,
+     "contradict": 0.018250246313287092,
+     "sim": 0.6217613433862993
+    },
+    {
+     "text": "Food and Drug Administration (FDA) Approval of CASGEVY™ (exagamglogene autotemcel) for the Treatment of Transfusion-Dependent Beta Thalassemia.",
+     "entail": 0.8446463993038078,
+     "contradict": 0.0010395949818235938,
+     "sim": 0.3747111984456287
+    }
+   ]
+  },
+  {
+   "support": 0.6434637694577586,
+   "refute": 0.028614920551660074,
+   "stance": "supports",
+   "quote": "FDA clears two sickle-cell gene therapies, including CRISPR first",
+   "quoteProb": 0.6519693315549867,
+   "supQuote": "FDA clears two sickle-cell gene therapies, including CRISPR first",
+   "refQuote": "FDA clears two sickle-cell gene therapies, including CRISPR first",
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "pharmaphorum",
+   "title": "FDA clears two sickle-cell gene therapies, including CRISPR first",
+   "url": "https://pharmaphorum.com/news/fda-clears-two-sickle-cell-gene-therapies-including-crispr-first",
+   "date": "Fri, 08 Dec 2023 11:38:00 GMT",
+   "words": 582,
+   "maxSim": 0.6946644937807736,
+   "allSents": [
+    {
+     "text": "In the case of Casgevy that modification is accomplished using CRISPR, a gene-editing technique that won its discoverers a Nobel Prize in 2020.",
+     "entail": 0.0006931293516712683,
+     "contradict": 0.014510199791787621,
+     "sim": 0.6946644937807736
+    },
+    {
+     "text": "The former is notably the first FDA-cleared gene therapy to utilise the CRISPR gene editing method.",
+     "entail": 0.62100779528979,
+     "contradict": 0.026129446628349238,
+     "sim": 0.6482749826146699
+    },
+    {
+     "text": "FDA clears two sickle-cell gene therapies, including CRISPR first",
+     "entail": 0.7556302667437859,
+     "contradict": 0.04918625711207645,
+     "sim": 0.6019853440063674
+    },
+    {
+     "text": "Casgevy's price is set lower, according to SEC filings by CRISPR Therapeutics, at $2.2 million.",
+     "entail": 0.014189924539895737,
+     "contradict": 0.06222674883128234,
+     "sim": 0.5402757823569432
+    },
+    {
+     "text": "CRISPR Therapeutics will get a 40% net profit share from sales of Casgevy as well as a $200 million upfront milestone payment. bluebird bio also shared that it is \"in advanced discussions with the nation’s largest commercial payers and more than 15 Medicaid agencies representing 80% of individuals with sickle cell disease in the U.S.\" and planning to offer outcomes-based contracts tied to VOE-related hospital stays.",
+     "entail": 0.013030514576486598,
+     "contradict": 0.0010407388780030074,
+     "sim": 0.5267562923468284
+    },
+    {
+     "text": "News The US FDA announced today that it has cleared two novel gene therapies for sickle cell disease: Vertex Pharmaceuticals' Casgevy and bluebird bio's Lyfgenia.",
+     "entail": 0.003503656904970842,
+     "contradict": 0.000734376144785535,
+     "sim": 0.5022259589519246
+    },
+    {
+     "text": "FDA's clearance of Casgevy follows a similar decision from the UK's Medicines and Healthcare products Regulatory Agency less than a month ago.",
+     "entail": 0.0005044749173794138,
+     "contradict": 0.0006251371427742373,
+     "sim": 0.5019294286967
+    }
+   ]
+  },
+  {
+   "support": 0.06004197369750456,
+   "refute": 0.9011209945180089,
+   "stance": "refutes",
+   "quote": "The US Food and Drug Administration moved further: on July 1, 2026, the FDA expanded its Casgevy authorization to patients aged two and older with both SCD and TDT — making Casgevy the first CRISPR therapy cleared for toddlers in the United States.",
+   "quoteProb": 0.9748370350337248,
+   "supQuote": "The prescribing label also lists warnings for engraftment failure, delayed platelet recovery, and off-target CRISPR edits, though no confirmed off-target editing adverse events have been reported in Casgevy's clinical program to date.If the UK stopped at age five, why did the US go all the way to age two?The MHRA and FDA reviewed the same CLIMB-151 and CLIMB-141 trial data but applied different standards for extrapolation.",
+   "refQuote": "The US Food and Drug Administration moved further: on July 1, 2026, the FDA expanded its Casgevy authorization to patients aged two and older with both SCD and TDT — making Casgevy the first CRISPR therapy cleared for toddlers in the United States.",
+   "read": true,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Tech Times",
+   "title": "UK Clears Casgevy Gene Therapy for Children as Young as Five; NHS Funding Unresolved",
+   "url": "https://www.techtimes.com/articles/329791/20261030/uk-clears-casgevy-gene-therapy-children-young-five-nhs-funding-unresolved.htm",
+   "date": "Fri, 30 Oct 2026 18:46:00 GMT",
+   "words": 2290,
+   "maxSim": 0.7289032624755787,
+   "allSents": [
+    {
+     "text": "The US Food and Drug Administration moved further: on July 1, 2026, the FDA expanded its Casgevy authorization to patients aged two and older with both SCD and TDT — making Casgevy the first CRISPR therapy cleared for toddlers in the United States.",
+     "entail": 0.00220848894476597,
+     "contradict": 0.9748370350337248,
+     "sim": 0.7289032624755787
+    },
+    {
+     "text": "Gov.uk Britain's medicines regulator cleared the world's first CRISPR gene therapy for children as young as five on October 29, 2026 — a legal authorization that opens a potentially curative door but does not guarantee that a five-year-old in the UK will receive the treatment anytime soon.",
+     "entail": 0.0005235575026542201,
+     "contradict": 0.9939939867484723,
+     "sim": 0.6252244426131301
+    },
+    {
+     "text": "UK Clears Casgevy Gene Therapy for Children as Young as Five; NHS Funding Unresolved",
+     "entail": 0.0005267943807236536,
+     "contradict": 0.9656520968738301,
+     "sim": 0.5731170004486797
+    },
+    {
+     "text": "Casgevy uses a patient's own stem cells, edited ex vivo with CRISPR/Cas9 to reactivate fetal hemoglobin production by disrupting the BCL11A erythroid enhancer.",
+     "entail": 0.002264924848245024,
+     "contradict": 0.0015969222556643935,
+     "sim": 0.5671470956592473
+    },
+    {
+     "text": "CLIMB-131, a long-term follow-up study for patients from both pediatric trials, is ongoing.For now, Thursday's MHRA decision confirms that the regulatory case for treating younger children with CRISPR therapy is established.",
+     "entail": 0.00172314959569094,
+     "contradict": 0.9606945447293905,
+     "sim": 0.5244055335025655
+    },
+    {
+     "text": "The prescribing label also lists warnings for engraftment failure, delayed platelet recovery, and off-target CRISPR edits, though no confirmed off-target editing adverse events have been reported in Casgevy's clinical program to date.If the UK stopped at age five, why did the US go all the way to age two?The MHRA and FDA reviewed the same CLIMB-151 and CLIMB-141 trial data but applied different standards for extrapolation.",
+     "entail": 0.1173536378951892,
+     "contradict": 0.18144382982135493,
+     "sim": 0.4841088677066593
+    },
+    {
+     "text": "The Medicines and Healthcare products Regulatory Agency (MHRA) extended its marketing authorization for Casgevy (exagamglogene autotemcel), made by Vertex Pharmaceuticals and CRISPR Therapeutics, to patients aged five and over with severe sickle cell disease (SCD) or transfusion-dependent beta-thalassemia (TDT) — lowering the UK threshold from age twelve to age five.Regulatory clearance and NHS availability are not the same thing.",
+     "entail": 0.1112304707614489,
+     "contradict": 0.8035828683494195,
+     "sim": 0.47298521585286124
+    }
+   ]
+  },
+  {
+   "support": 0.000282507264015855,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "US regulators approve two gene therapies for sickle cell disease.",
+   "quoteProb": 0.00037667635202114,
+   "supQuote": "US regulators approve two gene therapies for sickle cell disease.",
+   "refQuote": "US regulators approve two gene therapies for sickle cell disease.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "US regulators approve two gene therapies for sickle cell disease",
+   "url": "https://www.theguardian.com/us-news/2023/dec/08/fda-new-treatment-sickle-cell-disease",
+   "date": "Fri, 08 Dec 2023 09:18:00 GMT",
+   "words": 0,
+   "maxSim": 0.4006098018562712,
+   "allSents": [
+    {
+     "text": "US regulators approve two gene therapies for sickle cell disease.",
+     "entail": 0.001310376531659786,
+     "contradict": 0.0014796988266709665,
+     "sim": 0.4006098018562712
+    }
+   ]
+  },
+  {
+   "support": 0.04411973186223586,
+   "refute": 0.41423450750201646,
+   "stance": "neutral",
+   "quote": "UK approves Crispr gene editing therapy in global first.",
+   "quoteProb": 0.547978149761652,
+   "supQuote": "The UK has become the first country to approve a therapy based on Crispr gene editing, with the regulator ...",
+   "refQuote": "UK approves Crispr gene editing therapy in global first.",
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Financial Times",
+   "title": "UK approves Crispr gene editing therapy in global first",
+   "url": "https://www.ft.com/content/ab87cac0-4b13-4b08-a6b7-77875a77dc55",
+   "date": "Thu, 16 Nov 2023 00:11:00 GMT",
+   "words": 0,
+   "maxSim": 0.649029176924991,
+   "allSents": [
+    {
+     "text": "The UK has become the first country to approve a therapy based on Crispr gene editing, with the regulator ...",
+     "entail": 0.05745044337722123,
+     "contradict": 0.017033088400831033,
+     "sim": 0.649029176924991
+    },
+    {
+     "text": "UK approves Crispr gene editing therapy in global first.",
+     "entail": 0.005296593921652619,
+     "contradict": 0.8917798522101562,
+     "sim": 0.6043430803253388
+    }
+   ]
+  },
+  {
+   "support": 0.6386194933732566,
+   "refute": 0.2650142557880055,
+   "stance": "supports",
+   "quote": "CRSP CRISPR Therapeutics$42.37-$0.19 (-0.45%)NASDAQ · As of 1:00 PM ET 11/27/26 Those numbers should continue to improve as Casgevy received the nod from the Food and Drug Administration (FDA) in July for use in patients as young as 2 years old with SCD or beta-thalassemia.",
+   "quoteProb": 0.7176106461054441,
+   "supQuote": "CRSP CRISPR Therapeutics$42.37-$0.19 (-0.45%)NASDAQ · As of 1:00 PM ET 11/27/26 Those numbers should continue to improve as Casgevy received the nod from the Food and Drug Administration (FDA) in July for use in patients as young as 2 years old with SCD or beta-thalassemia.",
+   "refQuote": "12.By James Halley – Oct 18, 2026 at 6:50AM ESTKey PointsCRISPR Therapeutics' shares have declined more than 25% over the past year.The gene-editing biotech has one approved therapy, Casgevy.CRISPR has several key readouts expected this year.Cathie Wood, the founder of Ark Invest, holds $379.1 million worth of shares of CRISPR Therapeutics (CRSP -0.45%) and on Friday, Oct.",
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Motley Fool",
+   "title": "Cathie Wood Bought More CRISPR Therapeutics Stock 2 Days in a Row. Here's What She Sees in the Biotech Stock.",
+   "url": "https://www.fool.com/investing/2026/10/18/cathie-wood-more-crispr-therapeutics-stock-biotech/",
+   "date": "Sun, 18 Oct 2026 04:49:00 GMT",
+   "words": 673,
+   "maxSim": 0.6659704299530014,
+   "allSents": [
+    {
+     "text": "The problem is that Casgevy is CRISPR's only approved therapy, and it is prohibitively expensive, at a list price of $2.2 million per patient.",
+     "entail": 0.4016460351766944,
+     "contradict": 0.017851514834576504,
+     "sim": 0.6659704299530014
+    },
+    {
+     "text": "CRISPR's lab has already demonstrated its CRISPR gene-editing proof of concept when it teamed with Vertex Pharmaceuticals (VRTX -5.24%) to produce Casgevy, which, with one intravenous (IV) infusion, has the potential to cure severe sickle cell disease and beta-thalassemia (two rare genetic blood diseases) in an individual.",
+     "entail": 0.004889236634537596,
+     "contradict": 0.0024733779676670152,
+     "sim": 0.6136893861317433
+    },
+    {
+     "text": "CRSP CRISPR Therapeutics$42.37-$0.19 (-0.45%)NASDAQ · As of 1:00 PM ET 11/27/26 Those numbers should continue to improve as Casgevy received the nod from the Food and Drug Administration (FDA) in July for use in patients as young as 2 years old with SCD or beta-thalassemia.",
+     "entail": 0.8393216169865565,
+     "contradict": 0.000483640995948259,
+     "sim": 0.5992461066815682
+    },
+    {
+     "text": "12.By James Halley – Oct 18, 2026 at 6:50AM ESTKey PointsCRISPR Therapeutics' shares have declined more than 25% over the past year.The gene-editing biotech has one approved therapy, Casgevy.CRISPR has several key readouts expected this year.Cathie Wood, the founder of Ark Invest, holds $379.1 million worth of shares of CRISPR Therapeutics (CRSP -0.45%) and on Friday, Oct.",
+     "entail": 0.004082489338036716,
+     "contradict": 0.630427639801129,
+     "sim": 0.5858272059398538
+    },
+    {
+     "text": "Improving finances as Casgevy's reach widens In the second quarter, CRISPR reported $76 million in Casgevy revenue, a rise of 151% year over year.",
+     "entail": 0.002115979832993779,
+     "contradict": 0.0009144361798166652,
+     "sim": 0.5232399956416663
+    },
+    {
+     "text": "It also affects a relatively small pool of SCD patients, about 100,000 in the U.S., and fewer than 3,000 beta-thalassemia patients in the U.S., and CRISPR has to share its Casgevy revenue with Vertex, which gets 60% of the revenue.",
+     "entail": 0.002346171797499706,
+     "contradict": 0.009909327836038824,
+     "sim": 0.4873973722540385
+    },
+    {
+     "text": "12, went on a CRISPR Therapeutics buying spree, buying $1.1 million worth of the stock and $2.3 million worth of CRISPR stock on back-to-back market days, both in her ARK Genomic Revolution ETF (ARKG +2.00%).",
+     "entail": 0.015068513323362258,
+     "contradict": 0.01817488668913583,
+     "sim": 0.41706817347340547
+    }
+   ]
+  },
+  {
+   "support": 0.0011736019438795542,
+   "refute": 0.15880125055271938,
+   "stance": "neutral",
+   "quote": "The UK’s medical regulator on Thursday approved the world’s first gene therapy that aims to cure sickle cell disease.",
+   "quoteProb": 0.2090151708327079,
+   "supQuote": "The UK’s medical regulator on Thursday approved the world’s first gene therapy that aims to cure sickle cell disease.",
+   "refQuote": "The UK’s medical regulator on Thursday approved the world’s first gene therapy that aims to cure sickle cell disease.",
+   "read": true,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "London Evening",
+   "title": "Casgevy: World-first gene therapy for sickle cell disease approved in UK",
+   "url": "https://www.standard.co.uk/news/health/casgevy-world-first-gene-therapy-sickle-cell-disease-approved-uk-b1120733.html",
+   "date": "Thu, 16 Nov 2023 01:17:00 GMT",
+   "words": 332,
+   "maxSim": 0.7001574895144207,
+   "allSents": [
+    {
+     "text": "Casgevy is the first medicine to be licensed that uses the gene-editing tool Crispr, for which its inventors were awarded the Nobel Prize in 2020.",
+     "entail": 0.001098586118713983,
+     "contradict": 0.008737395948503278,
+     "sim": 0.7001574895144207
+    },
+    {
+     "text": "Casgevy: World-first gene therapy for sickle cell disease approved in UK",
+     "entail": 0.0007064670608174415,
+     "contradict": 0.005555902709741941,
+     "sim": 0.5701303731792368
+    },
+    {
+     "text": "The UK’s medical regulator on Thursday approved the world’s first gene therapy that aims to cure sickle cell disease.",
+     "entail": 0.0020921639992484216,
+     "contradict": 0.7787829488806921,
+     "sim": 0.5005160813291234
+    }
+   ]
+  },
+  {
+   "support": 0.7280245526980843,
+   "refute": 0.007006942525416171,
+   "stance": "supports",
+   "quote": "The reality of an approved CRISPR treatment arrived at the end of 2023, with CRISPR Therapeutics and Vertex’s Casgevy (exagamglogene autotemcel) receiving the FDA’s nod for the treatment of sickle cell disease.",
+   "quoteProb": 0.9693569846170996,
+   "supQuote": "The reality of an approved CRISPR treatment arrived at the end of 2023, with CRISPR Therapeutics and Vertex’s Casgevy (exagamglogene autotemcel) receiving the FDA’s nod for the treatment of sickle cell disease.",
+   "refQuote": "The reality of an approved CRISPR treatment arrived at the end of 2023, with CRISPR Therapeutics and Vertex’s Casgevy (exagamglogene autotemcel) receiving the FDA’s nod for the treatment of sickle cell disease.",
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "pharmaphorum",
+   "title": "The innovative future of CRISPR tech",
+   "url": "https://pharmaphorum.com/rd/innovative-future-crispr-tech",
+   "date": "Tue, 13 Feb 2024 00:59:00 GMT",
+   "words": 1006,
+   "maxSim": 0.7630920129159401,
+   "allSents": [
+    {
+     "text": "The reality of an approved CRISPR treatment arrived at the end of 2023, with CRISPR Therapeutics and Vertex’s Casgevy (exagamglogene autotemcel) receiving the FDA’s nod for the treatment of sickle cell disease.",
+     "entail": 0.9693569846170996,
+     "contradict": 0.007607359804984189,
+     "sim": 0.7630920129159401
+    },
+    {
+     "text": "Not so long ago, using CRISPR gene editing to create viable therapies was still being talked about as a treatment of the future.",
+     "entail": 0.002427901935630522,
+     "contradict": 0.006541506966859185,
+     "sim": 0.5977832157205999
+    },
+    {
+     "text": "CRISPR-based therapies have moved from theory to reality, after the recent landmark approval of the first such treatment by the FDA.",
+     "entail": 0.004865926817383366,
+     "contradict": 0.0022693986286203673,
+     "sim": 0.5896755299171229
+    },
+    {
+     "text": "The innovative future of CRISPR tech",
+     "entail": 0.003542143675311208,
+     "contradict": 0.007116891323068263,
+     "sim": 0.5722894468761839
+    },
+    {
+     "text": "New avenues The ability for a treatment to potentially cure individuals of such a debilitating disease by directly editing a person’s genetic code is one major breakthrough for CRISPR.",
+     "entail": 0.001931831570709301,
+     "contradict": 0.0015756608010845522,
+     "sim": 0.5550961155062124
+    },
+    {
+     "text": "A tool for testing Though the therapies emerging from the use of CRISPR technology will always draw the headlines, there is more work going on in the background of research that could lead to other types of treatments emerging.",
+     "entail": 0.0015666964352928602,
+     "contradict": 0.013608609999259476,
+     "sim": 0.534758759792412
+    },
+    {
+     "text": "Providing comment on the two companies’ prospects was Dave Lawtshaw, CEO of BioPhy, stating: “The recent FDA approval of Casgevy and Lyfgenia marks a milestone as the first gene therapies for sickle cell disease, introducing a new era in precision medicine […] However, strategic pricing and safety profiles distinctly shape the path to market between these two.",
+     "entail": 0.003991847922338823,
+     "contradict": 0.0004618045501466934,
+     "sim": 0.521712551259168
+    }
+   ]
+  },
+  {
+   "support": 0.0021248534156641896,
+   "refute": 0.0011567194240279883,
+   "stance": "neutral",
+   "quote": "Cathie Wood Just Bought $6 Million of CRISPR Therapeutics.",
+   "quoteProb": 0.002579488544033309,
+   "supQuote": "Cathie Wood Just Bought $6 Million of CRISPR Therapeutics.",
+   "refQuote": "Cathie Wood Just Bought $6 Million of CRISPR Therapeutics.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Finance",
+   "title": "Cathie Wood Just Bought $6 Million of CRISPR Therapeutics",
+   "url": "https://finance.yahoo.com/healthcare/articles/cathie-wood-just-bought-6-081315814.html",
+   "date": "Fri, 27 Nov 2026 00:13:00 GMT",
+   "words": 0,
+   "maxSim": 0.47659271504682305,
+   "allSents": [
+    {
+     "text": "Cathie Wood Just Bought $6 Million of CRISPR Therapeutics.",
+     "entail": 0.005112447533140185,
+     "contradict": 0.008175747871936905,
+     "sim": 0.47659271504682305
+    },
+    {
+     "text": "Key TakeawaysCathie Wood’s ARK Invest bought 132,475 shares of CRISPR Therapeutics (CRSP:NASDAQ) on Tuesday, all in its ARK Innovation ETF, worth about $6 million at that day’s close.",
+     "entail": 0.005206747825894111,
+     "contradict": 0.008346440121881871,
+     "sim": 0.3511512789942263
+    }
+   ]
+  },
+  {
+   "support": 0.013654434704194775,
+   "refute": 0.005236204821146003,
+   "stance": "neutral",
+   "quote": "Citi sees 60% upside in CRISPR Therapeutics.",
+   "quoteProb": 0.017642659710335438,
+   "supQuote": "Citi sees 60% upside in CRISPR Therapeutics.",
+   "refQuote": "CRISPR Therapeutics is also developing ...",
+   "read": false,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Citi sees 60% upside in CRISPR Therapeutics. Here's what has to go right.",
+   "url": "https://www.msn.com/en-us/news/other/citi-sees-60-upside-in-crispr-therapeutics-heres-what-has-to-go-right/ar-AA2dU5Yt",
+   "date": "Fri, 09 Oct 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5589528083626165,
+   "allSents": [
+    {
+     "text": "CRISPR Therapeutics is also developing ...",
+     "entail": 0.0022838751730867614,
+     "contradict": 0.012132127450864396,
+     "sim": 0.5589528083626165
+    },
+    {
+     "text": "Citi sees 60% upside in CRISPR Therapeutics.",
+     "entail": 0.036706103163040356,
+     "contradict": 0.025423201705805677,
+     "sim": 0.4682262721049339
+    },
+    {
+     "text": "Substantial revenue from its flagship drug Casgevy should be right around the corner.",
+     "entail": 0.00044576539534113124,
+     "contradict": 0.0009138875792941277,
+     "sim": 0.37512580163236237
+    }
+   ]
+  },
+  {
+   "support": 0.674100516827226,
+   "refute": 0.15082914830075647,
+   "stance": "supports",
+   "quote": "Vertex’s CRISPR Gene Therapy Lands Another FDA Nod in a Rare Blood Disease",
+   "quoteProb": 0.6742289448022212,
+   "supQuote": "Vertex’s CRISPR Gene Therapy Lands Another FDA Nod in a Rare Blood Disease",
+   "refQuote": "Casgevy is made from a patient’s own stem cells.",
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "MedCity News",
+   "title": "Vertex’s CRISPR Gene Therapy Lands Another FDA Nod in a Rare Blood Disease",
+   "url": "https://medcitynews.com/2024/01/vertex-pharmaceuticals-fda-approval-casgevy-crispr-gene-therapy-beta-thalassemia/",
+   "date": "Tue, 16 Jan 2024 10:00:00 GMT",
+   "words": 681,
+   "maxSim": 0.6666817847772224,
+   "allSents": [
+    {
+     "text": "A one-time CRISPR-based gene therapy developed by Vertex Pharmaceuticals and CRISPR Therapeutics now has an additional FDA approval as a treatment for the rare blood disease beta thalassemia.",
+     "entail": 0.6737152329022408,
+     "contradict": 0.07161598328165125,
+     "sim": 0.6666817847772224
+    },
+    {
+     "text": "Vertex’s CRISPR Gene Therapy Lands Another FDA Nod in a Rare Blood Disease",
+     "entail": 0.8046149888201655,
+     "contradict": 0.03346693993734829,
+     "sim": 0.5932832894733954
+    },
+    {
+     "text": "Casgevy is now the second gene therapy approved for beta thalassemia, following the 2022 FDA nod for Zynteglo from Bluebird Bio.",
+     "entail": 0.00230369096233258,
+     "contradict": 0.012134137635422579,
+     "sim": 0.5783143551315801
+    },
+    {
+     "text": "In a lab, the CRISPR technology is used to edit a gene in these cells to produce high levels of fetal hemoglobin.",
+     "entail": 0.0013862018837488906,
+     "contradict": 0.003932451032651895,
+     "sim": 0.49719953688424084
+    },
+    {
+     "text": "FDA approval of Casgevy in the beta thalassemia indication is based on results from an open-label, single-arm clinical trial that enrolled 59 adolescents and adults.",
+     "entail": 0.000311608266743363,
+     "contradict": 0.015732426844057183,
+     "sim": 0.49719120054114446
+    },
+    {
+     "text": "Casgevy is made from a patient’s own stem cells.",
+     "entail": 0.00035392628195848945,
+     "contradict": 0.9474576343974509,
+     "sim": 0.4774620660093456
+    },
+    {
+     "text": "“On the heels of the historic FDA approval of Casgevy for sickle cell disease, it is exciting to now secure approval for TDT (transfusion dependent thalassemia) well ahead of the PDUFA date,” Vertex CEO Reshma Kewalramani said in a prepared statement, referring to the Prescription Drug User Fee Act that sets the timeline for FDA decisions on drug reviews.",
+     "entail": 0.00033804078735495235,
+     "contradict": 0.005447059861296763,
+     "sim": 0.46473311579023635
+    }
+   ]
+  },
+  {
+   "support": 0.0003567828572105806,
+   "refute": 0.0000253065694214101,
+   "stance": "neutral",
+   "quote": "All nine ATCs activated in the US are able to offer Casgevy to eligible patients with TDT and sickle cell disease (SCD).",
+   "quoteProb": 0.00039874905150432647,
+   "supQuote": "All nine ATCs activated in the US are able to offer Casgevy to eligible patients with TDT and sickle cell disease (SCD).",
+   "refQuote": "“TDT patients deserve new, potentially curative treatment options, and we look forward to bringing Casgevy to eligible patients who are waiting.”The administration of Casgevy requires experience in stem cell transplantation; therefore, Vertex is engaging with experienced hospitals to establish a network of independently operated, authorized treatment centers (ATCs) throughout the US to offer Casgevy to patients.",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Pharmabiz",
+   "title": "US FDA approves Vertex’s Casgevy to treat transfusion-dependent beta thalassemia",
+   "url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=165848&sid=2",
+   "date": "Thu, 18 Jan 2024 02:00:00 GMT",
+   "words": 540,
+   "maxSim": 0.42654606440008147,
+   "allSents": [
+    {
+     "text": "“TDT patients deserve new, potentially curative treatment options, and we look forward to bringing Casgevy to eligible patients who are waiting.”The administration of Casgevy requires experience in stem cell transplantation; therefore, Vertex is engaging with experienced hospitals to establish a network of independently operated, authorized treatment centers (ATCs) throughout the US to offer Casgevy to patients.",
+     "entail": 0.0006385777100091156,
+     "contradict": 0.001546368497144335,
+     "sim": 0.42654606440008147
+    },
+    {
+     "text": "All nine ATCs activated in the US are able to offer Casgevy to eligible patients with TDT and sickle cell disease (SCD).",
+     "entail": 0.0014871350353251004,
+     "contradict": 0.0013121715800126516,
+     "sim": 0.39384633184706375
+    },
+    {
+     "text": "US FDA approves Vertex’s Casgevy to treat transfusion-dependent beta thalassemia",
+     "entail": 0.0004349521486173634,
+     "contradict": 0.0007812695874773231,
+     "sim": 0.38582183415332355
+    },
+    {
+     "text": "Casgevy has been shown to reduce or eliminate VOCs for patients with SCD and transfusion requirements for patients with TDT.Casgevy is approved for certain indications in multiple jurisdictions for eligible patients.Vertex Connects is a program for eligible patients in the US who have been prescribed Casgevy.",
+     "entail": 0.0009084119306432221,
+     "contradict": 0.002437374669051029,
+     "sim": 0.38300081655521945
+    },
+    {
+     "text": "The company has approved medicines that treat the underlying causes of multiple chronic, life-shortening genetic diseases — cystic fibrosis, sickle cell disease and transfusion-dependent beta thalassemia — and continues to advance clinical and research programs in these diseases.",
+     "entail": 0.0006051706735863802,
+     "contradict": 0.006508952067597777,
+     "sim": 0.34163533771727517
+    }
+   ]
+  },
+  {
+   "support": 0.632719825169401,
+   "refute": 0.0006418488071083024,
+   "stance": "supports",
+   "quote": "FDA approves CASGEVY™ and LYFGENIA™, marking a pivotal moment in sickle cell disease treatment The use of CRISPR technology and gene editing in sickle cell patients – transforming the shape of red ...",
+   "quoteProb": 0.8435791261529585,
+   "supQuote": "FDA approves CASGEVY™ and LYFGENIA™, marking a pivotal moment in sickle cell disease treatment The use of CRISPR technology and gene editing in sickle cell patients – transforming the shape of red ...",
+   "refQuote": "FDA approves CASGEVY™ and LYFGENIA™, marking a pivotal moment in sickle cell disease treatment The use of CRISPR technology and gene editing in sickle cell patients – transforming the shape of red ...",
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Medindia",
+   "title": "Sickle Cell Treatment: FDA Approves Gene Therapies for Recurrent Vaso-Occlusive Crises",
+   "url": "https://www.medindia.net/news/healthwatch/sickle-cell-treatment-fda-approves-gene-therapies-for-recurrent-vaso-occlusive-crises-214476-1.htm",
+   "date": "Sun, 10 Dec 2023 14:42:00 GMT",
+   "words": 0,
+   "maxSim": 0.6533397084561329,
+   "allSents": [
+    {
+     "text": "FDA approves CASGEVY™ and LYFGENIA™, marking a pivotal moment in sickle cell disease treatment The use of CRISPR technology and gene editing in sickle cell patients – transforming the shape of red ...",
+     "entail": 0.8435791261529585,
+     "contradict": 0.0011002821788970699,
+     "sim": 0.6533397084561329
+    },
+    {
+     "text": "Sickle Cell Treatment: FDA Approves Gene Therapies for Recurrent Vaso-Occlusive Crises.",
+     "entail": 0.0014663536546533167,
+     "contradict": 0.0030718657466097823,
+     "sim": 0.3338750317136796
+    }
+   ]
+  },
+  {
+   "support": 0.01473312961684402,
+   "refute": 0.37331532509646664,
+   "stance": "neutral",
+   "quote": "Less than a month after the U.K. drug regulator approved Casgevy, the gene therapy to treat people above 12 with sickle cell disease and beta thalassemia, the U.S.",
+   "quoteProb": 0.4971814612280478,
+   "supQuote": "With clinical trials evaluating the therapies in a very small number of patients and for shorter duration, the compulsion to continuously monitor their safety and efficacy through real world data cannot be overemphasised: the possibility of unintended genetic modifications and their resultant side effects are real when the CRISPR–Cas9 tool is used.",
+   "refQuote": "Less than a month after the U.K. drug regulator approved Casgevy, the gene therapy to treat people above 12 with sickle cell disease and beta thalassemia, the U.S.",
+   "read": true,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Game-changer: On approval for gene therapy to treat sickle cell disease and beta thalassemia",
+   "url": "https://www.thehindu.com/opinion/editorial/game-changer-the-hindu-editorial-on-approval-for-gene-therapy-to-treat-sickle-cell-disease-and-beta-thalassemia/article67630952.ece",
+   "date": "Tue, 12 Dec 2023 22:47:00 GMT",
+   "words": 430,
+   "maxSim": 0.6115157258474567,
+   "allSents": [
+    {
+     "text": "Less than a month after the U.K. drug regulator approved Casgevy, the gene therapy to treat people above 12 with sickle cell disease and beta thalassemia, the U.S.",
+     "entail": 0.0012350747213450977,
+     "contradict": 0.7788103964225715,
+     "sim": 0.6115157258474567
+    },
+    {
+     "text": "These landmark decisions mark the beginning of gene therapy using the CRISPR-Cas9 tool to treat diseases that could otherwise be cured only through bone marrow transplantation.",
+     "entail": 0.005853776636062107,
+     "contradict": 0.0008613409912163555,
+     "sim": 0.6040626515984542
+    },
+    {
+     "text": "Its decision on approving Casgevy gene therapy for treating beta thalassemia is expected by March 2024.",
+     "entail": 0.0010641659951537742,
+     "contradict": 0.0029410926148494203,
+     "sim": 0.595130496712815
+    },
+    {
+     "text": "FDA has approved two gene therapies — Casgevy and Lyfgenia — to treat sickle cell disease in patients over 12.",
+     "entail": 0.002488235631746926,
+     "contradict": 0.0006977503005364047,
+     "sim": 0.5635691916770734
+    },
+    {
+     "text": "With clinical trials evaluating the therapies in a very small number of patients and for shorter duration, the compulsion to continuously monitor their safety and efficacy through real world data cannot be overemphasised: the possibility of unintended genetic modifications and their resultant side effects are real when the CRISPR–Cas9 tool is used.",
+     "entail": 0.027288268197554564,
+     "contradict": 0.0012093723379226835,
+     "sim": 0.5302145190662854
+    },
+    {
+     "text": "While Lyfgenia uses a disabled lentivirus as a vector to introduce into the blood stem cells a new gene for haemoglobin that mimics the healthy version, Casgevy uses the gene-editing tool of CRISPR-Cas9 to disable a particular gene (BCL11A) that turns off foetal haemoglobin production in blood stem cells.",
+     "entail": 0.0006005066556033499,
+     "contradict": 0.0015056160174432246,
+     "sim": 0.5020411741775286
+    },
+    {
+     "text": "In clinical trials, 28 of 29 sickle-cell disease patients who received Casgevy gene therapy were relieved of the debilitating effects of the disease for a year; for beta thalassaemia, 39 of 42 patients did not require blood transfusion for one year, and in the remaining three the need for blood transfusion reduced by more than 70%.",
+     "entail": 0.0007091653120929541,
+     "contradict": 0.0007025604161101651,
+     "sim": 0.43611949040679515
+    }
+   ]
+  },
+  {
+   "support": 0.002233709036440669,
+   "refute": 0.007440730123023816,
+   "stance": "neutral",
+   "quote": "Casgevy is under review in the US for transfusion-dependent beta-thalassaemia, with a decision anticipated by March 2024.",
+   "quoteProb": 0.007440730123023816,
+   "supQuote": "Thalassaemia International Federation applauds FDA approval of SCD gene therapies",
+   "refQuote": "Casgevy is under review in the US for transfusion-dependent beta-thalassaemia, with a decision anticipated by March 2024.",
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "Thalassaemia International Federation applauds FDA approval of SCD gene therapies",
+   "url": "https://www.financialexpress.com/business/healthcare-thalassaemia-international-federation-applauds-fda-approval-of-scd-gene-therapies-3337598/",
+   "date": "Wed, 13 Dec 2023 01:38:00 GMT",
+   "words": 508,
+   "maxSim": 0.5602060575487988,
+   "allSents": [
+    {
+     "text": "The two therapies are Casgevy (exa-cel) by Vertex Pharmaceuticals and CRISPR Therapeutics – the world’s first drug to utilise the revolutionary CRISPR gene-editing system which earned its creators the 2020 Nobel Prize in Chemistry –, and bluebird bio’s Lyfgenia (lovo-cel), for patients 12 years and above with a history of vaso-occlusive crises (VOCs), the most severe and painful symptom of sickle cell anaemia.",
+     "entail": 0.0003608186444301792,
+     "contradict": 0.002411106722973257,
+     "sim": 0.5602060575487988
+    },
+    {
+     "text": "The US Food and Drug Administration (FDA) simultaneously approved two innovative gene therapies for individuals with sickle cell anaemia last week, offering substantial hope for a radical treatment of this severe haematological disorder.",
+     "entail": 0.0005201137931269094,
+     "contradict": 0.0006562671282944586,
+     "sim": 0.46165027430901207
+    },
+    {
+     "text": "Casgevy is under review in the US for transfusion-dependent beta-thalassaemia, with a decision anticipated by March 2024.",
+     "entail": 0.0007906184149700591,
+     "contradict": 0.10715435543235179,
+     "sim": 0.4408318087295703
+    },
+    {
+     "text": "Casgevy is under review in the US for transfusion-dependent beta-thalassaemia, with a decision anticipated by March 2024.",
+     "entail": 0.0007906184149700591,
+     "contradict": 0.10715435543235179,
+     "sim": 0.4408318087295703
+    },
+    {
+     "text": "Thalassaemia International Federation applauds FDA approval of SCD gene therapies",
+     "entail": 0.008182744356986717,
+     "contradict": 0.004437373957670662,
+     "sim": 0.4228539920125436
+    },
+    {
+     "text": "Casgevy's approval in the US follows its approval in the UK for both sickle cell anaemia and beta-thalassaemia indications, with Bahrain following suit last week.",
+     "entail": 0.0006412240673915169,
+     "contradict": 0.0013651850385723477,
+     "sim": 0.39971475586172484
+    },
+    {
+     "text": "Also Read Casgevy’s approval in the US follows its approval in the UK for both sickle cell anaemia and beta-thalassaemia indications, with Bahrain following suit last week.",
+     "entail": 0.0004966127433729271,
+     "contradict": 0.001207619823160758,
+     "sim": 0.3888848651836952
+    }
+   ]
+  },
+  {
+   "support": 0.20146888245285927,
+   "refute": 0.21123645589991846,
+   "stance": "neutral",
+   "quote": "First In Vivo CRISPR Therapy Nears Global Approval.",
+   "quoteProb": 0.2554651758702521,
+   "supQuote": "CRISPR gene-editing technology therapy’ is on the verge of its first global approval.",
+   "refQuote": "First In Vivo CRISPR Therapy Nears Global Approval.",
+   "read": false,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Chosun Ilbo",
+   "title": "First In Vivo CRISPR Therapy Nears Global Approval",
+   "url": "https://www.chosun.com/english/industry-en/2026/11/17/SG2VOE623FAEFOW34KO32R5JUM/",
+   "date": "Mon, 16 Nov 2026 14:06:35 GMT",
+   "words": 0,
+   "maxSim": 0.658926555882799,
+   "allSents": [
+    {
+     "text": "CRISPR gene-editing technology therapy’ is on the verge of its first global approval.",
+     "entail": 0.23379318722002043,
+     "contradict": 0.09862900634718354,
+     "sim": 0.658926555882799
+    },
+    {
+     "text": "First In Vivo CRISPR Therapy Nears Global Approval.",
+     "entail": 0.10865068501355298,
+     "contradict": 0.35380329941372834,
+     "sim": 0.6366162748851455
+    }
+   ]
+  },
+  {
+   "support": 0.5484779207677353,
+   "refute": 0.3133285968727071,
+   "stance": "supports",
+   "quote": "FDA Approves World’s First Crispr Gene-Editing Drug for Sickle-Cell Disease",
+   "quoteProb": 0.7295468324128739,
+   "supQuote": "FDA Approves World’s First Crispr Gene-Editing Drug for Sickle-Cell Disease",
+   "refQuote": "One of the companies co-founded by Charpentier was Switzerland’s Crispr Therapeutics, co-developer of Casgevy.The scientists shared the Nobel Prize in Chemistry in 2020 for their development of Crispr.",
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "FDA Approves World’s First Crispr Gene-Editing Drug for Sickle-Cell Disease",
+   "url": "https://www.livemint.com/news/world/fda-approves-world-s-first-crispr-gene-editing-drug-for-sickle-cell-disease-11702059507481.html",
+   "date": "Fri, 08 Dec 2023 10:30:00 GMT",
+   "words": 1088,
+   "maxSim": 0.7163889158405924,
+   "allSents": [
+    {
+     "text": "“It almost changes the way we define a medicine.”Casgevy is a first step in bringing Crispr-based treatments to patients.",
+     "entail": 0.005271185832319446,
+     "contradict": 0.007125539270678384,
+     "sim": 0.7163889158405924
+    },
+    {
+     "text": "FDA Approves World’s First Crispr Gene-Editing Drug for Sickle-Cell Disease",
+     "entail": 0.8265065044907502,
+     "contradict": 0.005506541442074636,
+     "sim": 0.6089405708934302
+    },
+    {
+     "text": "One of the companies co-founded by Charpentier was Switzerland’s Crispr Therapeutics, co-developer of Casgevy.The scientists shared the Nobel Prize in Chemistry in 2020 for their development of Crispr.",
+     "entail": 0.0003054892034162832,
+     "contradict": 0.765151808402572,
+     "sim": 0.5828793925955673
+    },
+    {
+     "text": "They eventually developed a way to use Crispr to deactivate that gene, allowing for fetal hemoglobin production to restart and provide a substitute for the patient’s dysfunctional adult hemoglobin.Boston Children’s Hospital licensed its researchers’ patents to Crispr Therapeutics.“How quickly it’s been able to move from just basic science in the lab into a therapy that can hopefully help lots of people is really amazing,” said Dr.",
+     "entail": 0.0005534319779209979,
+     "contradict": 0.0026866539717269257,
+     "sim": 0.5633968630149899
+    },
+    {
+     "text": "Unlike Crispr drugs in development, it gene-edits a patient’s cells in a lab, rather than inside a patient’s body.Editing cells outside of the body helps ensure that the therapy doesn’t accidentally make changes to other genes that aren’t involved in the disease.",
+     "entail": 0.001042152815825343,
+     "contradict": 0.013224421975109568,
+     "sim": 0.48168884284359936
+    },
+    {
+     "text": "The technology’s use spread across research labs.Soon after the seminal Crispr paper was published, scientists at Boston Children’s Hospital started using the technology in their sickle-cell research.The Boston Children’s researchers had earlier identified a gene that suppresses the production of a form of hemoglobin that is produced when babies are in the womb.",
+     "entail": 0.0011276087202265225,
+     "contradict": 0.004452400848569273,
+     "sim": 0.46674990528525917
+    },
+    {
+     "text": "But it is harder on patients, including requiring them to undergo several days of high-dose chemotherapy to make room for the modified cells.Casgevy’s use, at least initially, will likely be limited.",
+     "entail": 0.0008561406710943648,
+     "contradict": 0.0015124524213486036,
+     "sim": 0.38917968731687524
+    }
+   ]
+  },
+  {
+   "support": 0.43892166465946086,
+   "refute": 0.0659653645091757,
+   "stance": "neutral",
+   "quote": "Casgevy of Vertex Pharma & CRISPR Therapeutics receives CHMP’s positive opinion; expects final approval in Feb 2024",
+   "quoteProb": 0.5831577031368129,
+   "supQuote": "Casgevy of Vertex Pharma & CRISPR Therapeutics receives CHMP’s positive opinion; expects final approval in Feb 2024",
+   "refQuote": "Casgevy of Vertex Pharma & CRISPR Therapeutics receives CHMP’s positive opinion; expects final approval in Feb 2024",
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Pharmabiz",
+   "title": "Casgevy of Vertex Pharma & CRISPR Therapeutics receives CHMP’s positive opinion; expects final approval in Feb 2024",
+   "url": "https://www.pharmabiz.com/ArticleDetails.aspx?aid=165269&sid=2",
+   "date": "Tue, 19 Dec 2023 07:30:00 GMT",
+   "words": 447,
+   "maxSim": 0.6269700025531718,
+   "allSents": [
+    {
+     "text": "Casgevy of Vertex Pharma & CRISPR Therapeutics receives CHMP’s positive opinion; expects final approval in Feb 2024",
+     "entail": 0.6242321757473546,
+     "contradict": 0.0991795009589536,
+     "sim": 0.6269700025531718
+    },
+    {
+     "text": "The gene therapy utilizes Jennifer Doudna’s Nobel Prize-winning CRISPR/Cas9 technology.",
+     "entail": 0.0071005264793985775,
+     "contradict": 0.0014824976145633715,
+     "sim": 0.6062790112678864
+    },
+    {
+     "text": "Casgevy was approved by the US FDA on December 8th for the treatment of sickle cell disease (SCD).",
+     "entail": 0.0003187641219032187,
+     "contradict": 0.001213456531171453,
+     "sim": 0.6060789870973583
+    },
+    {
+     "text": "European Medicines Agency committee has endorsed Vertex Pharmaceuticals and CRISPR Therapeutics’ Casgevy, a CRISPR/Cas9 genome-edited cell therapy, for the treatment of sickle cell disease (SCD) and transfusion - dependent beta thalassemia in Europe in patients 12 years and older with recurrent vaso-occlusive crises (VOCs).",
+     "entail": 0.007082177117305144,
+     "contradict": 0.114445396035302,
+     "sim": 0.5735832223910364
+    },
+    {
+     "text": "Casgevy is a first-in-class treatment that offers the potential of a one-time transformative therapy for eligible patients with sickle cell disease,” said Reshma Kewalramani, Chief Executive Officer and President of Vertex.",
+     "entail": 0.0003828097227051312,
+     "contradict": 0.0014141718780521148,
+     "sim": 0.44862225158921815
+    },
+    {
+     "text": "Gene therapies are complex and expensive.The high cost is cause for concern for European patients.",
+     "entail": 0.0002894740114984212,
+     "contradict": 0.0015603340589595074,
+     "sim": 0.3622702157221893
+    },
+    {
+     "text": "After bluebird bio’s gene therapy for transfusion-dependent beta thalassemia (TDT) was approved in 2019, the company ended up pulling out of the European market in 2021 due to government negotiators lowballing on the therapy’s pricing.",
+     "entail": 0.00024514394561826503,
+     "contradict": 0.9828682705315284,
+     "sim": 0.3604273148132251
+    }
+   ]
+  },
+  {
+   "support": 0.5473577886064336,
+   "refute": 0.10813932405854797,
+   "stance": "supports",
+   "quote": "Casgevy works outside the body, lonvo-z inside itCasgevy, developed jointly by Vertex Pharmaceuticals and CRISPR Therapeutics, became the world's first approved CRISPR therapy in Britain in November 2023.",
+   "quoteProb": 0.634452626968194,
+   "supQuote": "Casgevy works outside the body, lonvo-z inside itCasgevy, developed jointly by Vertex Pharmaceuticals and CRISPR Therapeutics, became the world's first approved CRISPR therapy in Britain in November 2023.",
+   "refQuote": "If approved, it would become the world's first CRISPR-based gene-editing therapy that works directly inside the patient's body — roughly 15 years after research published in 2012 showed that CRISPR-Cas9 could be used to edit DNA.1.",
+   "read": true,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "en.sedaily",
+   "title": "World's First In-Body CRISPR Therapy Faces FDA Decision in March",
+   "url": "https://en.sedaily.com/business/2026/11/24/worlds-first-in-body-crispr-therapy-faces-fda-decision-in",
+   "date": "Mon, 23 Nov 2026 23:00:00 GMT",
+   "words": 929,
+   "maxSim": 0.7445849283491326,
+   "allSents": [
+    {
+     "text": "Casgevy works outside the body, lonvo-z inside itCasgevy, developed jointly by Vertex Pharmaceuticals and CRISPR Therapeutics, became the world's first approved CRISPR therapy in Britain in November 2023.",
+     "entail": 0.634452626968194,
+     "contradict": 0.04678474144393098,
+     "sim": 0.7445849283491326
+    },
+    {
+     "text": "If approved, it would become the world's first CRISPR-based gene-editing therapy that works directly inside the patient's body — roughly 15 years after research published in 2012 showed that CRISPR-Cas9 could be used to edit DNA.1.",
+     "entail": 0.0006660762091225074,
+     "contradict": 0.12276158060208238,
+     "sim": 0.700885231281374
+    },
+    {
+     "text": "World's First In-Body CRISPR Therapy Faces FDA Decision in March",
+     "entail": 0.28607327352115214,
+     "contradict": 0.11259094298626685,
+     "sim": 0.6537794079388715
+    },
+    {
+     "text": "Vertex reported third-quarter Casgevy revenue of $99 million this year, about 5.8 times the $17 million it posted a year earlier.Approval of lonvo-z would, for the first time, open a path for patients to receive a CRISPR therapy that works directly inside the body, without the step of removing and editing their cells.",
+     "entail": 0.05618209635039642,
+     "contradict": 0.017604000913671154,
+     "sim": 0.561613149218436
+    },
+    {
+     "text": "How big will the CRISPR therapy market get?Market research firm Fortune Business Insights estimates the global CRISPR therapy market at $116 million in 2025.",
+     "entail": 0.0005627972160989459,
+     "contradict": 0.009649127097471599,
+     "sim": 0.5296055545305685
+    },
+    {
+     "text": "CRISPR Therapeutics is evaluating in-body editing candidates in Phase 1 trials aimed at lowering high LDL cholesterol or triglycerides.",
+     "entail": 0.0606982289388508,
+     "contradict": 0.004031256429350748,
+     "sim": 0.5064368022023942
+    },
+    {
+     "text": "An AI-generated image depicting CRISPR gene-editing scissors targeting a specific site on the DNA double helix.",
+     "entail": 0.005115520322816388,
+     "contradict": 0.21466142910167524,
+     "sim": 0.4896395498918247
+    }
+   ]
+  },
+  {
+   "support": 0.48614753692598617,
+   "refute": 0.2805242879429374,
+   "stance": "supports",
+   "quote": "The therapy, called exagamglogene autotemcel or exa-cel, uses new gene editing CRISPR technology, and is the first-of-its-kind product to reach the FDA for an approval decision.",
+   "quoteProb": 0.5878135103345288,
+   "supQuote": "The therapy, called exagamglogene autotemcel or exa-cel, uses new gene editing CRISPR technology, and is the first-of-its-kind product to reach the FDA for an approval decision.",
+   "refQuote": "Reuters Updated On Oct 28, 2023 at 01:09 PM IST Bengaluru: The US Food and Drug Administration's staff reviewers on Friday asked the regulator's advisory panel to consider the need for additional studies for Vertex Pharmaceuticals and CRISPR Therapeutics' sickle cell disease gene therapy.",
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ETHealthworld",
+   "title": "US FDA advisers to determine need for more studies of Vertex/CRISPR gene therapy",
+   "url": "https://health.economictimes.indiatimes.com/news/pharma/pharma-industry/us-fda-advisers-to-determine-need-for-more-studies-of-vertex/crispr-gene-therapy/104775153",
+   "date": "Sat, 28 Oct 2023 00:39:00 GMT",
+   "words": 355,
+   "maxSim": 0.6309717734075196,
+   "allSents": [
+    {
+     "text": "US FDA advisers to determine need for more studies of Vertex/CRISPR gene therapy",
+     "entail": 0.19156426903831225,
+     "contradict": 0.2972201347660588,
+     "sim": 0.6309717734075196
+    },
+    {
+     "text": "Reuters Updated On Oct 28, 2023 at 01:09 PM IST Bengaluru: The US Food and Drug Administration's staff reviewers on Friday asked the regulator's advisory panel to consider the need for additional studies for Vertex Pharmaceuticals and CRISPR Therapeutics' sickle cell disease gene therapy.",
+     "entail": 0.10751308866046105,
+     "contradict": 0.6058707915688292,
+     "sim": 0.5707054476627567
+    },
+    {
+     "text": "The therapy, called exagamglogene autotemcel or exa-cel, uses new gene editing CRISPR technology, and is the first-of-its-kind product to reach the FDA for an approval decision.",
+     "entail": 0.8360842672209252,
+     "contradict": 0.0010471606595911646,
+     "sim": 0.5460693696592692
+    },
+    {
+     "text": "Shares of CRISPR Therapeutics and Vertex were flat in early trading.",
+     "entail": 0.004538115824603343,
+     "contradict": 0.005718590339530297,
+     "sim": 0.48421579553589084
+    },
+    {
+     "text": "Vertex and CRISPR Therapeutics are seeking to gain approval for the therapy to treat the inherited red-blood-cell disorder that causes the cells to become sickle-shaped due to abnormal levels of hemoglobin in the body.",
+     "entail": 0.0002261774104032107,
+     "contradict": 0.654063432283576,
+     "sim": 0.48396716073608453
+    },
+    {
+     "text": "The FDA's reviewers said this type of gene editing raises concerns about \"off-target\" unintended genomic alterations, and can potentially cause other side effects.",
+     "entail": 0.002433689527368871,
+     "contradict": 0.022063601785626084,
+     "sim": 0.3866190888639043
+    },
+    {
+     "text": "He said the FDA's concerns appeared benign and expects additional studies only after the therapy is approved.",
+     "entail": 0.0005787263629038335,
+     "contradict": 0.0011108469970074755,
+     "sim": 0.3333279410529014
+    }
+   ]
+  },
+  {
+   "support": 0.24719922366072494,
+   "refute": 0.00038466816326058497,
+   "stance": "neutral",
+   "quote": "It also can lead to strokes and organ failure.U.S.-listed shares of CRISPR therapeutics were up 1.6%, while Vertex Pharmaceuticals stock was down 1.4%.",
+   "quoteProb": 0.32880799560175134,
+   "supQuote": "It also can lead to strokes and organ failure.U.S.-listed shares of CRISPR therapeutics were up 1.6%, while Vertex Pharmaceuticals stock was down 1.4%.",
+   "refQuote": "It also can lead to strokes and organ failure.U.S.-listed shares of CRISPR therapeutics were up 1.6%, while Vertex Pharmaceuticals stock was down 1.4%.",
+   "read": true,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "US approves two gene therapies for sickle cell disease",
+   "url": "https://www.thehindu.com/sci-tech/health/us-approves-two-gene-therapies-for-sickle-cell-disease/article67621352.ece",
+   "date": "Sat, 09 Dec 2023 03:37:00 GMT",
+   "words": 524,
+   "maxSim": 0.4492328335171529,
+   "allSents": [
+    {
+     "text": "It also can lead to strokes and organ failure.U.S.-listed shares of CRISPR therapeutics were up 1.6%, while Vertex Pharmaceuticals stock was down 1.4%.",
+     "entail": 0.7711627243704737,
+     "contradict": 0.005263508418161025,
+     "sim": 0.4492328335171529
+    },
+    {
+     "text": "The cells are then sent to manufacturing facilities where they are edited using CRISPR/Cas9 technology.",
+     "entail": 0.006962270703068143,
+     "contradict": 0.0009086110806961604,
+     "sim": 0.4192883440757356
+    },
+    {
+     "text": "US approves two gene therapies for sickle cell disease",
+     "entail": 0.0041759207049743554,
+     "contradict": 0.002465879663644372,
+     "sim": 0.3821994226630325
+    }
+   ]
+  },
+  {
+   "support": 0.7368733796764828,
+   "refute": 0.47523892583376265,
+   "stance": "supports",
+   "quote": "Vertex Pharmaceuticals and CRISPR Therapeutics made history last month by gaining approval for the first CRISPR-based drug, exagamglogene autotemcel (Casgevy).",
+   "quoteProb": 0.7655947510682222,
+   "supQuote": "Vertex Pharmaceuticals and CRISPR Therapeutics made history last month by gaining approval for the first CRISPR-based drug, exagamglogene autotemcel (Casgevy).",
+   "refQuote": "In November 2023, Casgevy secured the first approval for a CRISPR-based drug from the UK’s Medicines and Healthcare products Regulatory Agency (MHRA) for the treatment of sickle cell disease and beta thalassemia.",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "Casgevy approval unlikely to be followed up by another CRISPR drug in near future, says GlobalData",
+   "url": "https://www.financialexpress.com/business/healthcare-casgevy-approval-unlikely-to-be-followed-up-by-another-crispr-drug-in-near-future-says-globaldata-3349959/",
+   "date": "Thu, 28 Dec 2023 17:30:00 GMT",
+   "words": 515,
+   "maxSim": 0.7508722944734032,
+   "allSents": [
+    {
+     "text": "In November 2023, Casgevy secured the first approval for a CRISPR-based drug from the UK’s Medicines and Healthcare products Regulatory Agency (MHRA) for the treatment of sickle cell disease and beta thalassemia.",
+     "entail": 0.15243776813225268,
+     "contradict": 0.6243703151848219,
+     "sim": 0.7508722944734032
+    },
+    {
+     "text": "Casgevy approval unlikely to be followed up by another CRISPR drug in near future, says GlobalData",
+     "entail": 0.6507092655012643,
+     "contradict": 0.02144135372585832,
+     "sim": 0.7115060695041828
+    },
+    {
+     "text": "It will be interesting to see how the success of Casgevy impacts CRISPR research and drug development as time progresses.”",
+     "entail": 0.008510031243904877,
+     "contradict": 0.001200694372235956,
+     "sim": 0.6999580092729762
+    },
+    {
+     "text": "Casgevy was developed following a 2015 partnership between Vertex Pharmaceuticals and CRISPR Therapeutics.",
+     "entail": 0.0005419525489977573,
+     "contradict": 0.03308464085950165,
+     "sim": 0.6724865652811359
+    },
+    {
+     "text": "Casgevy was developed following a 2015 partnership between Vertex Pharmaceuticals and CRISPR Therapeutics.",
+     "entail": 0.0005419525489977573,
+     "contradict": 0.03308464085950165,
+     "sim": 0.6724865652811359
+    },
+    {
+     "text": "Currently, Casgevy is the only marketed CRISPR drug, as well as the only CRISPR drug featuring in pre-registration and Phase III stages of development.",
+     "entail": 0.17890576381869847,
+     "contradict": 0.0037571086047119987,
+     "sim": 0.6468555619596937
+    },
+    {
+     "text": "Vertex Pharmaceuticals and CRISPR Therapeutics made history last month by gaining approval for the first CRISPR-based drug, exagamglogene autotemcel (Casgevy).",
+     "entail": 0.8059144971462069,
+     "contradict": 0.0011113162774786473,
+     "sim": 0.6324895678421646
+    }
+   ]
+  },
+  {
+   "support": 0.6832012261336078,
+   "refute": 0.005577205317291833,
+   "stance": "supports",
+   "quote": "Casgevy is the first FDA-approved therapy utilising CRISPR/Cas9, a type of genome editing technology.",
+   "quoteProb": 0.8312106885961631,
+   "supQuote": "Casgevy is the first FDA-approved therapy utilising CRISPR/Cas9, a type of genome editing technology.",
+   "refQuote": "Casgevy, a cell-based gene therapy, is approved for the treatment of sickle cell disease in patients 12 years of age and older with recurrent vaso-occlusive crises, the FDA announced in a statement.",
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "US FDA approves two gene therapies to treat patients with sickle cell disease",
+   "url": "https://timesofindia.indiatimes.com/world/us/us-fda-approves-two-gene-therapies-to-treat-patients-with-sickle-cell-disease/articleshow/105852390.cms",
+   "date": "Sat, 09 Dec 2023 00:05:00 GMT",
+   "words": 403,
+   "maxSim": 0.8102266930166261,
+   "allSents": [
+    {
+     "text": "Casgevy is the first FDA-approved therapy utilising CRISPR/Cas9, a type of genome editing technology.",
+     "entail": 0.8312106885961631,
+     "contradict": 0.003245986179778599,
+     "sim": 0.8102266930166261
+    },
+    {
+     "text": "Casgevy, a cell-based gene therapy, is approved for the treatment of sickle cell disease in patients 12 years of age and older with recurrent vaso-occlusive crises, the FDA announced in a statement.",
+     "entail": 0.0033923264005666365,
+     "contradict": 0.007794895494643786,
+     "sim": 0.6645553645008794
+    },
+    {
+     "text": "US FDA approves two gene therapies to treat patients with sickle cell disease",
+     "entail": 0.0014585999737134966,
+     "contradict": 0.0022560798959052044,
+     "sim": 0.4396943300934685
+    },
+    {
+     "text": "WASHINGTON: The US Food and Drug Administration approved two gene therapies for the treatment of sickle cell disease (SCD) in patients aged 12 years and above.",
+     "entail": 0.0005760893646262942,
+     "contradict": 0.0013971782897858772,
+     "sim": 0.41834070397617856
+    },
+    {
+     "text": "Lyfgenia is a cell-based gene therapy that uses a lentiviral vector for genetic modification and is approved for the treatment of patients aged 12 years and above with sickle cell disease and a history of vaso-occlusive events, according to FDA statement.",
+     "entail": 0.8172950861599887,
+     "contradict": 0.00986856462562484,
+     "sim": 0.4024238307297165
+    }
+   ]
+  },
+  {
+   "support": 0.3274648478670836,
+   "refute": 0.13325429281734102,
+   "stance": "neutral",
+   "quote": "Casgevy becomes first CRISPR drug to get approval",
+   "quoteProb": 0.41811836379838485,
+   "supQuote": "Casgevy becomes first CRISPR drug to get approval",
+   "refQuote": "Read More Casgevy, Vertex Pharmaceuticals and CRISPR Therapeutics’ drug to treat sickle cell disease and β-thalassemia, has become the first CRISPR-based medicine in the world to be approved.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "C&EN",
+   "title": "Casgevy becomes first CRISPR drug to get approval",
+   "url": "https://cen.acs.org/pharmaceuticals/Casgevy-becomes-first-CRISPR-drug/101/i39",
+   "date": "Wed, 22 Nov 2023 16:00:00 GMT",
+   "words": 114,
+   "maxSim": 0.6914293929058521,
+   "allSents": [
+    {
+     "text": "Casgevy becomes first CRISPR drug to get approval",
+     "entail": 0.41811836379838485,
+     "contradict": 0.0036071389804682038,
+     "sim": 0.6914293929058521
+    },
+    {
+     "text": "Read More Casgevy, Vertex Pharmaceuticals and CRISPR Therapeutics’ drug to treat sickle cell disease and β-thalassemia, has become the first CRISPR-based medicine in the world to be approved.",
+     "entail": 0.055504300073179774,
+     "contradict": 0.20907793679457498,
+     "sim": 0.6733761178148017
+    },
+    {
+     "text": "The UK Medicines and Healthcare Products Regulatory Agency approved Casgevy for patients on Nov.",
+     "entail": 0.0005554138252072699,
+     "contradict": 0.005020731391589916,
+     "sim": 0.4990505366664856
+    },
+    {
+     "text": "Casgevy works by editing blood stem cells to restart making fetal hemoglobin.",
+     "entail": 0.00103608164326047,
+     "contradict": 0.0011012312157645532,
+     "sim": 0.47241681072285996
+    }
+   ]
+  },
+  {
+   "support": 0.2740470045704435,
+   "refute": 0.15171006618585497,
+   "stance": "neutral",
+   "quote": "(REUTERS)The United Kingdom’s drug regulator has approved the world's first gene therapy treatment for sickle cell disease and thalassemia.The Medicines and Healthcare Regulatory Agency on Thursday said that it approved Casgevy for patients with sickle cell disease and thalassemia who are 12 years old and over.Casgevy is made by Vertex Pharmaceuticals (Europe) Ltd. and CRISPR Therapeutics.",
+   "quoteProb": 0.28685985298944616,
+   "supQuote": "(REUTERS)The United Kingdom’s drug regulator has approved the world's first gene therapy treatment for sickle cell disease and thalassemia.The Medicines and Healthcare Regulatory Agency on Thursday said that it approved Casgevy for patients with sickle cell disease and thalassemia who are 12 years old and over.Casgevy is made by Vertex Pharmaceuticals (Europe) Ltd. and CRISPR Therapeutics.",
+   "refQuote": "(REUTERS)The United Kingdom’s drug regulator has approved the world's first gene therapy treatment for sickle cell disease and thalassemia.The Medicines and Healthcare Regulatory Agency on Thursday said that it approved Casgevy for patients with sickle cell disease and thalassemia who are 12 years old and over.Casgevy is made by Vertex Pharmaceuticals (Europe) Ltd. and CRISPR Therapeutics.",
+   "read": true,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Britain approves world's first gene therapy Casgevy for sickle cell disease and thalassemia",
+   "url": "https://www.livemint.com/science/health/britain-approves-worlds-first-gene-therapy-casgevy-for-sickle-cell-disease-and-thalassemia-11700133017581.html",
+   "date": "Thu, 16 Nov 2023 03:59:00 GMT",
+   "words": 363,
+   "maxSim": 0.6760367048450286,
+   "allSents": [
+    {
+     "text": "(REUTERS)The United Kingdom’s drug regulator has approved the world's first gene therapy treatment for sickle cell disease and thalassemia.The Medicines and Healthcare Regulatory Agency on Thursday said that it approved Casgevy for patients with sickle cell disease and thalassemia who are 12 years old and over.Casgevy is made by Vertex Pharmaceuticals (Europe) Ltd. and CRISPR Therapeutics.",
+     "entail": 0.28685985298944616,
+     "contradict": 0.21190947944153982,
+     "sim": 0.6760367048450286
+    },
+    {
+     "text": "The UK drug regulator says it approved Casgevy for patients with sickle cell disease and thalassemia who are 12 years old and overCasgevy is made by Vertex Pharmaceuticals (Europe) Ltd. and CRISPR Therapeutics.",
+     "entail": 0.27205430353142374,
+     "contradict": 0.00909333289520942,
+     "sim": 0.6031121349277885
+    },
+    {
+     "text": "Britain approves world's first gene therapy Casgevy for sickle cell disease and thalassemia",
+     "entail": 0.0014766810199438479,
+     "contradict": 0.2854445688497639,
+     "sim": 0.4875516965546577
+    }
+   ]
+  },
+  {
+   "support": 0.010474613701006977,
+   "refute": 0.0008908999513954677,
+   "stance": "neutral",
+   "quote": "FDA Expands Use of First Sickle Cell Disease Gene Therapy for Children as Young as 2 Years.",
+   "quoteProb": 0.013966151601342637,
+   "supQuote": "FDA Expands Use of First Sickle Cell Disease Gene Therapy for Children as Young as 2 Years.",
+   "refQuote": "FDA Expands Use of First Sickle Cell Disease Gene Therapy for Children as Young as 2 Years.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Ophthalmology Advisor",
+   "title": "FDA Expands Use of First Sickle Cell Disease Gene Therapy for Children as Young as 2 Years",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ0lNRWM1WnVKZ3E5RnNCU1kzSHFtaDBLVG9zWTlTcHBRN2E3MllwOFV3eVhfbmd5YWZFa01XckVjaFFGbXB0WWpocXl6LXVmYWpOZ2NoQXJnS3F2bDdDWGJSRTQwM3NfRGtwLWNVdmdsQXdSc1NpWTdwMVZCc1VVelVuMmpTX05GcmJJb0ZCeGtnck9pZmprczhCam56TkRraFpSd2ZVaWtLV1Z2Tkpwek8xU3B3dnNCMFFvd1VZWjVCOC1DUnFBQ3k1MGVJQQ?oc=5",
+   "date": "Thu, 09 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44527056544828925,
+   "allSents": [
+    {
+     "text": "FDA Expands Use of First Sickle Cell Disease Gene Therapy for Children as Young as 2 Years.",
+     "entail": 0.033648613161142524,
+     "contradict": 0.014101781034041387,
+     "sim": 0.44527056544828925
+    }
+   ]
+  },
+  {
+   "support": 0.00037166686945194034,
+   "refute": 0.00020376027550668755,
+   "stance": "neutral",
+   "quote": "FDA Expands Casgevy Approval to Children as Young as 2 Years With Sickle Cell Disease or Transfusion-Dependent β-Thalassemia.",
+   "quoteProb": 0.0004955558259359204,
+   "supQuote": "FDA Expands Casgevy Approval to Children as Young as 2 Years With Sickle Cell Disease or Transfusion-Dependent β-Thalassemia.",
+   "refQuote": "FDA Expands Casgevy Approval to Children as Young as 2 Years With Sickle Cell Disease or Transfusion-Dependent β-Thalassemia.",
+   "read": false,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Pharmacy Times",
+   "title": "FDA Expands Casgevy Approval to Children as Young as 2 Years With Sickle Cell Disease or Transfusion-Dependent β-Thalassemia",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTEVaOGxxZ3lYOW01cF9CT1VwQTZ3UUN2cWh0Z3FSX0UxeXVzNmZqWDgzZkNoVUpmLV9ENnVyYnRVU3RJZnVQMG1vYTJaVHFwU3NMV29PekxhR0hMSTM5WGxNTC1kUndJcmRva2ZzWGhFa2lDMU9fOGxFOTV2VWZ2NHdXQ1gwLW9VTVZ1T04xZnk5czR4dVl3LUt0SnVsU3hCWTlqakFBNFdndVJ3MVJKRWhMU2x4VW53bEpRYVFJdFRDb0M0S3I0REduUklGdUQ5Sm4wM3cxb1FvVHJtLV82eG0waW5jQ21oWGJlcXg2RQ?oc=5",
+   "date": "Mon, 06 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.468087877355713,
+   "allSents": [
+    {
+     "text": "FDA Expands Casgevy Approval to Children as Young as 2 Years With Sickle Cell Disease or Transfusion-Dependent β-Thalassemia.",
+     "entail": 0.0010318682215881825,
+     "contradict": 0.001694899311104486,
+     "sim": 0.468087877355713
+    }
+   ]
+  },
+  {
+   "support": 0.22187214025107554,
+   "refute": 0.07008747831717733,
+   "stance": "neutral",
+   "quote": "Intellia's 'Lonvo-Z' Enters FDA Priority Review — Bids to Become World's First In Vivo CRISPR Therapy.",
+   "quoteProb": 0.2958295203347674,
+   "supQuote": "Intellia's 'Lonvo-Z' Enters FDA Priority Review — Bids to Become World's First In Vivo CRISPR Therapy.",
+   "refQuote": "Intellia's 'Lonvo-Z' Enters FDA Priority Review — Bids to Become World's First In Vivo CRISPR Therapy.",
+   "read": false,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "BigGo Finance",
+   "title": "Intellia's 'Lonvo-Z' Enters FDA Priority Review — Bids to Become World's First In Vivo CRISPR Therapy",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zVHhQc1dYNHl4MnJDQ1ptd2xXRi1RSHlGOUpqRjZqWk5BSHFHdVBTR0Q4Uk1rX29sWjUtcjlNbnhOWnpGRUcyVUFkMW54dERIWkd4VnpSdlU0UnNkNWNhQVdTMjRRZWppcTg3emFXenZQS2dCV0E?oc=5",
+   "date": "Tue, 08 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5208584133436136,
+   "allSents": [
+    {
+     "text": "Intellia's 'Lonvo-Z' Enters FDA Priority Review — Bids to Become World's First In Vivo CRISPR Therapy.",
+     "entail": 0.4688086387548187,
+     "contradict": 0.2779638346218949,
+     "sim": 0.5208584133436136
+    }
+   ]
+  },
+  {
+   "support": 0.0004907322425145064,
+   "refute": 0.0012428306629600075,
+   "stance": "neutral",
+   "quote": "All the new drugs approved in 2023: Alzheimer's and gene therapy cap a five-year high.",
+   "quoteProb": 0.0016571075506133432,
+   "supQuote": "All the new drugs approved in 2023: Alzheimer's and gene therapy cap a five-year high.",
+   "refQuote": "All the new drugs approved in 2023: Alzheimer's and gene therapy cap a five-year high.",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Endpoints News",
+   "title": "All the new drugs approved in 2023: Alzheimer's and gene therapy cap a five-year high",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXZqNGpzZzNnSHZ4TDNONkNDUGJTNU1DRkRIMmhEa1puM0FiTDJDZjE0NzdOSkIwbTRfUlhJQ01wUHA5VXdMT0F4UktlZVlkc3FzTVlvLWNiYy1HMGxnSXl2TUZqamZYa0ZRNVNFblh4Y2J5WXJHRGJ5TGgtS1pBT1NDanZwY1pVdlJoMkxMSEV5RlU?oc=5",
+   "date": "Fri, 10 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5749814953335781,
+   "allSents": [
+    {
+     "text": "All the new drugs approved in 2023: Alzheimer's and gene therapy cap a five-year high.",
+     "entail": 0.0008328137846595623,
+     "contradict": 0.0032076878863117717,
+     "sim": 0.5749814953335781
+    }
+   ]
+  },
+  {
+   "support": 0.005210204480104986,
+   "refute": 0.0038653625621955065,
+   "stance": "neutral",
+   "quote": "FDA to decide by March on approval for 1-time gene-editing treatment for HAE.",
+   "quoteProb": 0.006946939306806648,
+   "supQuote": "FDA to decide by March on approval for 1-time gene-editing treatment for HAE.",
+   "refQuote": "FDA to decide by March on approval for 1-time gene-editing treatment for HAE.",
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Angioedema News",
+   "title": "FDA to decide by March on approval for 1-time gene-editing treatment for HAE",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGJ0ZEpVWFhocVZraWp4Sml2RG4zM0dyUzRpWUpMaUUyaWVWazJJWm5yanFUR2EybU5jLXZZSjNpZjl4aDhnUWx3YTZURnE1MGJuS3hqTjBHYTg3TERiX2liMjB5Z01OeFRJYXJLdWNtbDgwWnQ0SGdiTTd2Qksycmd2Q2ZJS3RtZVN5ZVBIM3JRSHhEaEc5MVhzbk9aQXNQUkZmODdR?oc=5",
+   "date": "Thu, 10 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4882385552041745,
+   "allSents": [
+    {
+     "text": "FDA to decide by March on approval for 1-time gene-editing treatment for HAE.",
+     "entail": 0.01291674149721909,
+     "contradict": 0.02265793905295957,
+     "sim": 0.4882385552041745
+    }
+   ]
+  },
+  {
+   "support": 0.00013875684192269044,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "4 Gene-Editing Biotech Stocks Worth Watching for Long-Term Gains.",
+   "quoteProb": 0.00018500912256358727,
+   "supQuote": "4 Gene-Editing Biotech Stocks Worth Watching for Long-Term Gains.",
+   "refQuote": "4 Gene-Editing Biotech Stocks Worth Watching for Long-Term Gains.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TradingView",
+   "title": "4 Gene-Editing Biotech Stocks Worth Watching for Long-Term Gains",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdTVUSS0ybjMxaW1fY0M3NEpUWV85ekZoRHNBLW5KaEtwWHVMdVRmRk55ZHJNUXlsbnQ3b2d0aTNzMDB2VGRpcVZQbHdIa0xxMVNfMmFEaE81WmlKQUpmTXM3SDEza2JLZDdsZi1sckxYdC1mRjdscGY4X0Q5QkhaeC1ORzQ0UzZtOXJKdnRrNFBkVWRsWXV3QUJlTXhGcXRGblF6dWxWYlVYYy1qdm1fbk9Fb3J3V2F0eGQ4Rg?oc=5",
+   "date": "Mon, 24 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.33986223710467833,
+   "allSents": [
+    {
+     "text": "4 Gene-Editing Biotech Stocks Worth Watching for Long-Term Gains.",
+     "entail": 0.0016244244578449895,
+     "contradict": 0.018193799971853778,
+     "sim": 0.33986223710467833
+    }
+   ]
+  },
+  {
+   "support": 0.0048585171530889145,
+   "refute": 0.03113067816315181,
+   "stance": "neutral",
+   "quote": "From CRISPR to Casgevy: the next generation of gene editing.",
+   "quoteProb": 0.04150757088420241,
+   "supQuote": "From CRISPR to Casgevy: the next generation of gene editing.",
+   "refQuote": "From CRISPR to Casgevy: the next generation of gene editing.",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Pharma Letter",
+   "title": "From CRISPR to Casgevy: the next generation of gene editing",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVWJNT09EVG8yTkJGZU05NzRGR01WaWtDSXNNNi16U0xEVjFFa0t2QXQxVUJXRlpDLTNEWm1xclVHclJWVWVaYkdyQnBqbmJPWUlraW9oV2dUcFBPd2M3VDRSSFFQYlZoWjlLeTRsOGN3QzJsYU80eWIwWExPaFhZZHVXQm1TWUlDaXpLam9SeFlYd0Yyb2N0WHVjV1VKTzMy?oc=5",
+   "date": "Thu, 15 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6921114940239125,
+   "allSents": [
+    {
+     "text": "From CRISPR to Casgevy: the next generation of gene editing.",
+     "entail": 0.00647802287078522,
+     "contradict": 0.045761651156736693,
+     "sim": 0.6921114940239125
+    }
+   ]
+  },
+  {
+   "support": 0.0004227506458613846,
+   "refute": 0.00048069604427889155,
+   "stance": "neutral",
+   "quote": "Casgevy, the first FDA-approved therapy ...",
+   "quoteProb": 0.0005347961994488619,
+   "supQuote": "Casgevy, the first FDA-approved therapy ...",
+   "refQuote": "Casgevy, the first FDA-approved therapy ...",
+   "read": false,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "US FDA approves two gene therapies to treat patients with sickle cell disease",
+   "url": "https://timesofindia.indiatimes.com/world/us/us-fda-approves-two-gene-therapies-to-treat-patients-with-sickle-cell-disease/articleshow/105852390.cms",
+   "date": "Thu, 18 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6360753267009008,
+   "allSents": [
+    {
+     "text": "Casgevy, the first FDA-approved therapy ...",
+     "entail": 0.00046700108805731815,
+     "contradict": 0.0007425135589716994,
+     "sim": 0.6360753267009008
+    },
+    {
+     "text": "The US Food and Drug Administration (FDA) has approved two gene therapies for the treatment of sickle cell disease (SCD) in patients aged 12 years and above.",
+     "entail": 0.0004702763085188958,
+     "contradict": 0.001442682145240806,
+     "sim": 0.4862090911333422
+    },
+    {
+     "text": "US FDA approves two gene therapies to treat patients with sickle cell disease.",
+     "entail": 0.0008305276052653213,
+     "contradict": 0.0015965038941310901,
+     "sim": 0.44570048451509664
+    }
+   ]
+  },
+  {
+   "support": 0.006793449977193158,
+   "refute": 0.015572197460931327,
+   "stance": "neutral",
+   "quote": "CRISPR Gene Editing Achieves a Functional Cure for Sickle Cell Disease in 96 Percent of Patients — RUBY Trial Results in the New England Journal of Medicine Are Historic.",
+   "quoteProb": 0.020762929947908435,
+   "supQuote": "CRISPR Gene Editing Achieves a Functional Cure for Sickle Cell Disease in 96 Percent of Patients — RUBY Trial Results in the New England Journal of Medicine Are Historic.",
+   "refQuote": "CRISPR Gene Editing Achieves a Functional Cure for Sickle Cell Disease in 96 Percent of Patients — RUBY Trial Results in the New England Journal of Medicine Are Historic.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Medical Daily",
+   "title": "CRISPR Gene Editing Achieves a Functional Cure for Sickle Cell Disease in 96 Percent of Patients — RUBY Trial Results in the New England Journal of Medicine Are Historic",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNXzdUNmN5dHJ6YXF1M253d0ZDTWE1aEk2NE9tVTJob3pheERpa2hEYWczdkJ1QXlRRVpMdFRSLVJudHMyTjRRNk5kWjVSN2J5LTAwbVdxUS1TVjdvcHJLQW82ZHMwblBxX3JwTGJDWGJKaGZjcnptRTkzTWV3M3h1dENVUVliSzlTM1pNMkhaMzU2THEyVElObmxhZ1U2Y0E?oc=5",
+   "date": "Fri, 12 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.544013587694503,
+   "allSents": [
+    {
+     "text": "CRISPR Gene Editing Achieves a Functional Cure for Sickle Cell Disease in 96 Percent of Patients — RUBY Trial Results in the New England Journal of Medicine Are Historic.",
+     "entail": 0.01299221361390971,
+     "contradict": 0.05022739120907336,
+     "sim": 0.544013587694503
+    }
+   ]
+  },
+  {
+   "support": 0.00018432860779794982,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Medicaid Will Cover Sickle Cell Gene Therapy, but Only When It Actually Works for the Patient.",
+   "quoteProb": 0.0002457714770639331,
+   "supQuote": "Medicaid Will Cover Sickle Cell Gene Therapy, but Only When It Actually Works for the Patient.",
+   "refQuote": "Medicaid Will Cover Sickle Cell Gene Therapy, but Only When It Actually Works for the Patient.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Medical Daily",
+   "title": "Medicaid Will Cover Sickle Cell Gene Therapy, but Only When It Actually Works for the Patient",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYjc5TFJXUlFxNU9oLTRWVGJ4c2pfUlZfNUQtbHYxTWVQV3RSTjZzamF0UWliZURTTG84T3ZWLXZfRUFyM0N2ZjdtUGVqUGJCSWN0M0dwZDFZZFRHbUcwcVpMNVI5X0tDUjVVYnpRX25lc2VzOWhQcXFxVVJKbHRNblYxSVkwd0dGRXdmNDlwSDl2dy03S0RCMExfcHJzQQ?oc=5",
+   "date": "Wed, 08 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.34931823155814345,
+   "allSents": [
+    {
+     "text": "Medicaid Will Cover Sickle Cell Gene Therapy, but Only When It Actually Works for the Patient.",
+     "entail": 0.0017441829168380408,
+     "contradict": 0.06522204108216066,
+     "sim": 0.34931823155814345
+    }
+   ]
+  },
+  {
+   "support": 0.0009074921373178428,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "More than 30 people have already used the chip in earlier studies. #Neuralink #FDA #BrainComputerInterface #ALS #ElonMuskhttps://astig.ph/neuralink-link-pivotal-trial-fda-als-2026/",
+   "quoteProb": 0.0009717410749083134,
+   "supQuote": "More than 30 people have already used the chip in earlier studies. #Neuralink #FDA #BrainComputerInterface #ALS #ElonMuskhttps://astig.ph/neuralink-link-pivotal-trial-fda-als-2026/",
+   "refQuote": "30 people already use itThe FDA approved Neuralink's LINK Pivotal Study, the first pivotal trial of an implantable brain-computer interface in the United States, and enrollment for people paralyzed by ALS is open.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@astigdotph: Neuralink’s brain chip reached its first pivotal US trial. 30 people already use itThe FD…",
+   "url": "https://mastodon.social/@astigdotph/117685034423321869",
+   "date": "2026-11-26T22:11:56.099Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.3703146155547532,
+   "allSents": [
+    {
+     "text": "30 people already use itThe FDA approved Neuralink's LINK Pivotal Study, the first pivotal trial of an implantable brain-computer interface in the United States, and enrollment for people paralyzed by ALS is open.",
+     "entail": 0.003557736348518515,
+     "contradict": 0.47460529556716663,
+     "sim": 0.3703146155547532
+    },
+    {
+     "text": "More than 30 people have already used the chip in earlier studies. #Neuralink #FDA #BrainComputerInterface #ALS #ElonMuskhttps://astig.ph/neuralink-link-pivotal-trial-fda-als-2026/",
+     "entail": 0.006110628143944101,
+     "contradict": 0.6042459251429853,
+     "sim": 0.3556586603220117
+    }
+   ]
+  },
+  {
+   "support": 0.0035502327857580415,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years #BreastCancder #BreastCancer #BreastCancerTreatment #fda #FdaApproval #giredestrant #MegaDoctorNews #RioGrandeValley #wilserdly https://megadoctornews.com/fda-approves-first-new-hormone-therapy-for-early-stage-breast-cancer-in-more-than-20-years/",
+   "quoteProb": 0.004054631980465834,
+   "supQuote": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years #BreastCancder #BreastCancer #BreastCancerTreatment #fda #FdaApproval #giredestrant #MegaDoctorNews #RioGrandeValley #wilserdly https://megadoctornews.com/fda-approves-first-new-hormone-therapy-for-early-stage-breast-cancer-in-more-than-20-years/",
+   "refQuote": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years #BreastCancder #BreastCancer #BreastCancerTreatment #fda #FdaApproval #giredestrant #MegaDoctorNews #RioGrandeValley #wilserdly https://megadoctornews.com/fda-approves-first-new-hormone-therapy-for-early-stage-breast-cancer-in-more-than-20-years/",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@megadoctor: FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Year…",
+   "url": "https://mastodon.social/@megadoctor/117667001403625438",
+   "date": "2026-11-23T17:45:54.036Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.37164090072979694,
+   "allSents": [
+    {
+     "text": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years #BreastCancder #BreastCancer #BreastCancerTreatment #fda #FdaApproval #giredestrant #MegaDoctorNews #RioGrandeValley #wilserdly https://megadoctornews.com/fda-approves-first-new-hormone-therapy-for-early-stage-breast-cancer-in-more-than-20-years/",
+     "entail": 0.01980881282488956,
+     "contradict": 0.006933514576926171,
+     "sim": 0.37164090072979694
+    },
+    {
+     "text": "@megadoctor: FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Year….",
+     "entail": 0.01354885554757369,
+     "contradict": 0.021841162832818728,
+     "sim": 0.35262158992460496
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@LluisMontoliu@mastodon.world: ¿Quieres conocer cómo hemos llegado a aprobar #Casgevy, la primera terapia #CRISPR para t…",
+   "url": "https://mastodon.world/@LluisMontoliu/111596731783738023",
+   "date": "2023-12-17T16:36:30.000Z",
+   "score": 1,
+   "words": 0,
+   "maxSim": 0.41810913673380806,
+   "allSents": [
+    {
+     "text": "@LluisMontoliu@mastodon.world: ¿Quieres conocer cómo hemos llegado a aprobar #Casgevy, la primera terapia #CRISPR para t…. ¿Quieres conocer cómo hemos llegado a aprobar #Casgevy, la primera terapia #CRISPR para tratar enfermedades, desde una investigación básica inicial en arqueas de las salinas de Santa Pola?",
+     "entail": 0.0042279682204337315,
+     "contradict": 0.0014340967497540249,
+     "sim": 0.41810913673380806
+    }
+   ]
+  },
+  {
+   "support": 0.3583805689329963,
+   "refute": 0.00023449108078620214,
+   "stance": "neutral",
+   "quote": "Estupendo artículo de @manuelansede hoy en @materia_ciencia @el_pais resumiendo la revolución #CRISPR desde los inicios con Francis Mojica en las salinas de Santa Pola hasta la aprobación de la primera terapia #Casgevy aprobada ya en RU, EEUU y pronto UE.https://elpais.com/ciencia/2023-12-17/nace-la-medicina-crispr-con-la-promesa-de-salvar-millones-de-vidas.html",
+   "quoteProb": 0.4778407585773284,
+   "supQuote": "Estupendo artículo de @manuelansede hoy en @materia_ciencia @el_pais resumiendo la revolución #CRISPR desde los inicios con Francis Mojica en las salinas de Santa Pola hasta la aprobación de la primera terapia #Casgevy aprobada ya en RU, EEUU y pronto UE.https://elpais.com/ciencia/2023-12-17/nace-la-medicina-crispr-con-la-promesa-de-salvar-millones-de-vidas.html",
+   "refQuote": "Estupendo artículo de @manuelansede hoy en @materia_ciencia @el_pais resumiendo la revolución #CRISPR desde los inicios con Francis Mojica en las salinas de Santa Pola hasta la aprobación de la primera terapia #Casgevy aprobada ya en RU, EEUU y pronto UE.https://elpais.com/ciencia/2023-12-17/nace-la-medicina-crispr-con-la-promesa-de-salvar-millones-de-vidas.html",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@LluisMontoliu@mastodon.world: Estupendo artículo de @manuelansede hoy en @materia_ciencia @el_pais resumiendo la revolu…",
+   "url": "https://mastodon.world/@LluisMontoliu/111594926183380290",
+   "date": "2023-12-17T08:57:19.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.4706574804801511,
+   "allSents": [
+    {
+     "text": "Estupendo artículo de @manuelansede hoy en @materia_ciencia @el_pais resumiendo la revolución #CRISPR desde los inicios con Francis Mojica en las salinas de Santa Pola hasta la aprobación de la primera terapia #Casgevy aprobada ya en RU, EEUU y pronto UE.https://elpais.com/ciencia/2023-12-17/nace-la-medicina-crispr-con-la-promesa-de-salvar-millones-de-vidas.html",
+     "entail": 0.9799996169609267,
+     "contradict": 0.0018515810779660205,
+     "sim": 0.4706574804801511
+    }
+   ]
+  },
+  {
+   "support": 0.04708476920297017,
+   "refute": 0.00897703343397581,
+   "stance": "neutral",
+   "quote": "(Wish she would post on Mastodon, she's so good ☹️) about the \"very first approved CRISPR gene editing therapy in the US.",
+   "quoteProb": 0.0617959315243938,
+   "supQuote": "(Wish she would post on Mastodon, she's so good ☹️) about the \"very first approved CRISPR gene editing therapy in the US.",
+   "refQuote": "(Wish she would post on Mastodon, she's so good ☹️) about the \"very first approved CRISPR gene editing therapy in the US.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@kurtsh: From Alex Dainis Ph.D. (Wish she would post on Mastodon, she's so good ☹️) about the \"ver…",
+   "url": "https://mastodon.social/@kurtsh/111548579846000209",
+   "date": "2023-12-09T04:30:50.096Z",
+   "score": 7,
+   "words": 0,
+   "maxSim": 0.5413623187561454,
+   "allSents": [
+    {
+     "text": "Tell me what you want to know!\"https://x.com/AlexDainis/status/1733321710991257796?s=20#genetherapy #crispr #geneediting #genetics #sicklecell #casgevy",
+     "entail": 0.004279660507356855,
+     "contradict": 0.0011076341888123914,
+     "sim": 0.5413623187561454
+    },
+    {
+     "text": "(Wish she would post on Mastodon, she's so good ☹️) about the \"very first approved CRISPR gene editing therapy in the US.",
+     "entail": 0.1005686003018597,
+     "contradict": 0.03730166632801984,
+     "sim": 0.5150629119687358
+    }
+   ]
+  },
+  {
+   "support": 0.45279868912923565,
+   "refute": 0.019532051180716554,
+   "stance": "supports",
+   "quote": "Answers to questions about the first CRISPR-based medicine:https://www.statnews.com/2023/11/16/crispr-vertex-sickle-cell-beta-thalassemia-casgevy-approval/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy #lyfgenia",
+   "quoteProb": 0.5938765480439254,
+   "supQuote": "Answers to questions about the first CRISPR-based medicine:https://www.statnews.com/2023/11/16/crispr-vertex-sickle-cell-beta-thalassemia-casgevy-approval/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy #lyfgenia",
+   "refQuote": "@brittanytrang@newsie.social: Answers to questions about the first CRISPR-based medicine:https://www.statnews.com/2023/….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@brittanytrang@newsie.social: Answers to questions about the first CRISPR-based medicine:https://www.statnews.com/2023/…",
+   "url": "https://newsie.social/@brittanytrang/111546952923134265",
+   "date": "2023-12-08T21:37:05.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.5631286302334502,
+   "allSents": [
+    {
+     "text": "@brittanytrang@newsie.social: Answers to questions about the first CRISPR-based medicine:https://www.statnews.com/2023/….",
+     "entail": 0.03932597272150711,
+     "contradict": 0.04825555015207959,
+     "sim": 0.5631286302334502
+    },
+    {
+     "text": "Answers to questions about the first CRISPR-based medicine:https://www.statnews.com/2023/11/16/crispr-vertex-sickle-cell-beta-thalassemia-casgevy-approval/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy #lyfgenia",
+     "entail": 0.8123327761712305,
+     "contradict": 0.020005011167800776,
+     "sim": 0.5558764067049783
+    }
+   ]
+  },
+  {
+   "support": 0.2907222476276197,
+   "refute": 0.04476079670470978,
+   "stance": "neutral",
+   "quote": "From a sickle cell patient herself:https://www.statnews.com/2023/12/08/casgevy-lyfgenia-vertex-bluebird-sickle-cell-gene-therapy-approval-patients/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy #lyfgenia #healthequity",
+   "quoteProb": 0.387629663503493,
+   "supQuote": "From a sickle cell patient herself:https://www.statnews.com/2023/12/08/casgevy-lyfgenia-vertex-bluebird-sickle-cell-gene-therapy-approval-patients/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy #lyfgenia #healthequity",
+   "refQuote": "From a sickle cell patient herself:https://www.statnews.com/2023/12/08/casgevy-lyfgenia-vertex-bluebird-sickle-cell-gene-therapy-approval-patients/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy #lyfgenia #healthequity",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@brittanytrang@newsie.social: Most of the sickle cell community is African-American, and with that comes a lot of medic…",
+   "url": "https://newsie.social/@brittanytrang/111546951219928093",
+   "date": "2023-12-08T21:36:39.000Z",
+   "score": 2,
+   "words": 0,
+   "maxSim": 0.5573614792107577,
+   "allSents": [
+    {
+     "text": "From a sickle cell patient herself:https://www.statnews.com/2023/12/08/casgevy-lyfgenia-vertex-bluebird-sickle-cell-gene-therapy-approval-patients/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy #lyfgenia #healthequity",
+     "entail": 0.5271588531519114,
+     "contradict": 0.13034453898398102,
+     "sim": 0.5573614792107577
+    }
+   ]
+  },
+  {
+   "support": 0.12468898744735864,
+   "refute": 0.010918581525276656,
+   "stance": "neutral",
+   "quote": "Adam Feuerstein spoke with #CRISPR Therapeutics CEO Sam Kulkarni on the approval and future of CRISPR-based medicines:https://www.statnews.com/2023/12/08/crispr-therapeutics-ceo-samarth-kulkarni-interview/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy",
+   "quoteProb": 0.16250550747572617,
+   "supQuote": "Adam Feuerstein spoke with #CRISPR Therapeutics CEO Sam Kulkarni on the approval and future of CRISPR-based medicines:https://www.statnews.com/2023/12/08/crispr-therapeutics-ceo-samarth-kulkarni-interview/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy",
+   "refQuote": "Adam Feuerstein spoke with #CRISPR Therapeutics CEO Sam Kulkarni on the approval and future of CRISPR-based medicines:https://www.statnews.com/2023/12/08/crispr-therapeutics-ceo-samarth-kulkarni-interview/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@brittanytrang@newsie.social: Adam Feuerstein spoke with #CRISPR Therapeutics CEO Sam Kulkarni on the approval and futu…",
+   "url": "https://newsie.social/@brittanytrang/111546949199147030",
+   "date": "2023-12-08T21:36:08.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.6297247058531436,
+   "allSents": [
+    {
+     "text": "Adam Feuerstein spoke with #CRISPR Therapeutics CEO Sam Kulkarni on the approval and future of CRISPR-based medicines:https://www.statnews.com/2023/12/08/crispr-therapeutics-ceo-samarth-kulkarni-interview/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy",
+     "entail": 0.17249822839128298,
+     "contradict": 0.020662656828234274,
+     "sim": 0.6297247058531436
+    },
+    {
+     "text": "@brittanytrang@newsie.social: Adam Feuerstein spoke with #CRISPR Therapeutics CEO Sam Kulkarni on the approval and futu….",
+     "entail": 0.023089385046126027,
+     "contradict": 0.002022704112110263,
+     "sim": 0.4703726439197487
+    }
+   ]
+  },
+  {
+   "support": 0.7317150766413346,
+   "refute": 0.000535596683730658,
+   "stance": "supports",
+   "quote": "Don't miss the rest of STAT's coverage of this historic moment: https://www.statnews.com/2023/12/08/fda-approves-casgevy-crispr-based-medicine-for-treatment-of-sickle-cell-disease/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy #lyfgenia #zynteglo",
+   "quoteProb": 0.9756201021884462,
+   "supQuote": "Don't miss the rest of STAT's coverage of this historic moment: https://www.statnews.com/2023/12/08/fda-approves-casgevy-crispr-based-medicine-for-treatment-of-sickle-cell-disease/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy #lyfgenia #zynteglo",
+   "refQuote": "Don't miss the rest of STAT's coverage of this historic moment: https://www.statnews.com/2023/12/08/fda-approves-casgevy-crispr-based-medicine-for-treatment-of-sickle-cell-disease/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy #lyfgenia #zynteglo",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@brittanytrang@newsie.social: Don't miss the rest of STAT's coverage of this historic moment: https://www.statnews.com/…",
+   "url": "https://newsie.social/@brittanytrang/111546946020664823",
+   "date": "2023-12-08T21:35:19.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.6604965822800388,
+   "allSents": [
+    {
+     "text": "Don't miss the rest of STAT's coverage of this historic moment: https://www.statnews.com/2023/12/08/fda-approves-casgevy-crispr-based-medicine-for-treatment-of-sickle-cell-disease/#health #healthcare #medicine #biotech #pharma #crispr #genetherapy #geneediting #scd #SickleCell #casgevy #lyfgenia #zynteglo",
+     "entail": 0.9756201021884462,
+     "contradict": 0.0008908179545054805,
+     "sim": 0.6604965822800388
+    }
+   ]
+  },
+  {
+   "support": 0.0004579405132585256,
+   "refute": 0.0011255773126745009,
+   "stance": "neutral",
+   "quote": "@brittanytrang@newsie.social: Today the FDA approved 2 gene therapies to treat sickle cell disease, including the first….",
+   "quoteProb": 0.001500769750232668,
+   "supQuote": "@brittanytrang@newsie.social: Today the FDA approved 2 gene therapies to treat sickle cell disease, including the first….",
+   "refQuote": "@brittanytrang@newsie.social: Today the FDA approved 2 gene therapies to treat sickle cell disease, including the first….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@brittanytrang@newsie.social: Today the FDA approved 2 gene therapies to treat sickle cell disease, including the first…",
+   "url": "https://newsie.social/@brittanytrang/111546944600567798",
+   "date": "2023-12-08T21:34:58.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.49875641154370376,
+   "allSents": [
+    {
+     "text": "@brittanytrang@newsie.social: Today the FDA approved 2 gene therapies to treat sickle cell disease, including the first….",
+     "entail": 0.0010752134796264809,
+     "contradict": 0.00571675265854332,
+     "sim": 0.49875641154370376
+    }
+   ]
+  },
+  {
+   "support": 0.5836010192003159,
+   "refute": 0.00042127028030892344,
+   "stance": "supports",
+   "quote": "The '@MHRAgovuk has authorised world-first gene therapy that aims to cure sickle-cell disease and transfusion-dependent β-thalassemia.' '#Casgevy is the first medicine to be licensed that uses the innovative gene-editing tool #CRISPR.' https://www.gov.uk/government/news/mhra-authorises-world-first-gene-therapy-that-aims-to-cure-sickle-cell-disease-and-transfusion-dependent-thalassemia",
+   "quoteProb": 0.7774663373416034,
+   "supQuote": "The '@MHRAgovuk has authorised world-first gene therapy that aims to cure sickle-cell disease and transfusion-dependent β-thalassemia.' '#Casgevy is the first medicine to be licensed that uses the innovative gene-editing tool #CRISPR.' https://www.gov.uk/government/news/mhra-authorises-world-first-gene-therapy-that-aims-to-cure-sickle-cell-disease-and-transfusion-dependent-thalassemia",
+   "refQuote": "The '@MHRAgovuk has authorised world-first gene therapy that aims to cure sickle-cell disease and transfusion-dependent β-thalassemia.' '#Casgevy is the first medicine to be licensed that uses the innovative gene-editing tool #CRISPR.' https://www.gov.uk/government/news/mhra-authorises-world-first-gene-therapy-that-aims-to-cure-sickle-cell-disease-and-transfusion-dependent-thalassemia",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@JoePajak@mstdn.science: The '@MHRAgovuk has authorised world-first gene therapy that aims to cure sickle-cell dis…",
+   "url": "https://mstdn.science/@JoePajak/111439598852168826",
+   "date": "2023-11-19T22:35:32.000Z",
+   "score": 7,
+   "words": 0,
+   "maxSim": 0.6235071821542293,
+   "allSents": [
+    {
+     "text": "The '@MHRAgovuk has authorised world-first gene therapy that aims to cure sickle-cell disease and transfusion-dependent β-thalassemia.' '#Casgevy is the first medicine to be licensed that uses the innovative gene-editing tool #CRISPR.' https://www.gov.uk/government/news/mhra-authorises-world-first-gene-therapy-that-aims-to-cure-sickle-cell-disease-and-transfusion-dependent-thalassemia",
+     "entail": 0.841135013626478,
+     "contradict": 0.000828020467581652,
+     "sim": 0.6235071821542293
+    },
+    {
+     "text": "@JoePajak@mstdn.science: The '@MHRAgovuk has authorised world-first gene therapy that aims to cure sickle-cell dis….",
+     "entail": 0.0060594028765670075,
+     "contradict": 0.028031390319390156,
+     "sim": 0.4158154831514235
+    }
+   ]
+  },
+  {
+   "support": 0.1487743676731886,
+   "refute": 0.5125402317056997,
+   "stance": "refutes",
+   "quote": "And here's our coverage of the FDA's concerns about potential off-target edits as it considers Casgevy for US approval by Dec 8:https://www.statnews.com/2023/10/27/fda-has-some-safety-concerns-about-crispr-based-sickle-cell-treatment-documents-show/#crispr #health #healthcare #medicine #biotech #scd #genetics #casgevy",
+   "quoteProb": 0.6833869756075996,
+   "supQuote": "And here's our coverage of the FDA's concerns about potential off-target edits as it considers Casgevy for US approval by Dec 8:https://www.statnews.com/2023/10/27/fda-has-some-safety-concerns-about-crispr-based-sickle-cell-treatment-documents-show/#crispr #health #healthcare #medicine #biotech #scd #genetics #casgevy",
+   "refQuote": "And here's our coverage of the FDA's concerns about potential off-target edits as it considers Casgevy for US approval by Dec 8:https://www.statnews.com/2023/10/27/fda-has-some-safety-concerns-about-crispr-based-sickle-cell-treatment-documents-show/#crispr #health #healthcare #medicine #biotech #scd #genetics #casgevy",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@brittanytrang@newsie.social: And here's our coverage of the FDA's concerns about potential off-target edits as it cons…",
+   "url": "https://newsie.social/@brittanytrang/111422259533203088",
+   "date": "2023-11-16T21:05:55.000Z",
+   "score": 1,
+   "words": 0,
+   "maxSim": 0.7119546459621527,
+   "allSents": [
+    {
+     "text": "And here's our coverage of the FDA's concerns about potential off-target edits as it considers Casgevy for US approval by Dec 8:https://www.statnews.com/2023/10/27/fda-has-some-safety-concerns-about-crispr-based-sickle-cell-treatment-documents-show/#crispr #health #healthcare #medicine #biotech #scd #genetics #casgevy",
+     "entail": 0.19730871911109774,
+     "contradict": 0.702218976535338,
+     "sim": 0.7119546459621527
+    },
+    {
+     "text": "@brittanytrang@newsie.social: And here's our coverage of the FDA's concerns about potential off-target edits as it cons….",
+     "entail": 0.02402838928895165,
+     "contradict": 0.16190497713821198,
+     "sim": 0.3461936779225474
+    }
+   ]
+  },
+  {
+   "support": 0.21126605483872227,
+   "refute": 0.0005753374384099362,
+   "stance": "neutral",
+   "quote": "Here's the announcement from this morning:https://www.statnews.com/2023/11/16/u-k-approves-worlds-first-crispr-based-medicine/#crispr #health #healthcare #medicine #biotech #scd #genetics #casgevy",
+   "quoteProb": 0.28168807311829636,
+   "supQuote": "Here's the announcement from this morning:https://www.statnews.com/2023/11/16/u-k-approves-worlds-first-crispr-based-medicine/#crispr #health #healthcare #medicine #biotech #scd #genetics #casgevy",
+   "refQuote": "Here's the announcement from this morning:https://www.statnews.com/2023/11/16/u-k-approves-worlds-first-crispr-based-medicine/#crispr #health #healthcare #medicine #biotech #scd #genetics #casgevy",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@brittanytrang@newsie.social: Here's the announcement from this morning:https://www.statnews.com/2023/11/16/u-k-approve…",
+   "url": "https://newsie.social/@brittanytrang/111422258290868406",
+   "date": "2023-11-16T21:05:36.000Z",
+   "score": 1,
+   "words": 0,
+   "maxSim": 0.6265406189244458,
+   "allSents": [
+    {
+     "text": "Here's the announcement from this morning:https://www.statnews.com/2023/11/16/u-k-approves-worlds-first-crispr-based-medicine/#crispr #health #healthcare #medicine #biotech #scd #genetics #casgevy",
+     "entail": 0.30192515073971676,
+     "contradict": 0.0011142359142835706,
+     "sim": 0.6265406189244458
+    }
+   ]
+  },
+  {
+   "support": 0.5477267407553242,
+   "refute": 0.738521163310178,
+   "stance": "mixed",
+   "quote": "@brittanytrang@newsie.social: Today the UK approved the first CRISPR-based treatment: A gene-editing treatment for beta….",
+   "quoteProb": 0.8104322022440633,
+   "supQuote": "Here are the answers to your questions about Casgevy:https://www.statnews.com/2023/11/16/crispr-vertex-sickle-cell-beta-thalassemia-casgevy-approval/#crispr #health #healthcare #medicine #biotech #scd #genetics #casgevy",
+   "refQuote": "@brittanytrang@newsie.social: Today the UK approved the first CRISPR-based treatment: A gene-editing treatment for beta….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@brittanytrang@newsie.social: Today the UK approved the first CRISPR-based treatment: A gene-editing treatment for beta…",
+   "url": "https://newsie.social/@brittanytrang/111422257027782936",
+   "date": "2023-11-16T21:05:16.000Z",
+   "score": 6,
+   "words": 0,
+   "maxSim": 0.6671045460928771,
+   "allSents": [
+    {
+     "text": "@brittanytrang@newsie.social: Today the UK approved the first CRISPR-based treatment: A gene-editing treatment for beta….",
+     "entail": 0.0006015497727919892,
+     "contradict": 0.9839141550307048,
+     "sim": 0.6671045460928771
+    },
+    {
+     "text": "Here are the answers to your questions about Casgevy:https://www.statnews.com/2023/11/16/crispr-vertex-sickle-cell-beta-thalassemia-casgevy-approval/#crispr #health #healthcare #medicine #biotech #scd #genetics #casgevy",
+     "entail": 0.7902946724411274,
+     "contradict": 0.016605202108314884,
+     "sim": 0.6233422170952252
+    },
+    {
+     "text": "Today the UK approved the first CRISPR-based treatment: A gene-editing treatment for beta thalassemia and sickle cell diseaseWe've been reporting on CRISPR for years @STAT.",
+     "entail": 0.0001880395592533794,
+     "contradict": 0.78186807754086,
+     "sim": 0.6205919137226324
+    }
+   ]
+  }
+ ]
+}

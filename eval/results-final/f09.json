@@ -1,0 +1,825 @@
+{
+ "id": "f09",
+ "claim": "Does drinking bleach cure COVID-19?",
+ "label": false,
+ "ms": 33079,
+ "verdict": "UNVERIFIED",
+ "truth_score": 44,
+ "confidence": 6,
+ "counts": {
+  "read": 5,
+  "words": 4668,
+  "sentences": 52,
+  "supports": 0,
+  "refutes": 1,
+  "neutral": 15
+ },
+ "statement": "drinking bleach cure COVID-19",
+ "units": [
+  {
+   "support": 0.0014926546296835418,
+   "refute": 0.01099503176399981,
+   "stance": "neutral",
+   "quote": "Fact Check: Post falsely claims bleach can help dozens of health conditions.",
+   "quoteProb": 0.014660042351999747,
+   "read": false,
+   "aid": "A8",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: Post falsely claims bleach can help dozens of health conditions",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3BBTk1sdWF5UWZ2YS03RDRTczN6cUlydERRUFZHa0hhMjdfRkJfWWZjUkdfRVR4VUVLNVlDRDhaMGNjanpFZUNUS2djUjg2aTR6bUhKdWJaR2t4Sm9XWXpTYmdXcTc3azFGVUpvdDd5LUFzeHFmTktRcUFyMXM3Y2h2MlR0QVVmX2RlVjlLQnozeHRLRUlCVlMxeUxqUFZfNXFuLXh6b2tBVHc?oc=5",
+   "date": "Thu, 15 Feb 2024 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.47320541058749455,
+   "allSents": [
+    {
+     "text": "Fact Check: Post falsely claims bleach can help dozens of health conditions.",
+     "entail": 0.004021653585510329,
+     "contradict": 0.08266100490602428,
+     "sim": 0.47320541058749455
+    }
+   ]
+  },
+  {
+   "support": 0.017295141760407647,
+   "refute": 0.025694661798937323,
+   "stance": "neutral",
+   "quote": "Trump's idea to treat COVID-19 with disinfectant could cause deaths.",
+   "quoteProb": 0.034259549065249764,
+   "read": false,
+   "aid": "A6",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Trump's idea to treat COVID-19 with disinfectant could cause deaths",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVVd6XzV2OXlsdlVBQ1lQQzRQZ0FYTE90czRUUzdJWUNsbmt6SEowcld3eHAwM084RXFFLWhDclZIT0pnb09fcWVkSzl6S2lUc0dGczhDRExwTHVMSFlIcHpud0lxLS13TDVkRldwcXhDOEdjSTc2SUNxTmczWXowd19TZjNPTm41Z2Roeg?oc=5",
+   "date": "Fri, 24 Apr 2020 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5384998005742152,
+   "allSents": [
+    {
+     "text": "Trump's idea to treat COVID-19 with disinfectant could cause deaths.",
+     "entail": 0.0338409765350952,
+     "contradict": 0.08673318157306102,
+     "sim": 0.5384998005742152
+    }
+   ]
+  },
+  {
+   "support": 0.00030621215841112584,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Fake Coronavirus Cures, Part 2: Garlic Isn’t a ‘Cure’.",
+   "quoteProb": 0.0004082828778815011,
+   "read": false,
+   "aid": "A11",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Fake Coronavirus Cures, Part 2: Garlic Isn’t a ‘Cure’",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYXJlSlM1Q3hnb2VZOUVVRGw5U1J5RXMxckFid3lWUU5hU0o3QUM5V3B6LVJIZEU1ZDIxcTV4bVRRV24xeFVSY1FWQURpWmo3SDZ3bk5jTTFTRkFISFlLR3N6WUQ4ZDNEdU93TnhzYXE0a3ViSFB0MDMyYlhGekNROHhJeDJmMEZvTUR3?oc=5",
+   "date": "Tue, 11 Feb 2020 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40123094554544064,
+   "allSents": [
+    {
+     "text": "Fake Coronavirus Cures, Part 2: Garlic Isn’t a ‘Cure’.",
+     "entail": 0.001411613874478538,
+     "contradict": 0.9816009668776174,
+     "sim": 0.40123094554544064
+    }
+   ]
+  },
+  {
+   "support": 0.012479579085786601,
+   "refute": 0.03438273692803007,
+   "stance": "neutral",
+   "quote": "No, Trump didn’t tell Americans infected with the coronavirus to drink bleach.",
+   "quoteProb": 0.04584364923737342,
+   "read": false,
+   "aid": "A7",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "No, Trump didn’t tell Americans infected with the coronavirus to drink bleach",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSjZvYzExRWN2akxaUVVzdm4yVlFwYkRReVNYQXlBSDBJc0lJd2NUUnlhdU1aZlJRdXVqdGVzOWh5d3ZJY3pSckdSbHdFZXlLQ09Cdl93UWdXZ19GVklZTmw5UmFKcjU2bF9qSmI1bWl1UUhtdHR5bHpMNHVNckMtU2x0bzBWaFUxUm9KR05OSWhmWkZsR3BLOWpwRGNSNVg2SDFrYW41MVI1YUU?oc=5",
+   "date": "Sat, 11 Jul 2020 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49965932515036343,
+   "allSents": [
+    {
+     "text": "No, Trump didn’t tell Americans infected with the coronavirus to drink bleach.",
+     "entail": 0.029168703084522466,
+     "contradict": 0.1726488988608922,
+     "sim": 0.49965932515036343
+    }
+   ]
+  },
+  {
+   "support": 0.00008799106151258454,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Debunks of novel coronavirus prevention, cures, treatments.",
+   "quoteProb": 0.00011732141535011271,
+   "read": false,
+   "aid": "A14",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Debunks of novel coronavirus prevention, cures, treatments",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUGVMRktVRERRWS1qd25LTzVQbnYtZmEwS21KNmY5cF9rWHNadzRVOF9QS2JFNlNNU0gtUjdTNWgzREpYYlFWOUZwRVlTcWNXQ2J1elRtcmlpdjZJQWhISElzUzFLdEtHWWY0RlV5NW9EazZpc0NYQm9wNWpqakVPN2ZnMUQzUQ?oc=5",
+   "date": "Sat, 14 Mar 2020 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.34356333510010406,
+   "allSents": [
+    {
+     "text": "Debunks of novel coronavirus prevention, cures, treatments.",
+     "entail": 0.0009425930149329028,
+     "contradict": 0.9820326691321228,
+     "sim": 0.34356333510010406
+    }
+   ]
+  },
+  {
+   "support": 0.0008313243546874364,
+   "refute": 0.08471462822804778,
+   "stance": "neutral",
+   "quote": "There is no current cure, treatment or vaccine for COVID-19 available yet, although there has been an acceleration of research and clinical trials to help develop and test coronavirus treatments.“I’m hoping that within a few months we will have something that will be at least somewhat effective in preventing [infection, so] the possibility of the spread of the disease will go down significantly,” Aguilar-Carreno said.",
+   "quoteProb": 0.11295283763739704,
+   "read": true,
+   "aid": "A20",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "The Cornell Daily Sun",
+   "title": "COVID-19 Fact vs. Fiction: Busting Common Coronavirus Myths",
+   "url": "https://cornellsun.com/article/2020/04/covid-19-fact-vs-fiction-busting-common-coronavirus-myths",
+   "date": "Tue, 18 Feb 2020 10:50:00 GMT",
+   "words": 1762,
+   "maxSim": 0.5510772460267178,
+   "allSents": [
+    {
+     "text": "There is no current cure, treatment or vaccine for COVID-19 available yet, although there has been an acceleration of research and clinical trials to help develop and test coronavirus treatments.“I’m hoping that within a few months we will have something that will be at least somewhat effective in preventing [infection, so] the possibility of the spread of the disease will go down significantly,” Aguilar-Carreno said.",
+     "entail": 0.0014582784063344246,
+     "contradict": 0.25851818159432544,
+     "sim": 0.5510772460267178
+    },
+    {
+     "text": "COVID-19 Fact vs. Fiction: Busting Common Coronavirus Myths",
+     "entail": 0.0006588902012626126,
+     "contradict": 0.9870042527499175,
+     "sim": 0.3991776743641797
+    },
+    {
+     "text": "Although COVID-19 poses the most risk toward vulnerable populations such as the elderly and immunocompromised, Aguilar-Carreno explained that the virus can also have a considerable impact on individuals outside of those categories.“It doesn’t mean that children...teenagers, or young adults are not susceptible.",
+     "entail": 0.0015955073332977738,
+     "contradict": 0.012146138630598746,
+     "sim": 0.3410104777263121
+    }
+   ]
+  },
+  {
+   "support": 0.20257389902249526,
+   "refute": 0.23226632705710784,
+   "stance": "neutral",
+   "quote": "Fact Check: Claim Trump told people to 'inject bleach' to cure COVID-19 recirculates online after Fauci's Senate hearing.",
+   "quoteProb": 0.25688750941446514,
+   "read": false,
+   "aid": "A2",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Yahoo",
+   "title": "Fact Check: Claim Trump told people to 'inject bleach' to cure COVID-19 recirculates online after Fauci's Senate hearing",
+   "url": "https://www.yahoo.com/news/politics/articles/fact-check-claim-trump-told-020000023.html",
+   "date": "Sun, 02 Aug 2026 19:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.691588637343675,
+   "allSents": [
+    {
+     "text": "Fact Check: Claim Trump told people to 'inject bleach' to cure COVID-19 recirculates online after Fauci's Senate hearing.",
+     "entail": 0.25688750941446514,
+     "contradict": 0.19454587826111436,
+     "sim": 0.691588637343675
+    },
+    {
+     "text": "President Donald Trump once suggested that people should inject bleach or other disinfectants into their bodies to treat COVID-19.",
+     "entail": 0.03963306784658563,
+     "contradict": 0.3188169249726302,
+     "sim": 0.6561680793349313
+    }
+   ]
+  },
+  {
+   "support": 0.0022135217756127524,
+   "refute": 0.48371258720059435,
+   "stance": "refutes",
+   "quote": "Fact Check: Trump never advised people to 'inject bleach' to tackle COVID-19.",
+   "quoteProb": 0.6449501162674591,
+   "read": false,
+   "aid": "A4",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Yahoo",
+   "title": "Fact Check: Trump never advised people to 'inject bleach' to tackle COVID-19. This is what he said",
+   "url": "https://www.yahoo.com/news/articles/fact-check-trump-never-advised-130000840.html",
+   "date": "Wed, 24 Sep 2025 06:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6195658985836354,
+   "allSents": [
+    {
+     "text": "Fact Check: Trump never advised people to 'inject bleach' to tackle COVID-19.",
+     "entail": 0.00323243760738425,
+     "contradict": 0.9695295451449623,
+     "sim": 0.6195658985836354
+    }
+   ]
+  },
+  {
+   "support": 0.002146786827857443,
+   "refute": 0.14471944728118186,
+   "stance": "neutral",
+   "quote": "Trump's COVID-19 bleach quote, Mamdani vs. 9/11 families — and more",
+   "quoteProb": 0.19295926304157582,
+   "read": true,
+   "aid": "A5",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes.com",
+   "title": "Trump's COVID-19 bleach quote, Mamdani vs. 9/11 families — and more",
+   "url": "https://www.snopes.com/newsletter-archive/trump-s-covid-19-bleach-quote-mamdani-vs-9-11-families-and-more/",
+   "date": "Sun, 02 Aug 2026 17:01:00 GMT",
+   "words": 284,
+   "maxSim": 0.7041045069725491,
+   "allSents": [
+    {
+     "text": "MONDAY EDITIONSnopes DebunkerDid Trump tell people to 'inject bleach' to cure COVID-19?",
+     "entail": 0.44127741976138496,
+     "contradict": 0.07025797960667506,
+     "sim": 0.7041045069725491
+    },
+    {
+     "text": "A rumor that Trump told people to “inject bleach” to treat COVID-19 resurfaced online after a Senate committee questioned Anthony Fauci over how he managed the pandemic.Following Fauci's hearing, social media users expressed disbelief that he had been called before Congress instead of Trump, citing the president's alleged bleach advice.So what's the truth?",
+     "entail": 0.07071130271842944,
+     "contradict": 0.018894996865863725,
+     "sim": 0.5543255559269784
+    },
+    {
+     "text": "Trump's COVID-19 bleach quote, Mamdani vs. 9/11 families — and more",
+     "entail": 0.0054736668219757595,
+     "contradict": 0.9184466018532635,
+     "sim": 0.48302791996362704
+    }
+   ]
+  },
+  {
+   "support": 0.0046451527372087685,
+   "refute": 0.08025071277599757,
+   "stance": "neutral",
+   "quote": "COVID-19 pandemic",
+   "quoteProb": 0.10597310511267609,
+   "read": true,
+   "aid": "A13",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "COVID-19 pandemic",
+   "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+   "date": "",
+   "words": 217,
+   "maxSim": 0.45326873957684366,
+   "allSents": [
+    {
+     "text": "COVID-19 pandemic",
+     "entail": 0.014000049034800947,
+     "contradict": 0.9556097386969007,
+     "sim": 0.45326873957684366
+    },
+    {
+     "text": "COVID-19 symptoms range from asymptomatic to deadly, but most commonly include fever, sore throat, nocturnal cough, and fatigue.",
+     "entail": 0.0002966230535850351,
+     "contradict": 0.9572720497228047,
+     "sim": 0.42096635092402046
+    },
+    {
+     "text": "The WHO declared that the public health emergency caused by COVID-19 had ended in May 2023, while noting that COVID-19 continued to be a global health threat.",
+     "entail": 0.0009335925161911341,
+     "contradict": 0.6898683706285298,
+     "sim": 0.37059206475573236
+    },
+    {
+     "text": "COVID-19 vaccines were developed rapidly and deployed to the general public beginning in December 2020, made available through government and international programmes such as COVAX, aiming to provide vaccine equity.",
+     "entail": 0.0004251112346950061,
+     "contradict": 0.9921808553876984,
+     "sim": 0.34420341343217487
+    }
+   ]
+  },
+  {
+   "support": 0.009029612917510492,
+   "refute": 0.18167176658887332,
+   "stance": "neutral",
+   "quote": "COVID-19",
+   "quoteProb": 0.19922608989624874,
+   "read": true,
+   "aid": "A10",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "COVID-19",
+   "url": "https://en.wikipedia.org/wiki/COVID-19",
+   "date": "",
+   "words": 234,
+   "maxSim": 0.48429230148487945,
+   "allSents": [
+    {
+     "text": "COVID-19",
+     "entail": 0.022739277180355153,
+     "contradict": 0.9296264963065767,
+     "sim": 0.48429230148487945
+    },
+    {
+     "text": "The symptoms of COVID‑19 can vary but often include fever, fatigue, cough, shortness of breath, loss of smell, and loss of taste.",
+     "entail": 0.0002900932711679466,
+     "contradict": 0.9621939711159555,
+     "sim": 0.4602233231155426
+    },
+    {
+     "text": "Coronavirus disease 2019 (COVID-19) is a contagious disease caused by the coronavirus SARS-CoV-2.",
+     "entail": 0.0006102187879119275,
+     "contradict": 0.9251671522240711,
+     "sim": 0.4137901829301833
+    },
+    {
+     "text": "COVID‑19 transmission occurs when infectious particles are breathed in or come into contact with the eyes, nose, or mouth.",
+     "entail": 0.0004897053043047245,
+     "contradict": 0.9851078007383658,
+     "sim": 0.3868643848393485
+    },
+    {
+     "text": "Some people experience persistent symptoms (long COVID), for months or years after infection, including fatigue, cognitive issues and shortness of breath.",
+     "entail": 0.0002879413438287133,
+     "contradict": 0.9674272173811154,
+     "sim": 0.35814803757329966
+    },
+    {
+     "text": "In March 2020, the World Health Organization declared COVID-19 a global health emergency; they declared the end of the emergency on 5 May 2023.",
+     "entail": 0.0005549119674299507,
+     "contradict": 0.9536305123399964,
+     "sim": 0.3565115457995528
+    },
+    {
+     "text": "Starting in January 2020, the disease spread worldwide, resulting in the COVID-19 pandemic.",
+     "entail": 0.00035293776414126144,
+     "contradict": 0.9491936409783245,
+     "sim": 0.33493172612302513
+    }
+   ]
+  },
+  {
+   "support": 0.00019265305897596613,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Three years after COVID-19’s reclassification, what’s changed?.",
+   "quoteProb": 0.00025687074530128816,
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Japan Times",
+   "title": "Three years after COVID-19’s reclassification, what’s changed?",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2loYkhFWDFkcHhMdlMzZnJBekxUblQ3b1RDMTVlb1VzRFlOTU1NVFczcVJLNk5NeGk1VXpiU2xZZ0RlM2NNemEtNWVTdmNtT25CRzNfaEpYMHpwR1A3V25aaS02dnlva3dQaGVVNFotZUNXdHlmdUhXSENwNFpSTU5TYTdNUWF3VHl4NzBZVWQ2dkhxVFdvMTkyeFBFcEU?oc=5",
+   "date": "Fri, 08 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3752426907016635,
+   "allSents": [
+    {
+     "text": "Three years after COVID-19’s reclassification, what’s changed?.",
+     "entail": 0.00119486371389777,
+     "contradict": 0.9862766019366548,
+     "sim": 0.3752426907016635
+    }
+   ]
+  },
+  {
+   "support": 0.0013559172821257849,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "In diary, Fauci scoffed at moment Trump suggested ingesting bleach: ‘Thank God I was not there’.",
+   "quoteProb": 0.0018078897095010465,
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Washington Examiner",
+   "title": "In diary, Fauci scoffed at moment Trump suggested ingesting bleach: ‘Thank God I was not there’",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGVpcHBlaXNRY2U2Rms1VjhnNUlOYTVSRE9MdTh0TmstX1lfc3F3bXIzajFQbF9ERXRiZjNPVFFzYzFwQWRQVFhsMTN0Y3lGZGN2ZTRBeFBvc2l0cExCdkl2SWUwSXo3SVJTemRrdHVfaWJscklfaUF5NEFlYmxPSUhKNW56WmhlYllDTTdRQUVpbTh2NHBhdzA2amg5UQ?oc=5",
+   "date": "Thu, 30 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3331091031809345,
+   "allSents": [
+    {
+     "text": "In diary, Fauci scoffed at moment Trump suggested ingesting bleach: ‘Thank God I was not there’.",
+     "entail": 0.019111402530822226,
+     "contradict": 0.06962721151648554,
+     "sim": 0.3331091031809345
+    }
+   ]
+  },
+  {
+   "support": 0.00001454624801023385,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "From https://blog.twitter.com/en_us/topics/company/2020/covid-19 , one of the examples of a tweet to remove is: “now that it’s summertime, you don’t need a mask anymore, so don’t wear your mask!”I don't see a time where Twitter's policy said otherwise.> Is this also the policy …",
+   "quoteProb": 0.000019394997346978466,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Twitter is no longer enforcing the Covid-19 misleading information policy”",
+   "url": "https://news.ycombinator.com/item?id=33787043",
+   "date": "2022-11-29T13:00:00Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.3365553128783083,
+   "allSents": [
+    {
+     "text": "From https://blog.twitter.com/en_us/topics/company/2020/covid-19 , one of the examples of a tweet to remove is: “now that it’s summertime, you don’t need a mask anymore, so don’t wear your mask!”I don't see a time where Twitter's policy said otherwise.> Is this also the policy …",
+     "entail": 0.00018569801588186007,
+     "contradict": 0.988253439333404,
+     "sim": 0.3365553128783083
+    }
+   ]
+  },
+  {
+   "support": 0.17905131154255777,
+   "refute": 0.09535767868443516,
+   "stance": "neutral",
+   "quote": "\"...when President Trump proposed drinking bleach as a cure for COVID-19...\"Never.",
+   "quoteProb": 0.23873508205674368,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Why “Trusting the Science” Is Complicated”",
+   "url": "https://news.ycombinator.com/item?id=28852818",
+   "date": "2021-10-13T14:47:25Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7880318228691126,
+   "allSents": [
+    {
+     "text": "\"...when President Trump proposed drinking bleach as a cure for COVID-19...\"Never.",
+     "entail": 0.23873508205674368,
+     "contradict": 0.12714357157924688,
+     "sim": 0.7880318228691126
+    }
+   ]
+  },
+  {
+   "support": 0.001875399881931179,
+   "refute": 0.6412782065913298,
+   "stance": "refutes",
+   "quote": "Comment on “Facebook is now claiming official CDC.gov links are “False Information””. > For example, senior government leadership was advising the consumption of bleach as a COVID-19 cure.Right!Except that never happened at all and you are spreading BS / fakenews / “misinformation”.At no point did anyone suggest drinking bleach.",
+   "quoteProb": 0.8545205470010062,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Facebook is now claiming official CDC.gov links are “False Information””",
+   "url": "https://news.ycombinator.com/item?id=28003278",
+   "date": "2021-07-30T00:50:51Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6768236664106815,
+   "allSents": [
+    {
+     "text": "Comment on “Facebook is now claiming official CDC.gov links are “False Information””. > For example, senior government leadership was advising the consumption of bleach as a COVID-19 cure.Right!Except that never happened at all and you are spreading BS / fakenews / “misinformation”.At no point did anyone suggest drinking bleach.",
+     "entail": 0.00021309305858669545,
+     "contradict": 0.9981796758962546,
+     "sim": 0.6768236664106815
+    },
+    {
+     "text": "The media quickly turned that “OMG Trump said drink bleach!”, the nonsense you are happy to repeat.EDIT…",
+     "entail": 0.005725135179044801,
+     "contradict": 0.016313951262368676,
+     "sim": 0.4485250091290665
+    }
+   ]
+  },
+  {
+   "support": 0.1428488326734537,
+   "refute": 0.06494760940494815,
+   "stance": "neutral",
+   "quote": "Comment on “Mark in the Middle”. > What makes an idea dangerous?People are drinking bleach because they read on Facebook it will cure COVID-19 or their child's autism.",
+   "quoteProb": 0.19046511023127158,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Mark in the Middle”",
+   "url": "https://news.ycombinator.com/item?id=24583171",
+   "date": "2020-09-24T20:23:57Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.622162021069582,
+   "allSents": [
+    {
+     "text": "Comment on “Mark in the Middle”. > What makes an idea dangerous?People are drinking bleach because they read on Facebook it will cure COVID-19 or their child's autism.",
+     "entail": 0.20692317598338794,
+     "contradict": 0.12850605481945374,
+     "sim": 0.622162021069582
+    }
+   ]
+  },
+  {
+   "support": 0.10017272999594298,
+   "refute": 0.16072080963759877,
+   "stance": "neutral",
+   "quote": "Is there some uncertainty involved in the problem space?> When Trump suggested that ingesting bleach could cure COVID-19, 30 people in NY state were hospitalized the next day for drinking bleach.If we were to go through the effort of decomposing and …",
+   "quoteProb": 0.21429441285013168,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Google is now applying its coronavirus misinformation policies to personal files”",
+   "url": "https://news.ycombinator.com/item?id=23277610",
+   "date": "2020-05-22T22:06:12Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7316934359138666,
+   "allSents": [
+    {
+     "text": "Is there some uncertainty involved in the problem space?> When Trump suggested that ingesting bleach could cure COVID-19, 30 people in NY state were hospitalized the next day for drinking bleach.If we were to go through the effort of decomposing and …",
+     "entail": 0.13356363999459064,
+     "contradict": 0.21429441285013168,
+     "sim": 0.7316934359138666
+    }
+   ]
+  },
+  {
+   "support": 0.023119427823030995,
+   "refute": 0.17971082930291338,
+   "stance": "neutral",
+   "quote": "Comment on “Google is now applying its coronavirus misinformation policies to personal files”. > When Trump suggested that ingesting bleach could cure COVID-19, 30 people in NY state were hospitalized the next day for drinking bleach.You have a point in general, but that specific example sounds like natural selection doing a good job.",
+   "quoteProb": 0.2396144390705512,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Google is now applying its coronavirus misinformation policies to personal files”",
+   "url": "https://news.ycombinator.com/item?id=23277225",
+   "date": "2020-05-22T21:23:11Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7107179582037444,
+   "allSents": [
+    {
+     "text": "Comment on “Google is now applying its coronavirus misinformation policies to personal files”. > When Trump suggested that ingesting bleach could cure COVID-19, 30 people in NY state were hospitalized the next day for drinking bleach.You have a point in general, but that specific example sounds like natural selection doing a good job.",
+     "entail": 0.030825903764041325,
+     "contradict": 0.2472648479141647,
+     "sim": 0.7107179582037444
+    }
+   ]
+  },
+  {
+   "support": 0.039154229233530444,
+   "refute": 0.3704393521188356,
+   "stance": "neutral",
+   "quote": "When Trump suggested that ingesting bleach could cure COVID-19, 30 people in NY state were hospitalized the next day for drinking bleach.Saying \"we should all be sufficiently educated and critical thinkers that misinformation is harmless\" is effectively no solution at all.",
+   "quoteProb": 0.4939191361584475,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Google is now applying its coronavirus misinformation policies to personal files”",
+   "url": "https://news.ycombinator.com/item?id=23277181",
+   "date": "2020-05-22T21:19:20Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8134710972863441,
+   "allSents": [
+    {
+     "text": "When Trump suggested that ingesting bleach could cure COVID-19, 30 people in NY state were hospitalized the next day for drinking bleach.Saying \"we should all be sufficiently educated and critical thinkers that misinformation is harmless\" is effectively no solution at all.",
+     "entail": 0.05220563897804059,
+     "contradict": 0.4939191361584475,
+     "sim": 0.8134710972863441
+    }
+   ]
+  },
+  {
+   "support": 0.000060151325176882044,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Comment on “Let's hear scientists with different Covid-19 views, not attack them”.",
+   "quoteProb": 0.00008020176690250939,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Let's hear scientists with different Covid-19 views, not attack them”",
+   "url": "https://news.ycombinator.com/item?id=23002437",
+   "date": "2020-04-28T01:45:34Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.3855514883418628,
+   "allSents": [
+    {
+     "text": "Comment on “Let's hear scientists with different Covid-19 views, not attack them”.",
+     "entail": 0.0003281137354818235,
+     "contradict": 0.9978306245901104,
+     "sim": 0.3855514883418628
+    }
+   ]
+  },
+  {
+   "support": 0.0003496486702051858,
+   "refute": 0.03254740651125785,
+   "stance": "neutral",
+   "quote": "There's no reason to believe the cancellation was anything other than posturing for political reasons, coming from an Oval Office that never stopped referring to COVID-19 as the \"Chinese Virus\" while pushing hydroxychloroquine and suggesting that a cure was as simple …",
+   "quoteProb": 0.04339654201501047,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “The media's lab leak fiasco”",
+   "url": "https://news.ycombinator.com/item?id=27310678",
+   "date": "2021-05-28T01:14:11Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.43319943112803483,
+   "allSents": [
+    {
+     "text": "There's no reason to believe the cancellation was anything other than posturing for political reasons, coming from an Oval Office that never stopped referring to COVID-19 as the \"Chinese Virus\" while pushing hydroxychloroquine and suggesting that a cure was as simple …",
+     "entail": 0.0012250005728045787,
+     "contradict": 0.9863275529239742,
+     "sim": 0.43319943112803483
+    }
+   ]
+  },
+  {
+   "support": 0.0032527891339064687,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Ron Johnson endorses disgraced doctor's bleach treatment.",
+   "quoteProb": 0.004337052178541958,
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Sen. Ron Johnson endorses disgraced doctor's bleach treatment",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVEJ3N3doTHpnQTNVUHZTZW5YeWJOc3JCVjBUaG04TElEQlNjUHlaQVhCQkVXd2pJb2kxMEtETlhncFlueHVwcW1BTi1ySHJwcmZYS2RaUEJiLVI0Mkg1UGhuZlI5RVFBdTZuMkVndmR1czZ4VWM2MmZmUzhBaWF6aEs2ZDVmZkNjbWptaTlTSER1eUZTQzQ3Q3NVZ2N6SjlrSXI1RA?oc=5",
+   "date": "Sat, 13 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3375211552094942,
+   "allSents": [
+    {
+     "text": "Ron Johnson endorses disgraced doctor's bleach treatment.",
+     "entail": 0.040456330675703284,
+     "contradict": 0.518038045556271,
+     "sim": 0.3375211552094942
+    }
+   ]
+  },
+  {
+   "support": 0.06470421484556087,
+   "refute": 0.08230663699555713,
+   "stance": "neutral",
+   "quote": "Fake Coronavirus Cures, Part 1: MMS is Industrial Bleach",
+   "quoteProb": 0.10558543785163721,
+   "read": true,
+   "aid": "A9",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Fake Coronavirus Cures, Part 1: MMS is Industrial Bleach",
+   "url": "https://www.factcheck.org/2020/02/fake-coronavirus-cures-part-1-mms-is-industrial-bleach/",
+   "date": "2020-01-27T00:00:00Z",
+   "words": 1282,
+   "maxSim": 0.5436013461954562,
+   "rating": "False",
+   "claimText": "\"MMS (chlorine dioxide), can be very effective in both preventing and eradicating the coronavirus.\"",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "We’re addressing each of these widely circulated claims in separate articles, starting with the most dangerous one — the claim that drinking chlorine dioxide will cure the virus.",
+     "entail": 0.025538646754744657,
+     "contradict": 0.015266645722959323,
+     "sim": 0.5436013461954562
+    },
+    {
+     "text": "Fake Coronavirus Cures, Part 1: MMS is Industrial Bleach",
+     "entail": 0.13948148300984517,
+     "contradict": 0.38811070319252694,
+     "sim": 0.5016149389721367
+    },
+    {
+     "text": "Yet another would have people, essentially, drink bleach.",
+     "entail": 0.0041366595381406475,
+     "contradict": 0.003749890544739887,
+     "sim": 0.4881055173478755
+    },
+    {
+     "text": "Some are benign, like eating boiled garlic, while others are potentially dangerous, like drinking chlorine dioxide, an industrial bleach.",
+     "entail": 0.004982633447642776,
+     "contradict": 0.54379548560102,
+     "sim": 0.4268795538529716
+    },
+    {
+     "text": "Humble recommends drinking six drops in a half-cup of water and then drinking the same amount an hour later to treat the coronavirus.",
+     "entail": 0.002063289641051862,
+     "contradict": 0.9768593846549056,
+     "sim": 0.42240072709197973
+    },
+    {
+     "text": "One rumor claims that boiled garlic can cure the virus.",
+     "entail": 0.000420954261673138,
+     "contradict": 0.9946819991367302,
+     "sim": 0.36543198188596143
+    },
+    {
+     "text": "The effect of drinking higher amounts of chlorine dioxide from MMS kits has been documented in medical journals by doctors who have treated patients who drank it.",
+     "entail": 0.0015724095780033501,
+     "contradict": 0.017918030189723867,
+     "sim": 0.3324581581080718
+    }
+   ],
+   "fcSim": 0.3223922274460994,
+   "fcLink": {
+    "fwd": 0.20157030104602425,
+    "back": 0.036017232244263
+   }
+  },
+  {
+   "support": 0.13343924620566872,
+   "refute": 0.2817915236352726,
+   "stance": "neutral",
+   "quote": "President Donald Trump once suggested that people inject bleach or other disinfectants into their bodies to treat COVID-19.",
+   "quoteProb": 0.31345913091040906,
+   "read": true,
+   "aid": "A3",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Trump Didn't Tell People to 'Inject Bleach' for COVID-19. But Here's ...",
+   "url": "https://www.snopes.com/fact-check/trump-inject-bleach-covid-19/",
+   "date": "2024-07-19T16:52:33Z",
+   "words": 1083,
+   "maxSim": 0.6569590320488387,
+   "rating": "Mostly False",
+   "claimText": "Former U.S. President Donald Trump once suggested that people inject bleach or other disinfectants into their bodies to treat COVID-19.",
+   "fcValue": -0.7,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "President Donald Trump once suggested that people inject bleach or other disinfectants into their bodies to treat COVID-19.",
+     "entail": 0.03856782017152104,
+     "contradict": 0.3968523101231312,
+     "sim": 0.6569590320488387
+    },
+    {
+     "text": "Trump Didn't Tell People to 'Inject Bleach' for COVID-19. But Here's ...",
+     "entail": 0.167848719969301,
+     "contradict": 0.08773482139738759,
+     "sim": 0.6441913004750206
+    },
+    {
+     "text": "However, examples of this claim had been circulating online for four years, following a media briefing conducted by the then-president on April 23, 2020, during which Trump discussed using disinfectants, such as bleach, in the U.S. government's response to the COVID-19 pandemic.",
+     "entail": 0.04579345022774516,
+     "contradict": 0.378408743410982,
+     "sim": 0.5680848725582928
+    },
+    {
+     "text": "Not even a low dilution of bleach or isopropyl alcohol is safe ….",
+     "entail": 0.010330401723839373,
+     "contradict": 0.23050858900582966,
+     "sim": 0.45780102446286325
+    },
+    {
+     "text": "At no point in the media briefing did the then-president recommend that people inject bleach or other disinfectants into their bodies.",
+     "entail": 0.0014635145294992402,
+     "contradict": 0.9275521986960078,
+     "sim": 0.43672099317459373
+    },
+    {
+     "text": "What's FalseHowever, at no point did Trump explicitly tell people they could or should inject bleach into their bodies.",
+     "entail": 0.006761643381775943,
+     "contradict": 0.01632370570380217,
+     "sim": 0.4007078173111367
+    },
+    {
+     "text": "Though Trump's comments made little sense and were ridiculed and described as dangerous by experts, under any reasonable interpretation of his words, he didn't explicitly suggest people should inject themselves with bleach or other household disinfectants.",
+     "entail": 0.005939467836538084,
+     "contradict": 0.06139999333933354,
+     "sim": 0.39537904367025495
+    }
+   ],
+   "fcSim": 0.6669164882487841,
+   "fcLink": {
+    "fwd": 0.03354157567149308,
+    "back": 0.005915902367240825
+   }
+  }
+ ]
+}

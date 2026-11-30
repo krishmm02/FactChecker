@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TruthRadar — free rumour fact-checker</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><circle cx='20' cy='20' r='17' fill='none' stroke='%235aa9ff' stroke-width='3'/><circle cx='28' cy='13' r='4' fill='%2322e3a0'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora"><i></i><i></i><i></i></div>
+  <div class="grid-bg"></div>
+
+  <header class="top">
+    <a class="brand" href="/">
+      <svg viewBox="0 0 40 40" class="logo"><circle cx="20" cy="20" r="17" /><circle cx="20" cy="20" r="10" /><path d="M20 20 L34 9" /><circle cx="28" cy="14" r="2.4" class="blip" /></svg>
+      <span class="brand-name">Truth<b>Radar</b></span>
+    </a>
+    <div class="top-right">
+      <span class="free-pill">100% free · open-source AI, no paid APIs</span>
+      <button id="connBtn" class="conn-btn" type="button"><span class="dot"></span><span id="connText">Sources</span></button>
+    </div>
+  </header>
+  <div id="connPanel" class="conn-panel hidden"></div>
+
+  <main>
+    <!-- HOME -->
+    <section id="hero" class="hero">
+      <div class="kicker"><span class="pulse"></span> Live crawler · news · fact-checkers · Reddit · X</div>
+      <h1>Rumour or reality?<br /><span class="grad">Let the evidence decide.</span></h1>
+      <p class="lede">Paste any rumour or political claim. TruthRadar searches news worldwide and in your country, fact-checkers, live Reddit and social posts, <b>reads every relevant article</b>, and tests each sentence against the claim.</p>
+
+      <form id="form" class="search">
+        <div class="search-box">
+          <svg class="search-ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>
+          <textarea id="q" rows="2" maxlength="500" placeholder="e.g. Did the Prime Minister claim the opposition cut hospital funding?" required></textarea>
+        </div>
+        <div class="search-row">
+          <div class="controls">
+            <label class="ctl"><span>Country</span><select id="region"></select></label>
+            <div class="ctl"><span>Time window</span>
+              <div class="seg" id="days">
+                <button type="button" data-d="1">24h</button>
+                <button type="button" data-d="7">7 days</button>
+                <button type="button" data-d="30" class="on">30 days</button>
+                <button type="button" data-d="365">1 year</button>
+                <button type="button" data-d="0">Any</button>
+              </div>
+            </div>
+          </div>
+          <button id="go" type="submit" class="go"><span>Investigate</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
+        </div>
+      </form>
+      <div class="examples" id="examples"></div>
+
+      <div class="how">
+        <div class="how-card"><div class="how-n">01</div><h4>Crawl</h4><p>Global and local news, GDELT, fact-checkers, the newest Reddit threads, Mastodon, Bluesky and X posts quoted in coverage.</p></div>
+        <div class="how-card"><div class="how-n">02</div><h4>Read</h4><p>Opens every relevant article and extracts the full text with Firefox's Reader View engine.</p></div>
+        <div class="how-card"><div class="how-n">03</div><h4>Understand</h4><p>Semantic search finds the sentences that address the claim, out of thousands.</p></div>
+        <div class="how-card"><div class="how-n">04</div><h4>Judge</h4><p>An NLI model checks whether each sentence supports or contradicts the claim. Scores are weighted by source credibility.</p></div>
+      </div>
+      <p class="bench">Benchmarked on 32 labelled claims: <b>92% correct when it gives a verdict</b> · 75% overall (it says “unverified” rather than guess) · macro F1 0.83 · run <code>npm run eval</code> to re-test.</p>
+    </section>
+
+    <!-- INVESTIGATION -->
+    <section id="investigation" class="hidden">
+      <div class="claim-bar">
+        <div class="claim-main">
+          <div class="eyebrow">Investigating</div>
+          <div id="claimText" class="claim-text"></div>
+          <div id="claimMeta" class="claim-meta"></div>
+        </div>
+        <button id="newBtn" class="ghost" type="button">＋ New check</button>
+      </div>
+
+      <ol class="stepper" id="stepper">
+        <li data-stage="plan"><span class="n">1</span><span>Understand</span></li>
+        <li data-stage="crawl"><span class="n">2</span><span>Crawl</span></li>
+        <li data-stage="read"><span class="n">3</span><span>Read articles</span></li>
+        <li data-stage="rank"><span class="n">4</span><span>Find evidence</span></li>
+        <li data-stage="judge"><span class="n">5</span><span>Judge</span></li>
+      </ol>
+      <div id="stageLabel" class="stage-label"></div>
+
+      <div class="stats" id="stats">
+        <div class="stat"><b data-k="sources">0</b><span>sources</span></div>
+        <div class="stat"><b data-k="items">0</b><span>results</span></div>
+        <div class="stat"><b data-k="articles">0</b><span>articles read</span></div>
+        <div class="stat"><b data-k="words">0</b><span>words read</span></div>
+        <div class="stat"><b data-k="comments">0</b><span>comments</span></div>
+        <div class="stat"><b data-k="sentences">0</b><span>sentences tested</span></div>
+      </div>
+
+      <div class="crawl-grid">
+        <div class="panel radar-panel">
+          <div class="panel-head"><span>Live crawler</span><div id="queries" class="queries"></div></div>
+          <canvas id="radar"></canvas>
+          <div class="legend">
+            <span><i style="--c:var(--news)"></i>Global news</span>
+            <span><i style="--c:var(--local)"></i>Your country</span>
+            <span><i style="--c:var(--factcheck)"></i>Fact-checkers</span>
+            <span><i style="--c:var(--forum)"></i>Forums</span>
+            <span><i style="--c:var(--social)"></i>Social / X</span>
+            <span><i style="--c:var(--reference)"></i>Reference</span>
+          </div>
+        </div>
+        <div class="panel feed-panel">
+          <div class="panel-head"><span>Feed</span><span class="live"><i></i>LIVE</span></div>
+          <div id="feed" class="feed"></div>
+        </div>
+      </div>
+
+      <div id="readPanel" class="panel read-panel hidden">
+        <div class="panel-head">
+          <span>Reading room <em id="readCount" class="muted"></em></span>
+          <div class="read-legend"><span class="lg sup">supports</span><span class="lg ref">contradicts</span><span class="lg neu">neutral</span><span class="lg fail">couldn't open</span></div>
+        </div>
+        <div id="nliBar" class="nli-bar hidden"><div class="nli-fill"></div><span class="nli-text"></span></div>
+        <div id="readGrid" class="read-grid"></div>
+      </div>
+    </section>
+
+    <!-- RESULT -->
+    <section id="result" class="hidden"></section>
+  </main>
+
+  <footer class="foot">TruthRadar weighs public reporting automatically and can be wrong. Open the sources and judge for yourself.</footer>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,1740 @@
+{
+ "id": "f15",
+ "claim": "Did India's Chandrayaan-3 mission crash on the Moon?",
+ "label": false,
+ "ms": 44590,
+ "verdict": "MIXED",
+ "truth_score": 54,
+ "confidence": 49,
+ "counts": {
+  "read": 16,
+  "words": 13629,
+  "sentences": 126,
+  "supports": 0,
+  "refutes": 13,
+  "neutral": 22
+ },
+ "statement": "India's Chandrayaan-3 mission crashed on the Moon",
+ "units": [
+  {
+   "support": 0.0011401756246089262,
+   "refute": 0.6134171728459987,
+   "stance": "refutes",
+   "quote": "Lessons from Israel's Beresheet Moon Mission That Crash-Landed in April 2019. https://weather.com/en-IN/india/science/news/2019-09-06-beresheet-israeli-moon-mission-crash-landed-april-2019-chandrayaan-2",
+   "quoteProb": 0.8178895637946649,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Lessons from Israel's Beresheet Moon Mission That Crash-Landed in April 2019",
+   "url": "https://news.ycombinator.com/item?id=20900133",
+   "date": "2019-09-06T21:36:04Z",
+   "score": 2,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.6684026964366534,
+   "allSents": [
+    {
+     "text": "Lessons from Israel's Beresheet Moon Mission That Crash-Landed in April 2019. https://weather.com/en-IN/india/science/news/2019-09-06-beresheet-israeli-moon-mission-crash-landed-april-2019-chandrayaan-2",
+     "entail": 0.001520234166145235,
+     "contradict": 0.9877786057003285,
+     "sim": 0.6684026964366534
+    }
+   ]
+  },
+  {
+   "support": 0.00909311727811753,
+   "refute": 0.45418661402721605,
+   "stance": "refutes",
+   "quote": "\"NO, In 2008 ISRO crashed Moon Impact Probe (MIP) into lunar surface as part of Chandrayaan-I mission.",
+   "quoteProb": 0.6014558470691278,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Water Found Deep Inside the Moon”",
+   "url": "https://news.ycombinator.com/item?id=15095680",
+   "date": "2017-08-25T02:26:47Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6077243674963784,
+   "allSents": [
+    {
+     "text": "\"NO, In 2008 ISRO crashed Moon Impact Probe (MIP) into lunar surface as part of Chandrayaan-I mission.",
+     "entail": 0.01370856438467229,
+     "contradict": 0.9611791826877208,
+     "sim": 0.6077243674963784
+    },
+    {
+     "text": "\"In 2009, NASA crashed a rocket and a satellite into a crater on the moon’s south pole, in the hopes of picking up additional watery evidence.",
+     "entail": 0.0006057233603140088,
+     "contradict": 0.9782501950042836,
+     "sim": 0.42379624199351984
+    }
+   ]
+  },
+  {
+   "support": 0.018084744314578193,
+   "refute": 0.6079777188036063,
+   "stance": "refutes",
+   "quote": "A follow-up landing mission, Chandrayaan-3, was launched in 2023 and successfully performed a lunar landing.",
+   "quoteProb": 0.693144276992984,
+   "read": true,
+   "aid": "A2",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Chandrayaan-2",
+   "url": "https://en.wikipedia.org/wiki/Chandrayaan-2",
+   "date": "",
+   "words": 150,
+   "maxSim": 0.6297834210860745,
+   "allSents": [
+    {
+     "text": "A follow-up landing mission, Chandrayaan-3, was launched in 2023 and successfully performed a lunar landing.",
+     "entail": 0.0004719406433473524,
+     "contradict": 0.9912283917449112,
+     "sim": 0.6297834210860745
+    },
+    {
+     "text": "Chandrayaan-2 (; from Sanskrit: Chandra, \"Moon\" and yāna, \"craft, vehicle\") is the second lunar exploration mission developed by ISRO after Chandrayaan-1.",
+     "entail": 0.0005375107957576762,
+     "contradict": 0.5428663193769718,
+     "sim": 0.6147872054247164
+    },
+    {
+     "text": "Chandrayaan-2",
+     "entail": 0.00018875136978613083,
+     "contradict": 0.9925728516582484,
+     "sim": 0.4867753001007691
+    },
+    {
+     "text": "The Vikram lander crashed due to a software error as it attempted a lunar landing on 6 September 2019.",
+     "entail": 0.0463069584484992,
+     "contradict": 0.013874109992480128,
+     "sim": 0.4810342790929037
+    },
+    {
+     "text": "It consists of a lunar orbiter, the Vikram lunar lander, and the Pragyan rover, all of which were developed in India.",
+     "entail": 0.00041917961315789327,
+     "contradict": 0.028732461242850255,
+     "sim": 0.4598355012173628
+    }
+   ]
+  },
+  {
+   "support": 0.0006349269090151056,
+   "refute": 0.9297137224912319,
+   "stance": "refutes",
+   "quote": "The second lander and rover mission Chandrayaan-3 successfully landed on the Moon on 23 August 2023, making India the first nation to successfully land a spacecraft in the lunar south pole region, and the fourth country to land on the Moon after the Soviet Union, the United States and China.",
+   "quoteProb": 0.9865016421557037,
+   "read": true,
+   "aid": "A1",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Chandrayaan programme",
+   "url": "https://en.wikipedia.org/wiki/Chandrayaan_programme",
+   "date": "",
+   "words": 132,
+   "maxSim": 0.717432668552419,
+   "allSents": [
+    {
+     "text": "The second lander and rover mission Chandrayaan-3 successfully landed on the Moon on 23 August 2023, making India the first nation to successfully land a spacecraft in the lunar south pole region, and the fourth country to land on the Moon after the Soviet Union, the United States and China.",
+     "entail": 0.00035031075025563604,
+     "contradict": 0.9950167682893691,
+     "sim": 0.717432668552419
+    },
+    {
+     "text": "While the two orbiters were successful, the first lander and rover which were part of the Chandrayaan-2 mission, crashed on the surface.",
+     "entail": 0.0007297989619349287,
+     "contradict": 0.968235380889668,
+     "sim": 0.6552785216751996
+    },
+    {
+     "text": "The Chandrayaan programme ( CHUN-drə-YAHN) (Sanskrit: Candra 'Moon', Yāna 'Craft, Vehicle', ) is an ongoing series of outer space missions by ISRO for the exploration of the Moon.",
+     "entail": 0.00014839085728405514,
+     "contradict": 0.7774445448401155,
+     "sim": 0.5545444519898446
+    },
+    {
+     "text": "Chandrayaan programme",
+     "entail": 0.00032524378574368677,
+     "contradict": 0.1864725203896364,
+     "sim": 0.44798724336145807
+    }
+   ]
+  },
+  {
+   "support": 0.0003335394338451563,
+   "refute": 0.17865405627936023,
+   "stance": "neutral",
+   "quote": "Simulation of India's lunar mission falsely shared as proof of 'Moon landing hoax'.",
+   "quoteProb": 0.2382054083724803,
+   "read": false,
+   "aid": "A15",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Simulation of India's lunar mission falsely shared as proof of 'Moon landing hoax'",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50YTNmclJka09ybU1qZHdpaXU2ZWtpTkIyaVFCaU9NcUtGSTB5M0NYMHA2OWk4M0pUYjZUMWc0Vmp1d1U0Yjl6UGVfMndOdjdqbkdGeHhnZm4?oc=5",
+   "date": "Wed, 06 Sep 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5124091139566079,
+   "allSents": [
+    {
+     "text": "Simulation of India's lunar mission falsely shared as proof of 'Moon landing hoax'.",
+     "entail": 0.0007327921711786983,
+     "contradict": 0.7733179061244969,
+     "sim": 0.5124091139566079
+    }
+   ]
+  },
+  {
+   "support": 0.0005839332036308611,
+   "refute": 0.5320729784857545,
+   "stance": "refutes",
+   "quote": "Examine the groundbreaking achievements of India's Chandrayaan mission at the lunar South Pole and the harsh realities facing the Pragyan rover.",
+   "quoteProb": 0.7085838287271983,
+   "read": false,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Creative Inventions on MSN",
+   "title": "Inside the historic lunar mission and fate of India's moon rover",
+   "url": "https://www.msn.com/en-us/news/other/inside-the-historic-lunar-mission-and-fate-of-indias-moon-rover/vi-AA2hCxys",
+   "date": "Tue, 17 Nov 2026 07:14:34 GMT",
+   "words": 0,
+   "maxSim": 0.6753292851931785,
+   "allSents": [
+    {
+     "text": "Examine the groundbreaking achievements of India's Chandrayaan mission at the lunar South Pole and the harsh realities facing the Pragyan rover.",
+     "entail": 0.0001837834844968334,
+     "contradict": 0.8325529461194714,
+     "sim": 0.6753292851931785
+    },
+    {
+     "text": "Inside the historic lunar mission and fate of India's moon rover.",
+     "entail": 0.0008617868701543555,
+     "contradict": 0.004448415233004538,
+     "sim": 0.5913258067215662
+    }
+   ]
+  },
+  {
+   "support": 0.000057312726430596214,
+   "refute": 0.029551097165382012,
+   "stance": "neutral",
+   "quote": "School-bus-sized chunk of SpaceX rocket believed to have crashed into the Moon.",
+   "quoteProb": 0.03940146288717602,
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "France 24",
+   "title": "School-bus-sized chunk of SpaceX rocket believed to have crashed into the Moon",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeEdSdXJ6b0ZjWUVmWVVwYlYxYzFlS0ZvWmtLa2Y5OS1NV0tXTl9pdjIzYzJMYmpCOFN1bzIzOFBFdzhKUHZUVkhQWVRDUUE5OVBLN3BDNjROTTY5RElYZFlMcmF2ZU9sNTltdV9jRktrUzhfV3RvaUN2WnFGTE5CdnFiZmN6eXdOU05IRlVGaEcxVjQwTlFhTGdwa2Y5N0FSWl96N04ycld2WC1RNUJZeQ?oc=5",
+   "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4318857487365463,
+   "allSents": [
+    {
+     "text": "School-bus-sized chunk of SpaceX rocket believed to have crashed into the Moon.",
+     "entail": 0.00020279627827243357,
+     "contradict": 0.9945051951003575,
+     "sim": 0.4318857487365463
+    }
+   ]
+  },
+  {
+   "support": 0.00030352881429198953,
+   "refute": 0.7246280153165054,
+   "stance": "refutes",
+   "quote": "Space Gen: Chandrayaan trailer revisits failure before India's moon mission success.",
+   "quoteProb": 0.9661706870886739,
+   "read": false,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India Today",
+   "title": "Space Gen: Chandrayaan trailer revisits failure before India's moon mission success",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcXJtSFZleGJhLWNxc1Zjb2cwSFVfeGJyOEhiMDljWmhzMzI2WnFUZlVjakFDRGgtV2tkTWNnNXpUWi0wY1E3ZlY1azBnaGt3UFlzZV9QRUFPUU1ReGptd0ZCaUlCVTJDTUstRW9pVFZHSEhSOGNDMG1NbUtIQkdLeHJKLUJrbVlzT3FiNmZEcnRnX0hlMTZvbU1xZlM3N21uV1YxSkNRSHZKemotNkh0SXR2RGZiYXBUWFhHbGVaa3RNd2ZKbmNyVE5tWVZtbTFBbGE4dnplUjkzUdIB3wFBVV95cUxPLVQ1YzM5XzdRR2FjM1paaUNMR2U0T0RGbHNJRVJGeEE0eEFZRWx5TVBPV2FNQVkxdkRFa2JrbVhIclhnV0hQemRQUHBwS2hnSUFoQmMzeHliaFhnWGlzYzJJTXpfdDNrOFJBdjhGdk1EVUI3QmtGRDFYejNSd21KYlhWLXoyQ21HMUVTMVdhTDdvRVZjQ1drOGswQm40MDUxcDA4NDVYR3g0ckl1OFN5a1BuM1dhMGFOWEV0S2ptTU4tYkc1a3JKY0NIZzlNdDd5RUEwS3BKNk1xSFhVdHc4?oc=5",
+   "date": "Tue, 13 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7374291362329009,
+   "allSents": [
+    {
+     "text": "Space Gen: Chandrayaan trailer revisits failure before India's moon mission success.",
+     "entail": 0.0004047050857226527,
+     "contradict": 0.9661706870886739,
+     "sim": 0.7374291362329009
+    }
+   ]
+  },
+  {
+   "support": 0.00016861261250743925,
+   "refute": 0.49269281833815226,
+   "stance": "refutes",
+   "quote": "Chandrayaan 3 - Complete Details on Chandrayaan 3 Mission.",
+   "quoteProb": 0.656923757784203,
+   "read": false,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Vajiram & Ravi",
+   "title": "Chandrayaan 3 - Complete Details on Chandrayaan 3 Mission",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90ODhZRm56V0hFMmV6YU9tMDZYbkpMcEV5WHNwRWZvS2c2YnV4Zjc4TzRZRVkwVlRia0c4eWwwUm9rZ2tsNnM5Um9FM1RrcXFZTFZpYnpzQnRvVEtvTnZWbA?oc=5",
+   "date": "Thu, 10 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6213787767046993,
+   "allSents": [
+    {
+     "text": "Chandrayaan 3 - Complete Details on Chandrayaan 3 Mission.",
+     "entail": 0.00024483846333482666,
+     "contradict": 0.9786390133070162,
+     "sim": 0.6213787767046993
+    }
+   ]
+  },
+  {
+   "support": 0.0028538924392341506,
+   "refute": 0.9591748210353757,
+   "stance": "refutes",
+   "quote": "Chandrayaan-2 had failed in its lunar phase when its lander ‘Vikram’ crashed into the surface of the Moon minutes before the touch down following anomalies in the braking system in the lander while attempting a landing on September 7, 2019.",
+   "quoteProb": 0.9783604348445772,
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Chandrayaan 3 Landing News Updates: PM Modi Likely to Meet ISRO Scientists on Saturday As Spacecraft Lands on Moon's Surface",
+   "url": "https://www.news18.com/india/chandrayaan-3-moon-landing-live-updates-isro-vikram-lander-photos-latest-news-location-today-watch-date-times-livenews-8546545.html",
+   "date": "Tue, 22 Aug 2023 18:42:00 GMT",
+   "words": 2806,
+   "maxSim": 0.7270879509173417,
+   "allSents": [
+    {
+     "text": "Chandrayaan-2 had failed in its lunar phase when its lander ‘Vikram’ crashed into the surface of the Moon minutes before the touch down following anomalies in the braking system in the lander while attempting a landing on September 7, 2019.",
+     "entail": 0.0011903272272567125,
+     "contradict": 0.9783604348445772,
+     "sim": 0.7270879509173417
+    },
+    {
+     "text": "Chandrayaan-3 is a follow-on mission to Chandrayaan-2 and its objectives are to demonstrate safe and soft-landing on the lunar surface, roving on the Moon, and to conduct in-situ scientific experiments.",
+     "entail": 0.0004894733631926547,
+     "contradict": 0.9468102669736399,
+     "sim": 0.7056806725880823
+    },
+    {
+     "text": "We’re glad to be your partner on this mission!”Aug 23, 2023 18:50 ISTChandrayaan 3 LIVE: Cong Says Success of Chandrayaan-3 is Collective Success of Every IndianAfter Chandrayaan-3 touched down on the Moon, the Congress said the space mission is a special pride for all Indians.",
+     "entail": 0.003408414176559963,
+     "contradict": 0.9592908448866893,
+     "sim": 0.6578021638581352
+    },
+    {
+     "text": "Both components carry scientific payloads designed for lunar surface exploration.Aug 23, 2023 18:56 ISTChandrayaan-3 Success Reflects PM Modi's Leadership, Says JP NaddaOn the successful landing of Chandrayaan-3 on the Moon, BJP President JP Nadda said, “I congratulate all the scientists associated with this mission and the people of the country.",
+     "entail": 0.0010482540295136413,
+     "contradict": 0.9767358088973536,
+     "sim": 0.6470191645541447
+    },
+    {
+     "text": "Congratulations to ISRO for achieving this remarkable feat and pushing the boundaries of innovation!”Aug 23, 2023 18:27 ISTChandrayaan 3: Vikram Lander's Success Marks India's Historic Moment in Space Exploration, Defence MinUnion Defence Minister Rajnath Singh hailed the Chandrayaan 3 mission’s success and said, “With the soft landing of Vikram Lander on Moon’s South Pole, India has added a golden chapter in the history of space exploration.",
+     "entail": 0.0005454671000852192,
+     "contradict": 0.9917605577822756,
+     "sim": 0.6457310110763299
+    },
+    {
+     "text": "India scripted history as ISRO’s ambitious third Moon mission Chandrayaan-3’s Lander Module (LM) touched down on the lunar surface on Wednesday, making it only the fourth country to accomplish the feat, and first to reach the uncharted south pole of Earth’s only natural satellite.",
+     "entail": 0.0007469722463716507,
+     "contradict": 0.9897372821001693,
+     "sim": 0.6448735259359398
+    },
+    {
+     "text": "It's a glimpse of new India, he added.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?A screenshot shows a representation of Chandrayaan-3's successful landing on the Moon’s surface on August 23.",
+     "entail": 0.0004762725417991563,
+     "contradict": 0.9968146629640313,
+     "sim": 0.6441770891254818
+    }
+   ]
+  },
+  {
+   "support": 0.004943188431467336,
+   "refute": 0.9120050781330243,
+   "stance": "refutes",
+   "quote": "Jul 14, 2023 12:43 ISTISRO Launch: CTTC Bhubaneswar That Contributed to Chandrayaan-3 Waits for Launch, Soft-landingAs the world keenly waits for the launch of India’s Moon Mission Chandrayaan-3 on Friday, technicians and students at the Central Tool Room and Training Center (CTTC) here are equally anxious to see the successful soft landing of the vehicle on the moon’s surface.",
+   "quoteProb": 0.9196075322966684,
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Chandrayaan-3 Launch: New Chapter in India's Space Odyssey, Says PM; Mission Successful, All Eyes Now On Soft Landing",
+   "url": "https://www.news18.com/india/chandrayaan-3-launch-live-updates-isro-moon-mission-lunar-surface-latest-news-livenews-8330725.html",
+   "date": "Fri, 14 Jul 2023 09:39:00 GMT",
+   "words": 3388,
+   "maxSim": 0.7018451092102482,
+   "allSents": [
+    {
+     "text": "Jul 14, 2023 12:43 ISTISRO Launch: CTTC Bhubaneswar That Contributed to Chandrayaan-3 Waits for Launch, Soft-landingAs the world keenly waits for the launch of India’s Moon Mission Chandrayaan-3 on Friday, technicians and students at the Central Tool Room and Training Center (CTTC) here are equally anxious to see the successful soft landing of the vehicle on the moon’s surface.",
+     "entail": 0.0004481536955652825,
+     "contradict": 0.9788435231749946,
+     "sim": 0.7018451092102482
+    },
+    {
+     "text": "READ MORE Jul 14, 2023 12:51 ISTChandrayaan-3: Everything Under the Sun About India's Moon Mission, ExplainedIndia’s Chandrayaan-3 launches today, and various agencies are working together to ensure a safe and successful mission.",
+     "entail": 0.0003112192032101337,
+     "contradict": 0.9939895831826555,
+     "sim": 0.6883723443443852
+    },
+    {
+     "text": "Chandrayaan 3 follows the Chandrayaan 2 mission which did not achieve the desired soft landing on the surface of the moon in 2019, disappointing the scientists.",
+     "entail": 0.001874595302933035,
+     "contradict": 0.9530854804349074,
+     "sim": 0.6874200641380123
+    },
+    {
+     "text": "Jul 14, 2023 12:26 ISTChandrayaan-3 Launch: The Intriguing Story Behind India's Moon Mission NameIndian Space Research Organisation’s (ISRO) long-awaited Chandrayaan-3 mission is all set to commence its journey at 2.35 pm from Sriharikota’s spaceport today on July 14.",
+     "entail": 0.00023908998295357222,
+     "contradict": 0.9920844392749673,
+     "sim": 0.6713370614192591
+    },
+    {
+     "text": "Jul 14, 2023 14:37 ISTISRO Moon Mission LIVE: Chandrayaan-3 Have Normal Lifts Off From Satish Dhawan Space CentreThe Indian Space Research Organisation (ISRO) launches Chandrayaan 3 Moon mission from Satish Dhawan Space Centre in Sriharikota.",
+     "entail": 0.0005132516112433711,
+     "contradict": 0.9772781907842703,
+     "sim": 0.6527122708995686
+    },
+    {
+     "text": "Chandrayaan-2, launched in 2019, also entered lunar orbit successfully but encountered a setback when its lander deviated from its intended trajectory and crash-landed on the moon’s surface due to a software glitch.",
+     "entail": 0.005966052807645436,
+     "contradict": 0.7685547097497486,
+     "sim": 0.6514987552539777
+    },
+    {
+     "text": "READ MORE Jul 14, 2023 12:47 ISTChandrayaan 3 News LIVE: Countdown 'Progressing' for Chandrayaan Mission Launch : ISROCountdown for India’s ambitious moon mission, Chandrayaan 3 was ‘progressing’ for a scheduled launch on Friday at 2.35 pm, the Indian Space Research Organisation said.",
+     "entail": 0.00027463777792963417,
+     "contradict": 0.986700602140932,
+     "sim": 0.6504972000742109
+    }
+   ]
+  },
+  {
+   "support": 0.0023250345948614636,
+   "refute": 0.7187800499876456,
+   "stance": "refutes",
+   "quote": "Chandrayaan-3: India lunar rover Pragyaan takes a walk on the Moon",
+   "quoteProb": 0.8784374282102484,
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Chandrayaan-3: India lunar rover Pragyaan takes a walk on the Moon",
+   "url": "https://www.bbc.com/news/world-asia-india-66601996?zephr-modal-register",
+   "date": "Wed, 23 Aug 2023 21:55:00 GMT",
+   "words": 734,
+   "maxSim": 0.6857346909570762,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3: India lunar rover Pragyaan takes a walk on the Moon",
+     "entail": 0.00042237698410788516,
+     "contradict": 0.9917080359885808,
+     "sim": 0.6857346909570762
+    },
+    {
+     "text": "India's latest Moon mission sends first photosIndia's second lunar mission, which also attempted to soft-land there in 2019, was unsuccessful - its lander and rover were destroyed, though its orbiter survived.",
+     "entail": 0.0031209611540147053,
+     "contradict": 0.06353793994157027,
+     "sim": 0.631865338382618
+    },
+    {
+     "text": "The landing came just days after Russia's Luna-25 spacecraft spun out of control and crashed into the Moon.The crash also put the spotlight on the difficult terrain of the south pole region where the surface is \"very uneven\" and \"full of craters and boulders\".",
+     "entail": 0.00007747871243900794,
+     "contradict": 0.9968674978359537,
+     "sim": 0.49216844239793844
+    },
+    {
+     "text": "Its continues to circle the Moon even today and is helping the Vikram lander send images and data to Earth for analysis.India is not the only country with an eye on the Moon - there's a growing global interest in it, with many other missions headed to the lunar surface in the near future.",
+     "entail": 0.00043439239345083807,
+     "contradict": 0.1021449123050219,
+     "sim": 0.4885211819377574
+    },
+    {
+     "text": "It will also leave on the Moon's surface the imprint of Isro's logo and emblem embossed on its six wheels.India makes historic landing near Moon's south poleThe race to unravel the mysteries of Moon's south poleThe landing coincides with the start of a lunar day - a day on the Moon equals a little over four weeks on Earth and this will mean the lander and rover will have 14 days of sunlight to charge their batteries.",
+     "entail": 0.00034261925536492913,
+     "contradict": 0.032884935440217505,
+     "sim": 0.4135387420935218
+    },
+    {
+     "text": "The historic moment was greeted with celebrations across the country, with Prime Minister Narendra Modi saying \"India is now on the Moon\" and that \"we have reached where no other country could\".",
+     "entail": 0.0005541445756035333,
+     "contradict": 0.054472080229318175,
+     "sim": 0.3879505529080214
+    }
+   ]
+  },
+  {
+   "support": 0.00033712111994642005,
+   "refute": 0.726377597665799,
+   "stance": "refutes",
+   "quote": "Chandrayaan-3: India makes historic landing near Moon's south pole",
+   "quoteProb": 0.9685034635543986,
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Chandrayaan-3: India makes historic landing near Moon's south pole",
+   "url": "https://www.bbc.co.uk/news/world-asia-india-66594520?quot",
+   "date": "Wed, 23 Aug 2023 05:34:00 GMT",
+   "words": 324,
+   "maxSim": 0.711980650921477,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3: India makes historic landing near Moon's south pole",
+     "entail": 0.0004494948265952267,
+     "contradict": 0.9951037445438742,
+     "sim": 0.711980650921477
+    }
+   ]
+  },
+  {
+   "support": 0.00024311683882121792,
+   "refute": 0.11625125835554613,
+   "stance": "neutral",
+   "quote": "SpaceX Moon Crash: Why It Happened and Whether More Rockets Could Hit the Moon Again",
+   "quoteProb": 0.15453105797735345,
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "IBTimes UK",
+   "title": "SpaceX Moon Crash: Why It Happened and Whether More Rockets Could Hit the Moon Again",
+   "url": "https://www.ibtimes.co.uk/spacex-rocket-moon-crash-scientific-insights-1812745",
+   "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+   "words": 657,
+   "maxSim": 0.46694973768225617,
+   "allSents": [
+    {
+     "text": "SpaceX Moon Crash: Why It Happened and Whether More Rockets Could Hit the Moon Again",
+     "entail": 0.000391422608585437,
+     "contradict": 0.9874244177242061,
+     "sim": 0.46694973768225617
+    },
+    {
+     "text": "A SpaceX Falcon 9 upper stage that spent months drifting through space after a lunar mission has crashed into the Moon, giving scientists a rare opportunity to study the impact and what it could mean for the future of space exploration.The roughly 3.9-tonne rocket stage was left travelling through space after launching Firefly Aerospace's Blue Ghost 1 lunar lander and Japan-based ispace's Hakuto-R Mission 2 lunar lander in January 2025.",
+     "entail": 0.0006147535793010876,
+     "contradict": 0.014545388098749201,
+     "sim": 0.4491197350089049
+    },
+    {
+     "text": "Both missions were designed to deliver commercial payloads to the lunar surface.The unexpected impact near the Moon's Einstein crater occurred at an estimated speed of around 8,700 km/h.",
+     "entail": 0.00035909458435720375,
+     "contradict": 0.0034959928676997084,
+     "sim": 0.385397277724684
+    },
+    {
+     "text": "Without enough propellant left to control its path, the roughly 4,000kg upper stage was left drifting in a high Earth orbit that eventually crossed the Moon's path.The rocket was not aimed at the Moon.",
+     "entail": 0.0008860420466230757,
+     "contradict": 0.5937556161070399,
+     "sim": 0.3566099852952422
+    }
+   ]
+  },
+  {
+   "support": 0.00007191990024084471,
+   "refute": 0.09799651256845904,
+   "stance": "neutral",
+   "quote": "SpaceX rocket thought to have crashed into the moon in unintentional collision.",
+   "quoteProb": 0.1306620167579454,
+   "read": false,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "SpaceX rocket thought to have crashed into the moon in unintentional collision",
+   "url": "https://www.theguardian.com/science/2026/aug/05/spacex-rocket-moon-crash-impact-falcon-9?tpcc=world_brief",
+   "date": "Tue, 04 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45942515141826756,
+   "allSents": [
+    {
+     "text": "SpaceX rocket thought to have crashed into the moon in unintentional collision.",
+     "entail": 0.00021052274257742028,
+     "contradict": 0.9942537597768364,
+     "sim": 0.45942515141826756
+    }
+   ]
+  },
+  {
+   "support": 0.004676803318883296,
+   "refute": 0.007534344369552857,
+   "stance": "neutral",
+   "quote": "The 40ft long Falcon 9 upper stage was left in a 'chaotic' lunar orbit by Elon Musk's SpaceX company following a 2005 US-Japanese mission launched by SpaceX - and has now crashed into the Moon08:03, 05 Aug 2026Updated 14:56, 05 Aug 2026An out of control rocket owned by Elon Musk crashed into the moon’s surface today.",
+   "quoteProb": 0.010045792492737142,
+   "read": true,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "SpaceX rocket crashes into Moon at 5,400mph as scientists issue warning",
+   "url": "https://www.mirror.co.uk/news/world-news/spacex-rocket-moon-crash-watch-37514834",
+   "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+   "words": 837,
+   "maxSim": 0.4882320263552288,
+   "allSents": [
+    {
+     "text": "The 40ft long Falcon 9 upper stage was left in a 'chaotic' lunar orbit by Elon Musk's SpaceX company following a 2005 US-Japanese mission launched by SpaceX - and has now crashed into the Moon08:03, 05 Aug 2026Updated 14:56, 05 Aug 2026An out of control rocket owned by Elon Musk crashed into the moon’s surface today.",
+     "entail": 0.011564731214872425,
+     "contradict": 0.044168961539132016,
+     "sim": 0.4882320263552288
+    },
+    {
+     "text": "SpaceX rocket crashes into Moon at 5,400mph as scientists issue warning",
+     "entail": 0.00012362988499156044,
+     "contradict": 0.9928401012781094,
+     "sim": 0.3856033118686493
+    },
+    {
+     "text": "Many urged space companies to take much more care in how they treated the lunar surface.‌The SpaceX rocket smashed into the moon this morning travelling at 5,400 miles per hour.",
+     "entail": 0.00021396897832654113,
+     "contradict": 0.9815025190129475,
+     "sim": 0.37929314839140077
+    },
+    {
+     "text": "Scientists warned it was the latest “red flag” on the way space explorers are treating the moon.‌They said a giant crater would be left by the impact and debris would be scattered across the surface leading to potential issues for future expeditions.",
+     "entail": 0.00039201355860499747,
+     "contradict": 0.0021302975843082664,
+     "sim": 0.337429929306261
+    }
+   ]
+  },
+  {
+   "support": 0.0002765378015808251,
+   "refute": 0.3095151114372861,
+   "stance": "neutral",
+   "quote": "Chandrayaan-2 orbiter makes new discovery about distribution of gas in moon’s atmosphere",
+   "quoteProb": 0.3628958708026517,
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Standard",
+   "title": "Chandrayaan-2 orbiter makes new discovery about distribution of gas in moon’s atmosphere",
+   "url": "https://www.standardmedia.co.ke/business/asia/article/2001441278/indian-orbiter-makes-new-discovery-about-distribution-of-gas-in-moons-atmosphere",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 138,
+   "maxSim": 0.7009181327450682,
+   "allSents": [
+    {
+     "text": "The main objective of Chandrayaan-2 mission was to demonstrate ISRO's capability to make a soft landing on the moon.[PTI, file] India’s second mission to the Moon orbiter has made new observations about the distribution of an important gas in the moon’s upper atmosphere.",
+     "entail": 0.0003465936620109366,
+     "contradict": 0.1595192505534108,
+     "sim": 0.7009181327450682
+    },
+    {
+     "text": "Chandrayaan-2 orbiter makes new discovery about distribution of gas in moon’s atmosphere",
+     "entail": 0.0001011026496227188,
+     "contradict": 0.9918593480460705,
+     "sim": 0.5297622979057094
+    }
+   ]
+  },
+  {
+   "support": 0.00006379451528731948,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Which Countries Have Landed on the Moon?",
+   "quoteProb": 0.00008505935371642597,
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "HowStuffWorks",
+   "title": "Which Countries Have Landed on the Moon? 1 of the 5 Doesn't Exist Anymore",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQnROc29fOWRZaExHdGZmb29UUl9EUmJwTldlOF9KTmtIaDVNeUREV09vZkdweDBYS21RMWlyVDR4ZHFiS1ExZzVsZF84MzV4WEpyVTlyTWJ5WnhtS1NkQzVjZ2dxWk8tblJaV2FEbG9maFl1bi1NOElqZDcwYmhZeUFCTQ?oc=5",
+   "date": "Tue, 12 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3685621711144167,
+   "allSents": [
+    {
+     "text": "Which Countries Have Landed on the Moon?",
+     "entail": 0.00043421573904168744,
+     "contradict": 0.35245025422685095,
+     "sim": 0.3685621711144167
+    }
+   ]
+  },
+  {
+   "support": 0.00038813811202827945,
+   "refute": 0.0008273674757226024,
+   "stance": "neutral",
+   "quote": "An out of control rocket owned by Elon Musk crashed into the moon’s surface today.",
+   "quoteProb": 0.0011031566342968033,
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "SpaceX rocket crashes into Moon at 5,400mph as scientists issue warning",
+   "url": "https://www.mirror.co.uk/news/world-news/spacex-rocket-moon-crash-watch-37514834",
+   "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.43233796549142767,
+   "allSents": [
+    {
+     "text": "An out of control rocket owned by Elon Musk crashed into the moon’s surface today.",
+     "entail": 0.0013392185141303144,
+     "contradict": 0.02682346538568131,
+     "sim": 0.43233796549142767
+    },
+    {
+     "text": "SpaceX rocket crashes into Moon at 5,400mph as scientists issue warning.",
+     "entail": 0.00015300432184256997,
+     "contradict": 0.9856813646255854,
+     "sim": 0.37650108293188606
+    }
+   ]
+  },
+  {
+   "support": 0.007603828112374445,
+   "refute": 0.007656156893776736,
+   "stance": "neutral",
+   "quote": "The 40ft long Falcon 9 upper stage was left in a 'chaotic' lunar orbit by Elon Musk's SpaceX company following a 2005 US-Japanese mission launched by SpaceX - and has now crashed into the Moon08:03, 05 Aug 2026Updated 14:56, 05 Aug 2026An out of control rocket owned by Elon Musk crashed into the moon’s surface today.",
+   "quoteProb": 0.010208209191702315,
+   "read": true,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "SpaceX rocket crashes into Moon at 5,400mph as scientists issue warning",
+   "url": "https://www.mirror.co.uk/news/world-news/spacex-rocket-moon-crash-watch-37514834?int_source=nba",
+   "date": "Thu, 06 Aug 2026 07:00:00 GMT",
+   "words": 837,
+   "maxSim": 0.4882320263552288,
+   "allSents": [
+    {
+     "text": "The 40ft long Falcon 9 upper stage was left in a 'chaotic' lunar orbit by Elon Musk's SpaceX company following a 2005 US-Japanese mission launched by SpaceX - and has now crashed into the Moon08:03, 05 Aug 2026Updated 14:56, 05 Aug 2026An out of control rocket owned by Elon Musk crashed into the moon’s surface today.",
+     "entail": 0.018817041120538974,
+     "contradict": 0.0448830691553397,
+     "sim": 0.4882320263552288
+    },
+    {
+     "text": "SpaceX rocket crashes into Moon at 5,400mph as scientists issue warning",
+     "entail": 0.00013101788411273594,
+     "contradict": 0.9935182323788402,
+     "sim": 0.3856033118686493
+    },
+    {
+     "text": "Many urged space companies to take much more care in how they treated the lunar surface.‌The SpaceX rocket smashed into the moon this morning travelling at 5,400 miles per hour.",
+     "entail": 0.0002452925294637658,
+     "contradict": 0.9843432045584357,
+     "sim": 0.37929314839140077
+    },
+    {
+     "text": "Scientists warned it was the latest “red flag” on the way space explorers are treating the moon.‌They said a giant crater would be left by the impact and debris would be scattered across the surface leading to potential issues for future expeditions.",
+     "entail": 0.0003581914704865518,
+     "contradict": 0.0021652631488587194,
+     "sim": 0.337429929306261
+    }
+   ]
+  },
+  {
+   "support": 0.00002501818393519195,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "SpaceX rocket stage crashes into the Moon after 18 months adrift.",
+   "quoteProb": 0.000033357578580255936,
+   "read": false,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Uruguay News",
+   "title": "SpaceX rocket stage crashes into the Moon after 18 months adrift",
+   "url": "https://en.mercopress.com/2026/08/05/spacex-rocket-stage-crashes-into-the-moon-after-18-months-adrift",
+   "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.386557544257995,
+   "allSents": [
+    {
+     "text": "SpaceX rocket stage crashes into the Moon after 18 months adrift.",
+     "entail": 0.00013488313009771169,
+     "contradict": 0.9959892417341549,
+     "sim": 0.386557544257995
+    }
+   ]
+  },
+  {
+   "support": 0.000025463450512643897,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Pakistan names first lunar rover Jinnah-1 for 2029 Moon mission.",
+   "quoteProb": 0.00002868495376583761,
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Pakistan Today",
+   "title": "Pakistan names first lunar rover Jinnah-1 for 2029 Moon mission",
+   "url": "https://www.pakistantoday.com.pk/2026/08/13/pakistan-names-first-lunar-rover-jinnah-1-for-2029-moon-mission",
+   "date": "Thu, 13 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4149844872884112,
+   "allSents": [
+    {
+     "text": "Pakistan names first lunar rover Jinnah-1 for 2029 Moon mission.",
+     "entail": 0.0000873138112349093,
+     "contradict": 0.9876987462898844,
+     "sim": 0.4149844872884112
+    },
+    {
+     "text": "ISLAMABAD: Pakistan’s first lunar rover has been named Jinnah-1 and is due to head to the Moon in 2029 as part of China’s Chang’e-8 mission, the Space and Upper Atmosphere Research Commission ...",
+     "entail": 0.00005632292676751048,
+     "contradict": 0.983507038981335,
+     "sim": 0.3981772358243587
+    }
+   ]
+  },
+  {
+   "support": 0.00006737755745676024,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "SpaceX and other operators normally have such components burn up in Earth's atmosphere, but sending the two landers consumed nearly all the propellant, and the object was left abandoned in a high Earth orbit that crossed the Moon's.",
+   "quoteProb": 0.00007440955674232195,
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Uruguay News",
+   "title": "SpaceX rocket stage crashes into the Moon after 18 months adrift",
+   "url": "https://en.mercopress.com/2026/08/05/spacex-rocket-stage-crashes-into-the-moon-after-18-months-adrift",
+   "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+   "words": 496,
+   "maxSim": 0.3954952504671081,
+   "allSents": [
+    {
+     "text": "SpaceX rocket stage crashes into the Moon after 18 months adrift",
+     "entail": 0.0001696267173581123,
+     "contradict": 0.9941769181440846,
+     "sim": 0.3954952504671081
+    },
+    {
+     "text": "SpaceX and other operators normally have such components burn up in Earth's atmosphere, but sending the two landers consumed nearly all the propellant, and the object was left abandoned in a high Earth orbit that crossed the Moon's.",
+     "entail": 0.000604714553774756,
+     "contradict": 0.020050676172166625,
+     "sim": 0.34306717061338216
+    },
+    {
+     "text": "“NASA did not deliberately plan for this upper stage to impact the Moon,” an agency spokeswoman said in a video posted on the social network X.",
+     "entail": 0.00024901177188108096,
+     "contradict": 0.052610395756525256,
+     "sim": 0.33940086028108224
+    }
+   ]
+  },
+  {
+   "support": 0.029167211596159294,
+   "refute": 0.10314732145267677,
+   "stance": "neutral",
+   "quote": "Part of the Moon fell to Earth: How Chandrayaan-3 solved ancient lunar mystery.",
+   "quoteProb": 0.13752976193690236,
+   "read": false,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India Today",
+   "title": "Part of the Moon fell to Earth: How Chandrayaan-3 solved ancient lunar mystery",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYy1BdlVvNTBGUVcxT1VJcGRyemJOa0oxUTlwNGJBdTR0bUswcTQ4bVhXMEFDWDNxX1JYMV9BTnJTbHk1dThTT2RqNDZnZ2h0cjQwNHA2ZzMzWDRaVFhnalZEekQ1TXpRcm5vYTZUSnhrRHBCWlkxRzM5M3MxeWV0LXk2SFJiaVJEMDNtTVZlVXYzMnRGRm9xZTJ6dmoxVmk1c1hpeHdVTkFlYlVVdDNZMll5WldpM0E5VkY4VzZUd0V6R3ExbjAzTHQxM1hraFBOdDhsbDBPUUxDVmF0eTBXbXIwRVPSAeoBQVVfeXFMTXdBREVHdm5zcWRnanNxaDNZNXlYMXAwQW5UeWJkSDBiWGFvc2c0enFJNXpNMHdsUS1POFd6OURoYS00OWFUcDJDVVEwWnJSMFNoaXpuRDd2d1N6N085NGZmbTNZWDRCV240Y3hPZlpaQTkwbG9uUUtyOFNXaTgzYXdsLWhBNTJ1TEZwV2Jhcm9wNUpQSVFNQ2hYeHNDQlphbHNOTnVmOVduY0V6ekVTZ2tVYkg2NkNaVDlNNXVFVHNmb2lydEtucTJVNHQtYXdfZGNIc3JEZVR0UG95Yk1LR0VJR3h3NElQWkRn?oc=5",
+   "date": "Mon, 06 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6571858511120815,
+   "allSents": [
+    {
+     "text": "Part of the Moon fell to Earth: How Chandrayaan-3 solved ancient lunar mystery.",
+     "entail": 0.03888961546154573,
+     "contradict": 0.17395189631937158,
+     "sim": 0.6571858511120815
+    }
+   ]
+  },
+  {
+   "support": 0.000058682185342956936,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "But a failed Russian plan put India on road to Mars.",
+   "quoteProb": 0.00007824291379060925,
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India Today",
+   "title": "There was no Mangalyaan. But a failed Russian plan put India on road to Mars",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbUNKcHFjY2Znc19kamtISnpxb0pHYTRrczhFeDBvU0tHUjlYU0pUeFdISm1fWXg5R25xU1lpMWFsUENXUXFIRFlIeGp5Mlg2VFNlb2dKOHduMG5mSm1DSWJhX2Z3Ykp5RDJjV0xGNDVWS3Vob2RINXRyS0hqM1hudUZ4ZlBWV1RpeUF3RjhISnVTanJ2b3VvRTZPS1NUODQzbmJXZXN5Y2pXZmdJV3p0aUhQVTRGTF9TT0thSXpCbzFkTkZnWEpfUlV4eWVNQ2NmMTQ2U1d4NVJaQ1E1bG1SRHZ30gHnAUFVX3lxTFBhNlF6MWJVcjVaRFFwNkM2ZHFWbmE5MkU0d1ItN1JROTRGdk9XbUh4MkNsbUpjaDdOdTA3UEFlMVBBQTdGU21rRkZjbTRNNHFPNlpTRTVuakNhWi05ekhzZWk1MTNXUW5QMDVnMTAzbVdjWFJkYjAzRE9ZdHZsRllfTWp5UzVvMU83SEZMdE91Ni01SV9PTDh5aEYwTDBuQ29MS1RMUlFNcVdfelVISlROODR5RmR1bFpEYmxRWlFDb0dZS1JJR3UyUVFwallOU2VaaXg4a1FvZzIyand2aVN0Q0dDMVpOYw?oc=5",
+   "date": "Thu, 05 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.35010293507497864,
+   "allSents": [
+    {
+     "text": "But a failed Russian plan put India on road to Mars.",
+     "entail": 0.0005465751614297997,
+     "contradict": 0.896948071081814,
+     "sim": 0.35010293507497864
+    }
+   ]
+  },
+  {
+   "support": 0.0020289749019955982,
+   "refute": 0.0008032242270376481,
+   "stance": "neutral",
+   "quote": "Space Gen: Chandrayaan review - Show that fails to find its orbit and crash lands.",
+   "quoteProb": 0.0027052998693274646,
+   "read": false,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "OTTPlay",
+   "title": "Space Gen: Chandrayaan review - Show that fails to find its orbit and crash lands",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSU1VUHlyLW1tajhHZkZyYTJYOElqNUxWS0pSY1o3a0sxeElxbVlnZnZra0xiWGdIMTFjSzVVbFlRWUxUM29vNjFFcEdYUFotcjEtdU01WFJZU3gzSW5leTZnWFdhVzVfRTdhN0NSOFNsSDFibVF0TU45UmRwcWthaldoVFl4ZHBSMVFGSzFyT0ZSeW42NGNQT2U3RzRncHkzZjBnanlYd1Bndm1hYXlVLdIBtgFBVV95cUxQUkFISUhGRU1KRTlLbW5Jd3IwWkYxWGwtMmRtTjlSUlR2cWJvRnVjSmFKQkVUSVJPbVdieHFkM0t1dzBsc1ZfMHVfR2pXanZ6N29fWU1zNlRSSkxHYU80ZllXVjdfSGtheHp2UkdEUjFfR1BHQ3ljbmJHaG82a1lReTEwTjhHSnZxR1BpMlI2UV9yRkM0QUl1UVpXWFRYYVVHYjExRjlZa3VBZW1oRnIycndvV05Sdw?oc=5",
+   "date": "Thu, 22 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5414736384103472,
+   "allSents": [
+    {
+     "text": "Space Gen: Chandrayaan review - Show that fails to find its orbit and crash lands.",
+     "entail": 0.003921152472368758,
+     "contradict": 0.00264493346062228,
+     "sim": 0.5414736384103472
+    }
+   ]
+  },
+  {
+   "support": 0.00002400564449955857,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Space Gen: Chandrayaan Review: An honest look at ISRO’s triumph, told without enough depth.",
+   "quoteProb": 0.000032007525999411426,
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Moneycontrol.com",
+   "title": "Space Gen: Chandrayaan Review: An honest look at ISRO’s triumph, told without enough depth",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZmxMbW1yX3pQN1dTc1dBVGNDZERHaS1wVjdzS3huRUcxUmxFMk8wdHpKLTE2YTdJcU0zcm84NDJsbGJVTW5oenNoQW95elEtWU5fTzhQRFVOcU4tM2tXMkNhd05Hcm9vUEZ4ckQwNXpnTUhVcG54bGhiLVlxbkFUWDNib3piMEFlWmt4Z2VTRElpZTFfZzk4NjdqaGFQVEY0SklFU1hkT1VpYU5ERWgxU1p3MVpkTTNobDNTUXJwNDFNdktobC1oRS0yUEhsWU0xaHZEQ2lQOFQ0Z1JIWGU2MXdIMTY1RDTSAewBQVVfeXFMUGVadmotMDRsR0VWY3h1UTlJbXM4QjBCcFdtLXBLd1VLMEdZdGZ0WHVhM25GQ3JOQmZ0OE9sc1JUd2R4OU9pNTQ1ZmxmMmNHSDNIMlhidlhJcjlqUDNqS3BvX0VDdTJzd1AySWs4X21nc1VVcjdCdm9xdmFpRWltLUNFaTljaWQtZ3hNRE04c1kyV09uZEhvZy0xOWhqcFVUb2lBdy1rM0tiRklHbmlteFVPaGgtaDBTaElsZHVuS016eG50REc5bGt1V1RYemZ0M3lkeC1XT0psZzBKbzhmYk81dlVOLUlRMDRGdWw?oc=5",
+   "date": "Fri, 23 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37339248261682295,
+   "allSents": [
+    {
+     "text": "Space Gen: Chandrayaan Review: An honest look at ISRO’s triumph, told without enough depth.",
+     "entail": 0.00015264007566390922,
+     "contradict": 0.9967276349293712,
+     "sim": 0.37339248261682295
+    }
+   ]
+  },
+  {
+   "support": 0.00013221221267641125,
+   "refute": 0.1051701513377413,
+   "stance": "neutral",
+   "quote": "How ISRO’s Chandrayaan-2 gifted the world moon water; The orbiter that changed lunar science forever.",
+   "quoteProb": 0.14022686845032173,
+   "read": false,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Organiser",
+   "title": "How ISRO’s Chandrayaan-2 gifted the world moon water; The orbiter that changed lunar science forever",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZlZieHAyaXFfLTZUSXRJM00wVUJ1bThoNjd2UElOckxLQTdncEhrcjhzVHU1dWZhTVRXSjQ5dHpRYkhvMzdETDR5dHUzWmdoVVJwSTRXR1NTZDhXUmdjaVY0d3c3cF9BUmNDMmY0Qkl1WGVFQWhFRWlra3pyTmR3RnVRLS1YVEs2SFJObnlkQzRuWnlSVmxOSE5SUEs4VzJOclc1b3FIREQyM0pQTXpVYUpMS2M1Q2lmcDBDbEJKT3lkS1NQNElyd21GTlloWkdxTHhXYVZNdF9iNERVbFcw0gHkAUFVX3lxTE9uX1IzQURoelRqUzhZX0w3N1ZkUXBNQXhkbjF1WDZMVU9TYTBZUURGRzZ1OTg1OVJjbXltT1J4eDB5VnNxSUREZ28xcVB0WTh3cFpGYWZFMzZ2aHJsbmFNazdMUEM2YnRSZkdoQzdLSkN0aC1UT3QxMloycUV0NElha1EtVEN1ek01WmNpY2tha1VIZkVwSUF5aFZ6SWpwOUpucDlBSU5kcU0tLWttUWdrZkVjX0FkYUxJRnVuel9pRjlOTXZKTHNwRHhVUXJFTDVqWVNIRmp1ZGc4dm1CdjdyM0gwbA?oc=5",
+   "date": "Sat, 30 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4756666422749892,
+   "allSents": [
+    {
+     "text": "How ISRO’s Chandrayaan-2 gifted the world moon water; The orbiter that changed lunar science forever.",
+     "entail": 0.00035122793823167255,
+     "contradict": 0.7557139934412299,
+     "sim": 0.4756666422749892
+    }
+   ]
+  },
+  {
+   "support": 0.000035223115703177126,
+   "refute": 0.22414559494855846,
+   "stance": "neutral",
+   "quote": "Pakistan heads to Moon with China’s help; Jinnah-1 rover to study lunar south pole where Chandrayaan-3 lan.",
+   "quoteProb": 0.29886079326474463,
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Economic Times",
+   "title": "Pakistan heads to Moon with China’s help; Jinnah-1 rover to study lunar south pole where Chandrayaan-3 lan",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNelhkS0o3UzM3QkN1RTlLczFWOGlBRWNhaFRvM3JiY0hlNGNhTGNmWWMzbkhTc1JnTFhMblRrTWU0V21Jd2Q5RTJWd1hfOFhONWlQVnR0SDhJeWlSWE95Nm81OUZyVnFuOXJlVDVweDE3VHEyNU4tcS04QmNOS2E1Ylg5eUw4SmNqWEZ6VndUWldZUEw1cXcxY2pnOG5MbmY2T0ZYTGJtOTVvbVY3NmpxZkVVa2tXTTBsZUM3Z3Jlc1Z2TWVIcnNHeE9mMUY4Q0hyVDY5NGczWk9CSGVCZ1JUR3hzbVFyVV9WQ3h2YkMwREFUcXJIZFRRU2x2eFpmX20yOXlBYUVFSVpIY2EzX0lzZDdheUg3MTc4TGfSAZ8CQVVfeXFMTmtzMXh5SWF0T2N4YkxpRHVOTk9RLTBLZ0htT2lRZ0wtNElBakpxRnlsUmp5X3B6N3JNX1dndHJ6YUNBZEN0eUM1QmppcUtjMmdONFVLTnlYSm1HamlNVHVXNEJyVWI5WTlwWnJqamoxczNMeE00eXV0SVZVcWZLUlA0ZTFXVVMtZ09xdURNRldGbXF6UkFFVmFqWnBLOFE5eGdlMzFVQzRUZlUxQmN2QWpxdzE2aVZoVENLRHlOV0pqRk9SdndLQUt2VVdLdXR1NlQ5R3E1LWNYTmtkTFUxa2pFOEo0TE90Ulh5UzNaNDlYZ0VjTExUdWFRTWkwd19ZTDJwa0p0VThoeUltbHFtZEhvdTBTRUFuX3k5V19pMFk?oc=5",
+   "date": "Fri, 14 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5098519337219176,
+   "allSents": [
+    {
+     "text": "Pakistan heads to Moon with China’s help; Jinnah-1 rover to study lunar south pole where Chandrayaan-3 lan.",
+     "entail": 0.0000783288183400676,
+     "contradict": 0.9978442785316818,
+     "sim": 0.5098519337219176
+    }
+   ]
+  },
+  {
+   "support": 0.0005604122775524494,
+   "refute": 0.45462724496771734,
+   "stance": "refutes",
+   "quote": "Nasa is targeting 2028 for the first-ever landing of astronauts on the Moon’s south pole under Artemis IV, ahead of China’s planned crewed mission to the same region.In 2023, India landed the unmanned Chandrayaan-3 near the Moon’s south pole.",
+   "quoteProb": 0.4614373133756341,
+   "read": true,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Pakistan Today",
+   "title": "Pakistan names first lunar rover Jinnah-1 for 2029 Moon mission",
+   "url": "https://www.pakistantoday.com.pk/2026/08/13/pakistan-names-first-lunar-rover-jinnah-1-for-2029-moon-mission",
+   "date": "Thu, 13 Aug 2026 07:00:00 GMT",
+   "words": 299,
+   "maxSim": 0.6062714389801993,
+   "allSents": [
+    {
+     "text": "Nasa is targeting 2028 for the first-ever landing of astronauts on the Moon’s south pole under Artemis IV, ahead of China’s planned crewed mission to the same region.In 2023, India landed the unmanned Chandrayaan-3 near the Moon’s south pole.",
+     "entail": 0.0007691959827362268,
+     "contradict": 0.7431691877755101,
+     "sim": 0.6062714389801993
+    },
+    {
+     "text": "The mission came days after a Russian probe crashed in the area and four years after India’s earlier attempt ended in failure at the last moment.",
+     "entail": 0.0002529498361508709,
+     "contradict": 0.9390215845202168,
+     "sim": 0.558717910291428
+    },
+    {
+     "text": "Pakistan names first lunar rover Jinnah-1 for 2029 Moon mission",
+     "entail": 0.00010738405482347107,
+     "contradict": 0.9768166560967066,
+     "sim": 0.43931305997349057
+    },
+    {
+     "text": "The rover will conduct scientific research at the lunar south pole.ISLAMABAD: Pakistan’s first lunar rover has been named Jinnah-1 and is due to head to the Moon in 2029 as part of China’s Chang’e-8 mission, the Space and Upper Atmosphere Research Commission announced on Thursday.The rover is planned for scientific work at the Moon’s south pole, a region regarded as difficult to explore and important for future research.",
+     "entail": 0.0011909233170284213,
+     "contradict": 0.0028985021853483233,
+     "sim": 0.36535173674858323
+    },
+    {
+     "text": "Pakistan has named its first lunar rover Jinnah-1 ahead of a 2029 Moon mission with China’s Chang’e-8 programme.",
+     "entail": 0.0001661782751067256,
+     "contradict": 0.8759509570879687,
+     "sim": 0.35196157054930977
+    },
+    {
+     "text": "At the time, Suparco described the partnership as “a significant milestone” for the country’s space programme, saying its indigenous rover would join the mission to explore the lunar surface.Focus on lunar south poleThe lunar south pole has become a key destination in a widening international race to explore the Moon.",
+     "entail": 0.000474498780174533,
+     "contradict": 0.1552557734475078,
+     "sim": 0.3500708142627037
+    }
+   ]
+  },
+  {
+   "support": 0.00023352661146409237,
+   "refute": 0.009060675570314449,
+   "stance": "neutral",
+   "quote": "10:18, Wed, Aug 5, 2026 Updated: 15:34, Wed, Aug 5, 2026 A stray piece of the Space X Falcon 9 rocket has crashed down on the Moon (Image: Getty)A piece of a SpaceX rocket is believed to have crashed down on the Moon after hurtling through space at a speed of around 5,400mph.",
+   "quoteProb": 0.012080900760419264,
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "SpaceX rocket moon crash: Stray part of Falcon 9 rocket 'makes impact' at 5,400mph",
+   "url": "https://www.express.co.uk/news/science/2236115/spacex-rocket-moon-crash-falcon-9-nasa",
+   "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+   "words": 494,
+   "maxSim": 0.4245579661363944,
+   "allSents": [
+    {
+     "text": "10:18, Wed, Aug 5, 2026 Updated: 15:34, Wed, Aug 5, 2026 A stray piece of the Space X Falcon 9 rocket has crashed down on the Moon (Image: Getty)A piece of a SpaceX rocket is believed to have crashed down on the Moon after hurtling through space at a speed of around 5,400mph.",
+     "entail": 0.0005184644211891928,
+     "contradict": 0.795150757963454,
+     "sim": 0.4245579661363944
+    },
+    {
+     "text": "SpaceX rocket moon crash: Stray part of Falcon 9 rocket 'makes impact' at 5,400mph",
+     "entail": 0.0006225050228336061,
+     "contradict": 0.9768690941920072,
+     "sim": 0.38280389686274263
+    },
+    {
+     "text": "The SpaceX rocket carried two lunar landers and scientific instruments to the Moon in January 2025.It was not intended to crash into the surface.",
+     "entail": 0.0012153933644329278,
+     "contradict": 0.5476013796310876,
+     "sim": 0.37195431260087836
+    },
+    {
+     "text": "But SpaceX has been unable to stop it from smashing with the lunar surface.Today, the SpaceX account on X posted several updates about the separate BlueBird 11-13 mission.It said the main part of the Falcon 9 was launched and shared several videos.",
+     "entail": 0.00046698399515680047,
+     "contradict": 0.9493361674865406,
+     "sim": 0.34233542082049406
+    }
+   ]
+  },
+  {
+   "support": 0.0003454416589084146,
+   "refute": 0.7161867936551091,
+   "stance": "refutes",
+   "quote": "Chandrayaan 2: Meet the 'Rocket Women' Behind India's Second Lunar Mission",
+   "quoteProb": 0.7959293666779974,
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Chandrayaan 2: Meet the 'Rocket Women' Behind India's Second Lunar Mission",
+   "url": "https://www.news18.com/news/india/chandrayaan-2-meet-the-rocket-women-behind-indias-second-lunar-mission-2228905.html",
+   "date": "Sun, 21 Jul 2019 14:21:00 GMT",
+   "words": 553,
+   "maxSim": 0.66705432090696,
+   "allSents": [
+    {
+     "text": "Chandrayaan 2: Meet the 'Rocket Women' Behind India's Second Lunar Mission",
+     "entail": 0.0003916307591597265,
+     "contradict": 0.9665032739634722,
+     "sim": 0.66705432090696
+    },
+    {
+     "text": "So as the world is all geared up to witness the launch of Chandrayaan 2, we bring to you some facts about these two women who are leading the country’s second moon mission.",
+     "entail": 0.0002633611892215278,
+     "contradict": 0.9235606652017305,
+     "sim": 0.574930507293399
+    },
+    {
+     "text": "Dr M Annadurai, who was project director of Chandrayaan-1 and was instrumental later in persuading Muthayya Vanitha to accept the post for Chandrayaan-2 Moon Mission, told News18.com, “Vanitha is an expert in data handling.",
+     "entail": 0.00016048169253682584,
+     "contradict": 0.9092796734484738,
+     "sim": 0.5580991442627972
+    },
+    {
+     "text": "Ritu Karidhal, Mission Director for Chandrayaan 2 Moon Mission: Known as one of the “Rocket Women\" of India, Ritu knew what she wanted to do in her life since she was a child.",
+     "entail": 0.00020991792233106122,
+     "contradict": 0.9817951312477874,
+     "sim": 0.5490777776919997
+    },
+    {
+     "text": "Muthayya Vanitha, Project Director for Chandrayaan 2 Moon Mission: Along with being the first woman project director in ISRO, Muthayya Vanitha has also been the deputy project director for data systems for the remote sensing satellites Cartosat-1, Oceansat-2 and Megha-Tropiques satellite.",
+     "entail": 0.00011606007600193501,
+     "contradict": 0.9909495434334181,
+     "sim": 0.4997588888363339
+    },
+    {
+     "text": "Besides being the Mission Director for Chandrayaan-2, Ritu was associated with the Mars Orbiter Mission in 2013.",
+     "entail": 0.0004080011974916736,
+     "contradict": 0.7072865292755464,
+     "sim": 0.40539463800702624
+    }
+   ]
+  },
+  {
+   "support": 0.00010957877302762992,
+   "refute": 0.4097290377728818,
+   "stance": "neutral",
+   "quote": "Chandrayaan-2 orbiter is still alive and helping in subsequent future lunar missions: Sr Indian scientist",
+   "quoteProb": 0.5094579785571843,
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Chandrayaan-2 orbiter is still alive and helping in subsequent future lunar missions: Sr Indian scientist",
+   "url": "https://timesofindia.indiatimes.com/india/chandrayaan-2-orbiter-is-still-alive-and-helping-in-subsequent-future-lunar-missions-sr-indian-scientist/articleshow/134027901.cms",
+   "date": "Thu, 10 Sep 2026 18:09:00 GMT",
+   "words": 336,
+   "maxSim": 0.5765891557643676,
+   "allSents": [
+    {
+     "text": "Chandrayaan-2 orbiter is still alive and helping in subsequent future lunar missions: Sr Indian scientist",
+     "entail": 0.0001229056430222781,
+     "contradict": 0.9760407278594826,
+     "sim": 0.5765891557643676
+    },
+    {
+     "text": "It is now being used for future missions,” Bhardwaj said.Chandrayaan-2 orbiter carried eight scientific payloads designed to study the lunar surface, minerals, and exosphere.",
+     "entail": 0.00025036925451560067,
+     "contradict": 0.8506215102990002,
+     "sim": 0.45898639315426587
+    },
+    {
+     "text": "“It has the highest resolution among all the assets in the world operating on the Moon.",
+     "entail": 0.000458372269205623,
+     "contradict": 0.6147217893479718,
+     "sim": 0.3373027524202984
+    }
+   ]
+  },
+  {
+   "support": 0.001432760773777235,
+   "refute": 0.7985807042456861,
+   "stance": "refutes",
+   "quote": "Chennai: Did India's first moon lander Vikram crash on to the lunar surface resulting in the sudden snapping of the communication link with the Chandrayaan-2 Orbiter?",
+   "quoteProb": 0.8423020930955643,
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Chandrayaan 2: Did Vikram lose control and crash land on to Moon after tumble?",
+   "url": "https://www.freepressjournal.in/india/chandrayaan-2-did-vikram-lose-control-and-crash-land-on-to-moon-after-tumble",
+   "date": "Sat, 07 Sep 2019 10:40:00 GMT",
+   "words": 705,
+   "maxSim": 0.6765062985950338,
+   "allSents": [
+    {
+     "text": "Chennai: Did India's first moon lander Vikram crash on to the lunar surface resulting in the sudden snapping of the communication link with the Chandrayaan-2 Orbiter?",
+     "entail": 0.0012351394329962544,
+     "contradict": 0.9851244562520916,
+     "sim": 0.6765062985950338
+    },
+    {
+     "text": "Chandrayaan 2: Did Vikram lose control and crash land on to Moon after tumble?",
+     "entail": 0.0016169514199305673,
+     "contradict": 0.9796244051646599,
+     "sim": 0.6243895193435495
+    },
+    {
+     "text": "\"Only 5 per cent of the mission has been lost -- Vikram the lander and Pragyan the rover -- while the remaining 95 per cent -- that is the Chandrayaan-2 orbiter -- is orbiting the moon successfully,\" an ISRO official, who did not wish to be named, told IANS.",
+     "entail": 0.0003317764434134221,
+     "contradict": 0.9384031235377707,
+     "sim": 0.6081400607806343
+    },
+    {
+     "text": "The orbiter can also take pictures of the lander to know its status, he added.The Chandrayaan-2 spacecraft comprised three segments -- the Orbiter (weighing 2,379 kg, eight payloads), 'Vikram' (1,471 kg, four payloads) and 'Pragyan' (27 kg, two payloads).On July 22, the Rs 978 crore Chandrayaan-2 was launched into the space by India's heavy lift rocket Geosynchronous Satellite Launch Vehicle-Mark III (GSLV Mk III) in a text book style.",
+     "entail": 0.00006166754673340108,
+     "contradict": 0.9948823873582561,
+     "sim": 0.567645452267409
+    },
+    {
+     "text": "After five earth-bound orbit raising activities, Chandrayaan-2 was inserted into lunar orbit.",
+     "entail": 0.0009899759184049158,
+     "contradict": 0.538199816212596,
+     "sim": 0.5403843804135501
+    },
+    {
+     "text": "He could have gone back without returning to our centre,\" the official said.Meanwhile, all is not lost as far as the Rs 978 crore Chandrayaan-2 mission is concerned.",
+     "entail": 0.000267642791907308,
+     "contradict": 0.9659216329346523,
+     "sim": 0.4462668566944099
+    },
+    {
+     "text": "With a mission life of one year, the orbiter can take several pictures of the moon and send it to the ISRO.",
+     "entail": 0.00021409822971035162,
+     "contradict": 0.9534958288236074,
+     "sim": 0.39242285772354657
+    }
+   ]
+  },
+  {
+   "support": 0.000050835323840931715,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Defunct SpaceX rocket crashes into the moon, kicks up dust.",
+   "quoteProb": 0.00006778043178790895,
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "Defunct SpaceX rocket crashes into the moon, kicks up dust",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0tTdi1DT2xTNWxxV2FxZG9FelcyRUtuNUFwTVdCU0ZEcG5CdGI2ZUx5UUJsRllySnlJanpsNV91NG9JZk5zdldnRnJ3VjE5WXdIT3B1U2VCUHJPSmRpT3JveWVjOXFpeXlWVDJvRkhKcl9jcFoxdDRSdC03S3RvWU84ZTdXTXpRckhNVFVaeW91X0E?oc=5",
+   "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.38206954245499014,
+   "allSents": [
+    {
+     "text": "Defunct SpaceX rocket crashes into the moon, kicks up dust.",
+     "entail": 0.00028906157407638464,
+     "contradict": 0.9830892200270434,
+     "sim": 0.38206954245499014
+    }
+   ]
+  },
+  {
+   "support": 0.000026716783115686498,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "‘Key to space ambitions’: India succeeds in historic space docking mission.",
+   "quoteProb": 0.000035622377487582,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!news_summary",
+   "title": "‘Key to space ambitions’: India succeeds in historic space docking mission",
+   "url": "https://lemmy.dbzer0.com/post/35675754",
+   "date": "2025-01-16T06:13:20.620406Z",
+   "score": 4,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.3576261990257129,
+   "allSents": [
+    {
+     "text": "‘Key to space ambitions’: India succeeds in historic space docking mission.",
+     "entail": 0.00021635701003098483,
+     "contradict": 0.9789184583940188,
+     "sim": 0.3576261990257129
+    }
+   ]
+  },
+  {
+   "support": 0.0005466871419597864,
+   "refute": 0.7140229046286014,
+   "stance": "refutes",
+   "quote": "India's Chandrayaan-3 Lands on Lunar Surface. * On Wednesday, the Indian Space Research Organization (ISRO) successfully landed a spacecraft near the south pole of the moon in a historic moment that drew cheers from watching parties around the country. [Guardian (LR: 2 CP: 5)](https://www.theguardian.com/science/2023/aug/23/india-chandrayaan-3-moon-landing-mission) * The landing makes India the fourth nation to make a soft landing on the moo…",
+   "quoteProb": 0.9520305395048019,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!ImproveTheNews",
+   "title": "India's Chandrayaan-3 Lands on Lunar Surface",
+   "url": "https://fedinews.net/m/ImproveTheNews/t/3877",
+   "date": "2023-08-23T21:35:24Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.7128201458353409,
+   "allSents": [
+    {
+     "text": "India's Chandrayaan-3 Lands on Lunar Surface. * On Wednesday, the Indian Space Research Organization (ISRO) successfully landed a spacecraft near the south pole of the moon in a historic moment that drew cheers from watching parties around the country. [Guardian (LR: 2 CP: 5)](https://www.theguardian.com/science/2023/aug/23/india-chandrayaan-3-moon-landing-mission) * The landing makes India the fourth nation to make a soft landing on the moo…",
+     "entail": 0.0007289161892797152,
+     "contradict": 0.9753740168275331,
+     "sim": 0.7128201458353409
+    }
+   ]
+  },
+  {
+   "support": 0.0005460079908260329,
+   "refute": 0.24033181719868624,
+   "stance": "neutral",
+   "quote": "Russia's Lunar Mission Fails After Luna-25 Crash. * Russia's first moon mission in 47 years has failed after the Luna-25 automatic lunar station collided with the lunar surface and crashed, the country's space agency Roscosmos said on Sunday. [NDTV.com](https://www.ndtv.com/world-news/russias-luna-25-probe-crashes-on-moon-news-agency-afp-4313161) * The crash came after the crewless spacecraft attempted to enter pre-landing orbit ahead of a plann…",
+   "quoteProb": 0.32044242293158165,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!ImproveTheNews",
+   "title": "Russia's Lunar Mission Fails After Luna-25 Crash",
+   "url": "https://fedinews.net/m/ImproveTheNews/t/3832",
+   "date": "2023-08-21T11:47:56Z",
+   "score": 4,
+   "numComments": 1,
+   "words": 0,
+   "maxSim": 0.6099385995043711,
+   "allSents": [
+    {
+     "text": "Russia's Lunar Mission Fails After Luna-25 Crash. * Russia's first moon mission in 47 years has failed after the Luna-25 automatic lunar station collided with the lunar surface and crashed, the country's space agency Roscosmos said on Sunday. [NDTV.com](https://www.ndtv.com/world-news/russias-luna-25-probe-crashes-on-moon-news-agency-afp-4313161) * The crash came after the crewless spacecraft attempted to enter pre-landing orbit ahead of a plann…",
+     "entail": 0.000822110345273581,
+     "contradict": 0.5061252801185476,
+     "sim": 0.6099385995043711
+    }
+   ]
+  },
+  {
+   "support": 0.00044223036867374897,
+   "refute": 0.5880542941838922,
+   "stance": "refutes",
+   "quote": "Indian moon-landing spacecraft, Chandrayaan -3 was launched on July 14, 2023, and is going to make a soft landing on the moon on August 23 after completing a 40-day journey.",
+   "quoteProb": 0.6701267685407187,
+   "read": true,
+   "aid": "A18",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Telugu Post",
+   "title": "Fact Check: Video showing astronauts on moon makes a false claim ...",
+   "url": "https://www.telugupost.com/english-factcheck/video-showing-astronauts-on-moon-makes-a-false-claim-of-connection-to-chandrayaan-3-is-fictional-1489663",
+   "date": "2023-08-14T00:00:00Z",
+   "words": 452,
+   "maxSim": 0.6229831722432498,
+   "rating": "False",
+   "claimText": "Video shows a scientific team pursuing research on the moon after the landing of Chandrayaan-3",
+   "fcValue": -1,
+   "fcDirection": -1,
+   "allSents": [
+    {
+     "text": "Indian moon-landing spacecraft, Chandrayaan -3 was launched on July 14, 2023, and is going to make a soft landing on the moon on August 23 after completing a 40-day journey.",
+     "entail": 0.00025960289963484335,
+     "contradict": 0.9904172269083308,
+     "sim": 0.6229831722432498
+    },
+    {
+     "text": "The video is a fictional one as Chandrayaan-3, as claimed by Isro, is an unmanned mission.According to Isro, Chandrayaan -3 is a follow-on mission to Chandrayaan-2 to demonstrate end-to-end capability in safe landing and roving on the lunar surface.",
+     "entail": 0.00045883798437193035,
+     "contradict": 0.9740398291264366,
+     "sim": 0.5252842586796438
+    },
+    {
+     "text": "Hence, the video is not relating to the Chandrayaan -3 expedition as it is an unmanned mission.",
+     "entail": 0.0008979891868410068,
+     "contradict": 0.07995450976218198,
+     "sim": 0.4914475692052599
+    },
+    {
+     "text": "Some users have shared a video with a narrative in Hindi which claims that a scientific search team has been launched by India through Chandrayaan-3.",
+     "entail": 0.00014204550191135144,
+     "contradict": 0.9867076166855768,
+     "sim": 0.411709593107465
+    },
+    {
+     "text": "The claim in Hindi reads: “चंद्रयान 3 लॉन्च के बाद वैज्ञानिक सर्च टाईम इस बार भारत ने कुछ अलग कर दिया लास्ट विडीयो देखे”When translated, it claims: “Scientific search time after the launch of Chandrayaan-3.",
+     "entail": 0.00041173586505197026,
+     "contradict": 0.9746150923121583,
+     "sim": 0.4070857775343381
+    },
+    {
+     "text": "The description of the video states that ‘Apollo 11 arrives at the Moon and finds the crashed Autobot spaceship.",
+     "entail": 0.0001863798509617722,
+     "contradict": 0.9921668168649891,
+     "sim": 0.38996840022774126
+    },
+    {
+     "text": "It is an unmanned mission consisting of an indigenous lander module, a propulsion module, and a rover.The lander will softly land on the moon and deploy the rover which will carry out in-situ chemical analysis of the lunar surface.",
+     "entail": 0.00058051165541537,
+     "contradict": 0.5516496731451476,
+     "sim": 0.37987467290371035
+    }
+   ],
+   "fcSim": 0.5919896892261047
+  },
+  {
+   "support": 0.6538937919178058,
+   "refute": 0.6347581984926225,
+   "stance": "mixed",
+   "quote": "Chandrayaan-3, the Indian spacecraft, created history a week after the Russian space agency Roscosmos confirmed that their Luna 25 crash-landed on the lunar surface.",
+   "quoteProb": 0.8699883738163239,
+   "read": true,
+   "aid": "A20",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "BOOM Fact Check",
+   "title": "Animation Video Peddled As NASA Releasing Footage Of ...",
+   "url": "https://www.boomlive.in/fact-check/viral-video-chandrayaan-3-isro-nasa-old-video-social-media-22850",
+   "date": "2023-08-24T13:21:30Z",
+   "words": 573,
+   "maxSim": 0.6331488812281643,
+   "rating": "False",
+   "claimText": "Video shows a glimpse of Chandrayaan 3 captured by NASA.",
+   "fcValue": -1,
+   "fcDirection": -1,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3, the Indian spacecraft, created history a week after the Russian space agency Roscosmos confirmed that their Luna 25 crash-landed on the lunar surface.",
+     "entail": 0.9139935566140253,
+     "contradict": 0.013981206303510798,
+     "sim": 0.6331488812281643
+    },
+    {
+     "text": "Chandrayaan-3, which took off from Sriharikota on July 14 this year, is expected to conduct an in-situ chemical analysis of the lunar surface during its mission.",
+     "entail": 0.00029362935222258124,
+     "contradict": 0.9884488649118439,
+     "sim": 0.6184074994017905
+    },
+    {
+     "text": "India's ambitious mission to the lunar south pole was successful on August 23, 2023, after the Vikram Lander made a soft landing on the moon.",
+     "entail": 0.0005240625518598968,
+     "contradict": 0.9811016669350077,
+     "sim": 0.596702212739732
+    },
+    {
+     "text": "Claim : Video shows a glimpse of Chandrayaan 3 captured by NASA.Claimed By : Social Media UsersFact Check : False",
+     "entail": 0.00050591437612752,
+     "contradict": 0.7942340870799361,
+     "sim": 0.5144634517147758
+    },
+    {
+     "text": "Listen to this ArticleYour browser does not support the audio element.An animation video made to recreate the United States' historic Apollo 11 moon mission is being peddled with a false claim that American space agency NASA has released the footage showing a glimpse of Indian Space Research Organisation's (ISRO) Chandrayaan-3 mission to the moon.",
+     "entail": 0.009789505068959899,
+     "contradict": 0.34589084994585595,
+     "sim": 0.5005735901821976
+    },
+    {
+     "text": "BOOM found that the video has been present online since 2021 and has no connection to the Chandrayaan-3 mission.",
+     "entail": 0.0011861794660721024,
+     "contradict": 0.04883363637236882,
+     "sim": 0.45295975231253405
+    }
+   ],
+   "fcSim": 0.53984425027054
+  },
+  {
+   "support": 0.000014485163561099807,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Apollo 8: Go For TLI (1969) (NASA documentary about the first mission to reach the Moon) https://fedi.video/w/6JPuBAAdGZD86GZX3NLTw6",
+   "quoteProb": 0.000016329567009004977,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@fedivideo@fedi.video: Apollo 8: Go For TLI (1969) (NASA documentary about the first mission to reach the Moon) …",
+   "url": "https://fedi.video/w/6JPuBAAdGZD86GZX3NLTw6",
+   "date": "2026-11-24T01:46:30.164Z",
+   "score": 2,
+   "words": 0,
+   "maxSim": 0.37197888248283095,
+   "allSents": [
+    {
+     "text": "@fedivideo@fedi.video: Apollo 8: Go For TLI (1969) (NASA documentary about the first mission to reach the Moon) ….",
+     "entail": 0.000043529206317309194,
+     "contradict": 0.9961636527773368,
+     "sim": 0.37197888248283095
+    },
+    {
+     "text": "Apollo 8: Go For TLI (1969) (NASA documentary about the first mission to reach the Moon) https://fedi.video/w/6JPuBAAdGZD86GZX3NLTw6",
+     "entail": 0.0001150688550221129,
+     "contradict": 0.9919939745446609,
+     "sim": 0.3496689434517569
+    }
+   ]
+  },
+  {
+   "support": 0.00024791338448032626,
+   "refute": 0.21079512174979403,
+   "stance": "neutral",
+   "quote": "@isro: Chandrayaan-3 Mission:. Chandrayaan-3 Mission:",
+   "quoteProb": 0.2810601623330587,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@isro: Chandrayaan-3 Mission:",
+   "url": "https://x.com/isro/status/1694350874825699679",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.5119737472955944,
+   "allSents": [
+    {
+     "text": "@isro: Chandrayaan-3 Mission:. Chandrayaan-3 Mission:",
+     "entail": 0.0005457888735445783,
+     "contradict": 0.916762132447728,
+     "sim": 0.5119737472955944
+    }
+   ]
+  },
+  {
+   "support": 0.00009778364267582358,
+   "refute": 0.1630096942831517,
+   "stance": "neutral",
+   "quote": "Chandrayaan-3's triumph mirrors the aspirations and capabilities of 140 crore Indians.",
+   "quoteProb": 0.16912823891319057,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@narendramodi: Chandrayaan-3's triumph mirrors the aspirations and capabilities of 140 crore Indians.",
+   "url": "https://x.com/narendramodi/status/1694341803741266223",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.4709343171987867,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3's triumph mirrors the aspirations and capabilities of 140 crore Indians.",
+     "entail": 0.00019396888381045867,
+     "contradict": 0.9961549396241988,
+     "sim": 0.4709343171987867
+    },
+    {
+     "text": "@narendramodi: Chandrayaan-3's triumph mirrors the aspirations and capabilities of 140 crore Indians..",
+     "entail": 0.00021139123799346037,
+     "contradict": 0.9956739082577308,
+     "sim": 0.4635847698307641
+    }
+   ]
+  },
+  {
+   "support": 0.00013264280218857298,
+   "refute": 0.4800379314582359,
+   "stance": "refutes",
+   "quote": "India today embarked on its historic space journey with the successful launch of Chandrayaan-3.",
+   "quoteProb": 0.5509282002726565,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@AmitShah: India today embarked on its historic space journey with the successful launch of Chandray…",
+   "url": "https://x.com/AmitShah/status/1679791643120246784",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.585630703237287,
+   "allSents": [
+    {
+     "text": "India today embarked on its historic space journey with the successful launch of Chandrayaan-3.",
+     "entail": 0.00016642064446689177,
+     "contradict": 0.9978733221039008,
+     "sim": 0.585630703237287
+    },
+    {
+     "text": "@AmitShah: India today embarked on its historic space journey with the successful launch of Chandray….",
+     "entail": 0.00021470640143301752,
+     "contradict": 0.9937112586117799,
+     "sim": 0.5007177505632232
+    }
+   ]
+  },
+  {
+   "support": 0.0002978557753998453,
+   "refute": 0.9825643196964001,
+   "stance": "refutes",
+   "quote": "@PTI_News: VIDEO | India’s ambitious moon mission, Chandrayaan 3, launched from Satish Dhawan Space ….",
+   "quoteProb": 0.9835321287294199,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@PTI_News: VIDEO | India’s ambitious moon mission, Chandrayaan 3, launched from Satish Dhawan Space …",
+   "url": "https://x.com/PTI_News/status/1679782958482223104",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.7952654334648626,
+   "allSents": [
+    {
+     "text": "@PTI_News: VIDEO | India’s ambitious moon mission, Chandrayaan 3, launched from Satish Dhawan Space ….",
+     "entail": 0.00032028043139643365,
+     "contradict": 0.9835321287294199,
+     "sim": 0.7952654334648626
+    },
+    {
+     "text": "VIDEO | India’s ambitious moon mission, Chandrayaan 3, launched from Satish Dhawan Space Centre in Andhra Pradesh’s Sriharikota.",
+     "entail": 0.00023058180741008025,
+     "contradict": 0.9796608925973409,
+     "sim": 0.7880024275240418
+    }
+   ]
+  },
+  {
+   "support": 0.0002922766761977606,
+   "refute": 0.35823631447934334,
+   "stance": "neutral",
+   "quote": "@ANI: #WATCH | Indian Space Research Organisation (IS RO) launches #Chandrayaan-3 Moon mission …. #WATCH | Indian Space Research Organisation (IS RO) launches #Chandrayaan-3 Moon mission from Satish Dhawan Space Centre in Sriharikota.",
+   "quoteProb": 0.47764841930579116,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@ANI: #WATCH | Indian Space Research Organisation (IS RO) launches #Chandrayaan-3 Moon mission …",
+   "url": "https://x.com/ANI/status/1679780054325428226",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.5778579564661198,
+   "allSents": [
+    {
+     "text": "@ANI: #WATCH | Indian Space Research Organisation (IS RO) launches #Chandrayaan-3 Moon mission …. #WATCH | Indian Space Research Organisation (IS RO) launches #Chandrayaan-3 Moon mission from Satish Dhawan Space Centre in Sriharikota.",
+     "entail": 0.0004908831258976483,
+     "contradict": 0.9077434486014763,
+     "sim": 0.5778579564661198
+    }
+   ]
+  },
+  {
+   "support": 0.0003385666873957304,
+   "refute": 0.34888816869654216,
+   "stance": "neutral",
+   "quote": "@ANI: #WATCH | Dr Jitendra Singh, Union Minister of State Science & Technology at Satish Dhawan…. #WATCH | Dr Jitendra Singh, Union Minister of State Science & Technology at Satish Dhawan Space Centre, Sriharikota as Chandrayaan 3, moon mission countdown continues pic.twitter.com/9rrjdL0e3E",
+   "quoteProb": 0.46518422492872286,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@ANI: #WATCH | Dr Jitendra Singh, Union Minister of State Science & Technology at Satish Dhawan…",
+   "url": "https://x.com/ANI/status/1679775085123735552",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.5608121378529576,
+   "allSents": [
+    {
+     "text": "@ANI: #WATCH | Dr Jitendra Singh, Union Minister of State Science & Technology at Satish Dhawan…. #WATCH | Dr Jitendra Singh, Union Minister of State Science & Technology at Satish Dhawan Space Centre, Sriharikota as Chandrayaan 3, moon mission countdown continues pic.twitter.com/9rrjdL0e3E",
+     "entail": 0.0006057915431083882,
+     "contradict": 0.9910741332849216,
+     "sim": 0.5608121378529576
+    }
+   ]
+  },
+  {
+   "support": 0.00008875877691871646,
+   "refute": 0.03304204625485384,
+   "stance": "neutral",
+   "quote": "I don’t see any reason why it (Mission Chandrayaan-3) should fail,” says former ISRO Chairman Madhavan Nair on mission Chandrayaan-3. pic.twitter.com/X1cW7h3Y8A",
+   "quoteProb": 0.04405606167313845,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@PTI_News: VIDEO | “Everything humanly possible has been done. I don’t see any reason why it (Missio…",
+   "url": "https://x.com/PTI_News/status/1679756929499910145",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.4337316021228055,
+   "allSents": [
+    {
+     "text": "I don’t see any reason why it (Mission Chandrayaan-3) should fail,” says former ISRO Chairman Madhavan Nair on mission Chandrayaan-3. pic.twitter.com/X1cW7h3Y8A",
+     "entail": 0.00030973054913401146,
+     "contradict": 0.962511029939543,
+     "sim": 0.4337316021228055
+    }
+   ]
+  },
+  {
+   "support": 0.00019315001238270104,
+   "refute": 0.43665572401265923,
+   "stance": "neutral",
+   "quote": "@ANI: #WATCH | Sriharikota: People watch as the countdown for the launch of the Chandrayaan 3, …. #WATCH | Sriharikota: People watch as the countdown for the launch of the Chandrayaan 3, India’s 3rd lunar exploration mission begins.",
+   "quoteProb": 0.582207632016879,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@ANI: #WATCH | Sriharikota: People watch as the countdown for the launch of the Chandrayaan 3, …",
+   "url": "https://x.com/ANI/status/1679773841051222016",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.5969632289338527,
+   "allSents": [
+    {
+     "text": "@ANI: #WATCH | Sriharikota: People watch as the countdown for the launch of the Chandrayaan 3, …. #WATCH | Sriharikota: People watch as the countdown for the launch of the Chandrayaan 3, India’s 3rd lunar exploration mission begins.",
+     "entail": 0.0003035280589077177,
+     "contradict": 0.9869976415854783,
+     "sim": 0.5969632289338527
+    }
+   ]
+  },
+  {
+   "support": 0.0006365864666959103,
+   "refute": 0.36862554776146705,
+   "stance": "neutral",
+   "quote": "@ANI: #WATCH | Maneck Behramkamdin, Associate Vice President and Business Head speaks on the Ch…. #WATCH | Maneck Behramkamdin, Associate Vice President and Business Head speaks on the Chandrayaan-3 Moon mission which will be launched later today by the Indian Space Research Organisation (ISRO) from Sriharikota. #Chandrayaan3 Moon mission is the successor to Chandrayaan-2. pic.twitter.com/sQ24P0KPDu",
+   "quoteProb": 0.49150073034862274,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@ANI: #WATCH | Maneck Behramkamdin, Associate Vice President and Business Head speaks on the Ch…",
+   "url": "https://x.com/ANI/status/1679759728392687616",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.5963516557516838,
+   "allSents": [
+    {
+     "text": "@ANI: #WATCH | Maneck Behramkamdin, Associate Vice President and Business Head speaks on the Ch…. #WATCH | Maneck Behramkamdin, Associate Vice President and Business Head speaks on the Chandrayaan-3 Moon mission which will be launched later today by the Indian Space Research Organisation (ISRO) from Sriharikota. #Chandrayaan3 Moon mission is the successor to Chandrayaan-2. pic.twitter.com/sQ24P0KPDu",
+     "entail": 0.0010024363916731837,
+     "contradict": 0.8361147417419638,
+     "sim": 0.5963516557516838
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2965 @@
+{
+ "id": "T039",
+ "claim": "Did Oppenheimer win the Oscar for best picture?",
+ "label": true,
+ "cat": "celebrity",
+ "type": "event",
+ "ms": 42484,
+ "verdict": "MOSTLY_TRUE",
+ "truth_score": 70,
+ "confidence": 67,
+ "counts": {
+  "read": 31,
+  "words": 44347,
+  "sentences": 242,
+  "supports": 20,
+  "refutes": 4,
+  "neutral": 33
+ },
+ "statement": "Oppenheimer won the Oscar for best picture",
+ "units": [
+  {
+   "support": 0.0001829669247253442,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "'Barbie' Oscar Nominations: Who Was (and Wasn't) Nominated.",
+   "quoteProb": 0.00024395589963379228,
+   "supQuote": "'Barbie' Oscar Nominations: Who Was (and Wasn't) Nominated.",
+   "refQuote": "'Barbie' Oscar Nominations: Who Was (and Wasn't) Nominated.",
+   "read": false,
+   "aid": "A55",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "'Barbie' Oscar Nominations: Who Was (and Wasn't) Nominated",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsb0hTdlhsTnlyOWxBRkYtTlRNMk1LLUliMDI0Wnk5Umd4VDhBVFRHZUNEQ1ZwQjZFd0VlOHJvSkZOWVhWdWMweDQyS1NKTFlUaDR1cENyeUVHYkN5d1paVUltUUdLYkpuWEppNUIwcThGQndVY0pZOA?oc=5",
+   "date": "Tue, 23 Jan 2024 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37882392173484,
+   "allSents": [
+    {
+     "text": "'Barbie' Oscar Nominations: Who Was (and Wasn't) Nominated.",
+     "entail": 0.0010832316255344032,
+     "contradict": 0.7705230805695183,
+     "sim": 0.37882392173484
+    }
+   ]
+  },
+  {
+   "support": 0.003610021401701832,
+   "refute": 0.005982010810433242,
+   "stance": "neutral",
+   "quote": "I'd guess almost all the modern Physics and Chemistry has a long trail of people who were crucial but didn't get the prize, some of whom the actual winners would cite if asked, and for others they'd probably say \"Look it's a cast of thousands, if I forgot to mention you I apologise\" or similar.When a movie wins the Best Picture Oscar, on…",
+   "quoteProb": 0.007976014413910989,
+   "supQuote": "I'd guess almost all the modern Physics and Chemistry has a long trail of people who were crucial but didn't get the prize, some of whom the actual winners would cite if asked, and for others they'd probably say \"Look it's a cast of thousands, if I forgot to mention you I apologise\" or similar.When a movie wins the Best Picture Oscar, on…",
+   "refQuote": "I'd guess almost all the modern Physics and Chemistry has a long trail of people who were crucial but didn't get the prize, some of whom the actual winners would cite if asked, and for others they'd probably say \"Look it's a cast of thousands, if I forgot to mention you I apologise\" or similar.When a movie wins the Best Picture Oscar, on…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Could a video game developer win the Nobel Prize for Literature?”",
+   "url": "https://news.ycombinator.com/item?id=40097007",
+   "date": "2024-04-20T12:51:16Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5811056460911028,
+   "allSents": [
+    {
+     "text": "I'd guess almost all the modern Physics and Chemistry has a long trail of people who were crucial but didn't get the prize, some of whom the actual winners would cite if asked, and for others they'd probably say \"Look it's a cast of thousands, if I forgot to mention you I apologise\" or similar.When a movie wins the Best Picture Oscar, on…",
+     "entail": 0.0059930374133486414,
+     "contradict": 0.014852392713910232,
+     "sim": 0.5811056460911028
+    }
+   ]
+  },
+  {
+   "support": 0.9579964865367572,
+   "refute": 0.5292196437151734,
+   "stance": "supports",
+   "quote": "Robert Oppenheimer.Mar 11, 2024 07:54 ISTOscars 2024 live updates: And the Oscar for best picture goes to...Christopher Nolan’s Oppenheimer wins best picture Oscar.",
+   "quoteProb": 0.979795838974907,
+   "supQuote": "Robert Oppenheimer.Mar 11, 2024 07:54 ISTOscars 2024 live updates: And the Oscar for best picture goes to...Christopher Nolan’s Oppenheimer wins best picture Oscar.",
+   "refQuote": "This is their second win, after previously winning for the James Bond song No Time to Die.Mar 11, 2024 07:15 ISTOscars 2024 winners live updates: Oppenheimer wins best scoreThe best original score Oscar goes to Ludwig Goransson for Oppenheimer.",
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Oscars 2024 Highlights: RRR Scenes Steal the Show; Nolan Takes Home His 1st Oscar; Oppenheimer Is Best Picture",
+   "url": "https://www.news18.com/movies/oscars-2024-live-updates-96th-academy-awards-winners-list-oppenheimer-nolan-liveblog-8810549.html",
+   "date": "Mon, 11 Mar 2024 01:14:00 GMT",
+   "words": 2273,
+   "maxSim": 0.7920656366157228,
+   "allSents": [
+    {
+     "text": "Robert Oppenheimer.Mar 11, 2024 07:54 ISTOscars 2024 live updates: And the Oscar for best picture goes to...Christopher Nolan’s Oppenheimer wins best picture Oscar.",
+     "entail": 0.979795838974907,
+     "contradict": 0.005962396475640392,
+     "sim": 0.7920656366157228
+    },
+    {
+     "text": "The actor took home the Best Supporting Actor Oscar for his impressive performance in Oppenheimer.",
+     "entail": 0.5508686780120174,
+     "contradict": 0.19772496249533028,
+     "sim": 0.7188843586587002
+    },
+    {
+     "text": "Oscars 2024 Highlights: RRR Scenes Steal the Show; Nolan Takes Home His 1st Oscar; Oppenheimer Is Best Picture",
+     "entail": 0.8925984292223079,
+     "contradict": 0.019423075296005184,
+     "sim": 0.6764873151294706
+    },
+    {
+     "text": "Nolan took home best director Oscar for his acclaimed film Oppenheimer.",
+     "entail": 0.7977136170968361,
+     "contradict": 0.04427382066156947,
+     "sim": 0.6705102145577672
+    },
+    {
+     "text": "This is their second win, after previously winning for the James Bond song No Time to Die.Mar 11, 2024 07:15 ISTOscars 2024 winners live updates: Oppenheimer wins best scoreThe best original score Oscar goes to Ludwig Goransson for Oppenheimer.",
+     "entail": 0.001913281494660211,
+     "contradict": 0.9024725317821122,
+     "sim": 0.6327365482303062
+    },
+    {
+     "text": "Robert Downey Jr, a three-time Academy Award nominee, also won his first-ever Oscar for playing US official Lewis Strauss in Oppenheimer.",
+     "entail": 0.12388301960506444,
+     "contradict": 0.04144469740462107,
+     "sim": 0.5965471762261857
+    },
+    {
+     "text": "The director warmly hugs Steven Spielberg, who presents him the award.Mar 11, 2024 07:36 ISTOscars 2024 winners live updates: Cillian Murphy wins Best ActorIrish actor Cillian Murphy bagged the best actor Oscar for his title role in Christopher Nolan’s Oppenheimer.",
+     "entail": 0.03034790778623302,
+     "contradict": 0.11897522942101643,
+     "sim": 0.5965425604077523
+    }
+   ]
+  },
+  {
+   "support": 0.8123284945488134,
+   "refute": 0.0014751988996367295,
+   "stance": "supports",
+   "quote": "Oscars 2024: Christopher Nolan's 'Oppenheimer' wins Best Film and sweeps up seven Academy Awards.",
+   "quoteProb": 0.840243806188789,
+   "supQuote": "Oscars 2024: Christopher Nolan's 'Oppenheimer' wins Best Film and sweeps up seven Academy Awards.",
+   "refQuote": "Oscars 2024: Christopher Nolan's 'Oppenheimer' wins Best Film and sweeps up seven Academy Awards.",
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Oscars 2024: Christopher Nolan's 'Oppenheimer' wins Best Film and sweeps up seven Academy Awards",
+   "url": "https://uk.news.yahoo.com/oscars-2024-christopher-nolans-oppenheimer-213134242.html",
+   "date": "Sun, 10 Mar 2024 07:30:00 GMT",
+   "words": 0,
+   "maxSim": 0.603061856583085,
+   "allSents": [
+    {
+     "text": "Oscars 2024: Christopher Nolan's 'Oppenheimer' wins Best Film and sweeps up seven Academy Awards.",
+     "entail": 0.9703805535997966,
+     "contradict": 0.0027862609942123275,
+     "sim": 0.603061856583085
+    },
+    {
+     "text": "Oscars 2024: Christopher Nolan's 'Oppenheimer' wins Best Film and sweeps up seven Academy Awards Christopher Nolan's blockbuster ...",
+     "entail": 0.9799190068225615,
+     "contradict": 0.001711938204706804,
+     "sim": 0.5602295639687342
+    }
+   ]
+  },
+  {
+   "support": 0.31395942797148724,
+   "refute": 0.0020448858922655156,
+   "stance": "neutral",
+   "quote": "It seems clear that “Oppenheimer” is going to win big at the Oscars on Sunday.",
+   "quoteProb": 0.41767439750333957,
+   "supQuote": "It seems clear that “Oppenheimer” is going to win big at the Oscars on Sunday.",
+   "refQuote": "The Big Oscars Question for ‘Oppenheimer’: How Much Can It Win?.",
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "The Big Oscars Question for ‘Oppenheimer’: How Much Can It Win?",
+   "url": "https://uk.news.yahoo.com/big-oscars-oppenheimer-much-win-141500564.html",
+   "date": "Tue, 05 Mar 2024 06:15:00 GMT",
+   "words": 0,
+   "maxSim": 0.5792441334222338,
+   "allSents": [
+    {
+     "text": "It seems clear that “Oppenheimer” is going to win big at the Oscars on Sunday.",
+     "entail": 0.523506214202634,
+     "contradict": 0.0012297125311656525,
+     "sim": 0.5792441334222338
+    },
+    {
+     "text": "The Big Oscars Question for ‘Oppenheimer’: How Much Can It Win?.",
+     "entail": 0.0036544861352501147,
+     "contradict": 0.005032823829161685,
+     "sim": 0.5695541165346667
+    }
+   ]
+  },
+  {
+   "support": 0.7348605062907789,
+   "refute": 0.002633495969061729,
+   "stance": "supports",
+   "quote": "In 2024, Oppenheimer won seven Oscars, including Best Picture, Best Director for Nolan, Best Actor for Murphy and Best Supporting Actor for Downey Jr.",
+   "quoteProb": 0.9797006362450311,
+   "supQuote": "In 2024, Oppenheimer won seven Oscars, including Best Picture, Best Director for Nolan, Best Actor for Murphy and Best Supporting Actor for Downey Jr.",
+   "refQuote": "In 2024, Oppenheimer won seven Oscars, including Best Picture, Best Director for Nolan, Best Actor for Murphy and Best Supporting Actor for Downey Jr.",
+   "read": true,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sortiraparis.com",
+   "title": "Oppenheimer tonight on TF1: our review of Christopher Nolan’s film",
+   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/271734-oppenheimer-tonight-on-tf1-our-review-of-christopher-nolan-s-film",
+   "date": "Thu, 26 Nov 2026 13:09:00 GMT",
+   "words": 641,
+   "maxSim": 0.744948661241001,
+   "allSents": [
+    {
+     "text": "In 2024, Oppenheimer won seven Oscars, including Best Picture, Best Director for Nolan, Best Actor for Murphy and Best Supporting Actor for Downey Jr.",
+     "entail": 0.9797006362450311,
+     "contradict": 0.002645269740275987,
+     "sim": 0.744948661241001
+    },
+    {
+     "text": "Robert Oppenheimer had everything to fascinate the filmmaker, who has referenced him in several of his films.",
+     "entail": 0.00030011863255287427,
+     "contradict": 0.0016451269352390388,
+     "sim": 0.47796452014339263
+    },
+    {
+     "text": "Yet this is not enough to make Oppenheimer as successful as his previous films.",
+     "entail": 0.0004746585513097994,
+     "contradict": 0.018793050303647117,
+     "sim": 0.4614755659156843
+    },
+    {
+     "text": "In the end, Oppenheimer is, in substance, just another biopic of the kind we see dozens of each year, but in form, it is terribly convoluted and pretentious.",
+     "entail": 0.00036876830689108026,
+     "contradict": 0.03318048092379362,
+     "sim": 0.4219437662414777
+    },
+    {
+     "text": "Oppenheimer tonight on TF1: our review of Christopher Nolan’s film",
+     "entail": 0.000700054494213486,
+     "contradict": 0.03176176033699428,
+     "sim": 0.40019654967379165
+    },
+    {
+     "text": "You can sense that he wanted to do the same with Oppenheimer, but he faces a major obstacle: the story is based on real events.",
+     "entail": 0.0005586212567243881,
+     "contradict": 0.21418489602666582,
+     "sim": 0.3832630849284347
+    },
+    {
+     "text": "To be readTop cinemas in Paris Our review of Oppenheimer: From the opening, a quotation makes Christopher Nolan’s point clear: Oppenheimer is a modern Prometheus, chained to a life of suffering after giving humanity the atomic bomb.",
+     "entail": 0.0014349972892386607,
+     "contradict": 0.005607484846346296,
+     "sim": 0.38295538305230964
+    }
+   ]
+  },
+  {
+   "support": 0.7411857988319366,
+   "refute": 0.14473302529275778,
+   "stance": "supports",
+   "quote": "Oppenheimer is by a distance the highest grossing Best Picture winner since The Lord of the Rings: The Return of the King in 2004.",
+   "quoteProb": 0.9785265012391723,
+   "supQuote": "Oppenheimer is by a distance the highest grossing Best Picture winner since The Lord of the Rings: The Return of the King in 2004.",
+   "refQuote": "Following wins at the Baftas, Golden Globes and Critics Choice awards, Christopher Nolan’s three-hour biopic had all the momentum: Cillian Murphy was set to take home Best Actor, for his haunted thousand-yard-stare of a performance as nuclear bomb mastermind J Robert Oppenheimer, while Nolan was a runaway favourite for Best Director.",
+   "read": true,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Independent",
+   "title": "Become an Independent member to bookmark this article",
+   "url": "https://www.independent.co.uk/arts-entertainment/films/features/oppenheimer-oscar-best-picture-winner-christopher-nolan-b2510420.html?utm_medi",
+   "date": "Sun, 10 Mar 2024 19:28:00 GMT",
+   "words": 821,
+   "maxSim": 0.7901722567622076,
+   "allSents": [
+    {
+     "text": "Sure enough, it won seven Oscars in total, including Best Picture, Best Actor and Director.There’s much to admire about Oppenheimer.",
+     "entail": 0.006215566871782556,
+     "contradict": 0.0009618689316792078,
+     "sim": 0.7901722567622076
+    },
+    {
+     "text": "Oppenheimer is by a distance the highest grossing Best Picture winner since The Lord of the Rings: The Return of the King in 2004.",
+     "entail": 0.9785265012391723,
+     "contradict": 0.0012402656912901791,
+     "sim": 0.6988372414362761
+    },
+    {
+     "text": "It is not just a great film but a great film that people have actually watched.Oppenheimer transcends the dubious sobriquet of “awards bait”, despite ostensibly fitting the criteria as a handsome and prestige-y biopic.",
+     "entail": 0.007903170427710497,
+     "contradict": 0.006413142953648628,
+     "sim": 0.5776221304061837
+    },
+    {
+     "text": "In terms of craft (acting, direction, editing, production design, and so much more) Oppenheimer is first-rate, and deserved the plaudits this awards season.",
+     "entail": 0.0004812743529156185,
+     "contradict": 0.0013838093665359049,
+     "sim": 0.5344644807442682
+    },
+    {
+     "text": "If the Oscars are to avert a slow slide into redundancy, Oppenheimer is the film to do it.",
+     "entail": 0.046214684573239094,
+     "contradict": 0.0009564479782650686,
+     "sim": 0.5208668555857868
+    },
+    {
+     "text": "Murphy gives a unique and profound turn as Oppenheimer, one that is almost certain to endure through the decades; the question of whether or not he got a statuette for his effort seems rather moot.You could make the argument that Oppenheimer winning was more important for the Oscars itself than for any of Nolan’s team.",
+     "entail": 0.04216201839216658,
+     "contradict": 0.005341067767497856,
+     "sim": 0.5158877415486525
+    },
+    {
+     "text": "Following wins at the Baftas, Golden Globes and Critics Choice awards, Christopher Nolan’s three-hour biopic had all the momentum: Cillian Murphy was set to take home Best Actor, for his haunted thousand-yard-stare of a performance as nuclear bomb mastermind J Robert Oppenheimer, while Nolan was a runaway favourite for Best Director.",
+     "entail": 0.007880875354919499,
+     "contradict": 0.7500934638517422,
+     "sim": 0.49673211647061455
+    }
+   ]
+  },
+  {
+   "support": 0.3258491468135968,
+   "refute": 0.5182546349043692,
+   "stance": "refutes",
+   "quote": "Every best picture Oscar winner of 21st century ranked – from Crash to Moonlight",
+   "quoteProb": 0.5365707835699103,
+   "supQuote": "Oppenheimer Cillian Murphy as Oppenheimer UniversalRT Review: The physicist who oversaw America's race to develop the atom bomb before the Nazis is the beating heart of director Christopher Nolan's spectacular, Oscar-winning depiction of world-changing history.",
+   "refQuote": "Every best picture Oscar winner of 21st century ranked – from Crash to Moonlight",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Radio Times",
+   "title": "Every best picture Oscar winner of 21st century ranked – from Crash to Moonlight",
+   "url": "https://www.radiotimes.com/movies/oscars-best-picture-winners-21st-century-ranked/",
+   "date": "Tue, 17 Feb 2026 08:00:00 GMT",
+   "words": 4778,
+   "maxSim": 0.5879126893115442,
+   "allSents": [
+    {
+     "text": "Every best picture Oscar winner of 21st century ranked – from Crash to Moonlight",
+     "entail": 0.0009721329370490073,
+     "contradict": 0.958660335505127,
+     "sim": 0.5879126893115442
+    },
+    {
+     "text": "It also became the first fantasy film to receive the best picture Oscar and won awards in all the categories it was nominated for, equalling the record haul of 11 set by Ben-Hur and Titanic.One staggeringly beautiful sight follows another as the brilliant ensemble cast brings Tolkien's fantasy masterpiece to life, and Jackson mixes man, myth and magic together with astonishing scope and intoxicating invention.",
+     "entail": 0.00964661051697614,
+     "contradict": 0.7795844856765944,
+     "sim": 0.5749207358419387
+    },
+    {
+     "text": "That said, the film won the best picture Oscar, Howard walked away with best director and Jennifer Connelly won a best supporting actress statuette for her well-judged performance as Nash's wife, though Crowe lost out as best actor to Denzel Washington in Training Day. – Andrew CollinsWhere to watch: Prime Video/Paramount Plus23.",
+     "entail": 0.007197314061918434,
+     "contradict": 0.9754915322115603,
+     "sim": 0.5624839192168198
+    },
+    {
+     "text": "The film was rewarded with Oscars for best picture and best original screenplay. – Stephen CartyWhere to watch: Lionsgate+8.",
+     "entail": 0.004774639197280468,
+     "contradict": 0.008993605371620212,
+     "sim": 0.4955660216404246
+    },
+    {
+     "text": "CrashRT Review: Los Angeles provides the setting for writer/director Paul Haggis's finely tuned ensemble drama about interconnected lives, which was the surprise winner of the 2005 best picture Oscar.",
+     "entail": 0.2964590868742239,
+     "contradict": 0.6285694450092478,
+     "sim": 0.49150755162702087
+    },
+    {
+     "text": "Oppenheimer Cillian Murphy as Oppenheimer UniversalRT Review: The physicist who oversaw America's race to develop the atom bomb before the Nazis is the beating heart of director Christopher Nolan's spectacular, Oscar-winning depiction of world-changing history.",
+     "entail": 0.7206829760813208,
+     "contradict": 0.005074805636126559,
+     "sim": 0.48473895129587985
+    },
+    {
+     "text": "The Lord of the Rings: The Return of the KingRT Review: Peter Jackson deservedly won the best director Oscar for this powerful and enchanting concluding episode to his massively ambitious adaptation of JRR Tolkien's trilogy.",
+     "entail": 0.0024694716549291174,
+     "contradict": 0.9890110603329132,
+     "sim": 0.4493413682474645
+    }
+   ]
+  },
+  {
+   "support": 0.0000877942897577062,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Is 'The Odyssey' Now the Oscar Front-Runner?.",
+   "quoteProb": 0.00011705905301027493,
+   "supQuote": "Is 'The Odyssey' Now the Oscar Front-Runner?.",
+   "refQuote": "Is 'The Odyssey' Now the Oscar Front-Runner?.",
+   "read": false,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Vanity Fair",
+   "title": "Is 'The Odyssey' Now the Oscar Front-Runner?",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZVTNWaTlUNGJOUGVQalRjSGpCTXF6YllRaEpfQ0FMV1R0Y25CckhIek5EWVMxM25zcVlCdFhBMEZDMmpsdk1ZdkhPcUZaRFpMa25JbFhzV1FKdHUtb3ZLMHU1cTh4eFhSYmxxSA?oc=5",
+   "date": "Wed, 22 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3343689473361404,
+   "allSents": [
+    {
+     "text": "Is 'The Odyssey' Now the Oscar Front-Runner?.",
+     "entail": 0.0011920838934311438,
+     "contradict": 0.9715789679913582,
+     "sim": 0.3343689473361404
+    }
+   ]
+  },
+  {
+   "support": 0.00020257259579775736,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Every Oscar nomination and win for Christopher Nolan ahead of ‘The Odyssey’.",
+   "quoteProb": 0.0002700967943970098,
+   "supQuote": "Every Oscar nomination and win for Christopher Nolan ahead of ‘The Odyssey’.",
+   "refQuote": "Every Oscar nomination and win for Christopher Nolan ahead of ‘The Odyssey’.",
+   "read": false,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Gold Derby",
+   "title": "Every Oscar nomination and win for Christopher Nolan ahead of ‘The Odyssey’",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmhybXowLTY2LWdUVzNWV05oOW05Q0JFTkI4SHFubXNUZk5nWTdYWHF1emRicHJKcXRqNFF3c0Q1NXduUGpsNm0wSVhod0g1OGdXZDRPcUlSZGt2Q3lzZ1ZaUW5mMmRsRVMyUGxEYVRtRWJZLXN4WTF0TWdlZ2VONVJka1pEMkgwcHFleFRTRnBjTmJKdy11TDhiZVIyZw?oc=5",
+   "date": "Mon, 13 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.389695255255971,
+   "allSents": [
+    {
+     "text": "Every Oscar nomination and win for Christopher Nolan ahead of ‘The Odyssey’.",
+     "entail": 0.0010539451364419894,
+     "contradict": 0.988774079366595,
+     "sim": 0.389695255255971
+    }
+   ]
+  },
+  {
+   "support": 0.2300250795546701,
+   "refute": 0.2655422542274309,
+   "stance": "neutral",
+   "quote": "Nolan’s wife, Emma Thomas, produced “Oppenheimer” and won best picture for it.",
+   "quoteProb": 0.30401589576134436,
+   "supQuote": "Nolan’s wife, Emma Thomas, produced “Oppenheimer” and won best picture for it.",
+   "refQuote": "Wendy Finerman won best picture as a producer on “Forrest Gump” 31 years ago.",
+   "read": true,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Variety",
+   "title": "The Oscars’ New Inclusion Rules Wouldn’t Disqualify Any Best Picture Nominee in History. So Why Is Elon Musk Melting Down Over ‘The Odyssey’?",
+   "url": "https://variety.com/2026/film/awards/academy-diversity-standards-best-picture-elon-musk-odyssey-1236751219/",
+   "date": "Sun, 17 May 2026 07:00:00 GMT",
+   "words": 1816,
+   "maxSim": 0.6581267275874413,
+   "allSents": [
+    {
+     "text": "Nolan’s wife, Emma Thomas, produced “Oppenheimer” and won best picture for it.",
+     "entail": 0.30401589576134436,
+     "contradict": 0.19448818970693646,
+     "sim": 0.6581267275874413
+    },
+    {
+     "text": "Wendy Finerman won best picture as a producer on “Forrest Gump” 31 years ago.",
+     "entail": 0.01316797228557241,
+     "contradict": 0.9653668542794771,
+     "sim": 0.5140360539955435
+    },
+    {
+     "text": "Every best picture winner in the Academy’s 98-year history — from the silent-era film “Wings” in 1929 through the most recent political action epic “One Battle After Another” this past March — clears the Academy’s Representation and Inclusion Standards.",
+     "entail": 0.002121341799796894,
+     "contradict": 0.21723565226574557,
+     "sim": 0.5112823826140035
+    },
+    {
+     "text": "It meets the standards for a possible (albeit horrendously made) best picture winner.",
+     "entail": 0.0009901023269147885,
+     "contradict": 0.021716952839409314,
+     "sim": 0.44845451225264554
+    },
+    {
+     "text": "That also includes “Oppenheimer,” the film directed by Christopher Nolan, with whom Elon Musk had no problem until this past week.",
+     "entail": 0.000294639408997028,
+     "contradict": 0.003827432342952642,
+     "sim": 0.44055203089973916
+    },
+    {
+     "text": "Deborah Lynn Scott won an Oscar for costuming “Titanic.”",
+     "entail": 0.0014493372004389614,
+     "contradict": 0.9946222092700152,
+     "sim": 0.4156805413330711
+    },
+    {
+     "text": "The Oscars’ New Inclusion Rules Wouldn’t Disqualify Any Best Picture Nominee in History. So Why Is Elon Musk Melting Down Over ‘The Odyssey’?",
+     "entail": 0.0002558176088809491,
+     "contradict": 0.9898124987051907,
+     "sim": 0.4141568867744029
+    }
+   ]
+  },
+  {
+   "support": 0.0007273919962764871,
+   "refute": 0.11759570927377676,
+   "stance": "neutral",
+   "quote": "The 5 Best Picture Oscar Winners Of The 2020s, Ranked Worst To Best.",
+   "quoteProb": 0.15679427903170234,
+   "supQuote": "The 5 Best Picture Oscar Winners Of The 2020s, Ranked Worst To Best.",
+   "refQuote": "The 5 Best Picture Oscar Winners Of The 2020s, Ranked Worst To Best.",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ScreenRant",
+   "title": "The 5 Best Picture Oscar Winners Of The 2020s, Ranked Worst To Best",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUWZydTRSVXVORXVNWG1MS0Rsc2lTVzY0OXBNMGtVTWRhanBfWFVvdzk3c0l5YlRqUlVGMEpIVXZpWWdTUkotenI2dE9DVGV3OUtSV25yeEZzSE90eldDNFdwbllBMHFtd1ZIOTIwcUJlRjB5NU5tbVl0VmNXTk9IaA?oc=5",
+   "date": "Fri, 20 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5806615994128822,
+   "allSents": [
+    {
+     "text": "The 5 Best Picture Oscar Winners Of The 2020s, Ranked Worst To Best.",
+     "entail": 0.0012094622099085067,
+     "contradict": 0.2927786346046986,
+     "sim": 0.5806615994128822
+    }
+   ]
+  },
+  {
+   "support": 0.009209836730457685,
+   "refute": 0.3500510161171104,
+   "stance": "neutral",
+   "quote": "89 'Around the World in 80 Days' (1956) Who Should’ve Won: 'Giant' Image via United Artists When looking at the other Best Picture nominees at the 29th Academy Awards—which included Giant, The King and I, and The Ten Commandments—it becomes clear that the Academy was all about awarding extravagant films at this time.",
+   "quoteProb": 0.3506015059946175,
+   "supQuote": "96 'Cimarron' (1931) Who Should’ve Won: 'The Front Page' Image via RKO Radio Pictures There may not be a better example of how the reception to certain Best Picture winners changes over time than with Wesley Ruggles’ 1931 film, Cimarron.",
+   "refQuote": "89 'Around the World in 80 Days' (1956) Who Should’ve Won: 'Giant' Image via United Artists When looking at the other Best Picture nominees at the 29th Academy Awards—which included Giant, The King and I, and The Ten Commandments—it becomes clear that the Academy was all about awarding extravagant films at this time.",
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Collider",
+   "title": "All 98 Best Picture Oscar Winners, Ranked",
+   "url": "https://collider.com/all-best-picture-oscar-winners-ranked/",
+   "date": "Thu, 12 Mar 2026 07:00:00 GMT",
+   "words": 2264,
+   "maxSim": 0.6253648450909026,
+   "allSents": [
+    {
+     "text": "All 98 Best Picture Oscar Winners, Ranked",
+     "entail": 0.0008547327103479421,
+     "contradict": 0.010081541400294729,
+     "sim": 0.6253648450909026
+    },
+    {
+     "text": "Sure, some not-great films have won Best Picture, and the winners are rarely those who many would say deserve the award in hindsight.",
+     "entail": 0.001576412310459051,
+     "contradict": 0.06594356559183658,
+     "sim": 0.6185869687732438
+    },
+    {
+     "text": "89 'Around the World in 80 Days' (1956) Who Should’ve Won: 'Giant' Image via United Artists When looking at the other Best Picture nominees at the 29th Academy Awards—which included Giant, The King and I, and The Ten Commandments—it becomes clear that the Academy was all about awarding extravagant films at this time.",
+     "entail": 0.0031850230481101378,
+     "contradict": 0.611092813640796,
+     "sim": 0.5921186200370062
+    },
+    {
+     "text": "That all being said, the Best Picture winners also include some of the greatest films ever made, and while sometimes the Academy gets it wrong, for the most part, many of the winners are among the year's best movies.",
+     "entail": 0.0008523036426590194,
+     "contradict": 0.004662908413929527,
+     "sim": 0.5636611549941971
+    },
+    {
+     "text": "96 'Cimarron' (1931) Who Should’ve Won: 'The Front Page' Image via RKO Radio Pictures There may not be a better example of how the reception to certain Best Picture winners changes over time than with Wesley Ruggles’ 1931 film, Cimarron.",
+     "entail": 0.01689478558364379,
+     "contradict": 0.6505643294738693,
+     "sim": 0.5360366719031298
+    },
+    {
+     "text": "97 'Crash' (2005) Who Should’ve Won: 'Brokeback Mountain' Image via Lionsgate Films Okay, okay, no, Crash isn’t the worst Best Picture winner; it's the second worst.",
+     "entail": 0.003091086405563307,
+     "contradict": 0.9514393487688358,
+     "sim": 0.5298544684751851
+    },
+    {
+     "text": "But which Best Picture winner is the absolute best?",
+     "entail": 0.0013002107182654155,
+     "contradict": 0.041110420695320435,
+     "sim": 0.5091459126975326
+    }
+   ]
+  },
+  {
+   "support": 0.00011197687035077822,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "‘Robert Oppenheimer’ Review: The Inner World of a Physicist.",
+   "quoteProb": 0.00014930249380103763,
+   "supQuote": "‘Robert Oppenheimer’ Review: The Inner World of a Physicist.",
+   "refQuote": "‘Robert Oppenheimer’ Review: The Inner World of a Physicist.",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Wall Street Journal",
+   "title": "‘Robert Oppenheimer’ Review: The Inner World of a Physicist",
+   "url": "https://www.wsj.com/arts-culture/books/robert-oppenheimer-review-the-inner-world-of-a-physicist-d2fb9904",
+   "date": "Sat, 07 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41949574618826535,
+   "allSents": [
+    {
+     "text": "‘Robert Oppenheimer’ Review: The Inner World of a Physicist.",
+     "entail": 0.0004373032053210842,
+     "contradict": 0.8529129710340658,
+     "sim": 0.41949574618826535
+    }
+   ]
+  },
+  {
+   "support": 0.0006527170014336578,
+   "refute": 0.4873640600351741,
+   "stance": "refutes",
+   "quote": "Every best picture Oscar winner of 21st century ranked – from Crash to Moonlight.",
+   "quoteProb": 0.5688168229654962,
+   "supQuote": "Every best picture Oscar winner of 21st century ranked – from Crash to Moonlight.",
+   "refQuote": "Every best picture Oscar winner of 21st century ranked – from Crash to Moonlight.",
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Radio Times",
+   "title": "Every best picture Oscar winner of 21st century ranked – from Crash to Moonlight",
+   "url": "https://www.radiotimes.com/movies/oscars-best-picture-winners-21st-century-ranked/",
+   "date": "Sat, 14 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5959234149559937,
+   "allSents": [
+    {
+     "text": "Every best picture Oscar winner of 21st century ranked – from Crash to Moonlight.",
+     "entail": 0.0009099092544973877,
+     "contradict": 0.9699962164350596,
+     "sim": 0.5959234149559937
+    },
+    {
+     "text": "Heading into this Sunday's Academy Awards in Los Angeles, the best picture race seems to have solidified largely around two films: Paul Thomas Anderson's One Battle After Another and Ryan Coogler's ...",
+     "entail": 0.0005482465815623535,
+     "contradict": 0.9936424402933627,
+     "sim": 0.4933681739195226
+    }
+   ]
+  },
+  {
+   "support": 0.00018675159283283618,
+   "refute": 0.09223907980088641,
+   "stance": "neutral",
+   "quote": "Christopher Nolan shares his son’s brutal dig about his ‘Oppenheimer’ Oscar loss.",
+   "quoteProb": 0.12298543973451521,
+   "supQuote": "Christopher Nolan shares his son’s brutal dig about his ‘Oppenheimer’ Oscar loss.",
+   "refQuote": "Christopher Nolan shares his son’s brutal dig about his ‘Oppenheimer’ Oscar loss.",
+   "read": false,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Entertainment Weekly",
+   "title": "Christopher Nolan shares his son’s brutal dig about his ‘Oppenheimer’ Oscar loss",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDlHcnQ1Ni1pMzFwMWpPV0F3Ql9XZlNvTkhNZlBOX3g1ZzVXTHUwRnZDSm42RjdxVWt1eVhYTy1JLUhTOEJZUTRGeXh5ODlfajYzbHdaOENfcFRNeC1wbmFvN2NOS28yQ3lyaTN0Y3hNSWJYNHVnNjlMN1FHdXBfS2VqYUpaZw?oc=5",
+   "date": "Thu, 09 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4573023194970639,
+   "allSents": [
+    {
+     "text": "Christopher Nolan shares his son’s brutal dig about his ‘Oppenheimer’ Oscar loss.",
+     "entail": 0.0005540334281187565,
+     "contradict": 0.9890975257787558,
+     "sim": 0.4573023194970639
+    }
+   ]
+  },
+  {
+   "support": 0.0005164942936007056,
+   "refute": 0.3024624156463227,
+   "stance": "neutral",
+   "quote": "\"The Odyssey” Is The Oscar Frontrunner, But What’s The Path To Another Best Picture Win For Christopher Nolan?.",
+   "quoteProb": 0.4032832208617636,
+   "supQuote": "\"The Odyssey” Is The Oscar Frontrunner, But What’s The Path To Another Best Picture Win For Christopher Nolan?.",
+   "refQuote": "\"The Odyssey” Is The Oscar Frontrunner, But What’s The Path To Another Best Picture Win For Christopher Nolan?.",
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Next Best Picture",
+   "title": "\"The Odyssey” Is The Oscar Frontrunner, But What’s The Path To Another Best Picture Win For Christopher Nolan?",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY1FUTTdFNWp1aE01U1U4N0lCTlp2M01Tbm0wazZVbDF0eEpnejAyZG9pa1pDZHFXUkhOQ0s0S0lFZ2RFdC1Ia1ZZVU5KbUg0SEozVUF2VVMtMHFsTFpTSlZfNnROTGM2bkFJODZDOGZGR3ROQS1tZllMb0dheUtZN19RRmR1N0JBSUIzc1FNMnR0d3hpSWdEa0JYeXBPcjFqS3VKVWVUMTRLdW9iSUJfX3JzM3Utemo2YnUzYWVILThIcFNVTVVwYWdONDlZT0U?oc=5",
+   "date": "Wed, 22 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5421456178083381,
+   "allSents": [
+    {
+     "text": "\"The Odyssey” Is The Oscar Frontrunner, But What’s The Path To Another Best Picture Win For Christopher Nolan?.",
+     "entail": 0.0009953955497050346,
+     "contradict": 0.9904978044187366,
+     "sim": 0.5421456178083381
+    }
+   ]
+  },
+  {
+   "support": 0.00044615383170740165,
+   "refute": 0.006880771246030469,
+   "stance": "neutral",
+   "quote": "The 8 Most Fun Best Picture Winners of All Time, Ranked.",
+   "quoteProb": 0.00917436166137396,
+   "supQuote": "The 8 Most Fun Best Picture Winners of All Time, Ranked.",
+   "refQuote": "The 8 Most Fun Best Picture Winners of All Time, Ranked.",
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Collider",
+   "title": "The 8 Most Fun Best Picture Winners of All Time, Ranked",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EVjB3U3lhamJFWTJBSFVvbkFsR2gxS19FOFB5REJUS3MtRy1sekMzN0JlbklTNXpORmJGU0pjM0tZWUlzbnpiV1JPbFpLOHZFa0M3SW9tbXZYVThXUzdxTXJLUFlUY2I0M3hEX1M4ZDRCSHBYWExweGx6cEFIZw?oc=5",
+   "date": "Wed, 02 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.47444454956028526,
+   "allSents": [
+    {
+     "text": "The 8 Most Fun Best Picture Winners of All Time, Ranked.",
+     "entail": 0.001193531824228774,
+     "contradict": 0.05055250747119537,
+     "sim": 0.47444454956028526
+    }
+   ]
+  },
+  {
+   "support": 0.0007352983608681408,
+   "refute": 0.15490440183227808,
+   "stance": "neutral",
+   "quote": "10 Best Actor Oscar Wins That Are Indisputable.",
+   "quoteProb": 0.20653920244303745,
+   "supQuote": "10 Best Actor Oscar Wins That Are Indisputable.",
+   "refQuote": "10 Best Actor Oscar Wins That Are Indisputable.",
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ScreenRant",
+   "title": "10 Best Actor Oscar Wins That Are Indisputable",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1peV9IRWtCSE9FdVNZOGdfYVRUSksyLWdjampUR0hJOF9jOHNJSXY4V1UyM3pKSWVGUnJMdVByY1B3MjVsZW5HdVpYQVIxVVhIN0owQVRWNkVpRXlTM0cyRHZVTjgzWEYxcUE?oc=5",
+   "date": "Sun, 25 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4892936704407702,
+   "allSents": [
+    {
+     "text": "10 Best Actor Oscar Wins That Are Indisputable.",
+     "entail": 0.0018127348594002084,
+     "contradict": 0.8941907729635125,
+     "sim": 0.4892936704407702
+    }
+   ]
+  },
+  {
+   "support": 0.00035323585760448615,
+   "refute": 0.002647910982386043,
+   "stance": "neutral",
+   "quote": "Every Best Picture Winner Since 2020, Ranked.",
+   "quoteProb": 0.003530547976514724,
+   "supQuote": "Every Best Picture Winner Since 2020, Ranked.",
+   "refQuote": "Every Best Picture Winner Since 2020, Ranked.",
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Collider",
+   "title": "Every Best Picture Winner Since 2020, Ranked",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95NkYxVVZTYThPOFc1QjFuNE54LWZSTE8yR0R6S25Uc1h6cU5wSjNkM211ZFZqaGNMd2tNQlREdnZ1dWVXV29kcFg1YXdXdWtZTjUzeW9tY3Z5ZHZOOVRKV0dqZ0xPRUJmS3UxMg?oc=5",
+   "date": "Mon, 31 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4467170963717123,
+   "allSents": [
+    {
+     "text": "Every Best Picture Winner Since 2020, Ranked.",
+     "entail": 0.0011235459553928942,
+     "contradict": 0.03964369399347772,
+     "sim": 0.4467170963717123
+    }
+   ]
+  },
+  {
+   "support": 0.02894598571257967,
+   "refute": 0.008598738953526407,
+   "stance": "neutral",
+   "quote": "10 Heaviest Best Picture Winners of All Time, Ranked.",
+   "quoteProb": 0.03859464761677289,
+   "supQuote": "10 Heaviest Best Picture Winners of All Time, Ranked.",
+   "refQuote": "10 Heaviest Best Picture Winners of All Time, Ranked.",
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Collider",
+   "title": "10 Heaviest Best Picture Winners of All Time, Ranked",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LX3lDQzNRNmp1TmlTb1k2SjVlNkk2OTdGMmJxYTdqRU4tVEo1NzhTUEVYQTRTbEJmQldrMTFWNHVMZ1g4aVgwSmRYMmdvQjMzdkp4ZlpjSDJKXzQtU0ZoVkwtLWFKQmdiWEswZUFRbC1yc2lVWGc?oc=5",
+   "date": "Tue, 03 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4841782480083634,
+   "allSents": [
+    {
+     "text": "10 Heaviest Best Picture Winners of All Time, Ranked.",
+     "entail": 0.07334268195046093,
+     "contradict": 0.05359285565044317,
+     "sim": 0.4841782480083634
+    }
+   ]
+  },
+  {
+   "support": 0.16410052302437936,
+   "refute": 0.3483685289013312,
+   "stance": "neutral",
+   "quote": "However, the film's overweening desire to be taken seriously gets in the way of the story.That said, the film won the best picture Oscar, Howard walked away with best director and Jennifer Connelly won a best supporting actress statuette for her well-judged performance as Nash’s wife, though Crowe lost out as best actor to Denzel Washington in Training Day. – Andrew Collins8.",
+   "quoteProb": 0.38993844931588834,
+   "supQuote": "UniversalChristopher Nolan struck Oscar gold with this epic film about the father of the atomic bomb, J Robert Oppenheimer.",
+   "refQuote": "However, the film's overweening desire to be taken seriously gets in the way of the story.That said, the film won the best picture Oscar, Howard walked away with best director and Jennifer Connelly won a best supporting actress statuette for her well-judged performance as Nash’s wife, though Crowe lost out as best actor to Denzel Washington in Training Day. – Andrew Collins8.",
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Radio Times",
+   "title": "The 10 highest-grossing biopics of all time might surprise you – as Michael tops list, beating two multi-Oscar winners",
+   "url": "https://www.radiotimes.com/movies/the-10-highest-grossing-biopics-list/",
+   "date": "Wed, 18 Mar 2026 07:00:00 GMT",
+   "words": 2719,
+   "maxSim": 0.5402719310019914,
+   "allSents": [
+    {
+     "text": "However, the film's overweening desire to be taken seriously gets in the way of the story.That said, the film won the best picture Oscar, Howard walked away with best director and Jennifer Connelly won a best supporting actress statuette for her well-judged performance as Nash’s wife, though Crowe lost out as best actor to Denzel Washington in Training Day. – Andrew Collins8.",
+     "entail": 0.006632566766425934,
+     "contradict": 0.9726420272809082,
+     "sim": 0.5402719310019914
+    },
+    {
+     "text": "UniversalChristopher Nolan struck Oscar gold with this epic film about the father of the atomic bomb, J Robert Oppenheimer.",
+     "entail": 0.39983316025422544,
+     "contradict": 0.051076042573950674,
+     "sim": 0.48889241352227175
+    },
+    {
+     "text": "20th Century StudiosBox office takings: $911 millionAlthough Rami Malek won the best actor Oscar for his performance as Queen frontman Freddie Mercury in this 2018 film, critical reception proved a little divisive.",
+     "entail": 0.0010315369700415412,
+     "contradict": 0.9934119036571462,
+     "sim": 0.4875426075027738
+    },
+    {
+     "text": "The 10 highest-grossing biopics of all time might surprise you – as Michael tops list, beating two multi-Oscar winners",
+     "entail": 0.007337216019141721,
+     "contradict": 0.22479651748293913,
+     "sim": 0.4421351844723688
+    },
+    {
+     "text": "In addition to winning best picture, Hooper took home the best director gong and star Colin Firth was named best actor, with the film also enjoying impressive success at the box office.RT Review:A star rating of 4 out of 5.In this marvellously moving tale, Colin Firth is impressive as King George VI, the British monarch who suffered from a debilitating nervous stammer.",
+     "entail": 0.018022120069494992,
+     "contradict": 0.33130139716839824,
+     "sim": 0.4264727088287986
+    },
+    {
+     "text": "SEACBox office takings: $316 millionRon Howard directed this best picture winning drama about maths genius John Nash, with star Russell Crowe also picking up a golden statuette for his performance in the lead role.",
+     "entail": 0.027780014428887233,
+     "contradict": 0.9461451651684729,
+     "sim": 0.4139085187395316
+    },
+    {
+     "text": "The true story of maths genius John Forbes Nash Jr, who battled paranoid schizophrenia at the height of his academic success and eventually won the economics Nobel Prize, is tailor-made Oscar fare.It has the triumph-over-tragedy, against-all-odds theme going for it, plus a powerhouse performance from Russell Crowe as Nash.",
+     "entail": 0.006385276214843177,
+     "contradict": 0.19793335893472488,
+     "sim": 0.3837517439453725
+    }
+   ]
+  },
+  {
+   "support": 0.00011853198691336534,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Oppenheimer starring Cillian Murphy: our review of Christopher Nolan’s biopic.",
+   "quoteProb": 0.00015804264921782046,
+   "supQuote": "Oppenheimer starring Cillian Murphy: our review of Christopher Nolan’s biopic.",
+   "refQuote": "Oppenheimer starring Cillian Murphy: our review of Christopher Nolan’s biopic.",
+   "read": false,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sortir à Paris",
+   "title": "Oppenheimer starring Cillian Murphy: our review of Christopher Nolan’s biopic",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOa3phVUthTklrTU51N0ttSlIxZFkycXhyQ09lVkJMUkN5VllpV1diUjJ2Z05aZkRmaEpVTWFRcVppQXdmTFNnS0hTZEkzYTA4SUlCampOMlNIbl8wbC12Wmd2MERFekVCYlVQVzFtUEloRkJkakl1dWkzelpvWi1oUXpPX2d6MXNzeUxYZnBvbXlGR2d6TnNqN3lHRG1yb2J5SmVDd2g5bjJqemMxR2tFRUVhMzhUdlM0WDZReVFGUXIxUXprQ0RrakRrR2ozaTZQNklmNjBrOUozc1JYb21ubl9ha3Bya2lwall2T0R3YTBjdU9FbHc?oc=5",
+   "date": "Thu, 26 Nov 2026 15:10:59 GMT",
+   "words": 0,
+   "maxSim": 0.3945753319110947,
+   "allSents": [
+    {
+     "text": "Oppenheimer starring Cillian Murphy: our review of Christopher Nolan’s biopic.",
+     "entail": 0.0005848769029775737,
+     "contradict": 0.015245626677479232,
+     "sim": 0.3945753319110947
+    }
+   ]
+  },
+  {
+   "support": 0.0003630994817914836,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Irish Oscar winners - the full roll call.",
+   "quoteProb": 0.0004841326423886448,
+   "supQuote": "Irish Oscar winners - the full roll call.",
+   "refQuote": "Irish Oscar winners - the full roll call.",
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "RTE.ie",
+   "title": "Irish Oscar winners - the full roll call",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdDJ2YU9tcFJpeVVxd3VkUEZmTGVyQno3ZzI1c3JzdXVwalFTa1dYT183OHJfS2ZRQndlNGM1dHFfU2VfUGRSd0tjY1NpNW5IUFpXV291THZwY0xiQkxBRHR3amtSVnRDTGFtX0VFUWYtMlVTazF2VXhKdlBmcjVvc1JuaWgxTzl6ZVRSTm8xR0R5em85?oc=5",
+   "date": "Tue, 10 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36605061560234814,
+   "allSents": [
+    {
+     "text": "Irish Oscar winners - the full roll call.",
+     "entail": 0.0025654026581093925,
+     "contradict": 0.7415650477357748,
+     "sim": 0.36605061560234814
+    }
+   ]
+  },
+  {
+   "support": 0.0012482699168795263,
+   "refute": 0.22868920459174402,
+   "stance": "neutral",
+   "quote": "Ranking the 30 most memorable Best Actor-winning performances in Oscar history.",
+   "quoteProb": 0.3049189394556587,
+   "supQuote": "Ranking the 30 most memorable Best Actor-winning performances in Oscar history.",
+   "refQuote": "Ranking the 30 most memorable Best Actor-winning performances in Oscar history.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Entertainment Weekly",
+   "title": "Ranking the 30 most memorable Best Actor-winning performances in Oscar history",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JSmk3ZnZvY3A1QTVxamdPODhaXzRFamQ2dnA1eTNQQ0c2cDJncTFoOE53WTNHQUFXTjJ4WTZnWFd0cU1LVTJHY2h6dEhNR203b1gwRHlYNExnZnJuX1NUNDZ0LTlObUF4?oc=5",
+   "date": "Sun, 15 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5263239289048876,
+   "allSents": [
+    {
+     "text": "Ranking the 30 most memorable Best Actor-winning performances in Oscar history.",
+     "entail": 0.002573859352959764,
+     "contradict": 0.8603489616954192,
+     "sim": 0.5263239289048876
+    }
+   ]
+  },
+  {
+   "support": 0.9919750492329261,
+   "refute": 0.0010694764249806568,
+   "stance": "supports",
+   "quote": "'Oppenheimer' crowned best picture at the Oscars.",
+   "quoteProb": 0.99308527494522,
+   "supQuote": "'Oppenheimer' crowned best picture at the Oscars.",
+   "refQuote": "\"Oppenheimer,\" the blockbuster biopic about the race to build the first atomic bomb, claimed seven Academy Awards including the prestigious best picture trophy on Sunday as Hollywood celebrated a ...",
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "New Hampshire Union Leader",
+   "title": "'Oppenheimer' crowned best picture at the Oscars",
+   "url": "https://www.unionleader.com/news/article_8e58b371-1010-5f4c-b0e7-5ea96257996f-74f9e9c7",
+   "date": "Sun, 10 Mar 2024 10:38:00 GMT",
+   "words": 0,
+   "maxSim": 0.8329685806896029,
+   "allSents": [
+    {
+     "text": "'Oppenheimer' crowned best picture at the Oscars.",
+     "entail": 0.99308527494522,
+     "contradict": 0.0007283154343672685,
+     "sim": 0.8329685806896029
+    },
+    {
+     "text": "\"Oppenheimer,\" the blockbuster biopic about the race to build the first atomic bomb, claimed seven Academy Awards including the prestigious best picture trophy on Sunday as Hollywood celebrated a ...",
+     "entail": 0.9886443720960444,
+     "contradict": 0.0012053885292727911,
+     "sim": 0.7144768578224998
+    }
+   ]
+  },
+  {
+   "support": 0.0002562658980764772,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Oscars 2024 Live Blog: Biggest moments from 96th Academy Awards and Oscar after parties",
+   "quoteProb": 0.0003230395852367272,
+   "supQuote": "Oscars 2024 Live Blog: Biggest moments from 96th Academy Awards and Oscar after parties",
+   "refQuote": "And I am so deeply honored to share this with every cast member, with every crew member, with every single person who poured their love and their care and their brilliance into the making of this film.\"Emma Stone won the Academy Award for Best Actress for her role in \"Poor Things\" at the 2024 Oscars.Stone then thanked director Yorgos Lanthimos for giving her \"the gift of a lifetime in Bella Baxter.\"",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ABC7 San Francisco",
+   "title": "Oscars 2024 Live Blog: Biggest moments from 96th Academy Awards and Oscar after parties",
+   "url": "https://abc7news.com/live-updates/14490774/entry/14494214/?userab=kfsn_web_player-447*variant_a_kfsn_control-1860&userab=kfsn_web_player-447*variant_a_kfsn_control-1860",
+   "date": "Wed, 07 Aug 2024 12:01:00 GMT",
+   "words": 403,
+   "maxSim": 0.3648467322008183,
+   "allSents": [
+    {
+     "text": "And I am so deeply honored to share this with every cast member, with every crew member, with every single person who poured their love and their care and their brilliance into the making of this film.\"Emma Stone won the Academy Award for Best Actress for her role in \"Poor Things\" at the 2024 Oscars.Stone then thanked director Yorgos Lanthimos for giving her \"the gift of a lifetime in Bella Baxter.\"",
+     "entail": 0.0003019534237726393,
+     "contradict": 0.9651955777771931,
+     "sim": 0.3648467322008183
+    },
+    {
+     "text": "Oscars 2024 Live Blog: Biggest moments from 96th Academy Awards and Oscar after parties",
+     "entail": 0.0022173184792323936,
+     "contradict": 0.009841357562756347,
+     "sim": 0.35099125628177497
+    }
+   ]
+  },
+  {
+   "support": 0.9561953513476393,
+   "refute": 0.0058459203334893725,
+   "stance": "supports",
+   "quote": "‘Oppenheimer’ Reigns at Oscars With Seven Wins, Including Best Picture and Director: Full Winners List",
+   "quoteProb": 0.9823740460901115,
+   "supQuote": "‘Oppenheimer’ Reigns at Oscars With Seven Wins, Including Best Picture and Director: Full Winners List",
+   "refQuote": "Finally given an Oscar of his own, Nolan, who has been a passionate advocate for the big screen experience, paid tribute to the art form he loves.",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Variety",
+   "title": "‘Oppenheimer’ Reigns at Oscars With Seven Wins, Including Best Picture and Director: Full Winners List",
+   "url": "https://variety.com/2024/film/awards/oscar-winners-2024-list-1235932341/?trk=public_post-text",
+   "date": "Sun, 10 Mar 2024 17:07:00 GMT",
+   "words": 2683,
+   "maxSim": 0.7705590149387572,
+   "allSents": [
+    {
+     "text": "‘Oppenheimer’ Reigns at Oscars With Seven Wins, Including Best Picture and Director: Full Winners List",
+     "entail": 0.9823740460901115,
+     "contradict": 0.0018897436009677954,
+     "sim": 0.7705590149387572
+    },
+    {
+     "text": "Christopher Nolan’s “Oppenheimer,” an unsettling look at the dawn of the atomic era, dominated the 96th Academy Awards on Sunday, winning seven prizes, including best picture and best director.",
+     "entail": 0.8776592671202226,
+     "contradict": 0.0031311710020707605,
+     "sim": 0.7150584175443164
+    },
+    {
+     "text": "The hope is that with popular films such as “Oppenheimer” and “Barbie” nominated for top honors, ratings will improve.",
+     "entail": 0.004738246453074822,
+     "contradict": 0.007121997126227455,
+     "sim": 0.4495443747976982
+    },
+    {
+     "text": "Finally given an Oscar of his own, Nolan, who has been a passionate advocate for the big screen experience, paid tribute to the art form he loves.",
+     "entail": 0.0014630656653249557,
+     "contradict": 0.9707105473735512,
+     "sim": 0.42209167262604236
+    },
+    {
+     "text": "But the Academy snubbed his biggest hit, 2008’s “The Dark Knight,” for best picture and director, an omission that provoked outrage and helped prompt the organization to increase the number of films nominated for best of the year from five to 10.",
+     "entail": 0.0009923733516662473,
+     "contradict": 0.9727502890565161,
+     "sim": 0.4120491264423507
+    },
+    {
+     "text": "Jimmy Kimmel, returning for a fourth round as Oscars host, kicked off the ceremony with jokes about the Academy’s snub of “Barbie” filmmaker Greta Gerwig in the directing category, the excessive lengths of several nominated films (“Oppenheimer” and “Killers of the Flower Moon” breach the three-hour mark) and Robert De Niro’s much younger girlfriend.",
+     "entail": 0.002942146600701431,
+     "contradict": 0.45356933724230236,
+     "sim": 0.3987453995275757
+    },
+    {
+     "text": "This 2024 Academy Awards, honoring the best films of the previous year, arrived at a tumultuous moment for Hollywood, which didn’t have a whole lot to celebrate over those 12 months.",
+     "entail": 0.0004504737672015368,
+     "contradict": 0.011225590615308164,
+     "sim": 0.3752365945312089
+    }
+   ]
+  },
+  {
+   "support": 0.7420177509153077,
+   "refute": 0.0005507464312567386,
+   "stance": "supports",
+   "quote": "“Oppenheimer” leveled the competition at the 96th Academy Awards, winning best picture and dominating other top categories for a total of seven wins.",
+   "quoteProb": 0.9893570012204104,
+   "supQuote": "“Oppenheimer” leveled the competition at the 96th Academy Awards, winning best picture and dominating other top categories for a total of seven wins.",
+   "refQuote": "“Oppenheimer” leveled the competition at the 96th Academy Awards, winning best picture and dominating other top categories for a total of seven wins.",
+   "read": false,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Wall Street Journal",
+   "title": "‘Oppenheimer’ Wins Best Picture",
+   "url": "https://www.wsj.com/livecoverage/oscars-academy-awards-2024/card/EGnikyGtziGfCnLQ4ACx",
+   "date": "Sun, 10 Mar 2024 20:37:00 GMT",
+   "words": 0,
+   "maxSim": 0.7469838033097794,
+   "allSents": [
+    {
+     "text": "“Oppenheimer” leveled the competition at the 96th Academy Awards, winning best picture and dominating other top categories for a total of seven wins.",
+     "entail": 0.9893570012204104,
+     "contradict": 0.0007343285750089848,
+     "sim": 0.7469838033097794
+    }
+   ]
+  },
+  {
+   "support": 0.7409851736361754,
+   "refute": 0.7083433007127085,
+   "stance": "mixed",
+   "quote": "\"And you have millions of stories in between those two poles to tell.\"994d ago / 10:31 PM EDT'Oppenheimer' wins coveted Oscar for best pictureTaking home the biggest accolade of the night, \"Oppenheimer\" won the Oscar for best picture.",
+   "quoteProb": 0.9678990920670204,
+   "supQuote": "\"And you have millions of stories in between those two poles to tell.\"994d ago / 10:31 PM EDT'Oppenheimer' wins coveted Oscar for best pictureTaking home the biggest accolade of the night, \"Oppenheimer\" won the Oscar for best picture.",
+   "refQuote": "Chris Pizzello / AP\"Godzilla\" took home the award, with many members of the crew carrying dinosaur action figures and wearing \"Godzilla\"-themed shoes.994d ago / 8:53 PM EDTRobert Downey Jr. wins for best supporting actorRobert Downey Jr. won the Oscar for best supporting actor for his performance as Lewis Strauss in “Oppenheimer.”",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Today",
+   "title": "Oscars 2024 recap: Viral moments, highlights and winners",
+   "url": "https://www.today.com/popculture/awards/live-blog/oscars-2024-live-updates-rcna142122/rcrd36767?canonicalCard=true",
+   "date": "Mon, 11 Mar 2024 04:36:00 GMT",
+   "words": 6765,
+   "maxSim": 0.8587361540107333,
+   "allSents": [
+    {
+     "text": "\"And you have millions of stories in between those two poles to tell.\"994d ago / 10:31 PM EDT'Oppenheimer' wins coveted Oscar for best pictureTaking home the biggest accolade of the night, \"Oppenheimer\" won the Oscar for best picture.",
+     "entail": 0.9678990920670204,
+     "contradict": 0.0007660262716306805,
+     "sim": 0.8587361540107333
+    },
+    {
+     "text": "Edward Oppenheimer.Nolan thanked many members of the crew and his family, including his wife and \"Oppenheimer\" producer Emma Thomas (he also gave her a cheeky shoutout for producing their children).994d ago / 10:09 PM EDTCillian Murphy wins best lead actor Oscar for 'Oppenheimer'Cillian Murphy won the Oscar for best lead actor for his performance as Robert J.",
+     "entail": 0.016165308193765666,
+     "contradict": 0.20378353751248976,
+     "sim": 0.6988972102852251
+    },
+    {
+     "text": "Emma Thomas, left, and Christopher Nolan accept the award for best picture for \"Oppenheimer.\"",
+     "entail": 0.03207495677639522,
+     "contradict": 0.7262269292365384,
+     "sim": 0.6839985051435132
+    },
+    {
+     "text": "“They’re very heavy!”Emma Thomas, left, and Christopher Nolan accept the award for best picture for \"Oppenheimer\" during the Oscars.",
+     "entail": 0.06024341834364051,
+     "contradict": 0.7839787128019468,
+     "sim": 0.6622759616655729
+    },
+    {
+     "text": "Chris Pizzello / AP\"Godzilla\" took home the award, with many members of the crew carrying dinosaur action figures and wearing \"Godzilla\"-themed shoes.994d ago / 8:53 PM EDTRobert Downey Jr. wins for best supporting actorRobert Downey Jr. won the Oscar for best supporting actor for his performance as Lewis Strauss in “Oppenheimer.”",
+     "entail": 0.002873261567682085,
+     "contradict": 0.9545658233129101,
+     "sim": 0.6448640365283294
+    },
+    {
+     "text": "She also gave a shoutout to director Yorgos Lanthimos, before thanking her daughter, who is about to turn 3.994d ago / 10:10 PM EDTChristopher Nolan wins first directing Oscar Stephen Spielberg presented the award for best directing to Christopher Nolan who won his first Oscar for \"Oppenheimer,\" his World War II biopic on the father of the atomic bomb J.",
+     "entail": 0.0016168300551994766,
+     "contradict": 0.9897673502310964,
+     "sim": 0.628199824252385
+    },
+    {
+     "text": "Irish actor Cillian Murphy accepts the Oscar for best actor in a leading role for \"Oppenheimer.\"",
+     "entail": 0.0025115113484011527,
+     "contradict": 0.977847199743946,
+     "sim": 0.6111824881186109
+    }
+   ]
+  },
+  {
+   "support": 0.0007198826673662243,
+   "refute": 0.005752942579720876,
+   "stance": "neutral",
+   "quote": "All 98 Best Picture Oscar Winners, Ranked.",
+   "quoteProb": 0.007670590106294501,
+   "supQuote": "All 98 Best Picture Oscar Winners, Ranked.",
+   "refQuote": "All 98 Best Picture Oscar Winners, Ranked.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Collider",
+   "title": "All 98 Best Picture Oscar Winners, Ranked",
+   "url": "https://collider.com/all-best-picture-oscar-winners-ranked/",
+   "date": "Mon, 16 Mar 2026 01:34:00 GMT",
+   "words": 0,
+   "maxSim": 0.6145169047495932,
+   "allSents": [
+    {
+     "text": "All 98 Best Picture Oscar Winners, Ranked.",
+     "entail": 0.0010681309643383776,
+     "contradict": 0.011830216169904187,
+     "sim": 0.6145169047495932
+    }
+   ]
+  },
+  {
+   "support": 0.019882590917447804,
+   "refute": 0.39729810835956436,
+   "stance": "neutral",
+   "quote": "For ‘Oppenheimer,’ Christopher Nolan Wins Best Director.",
+   "quoteProb": 0.5297308111460858,
+   "supQuote": "For ‘Oppenheimer,’ Christopher Nolan Wins Best Director.",
+   "refQuote": "For ‘Oppenheimer,’ Christopher Nolan Wins Best Director.",
+   "read": false,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Wall Street Journal",
+   "title": "For ‘Oppenheimer,’ Christopher Nolan Wins Best Director",
+   "url": "https://www.wsj.com/livecoverage/oscars-academy-awards-2024/card/iBnmlZzx5JqFtYmBh1jI",
+   "date": "Sun, 10 Mar 2024 20:18:00 GMT",
+   "words": 0,
+   "maxSim": 0.5954793862443625,
+   "allSents": [
+    {
+     "text": "For ‘Oppenheimer,’ Christopher Nolan Wins Best Director.",
+     "entail": 0.03132390283663404,
+     "contradict": 0.9056291268452691,
+     "sim": 0.5954793862443625
+    },
+    {
+     "text": "Christopher Nolan’s track record and the fact that he had never landed an Oscar made his directing win seem both overdue and inevitable.patrick t. fallon/Agence France-Presse/Getty Images Christopher ...",
+     "entail": 0.001040341462416331,
+     "contradict": 0.9838046822651266,
+     "sim": 0.3662518337266174
+    }
+   ]
+  },
+  {
+   "support": 0.08879326622424161,
+   "refute": 0.3059554018759341,
+   "stance": "neutral",
+   "quote": "The movie won Best Picture, Adapted Screenplay, and Supporting Actress for Lupita Nyong'o's towering feature film debut.",
+   "quoteProb": 0.3773231004639983,
+   "supQuote": "But those who just want to watch a great film will find here one of the most perfectly-written epic movies of all time, a Miloš Forman masterpiece that earned each of its eight Oscar wins—which included Best Picture and Best Directing.",
+   "refQuote": "The movie won Best Picture, Adapted Screenplay, and Supporting Actress for Lupita Nyong'o's towering feature film debut.",
+   "read": true,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Collider",
+   "title": "10 Best Oscar-Winning Biopics, Ranked",
+   "url": "https://collider.com/oscar-winning-biopics-ranked/",
+   "date": "Wed, 11 Mar 2026 23:55:00 GMT",
+   "words": 1813,
+   "maxSim": 0.5915785312988087,
+   "allSents": [
+    {
+     "text": "The movie proved itself worthy of an admirable seven Oscar wins, Best Picture and Best Directing among them.",
+     "entail": 0.0021900549441545183,
+     "contradict": 0.012803556648879501,
+     "sim": 0.5915785312988087
+    },
+    {
+     "text": "Its win of seven Academy Awards (including Best Picture and Best Directing) is as well-deserved as any Oscar victory would be.",
+     "entail": 0.002660907841410436,
+     "contradict": 0.004623106466276304,
+     "sim": 0.5797682443559135
+    },
+    {
+     "text": "It's easily one of the best biopics of all time, and its win of seven Academy Awards (including Best Picture and Best Directing) is as well-deserved as any Oscar victory would be.",
+     "entail": 0.003381219076542557,
+     "contradict": 0.0020585044584766634,
+     "sim": 0.5774042678304856
+    },
+    {
+     "text": "But those who just want to watch a great film will find here one of the most perfectly-written epic movies of all time, a Miloš Forman masterpiece that earned each of its eight Oscar wins—which included Best Picture and Best Directing.",
+     "entail": 0.16344553205982176,
+     "contradict": 0.11604478800920318,
+     "sim": 0.5482261422797178
+    },
+    {
+     "text": "It's no wonder why: Oppenheimer is one of the most groundbreaking movies of the last 10 years, one of the greatest war biopics ever made for sure.",
+     "entail": 0.0003179676758473721,
+     "contradict": 0.0011306211412155556,
+     "sim": 0.5456015080230845
+    },
+    {
+     "text": "The movie won Best Picture, Adapted Screenplay, and Supporting Actress for Lupita Nyong'o's towering feature film debut.",
+     "entail": 0.010703527474037142,
+     "contradict": 0.923629963193068,
+     "sim": 0.5425565807196943
+    },
+    {
+     "text": "10 Best Oscar-Winning Biopics, Ranked",
+     "entail": 0.009140183532885173,
+     "contradict": 0.2281531649970419,
+     "sim": 0.5407771622799085
+    }
+   ]
+  },
+  {
+   "support": 0.0010117194286916908,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "2026 Oscars Predictions: Will One Battle Sweep the Season, Topping Even Oppenheimer?.",
+   "quoteProb": 0.0013489592382555876,
+   "supQuote": "2026 Oscars Predictions: Will One Battle Sweep the Season, Topping Even Oppenheimer?.",
+   "refQuote": "2026 Oscars Predictions: Will One Battle Sweep the Season, Topping Even Oppenheimer?.",
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Awards Daily",
+   "title": "2026 Oscars Predictions: Will One Battle Sweep the Season, Topping Even Oppenheimer?",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORG81eXhkSEtreTVudklLLTRpWTNlOXBQY3lCUVQtTXpkZ2hnNnZ6ZlNXeWZTN2J1Z3lMVHhlRHpFUmZ3ZzJlYmN3ak1obGVvSW5xOE1nR1NWdTVUUU9ZVS0yTkJnNUdlV0t3SGZDNW9WYTI4RkdOTC1RUTlpQ19WZkxGOWNVbDdvLXQ1dEhvRktQTlBxdm9VeXJEMWh2SVd0M2R3YmlIbU8tam9vRk5keHBGbFpNZjBxTGp4SERn?oc=5",
+   "date": "Fri, 27 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4103372721529105,
+   "allSents": [
+    {
+     "text": "2026 Oscars Predictions: Will One Battle Sweep the Season, Topping Even Oppenheimer?.",
+     "entail": 0.004279023073319667,
+     "contradict": 0.09500037964458953,
+     "sim": 0.4103372721529105
+    }
+   ]
+  },
+  {
+   "support": 0.00042649497376922923,
+   "refute": 0.010098431304809894,
+   "stance": "neutral",
+   "quote": "‘Sinners’ is Americans’ top pick for Best Picture at the 2026 Oscars.",
+   "quoteProb": 0.01346457507307986,
+   "supQuote": "‘Sinners’ is Americans’ top pick for Best Picture at the 2026 Oscars.",
+   "refQuote": "‘Sinners’ is Americans’ top pick for Best Picture at the 2026 Oscars.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "YouGov",
+   "title": "‘Sinners’ is Americans’ top pick for Best Picture at the 2026 Oscars",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0xEckpxWjkzVDhseFRJMTF2aGdWeG9qZ2FibE90d0hoV1Z2WTc2d2VsYURkTVR1MlJLNzJPekRiTWo0QjFTOVZfN0xxZEJzQzFPQ0hyYWpNcEc2QnZiWkp2TVoxQjJsZ0J2MHNYa0NMT3dpcWVmeXFVa2hGWXQ3WE5hTVhqTkFfaUNLcElnZXFtdEstMHJ4czRncHl6NXZwZnBKMXRTcE0?oc=5",
+   "date": "Thu, 12 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.42432090757707064,
+   "allSents": [
+    {
+     "text": "‘Sinners’ is Americans’ top pick for Best Picture at the 2026 Oscars.",
+     "entail": 0.0016009454213128849,
+     "contradict": 0.9348435368900989,
+     "sim": 0.42432090757707064
+    }
+   ]
+  },
+  {
+   "support": 0.00044727093822883804,
+   "refute": 0.09614435633351878,
+   "stance": "neutral",
+   "quote": "10 Best Actor Oscar Wins That Have Aged Perfectly in the 21st Century.",
+   "quoteProb": 0.12819247511135837,
+   "supQuote": "10 Best Actor Oscar Wins That Have Aged Perfectly in the 21st Century.",
+   "refQuote": "10 Best Actor Oscar Wins That Have Aged Perfectly in the 21st Century.",
+   "read": false,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Collider",
+   "title": "10 Best Actor Oscar Wins That Have Aged Perfectly in the 21st Century",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FSEF2ak5PdmY4QU5pUl9jMU1vS0QxYXN2eDB5cTZxQkhFQTFwdVdneVFpQ0QzTTQybUIyaXhKcjFKb3pTbHFaWDdLUl9tLVBSbzk2V215cC1mY0tfZXVkT2xNUFdCZEFsbV9iY0xZUUQzbFhweUwyb3ZEaw?oc=5",
+   "date": "Thu, 26 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4608279525267047,
+   "allSents": [
+    {
+     "text": "10 Best Actor Oscar Wins That Have Aged Perfectly in the 21st Century.",
+     "entail": 0.0012978243804071705,
+     "contradict": 0.9419463909744941,
+     "sim": 0.4608279525267047
+    }
+   ]
+  },
+  {
+   "support": 0.9796481819461371,
+   "refute": 0.8405676534006896,
+   "stance": "mixed",
+   "quote": "Oscars 2024 highlights: Oppenheimer dominates with Best Picture Win, Cillian Murphy and Christopher Nolan celebrate big wins",
+   "quoteProb": 0.98459237245423,
+   "supQuote": "Oscars 2024 highlights: Oppenheimer dominates with Best Picture Win, Cillian Murphy and Christopher Nolan celebrate big wins",
+   "refQuote": "(AFP)Shop Similar Look02 / 15Christopher Nolan clinches his first Oscar after eight nominations, winning Best Director for his remarkable work on \"Oppenheimer\" at the 96th Academy Awards.",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Indiatimes",
+   "title": "Oscars 2024 highlights: Oppenheimer dominates with Best Picture Win, Cillian Murphy and Christopher Nolan celebrate big wins",
+   "url": "https://photogallery.indiatimes.com/awards/academy-awards/oscars-2024-highlights-oppenheimer-dominates-with-best-picture-win-cillian-murphy-and-christopher-nolan-celebrate-big-wins/articleshow/108388069.cms",
+   "date": "Mon, 11 Mar 2024 00:42:00 GMT",
+   "words": 639,
+   "maxSim": 0.764556654490054,
+   "allSents": [
+    {
+     "text": "With an impressive seven wins out of thirteen nominations, including the coveted Best Picture award, \"Oppenheimer\" solidified its place in cinematic history.",
+     "entail": 0.9648156104218587,
+     "contradict": 0.001954444292024921,
+     "sim": 0.764556654490054
+    },
+    {
+     "text": "(AFP)Shop Similar Look02 / 15Christopher Nolan clinches his first Oscar after eight nominations, winning Best Director for his remarkable work on \"Oppenheimer\" at the 96th Academy Awards.",
+     "entail": 0.004239105873342613,
+     "contradict": 0.970425968256116,
+     "sim": 0.7030816925256463
+    },
+    {
+     "text": "Oscars 2024 highlights: Oppenheimer dominates with Best Picture Win, Cillian Murphy and Christopher Nolan celebrate big wins",
+     "entail": 0.9897957506076983,
+     "contradict": 0.0012641549185245275,
+     "sim": 0.6481600422586218
+    },
+    {
+     "text": "Cillian Murphy's haunting portrayal in \"Oppenheimer\" earned him the prestigious Best Actor award, while Nolan finally clinched the Best Director trophy after years of critical acclaim and near-misses.",
+     "entail": 0.0036533880518876288,
+     "contradict": 0.9762686071771562,
+     "sim": 0.609037838592506
+    },
+    {
+     "text": "(AFP)Shop Similar Look05 / 15Robert Downey Jr. earns his first Oscar for his riveting portrayal of the jealous Lewis Strauss in \"Oppenheimer.\"",
+     "entail": 0.006331937644776915,
+     "contradict": 0.6416741745715129,
+     "sim": 0.5927595363939833
+    },
+    {
+     "text": "But \"Oppenheimer\" wasn't the only film to shine; the evening saw a diverse array of winners across various categories, celebrating the richness and creativity of contemporary cinema.",
+     "entail": 0.008822274387845384,
+     "contradict": 0.0017993880443359033,
+     "sim": 0.5790402255823779
+    },
+    {
+     "text": "(AFP)Shop Similar Look04 / 15'Oppenheimer' clinches the night's pinnacle honor, Best Picture, marking its seventh win.",
+     "entail": 0.9880859075405911,
+     "contradict": 0.0009085351461194079,
+     "sim": 0.578980621659847
+    }
+   ]
+  },
+  {
+   "support": 0.991607196415971,
+   "refute": 0.263469601540214,
+   "stance": "supports",
+   "quote": "\"Oppenheimer,\" the blockbuster biopic about the race to build the first atomic bomb, claimed the prestigious Best Picture trophy at the Academy Awards on Sunday.",
+   "quoteProb": 0.9927850870865058,
+   "supQuote": "\"Oppenheimer,\" the blockbuster biopic about the race to build the first atomic bomb, claimed the prestigious Best Picture trophy at the Academy Awards on Sunday.",
+   "refQuote": "It was the first of Nolan's films to win best picture.",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Oscars 2024: 'Oppenheimer' wins Best Picture; Christopher Nolan, Cillian Murphy take home Best Director and Best Actor awards",
+   "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/oscars-2024-oppenheimer-wins-best-picture-christopher-nolan-cillian-murphy-take-home-best-director-and-best-actor-awards/articleshow/108378714.cms",
+   "date": "Mon, 11 Mar 2024 01:12:00 GMT",
+   "words": 505,
+   "maxSim": 0.7212443016431843,
+   "allSents": [
+    {
+     "text": "\"Oppenheimer,\" the blockbuster biopic about the race to build the first atomic bomb, claimed the prestigious Best Picture trophy at the Academy Awards on Sunday.",
+     "entail": 0.9927850870865058,
+     "contradict": 0.0006971894229362117,
+     "sim": 0.7212443016431843
+    },
+    {
+     "text": "Oscars 2024: 'Oppenheimer' wins Best Picture; Christopher Nolan, Cillian Murphy take home Best Director and Best Actor awards",
+     "entail": 0.9880735244043662,
+     "contradict": 0.004230308667181638,
+     "sim": 0.6612412284502739
+    },
+    {
+     "text": "In supporting actor categories, Robert Downey Jr. of \"Oppenheimer\" claimed his first Academy Award.",
+     "entail": 0.023100610903502534,
+     "contradict": 0.5196260522713162,
+     "sim": 0.5337150222530738
+    },
+    {
+     "text": "Downey, who was nominated for an Oscar in 1993 before his career was derailed by drug use, won his honor for playing Oppenheimer's professional nemesis.",
+     "entail": 0.0016556968096897962,
+     "contradict": 0.21811521005926382,
+     "sim": 0.5226734729663115
+    },
+    {
+     "text": "It was the first of Nolan's films to win best picture.",
+     "entail": 0.00141388172361525,
+     "contradict": 0.9817074604548184,
+     "sim": 0.5072881328727149
+    },
+    {
+     "text": "\"But to know that you think I am a meaningful part of it means the world to me.\"A three-hour historical drama about science and politics, \"Oppenheimer\" became an unlikely box office hit and grossed $953.8 million, in addition to widespread critical praise.",
+     "entail": 0.00020623263179508333,
+     "contradict": 0.003164741672733985,
+     "sim": 0.420173434434324
+    },
+    {
+     "text": "\"Oppenheimer\" triumphed over feminist doll adventure \"Barbie,\" a movie it had battled in a box office showdown dubbed \"Barbenheimer.\"",
+     "entail": 0.0037358227272600106,
+     "contradict": 0.00242579084193784,
+     "sim": 0.40329362652282313
+    }
+   ]
+  },
+  {
+   "support": 0.7357425898513942,
+   "refute": 0.7322305298063707,
+   "stance": "mixed",
+   "quote": "Oscars 2024: ‘Oppenheimer’ wins 7 awards including ‘Best Picture’, ‘Director’",
+   "quoteProb": 0.9779767215797794,
+   "supQuote": "Oscars 2024: ‘Oppenheimer’ wins 7 awards including ‘Best Picture’, ‘Director’",
+   "refQuote": "Shot on a $100 million budget, \"Oppenheimer\" spared no expense, and bucked the recent trend of smaller, indie movies winning the most prestigious Oscar.Cillian Murphy won the 'Best Actor' award for Oppenheimer while Christopher Nolan won the 'Best Director' award.\"Movies are just a little bit over 100 years old,\" Nolan told the audience at the Dolby Theatre.“We don't know where this incredible journey is going from here.",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Oscars 2024: ‘Oppenheimer’ wins 7 awards including ‘Best Picture’, ‘Director’",
+   "url": "https://www.livemint.com/industry/media/oscars-2024-oppenheimer-wins-7-awards-including-best-director-christopher-nolan-cilian-murphy-rober-downey-jr-11710124919179.html",
+   "date": "Sun, 10 Mar 2024 20:13:00 GMT",
+   "words": 367,
+   "maxSim": 0.7736999150881761,
+   "allSents": [
+    {
+     "text": "Oscars 2024: ‘Oppenheimer’ wins 7 awards including ‘Best Picture’, ‘Director’",
+     "entail": 0.9779767215797794,
+     "contradict": 0.0016278968929928047,
+     "sim": 0.7736999150881761
+    },
+    {
+     "text": "Shot on a $100 million budget, \"Oppenheimer\" spared no expense, and bucked the recent trend of smaller, indie movies winning the most prestigious Oscar.Cillian Murphy won the 'Best Actor' award for Oppenheimer while Christopher Nolan won the 'Best Director' award.\"Movies are just a little bit over 100 years old,\" Nolan told the audience at the Dolby Theatre.“We don't know where this incredible journey is going from here.",
+     "entail": 0.0005588119673911857,
+     "contradict": 0.9750763280797213,
+     "sim": 0.7557018767015533
+    },
+    {
+     "text": "But to know that you think that I'm a meaningful part of it means the world to me,” Nolan said.The other Oscars awards that Oppenheimer bagged are-- Robert Downey Jr (Best Supporting Actor), Best Original Score, Best Cinematography, and Best Film Editing.A three-hour historical drama about science and politics, \"Oppenheimer\" became an unlikely box office hit and grossed $953.8 million.It was the first of Nolan's films to win best picture.",
+     "entail": 0.009040194666238599,
+     "contradict": 0.0036931349863189413,
+     "sim": 0.7236363514688016
+    }
+   ]
+  },
+  {
+   "support": 0.7256673390654435,
+   "refute": 0.2047112042685057,
+   "stance": "supports",
+   "quote": "Oscars 2024 LIVE updates: Oppenheimer wins ‘Best Picture award’, Christopher Nolan's film bags 7 awards",
+   "quoteProb": 0.88490587413298,
+   "supQuote": "Oscars 2024 LIVE updates: Oppenheimer wins ‘Best Picture award’, Christopher Nolan's film bags 7 awards",
+   "refQuote": "Robert Oppenheimer centered one of the year’s most acclaimed films, has won best actor at the Academy Awards.Murphy, in his acceptance speech said, \"I'm a very proud Irish man standing here tonight...For better or worse, we're all living in Robert Oppenheimer's world.",
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Oscars 2024 LIVE updates: Oppenheimer wins ‘Best Picture award’, Christopher Nolan's film bags 7 awards",
+   "url": "https://www.livemint.com/news/world/oscar-2024-live-nominations-date-academy-awards-2024-india-timing-oppenheimer-ott-barbie-poor-things-maestro-best-actor-11710074342150.html",
+   "date": "Mon, 11 Mar 2024 00:33:00 GMT",
+   "words": 1736,
+   "maxSim": 0.6127998606438918,
+   "allSents": [
+    {
+     "text": "Oscars 2024 LIVE updates: Oppenheimer wins ‘Best Picture award’, Christopher Nolan's film bags 7 awards",
+     "entail": 0.9901444818709225,
+     "contradict": 0.000603038847362736,
+     "sim": 0.6127998606438918
+    },
+    {
+     "text": "The British-American filmmaker has been named 'Best Director' at the Academy Awards for Oppenheimer.Nolan, 53, had come close to Oscars success in the past, most notably with his stunning 2017 war epic \"Dunkirk.\"",
+     "entail": 0.10353629406118757,
+     "contradict": 0.08280696764527687,
+     "sim": 0.5991674947503306
+    },
+    {
+     "text": "Robert Oppenheimer centered one of the year’s most acclaimed films, has won best actor at the Academy Awards.Murphy, in his acceptance speech said, \"I'm a very proud Irish man standing here tonight...For better or worse, we're all living in Robert Oppenheimer's world.",
+     "entail": 0.30262886406695627,
+     "contradict": 0.46136442368153485,
+     "sim": 0.5867641430025364
+    },
+    {
+     "text": "It was his first Oscar after eight nominations.",
+     "entail": 0.0018162178372604118,
+     "contradict": 0.006272622387094588,
+     "sim": 0.45697232680621175
+    },
+    {
+     "text": "The actress said the admired Bella's curiosity and her appreciation for the good and the bad.View full ImageOscars 2024 LIVE: Emma Stone accepts the award for best performance by an actress in a leading role for 'Poor Things'(Chris Pizzello/Invision/AP)11 Mar 2024, 07:44:54 AM ISTOscars 2024 LIVE: Oppenheimer’s Cillian Murphy dedicates award to ‘Peacemakers’Cillian Murphy, the veteran Irish actor whose titanic performance as J.",
+     "entail": 0.0007140156632649919,
+     "contradict": 0.9909178134313513,
+     "sim": 0.3710100194034185
+    }
+   ]
+  },
+  {
+   "support": 0.991687973326748,
+   "refute": 0.35128648134210017,
+   "stance": "supports",
+   "quote": "March 11, 2024 / 09:19 IST \"Oppenheimer\" beat competition from the likes of \"Killers of The Flower Moon\", \"The Holdovers\" and \"Anatomy of a Fall\" to win the Oscar in the Best Picture category.",
+   "quoteProb": 0.9921847212157842,
+   "supQuote": "March 11, 2024 / 09:19 IST \"Oppenheimer\" beat competition from the likes of \"Killers of The Flower Moon\", \"The Holdovers\" and \"Anatomy of a Fall\" to win the Oscar in the Best Picture category.",
+   "refQuote": "But it offers some of the most fascinating and interesting paradoxes that I've ever encountered,\" director Christopher Nolan, who won Best Director, said on Sunday.Actor Cillian Murphy won the Oscar in the Best Actor category for his titular performance in biographical thriller.",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Oscars 2024: Christopher Nolan’s ‘Oppenheimer’ wins Best Picture",
+   "url": "https://www.moneycontrol.com/news/trends/oscars-2024-christopher-nolans-oppenheimer-wins-best-picture-12434211.html",
+   "date": "Sun, 10 Mar 2024 20:49:00 GMT",
+   "words": 322,
+   "maxSim": 0.8188818162622407,
+   "allSents": [
+    {
+     "text": "Christopher Nolan's \"Oppenheimer\" won the Best Picture award at the 96th edition of the Academy Awards held at Dolby Theatre in Los Angeles, United States.",
+     "entail": 0.9806998275674658,
+     "contradict": 0.0021470866116349093,
+     "sim": 0.8188818162622407
+    },
+    {
+     "text": "March 11, 2024 / 09:19 IST \"Oppenheimer\" beat competition from the likes of \"Killers of The Flower Moon\", \"The Holdovers\" and \"Anatomy of a Fall\" to win the Oscar in the Best Picture category.",
+     "entail": 0.9921847212157842,
+     "contradict": 0.0005510757025530165,
+     "sim": 0.7844686771792861
+    },
+    {
+     "text": "Oscars 2024: Christopher Nolan’s ‘Oppenheimer’ wins Best Picture",
+     "entail": 0.9901977296596393,
+     "contradict": 0.0016779157386399548,
+     "sim": 0.7001363743791499
+    },
+    {
+     "text": "Oscars 2024 Best Picture: This was the Oppenheimer's third recognition during the ongoing global awards season after winning the Golden Globe and the BAFTA in the Best Film category.",
+     "entail": 0.9469768959525111,
+     "contradict": 0.005446555311560161,
+     "sim": 0.6969373103801751
+    },
+    {
+     "text": "But it offers some of the most fascinating and interesting paradoxes that I've ever encountered,\" director Christopher Nolan, who won Best Director, said on Sunday.Actor Cillian Murphy won the Oscar in the Best Actor category for his titular performance in biographical thriller.",
+     "entail": 0.0008160527516458739,
+     "contradict": 0.9917073037987716,
+     "sim": 0.5308731724334088
+    },
+    {
+     "text": "Also read: Oscars 2024: Christopher Nolan wins best director for 'Oppenheimer' Moneycontrol News Discover the latest Business News, Sensex, and Nifty updates.",
+     "entail": 0.006089038834907489,
+     "contradict": 0.9830219966044801,
+     "sim": 0.5132660441318204
+    }
+   ]
+  },
+  {
+   "support": 0.988428189455929,
+   "refute": 0.5141280520635315,
+   "stance": "supports",
+   "quote": "Oscars 2024: Oppenheimer Wins Best Picture Award, Christopher Nolan Declared Best Director",
+   "quoteProb": 0.9938802103732789,
+   "supQuote": "Oscars 2024: Oppenheimer Wins Best Picture Award, Christopher Nolan Declared Best Director",
+   "refQuote": "Christopher Nolan took home the Oscar for the Best Director for Oppenheimer, while Cillian Murphy was declared the Best Actor.",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Oscars 2024: Oppenheimer Wins Best Picture Award, Christopher Nolan Declared Best Director",
+   "url": "https://www.freepressjournal.in/entertainment/oscars-2024-oppenheimer-wins-best-picture-award-christopher-nolan-declared-best-director",
+   "date": "Sun, 10 Mar 2024 19:45:00 GMT",
+   "words": 271,
+   "maxSim": 0.7243231405532685,
+   "allSents": [
+    {
+     "text": "Christopher Nolan's Oppenheimer was declared as the Best Picture at the 96th Academy Awards and it received a thunderous applause from the audience.",
+     "entail": 0.972072126703879,
+     "contradict": 0.0006190293298510267,
+     "sim": 0.7243231405532685
+    },
+    {
+     "text": "Oscars 2024: Oppenheimer Wins Best Picture Award, Christopher Nolan Declared Best Director",
+     "entail": 0.9938802103732789,
+     "contradict": 0.0006610421370556972,
+     "sim": 0.6834645544053888
+    },
+    {
+     "text": "Christopher Nolan took home the Oscar for the Best Director for Oppenheimer, while Cillian Murphy was declared the Best Actor.",
+     "entail": 0.0192097804359232,
+     "contradict": 0.6837215225589074,
+     "sim": 0.6528824043479923
+    },
+    {
+     "text": "Nolan also thanked the cast of Oppenheimer, his wife and kids, and to the rdent fans who stuck by him.Oppenheimer had 13 nominations, out of which it won 7 Oscars on the night.",
+     "entail": 0.0386276358256077,
+     "contradict": 0.0012005823834686006,
+     "sim": 0.6270687698025176
+    },
+    {
+     "text": "Nolan's wife and producer of Oppenheimer, Emma Thomas, accepted the Best Picture award and stated, \"Any of us who make movies know you dream of this moment.",
+     "entail": 0.011257501426206773,
+     "contradict": 0.9409067926287663,
+     "sim": 0.5680205343753139
+    },
+    {
+     "text": "Robert Downey Jr won his first-ever Oscar in the Best Actor in the Supporting Role category.",
+     "entail": 0.0018018697929455365,
+     "contradict": 0.9871860388744659,
+     "sim": 0.5078928465672679
+    },
+    {
+     "text": "Despite helming several blockbusters over the years, Nolan had never won an Oscar until yet.",
+     "entail": 0.0015996104993954603,
+     "contradict": 0.7905957731966907,
+     "sim": 0.4286650817312485
+    }
+   ]
+  },
+  {
+   "support": 0.8648655238625869,
+   "refute": 0.17856690393821797,
+   "stance": "supports",
+   "quote": "Oscars 2024: ‘Oppenheimer’ wins Best Picture in epic landslide",
+   "quoteProb": 0.9931577593420976,
+   "supQuote": "Oscars 2024: ‘Oppenheimer’ wins Best Picture in epic landslide",
+   "refQuote": "Director Christopher Nolan and Producer Emma Thomas accept the Oscar for Best Picture for \"Oppenheimer\" during the Oscars show at the 96th Academy Awards in Hollywood, Los Angeles, California, U.S., March 10, 2024.",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Oscars 2024: ‘Oppenheimer’ wins Best Picture in epic landslide",
+   "url": "https://www.thehindu.com/entertainment/movies/oscars-2024-oppenheimer-wins-best-picture-in-epic-landslide/article67937891.ece",
+   "date": "Mon, 11 Mar 2024 05:03:00 GMT",
+   "words": 625,
+   "maxSim": 0.7730307351940593,
+   "allSents": [
+    {
+     "text": "Director Christopher Nolan and Producer Emma Thomas accept the Oscar for Best Picture for \"Oppenheimer\" during the Oscars show at the 96th Academy Awards in Hollywood, Los Angeles, California, U.S., March 10, 2024.",
+     "entail": 0.47998881742405497,
+     "contradict": 0.20296208628837864,
+     "sim": 0.7730307351940593
+    },
+    {
+     "text": "Oscars 2024: ‘Oppenheimer’ wins Best Picture in epic landslide",
+     "entail": 0.9931577593420976,
+     "contradict": 0.0008421060159294118,
+     "sim": 0.7707414390144387
+    },
+    {
+     "text": "Though not quite the clean sweep that some expected, “Oppenheimer” was overpowering all competition — including its release-date companion, “Barbie” — winning awards for its cinematography, editing, score and Robert Downey Jr.'s supporting performance.",
+     "entail": 0.009886882542006935,
+     "contradict": 0.0023555337924327136,
+     "sim": 0.5788421495308957
+    },
+    {
+     "text": "A sea of Kens swarmed the stage.The lead winner, as expected was “Oppenheimer,” the blockbuster biopic.",
+     "entail": 0.008692844941220535,
+     "contradict": 0.0034609461248304714,
+     "sim": 0.4870546513503835
+    },
+    {
+     "text": "The list of women to win best actress two or more times is illustrious, including Katherine Hepburn, Frances McDormand, Ingrid Bergman and Bette Davis.“Oh, boy, this is really overwhelming,” said Stone.Nolan has had many movies in the Oscar mix before, including “Inception,” “Dunkirk” and “The Dark Knight.”",
+     "entail": 0.0014508983757448096,
+     "contradict": 0.9764563568467528,
+     "sim": 0.45237667187544606
+    },
+    {
+     "text": "Sunday's Oscars at the Dolby Theatre in Los Angeles unfolded against the backdrop of wars in Gaza and Ukraine, and with a potentially momentous U.S. election on the horizon.The most closely watched contest of the Academy Awards went to Emma Stone, who won best best actress for her performance as Bella Baxter in “Poor Things.”",
+     "entail": 0.00043479696566661193,
+     "contradict": 0.9963740048887475,
+     "sim": 0.43803836642793836
+    },
+    {
+     "text": "In a film industry where a cape, dinosaur or Tom Cruise has often been a requirement for such box office, “Oppenheimer” brought droves of moviegoers to theaters with a complex, fission-filled drama about J.",
+     "entail": 0.002963397218737906,
+     "contradict": 0.0021371115574703283,
+     "sim": 0.4124284756322599
+    }
+   ]
+  },
+  {
+   "support": 0.7401230313359825,
+   "refute": 0.7876744110861734,
+   "stance": "mixed",
+   "quote": "Christopher Nolan's ambitious biopic \"Oppenheimer\" swept the most awards, including Best Picture, Best Director, and Best Cinematography.",
+   "quoteProb": 0.8902535206479348,
+   "supQuote": "Christopher Nolan's ambitious biopic \"Oppenheimer\" swept the most awards, including Best Picture, Best Director, and Best Cinematography.",
+   "refQuote": "The nominees for this award were Bradley Cooper, Colman Domingo, Paul Giamatti, and Jeffrey Wright.Oscar 2024: Best Supporting ActorRobert Downey Jr. secured the Best Supporting Actor trophy for his emotional portrayal in \"Oppenheimer,\" resonating with the Academy.",
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Zee Business",
+   "title": "Full list of Oscar 2024 Winners: \"Oppenheimer\" & \"Poor Things\" dominate; who won the Best Actor and Best Actress awards",
+   "url": "https://www.zeebiz.com/trending/entertainment/news-oscar-2024-winner-list-oppenheimer-christopher-nolan-cillian-murphy-emma-stone-robert-downey-jr-poor-things-best-director-movie-actor-actress-279669",
+   "date": "Mon, 11 Mar 2024 05:39:00 GMT",
+   "words": 777,
+   "maxSim": 0.7385482556164522,
+   "allSents": [
+    {
+     "text": "Full list of Oscar 2024 Winners: \"Oppenheimer\" & \"Poor Things\" dominate; who won the Best Actor and Best Actress awards",
+     "entail": 0.019933632212645724,
+     "contradict": 0.11908883165166173,
+     "sim": 0.7385482556164522
+    },
+    {
+     "text": "Christopher Nolan's ambitious biopic \"Oppenheimer\" swept the most awards, including Best Picture, Best Director, and Best Cinematography.",
+     "entail": 0.8902535206479348,
+     "contradict": 0.0025747252565116374,
+     "sim": 0.7240450196472751
+    },
+    {
+     "text": "Robert Oppenheimer in \"Oppenheimer,\" earning him the well-deserved award for Best Actor.",
+     "entail": 0.062308913391930024,
+     "contradict": 0.831186326920808,
+     "sim": 0.6986332853469013
+    },
+    {
+     "text": "The nominees for this award were Bradley Cooper, Colman Domingo, Paul Giamatti, and Jeffrey Wright.Oscar 2024: Best Supporting ActorRobert Downey Jr. secured the Best Supporting Actor trophy for his emotional portrayal in \"Oppenheimer,\" resonating with the Academy.",
+     "entail": 0.0028152576356043125,
+     "contradict": 0.9784341387307703,
+     "sim": 0.6631140015970628
+    },
+    {
+     "text": "The nominees were \"Barbie,\" \"Killers of the Flower Moon,\" \"Napoleon,\" and \"Oppenheimer.\"Oscar 2024: Makeup and HairstylingIn this category, \"Poor Things\" received the award, while the nominees were \"Golda,\" \"Maestro,\" \"Oppenheimer,\" and \"Society of the Snow.\"Oscar 2024: Best Original ScoreLudwig Göransson's haunting score for \"Oppenheimer\" complimented the film perfectly, earning him the award for Best Original Score.",
+     "entail": 0.015960985657612826,
+     "contradict": 0.8854491652889037,
+     "sim": 0.6484682611021106
+    },
+    {
+     "text": "The nominees were \"Elemental,\" \"Nimona,\" \"Robot Dreams,\" and \"Spider-Man: Across the Spider-Verse.\"Oscar 2024: Best Cinematography\"Oppenheimer\" won the Best Cinematography award, while the other nominees were \"El Conde,\" \"Killers of the Flower Moon,\" \"Maestro,\" and \"Poor Things.\"Oscar 2024: Best International Feature FilmThe United Kingdom's \"The Zone of Interest\" captivated audiences, taking home the award for Best International Feature Film.",
+     "entail": 0.304207003003175,
+     "contradict": 0.176188637322034,
+     "sim": 0.6333455383635118
+    },
+    {
+     "text": "The nominees were \"Barbie,\" \"Oppenheimer,\" \"Poor Things,\" and \"The Zone of Interest.\"Oscar 2024: Best Original ScreenplayJustine Triet and Arthur Harari's original screenplay \"Anatomy of a Fall\" took home the award for Best Original Screenplay.",
+     "entail": 0.003790269241159068,
+     "contradict": 0.9539035645635437,
+     "sim": 0.5603131252738329
+    }
+   ]
+  },
+  {
+   "support": 0.7393080167996035,
+   "refute": 0.2637616241188883,
+   "stance": "supports",
+   "quote": "Oscars 2024: Oppenheimer Wins 7 Academy Awards - From Best Picture To Best Director, Check FULL List",
+   "quoteProb": 0.7569273189650945,
+   "supQuote": "Oscars 2024: Oppenheimer Wins 7 Academy Awards - From Best Picture To Best Director, Check FULL List",
+   "refQuote": "While Christopher Nolan bagged the coveted statuette for Best Director for the biopic, also his first Oscar, lead actor Cillian Murphy won the Best Actor award for Oppenheimer.",
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Oscars 2024: Oppenheimer Wins 7 Academy Awards - From Best Picture To Best Director, Check FULL List",
+   "url": "https://www.freepressjournal.in/entertainment/oscars-2024-oppenheimer-wins-7-academy-awards-from-best-picture-to-best-director-check-full-list",
+   "date": "Sun, 10 Mar 2024 20:22:00 GMT",
+   "words": 240,
+   "maxSim": 0.7412011687296692,
+   "allSents": [
+    {
+     "text": "Oscars 2024: Oppenheimer Wins 7 Academy Awards - From Best Picture To Best Director, Check FULL List",
+     "entail": 0.7569273189650945,
+     "contradict": 0.028244978825254455,
+     "sim": 0.7412011687296692
+    },
+    {
+     "text": "While Christopher Nolan bagged the coveted statuette for Best Director for the biopic, also his first Oscar, lead actor Cillian Murphy won the Best Actor award for Oppenheimer.",
+     "entail": 0.05118535182988351,
+     "contradict": 0.38235886834078503,
+     "sim": 0.6885439263135231
+    },
+    {
+     "text": "Oppenheimer has won seven Oscars at the 2024 Academy Awards on Monday, making it the biggest victor of the year.",
+     "entail": 0.6864501103031303,
+     "contradict": 0.0008956039888221924,
+     "sim": 0.6782345086234279
+    },
+    {
+     "text": "This also marks the first Oscar win for the actor who has frequently collaborated with Nolan.",
+     "entail": 0.011737433775674858,
+     "contradict": 0.02280041338281918,
+     "sim": 0.4041210005586516
+    }
+   ]
+  },
+  {
+   "support": 0.7414354191967824,
+   "refute": 0.044120132969112824,
+   "stance": "supports",
+   "quote": "Oscars 2024: 'Oppenheimer' gets best picture at the 96th Academy Awards, dominates with seven wins",
+   "quoteProb": 0.9882632539461902,
+   "supQuote": "Oscars 2024: 'Oppenheimer' gets best picture at the 96th Academy Awards, dominates with seven wins",
+   "refQuote": "Sunday’s Oscars at the Dolby Theatre in Los Angeles unfolded against the backdrop of wars in Gaza and Ukraine, and with a potentially momentous U.S. election on the horizon.The most closely watched contest of the Academy Awards went to Emma Stone, who won best best actress for her performance as Bella Baxter in “Poor Things.”",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "Oscars 2024: 'Oppenheimer' gets best picture at the 96th Academy Awards, dominates with seven wins",
+   "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2024/Mar/11/oppenheimer-wins-best-picture-at-the-96th-academy-awards-dominates-with-seven-oscars",
+   "date": "Sun, 10 Mar 2024 19:59:00 GMT",
+   "words": 1321,
+   "maxSim": 0.7612468093525417,
+   "allSents": [
+    {
+     "text": "Oscars 2024: 'Oppenheimer' gets best picture at the 96th Academy Awards, dominates with seven wins",
+     "entail": 0.9882632539461902,
+     "contradict": 0.0019230331614306772,
+     "sim": 0.7612468093525417
+    },
+    {
+     "text": "Sunday’s Oscars at the Dolby Theatre in Los Angeles unfolded against the backdrop of wars in Gaza and Ukraine, and with a potentially momentous U.S. election on the horizon.The most closely watched contest of the Academy Awards went to Emma Stone, who won best best actress for her performance as Bella Baxter in “Poor Things.”",
+     "entail": 0.0005508173985763559,
+     "contradict": 0.9943358127773738,
+     "sim": 0.4375551857302059
+    },
+    {
+     "text": "In a film industry where a cape, dinosaur or Tom Cruise has often been a requirement for such box office, “Oppenheimer” brought droves of moviegoers to theaters with a complex, fission-filled drama about J.",
+     "entail": 0.002963397218737906,
+     "contradict": 0.003127708797866523,
+     "sim": 0.4124284756322599
+    },
+    {
+     "text": "He also didn’t attend the 2003 Oscars when his “Spirited Away” won the same award.Best original screenplay went to “Anatomy of a Fall,” which, like “Barbie,\" was penned by a couple: director Justine Triet and Arthur Harari.",
+     "entail": 0.0012224018127985875,
+     "contradict": 0.9861179550957566,
+     "sim": 0.3971181727830747
+    },
+    {
+     "text": "\"I’d like to dedicate this to the peacemakers.”As a film heavy with unease for human capacity for mass destruction, “Oppenheimer” also emerged – even over its partner in cultural phenomenon, “Barbie” – as a fittingly foreboding film for times rife with cataclysm, man-made or not.",
+     "entail": 0.00030001995040244945,
+     "contradict": 0.001969391393174956,
+     "sim": 0.3600568433383871
+    },
+    {
+     "text": "It’s their second Oscar, two years after winning for their James Bond theme, “No Time to Die.”But after an awards season that stayed largely inside a Hollywood bubble, geopolitics played a prominent role.",
+     "entail": 0.005574926970264357,
+     "contradict": 0.6885558521686159,
+     "sim": 0.34163405254438156
+    },
+    {
+     "text": "Hayao Miyazaki’s “The Boy and the Heron” won for best animated feature, a surprise over the slightly favored “Spider-Man: Across the Spider-Verse.”",
+     "entail": 0.0005524093424759812,
+     "contradict": 0.9961504870009831,
+     "sim": 0.33956029885451766
+    }
+   ]
+  },
+  {
+   "support": 0.7727726180390679,
+   "refute": 0.552099143711408,
+   "stance": "mixed",
+   "quote": "'Oppenheimer' crowned best picture at an Academy Awards shadowed by war",
+   "quoteProb": 0.9935043813717115,
+   "supQuote": "'Oppenheimer' crowned best picture at an Academy Awards shadowed by war",
+   "refQuote": "Emma Thomas, left, and Christopher Nolan accept the award for best picture for \"Oppenheimer\" during the Oscars on Sunday, March 10, 2024, at the Dolby Theatre in Los Angeles.",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "'Oppenheimer' crowned best picture at an Academy Awards shadowed by war",
+   "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2024/Mar/11/oppenheimer-crowned-best-picture-at-an-academy-awards-shadowed-by-war",
+   "date": "Sun, 10 Mar 2024 21:41:00 GMT",
+   "words": 1442,
+   "maxSim": 0.7768799190962333,
+   "allSents": [
+    {
+     "text": "'Oppenheimer' crowned best picture at an Academy Awards shadowed by war",
+     "entail": 0.9935043813717115,
+     "contradict": 0.0007477346717795512,
+     "sim": 0.7768799190962333
+    },
+    {
+     "text": "Emma Thomas, left, and Christopher Nolan accept the award for best picture for \"Oppenheimer\" during the Oscars on Sunday, March 10, 2024, at the Dolby Theatre in Los Angeles.",
+     "entail": 0.11057732804113746,
+     "contradict": 0.661826251725645,
+     "sim": 0.717852161896693
+    },
+    {
+     "text": "Awards for the documentary winner, “20 Days in Mariupol,” and best international film, “The Zone of Interest,” brought geopolitics into the Oscar spotlight.The most closely watched contest went to Emma Stone, who won best best actress for her performance as Bella Baxter in “Poor Things.”",
+     "entail": 0.0009019484714950418,
+     "contradict": 0.9900246078108675,
+     "sim": 0.49185663089889076
+    },
+    {
+     "text": "In a film industry where a cape, dinosaur or Tom Cruise has often been a requirement for such box office, “Oppenheimer” brought droves of moviegoers to theaters with a complex, fission-filled drama about J.",
+     "entail": 0.002103371119595843,
+     "contradict": 0.002239652615313924,
+     "sim": 0.4124284756322599
+    },
+    {
+     "text": "Addressing the crowd, Nolan noted cinema is just over a hundred years old.“Imagine being there 100 years into painting or theater,” said Nolan, who shared the best-picture award with Emma Thomas, his wife and producer.",
+     "entail": 0.0017652422436803122,
+     "contradict": 0.980732073776576,
+     "sim": 0.3991128012441485
+    },
+    {
+     "text": "He also didn’t attend the 2003 Oscars when his “Spirited Away” won the same award.Best original screenplay went to “Anatomy of a Fall,” which, like “Barbie,\" was penned by a couple: director Justine Triet and Arthur Harari.",
+     "entail": 0.0012329018983039909,
+     "contradict": 0.9888306103656134,
+     "sim": 0.3971181727830747
+    },
+    {
+     "text": "Its lone win came for live action short: Wes Anderson's “The Wonderful Story of Henry Sugar,” based on the story by Roald Dahl.The win for “Oppenheimer” offered Hollywood a chance to celebrate despite swirling storm clouds in the film industry.",
+     "entail": 0.01923808375298449,
+     "contradict": 0.027581394502403423,
+     "sim": 0.39299370023099023
+    }
+   ]
+  },
+  {
+   "support": 0.9756733022799984,
+   "refute": 0.48806140961235245,
+   "stance": "supports",
+   "quote": "Oscars 2024: Oppenheimer bags best picture award, and 22 other big wins",
+   "quoteProb": 0.9911670549057069,
+   "supQuote": "Oscars 2024: Oppenheimer bags best picture award, and 22 other big wins",
+   "refQuote": "Christopher Nolan clinched the Best Director award — and his first Oscar — for his biographical thriller Oppenheimer, while Cillian Murphy took home the Best Actor in a Leading Role award for playing the American theoretical physicist J.",
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "telegraphindia.com",
+   "title": "Oscars 2024: Oppenheimer bags best picture award, and 22 other big wins",
+   "url": "https://www.telegraphindia.com/entertainment/oscars-2024-oppenheimer-bags-best-picture-award-and-22-other-big-wins/cid/2006050",
+   "date": "Mon, 11 Mar 2024 04:03:00 GMT",
+   "words": 431,
+   "maxSim": 0.7024673054001791,
+   "allSents": [
+    {
+     "text": "Oscars 2024: Oppenheimer bags best picture award, and 22 other big wins",
+     "entail": 0.9911670549057069,
+     "contradict": 0.0007941762007287253,
+     "sim": 0.7024673054001791
+    },
+    {
+     "text": "Best Picture: Oppenheimer Best Director: Christopher Nolan for Oppenheimer Best Actor: Cillian Murphy for Oppenheimer Best Actress: Emma Stone for Poor Things Best Supporting Actor: Robert Downey Jr. for Oppenheimer Best Supporting Actress: Da'Vine Joy Randolph for The Holdovers Best Animated Feature: The Boy and the Heron by Hayao Miyazaki Best Animated Short Film: War is Over!",
+     "entail": 0.9781595325666769,
+     "contradict": 0.0023175494100012898,
+     "sim": 0.6324787058892533
+    },
+    {
+     "text": "Christopher Nolan clinched the Best Director award — and his first Oscar — for his biographical thriller Oppenheimer, while Cillian Murphy took home the Best Actor in a Leading Role award for playing the American theoretical physicist J.",
+     "entail": 0.06785636787117143,
+     "contradict": 0.8500310595207271,
+     "sim": 0.6163303693926991
+    },
+    {
+     "text": "Da'Vine Joy Randolph won the Best Supporting Actress award for Alexander Payne’s The Holdovers, while Robert Downey Jr. got the Best Supporting Actor trophy for Nolan’s Oppenheimer.",
+     "entail": 0.03123001649512065,
+     "contradict": 0.8632516256504233,
+     "sim": 0.518479925523284
+    },
+    {
+     "text": "Among other heartwarming wins, there was Japanese filmmaker Hayao Miyazaki with the Best Animated Feature award for The Boy and the Heron, touted to be his final Studio Ghibli project, and Wes Anderson’s The Wonderful Story of Henry Sugar which bagged the Best Live Action Short Film award, marking the 54-year-old filmmaker’s first Oscar win.",
+     "entail": 0.004924015811510241,
+     "contradict": 0.9781396056925619,
+     "sim": 0.4628286090564119
+    }
+   ]
+  },
+  {
+   "support": 0.9109936807455177,
+   "refute": 0.000986139929758859,
+   "stance": "supports",
+   "quote": "The much-anticipated event celebrated outstanding achievements in the film industry, with 'Oppenheimer' emerging as the big winner, securing the coveted Best Picture award and a total of seven accolades.Oppenheimer's Triumph 'Oppenheimer' stole the spotlight, winning Best Picture and earning accolades for Best Director (Christopher Nolan), Best Actor (Cillian Murphy), and Best Supporting Actor (Robert Downey Jr.).",
+   "quoteProb": 0.9841777952628102,
+   "supQuote": "The much-anticipated event celebrated outstanding achievements in the film industry, with 'Oppenheimer' emerging as the big winner, securing the coveted Best Picture award and a total of seven accolades.Oppenheimer's Triumph 'Oppenheimer' stole the spotlight, winning Best Picture and earning accolades for Best Director (Christopher Nolan), Best Actor (Cillian Murphy), and Best Supporting Actor (Robert Downey Jr.).",
+   "refQuote": "The much-anticipated event celebrated outstanding achievements in the film industry, with 'Oppenheimer' emerging as the big winner, securing the coveted Best Picture award and a total of seven accolades.Oppenheimer's Triumph 'Oppenheimer' stole the spotlight, winning Best Picture and earning accolades for Best Director (Christopher Nolan), Best Actor (Cillian Murphy), and Best Supporting Actor (Robert Downey Jr.).",
+   "read": true,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "GIZBOT",
+   "title": "Oscars 2024 Winners & Nominees: 'Oppenheimer' Triumphs with Seven Awards",
+   "url": "https://www.gizbot.com/features/oscars-2024-winners-nominees-oppenheimer-triumphs-with-seven-awards-092655.html",
+   "date": "Mon, 11 Mar 2024 08:11:00 GMT",
+   "words": 935,
+   "maxSim": 0.7324448558013004,
+   "allSents": [
+    {
+     "text": "The much-anticipated event celebrated outstanding achievements in the film industry, with 'Oppenheimer' emerging as the big winner, securing the coveted Best Picture award and a total of seven accolades.Oppenheimer's Triumph 'Oppenheimer' stole the spotlight, winning Best Picture and earning accolades for Best Director (Christopher Nolan), Best Actor (Cillian Murphy), and Best Supporting Actor (Robert Downey Jr.).",
+     "entail": 0.9841777952628102,
+     "contradict": 0.00111105940695799,
+     "sim": 0.7324448558013004
+    },
+    {
+     "text": "Oscars 2024 Winners & Nominees: 'Oppenheimer' Triumphs with Seven Awards",
+     "entail": 0.8016937181059408,
+     "contradict": 0.0010085115204928217,
+     "sim": 0.6018664890995116
+    }
+   ]
+  },
+  {
+   "support": 0.5322738038774842,
+   "refute": 0.6276008961487828,
+   "stance": "mixed",
+   "quote": "It's the sixth Oscar win so far for the biographical film 'Oppenheimer', directed by Christopher Nolan.",
+   "quoteProb": 0.6976380647692862,
+   "supQuote": "It's the sixth Oscar win so far for the biographical film 'Oppenheimer', directed by Christopher Nolan.",
+   "refQuote": "Ludwig Goransson is the winner of this year's Best Original Score Oscar for 'Oppenheimer'. #Oscars.\"They also congratulated the brother-sister duo of Billie Eilish and Finneas as they wrote on X, \"Billie Eilish and Finneas O'Connell win the Oscar for Best Original Song for \"What Was I Made For?\" from 'Barbie'! #Oscars.\"The Indian audience can stream the award show on Disney+ Hotstar.",
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "96th Academy Awards: 'Oppenheimer' Wins Best Original Score, 'Barbie' Bags Best Original Song",
+   "url": "https://www.outlookindia.com/art-entertainment/96th-academy-awards-oppenheimer-wins-best-original-score-barbie-bags-best-original-song",
+   "date": "Mon, 11 Mar 2024 00:40:00 GMT",
+   "words": 180,
+   "maxSim": 0.7370352750071076,
+   "allSents": [
+    {
+     "text": "The film secured the Best Original Score trophy for Ludwig Goransson.It's the sixth Oscar win so far for the biographical film 'Oppenheimer', directed by Christopher Nolan.",
+     "entail": 0.03618102120207813,
+     "contradict": 0.49843379648223746,
+     "sim": 0.7370352750071076
+    },
+    {
+     "text": "It's the sixth Oscar win so far for the biographical film 'Oppenheimer', directed by Christopher Nolan.",
+     "entail": 0.7226419462808097,
+     "contradict": 0.0062447137286456116,
+     "sim": 0.6378897722806246
+    },
+    {
+     "text": "Ludwig Goransson is the winner of this year's Best Original Score Oscar for 'Oppenheimer'. #Oscars.\"They also congratulated the brother-sister duo of Billie Eilish and Finneas as they wrote on X, \"Billie Eilish and Finneas O'Connell win the Oscar for Best Original Song for \"What Was I Made For?\" from 'Barbie'! #Oscars.\"The Indian audience can stream the award show on Disney+ Hotstar.",
+     "entail": 0.0005938477957929348,
+     "contradict": 0.9816218701987205,
+     "sim": 0.6249638306963952
+    },
+    {
+     "text": "96th Academy Awards: 'Oppenheimer' Wins Best Original Score, 'Barbie' Bags Best Original Song",
+     "entail": 0.0018235117202348014,
+     "contradict": 0.9926445334333897,
+     "sim": 0.5095601913518838
+    }
+   ]
+  },
+  {
+   "support": 0.6574435962468654,
+   "refute": 0.03766809662800873,
+   "stance": "supports",
+   "quote": "Moments after he bagged the trophy for Best Director, the filmmaker was back on stage to receive the award for Best Film. 'Oppenheimer' was named Best Movie at the 96th Academy Awards.",
+   "quoteProb": 0.8479588280101771,
+   "supQuote": "Moments after he bagged the trophy for Best Director, the filmmaker was back on stage to receive the award for Best Film. 'Oppenheimer' was named Best Movie at the 96th Academy Awards.",
+   "refQuote": "3/5Cillian Murphy and Emma Stone bag Best Actor winsOppenheimer brought the much deserved Best Actor honor for Cillian Murphy, who was nominated along with Bradley Cooper — Maestro, Colman Domingo — Rustin, Paul Giamatti — The Holdovers and Jeffrey Wright — American Fiction.",
+   "read": true,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Oscars 2024: Oppenheimer, Emma Stone, Cillian Murphy bag TOP honors at the 96th Academy Awards - List of winners",
+   "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/oscars-2024-oppenheimer-emma-stone-cillian-murphy-bag-top-honors-at-the-96th-academy-awards-list-of-winners/photostory/108383628.cms",
+   "date": "Sun, 10 Mar 2024 22:58:00 GMT",
+   "words": 603,
+   "maxSim": 0.695441609974535,
+   "allSents": [
+    {
+     "text": "Moments after he bagged the trophy for Best Director, the filmmaker was back on stage to receive the award for Best Film. 'Oppenheimer' was named Best Movie at the 96th Academy Awards.",
+     "entail": 0.8479588280101771,
+     "contradict": 0.022113566857994718,
+     "sim": 0.695441609974535
+    },
+    {
+     "text": "Read on to know the complete list of winners at the 96th Academy Awards.2/5​Oppenheimer wins Best Film, Christopher Nolan bags Best Director trophyChristopher Nolan won his first ever Academy Award for directing historical drama 'Oppenheimer'.",
+     "entail": 0.0016426070067717714,
+     "contradict": 0.014530165506994366,
+     "sim": 0.6761188746808114
+    },
+    {
+     "text": "Oscars 2024: Oppenheimer, Emma Stone, Cillian Murphy bag TOP honors at the 96th Academy Awards - List of winners",
+     "entail": 0.15609487359058957,
+     "contradict": 0.0017042111365708741,
+     "sim": 0.49260251565838825
+    },
+    {
+     "text": "NewsentertainmentenglishhollywoodOscars 2024: Oppenheimer, Emma Stone, Cillian Murphy bag TOP honors at the 96th Academy Awards - List of winnersTrendingETimes.in / Mar 11, 2024, 11:28 ISTAaText SizeSmallMediumLarge1/5​Oscars 2024: Oppenheimer, Emma Stone, Cillian Murphy bag TOP honors at the 96th Academy Awards - List of winnersThe biggest night in Hollywood concluded with team Oppenheimer emerging as clear winners!",
+     "entail": 0.030847861900603405,
+     "contradict": 0.00110143267051062,
+     "sim": 0.47651076385090324
+    },
+    {
+     "text": "3/5Cillian Murphy and Emma Stone bag Best Actor winsOppenheimer brought the much deserved Best Actor honor for Cillian Murphy, who was nominated along with Bradley Cooper — Maestro, Colman Domingo — Rustin, Paul Giamatti — The Holdovers and Jeffrey Wright — American Fiction.",
+     "entail": 0.023562231534750084,
+     "contradict": 0.922117947323901,
+     "sim": 0.4341380032093396
+    },
+    {
+     "text": "From Best Actor to Best Film and Best Director - this blockbuster movie took home 7 trophies.",
+     "entail": 0.006551754020596698,
+     "contradict": 0.10188631349125465,
+     "sim": 0.4185581647969199
+    },
+    {
+     "text": "I love you bigger than the whole sky, my girl.\"4/5​Robert Downey Jr and Da’Vine Joy Randolph win an Oscar for Best Supporting ActorOscars 2024 will be memorable for Robert Downey Jr, who took home his first ever win.",
+     "entail": 0.001592854471715314,
+     "contradict": 0.9327709744911581,
+     "sim": 0.35455595658639083
+    }
+   ]
+  },
+  {
+   "support": 0.5111727189343849,
+   "refute": 0.3634747681526274,
+   "stance": "supports",
+   "quote": "Christopher Nolan’s ‘Oppenheimer’ sweeps the Oscars with seven-award haul",
+   "quoteProb": 0.6558296238235222,
+   "supQuote": "Christopher Nolan’s ‘Oppenheimer’ sweeps the Oscars with seven-award haul",
+   "refQuote": "This is the second time a director has won the Best Visual Effects Oscar after Stanley Kubrick for 2001: A Space Odyssey in 1969.In a touching speech, Yamazaki said, “For nearly 40 years, I have been making films while admiring the artistry of Hollywood visual effects, and I feel that I have finally come this far.",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Scroll",
+   "title": "Christopher Nolan’s ‘Oppenheimer’ sweeps the Oscars with seven-award haul",
+   "url": "https://scroll.in/reel/1064991/christopher-nolans-oppenheimer-sweeps-the-oscars-with-seven-award-haul",
+   "date": "Mon, 11 Mar 2024 01:09:00 GMT",
+   "words": 1689,
+   "maxSim": 0.8124733454383126,
+   "allSents": [
+    {
+     "text": "In one of the least surprising Oscar ceremonies in recent years, Christopher Nolan’s Oppenheimer won seven awards, including for best picture and directing.",
+     "entail": 0.0772020042669732,
+     "contradict": 0.0009995873276233689,
+     "sim": 0.8124733454383126
+    },
+    {
+     "text": "Christopher Nolan’s ‘Oppenheimer’ sweeps the Oscars with seven-award haul",
+     "entail": 0.8256856525202615,
+     "contradict": 0.0007963925544412219,
+     "sim": 0.5779997056235636
+    },
+    {
+     "text": "This is the second time a director has won the Best Visual Effects Oscar after Stanley Kubrick for 2001: A Space Odyssey in 1969.In a touching speech, Yamazaki said, “For nearly 40 years, I have been making films while admiring the artistry of Hollywood visual effects, and I feel that I have finally come this far.",
+     "entail": 0.005826471146707333,
+     "contradict": 0.9429801260663834,
+     "sim": 0.574075302874475
+    },
+    {
+     "text": "Play Oppenheimer (2023).The Oscars, organised by the Academy of Motion Pictures and Sciences, was held in Los Angeles on Sunday and streamed live on Disney+ Hotstar.",
+     "entail": 0.006920450973975529,
+     "contradict": 0.0005714194285575516,
+     "sim": 0.5003317516508151
+    },
+    {
+     "text": "Oscars 2024 Oppenheimer Christopher Nolan",
+     "entail": 0.019724595022890597,
+     "contradict": 0.00140406327252284,
+     "sim": 0.47883344526536314
+    },
+    {
+     "text": "The adapted screenplay Oscar was won by Cord Jefferson for American Fiction.",
+     "entail": 0.0023271605224470778,
+     "contradict": 0.9901985300612537,
+     "sim": 0.3797038932013429
+    },
+    {
+     "text": "Play 20 Days in Maruipol (2023).In the Animated Feature Film category, Japanese master Hayao Miyazaki’s The Boy and the Heron beat Spider-Man: Across the Spider-Verse, directed by Joaquim Dos Santos, Kemp Powers, Justin K Thompson.In another honour for Japanese cinema, Takashi Yamazaki’s Godzilla Minus One won the Oscar for best visual effects over Guardians of the Galaxy 3 and The Creator.",
+     "entail": 0.0036415744958577484,
+     "contradict": 0.9784632952404624,
+     "sim": 0.3603304466006967
+    }
+   ]
+  },
+  {
+   "support": 0.43761369250799687,
+   "refute": 0.8403084422689057,
+   "stance": "refutes",
+   "quote": "Oppenheimer also won Oscar awards for Best Editing, Best Cinematography and Best Original Score on Monday.",
+   "quoteProb": 0.9773015707922732,
+   "supQuote": "Although there were high expectations for the film to set numerous records, Oppenheimer is not the first film to achieve such a remarkable haul of Oscars.",
+   "refQuote": "Oppenheimer also won Oscar awards for Best Editing, Best Cinematography and Best Original Score on Monday.",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Not Oppenheimer, THIS Film Has Won The Most Oscars Of All Time",
+   "url": "https://www.freepressjournal.in/entertainment/not-oppenheimer-this-film-has-won-the-most-oscars-of-all-time",
+   "date": "Sun, 10 Mar 2024 21:21:00 GMT",
+   "words": 366,
+   "maxSim": 0.8089819242554788,
+   "allSents": [
+    {
+     "text": "Oppenheimer also won Oscar awards for Best Editing, Best Cinematography and Best Original Score on Monday.",
+     "entail": 0.002922841743815846,
+     "contradict": 0.9773015707922732,
+     "sim": 0.8089819242554788
+    },
+    {
+     "text": "Not Oppenheimer, THIS Film Has Won The Most Oscars Of All Time",
+     "entail": 0.003269088547955991,
+     "contradict": 0.4764240474574887,
+     "sim": 0.6903447017357653
+    },
+    {
+     "text": "Director Christopher Nolan's Oppenheimer dominated at the Oscars 2024 with seven wins, including Best Director, Best Film as well as Best Leading Actor awards.",
+     "entail": 0.026902910282326938,
+     "contradict": 0.1309758995399697,
+     "sim": 0.6212952202189793
+    },
+    {
+     "text": "Although there were high expectations for the film to set numerous records, Oppenheimer is not the first film to achieve such a remarkable haul of Oscars.",
+     "entail": 0.7419564654186183,
+     "contradict": 0.0010734591186012015,
+     "sim": 0.5713615605855047
+    },
+    {
+     "text": "While Christopher Nolan won his first Oscar, the Best Director award, Cillian Murphy won Best Actor and Robert Downey Jr. won Best Supporting Actor for the film.",
+     "entail": 0.002994092513893598,
+     "contradict": 0.9760965389214367,
+     "sim": 0.5082459554790719
+    },
+    {
+     "text": "Take a look at 15 movies with the most Oscar wins:1.",
+     "entail": 0.0016936497892605167,
+     "contradict": 0.37974349247783185,
+     "sim": 0.4581176000898965
+    },
+    {
+     "text": "Meanwhile, actors Jack Nicholson, Daniel Day-Lewis and Walter Brennan hold the distinction of being the three men with the most Oscars for acting, each having won thrice.",
+     "entail": 0.004801398916193044,
+     "contradict": 0.23011548641885868,
+     "sim": 0.3661285541840716
+    }
+   ]
+  },
+  {
+   "support": 0.5345020630634062,
+   "refute": 0.034340150749497346,
+   "stance": "supports",
+   "quote": "96th Academy Awards: 2024 Oscar for Best Picture goes to... Oppenheimer",
+   "quoteProb": 0.7110946594058823,
+   "supQuote": "96th Academy Awards: 2024 Oscar for Best Picture goes to... Oppenheimer",
+   "refQuote": "Oscars 2024 Best Picture: Despite the stiff competition, film critics had predicted Oppenheimer for Best Picture Oscar, Cristopher Nolan for Best Director Oscar, Cillian Murphy for Best Actor in a Leading Role Oscar and Robert Downie Jr for Best Actor in a Supporting Role Oscar.",
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "96th Academy Awards: 2024 Oscar for Best Picture goes to... Oppenheimer",
+   "url": "https://www.moneycontrol.com/entertainment/movies/96th-academy-awards-2024-oscar-for-best-picture-goes-to-oppenheimer-article-12433741.html",
+   "date": "Sun, 10 Mar 2024 21:43:00 GMT",
+   "words": 702,
+   "maxSim": 0.8158617441442306,
+   "allSents": [
+    {
+     "text": "96th Academy Awards: 2024 Oscar for Best Picture goes to... Oppenheimer",
+     "entail": 0.7110946594058823,
+     "contradict": 0.0016308947383686032,
+     "sim": 0.8158617441442306
+    },
+    {
+     "text": "Oscars 2024 Best Picture: Despite the stiff competition, film critics had predicted Oppenheimer for Best Picture Oscar, Cristopher Nolan for Best Director Oscar, Cillian Murphy for Best Actor in a Leading Role Oscar and Robert Downie Jr for Best Actor in a Supporting Role Oscar.",
+     "entail": 0.004724274035977834,
+     "contradict": 0.04892996470886799,
+     "sim": 0.6973958842341477
+    },
+    {
+     "text": "It is the only Oscar for which all 10,000-plus Academy of Motion Picture Arts and Sciences members can vote - members rank the films from 1 to 10 based on their preference.",
+     "entail": 0.0004131260039500222,
+     "contradict": 0.0041334961640362025,
+     "sim": 0.47439069282968216
+    },
+    {
+     "text": "March 11, 2024 / 10:13 IST Christopher Nolan on the sets of Oppenheimer, based on Kai Bird's Pulitzer-winning biography 'American Prometheus: The Triumph and Tragedy of J.",
+     "entail": 0.0008744546315044231,
+     "contradict": 0.9560826372163167,
+     "sim": 0.3941719079116957
+    },
+    {
+     "text": "Emma Stone won an Oscar for Best Actress for the second time in her career (the first was for La La Land).",
+     "entail": 0.0075514489610517856,
+     "contradict": 0.9512018714763637,
+     "sim": 0.38151468110955256
+    }
+   ]
+  },
+  {
+   "support": 0.0013954669361657993,
+   "refute": 0.556855700311442,
+   "stance": "refutes",
+   "quote": "21 brilliant films that should have won the Oscar for Best Picture.",
+   "quoteProb": 0.7424742670819228,
+   "supQuote": "21 brilliant films that should have won the Oscar for Best Picture.",
+   "refQuote": "21 brilliant films that should have won the Oscar for Best Picture.",
+   "read": false,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL.co.uk",
+   "title": "21 brilliant films that should have won the Oscar for Best Picture",
+   "url": "https://www.aol.co.uk/21-brilliant-films-won-oscar-060000445.html",
+   "date": "Thu, 12 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6782284285771775,
+   "allSents": [
+    {
+     "text": "21 brilliant films that should have won the Oscar for Best Picture.",
+     "entail": 0.0018606225815543992,
+     "contradict": 0.8625784595130477,
+     "sim": 0.6782284285771775
+    }
+   ]
+  },
+  {
+   "support": 0.007091821470888571,
+   "refute": 0.23579018665620352,
+   "stance": "neutral",
+   "quote": "International And Animated Film Winners The Norwegian film Sentimental Value, directed by Joachim Trier, won Best International Feature Film at the Oscars 2026.",
+   "quoteProb": 0.24137897156875684,
+   "supQuote": "The win marked the actor’s first Oscar victory and second nomination.",
+   "refQuote": "International And Animated Film Winners The Norwegian film Sentimental Value, directed by Joachim Trier, won Best International Feature Film at the Oscars 2026.",
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "MissMalini",
+   "title": "Oscars 2026 Winners List: Michael B. Jordan Bags Best Actor For Sinners, Jessie Buckley Wins Best Actress For Hamnet, One Battle After Another Best Picture",
+   "url": "https://www.missmalini.com/oscars-2026-winners-list-michael-b-jordan-bags-best-actor-sinners-jessie-buckley-wins-best-actress-hamnet-one-battle-after-another-best-picture",
+   "date": "Sun, 15 Mar 2026 07:00:00 GMT",
+   "words": 1220,
+   "maxSim": 0.534963948034487,
+   "allSents": [
+    {
+     "text": "One Battle After Another Wins Best Picture When the final results were announced at the Oscars 2026, One Battle After Another won the Best Picture award.",
+     "entail": 0.006687250398436152,
+     "contradict": 0.016643402660290536,
+     "sim": 0.534963948034487
+    },
+    {
+     "text": "International And Animated Film Winners The Norwegian film Sentimental Value, directed by Joachim Trier, won Best International Feature Film at the Oscars 2026.",
+     "entail": 0.0015099680213220867,
+     "contradict": 0.9890312923591704,
+     "sim": 0.4932167849794683
+    },
+    {
+     "text": "Jordan also joined the list of Black actors who have previously won the Best Actor Oscar.",
+     "entail": 0.0018355877461301488,
+     "contradict": 0.9634620147105415,
+     "sim": 0.4881990037721454
+    },
+    {
+     "text": "The other nominees brought diversity to the Best Picture category.",
+     "entail": 0.0010936720330190143,
+     "contradict": 0.5786564006586118,
+     "sim": 0.4867322025653882
+    },
+    {
+     "text": "The film won Best Original Screenplay for Ryan Coogler.",
+     "entail": 0.0021311811512033513,
+     "contradict": 0.9845072515785391,
+     "sim": 0.47436196254681506
+    },
+    {
+     "text": "The win marked the actor’s first Oscar victory and second nomination.",
+     "entail": 0.015460982237870987,
+     "contradict": 0.003227741831818166,
+     "sim": 0.4682923936481889
+    },
+    {
+     "text": "This became the actor’s first nomination and first Oscar win.",
+     "entail": 0.014175208566351752,
+     "contradict": 0.0023318673649683277,
+     "sim": 0.4497440353288557
+    }
+   ]
+  },
+  {
+   "support": 0.6531958079344453,
+   "refute": 0.283031155087595,
+   "stance": "supports",
+   "quote": "Fresh off “Oppenheimer” (2024), which delivered him his first best director Oscar and a best picture victory (which he shared with his wife and longtime producing partner Emma Thomas) after decades as one of the industry’s most celebrated yet repeatedly overlooked filmmakers, Nolan enters his next campaign with unprecedented Academy goodwill.",
+   "quoteProb": 0.6535689346976858,
+   "supQuote": "Fresh off “Oppenheimer” (2024), which delivered him his first best director Oscar and a best picture victory (which he shared with his wife and longtime producing partner Emma Thomas) after decades as one of the industry’s most celebrated yet repeatedly overlooked filmmakers, Nolan enters his next campaign with unprecedented Academy goodwill.",
+   "refQuote": "Melinda Sue Gordon Damon has garnered five total Oscar nominations across several categories: “Good Will Hunting” in best actor and original screenplay, “Invictus” (2009) in supporting actor, “The Martian” (2015) in best actor and “Manchester by the Sea” (2016) in best picture as a producer.",
+   "read": true,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Variety",
+   "title": "Christopher Nolan’s Oscar ‘Odyssey’: Can Matt Damon, Monsters and Mythology Deliver Another Best Picture Statue?",
+   "url": "https://variety.com/2026/film/awards/odyssey-oscars-chances-christopher-nolan-best-picture-1236814404/",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 3000,
+   "maxSim": 0.7155396235641027,
+   "allSents": [
+    {
+     "text": "He had already won the guild’s feature-directing prize for “Oppenheimer” in 2024, the same season he took his best director Oscar.",
+     "entail": 0.6520764276447235,
+     "contradict": 0.13636236571481591,
+     "sim": 0.7155396235641027
+    },
+    {
+     "text": "Fresh off “Oppenheimer” (2024), which delivered him his first best director Oscar and a best picture victory (which he shared with his wife and longtime producing partner Emma Thomas) after decades as one of the industry’s most celebrated yet repeatedly overlooked filmmakers, Nolan enters his next campaign with unprecedented Academy goodwill.",
+     "entail": 0.6535689346976858,
+     "contradict": 0.2564119888968227,
+     "sim": 0.6627475644628786
+    },
+    {
+     "text": "Ten of the 21 filmmakers who have won best director more than once had their films also win best picture.",
+     "entail": 0.00621298378834564,
+     "contradict": 0.07105541955574177,
+     "sim": 0.5458207605066855
+    },
+    {
+     "text": "Melinda Sue Gordon Damon has garnered five total Oscar nominations across several categories: “Good Will Hunting” in best actor and original screenplay, “Invictus” (2009) in supporting actor, “The Martian” (2015) in best actor and “Manchester by the Sea” (2016) in best picture as a producer.",
+     "entail": 0.003749353218638355,
+     "contradict": 0.9530902311308627,
+     "sim": 0.5157376052780551
+    },
+    {
+     "text": "Before “Gladiator,” William Wyler’s “Ben-Hur” dominated the 1959 Oscars, winning 11 awards — a record at the time — including best picture, director and actor for Charlton Heston.",
+     "entail": 0.005881805869365442,
+     "contradict": 0.8686189100051706,
+     "sim": 0.49043451446328556
+    },
+    {
+     "text": "Ridley Scott’s 2001 blockbuster “Gladiator” won best picture that season, briefly reminding Hollywood that ancient-world spectacle could still capture the Academy’s imagination.",
+     "entail": 0.007758775586181894,
+     "contradict": 0.985303003128538,
+     "sim": 0.48688060106256137
+    },
+    {
+     "text": "The last two-time directing winner to also win best picture twice was Clint Eastwood with “Unforgiven” (1992) and “Million Dollar Baby” (2004) — a 12-year gap.",
+     "entail": 0.0012806584582150781,
+     "contradict": 0.9924632126270573,
+     "sim": 0.4846789411619321
+    }
+   ]
+  },
+  {
+   "support": 0.0005313310580735335,
+   "refute": 0.006321031987529756,
+   "stance": "neutral",
+   "quote": "10 Most Ambitious Best Picture Winners, Ranked.",
+   "quoteProb": 0.008428042650039675,
+   "supQuote": "10 Most Ambitious Best Picture Winners, Ranked.",
+   "refQuote": "10 Most Ambitious Best Picture Winners, Ranked.",
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Collider",
+   "title": "10 Most Ambitious Best Picture Winners, Ranked",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRT2JJbGt0ZWFZWGt1MG80c1MzQ05aaGxiTDZaaDh1M1Y2TXQzaU5fcExnSUY4cl9oZTA5Z1F4WUtoWXg0TEJXU1VUZmhBYThGa3NRMTVJME1id2VrbkJ5QlNRdWd6VHU1YkpscXpHbHVsQQ?oc=5",
+   "date": "Sat, 14 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49508747690719257,
+   "allSents": [
+    {
+     "text": "10 Most Ambitious Best Picture Winners, Ranked.",
+     "entail": 0.0012709913403903747,
+     "contradict": 0.03367289592293794,
+     "sim": 0.49508747690719257
+    }
+   ]
+  },
+  {
+   "support": 0.37439849487256904,
+   "refute": 0.11259923071914318,
+   "stance": "neutral",
+   "quote": "Matt Damon Reveals Wife Suffered a Brain Aneurysm and Had Surgery the ‘Week Before the Oscars’ Where ‘Oppenheimer’ Won Best Picture#Variety #News #MattDamon #Oppenheimer #TheOdysseyhttps://variety.com/2026/film/news/matt-damon-wife-brain-aneurysm-surgery-oscars-oppenheimer-1236940237/",
+   "quoteProb": 0.4991979931634254,
+   "supQuote": "Matt Damon Reveals Wife Suffered a Brain Aneurysm and Had Surgery the ‘Week Before the Oscars’ Where ‘Oppenheimer’ Won Best Picture#Variety #News #MattDamon #Oppenheimer #TheOdysseyhttps://variety.com/2026/film/news/matt-damon-wife-brain-aneurysm-surgery-oscars-oppenheimer-1236940237/",
+   "refQuote": "Matt Damon Reveals Wife Suffered a Brain Aneurysm and Had Surgery the ‘Week Before the Oscars’ Where ‘Oppenheimer’ Won Best Picture#Variety #News #MattDamon #Oppenheimer #TheOdysseyhttps://variety.com/2026/film/news/matt-damon-wife-brain-aneurysm-surgery-oscars-oppenheimer-1236940237/",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@variety_feed: Matt Damon Reveals Wife Suffered a Brain Aneurysm and Had Surgery the ‘Week Before the Os…",
+   "url": "https://mastodon.social/@variety_feed/117565254086663924",
+   "date": "2026-11-05T18:30:13.202Z",
+   "score": 1,
+   "words": 0,
+   "maxSim": 0.5670575364896278,
+   "allSents": [
+    {
+     "text": "Matt Damon Reveals Wife Suffered a Brain Aneurysm and Had Surgery the ‘Week Before the Oscars’ Where ‘Oppenheimer’ Won Best Picture#Variety #News #MattDamon #Oppenheimer #TheOdysseyhttps://variety.com/2026/film/news/matt-damon-wife-brain-aneurysm-surgery-oscars-oppenheimer-1236940237/",
+     "entail": 0.6542384083363428,
+     "contradict": 0.30627258801410695,
+     "sim": 0.5670575364896278
+    }
+   ]
+  },
+  {
+   "support": 0.00011144231287915263,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Fiennes and Oppenheimer are three hours long, costing 45 million dollars, in two weeks: Gen Z is filling the theaters and…",
+   "quoteProb": 0.00014858975050553684,
+   "supQuote": "Fiennes and Oppenheimer are three hours long, costing 45 million dollars, in two weeks: Gen Z is filling the theaters and…",
+   "refQuote": "Fiennes and Oppenheimer are three hours long, costing 45 million dollars, in two weeks: Gen Z is filling the theaters and…",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@ItalianNews@mastodon.ozioso.online: RaiNews: Il documentario su Elizabeth Holmes è il caso del box office americanoAl cinema …",
+   "url": "https://mastodon.ozioso.online/@ItalianNews/117539972234697652",
+   "date": "2026-11-01T07:20:42.000Z",
+   "score": 2,
+   "words": 0,
+   "maxSim": 0.33004807653582485,
+   "allSents": [
+    {
+     "text": "Fiennes and Oppenheimer are three hours long, costing 45 million dollars, in two weeks: Gen Z is filling the theaters and…",
+     "entail": 0.0017307734361942655,
+     "contradict": 0.01714613089280725,
+     "sim": 0.33004807653582485
+    }
+   ]
+  },
+  {
+   "support": 0.0014366653097796014,
+   "refute": 0.015767938308092855,
+   "stance": "neutral",
+   "quote": "@indiegenius: Movie TV Tech Geeks #Movie #TheOdyssey #Oppenheimer #DunePartTwo 10 Best Epic Films of th….",
+   "quoteProb": 0.021023917744123807,
+   "supQuote": "@indiegenius: Movie TV Tech Geeks #Movie #TheOdyssey #Oppenheimer #DunePartTwo 10 Best Epic Films of th….",
+   "refQuote": "@indiegenius: Movie TV Tech Geeks #Movie #TheOdyssey #Oppenheimer #DunePartTwo 10 Best Epic Films of th….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@indiegenius: Movie TV Tech Geeks #Movie #TheOdyssey #Oppenheimer #DunePartTwo 10 Best Epic Films of th…",
+   "url": "https://mastodon.social/@indiegenius/117312129007511815",
+   "date": "2026-09-22T01:37:11.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.4367525712968069,
+   "allSents": [
+    {
+     "text": "@indiegenius: Movie TV Tech Geeks #Movie #TheOdyssey #Oppenheimer #DunePartTwo 10 Best Epic Films of th….",
+     "entail": 0.0041932887167392815,
+     "contradict": 0.37648998541730183,
+     "sim": 0.4367525712968069
+    },
+    {
+     "text": "Movie TV Tech Geeks #Movie #TheOdyssey #Oppenheimer #DunePartTwo 10 Best Epic Films of the 2020s So Far, Ranked http://dlvr.it/TVb36q",
+     "entail": 0.0030932954228355754,
+     "contradict": 0.3693709427970431,
+     "sim": 0.39407520178358224
+    }
+   ]
+  },
+  {
+   "support": 0.013215110583060102,
+   "refute": 0.011624012652705903,
+   "stance": "neutral",
+   "quote": "@indiegenius: Movie TV Tech Geeks #MovieNews #BrendanFraser #Pressure #Oppenheimer The Best WWII Movie ….",
+   "quoteProb": 0.015498683536941203,
+   "supQuote": "@indiegenius: Movie TV Tech Geeks #MovieNews #BrendanFraser #Pressure #Oppenheimer The Best WWII Movie ….",
+   "refQuote": "@indiegenius: Movie TV Tech Geeks #MovieNews #BrendanFraser #Pressure #Oppenheimer The Best WWII Movie ….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@indiegenius: Movie TV Tech Geeks #MovieNews #BrendanFraser #Pressure #Oppenheimer The Best WWII Movie …",
+   "url": "https://mastodon.social/@indiegenius/117144230391375647",
+   "date": "2026-08-23T09:58:21.442Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.4716951727666894,
+   "allSents": [
+    {
+     "text": "@indiegenius: Movie TV Tech Geeks #MovieNews #BrendanFraser #Pressure #Oppenheimer The Best WWII Movie ….",
+     "entail": 0.030583020086074667,
+     "contradict": 0.0899427318304352,
+     "sim": 0.4716951727666894
+    },
+    {
+     "text": "Movie TV Tech Geeks #MovieNews #BrendanFraser #Pressure #Oppenheimer The Best WWII Movie of the Year Is Officially Taking Over Streaming http://dlvr.it/TV7hWR",
+     "entail": 0.02432048316401476,
+     "contradict": 0.7281870755576869,
+     "sim": 0.41300285629741973
+    }
+   ]
+  },
+  {
+   "support": 0.002329272093691263,
+   "refute": 0.0005501298796300148,
+   "stance": "neutral",
+   "quote": "O filme, que havia saído da Peacock há cerca de um ano, retorna ao serviço e também pode ser assistido gratuitamente na plataforma de aluguel de filmes.Com arrecadação mundial de US$ 975 milhões (cerca de R$ 5,4 bilhões) e 13 indicações ao Oscar, incluindo Melhor Filme e Melhor Diretor, o longa segue sendo um dos maiores sucessos de Nolan... #Oppenheimer",
+   "quoteProb": 0.003105696124921684,
+   "supQuote": "O filme, que havia saído da Peacock há cerca de um ano, retorna ao serviço e também pode ser assistido gratuitamente na plataforma de aluguel de filmes.Com arrecadação mundial de US$ 975 milhões (cerca de R$ 5,4 bilhões) e 13 indicações ao Oscar, incluindo Melhor Filme e Melhor Diretor, o longa segue sendo um dos maiores sucessos de Nolan... #Oppenheimer",
+   "refQuote": "O filme, que havia saído da Peacock há cerca de um ano, retorna ao serviço e também pode ser assistido gratuitamente na plataforma de aluguel de filmes.Com arrecadação mundial de US$ 975 milhões (cerca de R$ 5,4 bilhões) e 13 indicações ao Oscar, incluindo Melhor Filme e Melhor Diretor, o longa segue sendo um dos maiores sucessos de Nolan... #Oppenheimer",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@codorco: Oppenheimer, de Christopher Nolan, está disponível gratuitamente com anúncios na Peacock …",
+   "url": "https://mastodon.social/@codorco/117115064672589653",
+   "date": "2026-08-18T06:21:07.903Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.42586855321487793,
+   "allSents": [
+    {
+     "text": "O filme, que havia saído da Peacock há cerca de um ano, retorna ao serviço e também pode ser assistido gratuitamente na plataforma de aluguel de filmes.Com arrecadação mundial de US$ 975 milhões (cerca de R$ 5,4 bilhões) e 13 indicações ao Oscar, incluindo Melhor Filme e Melhor Diretor, o longa segue sendo um dos maiores sucessos de Nolan... #Oppenheimer",
+     "entail": 0.008635942941736334,
+     "contradict": 0.037496797557212316,
+     "sim": 0.42586855321487793
+    }
+   ]
+  },
+  {
+   "support": 0.0008151235888382526,
+   "refute": 0.1313707003817225,
+   "stance": "neutral",
+   "quote": "Won an Oscar for “A Fantastic Woman” (2018, best foreign language film).",
+   "quoteProb": 0.17516093384229667,
+   "supQuote": "Won an Oscar for “A Fantastic Woman” (2018, best foreign language film).",
+   "refQuote": "Won an Oscar for “A Fantastic Woman” (2018, best foreign language film).",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@filmtalk: [Source: Variety]Chilean film director Sebastiàn Lelio dies at his Santiago home at 52. W…",
+   "url": "https://mastodon.social/@filmtalk/117581982972830404",
+   "date": "2026-11-08T17:24:35.739Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.4738052932312997,
+   "allSents": [
+    {
+     "text": "Won an Oscar for “A Fantastic Woman” (2018, best foreign language film).",
+     "entail": 0.002188604276961199,
+     "contradict": 0.976637743182496,
+     "sim": 0.4738052932312997
+    }
+   ]
+  },
+  {
+   "support": 0.0019764967242195675,
+   "refute": 0.5213116086611331,
+   "stance": "refutes",
+   "quote": "Cillian Murphy took home his first-ever Oscar on Sunday after winning best actor for his role in “Oppenheimer.” pic.twitter.com/w8DcdJqRyj",
+   "quoteProb": 0.6945294913888762,
+   "supQuote": "Cillian Murphy took home his first-ever Oscar on Sunday after winning best actor for his role in “Oppenheimer.” pic.twitter.com/w8DcdJqRyj",
+   "refQuote": "Cillian Murphy took home his first-ever Oscar on Sunday after winning best actor for his role in “Oppenheimer.” pic.twitter.com/w8DcdJqRyj",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@AP: Cillian Murphy took home his first-ever Oscar on Sunday after winning best actor for his …",
+   "url": "https://x.com/AP/status/1767042721485570553",
+   "date": "",
+   "foundIn": "The New Indian Express",
+   "words": 0,
+   "maxSim": 0.6318557170645541,
+   "allSents": [
+    {
+     "text": "Cillian Murphy took home his first-ever Oscar on Sunday after winning best actor for his role in “Oppenheimer.” pic.twitter.com/w8DcdJqRyj",
+     "entail": 0.002711885666349089,
+     "contradict": 0.9834940982648782,
+     "sim": 0.6318557170645541
+    },
+    {
+     "text": "@AP: Cillian Murphy took home his first-ever Oscar on Sunday after winning best actor for his ….",
+     "entail": 0.00055793210319235,
+     "contradict": 0.9936782539633087,
+     "sim": 0.4205005525092125
+    }
+   ]
+  },
+  {
+   "support": 0.966552149163679,
+   "refute": 0.00866324126835751,
+   "stance": "supports",
+   "quote": "‘OPPENHEIMER’ winning Best Picture at the #Oscars2024 pic.twitter.com/r0PznhVJrg",
+   "quoteProb": 0.970711603570123,
+   "supQuote": "‘OPPENHEIMER’ winning Best Picture at the #Oscars2024 pic.twitter.com/r0PznhVJrg",
+   "refQuote": "@NolanAnalyst: ‘OPPENHEIMER’ winning Best Picture at the #Oscars2024 pic.twitter.com/r0PznhVJrg.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@NolanAnalyst: ‘OPPENHEIMER’ winning Best Picture at the #Oscars2024 pic.twitter.com/r0PznhVJrg",
+   "url": "https://x.com/NolanAnalyst/status/1767016019338395915",
+   "date": "",
+   "foundIn": "The Free Press Journal",
+   "words": 0,
+   "maxSim": 0.7668338629628676,
+   "allSents": [
+    {
+     "text": "‘OPPENHEIMER’ winning Best Picture at the #Oscars2024 pic.twitter.com/r0PznhVJrg",
+     "entail": 0.970711603570123,
+     "contradict": 0.007809709569871015,
+     "sim": 0.7668338629628676
+    },
+    {
+     "text": "@NolanAnalyst: ‘OPPENHEIMER’ winning Best Picture at the #Oscars2024 pic.twitter.com/r0PznhVJrg.",
+     "entail": 0.9540737859443471,
+     "contradict": 0.008947751834519676,
+     "sim": 0.7297245728641054
+    }
+   ]
+  },
+  {
+   "support": 0.006902761227135814,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@PEPPERP0TTS: gwyneth paltrow watching robert downey jr winning his oscar ❤️ pic.twitter.com/RaXIuVHu5N. gwyneth paltrow watching robert downey jr winning his oscar ❤️ pic.twitter.com/RaXIuVHu5N",
+   "quoteProb": 0.009203681636181085,
+   "supQuote": "@PEPPERP0TTS: gwyneth paltrow watching robert downey jr winning his oscar ❤️ pic.twitter.com/RaXIuVHu5N. gwyneth paltrow watching robert downey jr winning his oscar ❤️ pic.twitter.com/RaXIuVHu5N",
+   "refQuote": "@PEPPERP0TTS: gwyneth paltrow watching robert downey jr winning his oscar ❤️ pic.twitter.com/RaXIuVHu5N. gwyneth paltrow watching robert downey jr winning his oscar ❤️ pic.twitter.com/RaXIuVHu5N",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@PEPPERP0TTS: gwyneth paltrow watching robert downey jr winning his oscar ❤️ pic.twitter.com/RaXIuVHu5N",
+   "url": "https://x.com/PEPPERP0TTS/status/1766989529985261572",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.3848332467956037,
+   "allSents": [
+    {
+     "text": "@PEPPERP0TTS: gwyneth paltrow watching robert downey jr winning his oscar ❤️ pic.twitter.com/RaXIuVHu5N. gwyneth paltrow watching robert downey jr winning his oscar ❤️ pic.twitter.com/RaXIuVHu5N",
+     "entail": 0.037972006192627715,
+     "contradict": 0.002605974460054908,
+     "sim": 0.3848332467956037
+    }
+   ]
+  },
+  {
+   "support": 0.0036132585335279057,
+   "refute": 0.0015036038198632017,
+   "stance": "neutral",
+   "quote": "@MovieMantz: BEHOLD, THE GREATEST MOMENT IN OSCAR HISTORY!!",
+   "quoteProb": 0.004549799809499902,
+   "supQuote": "@MovieMantz: BEHOLD, THE GREATEST MOMENT IN OSCAR HISTORY!!",
+   "refQuote": "@MovieMantz: BEHOLD, THE GREATEST MOMENT IN OSCAR HISTORY!!",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@MovieMantz: BEHOLD, THE GREATEST MOMENT IN OSCAR HISTORY!! BRAVO, RYAN GOSLING & “I’M JUST KEN!” #OSC…",
+   "url": "https://x.com/MovieMantz/status/1767001089046360212",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.45910946320189555,
+   "allSents": [
+    {
+     "text": "@MovieMantz: BEHOLD, THE GREATEST MOMENT IN OSCAR HISTORY!!",
+     "entail": 0.01000839234373078,
+     "contradict": 0.013285365132193347,
+     "sim": 0.45910946320189555
+    },
+    {
+     "text": "BEHOLD, THE GREATEST MOMENT IN OSCAR HISTORY!!",
+     "entail": 0.0019013800695724997,
+     "contradict": 0.008792319888438534,
+     "sim": 0.4479305223954571
+    }
+   ]
+  },
+  {
+   "support": 0.022132671143633875,
+   "refute": 0.4611133144223635,
+   "stance": "refutes",
+   "quote": "Congratulations to Robert Downey Jr. on winning Best Supporting Actor for 'Oppenheimer'! #Oscars pic.twitter.com/fFrgo9SiEn",
+   "quoteProb": 0.5108057959015537,
+   "supQuote": "@TheAcademy: Congratulations to Robert Downey Jr. on winning Best Supporting Actor for 'Oppenheimer'! ….",
+   "refQuote": "Congratulations to Robert Downey Jr. on winning Best Supporting Actor for 'Oppenheimer'! #Oscars pic.twitter.com/fFrgo9SiEn",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@TheAcademy: Congratulations to Robert Downey Jr. on winning Best Supporting Actor for 'Oppenheimer'! …",
+   "url": "https://x.com/TheAcademy/status/1766986956662059145",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.5880723459306558,
+   "allSents": [
+    {
+     "text": "Congratulations to Robert Downey Jr. on winning Best Supporting Actor for 'Oppenheimer'! #Oscars pic.twitter.com/fFrgo9SiEn",
+     "entail": 0.010954881901393172,
+     "contradict": 0.9117605750186375,
+     "sim": 0.5880723459306558
+    },
+    {
+     "text": "@TheAcademy: Congratulations to Robert Downey Jr. on winning Best Supporting Actor for 'Oppenheimer'! ….",
+     "entail": 0.03801273131022077,
+     "contradict": 0.7546788329299935,
+     "sim": 0.5440405281171062
+    }
+   ]
+  },
+  {
+   "support": 0.00023247033049267612,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@TheAcademy: Billie Eilish and Finneas O'Connell win the Oscar for Best Original Song for \"What Was I ….",
+   "quoteProb": 0.0002530178731733042,
+   "supQuote": "@TheAcademy: Billie Eilish and Finneas O'Connell win the Oscar for Best Original Song for \"What Was I ….",
+   "refQuote": "@TheAcademy: Billie Eilish and Finneas O'Connell win the Oscar for Best Original Song for \"What Was I ….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@TheAcademy: Billie Eilish and Finneas O'Connell win the Oscar for Best Original Song for \"What Was I …",
+   "url": "https://x.com/TheAcademy/status/1767003309787709720",
+   "date": "",
+   "foundIn": "outlookindia",
+   "words": 0,
+   "maxSim": 0.3834196168512294,
+   "allSents": [
+    {
+     "text": "@TheAcademy: Billie Eilish and Finneas O'Connell win the Oscar for Best Original Song for \"What Was I ….",
+     "entail": 0.0010615759092802806,
+     "contradict": 0.9902946502756637,
+     "sim": 0.3834196168512294
+    },
+    {
+     "text": "Billie Eilish and Finneas O'Connell win the Oscar for Best Original Song for \"What Was I Made For?\" from 'Barbie'! #Oscars pic.twitter.com/QuwPQZMaBF",
+     "entail": 0.0007516805775065855,
+     "contradict": 0.9915326838377183,
+     "sim": 0.3795413605817869
+    }
+   ]
+  },
+  {
+   "support": 0.001978684959807801,
+   "refute": 0.743104760910224,
+   "stance": "refutes",
+   "quote": "Ludwig Göransson is the winner of this year's Best Original Score Oscar for 'Oppenheimer'. #Oscars pic.twitter.com/jfi0wswmWM",
+   "quoteProb": 0.9908063478802988,
+   "supQuote": "Ludwig Göransson is the winner of this year's Best Original Score Oscar for 'Oppenheimer'. #Oscars pic.twitter.com/jfi0wswmWM",
+   "refQuote": "Ludwig Göransson is the winner of this year's Best Original Score Oscar for 'Oppenheimer'. #Oscars pic.twitter.com/jfi0wswmWM",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@TheAcademy: Music to our ears! Ludwig Göransson is the winner of this year's Best Original Score Osca…",
+   "url": "https://x.com/TheAcademy/status/1767002465042325660",
+   "date": "",
+   "foundIn": "outlookindia",
+   "words": 0,
+   "maxSim": 0.7438196234488559,
+   "allSents": [
+    {
+     "text": "Ludwig Göransson is the winner of this year's Best Original Score Oscar for 'Oppenheimer'. #Oscars pic.twitter.com/jfi0wswmWM",
+     "entail": 0.002638246613077068,
+     "contradict": 0.9908063478802988,
+     "sim": 0.7438196234488559
+    }
+   ]
+  }
+ ]
+}

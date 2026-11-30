@@ -1,0 +1,2076 @@
+{
+ "id": "f13",
+ "claim": "Did Brazil win the 2022 FIFA World Cup?",
+ "label": false,
+ "ms": 45819,
+ "verdict": "FALSE",
+ "truth_score": 16,
+ "confidence": 79,
+ "counts": {
+  "read": 26,
+  "words": 18919,
+  "sentences": 168,
+  "supports": 1,
+  "refutes": 10,
+  "neutral": 41
+ },
+ "statement": "Brazil won the 2022 FIFA World Cup",
+ "units": [
+  {
+   "support": 0.00012176618151859833,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Footage from Brazil-Panama friendly misrepresented as World Cup highlight.",
+   "quoteProb": 0.00016235490869146444,
+   "read": false,
+   "aid": "A46",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Footage from Brazil-Panama friendly misrepresented as World Cup highlight",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhVS13aHY2dEZJWEJZS0daWU5HZHZqTjlzOFdkbVlDcUZicEl1anRnZ1EzZGFsSDU2S1VxZjVERG1HTnBOS3duZXg1aHItUThsWVhFT19vcV8?oc=5",
+   "date": "Fri, 10 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3729979629353747,
+   "allSents": [
+    {
+     "text": "Footage from Brazil-Panama friendly misrepresented as World Cup highlight.",
+     "entail": 0.0007784356680243145,
+     "contradict": 0.4402063522636819,
+     "sim": 0.3729979629353747
+    }
+   ]
+  },
+  {
+   "support": 0.00012309786438572182,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Has the 2026 World Cup sold more tickets than ever before?.",
+   "quoteProb": 0.00016413048584762907,
+   "read": false,
+   "aid": "A47",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "Has the 2026 World Cup sold more tickets than ever before?",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2pCX3lfRXJleE1IaTJzblZHaWZIRWwwbGd2TEg3X0JOQVFZNVAyam5wMjZCMWg3OWNBWmRjS2lsUkdWUThqUGhnUFczUW14SVFkTnQ2TDRjVzlFd2ZyWFVWWjRJd0VZTjg4YndqMXNDWFZpRjhHaEc5N3ZHOHNubVRGUmlVLUE?oc=5",
+   "date": "Fri, 12 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36956264262276756,
+   "allSents": [
+    {
+     "text": "Has the 2026 World Cup sold more tickets than ever before?.",
+     "entail": 0.0008258120721231548,
+     "contradict": 0.9279438080574542,
+     "sim": 0.36956264262276756
+    }
+   ]
+  },
+  {
+   "support": 0.0014359934041184804,
+   "refute": 0.7670455256452495,
+   "stance": "refutes",
+   "quote": "The win also updated the FIFA World Cup winners list for the first time since Argentina won the tournament in 2022.",
+   "quoteProb": 0.780010077713903,
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "FIFA World Cup winners list (1930–2026): Every champion, runner-up and title count",
+   "url": "https://timesofindia.indiatimes.com/sports/football/fifa-world-cup/fifa-world-cup-winners-list-19302026-every-champion-runner-up-and-title-count/articleshow/132499522.cms",
+   "date": "Sun, 19 Jul 2026 21:43:00 GMT",
+   "words": 481,
+   "maxSim": 0.6644182141721188,
+   "allSents": [
+    {
+     "text": "Since the 2026 FIFA World Cup final has not been played yet, the winners list officially runs through 2022.",
+     "entail": 0.0014447544398806691,
+     "contradict": 0.046890244339079436,
+     "sim": 0.6644182141721188
+    },
+    {
+     "text": "The win also updated the FIFA World Cup winners list for the first time since Argentina won the tournament in 2022.",
+     "entail": 0.0014097102968319147,
+     "contradict": 0.9682101247503944,
+     "sim": 0.6616861973783812
+    },
+    {
+     "text": "Until FIFA confirms the next champion, Argentina remains the defending World Cup winner after its victory over France in Qatar in 2022.When will the 2026 FIFA World Cup winner be decided?Spain are the 2026 FIFA World Cup champions after beating Argentina 1-0 in the final.",
+     "entail": 0.00047904680154526257,
+     "contradict": 0.9945351976640728,
+     "sim": 0.6396458821617007
+    },
+    {
+     "text": "Hungary, Czechoslovakia and Sweden also reached multiple finals but never lifted the trophy.CountryRunner-up finishesNetherlands3Hungary2Czechoslovakia2Croatia1Sweden1Why does the FIFA World Cup winners list end in 2022?Many fans search for a “1930 to 2026 winners list,” but the 2026 tournament has not crowned a champion yet.",
+     "entail": 0.001343283817931117,
+     "contradict": 0.9396412671339127,
+     "sim": 0.6299559561584787
+    },
+    {
+     "text": "Uruguay secured the title by defeating Brazil in the final round group match.Which countries have won the FIFA World Cup the most?Only eight nations have lifted football’s biggest trophy.",
+     "entail": 0.0005344454999942523,
+     "contradict": 0.8317818697967524,
+     "sim": 0.6279972330283325
+    },
+    {
+     "text": "FIFA World Cup winners list from 1930 to 2022Since the first World Cup in Uruguay, football has produced some of the sport’s most memorable finals.",
+     "entail": 0.0013148401150128968,
+     "contradict": 0.02641498984492943,
+     "sim": 0.5930558116468457
+    },
+    {
+     "text": "Argentina is the defending champion after winning the 2022 World Cup in Qatar.",
+     "entail": 0.0015016614353024205,
+     "contradict": 0.9771211712052035,
+     "sim": 0.5834826294527604
+    }
+   ]
+  },
+  {
+   "support": 0.00023699685979317996,
+   "refute": 0.2266818704010598,
+   "stance": "neutral",
+   "quote": "Last time Brazil won the World Cup: How devastating loss to Norway extends nation's drought.",
+   "quoteProb": 0.3022424938680797,
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "Last time Brazil won the World Cup: How devastating loss to Norway extends nation's drought",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzlzOThRZU8tdWs2VVRkbmFIalpyWjNxOFFpcWxsd0NFZXBOS3I3ck5aby04VURiek9jQ1g1SDVqenlXekMxWEVFT0g4ckVlVVJGTUR1WVBIWDk5cWxVMi1hOGQyWDYxeU1hVDVHbDBiTjJ1LU9YZUlwZDFDUkFNWA?oc=5",
+   "date": "Sun, 05 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5119414538104622,
+   "allSents": [
+    {
+     "text": "Last time Brazil won the World Cup: How devastating loss to Norway extends nation's drought.",
+     "entail": 0.0005218353115056866,
+     "contradict": 0.9862009398649085,
+     "sim": 0.5119414538104622
+    }
+   ]
+  },
+  {
+   "support": 0.0002638748440794168,
+   "refute": 0.0011726065332130428,
+   "stance": "neutral",
+   "quote": "Most FIFA World Cup wins: Know the most successful football nations.",
+   "quoteProb": 0.0015634753776173904,
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Most FIFA World Cup wins: Know the most successful football nations",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vLTc3SmdFNTJiVFllbl9PNlkwYzlOY2dHNXJFNmVhQlVLSlc1b2dvWGd2RmtYa0daUmY3UTJRSmpxQnJEazdqS3h1VWdSUWdMajNZZWgwOV9nTEtxazF1blFmVUtYOGlsWmdYaDVIZjJnVDh2?oc=5",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.47515112655631503,
+   "allSents": [
+    {
+     "text": "Most FIFA World Cup wins: Know the most successful football nations.",
+     "entail": 0.000703059102872142,
+     "contradict": 0.008504678735914411,
+     "sim": 0.47515112655631503
+    }
+   ]
+  },
+  {
+   "support": 0.0010485165838187839,
+   "refute": 0.5801176932754664,
+   "stance": "refutes",
+   "quote": "Brazil leads the way with five World Cup titles, winning in 1958, 1962, 1970, 1994 and 2002.",
+   "quoteProb": 0.6492019844410245,
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NBC Washington",
+   "title": "List of World Cup winners: Where Spain ranks on title leaderboard after 2026 triumph",
+   "url": "https://www.nbcwashington.com/world-cup/fifa-world-cup-winners-list-year-by-year/4131159/?os",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 659,
+   "maxSim": 0.6181203110761317,
+   "allSents": [
+    {
+     "text": "Brazil leads the way with five World Cup titles, winning in 1958, 1962, 1970, 1994 and 2002.",
+     "entail": 0.0010652415849443941,
+     "contradict": 0.9830420428598389,
+     "sim": 0.6181203110761317
+    },
+    {
+     "text": "How many countries have won the FIFA World Cup?",
+     "entail": 0.0013519498406898572,
+     "contradict": 0.5247003765301734,
+     "sim": 0.5783752767031745
+    },
+    {
+     "text": "The Spaniards won their second World Cup Sunday, taking down reigning champion Argentina 1-0 in extra time of the 2026 final at New York New Jersey Stadium in East Rutherford, New Jersey.",
+     "entail": 0.0002910394399759979,
+     "contradict": 0.9584335666533652,
+     "sim": 0.5367106931826539
+    },
+    {
+     "text": "List of every FIFA World Cup winner Here's a look at all of the World Cup champions, along with their final results: 1930: Uruguay (4-2 win vs.",
+     "entail": 0.00021290177073063474,
+     "contradict": 0.9939566015167705,
+     "sim": 0.4935034346872482
+    },
+    {
+     "text": "Argentina in extra time) The 2026 FIFA World Cup is the first with 48 teams, but FIFA is already considering expanding to 64.",
+     "entail": 0.0008676378904132032,
+     "contradict": 0.4473358655316165,
+     "sim": 0.4502273801228778
+    },
+    {
+     "text": "Spain has reached the World Cup final twice and won both games by a 1-0 score on a goal in the second half of extra time.",
+     "entail": 0.00022732906071106608,
+     "contradict": 0.9872244078991369,
+     "sim": 0.449953323822593
+    },
+    {
+     "text": "List of World Cup winners: Where Spain ranks on title leaderboard after 2026 triumph",
+     "entail": 0.001005600729616579,
+     "contradict": 0.8881163000603336,
+     "sim": 0.43861211826538055
+    }
+   ]
+  },
+  {
+   "support": 0.00025257898931162795,
+   "refute": 0.0011068276486363715,
+   "stance": "neutral",
+   "quote": "Players such as Romário, Ronaldo, Ronaldinho and Pelé have led the nation to the top of the FIFA World Cup success ...",
+   "quoteProb": 0.0014757701981818288,
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Neymar at the World Cup: History, results, stats",
+   "url": "https://www.espn.co.uk/football/story/_/id/48974600/neymar-world-cup-history-results-stats",
+   "date": "Sun, 05 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45663324851412745,
+   "allSents": [
+    {
+     "text": "Players such as Romário, Ronaldo, Ronaldinho and Pelé have led the nation to the top of the FIFA World Cup success ...",
+     "entail": 0.0006750093077450264,
+     "contradict": 0.012085498213018457,
+     "sim": 0.45663324851412745
+    },
+    {
+     "text": "Brazil has had its share of spectacular performers on the pitch over the years.",
+     "entail": 0.00044703741225987235,
+     "contradict": 0.02872029349768171,
+     "sim": 0.3814783776239684
+    }
+   ]
+  },
+  {
+   "support": 0.0006907163934908193,
+   "refute": 0.012277018688845434,
+   "stance": "neutral",
+   "quote": "FIFA World Cup | Memorable Moments, Football, Soccer, History, 2026, Schedule, Winners, Awards, & Facts.",
+   "quoteProb": 0.016369358251793913,
+   "read": false,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Britannica",
+   "title": "FIFA World Cup | Memorable Moments, Football, Soccer, History, 2026, Schedule, Winners, Awards, & Facts",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lSXpoQ1dpZXJOZ0haOF8tcElFV0E0bDlCVHJORHc3NFNCSDRzejEtNFN5VHU3NWo1QXZHeVZwampxYm14Z3JkYzVUZW5YY2N3M21hbmgtd21jZzlyOGFYU1Vn?oc=5",
+   "date": "Sun, 22 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.54279295548024,
+   "allSents": [
+    {
+     "text": "FIFA World Cup | Memorable Moments, Football, Soccer, History, 2026, Schedule, Winners, Awards, & Facts.",
+     "entail": 0.0013276098407583984,
+     "contradict": 0.03999258309511434,
+     "sim": 0.54279295548024
+    }
+   ]
+  },
+  {
+   "support": 0.0002429081886946941,
+   "refute": 0.0004547070382583968,
+   "stance": "neutral",
+   "quote": "Visualizing Every FIFA World Cup Champion (1930–2022).",
+   "quoteProb": 0.0006062760510111958,
+   "read": false,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Visual Capitalist",
+   "title": "Visualizing Every FIFA World Cup Champion (1930–2022)",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWQ2T1Rzbi1FMmI4QzVrRDhCWWkzb3A1TnM1c01oSWNLMHF3aUlMZ3VJMGtBanEyY1I2bFNobmRGN1ktSUtnUTlVLVI4M0ZmSVZCODQxN2xxdktrUmxHSzdpVlVVdnI4Y0xOOXg3R2FtV0szeS1DWi02RXNHRnlUSHE4amFwX2FMd29PeWdMVzl4dw?oc=5",
+   "date": "Sat, 04 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.47477304128000897,
+   "allSents": [
+    {
+     "text": "Visualizing Every FIFA World Cup Champion (1930–2022).",
+     "entail": 0.0006485963389661326,
+     "contradict": 0.0033206630680510003,
+     "sim": 0.47477304128000897
+    }
+   ]
+  },
+  {
+   "support": 0.0016533985243732418,
+   "refute": 0.48206613018272126,
+   "stance": "refutes",
+   "quote": "Brazil vs Morocco FIFA World Cup 2026 Preview: Everything you need to know",
+   "quoteProb": 0.5544194885255972,
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Brazil vs Morocco FIFA World Cup 2026 Preview: Everything you need to know",
+   "url": "https://www.goal.com/en-us/news/brazil-morocco-world-cup-preview/bltdf80391584379c4e",
+   "date": "Fri, 05 Jun 2026 07:00:00 GMT",
+   "words": 1428,
+   "maxSim": 0.5895290252404174,
+   "allSents": [
+    {
+     "text": "GOAL brings you everything you need to know about Brazil vs Morocco at the 2026 FIFA World Cup.Brazil vs Morocco will kick-off on 13 June 2026 at 22:00 GMT and 18:00 EST.Getty ImagesBrazil vs Morocco: Match contextThe opening kickoff in East Rutherford couldn't be more important for two sides eager to establish their footing in a heavily contested group.",
+     "entail": 0.0019033996222436575,
+     "contradict": 0.4689569614022293,
+     "sim": 0.5895290252404174
+    },
+    {
+     "text": "Brazil vs Morocco FIFA World Cup 2026 Preview: Everything you need to know",
+     "entail": 0.0009494029137870591,
+     "contradict": 0.9847372290718065,
+     "sim": 0.5889037863577622
+    },
+    {
+     "text": "Brazil ultimately stabilised their campaign, displaying just enough tactical resolve and closing out necessary results in the final qualification windows of 2025 to cement a fifth-place finish.",
+     "entail": 0.004636797683181731,
+     "contradict": 0.6989950139343206,
+     "sim": 0.42678782623680195
+    },
+    {
+     "text": "For Brazil, this represents a chance to validate their footballing supremacy, move past recent qualification struggles, and assert their elite technical evolution under their first foreign manager in decades.",
+     "entail": 0.00039294248701423305,
+     "contradict": 0.022538992458898406,
+     "sim": 0.35779319011643446
+    },
+    {
+     "text": "Under intense domestic pressure, Brazil head coach Carlo Ancelotti must prove his direct, space-attacking system can deliver on the world stage under the weight of historic expectations.",
+     "entail": 0.00038804291992114,
+     "contradict": 0.09145405252561008,
+     "sim": 0.3337075553060512
+    }
+   ]
+  },
+  {
+   "support": 0.000617242023145731,
+   "refute": 0.15979492316206287,
+   "stance": "neutral",
+   "quote": "FIFA has officially awarded the 2031 Women’s World Cup to the United States, Mexico, Costa Rica and Jamaica.",
+   "quoteProb": 0.2072065429959041,
+   "read": false,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Facebook",
+   "title": "FIFA Women’s World Cup returning to the United States in 2031. FIFA has officially awarded the 2031 Women’s World Cup to the United States, Mexico, Costa Rica and Jamaica. The tournament will be the biggest in the competition’s history, featuring 48 team",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUEdYRVd3SW9heGQ3empFcVNPWjhfMk9OaXEtWlZUcnItYVRvTDlwRzJnUEwwbjhZR1FQakcwMzhtY3J0U2ZaNWRVQkVUOElmTEUwdS1lRWZBZGhMLTJzUDE1V0l3QkxlNzNqQlJBelZGeGk5TkY3S3Utb2tiNkFfYUhyeTdReUtaNTA0NGxPT1VZM01aTEpsOHk5blpyRGdOR1BJQm10QmQzNGNBNkxlNjZoYmZXR1pMNnQ2dF9lWGxYYmhHdlZWVEU1ZXdSU2wwaEJwY3NzM1k5Y2FnZFM3MQ?oc=5",
+   "date": "Tue, 24 Nov 2026 01:32:56 GMT",
+   "words": 0,
+   "maxSim": 0.4845102057154956,
+   "allSents": [
+    {
+     "text": "FIFA has officially awarded the 2031 Women’s World Cup to the United States, Mexico, Costa Rica and Jamaica.",
+     "entail": 0.0007351159315820678,
+     "contradict": 0.9635988943039395,
+     "sim": 0.4845102057154956
+    },
+    {
+     "text": "FIFA Women’s World Cup returning to the United States in 2031.",
+     "entail": 0.0019166015499725488,
+     "contradict": 0.7862267810790312,
+     "sim": 0.4267003811431249
+    }
+   ]
+  },
+  {
+   "support": 0.03217011314445506,
+   "refute": 0.1809991237173838,
+   "stance": "neutral",
+   "quote": "Mexico is coming off a disappointing 2022 tournament that saw them fail to get out of the group after seven consecutive trips to the Round of 16 between 1994 and 2018.Countries Making World Cup DebutThe four countries making their first ever World Cup appearance in 2026, Cape Verde, Curaçao, Jordan and Uzbekistan all are fielding older than average squads.",
+   "quoteProb": 0.20560445446091996,
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "RotoWire",
+   "title": "2026 World Cup Rosters Ranked by Age: Youngest and Oldest Squads of All 48 Teams",
+   "url": "https://www.rotowire.com/article/world-cup-roster-average-ages-110641",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 2603,
+   "maxSim": 0.4843794688321561,
+   "allSents": [
+    {
+     "text": "Mexico is coming off a disappointing 2022 tournament that saw them fail to get out of the group after seven consecutive trips to the Round of 16 between 1994 and 2018.Countries Making World Cup DebutThe four countries making their first ever World Cup appearance in 2026, Cape Verde, Curaçao, Jordan and Uzbekistan all are fielding older than average squads.",
+     "entail": 0.0006897769862869002,
+     "contradict": 0.9580901715589726,
+     "sim": 0.4843794688321561
+    },
+    {
+     "text": "Kylian Mbappé in 2018 and Ronaldo in 1994 are the only teenagers to make a World Cup winning roster since 1986 (17-year-old Ronaldo was the only player on that Brazil side younger than 24 but did not appear in a match during the tournament).FIFA World Cup Roster TakeawaysThe 48 teams in this year's field span an average age range of 5.78 years.",
+     "entail": 0.0020902774796465753,
+     "contradict": 0.9403417606617318,
+     "sim": 0.4541949499545832
+    },
+    {
+     "text": "2022Argentina27.902018France25.702014Germany25.702010Spain25.002006Italy28.802002Brazil26.701998France26.801994Brazil27.911990West Germany27.801986Argentina26.80 10-Tournament Average 26.91 years The age range where World Cups have been won since 1986 Average Age of World Cup Winning SquadThe average World Cup winner since 1986 comes in slightly younger than the expected 27.12 average age of the teams in this year's field.",
+     "entail": 0.09859483948270635,
+     "contradict": 0.16547234055046683,
+     "sim": 0.451177108272876
+    },
+    {
+     "text": "35-year-old Jordan Henderson is the oldest member of the roster while 21-year-olds Nico O'Reilly and Kobbie Mainoo account for the youngest players on the team.Brazil 2026 World Cup RosterOne of the two leading South American contenders and the fourth or fifth top overall title choice depending on sportsbook, Brazil brings a heavy veteran presence to North America this year.",
+     "entail": 0.0012279964292430292,
+     "contradict": 0.91110710145558,
+     "sim": 0.44438186044788214
+    },
+    {
+     "text": "Six other players over the age of 40 made final rosters headlined by 41-year-old Portuguese superstar Cristiano Ronaldo (one other player will turn 40 during the tournament).Who is the youngest player at the 2026 FIFA World Cup?17-year-old Mexican midfielder Gilberto Mota is the youngest player in the 2026 FIFA World Cup and the only player under 18 in the competition.",
+     "entail": 0.0003608610543112802,
+     "contradict": 0.971503860773632,
+     "sim": 0.422165753428213
+    },
+    {
+     "text": "In comparison, 2022 Argentina rostered nine under 25 players, which helps explain their roster continuity for this year's tournament.Spain, France Found Success With YouthThe youngest team to win recently, 2010 Spain's average age would be younger than all but two team's participating in this year's World Cup.",
+     "entail": 0.0018447210123012383,
+     "contradict": 0.966909341690533,
+     "sim": 0.4207252615001423
+    },
+    {
+     "text": "Full squad lists for the 2026 FIFA World Cup are now official.",
+     "entail": 0.0011115088899501455,
+     "contradict": 0.7565544318236906,
+     "sim": 0.4184851761343161
+    }
+   ]
+  },
+  {
+   "support": 0.0009087199129016205,
+   "refute": 0.1552644249407032,
+   "stance": "neutral",
+   "quote": "World Cup 2026 draw: Scotland grouped with Brazil, Morocco and Haiti.",
+   "quoteProb": 0.20701923325427093,
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "DAZN",
+   "title": "World Cup 2026 draw: Scotland grouped with Brazil, Morocco and Haiti",
+   "url": "https://www.dazn.com/en-GB/news/football/fifa-world-cup-2026-draw-scotland-group-c-brazil-morocco-haiti/1vgeafh9iis7q10w2wi9ig3rsu",
+   "date": "Fri, 05 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4876666866552111,
+   "allSents": [
+    {
+     "text": "World Cup 2026 draw: Scotland grouped with Brazil, Morocco and Haiti.",
+     "entail": 0.002244524155308285,
+     "contradict": 0.917818989612053,
+     "sim": 0.4876666866552111
+    },
+    {
+     "text": "Scotland have discovered their draw for the 2026 World Cup in the first-ever 48-team tournament across the USA, Canada and Mexico.",
+     "entail": 0.0000974203704845087,
+     "contradict": 0.9884318918172119,
+     "sim": 0.3876679485708759
+    }
+   ]
+  },
+  {
+   "support": 0.00010813167365053192,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Ranked: Countries With the Most World Cup Titles.",
+   "quoteProb": 0.0001441755648673759,
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Visual Capitalist",
+   "title": "Ranked: Countries With the Most World Cup Titles",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Nc25LQ0JIczhZSjZsNHlfbUhjMGM5MGYxXzNaWU10a09iaGRnUkdGRjNsSDdZQXBwQnEyeV9pV0lWUl9tQVdMZVhzaDcyeklLSDNpUmlkOExkZzNqVXI2NFZxc29yWENJdzZra3NiTlZERXdQaFZLbUR3?oc=5",
+   "date": "Sun, 07 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3938313852025657,
+   "allSents": [
+    {
+     "text": "Ranked: Countries With the Most World Cup Titles.",
+     "entail": 0.000537788583155242,
+     "contradict": 0.021129554042278058,
+     "sim": 0.3938313852025657
+    }
+   ]
+  },
+  {
+   "support": 0.005714769389454719,
+   "refute": 0.20719134882122406,
+   "stance": "neutral",
+   "quote": "Morocco reaches 2026 Amputee Football World Cup final after beating Brazil.",
+   "quoteProb": 0.2762551317616321,
+   "read": false,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Yabiladi.com",
+   "title": "Morocco reaches 2026 Amputee Football World Cup final after beating Brazil",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYnZsUGVKbTZZNWFjUzk2ZHhQQWZDNFBaRnozaTdzT1NJcDF3cWtvLTNIRmVzb2ZvMFg1TTltT21XZ2VxMExaclMxbFRKZXMwb3pCVm5zOGlORWdSbkYzWTVyNW1PeVNFbDYza1dTNUFEZmEwdUJ2SS15OFVXMVdLYkF1UFlOVEo1Y18zMzMydXdSVW5w?oc=5",
+   "date": "Sat, 21 Nov 2026 14:29:00 GMT",
+   "words": 0,
+   "maxSim": 0.5401395504629587,
+   "allSents": [
+    {
+     "text": "Morocco reaches 2026 Amputee Football World Cup final after beating Brazil.",
+     "entail": 0.011105594128930881,
+     "contradict": 0.6898356054198989,
+     "sim": 0.5401395504629587
+    }
+   ]
+  },
+  {
+   "support": 0.00005687819419985831,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "UK confirmed as 2035 Women's World Cup hosts as football's biggest tournament returns for the first time since 1966.",
+   "quoteProb": 0.00007583759226647775,
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "UK confirmed as 2035 Women's World Cup hosts as football's biggest tournament returns for the first time since 1966",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOekRfTXdZRW5mbHBoUHhwQTdBcDFJSm1YOUNQLTVzdzRNZUZ2OGtXWXZ5dUF3Z0R1QXA4S2Zwb09CSWMtc1JsQTBhMzNtSUdwd0lrbnQ0bXpEMDRCODNVbDRocmdZMVRXYjlXdkVPRmNCQWJRWmZxVHBXbmdtejUxcExIdkZ0Zw?oc=5",
+   "date": "Mon, 23 Nov 2026 15:41:46 GMT",
+   "words": 0,
+   "maxSim": 0.40754543577905383,
+   "allSents": [
+    {
+     "text": "UK confirmed as 2035 Women's World Cup hosts as football's biggest tournament returns for the first time since 1966.",
+     "entail": 0.00024680877529566816,
+     "contradict": 0.9910773899328933,
+     "sim": 0.40754543577905383
+    }
+   ]
+  },
+  {
+   "support": 0.0002790491340536538,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Full list of Amputee Football World Cup winners from 1994 to 2026.",
+   "quoteProb": 0.00037206551207153837,
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Pulse Ghana",
+   "title": "Full list of Amputee Football World Cup winners from 1994 to 2026",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlNBaHhrVEFRdjlqYmRKMkF2TThvWnU2XzhSUkRFcEl6YmFKSTdBVERfeURFTTdVVk9kT1lEbVdLME85XzNGUFJ2bUUtSmJTa1hwZkhqMXZLMXNqZVRqdVVQT2pRYlRrVFZzemxpbDJMVGxta1U5VXhaalB2SjdramdBNElHMGYyZ3BkNFREeDVpTWthcHVUS3NFU0xMWjFwQVBVYTA4UVN2bFZiLTBIb1lLR1VOVTg?oc=5",
+   "date": "Mon, 23 Nov 2026 07:39:33 GMT",
+   "words": 0,
+   "maxSim": 0.41402575695460814,
+   "allSents": [
+    {
+     "text": "Full list of Amputee Football World Cup winners from 1994 to 2026.",
+     "entail": 0.0011420483643610287,
+     "contradict": 0.9598265760290512,
+     "sim": 0.41402575695460814
+    }
+   ]
+  },
+  {
+   "support": 0.0007174443041198794,
+   "refute": 0.4506631370178053,
+   "stance": "refutes",
+   "quote": "2026 Amputee Football World Cup: Morocco Downs Brazil 2-1 to Reach Final",
+   "quoteProb": 0.6008274136001103,
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The North Africa Post",
+   "title": "2026 Amputee Football World Cup: Morocco Downs Brazil 2-1 to Reach Final",
+   "url": "https://northafricapost.com/101769-2026-amputee-football-world-cup-morocco-downs-brazil-2-1-to-reach-final.html",
+   "date": "Sat, 21 Nov 2026 00:05:43 GMT",
+   "words": 179,
+   "maxSim": 0.601818307043344,
+   "allSents": [
+    {
+     "text": "2026 Amputee Football World Cup: Morocco Downs Brazil 2-1 to Reach Final",
+     "entail": 0.0010243170115454378,
+     "contradict": 0.9913645496493558,
+     "sim": 0.601818307043344
+    },
+    {
+     "text": "The Brazilians, four-time World Cup Champions, opened the score in the 37th minute but the squad of Othmane El Najmi showed a remarkable mental strength and continued playing with the same intensity.",
+     "entail": 0.0006291477346324449,
+     "contradict": 0.022146972379477096,
+     "sim": 0.4223069600842813
+    },
+    {
+     "text": "Morocco Men’s National Amputee Soccer Team continue writing history with their impressive performance at the World Cup 2026 taking place in Mexico.",
+     "entail": 0.00017544963591147245,
+     "contradict": 0.9943843990829891,
+     "sim": 0.38371980021483004
+    }
+   ]
+  },
+  {
+   "support": 0.00016278529871780972,
+   "refute": 0.06056979593401465,
+   "stance": "neutral",
+   "quote": "Amputee football: Morocco come from behind to beat Brazil and reach World Cup final.",
+   "quoteProb": 0.08075972791201953,
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sport News Africa",
+   "title": "Amputee football: Morocco come from behind to beat Brazil and reach World Cup final",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOFRXcHpIMDVqeE5DNUl5LXZuZ2NmZVo1Z0RwZlFOMGVVOU9XaXBFeGhPV0ZkM2dVUGRZdGNjcnFsMXkybjJFM1FiRDhId2NRSnpDOWI2RWNLTy1vSkN4SFJtVFNDbWx5MDc3czFPaG82MExOVV9qSlBBVmNQUTJ0U2RESWtYSm9rRktIN09fakFfT3BQV25fazEzV2xiaXdFMDlITnhpQ1RJWnFuX1MtOHoxcw?oc=5",
+   "date": "Sat, 21 Nov 2026 08:22:26 GMT",
+   "words": 0,
+   "maxSim": 0.44529286589823347,
+   "allSents": [
+    {
+     "text": "Amputee football: Morocco come from behind to beat Brazil and reach World Cup final.",
+     "entail": 0.0005228506731238033,
+     "contradict": 0.9578953397802973,
+     "sim": 0.44529286589823347
+    }
+   ]
+  },
+  {
+   "support": 0.4156871465043339,
+   "refute": 0.5352010363741398,
+   "stance": "neutral",
+   "quote": "Nov 25, 2022 00:43 ISTFIFA World Cup 2022 Brazil vs Serbia Live Score and Updates: 10' Neymar Being Hounded; BRA 0-0 SRBBrazil have started off the game on the front foot and want to get charge of the match in opening exchanges itself.",
+   "quoteProb": 0.5373215453987426,
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "FIFA World Cup 2022 Brazil vs Serbia Highlights: Richarlison Nets Brace; BRA Beat SRB 2-0",
+   "url": "https://www.news18.com/news/football/live-score-fifa-world-cup-2022-day-5-updates-switzerland-vs-cameroon-uruguay-vs-south-korea-portugal-vs-ghana-brazil-vs-serbia-football-streaming-jiocinema-sports18-qatar-livenews-6459151.html",
+   "date": "Thu, 24 Nov 2022 00:30:00 GMT",
+   "words": 2550,
+   "maxSim": 0.6613658091247158,
+   "allSents": [
+    {
+     "text": "News sports football FIFA World Cup 2022 Brazil vs Serbia Highlights: Richarlison Nets Brace; BRA Beat SRB 2-0Brazil vs Serbia Highlights, FIFA World Cup 2022: Richarlison scored in the 62nd and 73rd minute to help attack-minded Brazil beat Serbia in their opening Group G game at the World Cup at Doha’s Lusail Stadium.",
+     "entail": 0.20274734426572735,
+     "contradict": 0.04251058675875577,
+     "sim": 0.6613658091247158
+    },
+    {
+     "text": "Nov 25, 2022 01:10 ISTFIFA World Cup 2022 Brazil vs Serbia Live Score and Updates: 35' Poor Shot from Raphina; BRA 0-0 SRBRaphina’s shot in the end was not the one the Brazilian faithfuls were hoping for.",
+     "entail": 0.011176005685183309,
+     "contradict": 0.7974024713536063,
+     "sim": 0.6189608240375589
+    },
+    {
+     "text": "Giant flags of Brazil, left, and Serbia on the pitch prior the start of the FIFA World Cup group G match (AP) Nov 25, 2022 00:24 ISTFIFA World Cup 2022 Brazil vs Serbia Live Score and Updates: 'Bring Trophy Home' Says Pele; BRA v SRBPele gave Brazil a virtual pre-match pep talk as the national team prepared to make their World Cup debut, telling them: “Bring this trophy home.”",
+     "entail": 0.003180887236423446,
+     "contradict": 0.004219902672051739,
+     "sim": 0.608201037462118
+    },
+    {
+     "text": "FIFA World Cup 2022 Brazil vs Serbia Highlights: Richarlison Nets Brace; BRA Beat SRB 2-0",
+     "entail": 0.5687318141694475,
+     "contradict": 0.026926796057956427,
+     "sim": 0.5994970106483357
+    },
+    {
+     "text": "Nov 25, 2022 00:43 ISTFIFA World Cup 2022 Brazil vs Serbia Live Score and Updates: 10' Neymar Being Hounded; BRA 0-0 SRBBrazil have started off the game on the front foot and want to get charge of the match in opening exchanges itself.",
+     "entail": 0.0036307243370503907,
+     "contradict": 0.9084642534102362,
+     "sim": 0.5974384220562513
+    },
+    {
+     "text": "Nov 25, 2022 01:13 ISTFIFA World Cup 2022 Brazil vs Serbia Live Score and Updates: 40' Vinicius Jr Shoots Wide; BRA 0-0 SRBVinicius Jr has been electric down the left for Brazil and a lofted ball from deep sets him free again..",
+     "entail": 0.011126834657044447,
+     "contradict": 0.8356177429855909,
+     "sim": 0.5817068453387287
+    },
+    {
+     "text": "Thiago Silva with a brilliant through ball.Nov 25, 2022 00:54 ISTFIFA World Cup 2022 Brazil vs Serbia Live Score and Updates: 20' Neymar Attmpts Olympic Goal; BRA 0-0 SRBNeymar had the first ‘effort on goal’ as his corner was pushed over the bar after the Brazilian spotted the keeper out of his lines and tried to catch off gaurd.",
+     "entail": 0.05709781355529854,
+     "contradict": 0.146864154737628,
+     "sim": 0.5816412974580106
+    }
+   ]
+  },
+  {
+   "support": 0.6129551115171269,
+   "refute": 0.24600441738972434,
+   "stance": "supports",
+   "quote": "Argentina received a deserved bump in FIFA's updated men's world rankings but failed to overtake Brazil for top spot despite winning the 2022 World Cup.A day after beating France in a thrilling final in Qatar, Argentina moved into second place, while South American rival Brazil retained the No.",
+   "quoteProb": 0.8169849162449445,
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "theScore",
+   "title": "FIFA rankings: World Cup winner Argentina up to 2nd, Brazil still in 1st",
+   "url": "https://www.thescore.com/fra_fed/news/2520148/fifa-rankings-world-cup-winner-argentina-up-to-2-nd-brazil-still-in-1-st",
+   "date": "Mon, 19 Dec 2022 09:23:00 GMT",
+   "words": 306,
+   "maxSim": 0.6064357735490866,
+   "allSents": [
+    {
+     "text": "Argentina received a deserved bump in FIFA's updated men's world rankings but failed to overtake Brazil for top spot despite winning the 2022 World Cup.A day after beating France in a thrilling final in Qatar, Argentina moved into second place, while South American rival Brazil retained the No.",
+     "entail": 0.9331310028655199,
+     "contradict": 0.004047005213929828,
+     "sim": 0.6064357735490866
+    },
+    {
+     "text": "FIFA rankings: World Cup winner Argentina up to 2nd, Brazil still in 1st",
+     "entail": 0.0006430233768005478,
+     "contradict": 0.7404770902445978,
+     "sim": 0.5452333720560797
+    },
+    {
+     "text": "1 spot even though the Selecao crashed out of the World Cup in the quarterfinals.Argentina or France would've usurped Brazil had Sunday's finale been decided within the allotted 120 minutes of playing time.",
+     "entail": 0.002031173121016971,
+     "contradict": 0.5830247457406491,
+     "sim": 0.4491719556795963
+    }
+   ]
+  },
+  {
+   "support": 0.00012455364615773177,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Men’s World Cup: Full list of past winners year-by-year.",
+   "quoteProb": 0.00016607152821030902,
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NBC Sports",
+   "title": "Men’s World Cup: Full list of past winners year-by-year",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMU5JcWl5WjA3dXZCaG5VNkVCeDA4R1BIM1l6RXBtTE1KVGdVMGYxaXcwZXpMdE1hUkg4VmNKbjJHR1UtM3hqS29aUTZmWkg2RWZyYkp5eE1mREZHbVNLYXpEMFlhSE4xNndYbnF5ckxZWEVNV1FJSmo4cDNFMkxNaXNzenNJd3E0UzZNa0EzZGFnWHNaZ2kzbUpRcTZtTVU?oc=5",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3499969409766723,
+   "allSents": [
+    {
+     "text": "Men’s World Cup: Full list of past winners year-by-year.",
+     "entail": 0.0011625718241587678,
+     "contradict": 0.30041078970693025,
+     "sim": 0.3499969409766723
+    }
+   ]
+  },
+  {
+   "support": 0.0001189179642006113,
+   "refute": 0.00014453639933870583,
+   "stance": "neutral",
+   "quote": "Teams Who Have Won Back-to-Back World Cups.",
+   "quoteProb": 0.00019271519911827443,
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "GiveMeSport",
+   "title": "Teams Who Have Won Back-to-Back World Cups",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FbEVNbExYSVdUTjVkSHdxME1IYjNRRkZSMVJGTE1aTUVwQWdjaE55eUlwSFFENTYzSVBVTEFob0xjcGFCdjE4NUpKVzVtQ1pfdEk5WWtuN0lyYllQZDZlaTh4Q19GS2FXNXc?oc=5",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4306733824385444,
+   "allSents": [
+    {
+     "text": "Teams Who Have Won Back-to-Back World Cups.",
+     "entail": 0.0004246851877916647,
+     "contradict": 0.005416704598412826,
+     "sim": 0.4306733824385444
+    }
+   ]
+  },
+  {
+   "support": 0.00042604791004028134,
+   "refute": 0.0024282586046055236,
+   "stance": "neutral",
+   "quote": "Brazil",
+   "quoteProb": 0.002652491688672752,
+   "read": true,
+   "aid": "A43",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Brazil",
+   "url": "https://en.wikipedia.org/wiki/Brazil",
+   "date": "",
+   "words": 227,
+   "maxSim": 0.47546018299760107,
+   "allSents": [
+    {
+     "text": "Brazil",
+     "entail": 0.0010716458915873152,
+     "contradict": 0.014348086565748357,
+     "sim": 0.47546018299760107
+    },
+    {
+     "text": "Brazil, officially the Federative Republic of Brazil, is the largest country in South America, the world's fifth-largest country by area, and the seventh-largest country by population, with over 214 million people.",
+     "entail": 0.000237748988856248,
+     "contradict": 0.03257710186508136,
+     "sim": 0.4361668096782321
+    },
+    {
+     "text": "Bounded by the Atlantic Ocean on the east, Brazil has a coastline of 7,491 kilometers (4,655 mi), among the longest in the world.",
+     "entail": 0.00028376663660628713,
+     "contradict": 0.014073177011553013,
+     "sim": 0.37413193427431246
+    },
+    {
+     "text": "Brazil is a federation composed of 26 states and a Federal District, which hosts the capital, Brasília.",
+     "entail": 0.0003117948391044796,
+     "contradict": 0.08540232956963505,
+     "sim": 0.3347855391013136
+    },
+    {
+     "text": "Brazil has the largest Lusophone population in the world and is the only Portuguese-speaking country in the Americas, where it is the official language.",
+     "entail": 0.00031007134468923986,
+     "contradict": 0.01534602070108288,
+     "sim": 0.3345981775315673
+    }
+   ]
+  },
+  {
+   "support": 0.00027501209825936754,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Brazilians",
+   "quoteProb": 0.00035464004341731286,
+   "read": true,
+   "aid": "A52",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Brazilians",
+   "url": "https://en.wikipedia.org/wiki/Brazilians",
+   "date": "",
+   "words": 237,
+   "maxSim": 0.36582254699344696,
+   "allSents": [
+    {
+     "text": "Brazilians",
+     "entail": 0.0018857370440013021,
+     "contradict": 0.14036058822427752,
+     "sim": 0.36582254699344696
+    },
+    {
+     "text": "Brazilians (Portuguese: brasileiros, pronounced [bɾaziˈle(j)ɾus]) are citizens and people associated with Brazil.",
+     "entail": 0.00038666385146340844,
+     "contradict": 0.011273216160914496,
+     "sim": 0.33270254492908746
+    }
+   ]
+  },
+  {
+   "support": 0.0006838982097724036,
+   "refute": 0.005721465166028803,
+   "stance": "neutral",
+   "quote": "Who Lifted the FIFA World Cup Trophy in 2022? Full Final Recap",
+   "quoteProb": 0.007628620221371737,
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "jagranjosh.com",
+   "title": "Who Lifted the FIFA World Cup Trophy in 2022? Full Final Recap",
+   "url": "https://www.jagranjosh.com/general-knowledge/which-team-lifted-the-fifa-world-cup-trophy-in-2022-here-is-the-full-recap-1820010648-1",
+   "date": "Fri, 17 Jul 2026 00:26:00 GMT",
+   "words": 106,
+   "maxSim": 0.6512134251227945,
+   "allSents": [
+    {
+     "text": "Who Lifted the FIFA World Cup Trophy in 2022? Full Final Recap",
+     "entail": 0.0009118642796965381,
+     "contradict": 0.009898153903459899,
+     "sim": 0.6512134251227945
+    }
+   ]
+  },
+  {
+   "support": 0.010430499605962077,
+   "refute": 0.46445126580185414,
+   "stance": "refutes",
+   "quote": "Brazil claimed its first two titles in 1958 and 1962, followed by England's solitary title in 1966.Also read: FIFA World Cup 2026 quarter-final ticket prices: Tickets now nearly 50% cheaper.",
+   "quoteProb": 0.4767575686974128,
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Indiatimes",
+   "title": "FIFA 2026: Which country has won the most FIFA World Cup titles?",
+   "url": "https://economictimes.indiatimes.com/news/sports/football/fifa-2026-which-country-has-won-the-most-fifa-world-cup-titles/articleshow/132280323.cms",
+   "date": "Thu, 09 Jul 2026 00:43:00 GMT",
+   "words": 444,
+   "maxSim": 0.7465539845737824,
+   "allSents": [
+    {
+     "text": "West Germany won in 1990, Brazil in 1994, France in 1998, Brazil again in 2002, Italy in 2006, Spain in 2010, Germany in 2014, France in 2018, and Argentina in the most recent edition in 2022.Countries with the Most FIFA World Cup TrophiesAccording to FIFA's website, Brazil sits at the top with five titles, won in 1958, 1962, 1970, 1994 and 2002.",
+     "entail": 0.006088906778282505,
+     "contradict": 0.021791108696094463,
+     "sim": 0.7465539845737824
+    },
+    {
+     "text": "As the 2026 FIFA World Cup enters its knockout stages in the United States, Canada and Mexico, with the final set for July 19 in New Jersey, Brazil continues to hold the record for the most World Cup titles in the tournament's history, with five championships to its name, according to FIFA's official website.Complete FIFA World Cup Winners List (1930–2022)FIFA's records list eight nations as World Cup winners since the tournament began in 1930.",
+     "entail": 0.0118776972151886,
+     "contradict": 0.14723329608186603,
+     "sim": 0.6872139911531182
+    },
+    {
+     "text": "FIFA 2026: Which country has won the most FIFA World Cup titles?",
+     "entail": 0.005005821858533485,
+     "contradict": 0.5096663250487367,
+     "sim": 0.6716542703155611
+    },
+    {
+     "text": "Brazil claimed its first two titles in 1958 and 1962, followed by England's solitary title in 1966.Also read: FIFA World Cup 2026 quarter-final ticket prices: Tickets now nearly 50% cheaper.",
+     "entail": 0.004677088396223894,
+     "contradict": 0.8003047534975944,
+     "sim": 0.5987160078509439
+    },
+    {
+     "text": "England and Spain round out the list of World Cup winners, with one title each.FIFA's records also show Brazil have featured in the World Cup 22 times, reaching eight semi-finals and six finals, the most participations of any nation.Teams with the Most World Cup Match WinsBeyond outright titles, Brazil also lead the all-time list for World Cup match victories, according to football statistics records.",
+     "entail": 0.0017011556997860926,
+     "contradict": 0.0046263930614667695,
+     "sim": 0.5741051619893499
+    },
+    {
+     "text": "Argentina, Italy and France round out the top five for career World Cup match wins, reflecting sustained success across multiple editions of the tournament rather than title counts alone.Where does this leave the record books ahead of the 2026 final?Argentina enter the ongoing tournament as defending champions from 2022.",
+     "entail": 0.002678511200135559,
+     "contradict": 0.2547991334744205,
+     "sim": 0.5244190995857121
+    },
+    {
+     "text": "Brazil have recorded the most wins in tournament history, followed by Germany in second place.",
+     "entail": 0.0004361798766350514,
+     "contradict": 0.010307712052795766,
+     "sim": 0.5066451418954958
+    }
+   ]
+  },
+  {
+   "support": 0.0003823141050637048,
+   "refute": 0.17028455521450944,
+   "stance": "neutral",
+   "quote": "Germany and Italy have won the World Cup four times.",
+   "quoteProb": 0.2246832930408509,
+   "read": false,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Most FIFA World Cup wins: Brazil lead men's winners list; USA dominate women's roll of honour",
+   "url": "https://www.olympics.com/en/news/most-fifa-world-cup-football-wins",
+   "date": "Sun, 19 Jul 2026 08:21:00 GMT",
+   "words": 0,
+   "maxSim": 0.6289668886911011,
+   "allSents": [
+    {
+     "text": "Brazil hold the record for the most FIFA World Cup wins, lifting the title five times.",
+     "entail": 0.0003871895044618239,
+     "contradict": 0.009811805744326576,
+     "sim": 0.6289668886911011
+    },
+    {
+     "text": "Most FIFA World Cup wins: Brazil lead men's winners list; USA dominate women's roll of honour.",
+     "entail": 0.00045458519693267836,
+     "contradict": 0.011874828738683814,
+     "sim": 0.5990764791173891
+    },
+    {
+     "text": "Germany and Italy have won the World Cup four times.",
+     "entail": 0.0004875260097023958,
+     "contradict": 0.9512355026835819,
+     "sim": 0.4908604627582711
+    }
+   ]
+  },
+  {
+   "support": 0.0035260402035190803,
+   "refute": 0.7700651424749776,
+   "stance": "refutes",
+   "quote": "Brazil 0-1 Japan, 54 minutesJun 29, 2026, 23:45:33 ISTBrazil vs Japan LIVE Score, FIFA World Cup 2026: A first real chance from Brazil and Guimaraes gets denied.",
+   "quoteProb": 0.7868055630043034,
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Brazil vs Japan Highlights, FIFA World Cup 2026: Last-gasp winner sends Selecao into Round of 16",
+   "url": "https://www.hindustantimes.com/sports/football/brazil-vs-jpn-live-score-brazil-vs-japan-fifa-world-cup-2026-today-29-june-latest-score-101782747039540.html",
+   "date": "Mon, 29 Jun 2026 11:19:00 GMT",
+   "words": 1492,
+   "maxSim": 0.6590716293336119,
+   "allSents": [
+    {
+     "text": "Brazil 0-1 Japan, 54 minutesJun 29, 2026, 23:45:33 ISTBrazil vs Japan LIVE Score, FIFA World Cup 2026: A first real chance from Brazil and Guimaraes gets denied.",
+     "entail": 0.0007566902877825955,
+     "contradict": 0.987326139698104,
+     "sim": 0.6590716293336119
+    },
+    {
+     "text": "Brazil 2-1 Japan, 90+4 minutesJun 30, 2026, 00:26:47 ISTBrazil vs Japan LIVE Score, FIFA World Cup 2026: Endrick has the ball insode the Japanese half on the right plank.",
+     "entail": 0.0024335892267214024,
+     "contradict": 0.9748222916477153,
+     "sim": 0.6415308021948086
+    },
+    {
+     "text": "Brazil are back in business.Brazil 1-1 Japan, 56 minutesJun 29, 2026, 23:47:31 ISTBrazil vs Japan LIVE Score, FIFA World Cup 2026: Casemiro heads for the qualiser, but gets denied by inches after the goalkeeper is put out of position.",
+     "entail": 0.002240637788452653,
+     "contradict": 0.9757153027967362,
+     "sim": 0.6407241742272368
+    },
+    {
+     "text": "Brazil 1-1 Japan, 58 minutesJun 29, 2026, 23:49:23 ISTBrazil vs Japan LIVE Score, FIFA World Cup 2026: Brazil had been pressing hard since the start of the second half.",
+     "entail": 0.0038100577046212714,
+     "contradict": 0.906594254799842,
+     "sim": 0.6260433463952341
+    },
+    {
+     "text": "Brazil 1-1 Japan, 90+1 minuteJun 30, 2026, 00:22:04 ISTBrazil vs Japan LIVE Score, FIFA World Cup 2026: Vinicius created a shooting opportunity for himself, cracks open the Japanese defense.",
+     "entail": 0.0037496101223442493,
+     "contradict": 0.9343724737322963,
+     "sim": 0.6226267141207213
+    },
+    {
+     "text": "Brazil 0-1 Japan, 49 minutesJun 29, 2026, 23:41:15 ISTBrazil vs Japan LIVE Score, FIFA World Cup 2026: Danilo fouls in his attempt to stop a Japanese attack.",
+     "entail": 0.000581987783946869,
+     "contradict": 0.9879894722352596,
+     "sim": 0.6207418399914284
+    },
+    {
+     "text": "Brazil vs Japan Highlights, FIFA World Cup 2026: Last-gasp winner sends Selecao into Round of 16",
+     "entail": 0.0014216220781911087,
+     "contradict": 0.9928792051644473,
+     "sim": 0.6190740379375643
+    }
+   ]
+  },
+  {
+   "support": 0.0003770042739970182,
+   "refute": 0.1871759178966133,
+   "stance": "neutral",
+   "quote": "FIFA World Cup 2026: Morocco's display against Scotland better than Brazil draw, says coach Ouahbi",
+   "quoteProb": 0.24956789052881773,
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Asian News International",
+   "title": "FIFA World Cup 2026: Morocco's display against Scotland better than Brazil draw, says coach Ouahbi",
+   "url": "https://www.aninews.in/news/sports/football/fifa-world-cup-2026-moroccos-display-against-scotland-better-than-brazil-draw-says-coach-ouahbi20260620104141/",
+   "date": "Fri, 19 Jun 2026 07:00:00 GMT",
+   "words": 437,
+   "maxSim": 0.49614507573626243,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026: Morocco's display against Scotland better than Brazil draw, says coach Ouahbi",
+     "entail": 0.0007911129019646474,
+     "contradict": 0.983259474558378,
+     "sim": 0.49614507573626243
+    },
+    {
+     "text": "So I'm going to field the best team possible, based on how physically ready the players are,\" he concluded.Morocco opened their World Cup campaign with a 1-1 draw against Brazil before defeating Scotland 1-0 to strengthen their chances of progressing to the next round.",
+     "entail": 0.0005694362497494484,
+     "contradict": 0.7920771323825275,
+     "sim": 0.4093841205365156
+    }
+   ]
+  },
+  {
+   "support": 0.00019504962359340625,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "FIFA World Cup 2026 | The 'Beautiful Game' is set to roll on under the shadow of the bayonet",
+   "quoteProb": 0.00026006616479120833,
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Deccan Herald",
+   "title": "FIFA World Cup 2026 | The 'Beautiful Game' is set to roll on under the shadow of the bayonet",
+   "url": "https://www.deccanherald.com/sports/football/fifa-world-cup-2026-the-beautiful-game-is-set-to-roll-on-under-the-shadow-of-the-bayonet-newsalert-4033775",
+   "date": "Thu, 09 Jul 2026 07:00:00 GMT",
+   "words": 294,
+   "maxSim": 0.39547449679189994,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026 | The 'Beautiful Game' is set to roll on under the shadow of the bayonet",
+     "entail": 0.0009533766684868802,
+     "contradict": 0.9697173553626232,
+     "sim": 0.39547449679189994
+    }
+   ]
+  },
+  {
+   "support": 0.0001604274037344592,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "10 FIFA World Cup winners who have attended a Formula 1 Grand Prix.",
+   "quoteProb": 0.00021390320497927893,
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Formula 1",
+   "title": "10 FIFA World Cup winners who have attended a Formula 1 Grand Prix",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOODZSY3dZR0xIUm5HMklNS2diQVhSSnI4bUhreDBUR3ZnR0xWenFOTXNTc0hUYmJkUnZVSGlycDZTa1o4TENYem5OQzBFa2M3eDhsT1NldlRHa2pIZV9nQ3ktSUVPV0tJWmx0YmZTQUhWcDU3V05aYUl0RlFLLW1VdEVGT3pYaGx0MUpRdlFZMjdPeWtsZU5vWG05M2tGZjhiRUx0bHBpSFRiNjVnZnhmZjh0anQyRmtE?oc=5",
+   "date": "Thu, 09 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.38269414905042654,
+   "allSents": [
+    {
+     "text": "10 FIFA World Cup winners who have attended a Formula 1 Grand Prix.",
+     "entail": 0.0009053375916244639,
+     "contradict": 0.6029103783116331,
+     "sim": 0.38269414905042654
+    }
+   ]
+  },
+  {
+   "support": 0.0049087313003247385,
+   "refute": 0.8832944338587831,
+   "stance": "refutes",
+   "quote": "FIFA World Cup: Brazil came from behind to beat Japan 2-1 and book a FIFA World Cup 2026 Round of 16 clash with Canada, while Paraguay stunned Germany 4-3 on penalties after a 1-1 draw.",
+   "quoteProb": 0.933784219458856,
+   "read": true,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "FIFA World Cup: Paraguay eliminate Germany, Morocco stun Netherlands in dramatic penalty shootout, Brazil survive Japan scare",
+   "url": "https://www.financialexpress.com/sports/fifa-world-cup-paraguay-eliminate-germany-morocco-stun-netherlands-in-dramatic-penalty-shootout-brazil-survive-japan-scare/4279593/",
+   "date": "Tue, 30 Jun 2026 07:00:00 GMT",
+   "words": 571,
+   "maxSim": 0.7108671182260491,
+   "allSents": [
+    {
+     "text": "FIFA World Cup: Brazil came from behind to beat Japan 2-1 and book a FIFA World Cup 2026 Round of 16 clash with Canada, while Paraguay stunned Germany 4-3 on penalties after a 1-1 draw.",
+     "entail": 0.005548725429045351,
+     "contradict": 0.9631039340099902,
+     "sim": 0.7108671182260491
+    },
+    {
+     "text": "(Photo: AP) The FIFA World Cup 2026 Round of 32 continued to produce high drama as Brazil survived a major scare against Japan, Paraguay knocked Germany out on penalties and Morocco stunned Netherlands in a nail-biting penalty shootout which witnessed five misses.",
+     "entail": 0.003042327276107147,
+     "contradict": 0.9808402973692203,
+     "sim": 0.6438361573300291
+    },
+    {
+     "text": "FIFA World Cup: Paraguay eliminate Germany, Morocco stun Netherlands in dramatic penalty shootout, Brazil survive Japan scare",
+     "entail": 0.000809790710284073,
+     "contradict": 0.23568283860209602,
+     "sim": 0.48392115173478045
+    },
+    {
+     "text": "Japan frustrated the South American giants for much of the contest with an organised defensive display and carried a one-goal advantage into the closing stages, leaving Brazil facing the prospect of an early World Cup exit.",
+     "entail": 0.00033240171591960546,
+     "contradict": 0.9047867258583799,
+     "sim": 0.4780066863457426
+    },
+    {
+     "text": "Brazil 2-1 Japan: Late comeback keeps five-time champions alive Brazil were pushed to the brink before producing a dramatic late turnaround against Japan at Houston’s NRG Stadium.",
+     "entail": 0.0011235819465720404,
+     "contradict": 0.036462829914273395,
+     "sim": 0.4523626784252253
+    },
+    {
+     "text": "The result sends Brazil into the Round of 16, where they will face Canada.",
+     "entail": 0.0009364888288377539,
+     "contradict": 0.341359902944656,
+     "sim": 0.40969430269359924
+    },
+    {
+     "text": "For Japan, the defeat ends another impressive World Cup campaign that came within minutes of producing one of the biggest upsets of the tournament.",
+     "entail": 0.0007969316533534738,
+     "contradict": 0.7554568935786726,
+     "sim": 0.3926962332801652
+    }
+   ]
+  },
+  {
+   "support": 0.0004922490083487511,
+   "refute": 0.1213404596835315,
+   "stance": "neutral",
+   "quote": "Argentina will play Switzerland in the FIFA World Cup 2026 quarterfinal on July 11.",
+   "quoteProb": 0.15130765015588615,
+   "read": true,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Argentina Vs Switzerland Live Streaming: When And Where To Watch FIFA World Cup 2026 Quarterfinal Match In India",
+   "url": "https://www.news18.com/sports/football/argentina-vs-switzerland-live-streaming-when-and-where-to-watch-fifa-world-cup-2026-quarterfinal-match-in-india-ws-l-10205260.html",
+   "date": "Fri, 10 Jul 2026 07:00:00 GMT",
+   "words": 533,
+   "maxSim": 0.4659521575175748,
+   "allSents": [
+    {
+     "text": "Argentina will play Switzerland in the FIFA World Cup 2026 quarterfinal on July 11.",
+     "entail": 0.00020234132280611892,
+     "contradict": 0.9878164051253776,
+     "sim": 0.4659521575175748
+    },
+    {
+     "text": "(AP)Argentina Vs Switzerland Live Streaming, FIFA World Cup 2026 Quarterfinal: Defending champions Argentina will look to continue their solid title defence when they take on a resilient Switzerland side in the final quarterfinal of the FIFA World Cup 2026.",
+     "entail": 0.0013159815243143625,
+     "contradict": 0.0073310247554662705,
+     "sim": 0.44535843255355323
+    },
+    {
+     "text": "News sports football Argentina Vs Switzerland Live Streaming: When And Where To Watch FIFA World Cup 2026 Quarterfinal Match In IndiaLast Updated:July 11, 2026, 13:27 ISTArgentina faces Switzerland in the FIFA World Cup 2026 QF at Kansas City Stadium on July 11.",
+     "entail": 0.0008639761271440938,
+     "contradict": 0.7022082603546417,
+     "sim": 0.4334314376694699
+    },
+    {
+     "text": "Argentina Vs Switzerland Live Streaming: When And Where To Watch FIFA World Cup 2026 Quarterfinal Match In India",
+     "entail": 0.00015803673315928617,
+     "contradict": 0.9961893430060785,
+     "sim": 0.34921893835279494
+    }
+   ]
+  },
+  {
+   "support": 0.001150360289524196,
+   "refute": 0.3563404796423148,
+   "stance": "neutral",
+   "quote": "FIFA World Cup winners list (1930–2026): Every champion, runner-up and title count.",
+   "quoteProb": 0.4478166022616909,
+   "read": false,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "FIFA World Cup winners list (1930–2026): Every champion, runner-up and title count",
+   "url": "https://timesofindia.indiatimes.com/sports/football/fifa-world-cup/fifa-world-cup-winners-list-19302026-every-champion-runner-up-and-title-count/articleshow/132499522.cms",
+   "date": "Fri, 26 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5816314790014714,
+   "allSents": [
+    {
+     "text": "FIFA World Cup winners list (1930–2026): Every champion, runner-up and title count.",
+     "entail": 0.0016992783959227141,
+     "contradict": 0.8311807916902392,
+     "sim": 0.5816314790014714
+    },
+    {
+     "text": "The FIFA World Cup is the biggest tournament in men’s football, and only eight countries have won it since the competition began in 1930.",
+     "entail": 0.0009149662372861292,
+     "contradict": 0.3459211933460509,
+     "sim": 0.49103824225847037
+    },
+    {
+     "text": "Brazil leads the all-time list with five titles, followed by ...",
+     "entail": 0.0004268399101539211,
+     "contradict": 0.017627565114385593,
+     "sim": 0.4056122709071353
+    }
+   ]
+  },
+  {
+   "support": 0.0009512393304139052,
+   "refute": 0.48168421521950444,
+   "stance": "refutes",
+   "quote": "FIFA World Cup 2026: Mbappe led France create history to join Brazil and Germany in elusive list",
+   "quoteProb": 0.530045456045224,
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "FIFA World Cup 2026: Mbappe led France create history to join Brazil and Germany in elusive list",
+   "url": "https://www.financialexpress.com/sports/fifa-world-cup-2026-mbappe-led-france-create-history-to-join-brazil-and-germany-in-elusive-list/4283882/",
+   "date": "Fri, 10 Jul 2026 07:00:00 GMT",
+   "words": 568,
+   "maxSim": 0.5835535136709641,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026: Mbappe led France create history to join Brazil and Germany in elusive list",
+     "entail": 0.0013577089997337168,
+     "contradict": 0.972242254198646,
+     "sim": 0.5835535136709641
+    },
+    {
+     "text": "With the victory, France achieved a milestone that underlines their modern dominance: they have officially reached the quarterfinals for the fourth consecutive FIFA World Cup tournament (2014, 2018, 2022, and 2026).",
+     "entail": 0.000790163115771372,
+     "contradict": 0.9734618285076646,
+     "sim": 0.5237330328375671
+    },
+    {
+     "text": "The fixture sets up a blockbuster rematch of the 2022 World Cup semifinal in Qatar, where France ended the Atlas Lions’ fairytale run with a 2-0 victory.",
+     "entail": 0.0006475297712933273,
+     "contradict": 0.9940033943005724,
+     "sim": 0.46472739829847665
+    },
+    {
+     "text": "By doing so, Les Bleus have entered an exceptionally exclusive footballing pantheon, joining Brazil and Germany as the only nations in World Cup history to reach four or more consecutive quarterfinal stages.",
+     "entail": 0.0006837353813541904,
+     "contradict": 0.08677808370725619,
+     "sim": 0.4510650901159998
+    },
+    {
+     "text": "Mbappe led France become only third team after Brazil and Germany to reach three or more consecutive quarterfinals at FIFA World Cup.",
+     "entail": 0.0007254526555834523,
+     "contradict": 0.1791900084495554,
+     "sim": 0.4475559831275281
+    }
+   ]
+  },
+  {
+   "support": 0.0009157634001045651,
+   "refute": 0.38749417727125524,
+   "stance": "neutral",
+   "quote": "It was a time for mourning for Brazil fans as the hopes for a sixth title were shattered in the FIFA World Cup 2026.",
+   "quoteProb": 0.3918589727764311,
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "MensXP",
+   "title": "Brazil's Streak Since FIFA World Cup 1994 Ends; Embarrassing Curse Since 2006 Continues",
+   "url": "https://www.mensxp.com/sports/football/184588-brazils-streak-since-fifa-world-cup-1994-ends-embarrassing-curse-since-2006-continues.html",
+   "date": "Mon, 06 Jul 2026 07:00:00 GMT",
+   "words": 410,
+   "maxSim": 0.5419743369051395,
+   "allSents": [
+    {
+     "text": "It was a time for mourning for Brazil fans as the hopes for a sixth title were shattered in the FIFA World Cup 2026.",
+     "entail": 0.0013894388877320324,
+     "contradict": 0.963790374399452,
+     "sim": 0.5419743369051395
+    },
+    {
+     "text": "Brazil's Streak Since FIFA World Cup 1994 Ends; Embarrassing Curse Since 2006 Continues",
+     "entail": 0.0006000182384401474,
+     "contradict": 0.9818633153606802,
+     "sim": 0.5343946774154184
+    },
+    {
+     "text": "Brazil are at the centre of it. © X/FIFA World CupA 32-Year-Old Streak EndsBrazil lost their first Round of 16 game after 36 years.",
+     "entail": 0.0011131187183184214,
+     "contradict": 0.9355135260802633,
+     "sim": 0.5180557679872851
+    },
+    {
+     "text": "Brazil’s European World Cup CurseAlso, another curse continued for Brazil.",
+     "entail": 0.0010526017788309247,
+     "contradict": 0.37089784617275995,
+     "sim": 0.4873043189417343
+    },
+    {
+     "text": "Due to this loss, Brazil achieved an unwanted first in the tournament after a span of 36 years.",
+     "entail": 0.0016069452354495741,
+     "contradict": 0.09001744719631698,
+     "sim": 0.46508041377640646
+    },
+    {
+     "text": "Since their last title win in 2002, Europe has been Brazil’s Achilles heel. © X/FIFA World CupThe Norway CurseThe Norway curse that has haunted Brazil also became a factor.",
+     "entail": 0.0016665736749866301,
+     "contradict": 0.02943558998595068,
+     "sim": 0.46407501430206216
+    },
+    {
+     "text": "This was Brazil’s 3rd loss to them and there have also been three draws but no victories.",
+     "entail": 0.0004143119080854873,
+     "contradict": 0.8552403843110936,
+     "sim": 0.42487343404339223
+    }
+   ]
+  },
+  {
+   "support": 0.00008743570041365041,
+   "refute": 0.011835399301462081,
+   "stance": "neutral",
+   "quote": "Spain are aiming for their first FIFA World Cup crown since 2010, while Lionel Messi's Argentina seek back-to-back titles.",
+   "quoteProb": 0.015780532401949442,
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "FIFA World Cup 2026 Final Free Live Telecast, Spain vs Argentina Final Live Streaming: When And Where To Watch",
+   "url": "https://sports.ndtv.com/fifa-world-cup-2026/fifa-world-cup-2026-final-free-live-telecast-spain-vs-argentina-final-live-streaming-when-and-where-to-watch-11792992",
+   "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+   "words": 344,
+   "maxSim": 0.4247991234804749,
+   "allSents": [
+    {
+     "text": "Spain are aiming for their first FIFA World Cup crown since 2010, while Lionel Messi's Argentina seek back-to-back titles.",
+     "entail": 0.00019267386233821755,
+     "contradict": 0.9864634114637039,
+     "sim": 0.4247991234804749
+    },
+    {
+     "text": "Spain defeated the Netherlands 1-0 after extra time to win their first-ever World Cup title in 2010.",
+     "entail": 0.00020875148014542103,
+     "contradict": 0.9881301374832647,
+     "sim": 0.4062679662208707
+    },
+    {
+     "text": "FIFA World Cup 2026 Final Free Live Telecast, Spain vs Argentina Final Live Streaming: When And Where To Watch",
+     "entail": 0.0001997294521151831,
+     "contradict": 0.9950749690655156,
+     "sim": 0.3421523248193839
+    },
+    {
+     "text": "FIFA World Cup Final Free Live Telecast, Spain vs Argentina Final Live Streaming© AFPFIFA World Cup Final Free Live Telecast, Spain vs Argentina Final Live Streaming:The World Cup final between Spain and Argentina will be played at the New York New Jersey Stadium on Sunday (local time).",
+     "entail": 0.0010427810806960933,
+     "contradict": 0.5422191169721744,
+     "sim": 0.3314429855772609
+    }
+   ]
+  },
+  {
+   "support": 0.000351835990079522,
+   "refute": 0.24901447500982057,
+   "stance": "neutral",
+   "quote": "With England vs Argentina and Spain vs France on the schedule, the FIFA World Cup 2026 is set for two heavyweight semifinal clashes featuring some of the biggest stars in world football.",
+   "quoteProb": 0.2988977744055725,
+   "read": true,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Four Giants, Two Spots: Spain vs France & England vs Argentina Set For FIFA World Cup 2026 Semifinals",
+   "url": "https://www.freepressjournal.in/sports/four-giants-two-spots-spain-vs-france-england-vs-argentina-set-for-fifa-world-cup-2026-semifinals",
+   "date": "Mon, 13 Jul 2026 07:00:00 GMT",
+   "words": 329,
+   "maxSim": 0.529120022243077,
+   "allSents": [
+    {
+     "text": "With England vs Argentina and Spain vs France on the schedule, the FIFA World Cup 2026 is set for two heavyweight semifinal clashes featuring some of the biggest stars in world football.",
+     "entail": 0.0005492498866843412,
+     "contradict": 0.8217495788437739,
+     "sim": 0.529120022243077
+    },
+    {
+     "text": "The FIFA World Cup 2026 has reached its business end, with the semifinal lineup now confirmed after a series of dramatic quarter-final encounters.",
+     "entail": 0.0007636150867253884,
+     "contradict": 0.9726009995939566,
+     "sim": 0.4506491285318587
+    },
+    {
+     "text": "Four Giants, Two Spots: Spain vs France & England vs Argentina Set For FIFA World Cup 2026 Semifinals",
+     "entail": 0.00021358518546137756,
+     "contradict": 0.9899777099864702,
+     "sim": 0.43192222512753264
+    }
+   ]
+  },
+  {
+   "support": 0.00010206646532345403,
+   "refute": 0.06125770381745335,
+   "stance": "neutral",
+   "quote": "In fact, Lamal will face Messi on July 19 in the FIFA World Cup 2026 final as defending champions Argentina take on Spain at the MetLife Stadium.",
+   "quoteProb": 0.08088058527723761,
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Mother of all coincidences! How ‘Number 19’ connects Lionel Messi, Lamine Yamal & FIFA World Cup 2026 final - Explained",
+   "url": "https://www.livemint.com/sports/football-news/mother-of-all-coincidences-how-number-19-connects-lionel-messi-lamine-yamal-fifa-world-cup-2026-final-explai-11784217681563.html",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 814,
+   "maxSim": 0.44504866238629476,
+   "allSents": [
+    {
+     "text": "In fact, Lamal will face Messi on July 19 in the FIFA World Cup 2026 final as defending champions Argentina take on Spain at the MetLife Stadium.",
+     "entail": 0.00023482640465376678,
+     "contradict": 0.9686814892138625,
+     "sim": 0.44504866238629476
+    },
+    {
+     "text": "Spain's Lamine Yamal (R) will face Argentina's Lionel Messi in the final of the FIFA World Cup 2026 final.",
+     "entail": 0.0003004890406195925,
+     "contradict": 0.9852939164353582,
+     "sim": 0.4207274152610453
+    },
+    {
+     "text": "The phrase once again came to life as Argentina set a Spanish date in the final of the FIFA World Cup 2026 on the night of July 19 at New York's MetLife Stadium.",
+     "entail": 0.00014049207860733967,
+     "contradict": 0.9925709235254274,
+     "sim": 0.4031334462877155
+    },
+    {
+     "text": "Mother of all coincidences! How ‘Number 19’ connects Lionel Messi, Lamine Yamal & FIFA World Cup 2026 final - Explained",
+     "entail": 0.00041811448757675856,
+     "contradict": 0.9884079358629191,
+     "sim": 0.36911220675389733
+    }
+   ]
+  },
+  {
+   "support": 0.00006551613187702842,
+   "refute": 0.045388059083911574,
+   "stance": "neutral",
+   "quote": "FIFA World Cup 2026: Spain vs Argentina on penalties?",
+   "quoteProb": 0.053503109252985806,
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "FIFA World Cup 2026: Spain vs Argentina on penalties? How the finalists have performed in shootouts and extra time",
+   "url": "https://www.olympics.com/en/news/fifa-world-cup-2026-spain-argentina-penalties-shootouts-extra-time?displayAsWebViewlight=true",
+   "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4361045813250748,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026: Spain vs Argentina on penalties?",
+     "entail": 0.00017141220889313946,
+     "contradict": 0.9966687399010159,
+     "sim": 0.4361045813250748
+    },
+    {
+     "text": "Ahead of the FIFA World Cup 2026 final, we look back at the historical records of the Spanish and Argentine national teams in matches decided by penalty shootouts and extra time.",
+     "entail": 0.00017188820709425145,
+     "contradict": 0.9810760270531562,
+     "sim": 0.4264346415557299
+    }
+   ]
+  },
+  {
+   "support": 0.0016223142347519797,
+   "refute": 0.7918827180547937,
+   "stance": "refutes",
+   "quote": "Brazil vs Japan, FIFA World Cup 2026, Round of 32: Brazil’s only loss to Japan came in their last meeting, when they surrendered a 2-0 lead in Tokyo last October.",
+   "quoteProb": 0.9207428190800605,
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Brazil vs Japan, FIFA World Cup 2026, Round of 32: BRA vs JPN probable lineups, head-to-head, players to watch",
+   "url": "https://www.moneycontrol.com/sports/football/fifa-world-cup-2026/brazil-vs-japan-fifa-world-cup-2026-round-of-32-bra-vs-jpn-probable-lineups-head-to-head-players-to-watch-article-13961133.html",
+   "date": "Mon, 29 Jun 2026 07:00:00 GMT",
+   "words": 496,
+   "maxSim": 0.6989618551220361,
+   "allSents": [
+    {
+     "text": "Brazil vs Japan, FIFA World Cup 2026, Round of 32: Brazil’s only loss to Japan came in their last meeting, when they surrendered a 2-0 lead in Tokyo last October.",
+     "entail": 0.0005265167645967052,
+     "contradict": 0.9901814196180343,
+     "sim": 0.6989618551220361
+    },
+    {
+     "text": "June 29, 2026 / 13:38 IST Brazil vs Japan, FIFA World Cup 2026, Round of 32: BRA vs JPN probable lineups, head-to-head, players to watch (AP Photo) Brazil vs Japan, FIFA World Cup 2026, Round of 32: The largest Japanese population outside the country lives in Brazil.",
+     "entail": 0.00192128722227025,
+     "contradict": 0.18996605651179135,
+     "sim": 0.6503660557882676
+    },
+    {
+     "text": "Brazil have not lost this early in a World Cup since Claudio Caniggia’s breakaway goal – created by Diego Maradona – sent them home in the round of 16 at Italia ’90.Neymar played a quarter hour against Scotland, but lacks the match fitness to start.",
+     "entail": 0.0009944282885191282,
+     "contradict": 0.8986028256208997,
+     "sim": 0.5553108637396988
+    },
+    {
+     "text": "Brazil vs Japan, FIFA World Cup 2026, Round of 32: BRA vs JPN probable lineups, head-to-head, players to watch",
+     "entail": 0.000863494664581573,
+     "contradict": 0.9769444075541316,
+     "sim": 0.5418638328925852
+    },
+    {
+     "text": "Zico’s involvement in the J-League as a player and later as national team coach strengthened the football ties, while Japanese football legend Kazuyoshi Miura played briefly for both Santos – Pele’s former club – and Palmeiras as a teenager.The Japanese have not lost in 10 matches and have beaten the likes of Brazil, Germany and England since the last World Cup.",
+     "entail": 0.00023845690203087315,
+     "contradict": 0.9833019339010213,
+     "sim": 0.3840258387066697
+    },
+    {
+     "text": "For Hajime Moriyasu, this will be a record eighth World Cup game in charge as Japan coach.",
+     "entail": 0.0006118374333874047,
+     "contradict": 0.8895073505629647,
+     "sim": 0.3416484564717859
+    }
+   ]
+  },
+  {
+   "support": 0.00011706242765992036,
+   "refute": 0.3194763762744942,
+   "stance": "neutral",
+   "quote": "FIFA World Cup 2026: Cristiano Ronaldo Creates History, Becomes First Player to Score in Six World Cups as Portugal Beat Uzbekistan 5-0",
+   "quoteProb": 0.4037629148655554,
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NewsX",
+   "title": "FIFA World Cup 2026: Cristiano Ronaldo Creates History, Becomes First Player to Score in Six World Cups as Portugal Beat Uzbekistan 5-0",
+   "url": "https://www.newsx.com/sports/fifa-world-cup-2026-cristiano-ronaldo-creates-history-becomes-first-player-to-score-in-six-world-cups-as-portugal-beat-uzbekistan-5-0-240044/",
+   "date": "Tue, 23 Jun 2026 07:00:00 GMT",
+   "words": 679,
+   "maxSim": 0.541766205443532,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026: Cristiano Ronaldo Creates History, Becomes First Player to Score in Six World Cups as Portugal Beat Uzbekistan 5-0",
+     "entail": 0.00010609074334911292,
+     "contradict": 0.9947659452674575,
+     "sim": 0.541766205443532
+    },
+    {
+     "text": "Also Read: FIFA World Cup 2026: Algeria Strike Twice From Corners To Script Comeback 2-1 Win Over Jordan in CaliforniaPragun is a passionate cricket follower and writer who deeply loves the game.",
+     "entail": 0.000306357683095946,
+     "contradict": 0.9927833781218579,
+     "sim": 0.44013030092042915
+    },
+    {
+     "text": "The Portuguese captain also became the first player in history to score in six different FIFA World Cup tournaments.",
+     "entail": 0.00042252398234657307,
+     "contradict": 0.02105868929749194,
+     "sim": 0.3827559614843645
+    },
+    {
+     "text": "Vaibhav Sooryavanshi Smashes 14 Sixes En Route To Fastest-Ever 28-Ball Century In 50-Over Cricket Against UAE | India A vs UAE FIFA World Cup 2026: Portugal scores twice in second halfUzbekistan struggled to threaten Portugal after the break, with Eldor Shomurodov’s effort over the crossbar being one of their few chances.",
+     "entail": 0.00014625978125246353,
+     "contradict": 0.9965613459513014,
+     "sim": 0.36367081068471846
+    },
+    {
+     "text": "The convincing victory earned Portugal three important points and boosted their goal difference ahead of their final group-stage match.Portugal vs Uzbekistan: Cristiano Ronaldo breaks multiple recordsRonaldo’s brace also helped him become Portugal’s all-time leading World Cup scorer with 10 goals, surpassing the nine-goal mark set by Eusebio.",
+     "entail": 0.0009087098478819374,
+     "contradict": 0.513478659373151,
+     "sim": 0.33862334698048446
+    }
+   ]
+  },
+  {
+   "support": 0.000298013667209393,
+   "refute": 0.3730920366159086,
+   "stance": "neutral",
+   "quote": "LIVE BLOG Updated 20 July 2026 at 04:04 IST FIFA World Cup 2026 Final Highlights: Spain have defeated Argentina 1-0 to lift their 2nd FIFA World Cup title at MetLife Stadium.",
+   "quoteProb": 0.3885961330665271,
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "republicworld",
+   "title": "Spain vs Argentina, FIFA World Cup 2026 Final Highlights: Spain Lift 2nd World Cup Title, Beat Argentina 1-0 At MetLife Stadium",
+   "url": "https://www.republicworld.com/sports/football/fifa-world-cup-2026-final-spain-vs-argentina-live-score-updates-metlife-stadium-lamine-yamal-lionel-messi-spa-vs-arg-lineups-donald-trump-highlights-live-news-2026-07-19-132815",
+   "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+   "words": 160,
+   "maxSim": 0.5443859121294105,
+   "allSents": [
+    {
+     "text": "LIVE BLOG Updated 20 July 2026 at 04:04 IST FIFA World Cup 2026 Final Highlights: Spain have defeated Argentina 1-0 to lift their 2nd FIFA World Cup title at MetLife Stadium.",
+     "entail": 0.0002070070989619558,
+     "contradict": 0.9372350769005906,
+     "sim": 0.5443859121294105
+    },
+    {
+     "text": "FIFA World Cup 2026 Final Live Score & Updates | Image: Republic FIFA World Cup 2026 Final Highlights: Ferran Torres' goal at the stroke of the 106th minute proved to be the decider as Spain defeated Argentina 1-0 in the FIFA World Cup 2026 final at MetLife Stadium.",
+     "entail": 0.00013241380042586638,
+     "contradict": 0.9939222755354392,
+     "sim": 0.5185730238578625
+    },
+    {
+     "text": "19 July 2026 at 23:38 IST FIFA World Cup 2026 Final Live Score & Updates: History awaits Spain If Spain lift the trophy at MetLife Stadium, they would be the first nation to hold both Men's and Women's FIFA World Cup title at the same time.",
+     "entail": 0.0005152493156340092,
+     "contradict": 0.03622754233147599,
+     "sim": 0.493687892771816
+    },
+    {
+     "text": "Spain vs Argentina, FIFA World Cup 2026 Final Highlights: Spain Lift 2nd World Cup Title, Beat Argentina 1-0 At MetLife Stadium",
+     "entail": 0.00012856601578320256,
+     "contradict": 0.9874026046921679,
+     "sim": 0.48948606871321315
+    },
+    {
+     "text": "FIFA World Cup 2026 Final Highlights: Kylian Mbappé has now claimed his 2nd consecutive FIFA World Cup golden boot.",
+     "entail": 0.000600253694965503,
+     "contradict": 0.9865242992311978,
+     "sim": 0.476270790477528
+    }
+   ]
+  },
+  {
+   "support": 0.00030791499908150487,
+   "refute": 0.2491626538782703,
+   "stance": "neutral",
+   "quote": "The latest fixture among them was played four years back when Les Bleus saw off the Atlas Lions in 2022 FIFA World Cup Semifinal.France wins: 4Morocco wins: 0Draws: 2France vs Morocco, FIFA World Cup: Players to watchMichael Olise: Olise has been the creative playmaker for France in the 2026 World Cup.",
+   "quoteProb": 0.2828529624558455,
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "France vs Morocco, FIFA World Cup: FRA vs MAR quarter-final probable lineup, head-to-head, players to watch",
+   "url": "https://www.moneycontrol.com/sports/football/fifa-world-cup-2026/france-vs-morocco-fifa-world-cup-fra-vs-mar-quarter-final-probable-lineup-head-to-head-players-to-watch-article-13969921.html",
+   "date": "Sun, 05 Jul 2026 07:00:00 GMT",
+   "words": 537,
+   "maxSim": 0.5059910745419917,
+   "allSents": [
+    {
+     "text": "The latest fixture among them was played four years back when Les Bleus saw off the Atlas Lions in 2022 FIFA World Cup Semifinal.France wins: 4Morocco wins: 0Draws: 2France vs Morocco, FIFA World Cup: Players to watchMichael Olise: Olise has been the creative playmaker for France in the 2026 World Cup.",
+     "entail": 0.000540651203122722,
+     "contradict": 0.9867987949762893,
+     "sim": 0.5059910745419917
+    },
+    {
+     "text": "July 09, 2026 / 14:45 IST France vs Morocco, FIFA World Cup: FRA vs MAR quarter-final probable lineup, head-to-head, players to watch (Reuters Photos) France vs Morocco, FIFA World Cup: France and Morocco meet again on the biggest stage of them all in football, this time in the FIFA World Cup 2026 quarter-finals with a place in the last four at stake.",
+     "entail": 0.0005357205436065843,
+     "contradict": 0.7281503316308353,
+     "sim": 0.4810142116452234
+    },
+    {
+     "text": "France vs Morocco, FIFA World Cup: Kylian Mbappe has a goal contribution in every match among all five games (AP Photo)France vs Morocco: Head-to-HeadFrance and Morocco have played each other 6 times in men's international football.",
+     "entail": 0.0005580709323889184,
+     "contradict": 0.7437996682981732,
+     "sim": 0.3555891541315536
+    },
+    {
+     "text": "France vs Morocco, FIFA World Cup: Seven goals and two assists.",
+     "entail": 0.00039022290512113583,
+     "contradict": 0.9808720922420292,
+     "sim": 0.3417061822333442
+    },
+    {
+     "text": "The French captain is leading the team from the front.Brahim Diaz: The Real Madrid player has four assists in five games in this FIFA World Cup, second highest in the tournament after Michael Olise.",
+     "entail": 0.00023237410896455413,
+     "contradict": 0.9824520615140365,
+     "sim": 0.3350009405166895
+    }
+   ]
+  },
+  {
+   "support": 0.0011270741019658646,
+   "refute": 0.37160555563587305,
+   "stance": "neutral",
+   "quote": "Brazil vs Norway Highlights, FIFA World Cup 2026 Round Of 16: Brazil Knocked Out Of World Cup, Haaland Leads Norway To History | BRA 1-2 NOR",
+   "quoteProb": 0.49547407418116407,
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Brazil vs Norway Highlights, FIFA World Cup 2026 Round Of 16: Brazil Knocked Out Of World Cup, Haaland Leads Norway To History | BRA 1-2 NOR",
+   "url": "https://sports.ndtv.com/fifa-world-cup-2026/brazil-vs-norway-fifa-world-cup-round-of-16-bra-vs-nor-live-score-live-streaming-football-neymar-vinicius-jr-erling-haaland-11731109",
+   "date": "Sun, 05 Jul 2026 07:00:00 GMT",
+   "words": 156,
+   "maxSim": 0.5695001471884734,
+   "allSents": [
+    {
+     "text": "Brazil vs Norway Highlights, FIFA World Cup 2026 Round Of 16: Brazil Knocked Out Of World Cup, Haaland Leads Norway To History | BRA 1-2 NOR",
+     "entail": 0.0005938589430871293,
+     "contradict": 0.9942613773279927,
+     "sim": 0.5695001471884734
+    },
+    {
+     "text": "NORWAY WIN, BRAZIL OUT!06 Jul 2026, 03:35 AMPENALTY for Brazil; Neymar GOAL!06 Jul 2026, 03:26 AMGOAL!",
+     "entail": 0.00397195890257,
+     "contradict": 0.6670182746245443,
+     "sim": 0.41898903496237355
+    },
+    {
+     "text": "BRA 0-0 NOR06 Jul 2026, 02:20 AMTerrific save by Alisson!06 Jul 2026, 02:02 AMHuge chance for Brazil, huge save!06 Jul 2026, 01:46 AMBrazil MISS PENALTY!06 Jul 2026, 01:35 AMNorway goal ruled out, OFFSIDE!06 Jul 2026, 01:31 AMKICK OFF!06 Jul 2026, 00:53 AMVinicius Jr vs Erling Haaland06 Jul 2026, 00:21 AMNorway starting XI06 Jul 2026, 00:13 AMCan Brazil end 38-year curse?06 Jul 2026, 00:12 AMBrazil vs Norway, Round of 16!",
+     "entail": 0.0009814405150472508,
+     "contradict": 0.9432843016446615,
+     "sim": 0.3714399041930025
+    }
+   ]
+  },
+  {
+   "support": 0.000058208557963469165,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Why India are not playing FIFA ASEAN Cup 2026.",
+   "quoteProb": 0.00006533302086051085,
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Why India are not playing FIFA ASEAN Cup 2026",
+   "url": "https://www.olympics.com/en/news/indian-football-team-asean-cup-2026-withdrawal",
+   "date": "Thu, 13 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36099473642235874,
+   "allSents": [
+    {
+     "text": "Why India are not playing FIFA ASEAN Cup 2026.",
+     "entail": 0.0003748939440091856,
+     "contradict": 0.9914475049915775,
+     "sim": 0.36099473642235874
+    },
+    {
+     "text": "The friendly against Brazil at Kolkata’s Salt Lake Stadium, confirmed last month, created a scheduling conflict with the FIFA ASEAN Cup, resulting in India’s withdrawal.",
+     "entail": 0.00033061482205519276,
+     "contradict": 0.7567318920570733,
+     "sim": 0.3389949523895459
+    }
+   ]
+  },
+  {
+   "support": 0.000391885239460438,
+   "refute": 0.0030485933919457723,
+   "stance": "neutral",
+   "quote": "Which footballers have won both the men's FIFA World Cup and an Olympic gold medal?.",
+   "quoteProb": 0.0040647911892610295,
+   "read": false,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Which footballers have won both the men's FIFA World Cup and an Olympic gold medal?",
+   "url": "https://www.olympics.com/en/news/champions-fifa-world-cup-olympic-gold-medal-football-men",
+   "date": "Tue, 16 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4643774564409153,
+   "allSents": [
+    {
+     "text": "Which footballers have won both the men's FIFA World Cup and an Olympic gold medal?.",
+     "entail": 0.0010685405807923118,
+     "contradict": 0.027478757337115113,
+     "sim": 0.4643774564409153
+    },
+    {
+     "text": "The histories of the FIFA World Cup and the Olympic Games are intertwined.",
+     "entail": 0.0003432708814090903,
+     "contradict": 0.012934001462899738,
+     "sim": 0.3632369015160586
+    }
+   ]
+  },
+  {
+   "support": 0.00013772636452541733,
+   "refute": 0.00013902930161122803,
+   "stance": "neutral",
+   "quote": "World Cup winners list: Which countries have taken sport's ultimate crown?.",
+   "quoteProb": 0.00018537240214830405,
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "World Cup winners list: Which countries have taken sport's ultimate crown?",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQzhnVTVGa2MzeDhNcTUtV0JkN2hLcVpuTG1YWWZ0OTdZZ2FTazNwYXhRWXFTT2o0blZQTGtrdGkxV2tRZEk1cnhYUW1temlhc1V4bVQyQjZvWnRZUXJBdEtzSHgzbVJSbXZqYTBBM1hQRS1MbkZXNFM2THE4ekFDRFY1NzFFZE93?oc=5",
+   "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.42736144599201026,
+   "allSents": [
+    {
+     "text": "World Cup winners list: Which countries have taken sport's ultimate crown?.",
+     "entail": 0.0005046448942580844,
+     "contradict": 0.007554456108874431,
+     "sim": 0.42736144599201026
+    }
+   ]
+  },
+  {
+   "support": 0.0015888715710896686,
+   "refute": 0.731803095073764,
+   "stance": "refutes",
+   "quote": "2022 (Qatar) Widely regarded as one of the greatest FIFA World Cup finals ever played, Argentina defeated France on penalties after an extraordinary 3-3 draw following extra time in Lusail.",
+   "quoteProb": 0.7679293972709978,
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Business Standard",
+   "title": "1930 to 2026: Check full list of FIFA World Cup winners and runners-up",
+   "url": "https://www.business-standard.com/sports/fifa-world-cup/1930-to-2026-check-full-list-of-fifa-world-cup-winners-and-runners-up-126071900519_1.html",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 1736,
+   "maxSim": 0.6521663207185541,
+   "allSents": [
+    {
+     "text": "2022 (Qatar) Widely regarded as one of the greatest FIFA World Cup finals ever played, Argentina defeated France on penalties after an extraordinary 3-3 draw following extra time in Lusail.",
+     "entail": 0.001022543374296504,
+     "contradict": 0.9923007715687511,
+     "sim": 0.6521663207185541
+    },
+    {
+     "text": "2002 (South Korea and Japan) Brazil returned to the summit of world football by defeating Germany 2-0 in Yokohama to claim a record fifth FIFA World Cup title.",
+     "entail": 0.001850160287706371,
+     "contradict": 0.9138332967698983,
+     "sim": 0.6246623352483422
+    },
+    {
+     "text": "1970 (Mexico) Brazil claimed a record third FIFA World Cup title by defeating Italy 4-1 in Mexico City, earning permanent ownership of the Jules Rimet Trophy.",
+     "entail": 0.0006317182322013145,
+     "contradict": 0.99151039384509,
+     "sim": 0.6005938534579123
+    },
+    {
+     "text": "1962 (Chile) Brazil successfully defended the FIFA World Cup by beating Czechoslovakia 3-1 in Santiago despite playing much of the tournament without injured star Pelé.",
+     "entail": 0.001158431074772923,
+     "contradict": 0.9845427479248157,
+     "sim": 0.5972371745802463
+    },
+    {
+     "text": "2014 (Brazil) Germany defeated Argentina 1-0 after extra time at the Maracanã Stadium to claim their fourth FIFA World Cup title.",
+     "entail": 0.0009100602094682584,
+     "contradict": 0.9708207451564153,
+     "sim": 0.5752933578699206
+    },
+    {
+     "text": "1930 to 2026: Check full list of FIFA World Cup winners and runners-up",
+     "entail": 0.0015607774625084115,
+     "contradict": 0.023175041494030768,
+     "sim": 0.5706267426973267
+    },
+    {
+     "text": "Brazil became only the second nation after Italy to retain the World Cup title.",
+     "entail": 0.0008820442825017314,
+     "contradict": 0.09286466222249266,
+     "sim": 0.5655163128875835
+    }
+   ]
+  },
+  {
+   "support": 0.0006827741665520753,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "News sports football India To Face Brazil In International Friendly Match In Kolkata On October 3Last Updated:July 30, 2026, 21:40 ISTThe Indian men's football team will face Brazil in a FIFA international friendly at Salt Lake Stadium in Kolkata on October 3Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?India to face Brazil in men's international friendly match on October 3 in Kolkata.",
+   "quoteProb": 0.0008545057213333474,
+   "read": true,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "India To Face Brazil In International Friendly Match In Kolkata On October 3",
+   "url": "https://www.news18.com/sports/football/india-to-face-brazil-in-fifa-mens-international-friendly-match-on-october-3-in-kolkata-10243536.html",
+   "date": "Thu, 30 Jul 2026 07:00:00 GMT",
+   "words": 607,
+   "maxSim": 0.3952130903159188,
+   "allSents": [
+    {
+     "text": "(Picture Credit: AP)The Indian men’s football team will face Brazil in a FIFA international friendly at Salt Lake Stadium in Kolkata on October 3.",
+     "entail": 0.0006160164067596123,
+     "contradict": 0.28718889431500005,
+     "sim": 0.3952130903159188
+    },
+    {
+     "text": "News sports football India To Face Brazil In International Friendly Match In Kolkata On October 3Last Updated:July 30, 2026, 21:40 ISTThe Indian men's football team will face Brazil in a FIFA international friendly at Salt Lake Stadium in Kolkata on October 3Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?India to face Brazil in men's international friendly match on October 3 in Kolkata.",
+     "entail": 0.00718148423798509,
+     "contradict": 0.020764455688087477,
+     "sim": 0.34164556971172627
+    }
+   ]
+  },
+  {
+   "support": 0.00011839994216415273,
+   "refute": 0.0002323242697881302,
+   "stance": "neutral",
+   "quote": "The Ultimate Stage: Teams That Reached Consecutive World Cup Finals.",
+   "quoteProb": 0.0003097656930508403,
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportscape Magazine",
+   "title": "The Ultimate Stage: Teams That Reached Consecutive World Cup Finals",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGVwcVFoNVJGVVgxUkhVRmg3dGg0Nm5JZzFTZ2p0VEhqYXMxbTU1VUFoejNDdE91NzVKUjE4NFkyU2Fuek4wZi1sR3JCczZScmF1RDNtZ3lNR1pXeUJZZXFndEU5WThxbUtxRHN3a3RVRFZnMmVXQkhqeUZabEZpYUVpWmZYSkNiSTM5eHV1S2sxUQ?oc=5",
+   "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4369441557372662,
+   "allSents": [
+    {
+     "text": "The Ultimate Stage: Teams That Reached Consecutive World Cup Finals.",
+     "entail": 0.00040347327015018684,
+     "contradict": 0.0054844696517316995,
+     "sim": 0.4369441557372662
+    }
+   ]
+  },
+  {
+   "support": 0.00007243310718633128,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Emotional Truths on Neymar Retirement from Brazil After 16 Years. ![Neymar retirement from Brazil national team after World Cup 2026](https://ikona.telesurenglish.net/content/uploads/2026/07/rss-efe8a8b83cf8faa1687f764c2b1caa58aa0aa57df92w-696x464-1.jpg.webp) **Neymar retirement ends a 16-year Brazil career with 80 goals, 130 caps, and a complex legacy after the World Cup 2026 exit.** **Related:** [Top House Democrat Launches Investigation Into …",
+   "quoteProb": 0.0000965774762484417,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!latam",
+   "title": "Emotional Truths on Neymar Retirement from Brazil After 16 Years",
+   "url": "https://news.abolish.capital/post/68095",
+   "date": "2026-07-29T19:41:28.027419Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.3755286393873968,
+   "allSents": [
+    {
+     "text": "Emotional Truths on Neymar Retirement from Brazil After 16 Years. ![Neymar retirement from Brazil national team after World Cup 2026](https://ikona.telesurenglish.net/content/uploads/2026/07/rss-efe8a8b83cf8faa1687f764c2b1caa58aa0aa57df92w-696x464-1.jpg.webp) **Neymar retirement ends a 16-year Brazil career with 80 goals, 130 caps, and a complex legacy after the World Cup 2026 exit.** **Related:** [Top House Democrat Launches Investigation Into …",
+     "entail": 0.0004475403894617892,
+     "contradict": 0.9177739496262927,
+     "sim": 0.3755286393873968
+    }
+   ]
+  },
+  {
+   "support": 0.0005963196675995426,
+   "refute": 0.002071282177435508,
+   "stance": "neutral",
+   "quote": "World Cup Juggernauts Reflect Global Power Imbalances. ![](https://ikona.telesurenglish.net/content/uploads/2026/06/cnne-527761-datomundialista-paises-que-han-ganado-el-trofeo-en-el-mundial-3-1024x576.jpg.webp) ***European institutional wealth contrasts with Brazil’s street-born creativity amid a corporate takeover of the people’s game*** The FIFA [World Cup](https://www.telesurenglish.net/messi-equals-world-cup-goals-record/) is often presented…",
+   "quoteProb": 0.0027617095699140107,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!latam",
+   "title": "World Cup Juggernauts Reflect Global Power Imbalances",
+   "url": "https://news.abolish.capital/post/57895",
+   "date": "2026-06-18T19:20:18.889739Z",
+   "score": 0,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.4657270457389212,
+   "allSents": [
+    {
+     "text": "World Cup Juggernauts Reflect Global Power Imbalances. ![](https://ikona.telesurenglish.net/content/uploads/2026/06/cnne-527761-datomundialista-paises-que-han-ganado-el-trofeo-en-el-mundial-3-1024x576.jpg.webp) ***European institutional wealth contrasts with Brazil’s street-born creativity amid a corporate takeover of the people’s game*** The FIFA [World Cup](https://www.telesurenglish.net/messi-equals-world-cup-goals-record/) is often presented…",
+     "entail": 0.0016791617222504931,
+     "contradict": 0.0181186616713575,
+     "sim": 0.4657270457389212
+    }
+   ]
+  },
+  {
+   "support": 0.00008111482536473165,
+   "refute": 0.15802493269865853,
+   "stance": "neutral",
+   "quote": "Brazil with a population of 214 million has never won a Nobel Prize😂😂😭😭🫵. [removed]",
+   "quoteProb": 0.21069991026487803,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/Brazil",
+   "title": "Brazil with a population of 214 million has never won a Nobel Prize😂😂😭😭🫵",
+   "url": "https://www.reddit.com/r/Brazil/comments/1y3cz5f/brazil_with_a_population_of_214_million_has_never/",
+   "date": "2026-11-23T08:22:25.000Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.4841024448648277,
+   "allSents": [
+    {
+     "text": "Brazil with a population of 214 million has never won a Nobel Prize😂😂😭😭🫵. [removed]",
+     "entail": 0.00020561152893977639,
+     "contradict": 0.9860774142507944,
+     "sim": 0.4841024448648277
+    }
+   ]
+  }
+ ]
+}

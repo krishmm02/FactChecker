@@ -1,0 +1,3499 @@
+{
+ "id": "t16",
+ "claim": "Did the WHO declare COVID-19 a pandemic in March 2020?",
+ "label": true,
+ "ms": 50749,
+ "verdict": "MOSTLY_TRUE",
+ "truth_score": 66,
+ "confidence": 64,
+ "counts": {
+  "read": 34,
+  "words": 31874,
+  "sentences": 275,
+  "supports": 19,
+  "refutes": 7,
+  "neutral": 56
+ },
+ "statement": "the WHO declared COVID-19 a pandemic in March 2020",
+ "units": [
+  {
+   "support": 0.045673207659862276,
+   "refute": 0.008607293040429852,
+   "stance": "neutral",
+   "quote": "It was on the evening of March 11, five years ago, that the Covid-19 outbreak was declared a global pandemic.A harrowing time when a microscopic entity brought humankind’s relentless pursuit of progress to an abrupt halt.What began as a cluster of mysterious fever cases in Wuhan, China, soon spiralled into a devastating global crisis of unprecedented scale.",
+   "quoteProb": 0.053448716596449605,
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "Reflecting on the pandemic: Five years since Covid-19 was declared a global crisis",
+   "url": "https://www.newindianexpress.com/states/kerala/2025/Mar/13/reflecting-on-the-pandemic-five-years-since-covid-19-was-declared-a-global-crisis",
+   "date": "Wed, 12 Mar 2025 20:47:00 GMT",
+   "words": 646,
+   "maxSim": 0.783772377805254,
+   "allSents": [
+    {
+     "text": "Reflecting on the pandemic: Five years since Covid-19 was declared a global crisis",
+     "entail": 0.022346680850100296,
+     "contradict": 0.011166365200868307,
+     "sim": 0.783772377805254
+    },
+    {
+     "text": "It was on the evening of March 11, five years ago, that the Covid-19 outbreak was declared a global pandemic.A harrowing time when a microscopic entity brought humankind’s relentless pursuit of progress to an abrupt halt.What began as a cluster of mysterious fever cases in Wuhan, China, soon spiralled into a devastating global crisis of unprecedented scale.",
+     "entail": 0.053448716596449605,
+     "contradict": 0.000930076559114485,
+     "sim": 0.7310820894683558
+    },
+    {
+     "text": "(Source: Union health ministry dashboard) 72,139 Covid-19 deaths in Kerala: (Union health ministry dashboard)8,526 Ernakulam",
+     "entail": 0.003467899115654308,
+     "contradict": 0.005868073182346086,
+     "sim": 0.4378265869583952
+    },
+    {
+     "text": "Covid-positive students writing an SSLC exam at a specially designated hall in ThiruvananthapuramFile photo | Vincent PulickalUpdated on: 13 Mar 2025, 3:46 am3 min readKOCHI: Pause for a moment.",
+     "entail": 0.02959355661988861,
+     "contradict": 0.13169091495227242,
+     "sim": 0.34969978889265546
+    },
+    {
+     "text": "If the pandemic taught us anything, it was the fragility of life, the power of community, and the need to pause, reflect, and cherish the ordinary moments we once took for granted.",
+     "entail": 0.0026481861295214,
+     "contradict": 0.0008012077694852337,
+     "sim": 0.3429578668364651
+    }
+   ]
+  },
+  {
+   "support": 0.07305305829696374,
+   "refute": 0.681687819891901,
+   "stance": "refutes",
+   "quote": "March 11, 2024 marks four years since the World Health Organization (WHO) declared the outbreak of a novel coronavirus (SARS-CoV-2) a pandemic, better known as COVID-19.",
+   "quoteProb": 0.8356241986806131,
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "downtoearth.org.in",
+   "title": "COVID-19 was declared a pandemic 4 years ago: Take a look at the virus’ journey and global response to it",
+   "url": "https://www.downtoearth.org.in/health/covid-19-was-declared-a-pandemic-4-years-ago-take-a-look-at-the-virus-journey-and-global-response-to-it-94941",
+   "date": "Sun, 10 Mar 2024 23:06:00 GMT",
+   "words": 601,
+   "maxSim": 0.7841357198651019,
+   "allSents": [
+    {
+     "text": "COVID-19 was declared a pandemic 4 years ago: Take a look at the virus’ journey and global response to it",
+     "entail": 0.01167605126408088,
+     "contradict": 0.0009811574063810884,
+     "sim": 0.7841357198651019
+    },
+    {
+     "text": "March 11, 2024 marks four years since the World Health Organization (WHO) declared the outbreak of a novel coronavirus (SARS-CoV-2) a pandemic, better known as COVID-19.",
+     "entail": 0.09351206064125801,
+     "contradict": 0.8356241986806131,
+     "sim": 0.7715520194519117
+    },
+    {
+     "text": "Worldwide, 774.8 million COVID-19 cases have been reported, as of February 25, 2024, according to the WHO.",
+     "entail": 0.004198361066805151,
+     "contradict": 0.06188461758676439,
+     "sim": 0.5692072757541451
+    },
+    {
+     "text": "This marked the end of a profoundly challenging and distressing chapter in human history.As of March 11, 2024, India has 1,158 active COVID-19 cases and 533,510 people have died over the last four years, according to Union ministry of health and family welfare.",
+     "entail": 0.0015982922400029672,
+     "contradict": 0.7294204598939905,
+     "sim": 0.5104328966414187
+    },
+    {
+     "text": "Since then, millions of infections and fatalities have occurred around the world.Let’s take an overview of the pandemic:December 31, 2019: In the city of Wuhan, located in China’s Hubei Province, a group of patients started exhibiting symptoms of an unusual pneumonia-like illness that proved resistant to conventional treatments.",
+     "entail": 0.0006022149842591064,
+     "contradict": 0.25470615898200843,
+     "sim": 0.4254304813084468
+    }
+   ]
+  },
+  {
+   "support": 0.9807138984547255,
+   "refute": 0.0028391722183072742,
+   "stance": "supports",
+   "quote": "The World Health Organization (WHO) on March 11, 2020, declared the novel coronavirus (COVID-19) outbreak a global pandemic.",
+   "quoteProb": 0.993278314521758,
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "On this day, WHO declared the novel COVID-19 a global pandemic",
+   "url": "https://www.freepressjournal.in/world/on-this-day-who-declared-the-novel-covid-19-a-global-pandemic",
+   "date": "Fri, 10 Mar 2023 02:53:00 GMT",
+   "words": 225,
+   "maxSim": 0.9002760909760202,
+   "allSents": [
+    {
+     "text": "The World Health Organization (WHO) declared COVID-19 a pandemic in March 2020 due to the epidemic growth in the number of affected persons.However now, mass vaccinations across the globe have lowered the risk of mortality due to the disease.",
+     "entail": 0.9430206502536278,
+     "contradict": 0.0007677729275127758,
+     "sim": 0.9002760909760202
+    },
+    {
+     "text": "The World Health Organization (WHO) on March 11, 2020, declared the novel coronavirus (COVID-19) outbreak a global pandemic.",
+     "entail": 0.993278314521758,
+     "contradict": 0.0003619588630354616,
+     "sim": 0.871060582159968
+    },
+    {
+     "text": "On this day, WHO declared the novel COVID-19 a global pandemic",
+     "entail": 0.8434000924000379,
+     "contradict": 0.0005939471132995284,
+     "sim": 0.8251455072880479
+    },
+    {
+     "text": "At a news briefing in 2020, WHO Director-General, Dr Tedros Adhanom Ghebreyesus, noted that the number of COVID-19 cases outside China increased 13-fold in 2 weeks and the number of countries with cases increased threefold.What is COVID-19?Coronavirus disease (COVID-19) is an infectious disease caused by the SARS-CoV-2 virus.",
+     "entail": 0.00197445102188026,
+     "contradict": 0.005018801013778906,
+     "sim": 0.6309849726387816
+    }
+   ]
+  },
+  {
+   "support": 0.6493783507879813,
+   "refute": 0.0011021119399208274,
+   "stance": "supports",
+   "quote": "WHO declared COVID-19 a pandemic on this day: As India continues to battle outbreak bravely, here are 8 times country faced severe health crisis",
+   "quoteProb": 0.8421119795024687,
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "WHO declared COVID-19 a pandemic on this day: As India continues to battle outbreak bravely, here are 8 times country faced severe health crisis",
+   "url": "https://www.financialexpress.com/business/healthcare-who-declared-covid-19-a-pandemic-on-this-day-as-india-continues-to-battle-outbreak-bravely-here-are-8-times-country-faced-severe-health-crisis-3005757/",
+   "date": "Sat, 11 Mar 2023 01:34:00 GMT",
+   "words": 783,
+   "maxSim": 0.7252976068111324,
+   "allSents": [
+    {
+     "text": "WHO declared COVID-19 a pandemic on this day: As India continues to battle outbreak bravely, here are 8 times country faced severe health crisis",
+     "entail": 0.8421119795024687,
+     "contradict": 0.0007066323031923638,
+     "sim": 0.7252976068111324
+    },
+    {
+     "text": "On March 11 three years ago, the world was officially in the new age of pandemic with COVID-19.",
+     "entail": 0.07117746464451881,
+     "contradict": 0.0011835973975874827,
+     "sim": 0.65606705178272
+    },
+    {
+     "text": "COVID-19, which is reported to have emerged from China’s Wuhan, has hit every society on the earth grievously.",
+     "entail": 0.0014048005863527104,
+     "contradict": 0.002116324424137107,
+     "sim": 0.5364107662820133
+    },
+    {
+     "text": "COVID-19, which is reported to have emerged from China's Wuhan, has hit every society on the earth grievously.",
+     "entail": 0.0014892487537880566,
+     "contradict": 0.0014796694449718598,
+     "sim": 0.5321061974376297
+    },
+    {
+     "text": "It was a severe respiratory disease similar to Covid-19.",
+     "entail": 0.0016022407739033203,
+     "contradict": 0.003430602191336215,
+     "sim": 0.5213549926592256
+    },
+    {
+     "text": "The rampant spread of the coronavirus around the world forced people to go under lockdown– perceived to be the only method to check the spread of Covid pandemic.",
+     "entail": 0.010487910234214774,
+     "contradict": 0.0025266329917797274,
+     "sim": 0.5099156597592369
+    },
+    {
+     "text": "A pandemic is an outbreak of disease which spreads across the world, affecting more lives of people than an endemic.",
+     "entail": 0.0014981838580480763,
+     "contradict": 0.00093454753475516,
+     "sim": 0.4868111995543278
+    }
+   ]
+  },
+  {
+   "support": 0.01688078685638273,
+   "refute": 0.3729469763730801,
+   "stance": "neutral",
+   "quote": "\"Digital contact tracing for the Covid-19 epidemic: a business and human rights perspective,\" June 2020.",
+   "quoteProb": 0.494975490722868,
+   "read": false,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Business & Human Rights Resource Centre",
+   "title": "New Report analyses human rights implications of contact tracing software used during the COVID-19 pandemic",
+   "url": "https://www.business-humanrights.org/en/latest-news/new-report-analyses-human-rights-implications-of-contact-tracing-software-used-during-the-covid-19-pandemic/",
+   "date": "Thu, 04 Jun 2020 17:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.8091131074481547,
+   "allSents": [
+    {
+     "text": "On 11 March 2020, with over 294,000 cases worldwide, Covid-19 was declared ...",
+     "entail": 0.018833743939676597,
+     "contradict": 0.00043462056894013733,
+     "sim": 0.8091131074481547
+    },
+    {
+     "text": "\"Digital contact tracing for the Covid-19 epidemic: a business and human rights perspective,\" June 2020.",
+     "entail": 0.0027467833533626924,
+     "contradict": 0.9231596094473014,
+     "sim": 0.5808526258051556
+    },
+    {
+     "text": "New Report analyses human rights implications of contact tracing software used during the COVID-19 pandemic.",
+     "entail": 0.015933462818003157,
+     "contradict": 0.016857006561639725,
+     "sim": 0.5421112413753921
+    }
+   ]
+  },
+  {
+   "support": 0.014133355748641507,
+   "refute": 0.05900103907045873,
+   "stance": "neutral",
+   "quote": "Are Indians Prepared For The Next Big Pandemic? What Lessons Long Covid Teach Us",
+   "quoteProb": 0.07814564744117178,
+   "read": true,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Are Indians Prepared For The Next Big Pandemic? What Lessons Long Covid Teach Us",
+   "url": "https://www.news18.com/india/are-indians-prepared-for-the-next-big-pandemic-what-lessons-long-covid-teach-us-9434373.html",
+   "date": "Fri, 11 Jul 2025 02:07:00 GMT",
+   "words": 1234,
+   "maxSim": 0.5746093945874011,
+   "allSents": [
+    {
+     "text": "Are Indians Prepared For The Next Big Pandemic? What Lessons Long Covid Teach Us",
+     "entail": 0.021831281261382663,
+     "contradict": 0.1516317575326818,
+     "sim": 0.5746093945874011
+    },
+    {
+     "text": "The WHO reports that only 60% of countries have updated their pandemic plans since 2020.",
+     "entail": 0.0006999923599279187,
+     "contradict": 0.0023610232723596937,
+     "sim": 0.552407238177947
+    },
+    {
+     "text": "The WHO reports only 60% of countries have updated their pandemic plans since 2020.",
+     "entail": 0.0007863803723655178,
+     "contradict": 0.0029453707471520686,
+     "sim": 0.5283322817638019
+    },
+    {
+     "text": "About 30% report post-Covid mental health challenges — often without access to support systems.And while India’s pulse polio campaign once set a global standard for outreach, similar efforts for long Covid or pandemic preparedness are lacking.",
+     "entail": 0.0021861362227136674,
+     "contradict": 0.007745814939337814,
+     "sim": 0.46667216096251707
+    },
+    {
+     "text": "These ongoing symptoms, from fatigue and brain fog to breathing and heart issues, serve as a wake-up call: India may have tackled the immediate crisis, but are we prepared for the next one?According to a 2024 study published in the Indian Journal of Medical Research, around 7% of Covid cases in India develop into long Covid.",
+     "entail": 0.0005499556913184942,
+     "contradict": 0.011855016039769083,
+     "sim": 0.45965951508784514
+    },
+    {
+     "text": "News india Are Indians Prepared For The Next Big Pandemic?",
+     "entail": 0.024517506861542082,
+     "contradict": 0.008243266680316061,
+     "sim": 0.45173051768875244
+    },
+    {
+     "text": "Tackle Social Stigma: Launching nationwide awareness drives on the seriousness and legitimacy of chronic post-viral conditions like long Covid can improve diagnosis and treatment.",
+     "entail": 0.012229461423746656,
+     "contradict": 0.016316569835259438,
+     "sim": 0.4473060174042804
+    }
+   ]
+  },
+  {
+   "support": 0.21570668993272402,
+   "refute": 0.002218997278586465,
+   "stance": "neutral",
+   "quote": "We have therefore made the assessment that COVID-19 can be characterised as a pandemic,\" said WHO Director-General Tedros Adhanom Ghebreyesus while addressing a press conference.Ghebreyesus urged the entire global community to double down on the efforts to contain coronavirus.",
+   "quoteProb": 0.2488098117225192,
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Business Today",
+   "title": "Coronavirus declared a pandemic; but what does it mean?",
+   "url": "https://www.businesstoday.in/latest/trends/story/coronavirus-declared-a-pandemic-but-what-does-it-mean-251903-2020-03-12",
+   "date": "Wed, 11 Mar 2020 17:00:00 GMT",
+   "words": 401,
+   "maxSim": 0.732593705628015,
+   "allSents": [
+    {
+     "text": "We have therefore made the assessment that COVID-19 can be characterised as a pandemic,\" said WHO Director-General Tedros Adhanom Ghebreyesus while addressing a press conference.Ghebreyesus urged the entire global community to double down on the efforts to contain coronavirus.",
+     "entail": 0.2488098117225192,
+     "contradict": 0.0007912775813725618,
+     "sim": 0.732593705628015
+    },
+    {
+     "text": "Pandemics are associated with the geographical spread and not any characteristics in the disease or the infection itself.The WHO for weeks had been saying that it may declare COVID-19 a pandemic but that does not mean the term carries any legal significance.",
+     "entail": 0.1163973245633385,
+     "contradict": 0.0032911682764328433,
+     "sim": 0.6656486832006041
+    },
+    {
+     "text": "Coronavirus declared a pandemic; but what does it mean?",
+     "entail": 0.005564895746393656,
+     "contradict": 0.0005533252360309442,
+     "sim": 0.582365884014995
+    },
+    {
+     "text": "We have rung the alarm bell loud and clear,\" Ghebreyesus said.What is a PandemicA pandemic is declared by the WHO when a disease or an infection spreads on a global scale.",
+     "entail": 0.001477553217230584,
+     "contradict": 0.00041075931903325225,
+     "sim": 0.502101308028994
+    },
+    {
+     "text": "More than 120,000 cases of coronavirus have emerged across the world and over 4,500 people have died because of the deadly virus.Also read: Coronavirus Live Updates: 'Govt fully vigilant, urge countrymen to avoid travel,' says PM ModiAlso read: Coronavirus update: Here's a list of 52 test centres for COVID-19Also read: Indian airlines shares tumble as govt suspends visas to halt coronavirus spread",
+     "entail": 0.001778793704559628,
+     "contradict": 0.004158189261874737,
+     "sim": 0.42921487724514
+    },
+    {
+     "text": "The SARS outbreak of 2003 in China was also an epidemic that killed over 800 people.Recent examples of a pandemic include the Spanish Flu or Influenza, which started in 1918 and took lives of at least 50 million people according to the New York Times.",
+     "entail": 0.00038619961196352304,
+     "contradict": 0.04269152858891779,
+     "sim": 0.4068558995510913
+    },
+    {
+     "text": "The WHO does not have an exact criterion for declaring a pandemic but the term should not be confused with an outbreak and an epidemic.How's pandemic different from epidemicThe main difference between a pandemic and an epidemic is of the area in which the disease or infection is spread.",
+     "entail": 0.0017856572667061803,
+     "contradict": 0.002527674653190503,
+     "sim": 0.34807013860855396
+    }
+   ]
+  },
+  {
+   "support": 0.02002686712967235,
+   "refute": 0.00848649878071147,
+   "stance": "neutral",
+   "quote": "At 20.1 million, India expected to have highest births since Covid-19 declared as pandemic: Unicef",
+   "quoteProb": 0.0267024895062298,
+   "read": true,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "At 20.1 million, India expected to have highest births since Covid-19 declared as pandemic: Unicef",
+   "url": "https://timesofindia.indiatimes.com/india/at-20-1-million-india-expected-to-have-highest-births-since-covid-19-declared-as-pandemic-unicef/articleshow/75592459.cms",
+   "date": "Thu, 07 May 2020 03:24:00 GMT",
+   "words": 856,
+   "maxSim": 0.5963818281643027,
+   "allSents": [
+    {
+     "text": "At 20.1 million, India expected to have highest births since Covid-19 declared as pandemic: Unicef",
+     "entail": 0.031533213034907914,
+     "contradict": 0.01924574400670379,
+     "sim": 0.5963818281643027
+    }
+   ]
+  },
+  {
+   "support": 0.0013174797532265283,
+   "refute": 0.09747932865201378,
+   "stance": "neutral",
+   "quote": "Leading through the storm: How India managed its COVID-19 response.",
+   "quoteProb": 0.12997243820268503,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "DD News",
+   "title": "Leading through the storm: How India managed its COVID-19 response",
+   "url": "https://ddnews.gov.in/en/leading-through-the-storm-how-india-managed-its-covid-19-response/",
+   "date": "Mon, 16 Nov 2026 17:19:00 GMT",
+   "words": 0,
+   "maxSim": 0.49449918408452676,
+   "allSents": [
+    {
+     "text": "Leading through the storm: How India managed its COVID-19 response.",
+     "entail": 0.003161061511558075,
+     "contradict": 0.5233846778317128,
+     "sim": 0.49449918408452676
+    }
+   ]
+  },
+  {
+   "support": 0.8389186837204354,
+   "refute": 0.15701926136320082,
+   "stance": "supports",
+   "quote": "COVID-19 now a pandemic, says WHO; India confirms 60 cases",
+   "quoteProb": 0.8439289044422834,
+   "read": true,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "COVID-19 now a pandemic, says WHO; India confirms 60 cases",
+   "url": "https://www.thehindu.com/sci-tech/health/covid-19-is-now-a-pandemic-says-who/article61964197.ece",
+   "date": "Wed, 11 Mar 2020 12:48:00 GMT",
+   "words": 1186,
+   "maxSim": 0.7832114699100989,
+   "allSents": [
+    {
+     "text": "The World Health Organisation (WHO) on March 11 said that according to its assessment, COVID-19 “can be characterised as a pandemic .”",
+     "entail": 0.8238880215548915,
+     "contradict": 0.0022376039659134307,
+     "sim": 0.7832114699100989
+    },
+    {
+     "text": "COVID-19 now a pandemic, says WHO; India confirms 60 cases",
+     "entail": 0.8439289044422834,
+     "contradict": 0.0003851079854375462,
+     "sim": 0.6813970343948936
+    },
+    {
+     "text": "Explained | How is India containing COVID-19?",
+     "entail": 0.009170486588605257,
+     "contradict": 0.03214892796979037,
+     "sim": 0.5370867751298979
+    },
+    {
+     "text": "Those tested negative will be allowed to travel and will be quarantined on arrival in India for 14 days,” the release added.It also noted that international traffic through land borders will be restricted.Fresh casesMeanwhile the number of confirmed COVID-19 cases has risen to 60 in India on March 11 with two fresh positive cases — one each from Delhi and Rajasthan being reported — according to a release issued by the Union Health Ministry.",
+     "entail": 0.0012245306965488422,
+     "contradict": 0.014489595538365513,
+     "sim": 0.5080211143795326
+    },
+    {
+     "text": "A 76-year-old man suspected to be infected with COVID-19 has died in Karnataka’s Kalaburagi, District Health and Family Welfare department said on March 11.",
+     "entail": 0.0018375769344022147,
+     "contradict": 0.8391198870894524,
+     "sim": 0.4930371228178873
+    },
+    {
+     "text": "This comes as one positive case of COVID-19 was reported in Jammu two days ago.(With PTI inputs)",
+     "entail": 0.0008326389100712578,
+     "contradict": 0.03474131857031816,
+     "sim": 0.49207121883945343
+    },
+    {
+     "text": "His confirmatory test with fresh samples was carried out after his initial test turned out to be positive on march 10.The Union Home Ministry, in an order on March 11, transferred some of its power to the Union Health Ministry for tackling the COVID-19 if the outbreak turns out to be a disaster of national proportions.",
+     "entail": 0.019024848693058413,
+     "contradict": 0.06805635115640407,
+     "sim": 0.48703866430487336
+    }
+   ]
+  },
+  {
+   "support": 0.015694181768221637,
+   "refute": 0.008727323499010753,
+   "stance": "neutral",
+   "quote": "At 20 Million, India Projected To Have Highest Births Since COVID-19 Declared Pandemic: UNICEF",
+   "quoteProb": 0.01976760244321311,
+   "read": true,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "At 20 Million, India Projected To Have Highest Births Since COVID-19 Declared Pandemic: UNICEF",
+   "url": "https://www.ndtv.com/india-news/at-20-million-india-projected-to-have-highest-births-since-covid-19-declared-pandemic-unicef-2224843",
+   "date": "Thu, 07 May 2020 02:39:00 GMT",
+   "words": 886,
+   "maxSim": 0.62451220434634,
+   "allSents": [
+    {
+     "text": "These babies are projected to be born up to 40 weeks after COVID-19 was recognised as a pandemic on March 11.The highest numbers of births in the 9 months since the pandemic was declared are expected to occur in India, where 20.1 million babies are projected to be born between March 11 and December 16.",
+     "entail": 0.0037467678991785222,
+     "contradict": 0.0017592966348282182,
+     "sim": 0.62451220434634
+    },
+    {
+     "text": "At 20 Million, India Projected To Have Highest Births Since COVID-19 Declared Pandemic: UNICEF",
+     "entail": 0.02560134421293677,
+     "contradict": 0.02243651655778191,
+     "sim": 0.5702459994904673
+    }
+   ]
+  },
+  {
+   "support": 0.002485754706436677,
+   "refute": 0.0004747935304058317,
+   "stance": "neutral",
+   "quote": "India to have highest births since COVID-19 declared as pandemic",
+   "quoteProb": 0.003314339608582236,
+   "read": true,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "India to have highest births since COVID-19 declared as pandemic",
+   "url": "https://www.livemint.com/news/india/india-to-have-highest-births-since-covid-19-declared-as-pandemic-11588825885048.html",
+   "date": "Wed, 06 May 2020 21:37:00 GMT",
+   "words": 855,
+   "maxSim": 0.5766490691245642,
+   "allSents": [
+    {
+     "text": "India to have highest births since COVID-19 declared as pandemic",
+     "entail": 0.004193105968780512,
+     "contradict": 0.00121237498073681,
+     "sim": 0.5766490691245642
+    }
+   ]
+  },
+  {
+   "support": 0.0028973769669653417,
+   "refute": 0.006574664473483966,
+   "stance": "neutral",
+   "quote": "The last time the WHO declared a pandemic was during the H1N1 outbreak in 2009, which infected nearly a quarter of the world's population. @Shutterstock A pandemic is the \"worldwide spread of a new ...",
+   "quoteProb": 0.008437241871907234,
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TheHealthSite",
+   "title": "Pandemic means every person on Earth is prone to COVID-19",
+   "url": "https://www.thehealthsite.com/news/pandemic-means-every-person-on-earth-is-prone-to-covid-19-731938/",
+   "date": "Wed, 11 Mar 2020 17:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6948137894999109,
+   "allSents": [
+    {
+     "text": "Pandemic means every person on Earth is prone to COVID-19.",
+     "entail": 0.00358431392994033,
+     "contradict": 0.0010773829217341497,
+     "sim": 0.6948137894999109
+    },
+    {
+     "text": "The last time the WHO declared a pandemic was during the H1N1 outbreak in 2009, which infected nearly a quarter of the world's population. @Shutterstock A pandemic is the \"worldwide spread of a new ...",
+     "entail": 0.0009728480193757703,
+     "contradict": 0.013986692349220576,
+     "sim": 0.6009700605671234
+    }
+   ]
+  },
+  {
+   "support": 0.6676825744362964,
+   "refute": 0.0015442949887596452,
+   "stance": "supports",
+   "quote": "The World Health Organisation (WHO) on Wednesday declared coronavirus disease as a pandemic, with its chief expressed his \"deep concern\" over \"alarming levels of inaction\" in combating the virus spread.",
+   "quoteProb": 0.6701641041695023,
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "WHO Declares Coronavirus Outbreak A Pandemic But Says No Change In Measures",
+   "url": "https://www.ndtv.com/health/who-declares-coronavirus-outbreak-a-pandemic-but-says-no-change-in-measures-2193503",
+   "date": "Wed, 11 Mar 2020 21:24:00 GMT",
+   "words": 554,
+   "maxSim": 0.7195204862549911,
+   "allSents": [
+    {
+     "text": "\"We have therefore made the assessment that Covid-19 can be characterized as a pandemic.\"",
+     "entail": 0.02951101495104037,
+     "contradict": 0.0008156560675407613,
+     "sim": 0.7195204862549911
+    },
+    {
+     "text": "The World Health Organisation (WHO) on Wednesday declared coronavirus disease as a pandemic, with its chief expressed his \"deep concern\" over \"alarming levels of inaction\" in combating the virus spread.",
+     "entail": 0.7963000788825713,
+     "contradict": 0.0003403335682196303,
+     "sim": 0.5945591023781821
+    },
+    {
+     "text": "WHO Declares Coronavirus Outbreak A Pandemic But Says No Change In Measures",
+     "entail": 0.8432347925181153,
+     "contradict": 0.0003736498591625681,
+     "sim": 0.5740438332042295
+    },
+    {
+     "text": "\"Describing the situation as a pandemic does not change WHO's assessment of the threat posed by this coronavirus.",
+     "entail": 0.7540256799727003,
+     "contradict": 0.0059095383193289545,
+     "sim": 0.5074077804502879
+    },
+    {
+     "text": "WHO Director General Tedros Adhanom Ghebreyesus, at a press conference at headquarters here, said that said the number of cases outside China had increased 13-fold over the past two weeks, and thus the coronavirus outbreak qualified as a pandemic, or a disease spreading in multiple countries around the world simultaneously.",
+     "entail": 0.7777453779057566,
+     "contradict": 0.0008072095393056216,
+     "sim": 0.49994709583865854
+    },
+    {
+     "text": "The WHO said some countries which are dealing with Covid-19 either have lack of capacity and resources or lack of resolve.",
+     "entail": 0.09280436691288496,
+     "contradict": 0.003909436224476911,
+     "sim": 0.4976416560208196
+    },
+    {
+     "text": "According to the WHO, of the 118,000 Covid-19 cases reported in 114 countries, more than 90 per cent of cases are in just four countries, and the numbers of cases have significantly declined in two - China and South Korea.",
+     "entail": 0.02896121646953642,
+     "contradict": 0.0015334231618095032,
+     "sim": 0.476367726587637
+    }
+   ]
+  },
+  {
+   "support": 0.5045340778270442,
+   "refute": 0.010273265088018289,
+   "stance": "supports",
+   "quote": "Why Coronavirus Has Been Declared A Pandemic. WHO Explains",
+   "quoteProb": 0.67231908902195,
+   "read": true,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Why Coronavirus Has Been Declared A Pandemic. WHO Explains",
+   "url": "https://www.ndtv.com/world-news/why-coronavirus-has-been-declared-a-pandemic-who-explains-2194166",
+   "date": "Fri, 13 Mar 2020 01:27:00 GMT",
+   "words": 780,
+   "maxSim": 0.6171372223317456,
+   "allSents": [
+    {
+     "text": "Why Coronavirus Has Been Declared A Pandemic. WHO Explains",
+     "entail": 0.741986952611736,
+     "contradict": 0.0006583319507048037,
+     "sim": 0.6171372223317456
+    },
+    {
+     "text": "In the past two weeks, the number of cases reported outside China has increased almost 13-fold, and the number of affected countries has almost tripled.The second reason is that despite our frequent warnings, we are deeply concerned that some countries are not approaching this threat with the level of political commitment needed to control it.Let me be clear: describing this as a pandemic does not mean that countries should give up.",
+     "entail": 0.0013694681535127826,
+     "contradict": 0.0016037515733383623,
+     "sim": 0.4690667854873279
+    },
+    {
+     "text": "Sriramulu on Thursday confirmed that a 76-year-old man from Kalaburgi in the state's northern region died of COVID-19.The Union Health Ministry has confirmed 76 coronavirus cases so far.",
+     "entail": 0.002932381758903328,
+     "contradict": 0.19617080508258702,
+     "sim": 0.4407270671908466
+    },
+    {
+     "text": "The idea that countries should shift from containment to mitigation is wrong and dangerous.On the contrary, we have to double down.This is a controllable pandemic.",
+     "entail": 0.002015721943667964,
+     "contradict": 0.8215197127938604,
+     "sim": 0.3806086401378286
+    }
+   ]
+  },
+  {
+   "support": 0.6043074581222359,
+   "refute": 0.0023464067335906423,
+   "stance": "supports",
+   "quote": "This has led the (WHO) to officially declare the coronavirus a \"pandemic\".",
+   "quoteProb": 0.7067437540146917,
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Psychology Today",
+   "title": "Coronavirus Now Officially Declared a Pandemic",
+   "url": "https://www.psychologytoday.com/ie/blog/science-and-philosophy/202003/coronavirus-now-officially-declared-a-pandemic",
+   "date": "Wed, 11 Mar 2020 17:00:00 GMT",
+   "words": 434,
+   "maxSim": 0.6505155382787976,
+   "allSents": [
+    {
+     "text": "Therefore, we made the assessment that #COVID19 can be characterized as a pandemic.\"",
+     "entail": 0.03760633733420603,
+     "contradict": 0.0006472141116993266,
+     "sim": 0.6505155382787976
+    },
+    {
+     "text": "Coronavirus Now Officially Declared a Pandemic",
+     "entail": 0.02033320310269713,
+     "contradict": 0.00023595095931269568,
+     "sim": 0.6410579780910853
+    },
+    {
+     "text": "This has led the (WHO) to officially declare the coronavirus a \"pandemic\".",
+     "entail": 0.8438345091157894,
+     "contradict": 0.00038224307425235404,
+     "sim": 0.5931384190062791
+    },
+    {
+     "text": "Breaking News Source: WHO The coronavirus, officially knows as COVID-19, has now reached at least 114 countries and killed more than 4,000 people with 118,000 reported cases.",
+     "entail": 0.026347814143612314,
+     "contradict": 0.0014361760460640013,
+     "sim": 0.5481935584494094
+    },
+    {
+     "text": "The last time the World Health Organization declared a pandemic was back in 2009, when the \"swine flu\" was the target of all major news articles.",
+     "entail": 0.0005779980529362436,
+     "contradict": 0.009483615585960165,
+     "sim": 0.5088683253954274
+    },
+    {
+     "text": "António Guterres, the current Secretary-General of the United Nations, has responded with a call for unification and cooperation among nations and people: \"Today’s declaration of a #COVID19 pandemic is a call to action – for everyone, everywhere.",
+     "entail": 0.5983052517677373,
+     "contradict": 0.0030278939117990154,
+     "sim": 0.46254590011394503
+    },
+    {
+     "text": "It is a word that, if misused, can cause unreasonable fear, or unjustified acceptance that the fight is over, leading to unnecessary suffering and death Describing the situation as a pandemic does not change WHO’s assessment of the threat posed by this #coronavirus.",
+     "entail": 0.7112725356176747,
+     "contradict": 0.010988720230258448,
+     "sim": 0.44614580832287226
+    }
+   ]
+  },
+  {
+   "support": 0.023295737201357917,
+   "refute": 0.0009563646327645919,
+   "stance": "neutral",
+   "quote": "The WHO added that this is a pandemic that can be controlled, and the first one caused by a coronavirus.",
+   "quoteProb": 0.026286795056180794,
+   "read": true,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Coronavirus declared pandemic: Meaning, definition, history and more",
+   "url": "https://www.moneycontrol.com/news/world/coronavirus-declared-pandemic-meaning-definition-history-and-more-5024591.html",
+   "date": "Thu, 12 Mar 2020 21:07:00 GMT",
+   "words": 385,
+   "maxSim": 0.6070831432190839,
+   "allSents": [
+    {
+     "text": "Coronavirus declared pandemic: Meaning, definition, history and more",
+     "entail": 0.01632423460422532,
+     "contradict": 0.00035087258724909295,
+     "sim": 0.6070831432190839
+    },
+    {
+     "text": "The WHO added that this is a pandemic that can be controlled, and the first one caused by a coronavirus.",
+     "entail": 0.037722103951779946,
+     "contradict": 0.0029109635210285987,
+     "sim": 0.5438988631552496
+    },
+    {
+     "text": "Flu Pandemic killed a million in 1968 and Asian Flu killed two million during 1956-1958.\"Pandemics can have unusual epidemiological patterns and large outbreaks can occur in the summer months,\" the WHO said in a statement issued in 2010.",
+     "entail": 0.0008378132443680749,
+     "contradict": 0.04947180933034247,
+     "sim": 0.41796430485296676
+    },
+    {
+     "text": "In recent history, HIV/AIDS Pandemic at its peak killed 36 million during 2005-2012.",
+     "entail": 0.0003842650967710059,
+     "contradict": 0.007367934770965398,
+     "sim": 0.40817570352553395
+    }
+   ]
+  },
+  {
+   "support": 0.6359142652555856,
+   "refute": 0.000135569179482517,
+   "stance": "supports",
+   "quote": "The World Health Organisation has declared Coronavirus as Pandemic.",
+   "quoteProb": 0.7629803008538482,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Coronavirus Pandemic: WHO Director-General nominates Priyanka Chopra, Deepika Padukone, Arnold Schwarzenegger and more for 'Safe Hands' challenge",
+   "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/coronavirus-pandemic-who-director-general-nominates-priyanka-chopra-deepika-padukone-arnold-schwarzenegger-and-more-for-safe-hands-challenge/articleshow/74641397.cms",
+   "date": "Mon, 16 Mar 2020 06:38:00 GMT",
+   "words": 0,
+   "maxSim": 0.6166702799139889,
+   "allSents": [
+    {
+     "text": "The World Health Organisation has declared Coronavirus as Pandemic.",
+     "entail": 0.8432843946434715,
+     "contradict": 0.00027572885855820477,
+     "sim": 0.6166702799139889
+    },
+    {
+     "text": "Coronavirus Pandemic: WHO Director-General nominates Priyanka Chopra, Deepika Padukone, Arnold Schwarzenegger and more for 'Safe Hands' challenge.",
+     "entail": 0.8403696587368373,
+     "contradict": 0.0011688834909380729,
+     "sim": 0.40608504785296734
+    },
+    {
+     "text": "The Coronavirus has led to the cancellation of various events, award functions, interviews and shooting schedules.",
+     "entail": 0.0011119791615673933,
+     "contradict": 0.002682624865054514,
+     "sim": 0.3367951743955095
+    }
+   ]
+  },
+  {
+   "support": 0.0008331003723731313,
+   "refute": 0.17789867466208906,
+   "stance": "neutral",
+   "quote": "Ericsson supports UNICEF in the fight against COVID-19 pandemic in India",
+   "quoteProb": 0.2371982328827854,
+   "read": true,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "telecom.economictimes.indiatimes",
+   "title": "Ericsson supports UNICEF in the fight against COVID-19 pandemic in India",
+   "url": "https://telecom.economictimes.indiatimes.com/news/ericsson-supports-unicef-in-the-fight-against-covid-19-pandemic-in-india/83302048",
+   "date": "Thu, 05 Mar 2026 08:00:00 GMT",
+   "words": 497,
+   "maxSim": 0.49375590282263354,
+   "allSents": [
+    {
+     "text": "Ericsson supports UNICEF in the fight against COVID-19 pandemic in India",
+     "entail": 0.0015161863122571668,
+     "contradict": 0.9647969469773588,
+     "sim": 0.49375590282263354
+    },
+    {
+     "text": "Advt Ericsson, through its local Sustainability and Corporate Responsibility partners, began supporting initiatives in 2020 such as collecting COVID-19 test samples for testing at designated government labs in Chennai and Pune, India and donating Personal Protection Equipment (PPE) to hospitals and sanitation workers.",
+     "entail": 0.0008974090384380307,
+     "contradict": 0.27458854713384817,
+     "sim": 0.41609081627989675
+    },
+    {
+     "text": "Many Ericsson colleagues around the globe asked how they could support India during the second wave of the COVID-19 pandemic, “said Heather Johnson, Vice President for Sustainability and Corporate Responsibility for Ericsson “UNICEF is our long- standing partner and we decided to join forces to launch this donation campaign.",
+     "entail": 0.001477977628171664,
+     "contradict": 0.9257569679988006,
+     "sim": 0.3936477404968146
+    },
+    {
+     "text": "This includes, increasing the number of RT-PCR testing machines to boost identification of new COVID-19 cases and providing oxygen generation plants as well as procuring other critical supplies for health facilities in areas with the greatest needs in the country.",
+     "entail": 0.003574687061031897,
+     "contradict": 0.004252492760549305,
+     "sim": 0.3797357567585187
+    }
+   ]
+  },
+  {
+   "support": 0.013440888443752923,
+   "refute": 0.005101246001885355,
+   "stance": "neutral",
+   "quote": "The Infectious Disease Ontology in the Age of COVID-19",
+   "quoteProb": 0.017206335346319282,
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Medicine Buffalo",
+   "title": "The Infectious Disease Ontology in the Age of COVID-19",
+   "url": "https://www.buffalo.edu/cas/philosophy/news-events/news/ido-covid-19.html",
+   "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+   "words": 617,
+   "maxSim": 0.505566821606436,
+   "allSents": [
+    {
+     "text": "The Infectious Disease Ontology in the Age of COVID-19",
+     "entail": 0.029295668066228454,
+     "contradict": 0.023846841128906254,
+     "sim": 0.505566821606436
+    },
+    {
+     "text": "However, in light of the urgency of the pandemic, it appears already on the preprint repository of the Open Science Foundation (https://osf.io/az6u5/).It presents, first, an Infectious Disease Ontology (IDO) Core, which contains terms relating to infectious diseases generally before describing how this IDO Core has been extended in a number of ontologies relating to specific infectious diseases, such as malaria, staph and flu.",
+     "entail": 0.010298162044612261,
+     "contradict": 0.005869984301683485,
+     "sim": 0.3728859872632841
+    }
+   ]
+  },
+  {
+   "support": 0.025066807718402914,
+   "refute": 0.003146277833399675,
+   "stance": "neutral",
+   "quote": "Reflecting on the pandemic: Five years since Covid-19 was declared a global crisis.",
+   "quoteProb": 0.028580812704771846,
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "Reflecting on the pandemic: Five years since Covid-19 was declared a global crisis",
+   "url": "https://www.newindianexpress.com/states/kerala/2025/Mar/13/reflecting-on-the-pandemic-five-years-since-covid-19-was-declared-a-global-crisis",
+   "date": "Wed, 11 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7718877622523511,
+   "allSents": [
+    {
+     "text": "It was on the evening of March 11, five years ago, that the Covid-19 outbreak was declared a global pandemic.",
+     "entail": 0.014524792759296117,
+     "contradict": 0.0006258717964129682,
+     "sim": 0.7718877622523511
+    },
+    {
+     "text": "Reflecting on the pandemic: Five years since Covid-19 was declared a global crisis.",
+     "entail": 0.028580812704771846,
+     "contradict": 0.0039864131790619105,
+     "sim": 0.7362484209430441
+    }
+   ]
+  },
+  {
+   "support": 0.007505715172269773,
+   "refute": 0.01198350950645356,
+   "stance": "neutral",
+   "quote": "A routine test shows only whether someone has COVID-19.",
+   "quoteProb": 0.013393033664728493,
+   "read": true,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India Today",
+   "title": "WHO monitors PJ.2.1 COVID-19 variant as cases emerge globally",
+   "url": "https://www.indiatoday.in/health/story/pj-2-1-covid-variant-who-global-spread-severity-india-3036810-2026-11-11",
+   "date": "Mon, 19 Oct 2026 07:00:00 GMT",
+   "words": 385,
+   "maxSim": 0.5366950668360706,
+   "allSents": [
+    {
+     "text": "WHO monitors PJ.2.1 COVID-19 variant as cases emerge globally",
+     "entail": 0.011343292838151615,
+     "contradict": 0.019936413531146027,
+     "sim": 0.5366950668360706
+    },
+    {
+     "text": "A routine test shows only whether someone has COVID-19.",
+     "entail": 0.0032797656185994664,
+     "contradict": 0.060141246177020005,
+     "sim": 0.48680789565936516
+    },
+    {
+     "text": "The World Health Organisation is closely monitoring the PJ.2.1 Covid variant as cases emerge across several countries.",
+     "entail": 0.01821916291092758,
+     "contradict": 0.010852949066897323,
+     "sim": 0.434654752458686
+    }
+   ]
+  },
+  {
+   "support": 0.004969661025135654,
+   "refute": 0.01880952284175043,
+   "stance": "neutral",
+   "quote": "It is too early to put out a treatise on “Lessons Learnt from COVID-19 and Our Response to It.”",
+   "quoteProb": 0.021589222772663834,
+   "read": true,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Businessworld",
+   "title": "Preparing For The Next Pandemic",
+   "url": "https://www.businessworld.in/article/preparing-for-the-next-pandemic-193939",
+   "date": "Fri, 13 Mar 2026 07:00:00 GMT",
+   "words": 1038,
+   "maxSim": 0.5755939186265648,
+   "allSents": [
+    {
+     "text": "It is too early to put out a treatise on “Lessons Learnt from COVID-19 and Our Response to It.”",
+     "entail": 0.005814169946869007,
+     "contradict": 0.041626092388249415,
+     "sim": 0.5755939186265648
+    },
+    {
+     "text": "Preparing For The Next Pandemic",
+     "entail": 0.006147466422556625,
+     "contradict": 0.004138606758050611,
+     "sim": 0.5650674896896543
+    },
+    {
+     "text": "COVID-19 has dealt a blow to people, society, businesses and governments that will take years to fully decode and decades to comprehend and repair.",
+     "entail": 0.0010224307619754998,
+     "contradict": 0.0016593065465604323,
+     "sim": 0.5110824785873727
+    },
+    {
+     "text": "Does that help answer the question, “How do we prepare for the next pandemic?”",
+     "entail": 0.0037792785316422125,
+     "contradict": 0.009917642585124268,
+     "sim": 0.49829781666320405
+    },
+    {
+     "text": "Organizations like the World Health Organization (WHO) and the World Bank (WB), whose remit includes taking a peek into the future, also warned us about such a pandemic.",
+     "entail": 0.009497618572578064,
+     "contradict": 0.00049224229926518,
+     "sim": 0.4869953645711679
+    },
+    {
+     "text": "For the moment, what COVID-19 is telling business leaders and keepers of the wealth of nations is this: The nature and scale of risk have changed; you cannot remain satisfied by the complacency that “Business Continuity Planning” brings; notch up your risk mitigation strategy to “Life Continuity Planning”.",
+     "entail": 0.003414775302316261,
+     "contradict": 0.007102403834686259,
+     "sim": 0.4838856884230868
+    },
+    {
+     "text": "Newspaper headlines have now conditioned us to believe that COVID-19 was an unexpected event of the kind “we could not have imagined” or “we could not have foreseen.”",
+     "entail": 0.00431037828083202,
+     "contradict": 0.0700211927382424,
+     "sim": 0.46485966022380426
+    }
+   ]
+  },
+  {
+   "support": 0.000809017830306485,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "After the COVID-19 pandemic, thousands more kindergarteners faced developmental challenges.",
+   "quoteProb": 0.0010786904404086466,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Conversation",
+   "title": "After the COVID-19 pandemic, thousands more kindergarteners faced developmental challenges",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeUpZbzJGQ2Rkb3dMMjFXc0hNV2dXWW9vVjFwRkFvdUY5S3VpQzJ3VGg4elRYLURBa0stRTZ6MDdiVURiTDQyU1ZPX0RGbnVmcjQxRWJwQXFhSHlSTVZ6NlNkSzdQSHhPTThIcVREbkNrUXVIRFlhZ1pOM2dRQ1ptWFF5cDBRakk0aG9JekRpVDBSeHp5Zmh3N05vMmVvR2huWTc2ajl4Y25QaVNvT1lIN0U1ZDNQc2N4NTNXMlVidzU4QQ?oc=5",
+   "date": "Tue, 19 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40672327314892753,
+   "allSents": [
+    {
+     "text": "After the COVID-19 pandemic, thousands more kindergarteners faced developmental challenges.",
+     "entail": 0.003537575666520121,
+     "contradict": 0.008917199012642854,
+     "sim": 0.40672327314892753
+    }
+   ]
+  },
+  {
+   "support": 0.0005262374929547569,
+   "refute": 0.06816090738303879,
+   "stance": "neutral",
+   "quote": "How Rwanda used industrial policy to slow the spread of COVID-19.",
+   "quoteProb": 0.09088120984405171,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "VoxDev",
+   "title": "How Rwanda used industrial policy to slow the spread of COVID-19",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOczJiR0RadFVRTzYzUm1XVzRRR0h5bWJmVFF3bmcxLS13cGk0djBpYVpLTm1LcktPTU1ydnk0NmpVRzc0RF9sck03MzNDS08yOXdHdVFtSkJLVS1pOGZKaWpsTThTMVhGUldiOG5sQkRHR1hPYVlWcXI0Rmp0UzFNYnZYVXRDeU1fUUFwNkQwTmViUU9tc2pZVUVIR2I4R2xZWDdR?oc=5",
+   "date": "Thu, 30 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4485066803097685,
+   "allSents": [
+    {
+     "text": "How Rwanda used industrial policy to slow the spread of COVID-19.",
+     "entail": 0.0016536461268945775,
+     "contradict": 0.9564201322969453,
+     "sim": 0.4485066803097685
+    }
+   ]
+  },
+  {
+   "support": 0.0025570349079939523,
+   "refute": 0.011024782651638265,
+   "stance": "neutral",
+   "quote": "36 months later: Distance learning in the wake of COVID-19.",
+   "quoteProb": 0.014699710202184352,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Florida Museum of Natural History",
+   "title": "36 months later: Distance learning in the wake of COVID-19",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQREliQXRXd1Rsd2lzZjVWU0pMUGhVY1drLUFJUlhoaWtQYVR6Tmt2ckN2MEpiX2JrU3VxMF93dWhLX1prMlc4bUlmYWJKTExaTHl6OUwtYmxzeWliRmIwZFo2QVdvcG83ckR3UVduOHFwUzBKT0VxMkllLUtucDZEc19QNVZKTWd4SG5DdUtLN18wUEVYRW9DQ0FyUl9RWXR4OEE?oc=5",
+   "date": "Tue, 24 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4843954282918774,
+   "allSents": [
+    {
+     "text": "36 months later: Distance learning in the wake of COVID-19.",
+     "entail": 0.006471326150098529,
+     "contradict": 0.06848177234984795,
+     "sim": 0.4843954282918774
+    }
+   ]
+  },
+  {
+   "support": 0.002600310710360999,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Ask the expert: Examining the pandemic through a geographer's lens.",
+   "quoteProb": 0.003467080947147999,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "MSUToday",
+   "title": "Ask the expert: Examining the pandemic through a geographer's lens",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2ajZ4RkJtcE9DMFFQQm1lMTdvM2xpcVBiaDhNQmlqdFNhMFptME5YVFJYMW9lUWRjai01QUVzRmNVd0NPZmx1VXN0VjNnZXdoQkRjOFJsQ3dvdWxXOV94cE9ZbjYtWGV3V2Z0NQ?oc=5",
+   "date": "Thu, 26 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37800516799492745,
+   "allSents": [
+    {
+     "text": "Ask the expert: Examining the pandemic through a geographer's lens.",
+     "entail": 0.01555638379729802,
+     "contradict": 0.027932184789756908,
+     "sim": 0.37800516799492745
+    }
+   ]
+  },
+  {
+   "support": 0.00155085336216561,
+   "refute": 0.0005287262160019693,
+   "stance": "neutral",
+   "quote": "Population trends in dietary patterns in Spain before, during and after the COVID-19 pandemic.",
+   "quoteProb": 0.00206780448288748,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Nature",
+   "title": "Population trends in dietary patterns in Spain before, during and after the COVID-19 pandemic",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vQXFMTGNjMmNqaUNfYUNHcWZfSS16UjZ3aWlyWVJOZWp4Z3hXSllPcUJka2NTVThtZzIwRTlvRlpQMGxJVDZONi1tenN5UjlqRk11TzJaYTd2LWVwbHc4?oc=5",
+   "date": "Mon, 04 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44468297365775217,
+   "allSents": [
+    {
+     "text": "Population trends in dietary patterns in Spain before, during and after the COVID-19 pandemic.",
+     "entail": 0.0050021889287581705,
+     "contradict": 0.008568274201206908,
+     "sim": 0.44468297365775217
+    }
+   ]
+  },
+  {
+   "support": 0.6015880705916761,
+   "refute": 0.0003388937998799553,
+   "stance": "supports",
+   "quote": "Covid-19 pandemic will not be the last: WHO chief",
+   "quoteProb": 0.802117427455568,
+   "read": true,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Covid-19 pandemic will not be the last: WHO chief",
+   "url": "https://www.livemint.com/science/health/covid-19-pandemic-will-not-be-the-last-who-chief-11609027399175.html",
+   "date": "Mon, 09 Nov 2026 08:00:00 GMT",
+   "words": 453,
+   "maxSim": 0.7167497298617242,
+   "allSents": [
+    {
+     "text": "Covid-19 pandemic will not be the last: WHO chief",
+     "entail": 0.802117427455568,
+     "contradict": 0.00045680755974115804,
+     "sim": 0.7167497298617242
+    }
+   ]
+  },
+  {
+   "support": 0.7438682988620244,
+   "refute": 0.0002562401205098074,
+   "stance": "supports",
+   "quote": "#OnThisDay: MARCH 11, 2020 The World Health Organization (WHO) officially declared the outbreak of Covid-19 a global pandemic.",
+   "quoteProb": 0.9918243984826992,
+   "read": false,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Facebook",
+   "title": "#OnThisDay: MARCH 11, 2020 The World Health Organization (WHO) officially declared the outbreak of Covid-19 a global pandemic. The announcement was made by WHO Director-General Tedros Adhanom Ghebreyesus during a press briefing in Geneva,",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTU5lLVJMR1NVSFdkVDJ4WVRTM1pDZEIyM3N4YW9POGg0UThHR0J3eFlhWkZwMjA2c0tzSGlreWNoVmpVdjdLaVhiZFB5d3FLWmFGT00xMDFFY1hCUlZvMW53ZW5qMWxzRXhleWlxWGRpc0lRdWFDNFE2bHlKUUFSd2FLM2JJNTUwTWVTMDRJb3RDNWFmQlNKMU9CMnROZkhfaEVzdkx1bjhuSWtQakh2MkthdGw1LVBGbkNjbGhIRG9SaHNfWXZmZHJON0lucy1JWmJlV0JfNm9KQm9LYWZN?oc=5",
+   "date": "Tue, 10 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.8791550726738602,
+   "allSents": [
+    {
+     "text": "#OnThisDay: MARCH 11, 2020 The World Health Organization (WHO) officially declared the outbreak of Covid-19 a global pandemic.",
+     "entail": 0.9918243984826992,
+     "contradict": 0.0003416534940130765,
+     "sim": 0.8791550726738602
+    }
+   ]
+  },
+  {
+   "support": 0.014657522456374458,
+   "refute": 0.03570116484847047,
+   "stance": "neutral",
+   "quote": "Germany: BioNTech shutting down COVID vaccine production.",
+   "quoteProb": 0.04760155313129396,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "DW.com",
+   "title": "Germany: BioNTech shutting down COVID vaccine production",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1N4Y0p6NmM4YlBudVVjY1dNSHFvR0UzN2wxcFBORFNUWGJ2blFkdVZJVExfbURyTjZCNDZwR204YVBMQURxM1JXUFpTUnhGMjA4SVFYclh5TklGcDM3RXVrdVljRTdTUkZBMVdlTUF2U1FLeVJQLWZtd0VTX0Nja3BLYzdXTmRoSmRVQnV5ajFHZWJpSVJ5eDhmMkMwc0VIMkJ3RzdFM3lncGg1Y0k3ZWppSjliZ9IBtgFBVV95cUxNdGFyV1VZM3RLZ3dTaVFmTzdnUjAyamdzWFVHbjZhUWxGdjMzc3RUcGFOX1l6QWxXbTAwOHRFRVlEanBaRVJLUWQzbjB4RkYzQmV0NE1uZElIWTVPUDJnS0NaMV9KT2pDVTZIQktHNm9CbkM5UXBMeElIeTA1dXVsM25kRmhhSm9pRzNzU3A0alhzQWhuQ01rcTh0a0N5YnRMM2VFVnBIVEwtakFvLVo4REpEeHJGdw?oc=5",
+   "date": "Tue, 05 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.444599353794788,
+   "allSents": [
+    {
+     "text": "Germany: BioNTech shutting down COVID vaccine production.",
+     "entail": 0.04730434104163078,
+     "contradict": 0.5805219949482521,
+     "sim": 0.444599353794788
+    }
+   ]
+  },
+  {
+   "support": 0.003165247540027451,
+   "refute": 0.004307165320015698,
+   "stance": "neutral",
+   "quote": "6 years since COVID-19 pandemic began. What happened March 11, 2020.",
+   "quoteProb": 0.005742887093354264,
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "6 years since COVID-19 pandemic began. What happened March 11, 2020",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGFtZWJyY05GdG5CTzRDRFJaMEp6TFo5dzJLdWZmdnh4eUtfR1psVEdkOUFNNF9FQmZtNE82azNLUEFLaFotbS1reUQ5Y1N1OElWMTBVaXJuQ3JWdlh4SUZSX3lVUm41ajhYMWE0V0RhWTd1OHAteDdaX3RKQlNId0JYTy1zZXFtQlZ2VkE1NElHVGxBNFQ1dGRyYWZ5RUE?oc=5",
+   "date": "Wed, 11 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7582038769700605,
+   "allSents": [
+    {
+     "text": "6 years since COVID-19 pandemic began. What happened March 11, 2020.",
+     "entail": 0.004220330053369935,
+     "contradict": 0.005742887093354264,
+     "sim": 0.7582038769700605
+    }
+   ]
+  },
+  {
+   "support": 0.00010457097685895002,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump’s Statements About the Coronavirus.",
+   "quoteProb": 0.0001394279691452667,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Trump’s Statements About the Coronavirus",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIZ0IxVkM0eEJ0V3lFQnQ5VURhQTZtVHc5cWJWLVBFVFpjTDJMVC1NQ1JXZUNXcHBBaHBSWkh6bnFuazFOZWFfbnZ1TnBFSzMxRnBiU24yLUYyRDQ1eWozZXJBZXVDV0lFa2gyS2pDYnd3a3E1dlJ2b2tVUm92Zzg?oc=5",
+   "date": "Wed, 18 Mar 2020 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40078447296777703,
+   "allSents": [
+    {
+     "text": "Trump’s Statements About the Coronavirus.",
+     "entail": 0.00048419947799345714,
+     "contradict": 0.990089584034488,
+     "sim": 0.40078447296777703
+    }
+   ]
+  },
+  {
+   "support": 0.0029102614473255463,
+   "refute": 0.011905512896811184,
+   "stance": "neutral",
+   "quote": "False Claims of Nationwide Lockdown for COVID-19.",
+   "quoteProb": 0.015874017195748245,
+   "read": false,
+   "aid": "A60",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "False Claims of Nationwide Lockdown for COVID-19",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3dnQ1BqdDRnaG1EcGhGX3ZVbTJFT3RSN2M5cHRiSFE1SXhPcWQ5N081UkRiN2hDVFZUUUVDZUtncnlEQjRHbUtfbkF4aVFnY2pRVmNoT21GZlRwWVh0RjhjYzNaMUVhSVRodjNmekROaF9XMXhxUDJNS3U1OUI3cDAwN0diV2tmTmQw?oc=5",
+   "date": "Mon, 16 Mar 2020 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5038890142434366,
+   "allSents": [
+    {
+     "text": "False Claims of Nationwide Lockdown for COVID-19.",
+     "entail": 0.006661084775908377,
+     "contradict": 0.056767923686706856,
+     "sim": 0.5038890142434366
+    }
+   ]
+  },
+  {
+   "support": 0.00036648933631060524,
+   "refute": 0.3358908925916719,
+   "stance": "neutral",
+   "quote": "Timeline of Trump’s COVID-19 Comments.",
+   "quoteProb": 0.4478545234555625,
+   "read": false,
+   "aid": "A50",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Timeline of Trump’s COVID-19 Comments",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvazN3S3UzVXdhWkxvRjI2aUxCZzJhQ1pGMzNqTnMxVnhaLTFwaUVObHhOUW4tSS04Y3pnX3FidzRGZTJSSHgta1IyNnhObGhmalVxNm9fWTlnb3FYTjJUOUZkN0ExM25ZLTJRMko4X2JtdEdGQUhwRDVXTQ?oc=5",
+   "date": "Fri, 02 Oct 2020 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5726357732023646,
+   "allSents": [
+    {
+     "text": "Timeline of Trump’s COVID-19 Comments.",
+     "entail": 0.0006273144383661014,
+     "contradict": 0.8802415987930889,
+     "sim": 0.5726357732023646
+    }
+   ]
+  },
+  {
+   "support": 0.0001321101740047545,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Is This Timeline of Trump's Coronavirus Responses Accurate?.",
+   "quoteProb": 0.00017614689867300598,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Is This Timeline of Trump's Coronavirus Responses Accurate?",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjMzR1YjJNYk1ONEtfcG9vNkxFeUcwOXhVQXNtOHhNazBSbTNCLVRMTFB1OEF5R1hnczdaYmE3aGx6SlVNMldKd2d5YWtmMFR0WUlmbXBYemVyWnEwWlFIbHBRZ3NsejBqZXhtREhOb09Yc1FhTkE?oc=5",
+   "date": "Wed, 18 Mar 2020 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3897814784693606,
+   "allSents": [
+    {
+     "text": "Is This Timeline of Trump's Coronavirus Responses Accurate?.",
+     "entail": 0.0006866829950521658,
+     "contradict": 0.8156573664863299,
+     "sim": 0.3897814784693606
+    }
+   ]
+  },
+  {
+   "support": 0.001905127201135929,
+   "refute": 0.0024504799914771133,
+   "stance": "neutral",
+   "quote": "Covid-19 measures won’t be lifted on March 1 in Canada.",
+   "quoteProb": 0.003267306655302818,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Covid-19 measures won’t be lifted on March 1 in Canada",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEb29wRHFOeVFfQzhabmV6TG9ERnRmcmhVWVdiUmZYaERQZENBTTg3b1FYNzNTNkZqS2JKRUVRM2lES1VEMDZmekl3U1Ewa3BDUEtSUDlVUDNGUVBMQlVxbHZjQ1l5b3FtSGxyNDVZbWtWWVN3M2NFbUR6cFhVQQ?oc=5",
+   "date": "Fri, 26 Feb 2021 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49007916326055495,
+   "allSents": [
+    {
+     "text": "Covid-19 measures won’t be lifted on March 1 in Canada.",
+     "entail": 0.004677310996531501,
+     "contradict": 0.01398692494296033,
+     "sim": 0.49007916326055495
+    }
+   ]
+  },
+  {
+   "support": 0.0001283773620737947,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Biden’s Early Statements About the Coronavirus.",
+   "quoteProb": 0.00017116981609839293,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Biden’s Early Statements About the Coronavirus",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb1ZHdmN4b0U1WEUxU0swNWg4WWJYZ2dsZUJfVS1seFVGdzQtaW5xd2hzbzh6QWM1aEtIZ0tyQVdoUFZIYnk2NlctMTBoNzlSSHdwOXVWT1UtNGlrSWxxdFRKSUhTcGttcFZiYWlOOVc2NzBSakhEUV9HZzBYVG5kR3UtNUFoVW8?oc=5",
+   "date": "Mon, 21 Sep 2020 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37855414637991136,
+   "allSents": [
+    {
+     "text": "Biden’s Early Statements About the Coronavirus.",
+     "entail": 0.0007626514753874041,
+     "contradict": 0.9356181526283144,
+     "sim": 0.37855414637991136
+    }
+   ]
+  },
+  {
+   "support": 0.005571844837378261,
+   "refute": 0.03859504995338346,
+   "stance": "neutral",
+   "quote": "WHO Director-General Is Vaccinated Against COVID-19, Contrary to Online Post.",
+   "quoteProb": 0.05146006660451129,
+   "read": false,
+   "aid": "A45",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "WHO Director-General Is Vaccinated Against COVID-19, Contrary to Online Post",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUt4ZXNIZVJUUWpyTzdVQklaSEh1VmZfdktYRTZFQWwyRDNKN2tudmQtOFFvWDRoNXYtT1RtN3JEdkp6Y3JEbG9QQzFzSncxUW1yc3MzMU5RN0IwZDhVckpCS1BsX3FiRGh1NUJkUC1pM1VuLUkyaFp1V0E3X0lLT1F6Q1ZDNzdfUHlVeVNqSVlYMUtTTy1aOEsyblRDNmJpR3dzQmwwc2pYUEtJUm0tWF9BNG9TOXRRcUpn?oc=5",
+   "date": "Fri, 15 Sep 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6069440988821417,
+   "allSents": [
+    {
+     "text": "WHO Director-General Is Vaccinated Against COVID-19, Contrary to Online Post.",
+     "entail": 0.008471230647250829,
+     "contradict": 0.08258094303948171,
+     "sim": 0.6069440988821417
+    }
+   ]
+  },
+  {
+   "support": 0.0014873135861898236,
+   "refute": 0.08605392054852087,
+   "stance": "neutral",
+   "quote": "Thailand’s emergency decree to combat COVID-19 did not include a curfew in March 2020.",
+   "quoteProb": 0.11473856073136117,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Thailand’s emergency decree to combat COVID-19 did not include a curfew in March 2020",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNnZrMlFwYlpJMWp5dGJncFBIM2NwVC1VZ2VfbGY2c3RTcU1KSTZUOEFPMlFtS2E4c0oySEJURnhfUWtVX2thUzk3Z2ZhWS1SUEN3RjJPM0dORzRZMWlxWmRwNkFEejlYSVlEbWxBSDVRemZrMlZrM3haUlUtWC1Nbk42ZzlfZmtYaGxjVmxCeGxDV0NLUVphVmpsYWk?oc=5",
+   "date": "Tue, 31 Mar 2020 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4666789778921778,
+   "allSents": [
+    {
+     "text": "Thailand’s emergency decree to combat COVID-19 did not include a curfew in March 2020.",
+     "entail": 0.004164170445083008,
+     "contradict": 0.7374104955536418,
+     "sim": 0.4666789778921778
+    }
+   ]
+  },
+  {
+   "support": 0.0011765158814072674,
+   "refute": 0.06885605146713024,
+   "stance": "neutral",
+   "quote": "Hoax circulates about new 'COVID-19 vaccine law' in Western Australia.",
+   "quoteProb": 0.09180806862284031,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Hoax circulates about new 'COVID-19 vaccine law' in Western Australia",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeWJQejlRcGJPR0RSVkJhTHkxa0tPS3ZFSklLSEgzU3RLTy1EZXpPLXhiLVlxWXhYbndUNVhFMl9USVpNa0IwTzdKbU5ZNUppNkwzZjNKYldxY0NueWVSNndTUXRYSW1mTVloaDBEX0g4TjQ4RTFLcFhrdWlrSGRlRUpoalBzOXlOeTByanNZbEZnY0ho?oc=5",
+   "date": "Fri, 22 May 2020 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4765867317781762,
+   "allSents": [
+    {
+     "text": "Hoax circulates about new 'COVID-19 vaccine law' in Western Australia.",
+     "entail": 0.0031091845866790036,
+     "contradict": 0.4867293042266559,
+     "sim": 0.4765867317781762
+    }
+   ]
+  },
+  {
+   "support": 0.6259564119578556,
+   "refute": 0.7193531544944848,
+   "stance": "mixed",
+   "quote": "March 11, 2026, marks six years since the World Health Organization (WHO) declared COVID-19 a global pandemic.",
+   "quoteProb": 0.9579874576983659,
+   "read": false,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Wednesday marks 6 years since WHO declared COVID-19 a global pandemic",
+   "url": "https://www.msn.com/en-us/health/medical/wednesday-marks-6-years-since-who-declared-covid-19-a-global-pandemic/vi-AA1YpIRi",
+   "date": "Wed, 11 Mar 2026 03:32:00 GMT",
+   "words": 0,
+   "maxSim": 0.7634830124598158,
+   "allSents": [
+    {
+     "text": "March 11, 2026, marks six years since the World Health Organization (WHO) declared COVID-19 a global pandemic.",
+     "entail": 0.009926870867000002,
+     "contradict": 0.9579874576983659,
+     "sim": 0.7634830124598158
+    },
+    {
+     "text": "Wednesday marks 6 years since WHO declared COVID-19 a global pandemic.",
+     "entail": 0.8312995923214741,
+     "contradict": 0.003450244882841604,
+     "sim": 0.737674049400031
+    }
+   ]
+  },
+  {
+   "support": 0.0038044799147784448,
+   "refute": 0.00041174077068550983,
+   "stance": "neutral",
+   "quote": "In early 2020, its global spread was declared a Public Health Emergency of International Concern and then a pandemic by the World Health ...",
+   "quoteProb": 0.004641113465318147,
+   "read": false,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "International Atomic Energy Agency",
+   "title": "COVID-19",
+   "url": "https://www.iaea.org/topics/covid-19",
+   "date": "Tue, 14 Apr 2020 06:11:00 GMT",
+   "words": 0,
+   "maxSim": 0.5849116429112239,
+   "allSents": [
+    {
+     "text": "In early 2020, its global spread was declared a Public Health Emergency of International Concern and then a pandemic by the World Health ...",
+     "entail": 0.005701380597378739,
+     "contradict": 0.0005045298466879943,
+     "sim": 0.5849116429112239
+    },
+    {
+     "text": "The COVID-19 disease is caused by the COVID-19 virus.",
+     "entail": 0.0019602807764955736,
+     "contradict": 0.0012323183517523215,
+     "sim": 0.5311417565986577
+    }
+   ]
+  },
+  {
+   "support": 0.7442536446967143,
+   "refute": 0.0007941689620753702,
+   "stance": "supports",
+   "quote": "It’s cold and flu season, and while it’s been more than six years since COVID-19 was declared a pandemic by the World Health Organization on March 11, 2020, ...",
+   "quoteProb": 0.9922463708998716,
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Herald Review",
+   "title": "COVID-19 cases in Arizona are growing but uninsured patients may face a high cost to get vaccinated",
+   "url": "https://www.myheraldreview.com/news/state/covid-19-cases-in-arizona-are-growing-but-uninsured-patients-may-face-a-high-cost/article_602e2f25-57bf-4264-99fb-13a40e6536d9.html",
+   "date": "Thu, 19 Nov 2026 11:43:00 GMT",
+   "words": 0,
+   "maxSim": 0.8423747094523988,
+   "allSents": [
+    {
+     "text": "It’s cold and flu season, and while it’s been more than six years since COVID-19 was declared a pandemic by the World Health Organization on March 11, 2020, ...",
+     "entail": 0.9922463708998716,
+     "contradict": 0.0010588919494338269,
+     "sim": 0.8423747094523988
+    },
+    {
+     "text": "COVID-19 cases in Arizona are growing but uninsured patients may face a high cost to get vaccinated.",
+     "entail": 0.0008081542283212504,
+     "contradict": 0.22787917994492013,
+     "sim": 0.41930040969426235
+    }
+   ]
+  },
+  {
+   "support": 0.6317035759903835,
+   "refute": 0.0038791407558332386,
+   "stance": "supports",
+   "quote": "March, when the World Health Organization declared that the outbreak of a pneumonia-like disease called COVID-19 had reached pandemic status, determining exactly how widespread the disease is has been ...",
+   "quoteProb": 0.8419547785956919,
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "US News Health",
+   "title": "What to Know About New Saliva Tests for COVID-19",
+   "url": "https://health.usnews.com/wellness/articles/what-to-know-about-new-saliva-tests-for-covid-19",
+   "date": "Mon, 31 Aug 2020 05:56:00 GMT",
+   "words": 0,
+   "maxSim": 0.7964649668718261,
+   "allSents": [
+    {
+     "text": "March, when the World Health Organization declared that the outbreak of a pneumonia-like disease called COVID-19 had reached pandemic status, determining exactly how widespread the disease is has been ...",
+     "entail": 0.8419547785956919,
+     "contradict": 0.0005415350234761161,
+     "sim": 0.7964649668718261
+    },
+    {
+     "text": "What to Know About New Saliva Tests for COVID-19.",
+     "entail": 0.0025344151006209538,
+     "contradict": 0.1338300770030087,
+     "sim": 0.4311895833397153
+    }
+   ]
+  },
+  {
+   "support": 0.004334216409994198,
+   "refute": 0.004176430651996645,
+   "stance": "neutral",
+   "quote": "Rapid Expert Consultations on the COVID-19 Pandemic: March 14, 2020-April 8, 2020.",
+   "quoteProb": 0.004334216409994198,
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "National Academies of Sciences%2c Engineering%2c and Medicine",
+   "title": "Rapid Expert Consultations on the COVID-19 Pandemic: March 14, 2020-April 8, 2020",
+   "url": "https://www.nationalacademies.org/read/25784/chapter/4",
+   "date": "Wed, 18 Mar 2020 17:00:00 GMT",
+   "words": 1989,
+   "maxSim": 0.8204082991065484,
+   "allSents": [
+    {
+     "text": "Rapid Expert Consultations on the COVID-19 Pandemic: March 14, 2020-April 8, 2020",
+     "entail": 0.0027725595046051146,
+     "contradict": 0.0032881781137956384,
+     "sim": 0.8204082991065484
+    },
+    {
+     "text": "Rapid Expert Consultations on the COVID-19 Pandemic: March 14, 2020-April 8, 2020.",
+     "entail": 0.004334216409994198,
+     "contradict": 0.004176430651996645,
+     "sim": 0.7980593320451518
+    },
+    {
+     "text": "Rapid Expert Consultations on the COVID-19 Pandemic: March 14, 2020-April 8, 2020.",
+     "entail": 0.004334216409994198,
+     "contradict": 0.004176430651996645,
+     "sim": 0.7980593320451518
+    },
+    {
+     "text": "Rapid Expert Consultations on the COVID-19 Pandemic: March 14, 2020-April 8, 2020.",
+     "entail": 0.004334216409994198,
+     "contradict": 0.004176430651996645,
+     "sim": 0.7980593320451518
+    },
+    {
+     "text": "Rapid Expert Consultations on the COVID-19 Pandemic: March 14, 2020-April 8, 2020.",
+     "entail": 0.004334216409994198,
+     "contradict": 0.004176430651996645,
+     "sim": 0.7980593320451518
+    },
+    {
+     "text": "Rapid Expert Consultations on the COVID-19 Pandemic: March 14, 2020-April 8, 2020.",
+     "entail": 0.004334216409994198,
+     "contradict": 0.004176430651996645,
+     "sim": 0.7980593320451518
+    },
+    {
+     "text": "Rapid Expert Consultations on the COVID-19 Pandemic: March 14, 2020-April 8, 2020.",
+     "entail": 0.004334216409994198,
+     "contradict": 0.004176430651996645,
+     "sim": 0.7980593320451518
+    }
+   ]
+  },
+  {
+   "support": 0.0006859638971438041,
+   "refute": 0.001408713372335367,
+   "stance": "neutral",
+   "quote": "Since it emerged in 2019, the coronavirus has spread rapidly around the world, causing the most destructive pandemic in 100 years.",
+   "quoteProb": 0.001878284496447156,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NBC News",
+   "title": "From Wuhan to Coventry: Tracking the coronavirus in pictures",
+   "url": "https://www.nbcnews.com/specials/wuhan-to-coventry-tracking-coronavirus-in-pictures/",
+   "date": "Thu, 04 Mar 2021 10:55:00 GMT",
+   "words": 0,
+   "maxSim": 0.4986571320686677,
+   "allSents": [
+    {
+     "text": "Since it emerged in 2019, the coronavirus has spread rapidly around the world, causing the most destructive pandemic in 100 years.",
+     "entail": 0.0013471953365370183,
+     "contradict": 0.007163817623584646,
+     "sim": 0.4986571320686677
+    },
+    {
+     "text": "From Wuhan to Coventry: Tracking the coronavirus in pictures.",
+     "entail": 0.005134805760273023,
+     "contradict": 0.03923405120757502,
+     "sim": 0.3306651463900302
+    }
+   ]
+  },
+  {
+   "support": 0.010114822811822652,
+   "refute": 0.5616556605185842,
+   "stance": "refutes",
+   "quote": "On the evening of February 24, 2020, the WHO-China Joint Mission on Covid-19 held a press conference in Beijing.",
+   "quoteProb": 0.5939713429539634,
+   "read": true,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "China Daily Global Edition",
+   "title": "Covid-19 Prevention, Control and Origins Tracing: China's Actions and Stance",
+   "url": "https://global.chinadaily.com.cn/a/202505/01/WS6812d78ea310a04af22bd2eb.html",
+   "date": "Thu, 01 May 2025 03:08:00 GMT",
+   "words": 6090,
+   "maxSim": 0.6261507787468745,
+   "allSents": [
+    {
+     "text": "On March 12, 2020, China and the WHO held a joint international briefing on China's experience in Covid-19 prevention and control, which received a positive response.",
+     "entail": 0.01341505994259007,
+     "contradict": 0.2459005831163247,
+     "sim": 0.6261507787468745
+    },
+    {
+     "text": "From March 3, 2020, the US CDC stopped releasing key data on Covid-19, including test results tallies, on the grounds that its information might not be \"accurate\".Over the next three years or so, people in the US could only access information about the epidemic from estimated data collected and reported by non-governmental institutions such as the Johns Hopkins University.",
+     "entail": 0.003222580154350128,
+     "contradict": 0.7180501251568258,
+     "sim": 0.6141543898948357
+    },
+    {
+     "text": "By mid-April 2020, the number of confirmed Covid-19 cases in the US had exceeded 660,000.",
+     "entail": 0.0008434530257962378,
+     "contradict": 0.0031367122210357334,
+     "sim": 0.6083470821422147
+    },
+    {
+     "text": "On the evening of February 24, 2020, the WHO-China Joint Mission on Covid-19 held a press conference in Beijing.",
+     "entail": 0.0008467500097692499,
+     "contradict": 0.9679019254718066,
+     "sim": 0.6041006802412642
+    },
+    {
+     "text": "Failure to Provide a Timely and Effective Response to Covid-19 In January 2020, the US was aware that an epidemic of a novel coronavirus was spreading quickly within its borders.",
+     "entail": 0.0016286751954406918,
+     "contradict": 0.15495532264844084,
+     "sim": 0.6020888771428738
+    },
+    {
+     "text": "In 2020, China conducted more than 70 Covid-19 prevention and control exchanges with international and regional organizations including the Association of Southeast Asian Nations, the European Union, the African Union, the Asia-Pacific Economic Cooperation, the Caribbean Community, and the Shanghai Cooperation Organization, as well as countries including the Republic of Korea, Japan, Russia, the United States, and Germany.",
+     "entail": 0.000831984444847425,
+     "contradict": 0.023598728726205834,
+     "sim": 0.5946133615842927
+    },
+    {
+     "text": "The Covid-19 pandemic exposed deficiencies and loopholes in the global health governance system.",
+     "entail": 0.0036530407622241334,
+     "contradict": 0.002002184664276582,
+     "sim": 0.5832585953096362
+    }
+   ]
+  },
+  {
+   "support": 0.21841963401163877,
+   "refute": 0.0069443645614130755,
+   "stance": "neutral",
+   "quote": "As WCNC's Bria Smith explains, March 11, 2020 is when the World Health Organization declared the outbreak of COVID-19 a global ...",
+   "quoteProb": 0.28886552488912787,
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "6 years since COVID-19 pandemic began: A look back at March 11, 2020",
+   "url": "https://www.yahoo.com/news/videos/today-marks-six-years-since-173241296.html",
+   "date": "Wed, 11 Mar 2026 10:32:00 GMT",
+   "words": 0,
+   "maxSim": 0.773713471996289,
+   "allSents": [
+    {
+     "text": "As WCNC's Bria Smith explains, March 11, 2020 is when the World Health Organization declared the outbreak of COVID-19 a global ...",
+     "entail": 0.28886552488912787,
+     "contradict": 0.008240499863984256,
+     "sim": 0.773713471996289
+    },
+    {
+     "text": "6 years since COVID-19 pandemic began: A look back at March 11, 2020.",
+     "entail": 0.007081961379171503,
+     "contradict": 0.0030559586536995378,
+     "sim": 0.7623263145213101
+    }
+   ]
+  },
+  {
+   "support": 0.010644122499760026,
+   "refute": 0.0017812196459338315,
+   "stance": "neutral",
+   "quote": "COVID-19: Five years since pandemic declaration",
+   "quoteProb": 0.013788729058669433,
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WLKY",
+   "title": "COVID-19: Five years since pandemic declaration",
+   "url": "https://www.wlky.com/article/five-years-covid-19-pandemic-impact/64153087",
+   "date": "Tue, 11 Mar 2025 11:12:00 GMT",
+   "words": 380,
+   "maxSim": 0.7618837509601795,
+   "allSents": [
+    {
+     "text": "COVID-19: Five years since pandemic declaration",
+     "entail": 0.013788729058669433,
+     "contradict": 0.0023749595279117753,
+     "sim": 0.7618837509601795
+    },
+    {
+     "text": "\"I see people in my clinic that come after their third or fourth COVID infection that that was the one that triggered long COVID symptoms,\" said Dr.",
+     "entail": 0.003682876582330019,
+     "contradict": 0.45106337495226684,
+     "sim": 0.4150204136879139
+    },
+    {
+     "text": "Alba Azola, an assistant professor at Johns Hopkins Medicine, has been working with long COVID patients at Johns Hopkins University in Baltimore, Maryland, since April 2020.\"Their partners had to wash their hair for them.",
+     "entail": 0.0007296038213665891,
+     "contradict": 0.6627038757066801,
+     "sim": 0.38666990205031376
+    },
+    {
+     "text": "It found that the majority of Americans, around 80 percent, believe we would do better or about the same in another pandemic.",
+     "entail": 0.0017125403634205263,
+     "contradict": 0.004364777906729641,
+     "sim": 0.34526569465640305
+    }
+   ]
+  },
+  {
+   "support": 0.013472198876207936,
+   "refute": 0.002811666391981096,
+   "stance": "neutral",
+   "quote": "Anthony Fauci privately calculated that COVID-19 had a significantly lower fatality rate than what he told Congress a month later at the outset of the pandemic.",
+   "quoteProb": 0.01638220370841221,
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Fauci told Congress higher COVID-19 fatality rate than he calculated in diary: 'More like 0.2-0.3%'",
+   "url": "https://www.msn.com/en-us/health/general/fauci-told-congress-higher-covid-19-fatality-rate-than-he-calculated-in-diary-more-like-0-2-0-3/ar-AA29kgpM",
+   "date": "Mon, 03 Aug 2026 12:26:00 GMT",
+   "words": 0,
+   "maxSim": 0.5148095825608077,
+   "allSents": [
+    {
+     "text": "Anthony Fauci privately calculated that COVID-19 had a significantly lower fatality rate than what he told Congress a month later at the outset of the pandemic.",
+     "entail": 0.02669234411980282,
+     "contradict": 0.011862372203475477,
+     "sim": 0.5148095825608077
+    },
+    {
+     "text": "Fauci told Congress higher COVID-19 fatality rate than he calculated in diary: 'More like 0.2-0.3%'.",
+     "entail": 0.015670126438771796,
+     "contradict": 0.018889590706377034,
+     "sim": 0.4059190262020873
+    }
+   ]
+  },
+  {
+   "support": 0.0028550295298264486,
+   "refute": 0.18862525214505732,
+   "stance": "neutral",
+   "quote": "The CDC just declared COVID-19 a pandemic.And South Florida begins to change.Events and restaurants shut down.",
+   "quoteProb": 0.2515003361934098,
+   "read": true,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Miami Herald",
+   "title": "‘This is apocalypse now.’ The moment Miami began shutting down after pandemic declared",
+   "url": "https://www.miamiherald.com/news/local/community/miami-dade/article301840659.html",
+   "date": "Tue, 18 Mar 2025 07:04:00 GMT",
+   "words": 1732,
+   "maxSim": 0.642065329942572,
+   "allSents": [
+    {
+     "text": "The CDC just declared COVID-19 a pandemic.And South Florida begins to change.Events and restaurants shut down.",
+     "entail": 0.0035584422503101825,
+     "contradict": 0.33976533337074705,
+     "sim": 0.642065329942572
+    },
+    {
+     "text": "‘This is apocalypse now.’ The moment Miami began shutting down after pandemic declared",
+     "entail": 0.003006815873178117,
+     "contradict": 0.0008068464856305473,
+     "sim": 0.4148664198350613
+    },
+    {
+     "text": "The mayor, who tested positive for COVID-19 on Friday, has felt mild symptoms while quarantined in his home.Ani Meinhold, co-founder of the Vietnamese eatery Phuc Yea, said the restaurant has seen a 60 percent drop in overall business, but she has kept her doors open by creating a new menu that’s easier to execute, scaled-back inventory, added curbside pickup and delivery options and lowered the capacity of in-room dining seating.",
+     "entail": 0.0011743579125961814,
+     "contradict": 0.1337528973375941,
+     "sim": 0.37695787688531096
+    }
+   ]
+  },
+  {
+   "support": 0.6031882426790838,
+   "refute": 0.0009193558799854576,
+   "stance": "supports",
+   "quote": "Tuesday marks the fifth anniversary of the World Health Organization declaring COVID-19 a pandemic: Since then, scientists have linked the disease to an estimated 20 million deaths worldwide and $16 ...",
+   "quoteProb": 0.8012692788879289,
+   "read": false,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "Five years after COVID-19 was declared a pandemic, scientists still have questions",
+   "url": "https://www.yahoo.com/news/five-years-covid-19-declared-175302267.html",
+   "date": "Tue, 11 Mar 2025 10:53:00 GMT",
+   "words": 0,
+   "maxSim": 0.7421993396583819,
+   "allSents": [
+    {
+     "text": "Tuesday marks the fifth anniversary of the World Health Organization declaring COVID-19 a pandemic: Since then, scientists have linked the disease to an estimated 20 million deaths worldwide and $16 ...",
+     "entail": 0.8012692788879289,
+     "contradict": 0.0009695909958525709,
+     "sim": 0.7421993396583819
+    },
+    {
+     "text": "Five years after COVID-19 was declared a pandemic, scientists still have questions.",
+     "entail": 0.00913187922825049,
+     "contradict": 0.0010347895492555854,
+     "sim": 0.6428425672457966
+    }
+   ]
+  },
+  {
+   "support": 0.004119684779360021,
+   "refute": 0.0003839509695662535,
+   "stance": "neutral",
+   "quote": "Learn how the CDC and World Health Organization classify infectious health threats like COVID-19, influenza and Ebola based on global spread and population reach.",
+   "quoteProb": 0.005492913039146695,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "US News Health",
+   "title": "Epidemic vs. Pandemic vs. Endemic: What’s the Difference?",
+   "url": "https://health.usnews.com/conditions/articles/whats-the-difference-between-an-epidemic-and-pandemic",
+   "date": "Wed, 20 May 2026 04:52:00 GMT",
+   "words": 0,
+   "maxSim": 0.44748243815152283,
+   "allSents": [
+    {
+     "text": "Learn how the CDC and World Health Organization classify infectious health threats like COVID-19, influenza and Ebola based on global spread and population reach.",
+     "entail": 0.013035583000914012,
+     "contradict": 0.005588310141179787,
+     "sim": 0.44748243815152283
+    }
+   ]
+  },
+  {
+   "support": 0.9480611349276015,
+   "refute": 0.008974280559761207,
+   "stance": "supports",
+   "quote": "March 11, 2020: After the WHO declared COVID-19 a pandemic, the world came to a screeching halt",
+   "quoteProb": 0.9889270350779459,
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "KOAA 5",
+   "title": "March 11, 2020: After the WHO declared COVID-19 a pandemic, the world came to a screeching halt",
+   "url": "https://www.koaa.com/news/national/coronavirus/march-11-2020-after-the-who-declared-covid-19-a-pandemic-the-world-came-to-a-screeching-halt",
+   "date": "Tue, 10 Mar 2020 17:00:00 GMT",
+   "words": 805,
+   "maxSim": 0.8994925510588249,
+   "allSents": [
+    {
+     "text": "March 11, 2020: After the WHO declared COVID-19 a pandemic, the world came to a screeching halt",
+     "entail": 0.9889270350779459,
+     "contradict": 0.0016062932690412747,
+     "sim": 0.8994925510588249
+    },
+    {
+     "text": "A player for the Jazz tested positive for COVID-19.(AP Photo/Rich Pedroncelli) Thursday marks the one-year anniversary of when the World Health Organization declared the coronavirus a “pandemic.”Unlike an outbreak or epidemic, a pandemic is a disease that is widespread across multiple regions of the world, and affecting a large number of people.",
+     "entail": 0.7770880683067796,
+     "contradict": 0.002513333446950043,
+     "sim": 0.7154590027959871
+    },
+    {
+     "text": "24, 2020, warned that the coronavirus would likely become a pandemic.In the weeks between Feb.",
+     "entail": 0.03689061066936571,
+     "contradict": 0.011011617098252139,
+     "sim": 0.6527823873970641
+    },
+    {
+     "text": "The decision to wait until March 11, 2020, to declare the coronavirus a pandemic was debated, as the WHO was accused for not being more proactive in its declaration.CDC officials on Feb.",
+     "entail": 0.8424662948882898,
+     "contradict": 0.01226931833473244,
+     "sim": 0.6429362145640596
+    },
+    {
+     "text": "Kevin Stitt said in the 30 for 30 podcast.When does a pandemic “end”Health officials say that the “pandemic” phase of the coronavirus is likely to continue for some time.",
+     "entail": 0.021897921223561052,
+     "contradict": 0.004830793857295338,
+     "sim": 0.4591337973223808
+    },
+    {
+     "text": "Tedros Adhanom Ghebreyesus, Director-General of WHO, on March 11, 2020.",
+     "entail": 0.0028010081496508956,
+     "contradict": 0.0028314101672879525,
+     "sim": 0.3643398112791451
+    }
+   ]
+  },
+  {
+   "support": 0.0009519898431635625,
+   "refute": 0.5259193323769583,
+   "stance": "refutes",
+   "quote": "Alaska report describes COVID-19 phases and lessons for future pandemic responses.",
+   "quoteProb": 0.7012257765026111,
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Alaska Beacon",
+   "title": "Alaska report describes COVID-19 phases and lessons for future pandemic responses",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWmNaQUZUcUVtMld6MGU4cEZ3MV9RR3RKZnN4bk0xQUpqbkk3WHZMWmxlNXFCX3NEUS1mdXlYVEFjSk9lV2YxOFdWOE9qTGVTeTFMamItSWdlRVlRWWFGeVplYkQ2dkpLbVNvanYzbV91ajJCOENIYTY2MkZkSWF6Tkw0MnVVdEhXaHgxbVVCdVR3YlV6TDAtbGU4Q0NCQmdjT0RvU0lhNHZPaWd0QTQySl9oNHI5TW5HVHc?oc=5",
+   "date": "Thu, 18 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6416038466690092,
+   "allSents": [
+    {
+     "text": "Alaska report describes COVID-19 phases and lessons for future pandemic responses.",
+     "entail": 0.0013005179278327095,
+     "contradict": 0.9492963958563034,
+     "sim": 0.6416038466690092
+    }
+   ]
+  },
+  {
+   "support": 0.0011336622137429345,
+   "refute": 0.7269122326828362,
+   "stance": "refutes",
+   "quote": "This Day in History: March 13, 2020: Trump administration declares COVID-19 a national emergency.",
+   "quoteProb": 0.9692163102437816,
+   "read": false,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Live 5 News",
+   "title": "This Day in History: March 13, 2020: Trump administration declares COVID-19 a national emergency",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWmF1SEs1Z2xHYmRtT3FITGh5WGxUdWdwSXViY0w2SVlaRkRQSFEtNXBqUk9oeVFWSEQyR1R4d3gtTnU5T244aFY1QXJzcm41b2NxNXE5aEwzMC1WaV9LbWVaNW9uXzNSRmxLVlBUcExJVmhGb1BtUjR1a1Y3QlU1MXZmR1o0UkVNY0R4NEpyWl9VdGRXVmppQllvUWdPVnZ6aVpGa0RUOFg3MWVWdDVWNEROUjdVVVRoU0VVdVczMy1HM1JD0gHYAUFVX3lxTE1CMUpIRFZmWmJUN21OSFR6UjNRWHNEVXFSdm11dkRPbVdmc3psUHhETXB3aWl3bjRfeHppalVDRGIzOE9nV3lERFFxRGNFenBLMUUwQ2FHQVhoZVc0bmg0NW4zNUdYalJYMFkwYm5GSjhnSzNkX2tzOGVodllXZUU4MmE1dVBNQlktS1k1ampMZzBHVlhlMnp2VWcxdlBWaHQ4dE00WjBUdHBXZDRfM0k4QXFaOEhFZTVIM2FYNlh0RXRnWkt4UlJwb3dvdmVKdk1vZm9RSFNUaw?oc=5",
+   "date": "Fri, 13 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7198899464344783,
+   "allSents": [
+    {
+     "text": "This Day in History: March 13, 2020: Trump administration declares COVID-19 a national emergency.",
+     "entail": 0.0015115496183239125,
+     "contradict": 0.9695719930933477,
+     "sim": 0.7198899464344783
+    }
+   ]
+  },
+  {
+   "support": 0.005519602724174832,
+   "refute": 0.2151533404468458,
+   "stance": "neutral",
+   "quote": "San Antonio’s COVID timeline: Pandemic started 6 years ago this week.",
+   "quoteProb": 0.2868711205957944,
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "KSAT",
+   "title": "San Antonio’s COVID timeline: Pandemic started 6 years ago this week",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS25NVmQ4TnRnUTRJQ3FYalRtRVZFLUM0bHUwMWoyYWxJbnF5QWdRZE94aXNLcmFSLV9ENURTa0FaUGozZV9fUjladFk3bGZ6RFUxelBxRktvNDlwTGlBOW5CQmhNRUR6RGc5bDRVR2UzbHBlc1RjZnM2V0MwcnhxbGhCb1IyLU13U1k0R3VCdXM2amtYc05wbl9TcWhmMk1PSTRaMnc0M19UdDdBWFcw?oc=5",
+   "date": "Thu, 12 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5286063579932383,
+   "allSents": [
+    {
+     "text": "San Antonio’s COVID timeline: Pandemic started 6 years ago this week.",
+     "entail": 0.011267467043463021,
+     "contradict": 0.7924152671070728,
+     "sim": 0.5286063579932383
+    }
+   ]
+  },
+  {
+   "support": 0.00023731412502848377,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Most N.J. schools still struggling to recover from COVID-19 learning loss.",
+   "quoteProb": 0.0003164188333713117,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WHYY",
+   "title": "Most N.J. schools still struggling to recover from COVID-19 learning loss",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnBMLXlpRUEzTjV3eGRuaGVoRWs5anhaYUE0dEdnalRqWUtKSFdkVl9uTkc4bFJaNWdMNjJ4WDBXc1FuSjdPQW5BdWRYUmxyNmJMUHpOWW1ITW5NWXZ4WmpvREc3WHdrMXFCZVBRYlY0U3RIemkyMThqaVh4Y05DQU1ZRDB6ZWZrVGx5Zg?oc=5",
+   "date": "Wed, 13 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3760868768947733,
+   "allSents": [
+    {
+     "text": "Most N.J. schools still struggling to recover from COVID-19 learning loss.",
+     "entail": 0.001455528156755855,
+     "contradict": 0.04428802473123991,
+     "sim": 0.3760868768947733
+    }
+   ]
+  },
+  {
+   "support": 0.0008839300196447014,
+   "refute": 0.24317926896720593,
+   "stance": "neutral",
+   "quote": "This Day in History: Vermont declares COVID-19 state of emergency.",
+   "quoteProb": 0.3242390252896079,
+   "read": false,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WCAX",
+   "title": "This Day in History: Vermont declares COVID-19 state of emergency",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWxlemsxTkZQcHBLQ3VqQmpVS3pmV0ZCVGNsbTl1cWpKV2tZdGNiUmxERlJjNm5JSmVkTEI1OUh3M3ZEX0xRZjF6UlNZMWZnT3d3b1Y3TjB6VjVPNXVoTW1wZjY1UmNoUy1ELU9tYm56MHFwWGh3SkFoMVdGd09JbTlYNXBCbWJucjlNblRHSVlqd9IBpgFBVV95cUxPNTF2MXdUdXJpTXg4aGgxTG9SQlJYaEJBR1kwUFZYTDNoNFczNXNqVE1mQVpxLXA0Ymh6TXl2WXFzcXJvV0dxdWZGS3VOWnFHOG5hMjVqc3VaTVFMLXlMLWlLTURwdFNMWEtWaFNHYlB2Rk1QeHljaEJvMW1ibVBGZ245NXlKZk5xc3V5ZFkzbEhFV0lhWnNEOGM4T0VRZW8xRmRYSkZR?oc=5",
+   "date": "Fri, 13 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5292486859961374,
+   "allSents": [
+    {
+     "text": "This Day in History: Vermont declares COVID-19 state of emergency.",
+     "entail": 0.0017993589539751786,
+     "contradict": 0.8903695884298463,
+     "sim": 0.5292486859961374
+    }
+   ]
+  },
+  {
+   "support": 0.0002566091023055503,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "IRS Action on Decision: Decoding the Service’s Limited Acquiescence on Mandatory COVID-19 Postponements and the Road Ahead in Kwong.",
+   "quoteProb": 0.00034214546974073375,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Current Federal Tax Developments",
+   "title": "IRS Action on Decision: Decoding the Service’s Limited Acquiescence on Mandatory COVID-19 Postponements and the Road Ahead in Kwong",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQXzFJWngtMVVQQlNSSlp6RXJXQ1ViS0RYZHFrb3AwMVJ6VmlNWGN1Tk5kQV9ROXBHR2psWGQ2a2tZaDc0akxhQlFOUG5pd0wxZEZIbl83bENmOUR6WXRhNHBLNS11RlBBYnRGYXVIX3RHVDE3OWJ5RldxR2pHeWNJa2FyX3FuMHdBUDZrSDVOcWM4d1FCbHJ5OFJNVWktSUtoQ2dqd2VOV3JESURqUFpNb1NIVlpBOC1xdk1fbFpOMXlNUDNXOEJ3RlhiTmE0QnBjcmo1YzN3SlhPNkgxRVFIdk0zeFJNenY1VHEzVkV3MllCRzVCWFVWUXhFVmI4XzlMSG4zM2czU2pmWVNtOXRfMWRVeUJVaThuNXc?oc=5",
+   "date": "Wed, 20 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3786093724189018,
+   "allSents": [
+    {
+     "text": "IRS Action on Decision: Decoding the Service’s Limited Acquiescence on Mandatory COVID-19 Postponements and the Road Ahead in Kwong.",
+     "entail": 0.0015233668801108813,
+     "contradict": 0.9625947963752954,
+     "sim": 0.3786093724189018
+    }
+   ]
+  },
+  {
+   "support": 0.006912080550003895,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "FDA Withdraws COVID-Era FSMA Guidance.",
+   "quoteProb": 0.009216107400005193,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Quality Assurance & Food Safety",
+   "title": "FDA Withdraws COVID-Era FSMA Guidance",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZnduMHlzWVpzeXJudFhqUWJTUWdBNGJkbXZOcHh1MUlBQXpHRTROdDZnN2hvTnliZ0wxQVZIWW1lYnpvWFEyV24yNG1lYWNzZElHV1JTanNTUTFHZkliYTlQekUwV2pnSGlsOHB5azhHckVFQjBSU09vdTFLelRHNnM2M3VhQQ?oc=5",
+   "date": "Tue, 17 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40913974750163,
+   "allSents": [
+    {
+     "text": "FDA Withdraws COVID-Era FSMA Guidance.",
+     "entail": 0.0295551131814158,
+     "contradict": 0.11167924745567166,
+     "sim": 0.40913974750163
+    }
+   ]
+  },
+  {
+   "support": 0.7395379560106748,
+   "refute": 0.8465921351296658,
+   "stance": "mixed",
+   "quote": "The WHO has not declared the Covid-19 pandemic over",
+   "quoteProb": 0.9776399314646841,
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "The WHO has not declared the Covid-19 pandemic over",
+   "url": "https://fullfact.org/health/who-covid-pandemic-over/",
+   "date": "Fri, 12 May 2023 09:16:00 GMT",
+   "words": 887,
+   "maxSim": 0.8322613853178213,
+   "allSents": [
+    {
+     "text": "The WHO has not declared the Covid-19 pandemic over",
+     "entail": 0.0015925701635184789,
+     "contradict": 0.9776399314646841,
+     "sim": 0.8322613853178213
+    },
+    {
+     "text": "The WHO told Full Fact it is unlikely the Covid pandemic, which is now in its fourth year, will be declared over in the near future.",
+     "entail": 0.28690017656016714,
+     "contradict": 0.5360861320767615,
+     "sim": 0.6619553571546192
+    },
+    {
+     "text": "Misleading media coverage The Sun reported that “the Covid pandemic is officially over, the World Health Organisation has declared”, while Channel 5 News said on social media: “The Covid-19 pandemic is officially over - according to the World Health Organisation.”",
+     "entail": 0.1169489362344324,
+     "contradict": 0.004245051484358609,
+     "sim": 0.6329840585241406
+    },
+    {
+     "text": "While Mr Ghebreyesus did not explicitly address the question of whether Covid remained a pandemic in his comments, the WHO referred in a statement accompanying the announcement to the “ongoing Covid-19 pandemic”.",
+     "entail": 0.8054305321582124,
+     "contradict": 0.001855716935200234,
+     "sim": 0.6276041202873957
+    },
+    {
+     "text": "How much of a threat does Covid-19 still pose?",
+     "entail": 0.003772544960187657,
+     "contradict": 0.013691851643947782,
+     "sim": 0.6163825516908884
+    },
+    {
+     "text": "Mr Ghebreyesus said at the meeting: “I declare Covid-19 over as a global health emergency”.",
+     "entail": 0.791460222810675,
+     "contradict": 0.0010153383580410991,
+     "sim": 0.6079953339011398
+    },
+    {
+     "text": "Last week, the World Health Organisation (WHO) declared that the Covid-19 pandemic is no longer a public health emergency of international concern (PHEIC)—the highest possible level of alarm that mandates countries to act under international health regulations.",
+     "entail": 0.0031215790630720066,
+     "contradict": 0.7580580962101372,
+     "sim": 0.5994514490610675
+    }
+   ]
+  },
+  {
+   "support": 0.9336938802348952,
+   "refute": 0.0045179083505008455,
+   "stance": "supports",
+   "quote": "On March 11, 2020 the World Health Organisation officially declared the coronavirus outbreak a pandemic.",
+   "quoteProb": 0.9632850706358201,
+   "read": false,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "The World Health Organisation declared Covid-19 a global pandemic five years ago today",
+   "url": "https://uk.news.yahoo.com/world-health-organisation-declared-covid-154628207.html",
+   "date": "Tue, 11 Mar 2025 08:46:00 GMT",
+   "words": 0,
+   "maxSim": 0.7739195750013943,
+   "allSents": [
+    {
+     "text": "The World Health Organisation declared Covid-19 a global pandemic five years ago today.",
+     "entail": 0.8449203090321205,
+     "contradict": 0.000683644318082638,
+     "sim": 0.7739195750013943
+    },
+    {
+     "text": "On March 11, 2020 the World Health Organisation officially declared the coronavirus outbreak a pandemic.",
+     "entail": 0.9632850706358201,
+     "contradict": 0.0002525631105921102,
+     "sim": 0.7726545043599915
+    },
+    {
+     "text": "It came just weeks after Covid-19 arrived in Newcastle, when two patients were transferred to ...",
+     "entail": 0.0026317412772153257,
+     "contradict": 0.02361976430986845,
+     "sim": 0.493616268375108
+    }
+   ]
+  },
+  {
+   "support": 0.7782757112873849,
+   "refute": 0.0013901360476234457,
+   "stance": "supports",
+   "quote": "We’d like to hear how things have changed for you over the last few years since the Covid outbreak began On 11 March 2020 the World Health Organisation (WHO) declared Covid-19 a global pandemic.",
+   "quoteProb": 0.994097663157467,
+   "read": false,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Share your experiences ahead of the fifth anniversary of Covid being declared as a global pandemic",
+   "url": "https://www.theguardian.com/world/2025/jan/31/share-your-experiences-ahead-of-the-fifth-anniversary-of-covid-being-declared-as-a-global-pandemic",
+   "date": "Mon, 17 Mar 2025 03:45:00 GMT",
+   "words": 0,
+   "maxSim": 0.7839744004547149,
+   "allSents": [
+    {
+     "text": "We’d like to hear how things have changed for you over the last few years since the Covid outbreak began On 11 March 2020 the World Health Organisation (WHO) declared Covid-19 a global pandemic.",
+     "entail": 0.994097663157467,
+     "contradict": 0.0005501880962026081,
+     "sim": 0.7839744004547149
+    },
+    {
+     "text": "Share your experiences ahead of the fifth anniversary of Covid being declared as a global pandemic.",
+     "entail": 0.1308098556771388,
+     "contradict": 0.002126660631839951,
+     "sim": 0.6555973501026489
+    }
+   ]
+  },
+  {
+   "support": 0.6242583653454195,
+   "refute": 0.23224712461563868,
+   "stance": "supports",
+   "quote": "“Understanding how Covid‐19 emerged is vital to developing global strategies for mitigating future outbreaks,” the authors wrote.‌WHO director-general Dr Tedros officially declared a pandemic five years ago(Image: Alamy/PA)Despite the uncertainty in the viruses origin, experts warn theat lab leaks remain a significant threat to the world.",
+   "quoteProb": 0.8313270973891501,
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Manchester Evening News",
+   "title": "Covid-19 five years on: What caused the coronavirus pandemic?",
+   "url": "https://www.manchestereveningnews.co.uk/news/uk-news/covid-19-five-years-on-30905760",
+   "date": "Tue, 18 Mar 2025 04:39:00 GMT",
+   "words": 677,
+   "maxSim": 0.7529419936666858,
+   "allSents": [
+    {
+     "text": "“Understanding how Covid‐19 emerged is vital to developing global strategies for mitigating future outbreaks,” the authors wrote.‌WHO director-general Dr Tedros officially declared a pandemic five years ago(Image: Alamy/PA)Despite the uncertainty in the viruses origin, experts warn theat lab leaks remain a significant threat to the world.",
+     "entail": 0.8313270973891501,
+     "contradict": 0.0029777295800430753,
+     "sim": 0.7529419936666858
+    },
+    {
+     "text": "Covid-19 five years on: What caused the coronavirus pandemic?",
+     "entail": 0.01221950172268141,
+     "contradict": 0.017896311791492134,
+     "sim": 0.7042395281568594
+    },
+    {
+     "text": "Early cases were all traced back to the Huanan Seafood Wholesale Market in the city, but what followed was competing narratives about how the virus spread to humans.Despite countless reports and investigations, the question of how the virus first emerged remains a mystery.How did the Covid-19 pandemic start?Chinese authorities confirmed they were treating dozens of patients with a “mystery illness” similar to pneumonia on December 31 2019.",
+     "entail": 0.0005256794362702651,
+     "contradict": 0.46909557009295705,
+     "sim": 0.5825657269294967
+    },
+    {
+     "text": "Yet, the latest analysis from the CIA also states that the Covid-19 pandemic is “more likely” to have originated from a laboratory leak than from animals.‌Published in January, nearly five years after Covid-19 first hit the UK, the CIA assessment points the finger at China, but says it has \"low confidence\" in its own conclusion.",
+     "entail": 0.004066368692439849,
+     "contradict": 0.04539515409467402,
+     "sim": 0.5627059437492036
+    },
+    {
+     "text": "The market sells live poultry, fish products, and several kinds of wild animals, and was closed and scrubbed clean on January 1 2020 amid fears of an outbreak.‌More than 777 million Covid cases were recorded during the pandemic(Image: AP)Scientists said evidence pointed to a natural outbreak from animals in the Wuhan market, known by scientists as a “zoonotic” outbreak.",
+     "entail": 0.00036390806609551087,
+     "contradict": 0.8832315989204034,
+     "sim": 0.47651967450562244
+    },
+    {
+     "text": "FBI Director Christopher Wray commented that the bureau believes Covid-19 \"most likely\" originated in a \"Chinese government-controlled lab\".However, Beijing responded by accusing Washington of \"political manipulation\".",
+     "entail": 0.0008014002330713399,
+     "contradict": 0.040388034138632234,
+     "sim": 0.46812665499748257
+    },
+    {
+     "text": "In the early months of the pandemic, these claims were dismissed as a conspiracy theory.‌On 28 February 2023 the controversial claim that the pandemic might have leaked from a Chinese lab resurfaced.",
+     "entail": 0.0012441898141984432,
+     "contradict": 0.004294591237769266,
+     "sim": 0.44035978615199756
+    }
+   ]
+  },
+  {
+   "support": 0.003498960290349805,
+   "refute": 0.24917428702318628,
+   "stance": "neutral",
+   "quote": "Covid no longer global emergency, says WHO.",
+   "quoteProb": 0.3322323826975817,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Daily Telegraph",
+   "title": "Covid no longer global emergency, says WHO",
+   "url": "https://www.telegraph.co.uk/global-health/science-and-disease/covid-pandemic-declared-over-who-coronavirus/",
+   "date": "Fri, 05 May 2023 07:46:00 GMT",
+   "words": 0,
+   "maxSim": 0.5199332822989218,
+   "allSents": [
+    {
+     "text": "Covid no longer global emergency, says WHO.",
+     "entail": 0.00029230350098499204,
+     "contradict": 0.9973625654678399,
+     "sim": 0.5199332822989218
+    },
+    {
+     "text": "But director-general warns virus is ‘here to stay‘, noting recent spikes in South-East Asia and the Middle East Ben is based in South Africa and also works on The Telegraph's Global Health Security ...",
+     "entail": 0.03598360689753274,
+     "contradict": 0.023564800943316,
+     "sim": 0.34478203229095133
+    }
+   ]
+  },
+  {
+   "support": 0.7344877202505897,
+   "refute": 0.03632005465288906,
+   "stance": "supports",
+   "quote": "It's been exactly two years since the deadly virus was declared a pandemic05:00, 11 Mar 2022Boris Johnson speaking in March 2020On March 11, 2020, coronavirus was declared a pandemic by the World Health Organisation (WHO).",
+   "quoteProb": 0.9741328113830132,
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Bristol Post",
+   "title": "Covid two years on: The critical moments of Bristol's pandemic so far",
+   "url": "https://www.bristolpost.co.uk/news/bristol-news/covid-two-years-on-critical-6776910",
+   "date": "Thu, 10 Mar 2022 21:00:00 GMT",
+   "words": 1903,
+   "maxSim": 0.7273662020312314,
+   "allSents": [
+    {
+     "text": "It's been exactly two years since the deadly virus was declared a pandemic05:00, 11 Mar 2022Boris Johnson speaking in March 2020On March 11, 2020, coronavirus was declared a pandemic by the World Health Organisation (WHO).",
+     "entail": 0.9741328113830132,
+     "contradict": 0.0009975643872676596,
+     "sim": 0.7273662020312314
+    },
+    {
+     "text": "To mark this milestone, we've taken a look back on the most critical moments of Covid in our city, from the first death, to panic buying and the vaccine roll-out.March 11, 2020: Cases of Covid in Bristol‌On this day in 2020, a third case of coronavirus was confirmed in Bristol.",
+     "entail": 0.0016762196047874032,
+     "contradict": 0.010086414622004587,
+     "sim": 0.5792344758162487
+    },
+    {
+     "text": "Covid two years on: The critical moments of Bristol's pandemic so far",
+     "entail": 0.02038802719408654,
+     "contradict": 0.04766300850577826,
+     "sim": 0.5669878918074283
+    },
+    {
+     "text": "Now, in England, the message is to 'live with Covid,' as we strive for a return to normal life.Also read: Plan for Bristol's lost railway line to become cycle path set to be refusedThere is no denying that Covid has dominated our lives since March 2020, however much we'd rather not think about it.",
+     "entail": 0.0017287077731852323,
+     "contradict": 0.009007618268196961,
+     "sim": 0.539585586389169
+    },
+    {
+     "text": "Bristol Mayor Marvin Rees announced the city is “ready” to deal with coronavirus but warned it was a “significant challenge” for both the UK and Bristol.The next day a student at the University of Bristol tested positive.‌March 15, 2020: First person dies of Covid in BristolA man in his late 50s was the first person in Bristol to die with the virus.",
+     "entail": 0.0009343759833210544,
+     "contradict": 0.003787698984067253,
+     "sim": 0.5226458895863602
+    },
+    {
+     "text": "COVID-19 is devastating lives and livelihoods – people are becoming very unwell and businesses and workers are facing enormous financial challenges.“For every moment we are in Tier 3, the hospitality sector will be further damaged, people will lose businesses they have built up and jobs will be on the line.",
+     "entail": 0.007160849573492988,
+     "contradict": 0.0010964734546501527,
+     "sim": 0.4644496385438386
+    },
+    {
+     "text": "From January 20, no one had to wear face masks inside - this included secondary school pupils wearing them in classrooms.He also confirmed that the legal requirement for people with Covid to isolate would be scrapped in March by the latest.‌Read more: Covid has left Bristol in a 'fragile place' warns health boss as case rate stays highJanuary 31, 2022: 'Partygate'Lockdown parties at Number 10 dominated the news agenda in December.",
+     "entail": 0.010783257248712631,
+     "contradict": 0.3103646411390396,
+     "sim": 0.45928516718459605
+    }
+   ]
+  },
+  {
+   "support": 0.10217089231312088,
+   "refute": 0.6480915790133465,
+   "stance": "refutes",
+   "quote": "Today, March 11, 2022, marks two years since covid-19 was declared a pandemic by the World Health Organization.",
+   "quoteProb": 0.8432059979957517,
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "MIT Technology Review",
+   "title": "It’s been two years since covid-19 became a pandemic",
+   "url": "https://www.technologyreview.com/2022/03/11/1047084/its-been-two-years-since-covid-19-became-a-pandemic/",
+   "date": "Fri, 11 Mar 2022 05:08:00 GMT",
+   "words": 458,
+   "maxSim": 0.8358579149995532,
+   "allSents": [
+    {
+     "text": "Today, March 11, 2022, marks two years since covid-19 was declared a pandemic by the World Health Organization.",
+     "entail": 0.08177754300993578,
+     "contradict": 0.8432059979957517,
+     "sim": 0.8358579149995532
+    },
+    {
+     "text": "It’s been two years since covid-19 became a pandemic",
+     "entail": 0.004307230459948171,
+     "contradict": 0.003969654802528711,
+     "sim": 0.7211711809568853
+    },
+    {
+     "text": "And, in a statement marking the two-year anniversary, WHO director-general Tedros Adhanom Ghebreyesus warned: “Although reported cases and deaths are declining globally, and several countries have lifted restrictions, the pandemic is far from over—and it will not be over anywhere until it’s over everywhere.”",
+     "entail": 0.17729593075829395,
+     "contradict": 0.0031865581850630507,
+     "sim": 0.5151151254957934
+    },
+    {
+     "text": "Two years on, we’re also still arguing over where and why covid-19 started in the first place, because scientists are still hunting for the definitive clues.",
+     "entail": 0.0034337415057320558,
+     "contradict": 0.2240220171168739,
+     "sim": 0.5040296720032581
+    },
+    {
+     "text": "Vaccines have significantly reduced the worst effects of covid-19, with over 10 billion doses delivered worldwide.",
+     "entail": 0.0008198614773745559,
+     "contradict": 0.012039214133358907,
+     "sim": 0.4669355560529371
+    },
+    {
+     "text": "Across vast swaths of Africa, most people have yet to get even their first covid-19 vaccine dose.",
+     "entail": 0.002109211105302462,
+     "contradict": 0.018142162782782325,
+     "sim": 0.444691984126876
+    },
+    {
+     "text": "We’ve watched the pandemic through numbers and data and memorials to the many lives lost, officially now over six million.",
+     "entail": 0.001284288359054707,
+     "contradict": 0.0015572324687193216,
+     "sim": 0.360293266325231
+    }
+   ]
+  },
+  {
+   "support": 0.032514022861628564,
+   "refute": 0.862634569999528,
+   "stance": "refutes",
+   "quote": "5 May 2023Smitha Mundasad and Philippa RoxbyHealth reporters ReutersA huge wave of infections hit countries around the world in 2020The World Health Organization (WHO) has declared that Covid-19 no longer represents a \"global health emergency\".",
+   "quoteProb": 0.9056887633298086,
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Covid global health emergency is over, WHO says",
+   "url": "https://www.bbc.com/news/health-65499929",
+   "date": "Fri, 05 May 2023 06:37:00 GMT",
+   "words": 504,
+   "maxSim": 0.6941432692070111,
+   "allSents": [
+    {
+     "text": "5 May 2023Smitha Mundasad and Philippa RoxbyHealth reporters ReutersA huge wave of infections hit countries around the world in 2020The World Health Organization (WHO) has declared that Covid-19 no longer represents a \"global health emergency\".",
+     "entail": 0.0005701902555487508,
+     "contradict": 0.991111799990141,
+     "sim": 0.6941432692070111
+    },
+    {
+     "text": "\"The worst thing any country can do now is to use this news as a reason to let down its guard, to dismantle the systems it has built, or to send the message to its people that Covid-19 is nothing to worry about,\" he said.The World Health Organization first declared Covid-19 to be a public health emergency of international concern (PHEIC) in January 2020.",
+     "entail": 0.0021094000691571154,
+     "contradict": 0.8407164828997645,
+     "sim": 0.6817310371311474
+    },
+    {
+     "text": "It is therefore with great hope that I declare Covid-19 over as a global health emergency,\" Dr Tedros said.",
+     "entail": 0.050086569756018974,
+     "contradict": 0.03485990151944691,
+     "sim": 0.5828358366448398
+    },
+    {
+     "text": "Covid global health emergency is over, WHO says",
+     "entail": 0.0006428071570765415,
+     "contradict": 0.9856665572119986,
+     "sim": 0.5370136879295879
+    },
+    {
+     "text": "The statement represents a major step towards ending the pandemic and comes three years after it first declared its highest level of alert over the virus.",
+     "entail": 0.013977347689572747,
+     "contradict": 0.010207665534419806,
+     "sim": 0.5161212190272885
+    },
+    {
+     "text": "More than 765 million confirmed Covid infections have been recorded worldwide.The US and UK, like many other countries, have already talked about \"living with the virus\" and wound down many of the tests and social mixing rules.",
+     "entail": 0.0042704775306685715,
+     "contradict": 0.009596408506533224,
+     "sim": 0.4779385345108092
+    },
+    {
+     "text": "\"We fully expect that this virus will continue to transmit and this is the history of pandemics,\" he said.\"It took decades for the final throes of the pandemic virus of 1918 to disappear.",
+     "entail": 0.0008568585316627088,
+     "contradict": 0.0024678204910567637,
+     "sim": 0.46927948047080986
+    }
+   ]
+  },
+  {
+   "support": 0.0029946625826740595,
+   "refute": 0.0006580049101069728,
+   "stance": "neutral",
+   "quote": "Remembering March 11, 2020: The day the threat of COVID became real and everything changed.",
+   "quoteProb": 0.003992883443565413,
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Remembering March 11, 2020: The day the threat of COVID became real and everything changed",
+   "url": "https://uk.news.yahoo.com/covid-19-pandemic-oral-history-march-11-2020-day-world-changed-090038520.html",
+   "date": "Tue, 11 Mar 2025 00:43:00 GMT",
+   "words": 0,
+   "maxSim": 0.6204417920705227,
+   "allSents": [
+    {
+     "text": "Remembering March 11, 2020: The day the threat of COVID became real and everything changed.",
+     "entail": 0.004361195199346316,
+     "contradict": 0.00131310921402152,
+     "sim": 0.6204417920705227
+    }
+   ]
+  },
+  {
+   "support": 0.013890165896050488,
+   "refute": 0.007121875449353532,
+   "stance": "neutral",
+   "quote": "It also advises an \"urgent\" increase in the number of public health staff.Despite some early investments into pandemic infrastructure, focus is likely to wane as our memories of Covid fade.",
+   "quoteProb": 0.017302167423846448,
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Manchester Evening News",
+   "title": "Is Britain ready for the next pandemic?",
+   "url": "https://www.manchestereveningnews.co.uk/news/health/britain-ready-next-pandemic-31203859",
+   "date": "Sat, 22 Mar 2025 17:00:00 GMT",
+   "words": 1185,
+   "maxSim": 0.5929766102704986,
+   "allSents": [
+    {
+     "text": "It also advises an \"urgent\" increase in the number of public health staff.Despite some early investments into pandemic infrastructure, focus is likely to wane as our memories of Covid fade.",
+     "entail": 0.020669768118195892,
+     "contradict": 0.0023211733865866947,
+     "sim": 0.5929766102704986
+    },
+    {
+     "text": "With memories of this crisis still fresh and the threat of future pandemics only rising, one critical question remains: Have we learned from these mistakes – and are we ready for the next pandemic?The UK still does not have an up-to-date pandemic plan(Image: PA)For Sir Patrick Vallance, the government’s chief scientific adviser during the Covid pandemic, \"the answer is no\".",
+     "entail": 0.001972668637869273,
+     "contradict": 0.006066428333514122,
+     "sim": 0.5802490451437258
+    },
+    {
+     "text": "Covid exposed significant gaps in the UK's pandemic preparedness.",
+     "entail": 0.0023162819234739214,
+     "contradict": 0.012517184612223467,
+     "sim": 0.5610425594142247
+    },
+    {
+     "text": "Is Britain ready for the next pandemic?",
+     "entail": 0.011926929838035236,
+     "contradict": 0.023886982765917754,
+     "sim": 0.5061425644760245
+    },
+    {
+     "text": "The Covid pandemic saw overworked staff, limited hospital capacity, and logistical challenges, which put the system under immense pressure.To better prepare for future pandemics, the BMA recommends the UK Government should \"adequately fund public health services wherever they are located to enable the nation to better respond at a rapid pace during future emergencies.\"",
+     "entail": 0.007560383008823894,
+     "contradict": 0.045972520641853865,
+     "sim": 0.4691655644878329
+    },
+    {
+     "text": "Science and Innovation writer Bethan Finighan reports.16:17, 23 Mar 2025Experts weigh in on how prepared Britain is for the next global health crisis(Image: PA)The next pandemic is not a question of 'if', but 'when'.",
+     "entail": 0.005383643975221451,
+     "contradict": 0.007114204875160497,
+     "sim": 0.43187226873574014
+    },
+    {
+     "text": "\"You really do need that reserve,\" he added.The NHS Nightingale Hospitals - part of the UK's planned response to Covid - were barely used(Image: PA)According to a 2024 report by the British Medical Association (BMA), the UK's pandemic preparation for Covid was \"inadequate\".",
+     "entail": 0.0023901660916003575,
+     "contradict": 0.019892872557963754,
+     "sim": 0.4305329433384772
+    }
+   ]
+  },
+  {
+   "support": 0.0002222651077684981,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Lack of early border controls made UK ‘extremely vulnerable’ to Covid, inquiry finds.",
+   "quoteProb": 0.00029635347702466414,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Lack of early border controls made UK ‘extremely vulnerable’ to Covid, inquiry finds",
+   "url": "https://www.theguardian.com/uk-news/2026/nov/19/covid-inquiry-uk-report-lack-of-early-border-controls-virus-spread",
+   "date": "Thu, 19 Nov 2026 04:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36042613391755135,
+   "allSents": [
+    {
+     "text": "Lack of early border controls made UK ‘extremely vulnerable’ to Covid, inquiry finds.",
+     "entail": 0.0017165373694130197,
+     "contradict": 0.05745819476779247,
+     "sim": 0.36042613391755135
+    }
+   ]
+  },
+  {
+   "support": 0.5386902570915035,
+   "refute": 0.0005994655846867473,
+   "stance": "supports",
+   "quote": "The global coronavirus outbreak has been declared a pandemic by the World Health Organisation which expressed increasing concern about the spread of the disease and \"alarming levels of inaction\".",
+   "quoteProb": 0.7171351643763255,
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sky",
+   "title": "Coronavirus pandemic declared: COVID-19 cases outside China soar 13-fold in two weeks",
+   "url": "https://news.sky.com/story/coronavirus-outbreak-declared-pandemic-by-who-11955521?share=jetpack-whatsapp&nb=1",
+   "date": "Tue, 10 Mar 2020 17:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6790246764607708,
+   "allSents": [
+    {
+     "text": "Coronavirus pandemic declared: COVID-19 cases outside China soar 13-fold in two weeks.",
+     "entail": 0.0033555352370375994,
+     "contradict": 0.0008693677989161627,
+     "sim": 0.6790246764607708
+    },
+    {
+     "text": "The global coronavirus outbreak has been declared a pandemic by the World Health Organisation which expressed increasing concern about the spread of the disease and \"alarming levels of inaction\".",
+     "entail": 0.8376832040883735,
+     "contradict": 0.00024380613967312908,
+     "sim": 0.599632732644875
+    }
+   ]
+  },
+  {
+   "support": 0.14236453506799085,
+   "refute": 0.04463071978239729,
+   "stance": "neutral",
+   "quote": "Since WHO declared the outbreak as the highest level of alarm five years ago, more than 7 million deaths from Covid-19 have been recorded.",
+   "quoteProb": 0.18883452961851058,
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Manchester Evening News",
+   "title": "Covid-19 five years on: Where did the pandemic start?",
+   "url": "https://www.manchestereveningnews.co.uk/news/uk-news/covid-19-five-years-on-30904710",
+   "date": "Tue, 18 Mar 2025 04:40:00 GMT",
+   "words": 527,
+   "maxSim": 0.7277687170396343,
+   "allSents": [
+    {
+     "text": "Covid-19 five years on: Where did the pandemic start?",
+     "entail": 0.013023960653331286,
+     "contradict": 0.019143248846722232,
+     "sim": 0.7277687170396343
+    },
+    {
+     "text": "The latest evidence from the Central Intelligence Agency (CIA) states that the Covid-19 pandemic is “more likely” to have originated from a laboratory leak than from animals.Article continues belowMore than 777 million cases of Covid-19 have been recorded since the pandemic began(Image: Getty Images)Regardless of the virus started, the impact of the pandemic will never be forgotten.",
+     "entail": 0.0031590602212368058,
+     "contradict": 0.08265485291065532,
+     "sim": 0.6273419698679314
+    },
+    {
+     "text": "Since WHO declared the outbreak as the highest level of alarm five years ago, more than 7 million deaths from Covid-19 have been recorded.",
+     "entail": 0.26144319635469976,
+     "contradict": 0.01072519825056213,
+     "sim": 0.5527971134380243
+    },
+    {
+     "text": "By February, the virus had been identified as a novel coronavirus and the outbreak was named Covid-19, an abbreviation for “Coronavirus Disease 2019”.‌Exactly how Covid-19 came about in Wuhan has been widely debated.",
+     "entail": 0.0007955988348277875,
+     "contradict": 0.016347065940805032,
+     "sim": 0.5511185555695497
+    }
+   ]
+  },
+  {
+   "support": 0.638836234699005,
+   "refute": 0.0021917891784459264,
+   "stance": "supports",
+   "quote": "A year has passed since the World Health Organisation declared a global pandemic after 121,500 cases of COVID-19 were confirmed across the world.",
+   "quoteProb": 0.8424057902070989,
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sky",
+   "title": "COVID-19: In charts - One year since the coronavirus outbreak was declared a global pandemic",
+   "url": "https://news.sky.com/story/covid-19-in-charts-one-year-since-the-coronavirus-outbreak-was-declared-a-global-pandemic-12242044",
+   "date": "Wed, 10 Mar 2021 16:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7681670053548645,
+   "allSents": [
+    {
+     "text": "COVID-19: In charts - One year since the coronavirus outbreak was declared a global pandemic.",
+     "entail": 0.028127568174723262,
+     "contradict": 0.002641395714477281,
+     "sim": 0.7681670053548645
+    },
+    {
+     "text": "A year has passed since the World Health Organisation declared a global pandemic after 121,500 cases of COVID-19 were confirmed across the world.",
+     "entail": 0.8424057902070989,
+     "contradict": 0.0008458219234673145,
+     "sim": 0.7189883143119203
+    }
+   ]
+  },
+  {
+   "support": 0.018399213425063277,
+   "refute": 0.03686475293009847,
+   "stance": "neutral",
+   "quote": "Covid-19 Inquiry gives its verdict TODAY amid warnings UK is less prepared for next pandemic",
+   "quoteProb": 0.04854021303639773,
+   "read": true,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Covid-19 Inquiry gives its verdict TODAY amid warnings UK is less prepared for next pandemic",
+   "url": "https://www.mirror.co.uk/news/health/covid-19-inquiry-gives-verdict-36887360",
+   "date": "Thu, 19 Nov 2026 00:19:00 GMT",
+   "words": 624,
+   "maxSim": 0.5947815961251378,
+   "allSents": [
+    {
+     "text": "The Covid-19 Public Inquiry will give its verdict on how the healthcare system coped in the face of the deadly coronavirus and the harrowing impact on patients and staff06:00, 19 Mar 2026The harrowing impact of the coronavirus pandemic on the NHS is to be laid bare today in a new report.‌‌The Covid-19 Public Inquiry will today give its verdict on how the healthcare system coped in the face of the virus and the impact on patients and staff.",
+     "entail": 0.02350623594043999,
+     "contradict": 0.0013660657908803426,
+     "sim": 0.5947815961251378
+    },
+    {
+     "text": "Covid-19 Inquiry gives its verdict TODAY amid warnings UK is less prepared for next pandemic",
+     "entail": 0.0172551078828927,
+     "contradict": 0.08662485045804606,
+     "sim": 0.5881049240941776
+    },
+    {
+     "text": "Mr Hancock also said he \"reluctantly\" approved of the decision to pause non-urgent planned care during the pandemic.Article continues belowThe Government prioritised hospital capacity for Covid-19 and emergency patients, and so paused elective (non-urgent) treatment in spring 2020.",
+     "entail": 0.002452774548891408,
+     "contradict": 0.0035306730315869633,
+     "sim": 0.5762058503934344
+    },
+    {
+     "text": "He said the scale of death on intensive care units was \"truly astounding\" and how one hospital he visited was close to collapse.‌Former chief nursing officer for England Dame Ruth May described how the NHS in England went into the pandemic with 40,000 fewer nurses than it needed.In a statement, Covid-19 Bereaved Families for Justice said: \"The Module 3 report must not pull its punches.",
+     "entail": 0.002163710264418599,
+     "contradict": 0.005266453108062554,
+     "sim": 0.48897748907616245
+    },
+    {
+     "text": "This led to growing waiting lists and meant thousands of people who needed care for non-Covid reasons had to wait or could not access treatment.The former MP also defended the Stay Home, Save Lives, Protect the NHS messaging implemented during the pandemic.",
+     "entail": 0.008417546877491003,
+     "contradict": 0.009373830258350844,
+     "sim": 0.475386907594088
+    },
+    {
+     "text": "She said 48% of deaths during the first wave - 23,000 of people who died - could have been avoided if lockdown had been brought in just a week earlier.The Covid-19 Bereaved Families for Justice statement continued: \"The inquiry must not indulge the false claim pushed by Boris Johnson and Matt Hancock that the NHS coped with Covid.",
+     "entail": 0.004719742189906296,
+     "contradict": 0.0065990708155781565,
+     "sim": 0.42764668750489515
+    },
+    {
+     "text": "England's chief medical officer, Professor Sir Chris Whitty, said officials \"didn't get it across well enough\" that people should continue to go to hospital for serious illnesses other than Covid.",
+     "entail": 0.007606524079149818,
+     "contradict": 0.008959321301992547,
+     "sim": 0.35905849023445296
+    }
+   ]
+  },
+  {
+   "support": 0.018407968341705078,
+   "refute": 0.6313843915128405,
+   "stance": "refutes",
+   "quote": "Covid-19 pandemic is over in the US - Joe Biden",
+   "quoteProb": 0.6617869494330791,
+   "read": true,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Covid-19 pandemic is over in the US - Joe Biden",
+   "url": "https://www.bbc.com/news/world-us-canada-62959089",
+   "date": "Mon, 19 Sep 2022 18:37:00 GMT",
+   "words": 665,
+   "maxSim": 0.6622648951485923,
+   "allSents": [
+    {
+     "text": "Covid-19 pandemic is over in the US - Joe Biden",
+     "entail": 0.0013870189271492507,
+     "contradict": 0.819500013438399,
+     "sim": 0.6622648951485923
+    },
+    {
+     "text": "20 September 2022Bernd Debusmann JrBBC News, WashingtonGetty ImagesJoe Biden at the White House on 15 SeptemberPresident Joe Biden has declared the pandemic over in the US, even as the number of Americans who have died from Covid continues to rise.",
+     "entail": 0.021839681928055778,
+     "contradict": 0.7468864303565893,
+     "sim": 0.6369714279696683
+    },
+    {
+     "text": "\"But the end is in sight.\"Covid-19 also continues to have a significant impact on the US economy, with the National Bureau of Economic Research reporting last week that Covid-related disease had slashed the US workforce by about 500,000 people.Mr Biden said he believes that the pandemic has had a \"profound\" impact on the psyche of Americans.",
+     "entail": 0.011955724965429296,
+     "contradict": 0.01155794035236933,
+     "sim": 0.6088988139125827
+    },
+    {
+     "text": "In August, US officials extended the public health emergency, which has been in place since January 2020, through to 13 October.To date, more than one million Americans have died from Covid.",
+     "entail": 0.0005875765641439065,
+     "contradict": 0.010655829980297842,
+     "sim": 0.522852852948269
+    },
+    {
+     "text": "I think it's changing.\"But administration officials told US media on Monday that the comments did not signal a change in policy and there were no plans to lift the ongoing Covid-19 public health emergency.",
+     "entail": 0.002525566571917889,
+     "contradict": 0.015408846444804631,
+     "sim": 0.49242801396251906
+    },
+    {
+     "text": "The head of the World Health Organization (WHO) said last week that the end of the pandemic was \"in sight\".",
+     "entail": 0.007028516263121397,
+     "contradict": 0.8550398389798232,
+     "sim": 0.4651817962420212
+    },
+    {
+     "text": "The US Centers for Disease Control and Prevention - the CDC - says that Covid was the underlying cause in at least 90% of those deaths.",
+     "entail": 0.0026905371895969894,
+     "contradict": 0.8201059243718744,
+     "sim": 0.4222147093163309
+    }
+   ]
+  },
+  {
+   "support": 0.020949404092469488,
+   "refute": 0.007844077311300351,
+   "stance": "neutral",
+   "quote": "THE Test and Trace system deployed during Covid-19 pandemic will be slammed as an “abject failure” by the victims’ families today.The chairwoman of the UK Covid-19 Public Inquiry Baroness Heather ...",
+   "quoteProb": 0.02793253878995932,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Morning Star",
+   "title": "Test and trace: a failed outsourcing experiment that cost lives",
+   "url": "https://morningstaronline.co.uk/article/test-trace-failed-outsourcing-experiment-cost-lives",
+   "date": "Tue, 17 Nov 2026 16:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5594326448181297,
+   "allSents": [
+    {
+     "text": "THE Test and Trace system deployed during Covid-19 pandemic will be slammed as an “abject failure” by the victims’ families today.The chairwoman of the UK Covid-19 Public Inquiry Baroness Heather ...",
+     "entail": 0.03768372551318401,
+     "contradict": 0.022502843065286028,
+     "sim": 0.5594326448181297
+    }
+   ]
+  },
+  {
+   "support": 0.012847734761695408,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Seventh-day Adventist Church World Headquarters Asks Employees Work Remotely Until March 30th as a Response to COVID-19 Pandemic.",
+   "quoteProb": 0.017130313015593878,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Adventist Review",
+   "title": "Seventh-day Adventist Church World Headquarters Asks Employees Work Remotely Until March 30th as a Response to COVID-19 Pandemic",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOVJRb2o0WXh4UXcwSmF1QVZEdmpUVDZKbGhCelJLOGZyT3dTdW9ENmtlaEJEeG12cjFsa2FsRWJwZk5rdmJNWndQZmJjRXAybkpIU1FHRVk1NU9CSC1UNnl5M1hwREhJUTczb1REOUhiSTRmVnc5X1JmX0lTSmV0Qlc2VUx4clI0b19OVHpuaUM2U2hMQi1NT0FBX01BbjRYbUFvRm8tNW5rNnpOWVF3ZWwwbHRtM3NaTkdRRWtYTGdIOWZYYjQwbnZMRzJHRE5EbnFzRlkzTWh5WnVIWlhmb2lzUmJ4bFZrcFFTRmY1SV9ib3hUZUx3QQ?oc=5",
+   "date": "Mon, 19 Oct 2026 23:50:17 GMT",
+   "words": 0,
+   "maxSim": 0.34763623757576045,
+   "allSents": [
+    {
+     "text": "Seventh-day Adventist Church World Headquarters Asks Employees Work Remotely Until March 30th as a Response to COVID-19 Pandemic.",
+     "entail": 0.1258623657236251,
+     "contradict": 0.19210363169753683,
+     "sim": 0.34763623757576045
+    }
+   ]
+  },
+  {
+   "support": 0.0068891185853350734,
+   "refute": 0.11732219080516718,
+   "stance": "neutral",
+   "quote": "Video of Ugandan leader announcing school closures linked to Covid-19 pandemic, not Ebola.",
+   "quoteProb": 0.1564295877402229,
+   "read": false,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Video of Ugandan leader announcing school closures linked to Covid-19 pandemic, not Ebola",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCbjd4eE5wQkJYdEEwWnJaSW5POVlUaHFyVGVNVEs4NHdxMzRIYS1uOXl6NTV4d3ljX3ZRZjlFdERIV0ZfQ25iZ2VMYkJEVnAweUYwOHBsNFI?oc=5",
+   "date": "Wed, 08 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.505342762742522,
+   "allSents": [
+    {
+     "text": "Video of Ugandan leader announcing school closures linked to Covid-19 pandemic, not Ebola.",
+     "entail": 0.015656368715175374,
+     "contradict": 0.5498870063962034,
+     "sim": 0.505342762742522
+    }
+   ]
+  },
+  {
+   "support": 0.7442306490717641,
+   "refute": 0.00034308503276893456,
+   "stance": "supports",
+   "quote": "What are you trying to prove?ChatGPT: \"The World Health Organization (WHO) declared COVID-19 a pandemic on March 11, 2020.\"",
+   "quoteProb": 0.9923075320956853,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Tell HN: ChatGPT cut off date now Jan 2022”",
+   "url": "https://news.ycombinator.com/item?id=37565859",
+   "date": "2023-09-19T05:19:59Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8747558643344722,
+   "allSents": [
+    {
+     "text": "What are you trying to prove?ChatGPT: \"The World Health Organization (WHO) declared COVID-19 a pandemic on March 11, 2020.\"",
+     "entail": 0.9923075320956853,
+     "contradict": 0.00045744671035857944,
+     "sim": 0.8747558643344722
+    }
+   ]
+  },
+  {
+   "support": 0.0001307076364841097,
+   "refute": 0.10169749249317724,
+   "stance": "neutral",
+   "quote": "2019) WHO sets up Incident Management Support Team (...) putting the organization on an emergency footing for dealing with the outbreak5 January 2020 – WHO publishes first Disease Outbreak News on the new virus10 January 2020 – WHO publishes guidelines with advice to all count…",
+   "quoteProb": 0.13559665665756965,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “The U.S. is withdrawing from the World Health Organization”",
+   "url": "https://news.ycombinator.com/item?id=23764788",
+   "date": "2020-07-07T22:18:47Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.46135088577426575,
+   "allSents": [
+    {
+     "text": "2019) WHO sets up Incident Management Support Team (...) putting the organization on an emergency footing for dealing with the outbreak5 January 2020 – WHO publishes first Disease Outbreak News on the new virus10 January 2020 – WHO publishes guidelines with advice to all count…",
+     "entail": 0.00032570435964651093,
+     "contradict": 0.9837515263720658,
+     "sim": 0.46135088577426575
+    },
+    {
+     "text": "Compare the timeline at https://www.who.int/news-room/detail/27-04-2020-who-timeline...Here's a shortened version:1 January 2020 – After Wuhan Municipal Health Commission report of a cluster of cases of pneumonia (31 Dec.",
+     "entail": 0.000291203080159909,
+     "contradict": 0.983113331132079,
+     "sim": 0.38699300253049845
+    }
+   ]
+  },
+  {
+   "support": 0.0026113716086960284,
+   "refute": 0.5269758027896487,
+   "stance": "refutes",
+   "quote": "The WHO only declared COVID-19 to be airborne in December 2021.There were many articles at the time describing this failure.",
+   "quoteProb": 0.7026344037195316,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “We need scientific dissidents”",
+   "url": "https://news.ycombinator.com/item?id=37100206",
+   "date": "2023-08-12T13:55:45Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.63194356039913,
+   "allSents": [
+    {
+     "text": "The WHO only declared COVID-19 to be airborne in December 2021.There were many articles at the time describing this failure.",
+     "entail": 0.00032421612923437965,
+     "contradict": 0.9945587434640675,
+     "sim": 0.63194356039913
+    },
+    {
+     "text": "Again, there are many like this:“Public health organizations including the World Health Organization (WHO) initially declared the virus to be transmitted in large droplets that fell to the ground close to the infected person, as well as by touching contam…",
+     "entail": 0.01751117330675953,
+     "contradict": 0.0038050767087299533,
+     "sim": 0.367543518905305
+    }
+   ]
+  },
+  {
+   "support": 0.0004128892401377598,
+   "refute": 0.6248309997868143,
+   "stance": "refutes",
+   "quote": "Comment on “Covid-19 Likely in U.S. in Mid-December 2019, CDC Scientists Report”.",
+   "quoteProb": 0.6730792814713497,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Covid-19 Likely in U.S. in Mid-December 2019, CDC Scientists Report”",
+   "url": "https://news.ycombinator.com/item?id=25262949",
+   "date": "2020-12-01T06:29:40Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6229970276195234,
+   "allSents": [
+    {
+     "text": "Comment on “Covid-19 Likely in U.S. in Mid-December 2019, CDC Scientists Report”.",
+     "entail": 0.0001243135625065562,
+     "contradict": 0.994713010378999,
+     "sim": 0.6229970276195234
+    },
+    {
+     "text": "Around July 2020, I met a random woman at a grocery store in Northern Arizona [0] who said her symptoms of COVID-19 started on December 7 2019, soon after her friends came back from their trip to China.",
+     "entail": 0.0006212534463253852,
+     "contradict": 0.8542164917087122,
+     "sim": 0.5886057900051354
+    }
+   ]
+  },
+  {
+   "support": 0.0030541936328456996,
+   "refute": 0.0007241244068418797,
+   "stance": "neutral",
+   "quote": "Comment on “Belief in Conspiracy Theories Is a Barrier to Controlling Spread of Covid-19”. > He wasn't hiding it, or lying about it.This is speculation - you do not have access to the information required to make this statement with certainty.From my prior message:>> I enthusiastically encourage you to point out any specific flaws whatsoever in my logic or conclusion, using strict epistemology and trinary (true/false/unknown) rather than binary …",
+   "quoteProb": 0.0040722581771275995,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Belief in Conspiracy Theories Is a Barrier to Controlling Spread of Covid-19”",
+   "url": "https://news.ycombinator.com/item?id=24595317",
+   "date": "2020-09-26T00:08:39Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4236817243366592,
+   "allSents": [
+    {
+     "text": "Comment on “Belief in Conspiracy Theories Is a Barrier to Controlling Spread of Covid-19”. > He wasn't hiding it, or lying about it.This is speculation - you do not have access to the information required to make this statement with certainty.From my prior message:>> I enthusiastically encourage you to point out any specific flaws whatsoever in my logic or conclusion, using strict epistemology and trinary (true/false/unknown) rather than binary …",
+     "entail": 0.011523855845630416,
+     "contradict": 0.07867231119198362,
+     "sim": 0.4236817243366592
+    }
+   ]
+  },
+  {
+   "support": 0.001077222561132694,
+   "refute": 0.033956408097514004,
+   "stance": "neutral",
+   "quote": "WHO declared it a global emergency on January 30, 2020 which is about when Western press started taking it more seriously.",
+   "quoteProb": 0.043711361027961554,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “10 Years of Hacker News \"Ask HN: Who Is Hiring\" Trends”",
+   "url": "https://news.ycombinator.com/item?id=39895238",
+   "date": "2024-04-01T15:33:01Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6455574833998872,
+   "allSents": [
+    {
+     "text": "Small correction: the post says \"2019 pandemic,\" but the pandemic was actually in early 2020.",
+     "entail": 0.001332276921870311,
+     "contradict": 0.006239938354677137,
+     "sim": 0.6455574833998872
+    },
+    {
+     "text": "\"COVID-19\" is so named because it is traced back to a first case in China in December 2019.",
+     "entail": 0.0004456661357602229,
+     "contradict": 0.006817699003362151,
+     "sim": 0.5849146355475595
+    },
+    {
+     "text": "WHO declared it a global emergency on January 30, 2020 which is about when Western press started taking it more seriously.",
+     "entail": 0.0008296833583666829,
+     "contradict": 0.977222195592808,
+     "sim": 0.4334190651496956
+    }
+   ]
+  },
+  {
+   "support": 0.000577897492455011,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Comment on “Belief in Conspiracy Theories Is a Barrier to Controlling Spread of Covid-19”. > It wasn't so much the manner in which you're speaking, it's the conclusion being drawn.I enthusiastically encourage you to point out any specific flaws whatsoever in my logic or conclusion, using strict epistemology and trinary (true/false/unknown) rather than binary (true/false) thinking.>> Agreed.",
+   "quoteProb": 0.0007705299899400146,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Belief in Conspiracy Theories Is a Barrier to Controlling Spread of Covid-19”",
+   "url": "https://news.ycombinator.com/item?id=24593489",
+   "date": "2020-09-25T19:53:45Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.3899976329656555,
+   "allSents": [
+    {
+     "text": "Comment on “Belief in Conspiracy Theories Is a Barrier to Controlling Spread of Covid-19”. > It wasn't so much the manner in which you're speaking, it's the conclusion being drawn.I enthusiastically encourage you to point out any specific flaws whatsoever in my logic or conclusion, using strict epistemology and trinary (true/false/unknown) rather than binary (true/false) thinking.>> Agreed.",
+     "entail": 0.002996584327744723,
+     "contradict": 0.6176641195292996,
+     "sim": 0.3899976329656555
+    }
+   ]
+  },
+  {
+   "support": 0.20816670811618437,
+   "refute": 0.270203850434375,
+   "stance": "neutral",
+   "quote": "Wikipedia reminds:> The World Health Organization declared the COVID-19 outbreak a Public Health Emergency of International Concern (PHEIC) on 30 January 2020, and first referred to it as a pandemic on 11 March 2020.[3][4]Markets were doing well…",
+   "quoteProb": 0.3602718005791667,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “AI not affecting job market much so far, New York Fed says”",
+   "url": "https://news.ycombinator.com/item?id=45132116",
+   "date": "2025-09-04T20:58:41Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8216286458474364,
+   "allSents": [
+    {
+     "text": "Wikipedia reminds:> The World Health Organization declared the COVID-19 outbreak a Public Health Emergency of International Concern (PHEIC) on 30 January 2020, and first referred to it as a pandemic on 11 March 2020.[3][4]Markets were doing well…",
+     "entail": 0.27755561082157915,
+     "contradict": 0.3602718005791667,
+     "sim": 0.8216286458474364
+    }
+   ]
+  },
+  {
+   "support": 0.36316533733358386,
+   "refute": 0.00573662863305754,
+   "stance": "neutral",
+   "quote": "Comment on “WHO: Covid will mutate like the flu and is likely here to stay”.",
+   "quoteProb": 0.47775070530920255,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “WHO: Covid will mutate like the flu and is likely here to stay”",
+   "url": "https://news.ycombinator.com/item?id=28457611",
+   "date": "2021-09-08T14:32:30Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8061078843617889,
+   "allSents": [
+    {
+     "text": "I'm with you that it should have been sooner than March 11, 2020 to declare COVID-19 as a pandemic, but the response of almost every country in the world in following year was lackluster at best to prevent widespread mutation opportunities.",
+     "entail": 0.019409233406727674,
+     "contradict": 0.005475468270123045,
+     "sim": 0.8061078843617889
+    },
+    {
+     "text": "Are you implying that the WHO's statements in the first few months of 2020 removes the credibility of the claim that the pandemic did not to be this bad?",
+     "entail": 0.010234834927677388,
+     "contradict": 0.002358528479134919,
+     "sim": 0.572764084265572
+    },
+    {
+     "text": "Comment on “WHO: Covid will mutate like the flu and is likely here to stay”.",
+     "entail": 0.7490103201791329,
+     "contradict": 0.016921943227517236,
+     "sim": 0.5232449171304213
+    }
+   ]
+  },
+  {
+   "support": 0.0020328644644024923,
+   "refute": 0.06809786027521837,
+   "stance": "neutral",
+   "quote": "Comment on “Ask HN: Based on your personal experience, how bad is the Covid-19 pandemic?”.",
+   "quoteProb": 0.08618209922051452,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Ask HN: Based on your personal experience, how bad is the Covid-19 pandemic?”",
+   "url": "https://news.ycombinator.com/item?id=24373909",
+   "date": "2020-09-04T11:16:52Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5950666934125047,
+   "allSents": [
+    {
+     "text": "So far, I personally don't know anyone who got COVID-19.",
+     "entail": 0.0015510185107688004,
+     "contradict": 0.023725489702442145,
+     "sim": 0.5950666934125047
+    },
+    {
+     "text": "Comment on “Ask HN: Based on your personal experience, how bad is the Covid-19 pandemic?”.",
+     "entail": 0.0027569452088141485,
+     "contradict": 0.15319587551304523,
+     "sim": 0.5887684454922073
+    },
+    {
+     "text": "Overall, up until now the pandemic has been managed quite well.",
+     "entail": 0.0012828522436666577,
+     "contradict": 0.00509706038890169,
+     "sim": 0.4560159118919761
+    }
+   ]
+  },
+  {
+   "support": 0.017863758747382483,
+   "refute": 0.02072817898396363,
+   "stance": "neutral",
+   "quote": "Comment on “Lab leak most likely origin of Covid-19 pandemic, U.S. agency now says”. > I feel a lot of mental gymnastics here.",
+   "quoteProb": 0.027637571978618172,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Lab leak most likely origin of Covid-19 pandemic, U.S. agency now says”",
+   "url": "https://news.ycombinator.com/item?id=34968891",
+   "date": "2023-02-28T13:14:20Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6032953868461227,
+   "allSents": [
+    {
+     "text": "Comment on “Lab leak most likely origin of Covid-19 pandemic, U.S. agency now says”. > I feel a lot of mental gymnastics here.",
+     "entail": 0.026328383330024283,
+     "contradict": 0.045234480453924406,
+     "sim": 0.6032953868461227
+    },
+    {
+     "text": "\"strongly condemn conspiracy theories suggesting that COVID-19 does not have a natural origin\" does exactly this - declares that non-natural-origin theories are conspiracy theories.",
+     "entail": 0.012953337710624228,
+     "contradict": 0.04238887791375951,
+     "sim": 0.3813250336346349
+    }
+   ]
+  },
+  {
+   "support": 0.00019699165679762246,
+   "refute": 0.00009216385416254075,
+   "stance": "neutral",
+   "quote": "I have always thought that COVID-19 is a dangerous infection, especially to the elderly.Actually let me list what I think, since you seem interested enough in my opinion to spelunk my comment history:- COVID-19 is a dangerous infection.",
+   "quoteProb": 0.00026265554239682996,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Sweden Covid-19 Update”",
+   "url": "https://news.ycombinator.com/item?id=25131508",
+   "date": "2020-11-17T23:56:16Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.43699977448147304,
+   "allSents": [
+    {
+     "text": "I have always thought that COVID-19 is a dangerous infection, especially to the elderly.Actually let me list what I think, since you seem interested enough in my opinion to spelunk my comment history:- COVID-19 is a dangerous infection.",
+     "entail": 0.0006710189136210762,
+     "contradict": 0.00216859004248519,
+     "sim": 0.43699977448147304
+    }
+   ]
+  },
+  {
+   "support": 0.00028553441788333047,
+   "refute": 0.002830419647070846,
+   "stance": "neutral",
+   "quote": "Comment on “Estimation of total mortality due to COVID-19”. > [Edited to note: the linked article discusses this with further detail and evidence]Here's the sum total of evidence provided:> An analysis by the Netherlands statistical agency suggested that all excess deaths in the Netherlands were directly due to COVID-19So they use a single study out of Europe to extrapolate here.> The second driver of excess mortality is reduced health care util…",
+   "quoteProb": 0.0037738928627611278,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Estimation of total mortality due to COVID-19”",
+   "url": "https://news.ycombinator.com/item?id=27079669",
+   "date": "2021-05-07T19:05:29Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4816983408049889,
+   "allSents": [
+    {
+     "text": "Comment on “Estimation of total mortality due to COVID-19”. > [Edited to note: the linked article discusses this with further detail and evidence]Here's the sum total of evidence provided:> An analysis by the Netherlands statistical agency suggested that all excess deaths in the Netherlands were directly due to COVID-19So they use a single study out of Europe to extrapolate here.> The second driver of excess mortality is reduced health care util…",
+     "entail": 0.0007333550456315572,
+     "contradict": 0.018350053568001155,
+     "sim": 0.4816983408049889
+    }
+   ]
+  },
+  {
+   "support": 0.0020673571055900026,
+   "refute": 0.004611900365359601,
+   "stance": "neutral",
+   "quote": "Hundreds were already in shaky circumstances before the virus remade the world, and the impact of caring for Covid patients has put hundreds more in jeopardy.The new coronavirus sideline…",
+   "quoteProb": 0.006149200487146134,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Shaky U.S. Hospitals Risk Bankruptcy in Latest Covid Wave”",
+   "url": "https://news.ycombinator.com/item?id=24777195",
+   "date": "2020-10-14T14:56:17Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5028617994868835,
+   "allSents": [
+    {
+     "text": "Hundreds were already in shaky circumstances before the virus remade the world, and the impact of caring for Covid patients has put hundreds more in jeopardy.The new coronavirus sideline…",
+     "entail": 0.004453133289587657,
+     "contradict": 0.02226309538976225,
+     "sim": 0.5028617994868835
+    },
+    {
+     "text": "(Bloomberg) -- A grim reality is setting in across the U.S. hospital sector: a surge in coronavirus infections is encroaching while most facilities are still recovering from the onset of the pandemic.The growing number of cases is threatening the very survival of hospitals just when the country needs them most.",
+     "entail": 0.0015531628146853078,
+     "contradict": 0.001496904358951474,
+     "sim": 0.41858901632359147
+    },
+    {
+     "text": "Hospitals Risk Bankruptcy in Latest Covid Wave”.",
+     "entail": 0.0025834950461014576,
+     "contradict": 0.008189996928182083,
+     "sim": 0.36268751702640306
+    }
+   ]
+  },
+  {
+   "support": 0.917121593590136,
+   "refute": 0.6829381874375626,
+   "stance": "mixed",
+   "quote": "But the WHO can choose to describe diseases as a pandemic, and first characterised Covid-19 as such on 11 March 2020.",
+   "quoteProb": 0.9794913180944126,
+   "read": true,
+   "aid": "A27",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Steve Barclay wrong to claim the WHO has announced the Covid-19 ...",
+   "url": "https://fullfact.org/health/steve-barclay-covid-who-pandemic/",
+   "date": "2023-06-19T00:00:00Z",
+   "words": 632,
+   "maxSim": 0.8129406146845908,
+   "rating": "This is not correct. The WHO has downgraded the Covid-19 pandemic from the highest alert level, so it is no longer considered a public health emergency of international concern. But the WHO says the pandemic is ongoing and Covid-19 remains a global health risk.",
+   "claimText": "The World Health Organisation (WHO) has announced that the Covid-19 pandemic is officially over.",
+   "fcValue": 1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "But the WHO can choose to describe diseases as a pandemic, and first characterised Covid-19 as such on 11 March 2020.",
+     "entail": 0.9794913180944126,
+     "contradict": 0.0022042468209423675,
+     "sim": 0.8129406146845908
+    },
+    {
+     "text": "“The World Health Organisation has announced that the Covid-19 pandemic is officially over.”",
+     "entail": 0.0012880876327447481,
+     "contradict": 0.988735553001973,
+     "sim": 0.6878713073667616
+    },
+    {
+     "text": "The WHO’s director-general Dr Tedros Ghebreyesus told a press conference on 5 May: “It is therefore with great hope that I declare Covid-19 over as a global health emergency.",
+     "entail": 0.009931008170601692,
+     "contradict": 0.10655619272506889,
+     "sim": 0.6542817307819632
+    },
+    {
+     "text": "And a separate statement on the WHO website says that while Covid-19 no longer fits the definition of a PHEIC, this “does not mean the pandemic itself is over, but the global emergency it has caused is, for now”.",
+     "entail": 0.7883860983430588,
+     "contradict": 0.0014951222070877243,
+     "sim": 0.6220615673821684
+    },
+    {
+     "text": "Last month the WHO declared that the Covid-19 pandemic is no longer a PHEIC, which is the highest possible level of alarm that mandates countries to act under international health regulations.",
+     "entail": 0.4394144479775253,
+     "contradict": 0.06406253895494808,
+     "sim": 0.6199141591814444
+    },
+    {
+     "text": "However, that doesn’t mean that the WHO has said that the pandemic is over—and in fact, it is still referring to Covid as a pandemic.",
+     "entail": 0.8201678857598165,
+     "contradict": 0.0007395208440554465,
+     "sim": 0.6115268854868096
+    },
+    {
+     "text": "Dr Ghebreyesus did not explicitly address the question of whether Covid remained a pandemic in his comments, but the WHO referred in a statement accompanying the announcement to the “ongoing Covid-19 pandemic”.",
+     "entail": 0.768906935875428,
+     "contradict": 0.0025232250500306355,
+     "sim": 0.5972787966297648
+    }
+   ],
+   "fcSim": 0.6642177863755148,
+   "fcLink": {
+    "fwd": 0.0005088355563451753,
+    "back": 0.0007228689867368928
+   }
+  },
+  {
+   "support": 0.011457351822569791,
+   "refute": 0.03607897079481738,
+   "stance": "neutral",
+   "quote": "Nottingham's hospitals have declared a critical incident over a rise in flu and Covid-19 cases...\"The trust said flu cases had risen from 14 last week to 60, while Covid-19 cases had increased from 53 to 73...\"#Covid #CovidIsNotOverhttps://www.bbc.com/news/articles/cw62pv0g6j12o",
+   "quoteProb": 0.04628128023669836,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@Justice30@universeodon.com: Nottingham's hospitals have declared a critical incident over a rise in flu and Covid-19 …",
+   "url": "https://universeodon.com/@Justice30/117670629679799828",
+   "date": "2026-11-24T09:08:37.000Z",
+   "score": 4,
+   "words": 0,
+   "maxSim": 0.54996977175303,
+   "allSents": [
+    {
+     "text": "Nottingham's hospitals have declared a critical incident over a rise in flu and Covid-19 cases...\"The trust said flu cases had risen from 14 last week to 60, while Covid-19 cases had increased from 53 to 73...\"#Covid #CovidIsNotOverhttps://www.bbc.com/news/articles/cw62pv0g6j12o",
+     "entail": 0.012829275255193935,
+     "contradict": 0.10682779452281237,
+     "sim": 0.54996977175303
+    },
+    {
+     "text": "@Justice30@universeodon.com: Nottingham's hospitals have declared a critical incident over a rise in flu and Covid-19 ….",
+     "entail": 0.020454474499413813,
+     "contradict": 0.01841674015956146,
+     "sim": 0.509136987682375
+    }
+   ]
+  }
+ ]
+}

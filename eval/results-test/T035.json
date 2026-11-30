@@ -1,0 +1,2329 @@
+{
+ "id": "T035",
+ "claim": "Did Novak Djokovic win Olympic gold at Paris 2024?",
+ "label": true,
+ "cat": "sports",
+ "type": "event",
+ "ms": 28244,
+ "verdict": "TRUE",
+ "truth_score": 85,
+ "confidence": 66,
+ "counts": {
+  "read": 23,
+  "words": 13991,
+  "sentences": 185,
+  "supports": 10,
+  "refutes": 0,
+  "neutral": 40
+ },
+ "statement": "Novak Djokovic won Olympic gold at Paris 2024",
+ "units": [
+  {
+   "support": 0.045667465869427014,
+   "refute": 0.30429221340897145,
+   "stance": "neutral",
+   "quote": "Paris Olympics: Novak Djokovic's former coach backs him to go for gold at LA 2028",
+   "quoteProb": 0.4049499746826106,
+   "supQuote": "Paris Olympics: Novak Djokovic's former coach backs him to go for gold at LA 2028",
+   "refQuote": "Paris Olympics: Novak Djokovic's former coach backs him to go for gold at LA 2028",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WION",
+   "title": "Paris Olympics: Novak Djokovic's former coach backs him to go for gold at LA 2028",
+   "url": "https://www.wionews.com/sports/olympics/news-paris-olympics-novak-djokovics-former-coach-backs-him-to-go-for-gold-at-la-2028-747612",
+   "date": "Mon, 05 Aug 2024 18:32:00 GMT",
+   "words": 818,
+   "maxSim": 0.7377295940219497,
+   "allSents": [
+    {
+     "text": "Paris Olympics: Novak Djokovic's former coach backs him to go for gold at LA 2028",
+     "entail": 0.04684672094272646,
+     "contradict": 0.4049499746826106,
+     "sim": 0.7377295940219497
+    },
+    {
+     "text": "Novak Djokovic's triumphant Olympic campaign in Paris could motivate the 37-year-old to keep going for four more years and compete in the Los Angeles Games, his former coach Goran Ivanisevic said.",
+     "entail": 0.00034473779213867574,
+     "contradict": 0.0017686215858589093,
+     "sim": 0.586178299035064
+    },
+    {
+     "text": "Djokovic beat Carlos Alcaraz 7-6(3) 7-6(2) on Sunday to claim the gold medal and became only the fifth player to achieve a career Golden Slam - winning all four Grand Slam trophies and the Olympic title.Victory at Roland Garros ended Djokovic's title drought in an otherwise lacklustre season and came just weeks after he was thrashed by Alcaraz in the Wimbledon final and two months after he had knee surgery following the French Open.",
+     "entail": 0.05313717333233403,
+     "contradict": 0.004417098659358258,
+     "sim": 0.5774967937250521
+    },
+    {
+     "text": "\"Novak didn't show up in the Wimbledon final, but here you could tell ...",
+     "entail": 0.0013719617478334684,
+     "contradict": 0.8879258240631843,
+     "sim": 0.4151179220938495
+    },
+    {
+     "text": "26.Djokovic will bid to win a fifth Flushing Meadows title that would see surpass Margaret Court in the all-time list with a 25th major.",
+     "entail": 0.0018359988777764216,
+     "contradict": 0.9644168078875798,
+     "sim": 0.39862494573605883
+    },
+    {
+     "text": "If they stayed for five more hours on that court, the outcome would have been the same,\" Ivanisevic told the Tennis Majors website.\"Novak was flying, he was dancing.",
+     "entail": 0.0004183658747652333,
+     "contradict": 0.9205057631276846,
+     "sim": 0.3826011079843183
+    },
+    {
+     "text": "\"I'm so glad that he finally won this gold.",
+     "entail": 0.0060465645036342445,
+     "contradict": 0.0038721403576267876,
+     "sim": 0.3446428448098735
+    }
+   ]
+  },
+  {
+   "support": 0.7562450456797796,
+   "refute": 0.003973301163372663,
+   "stance": "supports",
+   "quote": "(AFP Photo)Serbian tennis player Novak Djokovic shared that he will forever cherish the final moments of the Paris Olympics 2024 gold medal game.",
+   "quoteProb": 0.8992840237333746,
+   "supQuote": "(AFP Photo)Serbian tennis player Novak Djokovic shared that he will forever cherish the final moments of the Paris Olympics 2024 gold medal game.",
+   "refQuote": "Not Grand Slam Titles! Novak Djokovic Picks Winning Olympic Gold As Pinnacle Of Career",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Not Grand Slam Titles! Novak Djokovic Picks Winning Olympic Gold As Pinnacle Of Career",
+   "url": "https://www.news18.com/sports/not-grand-slam-titles-novak-djokovic-picks-winning-olympic-gold-as-pinnacle-of-career-9489971.html",
+   "date": "Thu, 07 Aug 2025 01:05:00 GMT",
+   "words": 381,
+   "maxSim": 0.8935329368922236,
+   "allSents": [
+    {
+     "text": "Novak Djokovic Picks Winning Olympic Gold As Pinnacle Of CareerLast Updated:August 07, 2025, 13:35 ISTNovak Djokovic won men's singles gold medal at the Paris Olympics in 2024.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Novak Djokovic celebrates after winning Olympic gold.",
+     "entail": 0.1347000714229761,
+     "contradict": 0.002956054566012833,
+     "sim": 0.8935329368922236
+    },
+    {
+     "text": "(AFP Photo)Serbian tennis player Novak Djokovic shared that he will forever cherish the final moments of the Paris Olympics 2024 gold medal game.",
+     "entail": 0.8992840237333746,
+     "contradict": 0.002934037407779627,
+     "sim": 0.6945814675770513
+    },
+    {
+     "text": "Not Grand Slam Titles! Novak Djokovic Picks Winning Olympic Gold As Pinnacle Of Career",
+     "entail": 0.32712811151899474,
+     "contradict": 0.00534022135224106,
+     "sim": 0.6622586861881419
+    },
+    {
+     "text": "He did not drop a set throughout the tournament and avenged a painful Wimbledon final loss to Alcaraz just weeks earlier.The Olympic gold was Djokovic’s only title of the 2024 season, completing his career golden slam.",
+     "entail": 0.00154556698309152,
+     "contradict": 0.001522961860159413,
+     "sim": 0.6533695333130123
+    },
+    {
+     "text": "The 24-time Grand Slam champion finally completed his career trophy collection by defeating Spain’s Carlos Alcaraz in straight sets, ending a 16-year wait for the much-desired medal.“I’ve watched this video probably a million times,\" Djokovic told Laureus after viewing a replay of the match’s final moments.",
+     "entail": 0.29544782972955375,
+     "contradict": 0.008220376246838709,
+     "sim": 0.4255122325314974
+    },
+    {
+     "text": "I will remember this moment forever.\"Recommended Stories7 Best Yoga Mats And Props Under Rs 2,000 To Upgrade Your Daily PracticeNovak Djokovic Withdraws From Cincinnati Ahead of US OpenJioStar Bags Exclusive Rights To Broadcast US Open In India For Five YearsDjokovic’s performance in Paris was nothing short of sensational.",
+     "entail": 0.0006693426522794752,
+     "contradict": 0.004053123371384001,
+     "sim": 0.35611641495682544
+    }
+   ]
+  },
+  {
+   "support": 0.8854535660004215,
+   "refute": 0.0014477679376068155,
+   "stance": "supports",
+   "quote": "News viral Loud Cheers, Sea Of Fans: Novak Djokovic's Paris Olympic Medal Win Celebration Is Pure GoldLast Updated:August 13, 2024, 12:11 ISTNovak Djokovic was cheered by the jubilant crowd present at Belgrade’s The Old Palace.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Djokovic enthusiastically displayed his Paris 2024 Olympics gold medal.",
+   "quoteProb": 0.9733267374224335,
+   "supQuote": "News viral Loud Cheers, Sea Of Fans: Novak Djokovic's Paris Olympic Medal Win Celebration Is Pure GoldLast Updated:August 13, 2024, 12:11 ISTNovak Djokovic was cheered by the jubilant crowd present at Belgrade’s The Old Palace.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Djokovic enthusiastically displayed his Paris 2024 Olympics gold medal.",
+   "refQuote": "Loud Cheers, Sea Of Fans: Novak Djokovic's Paris Olympic Medal Win Celebration Is Pure Gold",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Loud Cheers, Sea Of Fans: Novak Djokovic's Paris Olympic Medal Win Celebration Is Pure Gold",
+   "url": "https://www.news18.com/viral/loud-cheers-sea-of-fans-novak-djokovics-paris-olympic-medal-win-celebration-is-pure-gold-9013903.html",
+   "date": "Mon, 12 Aug 2024 23:40:00 GMT",
+   "words": 690,
+   "maxSim": 0.7816847225214988,
+   "allSents": [
+    {
+     "text": "News viral Loud Cheers, Sea Of Fans: Novak Djokovic's Paris Olympic Medal Win Celebration Is Pure GoldLast Updated:August 13, 2024, 12:11 ISTNovak Djokovic was cheered by the jubilant crowd present at Belgrade’s The Old Palace.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Djokovic enthusiastically displayed his Paris 2024 Olympics gold medal.",
+     "entail": 0.9733267374224335,
+     "contradict": 0.0005659459985268078,
+     "sim": 0.7816847225214988
+    },
+    {
+     "text": "Loud Cheers, Sea Of Fans: Novak Djokovic's Paris Olympic Medal Win Celebration Is Pure Gold",
+     "entail": 0.003978615671603063,
+     "contradict": 0.001710462980107166,
+     "sim": 0.7130605344950673
+    },
+    {
+     "text": "Congratulations Novak!\"Novak Djokovic, pride of Serbia.Serbia stands proud, as their champion returns home, not just with trophies, but with the hearts of an entire nation.Congratulations Novak!— Narasimha R N 🤗 AI – Disciple @69 (@NarasimhaRN5) August 13, 2024Novak Djokovic was in sublime form at the Paris Olympics.",
+     "entail": 0.0032769381318964812,
+     "contradict": 0.0005599138572102033,
+     "sim": 0.6063889047338354
+    },
+    {
+     "text": "(Photo Credit: Instagram)Serbian great Novak Djokovic came up with one of his finest performances ever to become only the fifth player to win all four singles Grand Slams and the Olympic title.",
+     "entail": 0.8230217753227034,
+     "contradict": 0.0006061426286122006,
+     "sim": 0.5644424784771928
+    },
+    {
+     "text": "Djokovic got the better of Carlos Alcaraz to clinch a gold medal in the men’s singles at the Paris Olympics.",
+     "entail": 0.0038896590745380664,
+     "contradict": 0.0016929459026570322,
+     "sim": 0.5579334916780208
+    },
+    {
+     "text": "You’re really our golden champion ❤️🥇👑— Sᗩᖇᗩ🦋 (@saradjokofan1) August 12, 2024One social media user wholeheartedly commented, “Novak Djokovic, pride of Serbia.",
+     "entail": 0.03470957111731193,
+     "contradict": 0.0021241368344439376,
+     "sim": 0.49934691298369593
+    },
+    {
+     "text": "Djokovic, along with other Serbian Olympics participants, was seen at Belgrade’s The Old Palace, exuberantly cheered by the jubilant crowd present at the venue.Serbian basketball star Nikola Jokic was also spotted there.",
+     "entail": 0.0012706595956700519,
+     "contradict": 0.002274402314490034,
+     "sim": 0.415404954786984
+    }
+   ]
+  },
+  {
+   "support": 0.9886069209475056,
+   "refute": 0.008841861023104474,
+   "stance": "supports",
+   "quote": "(Reuters Image) Novak Djokovic has called his Olympic gold medal at Paris 2024 the defining achievement of his illustrious tennis career.The 24-time Grand Slam winner secured the one major title that had long eluded him by defeating Spain’s Carlos Alcaraz in straight sets in the final.",
+   "quoteProb": 0.991208663148456,
+   "supQuote": "(Reuters Image) Novak Djokovic has called his Olympic gold medal at Paris 2024 the defining achievement of his illustrious tennis career.The 24-time Grand Slam winner secured the one major title that had long eluded him by defeating Spain’s Carlos Alcaraz in straight sets in the final.",
+   "refQuote": "August 07, 2025 / 14:30 IST Novak Djokovic reflects on his Paris Olympics gold medal.",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Novak Djokovic ditches 24 Grand Slams, rates Paris Olympics gold as 'pinnacle' of his career",
+   "url": "https://www.moneycontrol.com/sports/novak-djokovic-ditches-24-grand-slams-rates-paris-olympics-gold-as-pinnacle-of-his-career-article-13413995.html",
+   "date": "Thu, 07 Aug 2025 02:00:00 GMT",
+   "words": 291,
+   "maxSim": 0.8572985544830761,
+   "allSents": [
+    {
+     "text": "(Reuters Image) Novak Djokovic has called his Olympic gold medal at Paris 2024 the defining achievement of his illustrious tennis career.The 24-time Grand Slam winner secured the one major title that had long eluded him by defeating Spain’s Carlos Alcaraz in straight sets in the final.",
+     "entail": 0.991208663148456,
+     "contradict": 0.0002555538974262296,
+     "sim": 0.8572985544830761
+    },
+    {
+     "text": "The gold medal in Paris was Djokovic’s only title of the 2024 season, but it was historic—it completed his career Golden Slam, a feat achieved by winning all four Grand Slam titles and Olympic gold in a career.",
+     "entail": 0.9808016943446541,
+     "contradict": 0.00043689098509071153,
+     "sim": 0.7927069424781114
+    },
+    {
+     "text": "August 07, 2025 / 14:30 IST Novak Djokovic reflects on his Paris Olympics gold medal.",
+     "entail": 0.016345391059125483,
+     "contradict": 0.010795814940336879,
+     "sim": 0.7264232435561324
+    },
+    {
+     "text": "Novak Djokovic ditches 24 Grand Slams, rates Paris Olympics gold as 'pinnacle' of his career",
+     "entail": 0.001454536295725157,
+     "contradict": 0.001446562331201839,
+     "sim": 0.7104874048752288
+    },
+    {
+     "text": "His victory also served as redemption against Alcaraz, who had beaten him in the Wimbledon final just weeks prior.This gold medal was Djokovic’s only title of the 2024 season, but it was historic—it completed his career Golden Slam, a feat achieved by winning all four Grand Slam titles and Olympic gold in a career.",
+     "entail": 0.0015944582329664595,
+     "contradict": 0.001427005649520457,
+     "sim": 0.6558227828500738
+    },
+    {
+     "text": "The win marked the end of a 16-year pursuit for Olympic glory.At 38, Djokovic’s triumph at Roland Garros brought an emotional close to years of frustration and near misses on the Olympic stage.",
+     "entail": 0.4972410265254094,
+     "contradict": 0.008818263158813065,
+     "sim": 0.5213804833584157
+    },
+    {
+     "text": "The Serbian star had previously fallen short in four Olympic Games, making this long-awaited victory all the more meaningful.Also Read - US Open announces record $90 million prize money“I’ve watched this video probably a million times,” Djokovic told Laureus after being shown a playback of the final moments of the match.“This will remain the pinnacle of my career given the years I waited and worked for it.",
+     "entail": 0.289868142034521,
+     "contradict": 0.0020860265566725223,
+     "sim": 0.4420774518890592
+    }
+   ]
+  },
+  {
+   "support": 0.9307714118362845,
+   "refute": 0.00029716338779421447,
+   "stance": "supports",
+   "quote": "Paris 2024 tennis: Novak Djokovic wins Olympic gold to end 16-year wait.",
+   "quoteProb": 0.991277633931282,
+   "supQuote": "Paris 2024 tennis: Novak Djokovic wins Olympic gold to end 16-year wait.",
+   "refQuote": "Paris 2024 tennis: Novak Djokovic wins Olympic gold to end 16-year wait.",
+   "read": false,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Paris 2024 tennis: Novak Djokovic wins Olympic gold to end 16-year wait",
+   "url": "https://www.olympics.com/en/news/paris-2024-tennis-novak-djokovic-wins-olympic-gold-to-end-16-years-of-wait",
+   "date": "Sun, 04 Aug 2024 01:37:00 GMT",
+   "words": 0,
+   "maxSim": 0.8721136592632914,
+   "allSents": [
+    {
+     "text": "Paris 2024 tennis: Novak Djokovic wins Olympic gold to end 16-year wait.",
+     "entail": 0.991277633931282,
+     "contradict": 0.00030941233376858895,
+     "sim": 0.8721136592632914
+    },
+    {
+     "text": "Novak Djokovic has beaten Carlos Alcaraz to win his first Olympic gold medal and complete a historic Golden Slam at Roland Garros on Sunday.",
+     "entail": 0.8428361141115281,
+     "contradict": 0.00040873561354997474,
+     "sim": 0.6111381400871623
+    }
+   ]
+  },
+  {
+   "support": 0.21148139861491197,
+   "refute": 0.0017447380715829536,
+   "stance": "neutral",
+   "quote": "Recently, in an appearance on the Tennis Insider Club podcast, Olga Danilovic reminisced about Novak Djokovic's Olympic triumph.",
+   "quoteProb": 0.26182354328175256,
+   "supQuote": "Recently, in an appearance on the Tennis Insider Club podcast, Olga Danilovic reminisced about Novak Djokovic's Olympic triumph.",
+   "refQuote": "Olga Danilovic hails competing alongside Novak Djokovic as a ‘bucket list’ moment Djokovic and Danilovic at the 2024 United Cup (Image Source: Getty) In 2023, Novak Djokovic and Olga Danilovic teamed up for a mixed doubles match at the United Cup.",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "Novak Djokovic’s gold medal win at Paris Olympics moved all of Serbia to tears on 'emotional' day, reveals Olga Danilovic",
+   "url": "https://www.sportskeeda.com/tennis/news-novak-djokovic-s-gold-medal-win-paris-olympics-moved-serbia-tears-emotional-day-reveals-olga-danilovic",
+   "date": "Mon, 01 Dec 2025 18:27:00 GMT",
+   "words": 426,
+   "maxSim": 0.6636072031024954,
+   "allSents": [
+    {
+     "text": "With his victory in Paris, Djokovic successfully completed the ‘Big Titles’ sweep, having won all four Grand Slam titles, all active Masters Series trophies, the ATP Finals crown and the Olympic gold medal.",
+     "entail": 0.002305672293369232,
+     "contradict": 0.0010629109111535975,
+     "sim": 0.6636072031024954
+    },
+    {
+     "text": "Novak Djokovic’s gold medal win at Paris Olympics moved all of Serbia to tears on 'emotional' day, reveals Olga Danilovic",
+     "entail": 0.0013188445409873313,
+     "contradict": 0.0012558022072922444,
+     "sim": 0.6354423990746065
+    },
+    {
+     "text": "Djokovic went into the Paris Olympics as the top seed, chasing his maiden gold medal at the event.",
+     "entail": 0.003013954615629878,
+     "contradict": 0.0019423533238658334,
+     "sim": 0.6246764482695054
+    },
+    {
+     "text": "Recently, in an appearance on the Tennis Insider Club podcast, Olga Danilovic reminisced about Novak Djokovic's Olympic triumph.",
+     "entail": 0.3799305675876637,
+     "contradict": 0.0004667291412096709,
+     "sim": 0.5411973343720735
+    },
+    {
+     "text": "He then outdid Stefanos Tsitsipas and Lorenzo Musetti en route to the finals, where he defeated Carlos Alcaraz to win Serbia's first Olympic gold medal in tennis.",
+     "entail": 0.09830481916852596,
+     "contradict": 0.005489162098368485,
+     "sim": 0.5152411020538361
+    },
+    {
+     "text": "Olga Danilovic hails competing alongside Novak Djokovic as a ‘bucket list’ moment Djokovic and Danilovic at the 2024 United Cup (Image Source: Getty) In 2023, Novak Djokovic and Olga Danilovic teamed up for a mixed doubles match at the United Cup.",
+     "entail": 0.0010101855090034527,
+     "contradict": 0.006279366328774693,
+     "sim": 0.5033890850366167
+    },
+    {
+     "text": "Novak Djokovic is undoubtedly one of the greatest tennis players to have ever graced the sport.",
+     "entail": 0.0005937576406147801,
+     "contradict": 0.0005213246991523879,
+     "sim": 0.4965868668925829
+    }
+   ]
+  },
+  {
+   "support": 0.0045630112644733795,
+   "refute": 0.018333406736205253,
+   "stance": "neutral",
+   "quote": "Novak Djokovic would have hoped that, by now, he had won his record-breaking 25th Grand Slam title.",
+   "quoteProb": 0.024299339433563816,
+   "supQuote": "Novak Djokovic would have hoped that, by now, he had won his record-breaking 25th Grand Slam title.",
+   "refQuote": "Novak Djokovic would have hoped that, by now, he had won his record-breaking 25th Grand Slam title.",
+   "read": false,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Tennishead",
+   "title": "How Novak Djokovic’s record looks since winning his Olympic gold medal in 2024",
+   "url": "https://tennishead.net/how-novak-djokovics-record-looks-since-winning-his-olympic-gold-medal-in-2024/",
+   "date": "Fri, 27 Nov 2026 18:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7110663935839032,
+   "allSents": [
+    {
+     "text": "How Novak Djokovic’s record looks since winning his Olympic gold medal in 2024.",
+     "entail": 0.0033207384334131684,
+     "contradict": 0.0004489786389619597,
+     "sim": 0.7110663935839032
+    },
+    {
+     "text": "Novak Djokovic would have hoped that, by now, he had won his record-breaking 25th Grand Slam title.",
+     "entail": 0.006424363826061153,
+     "contradict": 0.0482279542308812,
+     "sim": 0.5711530386541123
+    }
+   ]
+  },
+  {
+   "support": 0.0029710768875743205,
+   "refute": 0.006038825352440594,
+   "stance": "neutral",
+   "quote": "Novak Djokovic completed tennis Novak Djokovic entered the 2024 year with 24 Grand Slam and 99 ATP titles and finished the year with the same numbers.",
+   "quoteProb": 0.0077339555315870424,
+   "supQuote": "But he finally managed to get his hands on the Olympic Gold medal, which he desired dearly throughout his illustrious career.",
+   "refQuote": "Novak Djokovic completed tennis Novak Djokovic entered the 2024 year with 24 Grand Slam and 99 ATP titles and finished the year with the same numbers.",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "Novak Djokovic's historic Olympic gold to Rafael Nadal's emotional retirement, top 5 moments in sports in 2024",
+   "url": "https://www.indiatvnews.com/sports/other/novak-djokovic-s-historic-olympic-gold-to-rafael-nadal-s-emotional-retirement-top-5-moments-in-sports-in-2024-2024-12-27-968085",
+   "date": "Thu, 26 Dec 2024 10:41:00 GMT",
+   "words": 683,
+   "maxSim": 0.7369354496641087,
+   "allSents": [
+    {
+     "text": "Novak Djokovic's historic Olympic gold to Rafael Nadal's emotional retirement, top 5 moments in sports in 2024",
+     "entail": 0.0017201186985294195,
+     "contradict": 0.0009534348150012499,
+     "sim": 0.7369354496641087
+    },
+    {
+     "text": "Novak Djokovic completed tennis Novak Djokovic entered the 2024 year with 24 Grand Slam and 99 ATP titles and finished the year with the same numbers.",
+     "entail": 0.000594897854741088,
+     "contradict": 0.011090717384515756,
+     "sim": 0.629200773857553
+    },
+    {
+     "text": "But he finally managed to get his hands on the Olympic Gold medal, which he desired dearly throughout his illustrious career.",
+     "entail": 0.014044923087748075,
+     "contradict": 0.0019207795596000294,
+     "sim": 0.3844306533611913
+    },
+    {
+     "text": "With 22 majors and two Olympic gold medals, the Spanish legend bid an emotional farewell to tennis after Spain's quarter-final exit at the Davis Cup Finals.",
+     "entail": 0.0026724734318695044,
+     "contradict": 0.054964833480129795,
+     "sim": 0.3816876916804318
+    },
+    {
+     "text": "Heartbreaking end to Vinesh Phogat's career Vinesh Phogat, gold medalist in the Asian Championships, Asian Games and Commonwealth Games, also made the headlines during the 2024 Olympic Games.",
+     "entail": 0.0002463442276377952,
+     "contradict": 0.9940382734438992,
+     "sim": 0.3712550657626163
+    },
+    {
+     "text": "However, the 25-year-old boxer went on to win a gold medal in the women's 65 kg welterweight category by beating China's Yang Liu in the final and recently was awarded the Female Athlete of the Year 2024.",
+     "entail": 0.0031392822277570742,
+     "contradict": 0.67708978037354,
+     "sim": 0.3703594651221357
+    },
+    {
+     "text": "Imane Khelif's golden fight against sex row Imane Khelif's name took the internet and social media by storm during the Paris Olympic Games 2024.",
+     "entail": 0.00018974368026938602,
+     "contradict": 0.9923098964362459,
+     "sim": 0.3542099498494487
+    }
+   ]
+  },
+  {
+   "support": 0.6704323026515376,
+   "refute": 0.001578795949469344,
+   "stance": "supports",
+   "quote": "\"Will remember the moment forever\": Novak Djokovic calls Olympic gold at Paris 2024 \"pinnacle\" of his career.",
+   "quoteProb": 0.8939097368687169,
+   "supQuote": "\"Will remember the moment forever\": Novak Djokovic calls Olympic gold at Paris 2024 \"pinnacle\" of his career.",
+   "refQuote": "\"Will remember the moment forever\": Novak Djokovic calls Olympic gold at Paris 2024 \"pinnacle\" of his career.",
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Asian News International",
+   "title": "\"Will remember the moment forever\": Novak Djokovic calls Olympic gold at Paris 2024 \"pinnacle\" of his career",
+   "url": "https://www.aninews.in/news/sports/tennis/will-remember-the-moment-forever-novak-djokovic-calls-olympic-gold-at-paris-2024-pinnacle-of-his-career20250807091839/",
+   "date": "Wed, 06 Aug 2025 20:48:00 GMT",
+   "words": 0,
+   "maxSim": 0.7637594122592485,
+   "allSents": [
+    {
+     "text": "\"Will remember the moment forever\": Novak Djokovic calls Olympic gold at Paris 2024 \"pinnacle\" of his career.",
+     "entail": 0.8939097368687169,
+     "contradict": 0.0021050612659591255,
+     "sim": 0.7637594122592485
+    }
+   ]
+  },
+  {
+   "support": 0.2084489523642225,
+   "refute": 0.004990808368917207,
+   "stance": "neutral",
+   "quote": "Novak Djokovic in Athens: Why the Olympic tennis gold medallist is playing in Greece.",
+   "quoteProb": 0.2778653415355066,
+   "supQuote": "Novak Djokovic in Athens: Why the Olympic tennis gold medallist is playing in Greece.",
+   "refQuote": "Novak Djokovic in Athens: Why the Olympic tennis gold medallist is playing in Greece.",
+   "read": false,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Novak Djokovic in Athens: Why the Olympic tennis gold medallist is playing in Greece",
+   "url": "https://www.olympics.com/en/news/novak-djokovic-athens-olympic-tennis-gold-medallist-2025-greece",
+   "date": "Sun, 02 Nov 2025 20:20:00 GMT",
+   "words": 0,
+   "maxSim": 0.6445051030204634,
+   "allSents": [
+    {
+     "text": "Novak Djokovic in Athens: Why the Olympic tennis gold medallist is playing in Greece.",
+     "entail": 0.28229732646848643,
+     "contradict": 0.008892106774895535,
+     "sim": 0.6445051030204634
+    },
+    {
+     "text": "The 24-time Grand Slam champion is playing his penultimate tournament of the 2025 season in Athens, which hosts an ATP tournament for the first time since 1994.",
+     "entail": 0.002263670886947638,
+     "contradict": 0.02435770392429987,
+     "sim": 0.3308899575608517
+    }
+   ]
+  },
+  {
+   "support": 0.7032743538806235,
+   "refute": 0.07769482200989096,
+   "stance": "supports",
+   "quote": "In the final, Novak Djokovic beat Alcaraz 7-6(3), 7-6(2) to win the Olympic gold medal.",
+   "quoteProb": 0.8420888810047109,
+   "supQuote": "In the final, Novak Djokovic beat Alcaraz 7-6(3), 7-6(2) to win the Olympic gold medal.",
+   "refQuote": "\"My love\" - Novak Djokovic's wife Jelena adorably reminisces about Serb's Olympic gold medal win on one-year anniversary",
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "\"My love\" - Novak Djokovic's wife Jelena adorably reminisces about Serb's Olympic gold medal win on one-year anniversary",
+   "url": "https://www.sportskeeda.com/tennis/news-my-love-novak-djokovic-s-wife-jelena-adorably-reminisces-serb-s-olympic-gold-medal-win-one-year-anniversary",
+   "date": "Mon, 04 Aug 2025 19:25:00 GMT",
+   "words": 424,
+   "maxSim": 0.7299249633857394,
+   "allSents": [
+    {
+     "text": "In August 2024, Novak Djokovic made history when he stormed to the men's singles tennis gold medal at the Olympics.",
+     "entail": 0.0036084678043816535,
+     "contradict": 0.00042196601473624924,
+     "sim": 0.7299249633857394
+    },
+    {
+     "text": "In the final, Novak Djokovic beat Alcaraz 7-6(3), 7-6(2) to win the Olympic gold medal.",
+     "entail": 0.8420888810047109,
+     "contradict": 0.00047894012427210125,
+     "sim": 0.6885284864749022
+    },
+    {
+     "text": "Novak Djokovic reflects on winning the Olympic gold medal with his wife and kids watching Djokovic in Paris (Image Source: Getty) For Novak Djokovic, his victory at the Paris Olympics was one of the most special moments of his career.",
+     "entail": 0.0018788867134755599,
+     "contradict": 0.001534756484820886,
+     "sim": 0.6810532378971608
+    },
+    {
+     "text": "\"My love\" - Novak Djokovic's wife Jelena adorably reminisces about Serb's Olympic gold medal win on one-year anniversary",
+     "entail": 0.348237326215564,
+     "contradict": 0.18181302219714698,
+     "sim": 0.5882826245793742
+    },
+    {
+     "text": "Djokovic entered the 2024 Olympics as the top seed, but he had a tricky path to the final.",
+     "entail": 0.00127540297400527,
+     "contradict": 0.010111712170467024,
+     "sim": 0.5629895069561333
+    },
+    {
+     "text": "Via @jelenadjokovicndf on Instagram With his gold medal win at the Paris Olympics, Djokovic has successfully claimed all the Big Titles in singles.",
+     "entail": 0.0028812455739866166,
+     "contradict": 0.003288614020585149,
+     "sim": 0.5599657104406961
+    },
+    {
+     "text": "I think the moment of when I achieved it, how I achieved it, after years of trying, the journey, that was the way it was, I think makes it even more unique.”With his victory at the Paris Olympics, Novak Djokovic re-established himself as one of the greatest singles players tennis has ever witnessed.",
+     "entail": 0.0019972046097760984,
+     "contradict": 0.0038948271793473378,
+     "sim": 0.5115125103562428
+    }
+   ]
+  },
+  {
+   "support": 0.1966959557292691,
+   "refute": 0.09326705598709502,
+   "stance": "neutral",
+   "quote": "Olympic gold in LA is Novak Djokovic’s new obsession",
+   "quoteProb": 0.26087152128748065,
+   "supQuote": "Olympic gold in LA is Novak Djokovic’s new obsession",
+   "refQuote": "June 17, 2025 / 15:49 IST Novak Djokovic wants to win Olympics gold in 2028.",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Olympic gold in LA is Novak Djokovic’s new obsession",
+   "url": "https://www.moneycontrol.com/sports/olympic-gold-in-la-is-novak-djokovic-s-new-obsession-article-13131964.html",
+   "date": "Tue, 17 Jun 2025 03:19:00 GMT",
+   "words": 217,
+   "maxSim": 0.6755144293826417,
+   "allSents": [
+    {
+     "text": "June 17, 2025 / 15:49 IST Novak Djokovic wants to win Olympics gold in 2028.",
+     "entail": 0.004169259054634388,
+     "contradict": 0.14178800247832493,
+     "sim": 0.6755144293826417
+    },
+    {
+     "text": "Olympic gold in LA is Novak Djokovic’s new obsession",
+     "entail": 0.26087152128748065,
+     "contradict": 0.013848274121818318,
+     "sim": 0.6535183082314695
+    },
+    {
+     "text": "If successful in Los Angeles, Djokovic -- currently ranked fifth in the world -- would join Britain's Andy Murray as the only players to defend an Olympic singles title.",
+     "entail": 0.0036801470218810724,
+     "contradict": 0.11508839842073991,
+     "sim": 0.4167625621455543
+    }
+   ]
+  },
+  {
+   "support": 0.4141182910515319,
+   "refute": 0.013053166818264681,
+   "stance": "neutral",
+   "quote": "Djokovic also became the oldest singles champion since tennis returned to the Olympics in 1988 and shattered Alcaraz's bid to add gold to the French Open and Wimbledon titles he has already pocketed this summer.",
+   "quoteProb": 0.5490514310819785,
+   "supQuote": "Djokovic also became the oldest singles champion since tennis returned to the Olympics in 1988 and shattered Alcaraz's bid to add gold to the French Open and Wimbledon titles he has already pocketed this summer.",
+   "refQuote": "Victory allowed him to join Andre Agassi, Rafael Nadal, Steffi Graf and the watching Serena Williams as the only players to win all four Grand Slam tournaments and Olympic singles gold.",
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Daily Star",
+   "title": "Serbia announces plans to build Djokovic museum",
+   "url": "https://www.thedailystar.net/tennis/news/serbia-announces-plans-build-djokovic-museum-3671661",
+   "date": "Wed, 07 Aug 2024 12:06:00 GMT",
+   "words": 274,
+   "maxSim": 0.7127396360229532,
+   "allSents": [
+    {
+     "text": "The announcement comes just days after Djokovic won a gold medal at the Paris Games on Sunday after defeating Carlos Alcaraz 7-6 (7/3), 7-6 (7/2) in what was likely to be his final shot at Olympic glory.",
+     "entail": 0.0044790115556535065,
+     "contradict": 0.0019216645973904654,
+     "sim": 0.7127396360229532
+    },
+    {
+     "text": "Following Novak Djokovic's dramatic gold medal victory at the Paris Olympics, Serbia is set to build a museum dedicated to the tennis great, according to the country's president.",
+     "entail": 0.0015182493835130464,
+     "contradict": 0.006740755471022574,
+     "sim": 0.6095135022326932
+    },
+    {
+     "text": "Djokovic also became the oldest singles champion since tennis returned to the Olympics in 1988 and shattered Alcaraz's bid to add gold to the French Open and Wimbledon titles he has already pocketed this summer.",
+     "entail": 0.7899832135766156,
+     "contradict": 0.0020317371935453825,
+     "sim": 0.5432558028779624
+    },
+    {
+     "text": "Victory allowed him to join Andre Agassi, Rafael Nadal, Steffi Graf and the watching Serena Williams as the only players to win all four Grand Slam tournaments and Olympic singles gold.",
+     "entail": 0.02041782394563864,
+     "contradict": 0.12066132543349686,
+     "sim": 0.4597430188814975
+    },
+    {
+     "text": "\"We had the first discussions about the construction of the Novak Djokovic museum, which is expected to become another attraction for the city,\" Serbian President Aleksandar Vucic said Tuesday.",
+     "entail": 0.00044463870652182165,
+     "contradict": 0.006580679894693235,
+     "sim": 0.43051946111647565
+    },
+    {
+     "text": "Djokovic has long enjoyed the status of a living legend in Serbia, where the Belgrade native and winner of 24 Grand Slam titles ran a tennis academy for years and frequently attends sporting events and meets with officials.",
+     "entail": 0.0005054441650723736,
+     "contradict": 0.0020049494561611343,
+     "sim": 0.4188428375552299
+    },
+    {
+     "text": "We will strive to showcase what Djokovic has done for our country in accordance with his merits and at the same time attract tourists,\" Vucic added.",
+     "entail": 0.000543884611917603,
+     "contradict": 0.001401803144791822,
+     "sim": 0.3659707265778786
+    }
+   ]
+  },
+  {
+   "support": 0.23124585623223612,
+   "refute": 0.047123620448061565,
+   "stance": "neutral",
+   "quote": "Indian Wells: Novak Djokovic said that even at 38-years-old he still has long-term goals and is keen to defend his Olympic title from Paris at the Los Angeles ‌Games in 2028.Djokovic described his win over Carlos Alcaraz to claim the gold medal at the 2024 Summer Games as the biggest sporting success of his storied career, but the Serb will be 41 when the LA Games get underway.\"That's one of the long-term goals, to reach ⁠the Olympics.",
+   "quoteProb": 0.3081469529584466,
+   "supQuote": "Indian Wells: Novak Djokovic said that even at 38-years-old he still has long-term goals and is keen to defend his Olympic title from Paris at the Los Angeles ‌Games in 2028.Djokovic described his win over Carlos Alcaraz to claim the gold medal at the 2024 Summer Games as the biggest sporting success of his storied career, but the Serb will be 41 when the LA Games get underway.\"That's one of the long-term goals, to reach ⁠the Olympics.",
+   "refQuote": "Indian Wells: Novak Djokovic said that even at 38-years-old he still has long-term goals and is keen to defend his Olympic title from Paris at the Los Angeles ‌Games in 2028.Djokovic described his win over Carlos Alcaraz to claim the gold medal at the 2024 Summer Games as the biggest sporting success of his storied career, but the Serb will be 41 when the LA Games get underway.\"That's one of the long-term goals, to reach ⁠the Olympics.",
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Deccan Chronicle",
+   "title": "Novak Djokovic Aims For 2028 LA Olympics Despite Age Hurdle",
+   "url": "https://www.deccanchronicle.com/sports/novak-djokovic-aims-for-2028-la-olympics-despite-age-hurdle-1942361",
+   "date": "Sat, 07 Mar 2026 17:23:00 GMT",
+   "words": 266,
+   "maxSim": 0.6964125538081934,
+   "allSents": [
+    {
+     "text": "Indian Wells: Novak Djokovic said that even at 38-years-old he still has long-term goals and is keen to defend his Olympic title from Paris at the Los Angeles ‌Games in 2028.Djokovic described his win over Carlos Alcaraz to claim the gold medal at the 2024 Summer Games as the biggest sporting success of his storied career, but the Serb will be 41 when the LA Games get underway.\"That's one of the long-term goals, to reach ⁠the Olympics.",
+     "entail": 0.3081469529584466,
+     "contradict": 0.052879146781827084,
+     "sim": 0.6964125538081934
+    },
+    {
+     "text": "Novak Djokovic Aims For 2028 LA Olympics Despite Age Hurdle",
+     "entail": 0.0007024482933751628,
+     "contradict": 0.08446970404059946,
+     "sim": 0.5703375046286516
+    }
+   ]
+  },
+  {
+   "support": 0.0004416573521808873,
+   "refute": 0.020547909250828448,
+   "stance": "neutral",
+   "quote": "In his decorated career, Murray lifted 46 singles titles.Murray won his first Olympic gold medal in 2012 after defeating Roger Federer in the final.",
+   "quoteProb": 0.025941265060956713,
+   "supQuote": "File photo of Novak Djokovic.© AFPThe passing of the baton from legends to youth in the world of tennis has begun.",
+   "refQuote": "In his decorated career, Murray lifted 46 singles titles.Murray won his first Olympic gold medal in 2012 after defeating Roger Federer in the final.",
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "From Novak Djokovic Realising His Ultimate Olympic Dream To Legends Having Their Last Dance, Tennis Saw It All In 2024",
+   "url": "https://sports.ndtv.com/tennis/from-djokovic-realizing-his-ultimate-olympic-dream-to-legends-having-their-last-dance-tennis-saw-it-all-in-2024-7377865",
+   "date": "Sun, 06 Sep 2026 17:00:00 GMT",
+   "words": 828,
+   "maxSim": 0.697264302392155,
+   "allSents": [
+    {
+     "text": "From Novak Djokovic Realising His Ultimate Olympic Dream To Legends Having Their Last Dance, Tennis Saw It All In 2024",
+     "entail": 0.0004295701082627212,
+     "contradict": 0.0047260052405872655,
+     "sim": 0.697264302392155
+    },
+    {
+     "text": "File photo of Novak Djokovic.© AFPThe passing of the baton from legends to youth in the world of tennis has begun.",
+     "entail": 0.000920029041760059,
+     "contradict": 0.02197456904267119,
+     "sim": 0.46954926925134144
+    },
+    {
+     "text": "In his decorated career, Murray lifted 46 singles titles.Murray won his first Olympic gold medal in 2012 after defeating Roger Federer in the final.",
+     "entail": 0.0004495576602551297,
+     "contradict": 0.4870522613251201,
+     "sim": 0.43597853071683423
+    },
+    {
+     "text": "Alcaraz won his second consecutive Wimbledon title after beating Djokovic 6-2, 6-2, 7-6 (7-4) at the centre court in London in July.",
+     "entail": 0.0005168759303810849,
+     "contradict": 0.9950955735274484,
+     "sim": 0.38489350936771005
+    }
+   ]
+  },
+  {
+   "support": 0.02212935996185508,
+   "refute": 0.02016102822755319,
+   "stance": "neutral",
+   "quote": "French Open 2026: Novak Djokovic returns to the scene of his greatest triumph from the Paris Olympics: \"The pinnacle of my career\".",
+   "quoteProb": 0.02950581328247344,
+   "supQuote": "French Open 2026: Novak Djokovic returns to the scene of his greatest triumph from the Paris Olympics: \"The pinnacle of my career\".",
+   "refQuote": "French Open 2026: Novak Djokovic returns to the scene of his greatest triumph from the Paris Olympics: \"The pinnacle of my career\".",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "French Open 2026: Novak Djokovic returns to the scene of his greatest triumph from the Paris Olympics: \"The pinnacle of my career\"",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTU9kS1dYa0FfVGxkU0xwV3FGclVTb0RkWU9XWW94V0JqNzhEY2pjckpER0hSQWxkaU05aDdkeFMyMGRPTVBZdi14R09qTFdNUi1MSTZZdVdrZmNCWnV1bGw0elNiUW0zaDV5OGg1NHNJNktYYWhReDFiUFI4YzdYc3N0SVJSVEVqOTlmYm16ZXp1VTBvWGNnMkFwb1FYNUlMLWdQUU9n?oc=5",
+   "date": "Mon, 25 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6590649037709005,
+   "allSents": [
+    {
+     "text": "French Open 2026: Novak Djokovic returns to the scene of his greatest triumph from the Paris Olympics: \"The pinnacle of my career\".",
+     "entail": 0.02950581328247344,
+     "contradict": 0.03373314595248795,
+     "sim": 0.6590649037709005
+    }
+   ]
+  },
+  {
+   "support": 0.0005534509440346673,
+   "refute": 0.0018155323399700475,
+   "stance": "neutral",
+   "quote": "Winter Olympics 2026: Novak Djokovic takes in figure skating team event, cheers on USA’s Ilia Malinin.",
+   "quoteProb": 0.00242070978662673,
+   "supQuote": "Winter Olympics 2026: Novak Djokovic takes in figure skating team event, cheers on USA’s Ilia Malinin.",
+   "refQuote": "Winter Olympics 2026: Novak Djokovic takes in figure skating team event, cheers on USA’s Ilia Malinin.",
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Winter Olympics 2026: Novak Djokovic takes in figure skating team event, cheers on USA’s Ilia Malinin",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOekFBdTZCbk1Db3dkZVRiQ1NlZVEtbmtBTE9KaTFOVkVJRXQwNjJ2bVNwZ2kxNmZaaFVhZks3Mkx6TGt1YTY0TnR5RjllUy1DTFhTM1ZNTjY5a3ZlMXZPSkRDa0l4NWJxRGVfQ1piMWZELWRuczFUSFFfNkdUMzJISWZCVGI2OHhaQWtpZEZSSkY?oc=5",
+   "date": "Sun, 08 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5281676485533887,
+   "allSents": [
+    {
+     "text": "Winter Olympics 2026: Novak Djokovic takes in figure skating team event, cheers on USA’s Ilia Malinin.",
+     "entail": 0.0011319619974772366,
+     "contradict": 0.006713772053846388,
+     "sim": 0.5281676485533887
+    }
+   ]
+  },
+  {
+   "support": 0.6741499411929214,
+   "refute": 0.0022322393936882877,
+   "stance": "supports",
+   "quote": "\"Will remember the moment forever\": Novak Djokovic calls Olympic gold at Paris 2024 \"pinnacle\" of his career",
+   "quoteProb": 0.8969286596222975,
+   "supQuote": "\"Will remember the moment forever\": Novak Djokovic calls Olympic gold at Paris 2024 \"pinnacle\" of his career",
+   "refQuote": "\"Will remember the moment forever\": Novak Djokovic calls Olympic gold at Paris 2024 \"pinnacle\" of his career",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Asian News International",
+   "title": "\"Will remember the moment forever\": Novak Djokovic calls Olympic gold at Paris 2024 \"pinnacle\" of his career",
+   "url": "https://www.aninews.in/news/sports/tennis/will-remember-the-moment-forever-novak-djokovic-calls-olympic-gold-at-paris-2024-pinnacle-of-his-career20250807091839/",
+   "date": "Sun, 01 Nov 2026 13:00:05 GMT",
+   "words": 252,
+   "maxSim": 0.8114842976605114,
+   "allSents": [
+    {
+     "text": "\"Will remember the moment forever\": Novak Djokovic calls Olympic gold at Paris 2024 \"pinnacle\" of his career",
+     "entail": 0.8969286596222975,
+     "contradict": 0.0025817461385374873,
+     "sim": 0.8114842976605114
+    },
+    {
+     "text": "He didn't drop a set throughout the tournament and avenged a painful Wimbledon final loss to Alcaraz just weeks earlier.The Olympic gold was Djokovic's only title of the 2024 season, and completed his career golden slam.",
+     "entail": 0.0018089505259952098,
+     "contradict": 0.0013082919328276708,
+     "sim": 0.6514762507857552
+    },
+    {
+     "text": "Djokovic's run in Paris was nothing short of sensational.",
+     "entail": 0.0008844515636103268,
+     "contradict": 0.001112648051571867,
+     "sim": 0.4818692358215325
+    },
+    {
+     "text": "The 38-year-old's victory over Carlos Alcaraz in the Paris 2024 final completed his quest to win every major accolade the sport can offer.That includes winning all four Grand Slams, the Davis Cup, the ATP Finals and every Masters event.",
+     "entail": 0.012448357009997605,
+     "contradict": 0.008170842896265993,
+     "sim": 0.4634613359050743
+    }
+   ]
+  },
+  {
+   "support": 0.0006098352789368316,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "\"One Of The Most Heartbreaking Moments,\" Says Djokovic On 2016 Rio Olympics Exit.",
+   "quoteProb": 0.0008131137052491089,
+   "supQuote": "\"One Of The Most Heartbreaking Moments,\" Says Djokovic On 2016 Rio Olympics Exit.",
+   "refQuote": "\"One Of The Most Heartbreaking Moments,\" Says Djokovic On 2016 Rio Olympics Exit.",
+   "read": false,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportscape Magazine",
+   "title": "\"One Of The Most Heartbreaking Moments,\" Says Djokovic On 2016 Rio Olympics Exit",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZnpELTZmTndFcUtzM2JSbVA3dXpyOVFocjB3bzA1ZUNWc2szUEkyVlpJOWJUamwxNDdCMzF0WUF3Uk1pTGZacENiOG5QQnFYWkd6QmlhM21ZcmVGNVFJUktQUHBWMjBhcC1OdWJ5WjFaLTd4UjhFc0hZTkllVnRTMkYwWk9OZVBCSTFCZGlUbDBiMmc?oc=5",
+   "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3904859298984405,
+   "allSents": [
+    {
+     "text": "\"One Of The Most Heartbreaking Moments,\" Says Djokovic On 2016 Rio Olympics Exit.",
+     "entail": 0.0031451276143882882,
+     "contradict": 0.5166184029620555,
+     "sim": 0.3904859298984405
+    }
+   ]
+  },
+  {
+   "support": 0.00011000107537846872,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Andy Murray splits from Novak Djokovic, will no longer coach tennis great",
+   "quoteProb": 0.00014666810050462497,
+   "supQuote": "Andy Murray splits from Novak Djokovic, will no longer coach tennis great",
+   "refQuote": "Andy Murray splits from Novak Djokovic, will no longer coach tennis great",
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Andy Murray splits from Novak Djokovic, will no longer coach tennis great",
+   "url": "https://www.hindustantimes.com/sports/tennis/andy-murray-splits-from-novak-djokovic-will-no-longer-coach-tennis-great-101747131566114.html",
+   "date": "Fri, 02 Oct 2026 07:00:00 GMT",
+   "words": 236,
+   "maxSim": 0.38129800446814344,
+   "allSents": [
+    {
+     "text": "Andy Murray splits from Novak Djokovic, will no longer coach tennis great",
+     "entail": 0.0006314279853785815,
+     "contradict": 0.006917543887017112,
+     "sim": 0.38129800446814344
+    }
+   ]
+  },
+  {
+   "support": 0.00016677415047603814,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Novak Djokovic’s pursuit of LA28: “Two years seems a very long way for me now, but I'm working on it” - exclusive.",
+   "quoteProb": 0.00022236553396805085,
+   "supQuote": "Novak Djokovic’s pursuit of LA28: “Two years seems a very long way for me now, but I'm working on it” - exclusive.",
+   "refQuote": "Novak Djokovic’s pursuit of LA28: “Two years seems a very long way for me now, but I'm working on it” - exclusive.",
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Novak Djokovic’s pursuit of LA28: “Two years seems a very long way for me now, but I'm working on it” - exclusive",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ1lyaVN5QzRjNGxSNkI2b09pUUpMeldUVk95TFFJYlpucEYxQm01bnlxUVJ4aEpCdEY5WmY3aEwzeFloYThGNXFRMm9HbW9Md2VLdmVWTzZGS1lmU0hHYWQ0ejB3NldWNlU0anMwWjNzV1pTYlQ1OHJ6ZWpuRURBU3FmTm04bWxsZlk1b1N6ZW1qQm9tMDhCOHJScVFXaWpGb0E?oc=5",
+   "date": "Wed, 22 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.33879547714406244,
+   "allSents": [
+    {
+     "text": "Novak Djokovic’s pursuit of LA28: “Two years seems a very long way for me now, but I'm working on it” - exclusive.",
+     "entail": 0.002006108511046607,
+     "contradict": 0.8423370606246259,
+     "sim": 0.33879547714406244
+    }
+   ]
+  },
+  {
+   "support": 0.0001277478599081013,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "From Lovćen Nola clicks: The Balkan premiere of the film about Novak Djokovic was not in Serbia.",
+   "quoteProb": 0.0001703304798774684,
+   "supQuote": "From Lovćen Nola clicks: The Balkan premiere of the film about Novak Djokovic was not in Serbia.",
+   "refQuote": "From Lovćen Nola clicks: The Balkan premiere of the film about Novak Djokovic was not in Serbia.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "vreme.com",
+   "title": "From Lovćen Nola clicks: The Balkan premiere of the film about Novak Djokovic was not in Serbia",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVTY5TzRaRkJrdVdncUpJYkNtbGxWazhJWmtFekFCYTNGZWdNUWZrVzdOdThtT21xZXBEQmpVZWNrb3JjZHNURVJpTU13NW11dUlRTFdsZVp1ZlBMa0tUcloycTdZQjl1X2RwNURMd1dES29BZzFRQXZELUlwUTN3WHZEMnJPSklQcTJuWVl6LTg2dw?oc=5",
+   "date": "Thu, 13 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3625540498766979,
+   "allSents": [
+    {
+     "text": "From Lovćen Nola clicks: The Balkan premiere of the film about Novak Djokovic was not in Serbia.",
+     "entail": 0.000953026511866523,
+     "contradict": 0.844193228141946,
+     "sim": 0.3625540498766979
+    }
+   ]
+  },
+  {
+   "support": 0.005978946904936246,
+   "refute": 0.22104214146404003,
+   "stance": "neutral",
+   "quote": "Novak Djokovic turns attention to ATP Finals after 102nd title leaves him one behind Federer.",
+   "quoteProb": 0.2860950779036756,
+   "supQuote": "That win in Beijing was the Serbian tennis star’s first title of ...",
+   "refQuote": "Novak Djokovic turns attention to ATP Finals after 102nd title leaves him one behind Federer.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Novak Djokovic turns attention to ATP Finals after 102nd title leaves him one behind Federer",
+   "url": "https://www.olympics.com/en/news/tennis-novak-djokovic-targets-atp-finals-after-102nd-title",
+   "date": "Thu, 08 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5097185156166928,
+   "allSents": [
+    {
+     "text": "Novak Djokovic turns attention to ATP Finals after 102nd title leaves him one behind Federer.",
+     "entail": 0.0012214030938857536,
+     "contradict": 0.956642258079598,
+     "sim": 0.5097185156166928
+    },
+    {
+     "text": "Novak Djokovic has not experienced a title-less season since 2005, and he extended that run this week with victory in the China Open.",
+     "entail": 0.00788911703657717,
+     "contradict": 0.4785781524689834,
+     "sim": 0.4362251444272589
+    },
+    {
+     "text": "That win in Beijing was the Serbian tennis star’s first title of ...",
+     "entail": 0.021397327908474463,
+     "contradict": 0.039910114755629514,
+     "sim": 0.41365639657448283
+    }
+   ]
+  },
+  {
+   "support": 0.0005834303731505409,
+   "refute": 0.1003286827950076,
+   "stance": "neutral",
+   "quote": "Novak Djokovic picks up back-to-back clay wins for first time this season at Roland-Garros 2026.",
+   "quoteProb": 0.13317366577042175,
+   "supQuote": "Having come into Roland-Garros with just one match played on the surface this season, the Olympic champion now has consecutive wins in Paris.",
+   "refQuote": "Novak Djokovic picks up back-to-back clay wins for first time this season at Roland-Garros 2026.",
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Novak Djokovic picks up back-to-back clay wins for first time this season at Roland-Garros 2026",
+   "url": "https://www.olympics.com/en/news/novak-djokovic-picks-up-back-to-back-clay-wins-first-time-season-roland-garros-2026?displayAsWebViewlight=true",
+   "date": "Wed, 27 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4769722891199548,
+   "allSents": [
+    {
+     "text": "Having come into Roland-Garros with just one match played on the surface this season, the Olympic champion now has consecutive wins in Paris.",
+     "entail": 0.0013967442438935975,
+     "contradict": 0.00944529645801235,
+     "sim": 0.4769722891199548
+    },
+    {
+     "text": "Novak Djokovic picks up back-to-back clay wins for first time this season at Roland-Garros 2026.",
+     "entail": 0.0004670968598400743,
+     "contradict": 0.9721647520406946,
+     "sim": 0.4610960175703368
+    }
+   ]
+  },
+  {
+   "support": 0.0005821667159963126,
+   "refute": 0.3357092865600573,
+   "stance": "neutral",
+   "quote": "French Open 2026: João Fonseca living the dream after beating his \"idol\" Novak Djokovic.",
+   "quoteProb": 0.44761238208007637,
+   "supQuote": "French Open 2026: João Fonseca living the dream after beating his \"idol\" Novak Djokovic.",
+   "refQuote": "French Open 2026: João Fonseca living the dream after beating his \"idol\" Novak Djokovic.",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "French Open 2026: João Fonseca living the dream after beating his \"idol\" Novak Djokovic",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0k1STdObkttaEgtMmlkaDNVUkFaZkhDN1A0bzlEbmM1LUNUamtDSG54eEZhc0xpOG9JNk5NQWpNdWFiVEVreDZNbTVzRmh1UGNHMXRQTThwSlVPSUVhNDloVEJRYmczeHdkRll3cW02ald6cm9qWXNsUS1XaXdTQk9jOWxLWnpfc3I1SmtIZHlmUUszUXdCb3hnclQ5MGRRbXZYLUQxSFFkQjJsVXc0?oc=5",
+   "date": "Fri, 29 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5604223808253533,
+   "allSents": [
+    {
+     "text": "French Open 2026: João Fonseca living the dream after beating his \"idol\" Novak Djokovic.",
+     "entail": 0.0010432198643498083,
+     "contradict": 0.9562842748766291,
+     "sim": 0.5604223808253533
+    }
+   ]
+  },
+  {
+   "support": 0.034582368598629384,
+   "refute": 0.033491106659769294,
+   "stance": "neutral",
+   "quote": "The Serbian continues his quest for a record-breaking 25th Grand Slam and faces the man he beat to gold at Paris 2024 in Sunday’s Australian Open final.",
+   "quoteProb": 0.044394814499199416,
+   "supQuote": "The Serbian continues his quest for a record-breaking 25th Grand Slam and faces the man he beat to gold at Paris 2024 in Sunday’s Australian Open final.",
+   "refQuote": "Australian Open 2026: Novak Djokovic beats Jannik Sinner in five-set epic to book Paris 2024 rematch against Carlos Alcaraz.",
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Australian Open 2026: Novak Djokovic beats Jannik Sinner in five-set epic to book Paris 2024 rematch against Carlos Alcaraz",
+   "url": "https://www.olympics.com/en/news/australian-open-2026-novak-djokovic-beats-jannik-sinner-paris-2024-rematch-carlos-alcaraz",
+   "date": "Fri, 30 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6082227921211225,
+   "allSents": [
+    {
+     "text": "Australian Open 2026: Novak Djokovic beats Jannik Sinner in five-set epic to book Paris 2024 rematch against Carlos Alcaraz.",
+     "entail": 0.0058423999131579675,
+     "contradict": 0.06686105298425757,
+     "sim": 0.6082227921211225
+    },
+    {
+     "text": "The Serbian continues his quest for a record-breaking 25th Grand Slam and faces the man he beat to gold at Paris 2024 in Sunday’s Australian Open final.",
+     "entail": 0.07080195761161848,
+     "contradict": 0.02448230543186004,
+     "sim": 0.5194598228477514
+    }
+   ]
+  },
+  {
+   "support": 0.0011304833730401349,
+   "refute": 0.015280635805322329,
+   "stance": "neutral",
+   "quote": "How to watch Novak Djokovic live at the Australian Open 2026 – full schedule.",
+   "quoteProb": 0.020374181073763105,
+   "supQuote": "How to watch Novak Djokovic live at the Australian Open 2026 – full schedule.",
+   "refQuote": "How to watch Novak Djokovic live at the Australian Open 2026 – full schedule.",
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "How to watch Novak Djokovic live at the Australian Open 2026 – full schedule",
+   "url": "https://www.olympics.com/en/news/novak-djokovic-vs-jannik-sinner-australian-open-2026-semi-finals-head-to-head-schedule-how-to-watch-live",
+   "date": "Fri, 16 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45254450193444606,
+   "allSents": [
+    {
+     "text": "How to watch Novak Djokovic live at the Australian Open 2026 – full schedule.",
+     "entail": 0.003458393457179078,
+     "contradict": 0.18781219434363314,
+     "sim": 0.45254450193444606
+    }
+   ]
+  },
+  {
+   "support": 0.0002722743123064222,
+   "refute": 0.41551373282619786,
+   "stance": "neutral",
+   "quote": "Novak Djokovic exits Shanghai Masters 2026 in second round; targets Paris Masters with Roger Federer mark in sight.",
+   "quoteProb": 0.5238251035733296,
+   "supQuote": "Novak Djokovic exits Shanghai Masters 2026 in second round; targets Paris Masters with Roger Federer mark in sight.",
+   "refQuote": "Novak Djokovic exits Shanghai Masters 2026 in second round; targets Paris Masters with Roger Federer mark in sight.",
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Novak Djokovic exits Shanghai Masters 2026 in second round; targets Paris Masters with Roger Federer mark in sight",
+   "url": "https://www.olympics.com/en/news/tennis-novak-djokovic-exits-2026-shanghai-masters-second-round",
+   "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5877584206855623,
+   "allSents": [
+    {
+     "text": "Novak Djokovic exits Shanghai Masters 2026 in second round; targets Paris Masters with Roger Federer mark in sight.",
+     "entail": 0.0004066908168860879,
+     "contradict": 0.9367489895875216,
+     "sim": 0.5877584206855623
+    },
+    {
+     "text": "Novak Djokovic has suffered a setback in his ambitions to tie Roger Federer for total ATP titles after a surprise second-round exit at the Shanghai Masters 2026.",
+     "entail": 0.00020432278950907267,
+     "contradict": 0.9951719186884197,
+     "sim": 0.4473057204138702
+    },
+    {
+     "text": "The Serbian tennis ace fell 6-4, 6-3 ...",
+     "entail": 0.00034669233524002287,
+     "contradict": 0.9815443731527199,
+     "sim": 0.3466746083514364
+    }
+   ]
+  },
+  {
+   "support": 0.00041536298275709213,
+   "refute": 0.17371653370741907,
+   "stance": "neutral",
+   "quote": "Wimbledon 2026: Superb Jannik Sinner exacts Grand Slam revenge on Novak Djokovic, on course for second straight Wimbledon title.",
+   "quoteProb": 0.2316220449432254,
+   "supQuote": "Wimbledon 2026: Superb Jannik Sinner exacts Grand Slam revenge on Novak Djokovic, on course for second straight Wimbledon title.",
+   "refQuote": "Wimbledon 2026: Superb Jannik Sinner exacts Grand Slam revenge on Novak Djokovic, on course for second straight Wimbledon title.",
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Wimbledon 2026: Superb Jannik Sinner exacts Grand Slam revenge on Novak Djokovic, on course for second straight Wimbledon title",
+   "url": "https://www.olympics.com/en/news/wimbledon-2026-semi-final-jannik-sinner-novak-djokovic-semi-finals",
+   "date": "Fri, 10 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49583944982574857,
+   "allSents": [
+    {
+     "text": "Wimbledon 2026: Superb Jannik Sinner exacts Grand Slam revenge on Novak Djokovic, on course for second straight Wimbledon title.",
+     "entail": 0.0009897702367548786,
+     "contradict": 0.9162330903325715,
+     "sim": 0.49583944982574857
+    }
+   ]
+  },
+  {
+   "support": 0.27612985149543673,
+   "refute": 0.0009008831950620855,
+   "stance": "neutral",
+   "quote": "Novak Djokovic on Olympic Gold: 'Probably the Most Important Moment of My Life'.",
+   "quoteProb": 0.368173135327249,
+   "supQuote": "Novak Djokovic on Olympic Gold: 'Probably the Most Important Moment of My Life'.",
+   "refQuote": "Novak Djokovic on Olympic Gold: 'Probably the Most Important Moment of My Life'.",
+   "read": false,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TennisTemple",
+   "title": "Novak Djokovic on Olympic Gold: 'Probably the Most Important Moment of My Life'",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNem5xXzlsTDQ3MXZrenJMNU1iMk9kUTg2U1M2aHRkSWdRWEFWQkI3VV9pbWR6c3FWRkJoclV0Yl9EcFUyMzFzVktSVlI0VjhYa2ZXX1FDdGlHZ00tbnZ2cEFxZnZCc0xtSExQMjlRZ3hBaDhYTl9pU19vbXNHMnlBMFM4bVVhZzBtZHBnT29MTQ?oc=5",
+   "date": "Mon, 17 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6023209434232659,
+   "allSents": [
+    {
+     "text": "Novak Djokovic on Olympic Gold: 'Probably the Most Important Moment of My Life'.",
+     "entail": 0.42623774557399824,
+     "contradict": 0.001976477695095393,
+     "sim": 0.6023209434232659
+    }
+   ]
+  },
+  {
+   "support": 0.0007857175811967272,
+   "refute": 0.0005303262441165909,
+   "stance": "neutral",
+   "quote": "Novak Djokovic’s gold medal win at Paris Olympics moved all of Serbia to tears on 'emotional' day, reveals Olga Danilovic.",
+   "quoteProb": 0.0009520020216926439,
+   "supQuote": "Novak Djokovic’s gold medal win at Paris Olympics moved all of Serbia to tears on 'emotional' day, reveals Olga Danilovic.",
+   "refQuote": "Novak Djokovic’s gold medal win at Paris Olympics moved all of Serbia to tears on 'emotional' day, reveals Olga Danilovic.",
+   "read": false,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "Novak Djokovic’s gold medal win at Paris Olympics moved all of Serbia to tears on 'emotional' day, reveals Olga Danilovic",
+   "url": "https://www.sportskeeda.com/tennis/news-novak-djokovic-s-gold-medal-win-paris-olympics-moved-serbia-tears-emotional-day-reveals-olga-danilovic",
+   "date": "Thu, 22 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5861695096889478,
+   "allSents": [
+    {
+     "text": "Novak Djokovic’s gold medal win at Paris Olympics moved all of Serbia to tears on 'emotional' day, reveals Olga Danilovic.",
+     "entail": 0.0011643473406883849,
+     "contradict": 0.0011859189797427678,
+     "sim": 0.5861695096889478
+    },
+    {
+     "text": "Novak Djokovic is undoubtedly one of the greatest tennis players to have ever graced the sport.",
+     "entail": 0.0005107283741034589,
+     "contradict": 0.0005901895271324618,
+     "sim": 0.4965868668925829
+    }
+   ]
+  },
+  {
+   "support": 0.5795988283864371,
+   "refute": 0.00242582493966319,
+   "stance": "supports",
+   "quote": "More tennis news Alex Eala could miss home tournament in the Philippines as 2027 WTA schedule is revealed Felix Auger-Aliassime set to work with ‘super coach’ as Jannik Sinner ponders next move Djokovic won his first gold medal at the Paris Olympics in 2024 and he has already set his sights on extending his career until the Los Angeles games in 2028. ”I hadn’t actually thought of that, but it wouldn’t surprise me.",
+   "quoteProb": 0.7420232159612661,
+   "supQuote": "More tennis news Alex Eala could miss home tournament in the Philippines as 2027 WTA schedule is revealed Felix Auger-Aliassime set to work with ‘super coach’ as Jannik Sinner ponders next move Djokovic won his first gold medal at the Paris Olympics in 2024 and he has already set his sights on extending his career until the Los Angeles games in 2028. ”I hadn’t actually thought of that, but it wouldn’t surprise me.",
+   "refQuote": "As well as his gold medal at the Paris Olympics, Djokovic also won a bronze medal at the Beijing games in 2008.",
+   "read": true,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Tennis365",
+   "title": "Andy Murray comments on Novak Djokovic equalling one of his most impressive records",
+   "url": "https://www.tennis365.com/tennis-news/andy-murray-novak-djokovic-equal-most-impressive-record",
+   "date": "Fri, 02 Oct 2026 07:00:00 GMT",
+   "words": 504,
+   "maxSim": 0.6560489935748994,
+   "allSents": [
+    {
+     "text": "As well as his gold medal at the Paris Olympics, Djokovic also won a bronze medal at the Beijing games in 2008.",
+     "entail": 0.003260171035537259,
+     "contradict": 0.003444576430344324,
+     "sim": 0.6560489935748994
+    },
+    {
+     "text": "More tennis news Alex Eala could miss home tournament in the Philippines as 2027 WTA schedule is revealed Felix Auger-Aliassime set to work with ‘super coach’ as Jannik Sinner ponders next move Djokovic won his first gold medal at the Paris Olympics in 2024 and he has already set his sights on extending his career until the Los Angeles games in 2028. ”I hadn’t actually thought of that, but it wouldn’t surprise me.",
+     "entail": 0.9345353261588704,
+     "contradict": 0.0006616298228233787,
+     "sim": 0.5779008115764828
+    },
+    {
+     "text": "Speaking to TNT Sports, Murray was asked about Djokovic potentially equalling his record of winning two Olympic gold medals in his career.",
+     "entail": 0.16104714996822853,
+     "contradict": 0.005849078301807386,
+     "sim": 0.5006492073163513
+    },
+    {
+     "text": "Djokovic holds several records in tennis, but there is one impressive feat that Murray has managed which the Serbian hasn’t.",
+     "entail": 0.001154974975511446,
+     "contradict": 0.23118578628868292,
+     "sim": 0.3982985305080935
+    },
+    {
+     "text": "They were even intrinsically linked after Murray retired in 2024, as the three-time Grand Slam champion became Djokovic’s coach for several months in the 2025 season.",
+     "entail": 0.0008273926105374432,
+     "contradict": 0.012126927351199706,
+     "sim": 0.39490750294150867
+    },
+    {
+     "text": "Murray is the proud owner of two Olympic gold medals, having won the top medal at the London games in 2012, as well as in Rio de Janeiro in 2016.",
+     "entail": 0.0006192875758248401,
+     "contradict": 0.9320190718626735,
+     "sim": 0.39097107741164383
+    },
+    {
+     "text": "Andy Murray and Novak Djokovic created one of the best rivalries in modern tennis during the height of their playing careers.",
+     "entail": 0.00030841910191354807,
+     "contradict": 0.00238485680689609,
+     "sim": 0.38719263741112975
+    }
+   ]
+  },
+  {
+   "support": 0.5344906204886631,
+   "refute": 0.23830485130616255,
+   "stance": "supports",
+   "quote": "Djokovic outlasts Nadal, overcoming major hurdle in quest for first Olympic gold",
+   "quoteProb": 0.5730751139467598,
+   "supQuote": "Djokovic outlasts Nadal, overcoming major hurdle in quest for first Olympic gold",
+   "refQuote": "Nadal defeated Djokovic in 2022 in the French Open quarterfinals.",
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WPTV-TV",
+   "title": "Djokovic outlasts Nadal, overcoming major hurdle in quest for first Olympic gold",
+   "url": "https://www.wptv.com/sports/paris-2024-olympics/djokovic-outlasts-nadal-overcoming-major-hurdle-in-quest-of-first-olympic-gold",
+   "date": "Mon, 29 Jul 2024 00:41:00 GMT",
+   "words": 293,
+   "maxSim": 0.6416960935054574,
+   "allSents": [
+    {
+     "text": "(Scripps News) Novak Djokovic is one of the most accomplished tennis players in history, but there is one thing that has eluded him throughout his career: an Olympic gold medal.On Monday, he survived a tough challenge in his quest to win his first Olympic gold.",
+     "entail": 0.09248756059257154,
+     "contradict": 0.028084346320076815,
+     "sim": 0.6416960935054574
+    },
+    {
+     "text": "Djokovic outlasts Nadal, overcoming major hurdle in quest for first Olympic gold",
+     "entail": 0.7335895793138294,
+     "contradict": 0.0022030831001545086,
+     "sim": 0.5734175832608978
+    },
+    {
+     "text": "The Olympics are being held at the same site as the French Open, where Nadal has won 14 of his 22 Grand Slam titles.Djokovic easily won the first set 6-1 and jumped out to a 4-0 lead in the second set before Nadal rallied back to square things at 4-4.",
+     "entail": 0.14270540197424278,
+     "contradict": 0.007125876839972674,
+     "sim": 0.565990619061996
+    },
+    {
+     "text": "In the meeting prior, Djokovic held off Nadal in the French Open semifinals.Djokovic's round of 32 win on Monday puts him four victories from a gold medal.",
+     "entail": 0.13047178695856398,
+     "contradict": 0.013235290819637684,
+     "sim": 0.5549345603534257
+    },
+    {
+     "text": "Nadal defeated Djokovic in 2022 in the French Open quarterfinals.",
+     "entail": 0.0005934234576020415,
+     "contradict": 0.9784073878003009,
+     "sim": 0.5153044151777113
+    },
+    {
+     "text": "Djokovic claimed bronze in 2008, the only Olympic medal he has ever earned.Overall, the two players have now faced each other 60 times, with Djokovic holding a 31-29 edge.",
+     "entail": 0.00252229554629232,
+     "contradict": 0.05682687699930353,
+     "sim": 0.5145783882048641
+    },
+    {
+     "text": "Djokovic toppled two-time gold medalist Rafael Nadal 6-1, 6-4, on the same clay court Nadal has claimed as his favorite.",
+     "entail": 0.7306331562021612,
+     "contradict": 0.012351024650904109,
+     "sim": 0.5005904027156947
+    }
+   ]
+  },
+  {
+   "support": 0.5848371282570428,
+   "refute": 0.020570072379336946,
+   "stance": "supports",
+   "quote": "On Sunday, Djokovic capped off what is known as the \"Golden Slam\" by adding Olympic gold to his resume of 24 grand slam singles titles.",
+   "quoteProb": 0.5990244398914056,
+   "supQuote": "On Sunday, Djokovic capped off what is known as the \"Golden Slam\" by adding Olympic gold to his resume of 24 grand slam singles titles.",
+   "refQuote": "Although Novak Djokovic is the winningest male tennis player in grand slam history, there was one major title that eluded him throughout his career.",
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ABC 10 News",
+   "title": "Djokovic completes golden slam, defeats Alcaraz in Olympic final",
+   "url": "https://www.10news.com/sports/paris-2024-olympics/djokovic-completes-golden-slam-defeats-alcaraz-in-olympic-final",
+   "date": "Sun, 04 Aug 2024 01:28:00 GMT",
+   "words": 259,
+   "maxSim": 0.5643650964469605,
+   "allSents": [
+    {
+     "text": "On Sunday, Djokovic capped off what is known as the \"Golden Slam\" by adding Olympic gold to his resume of 24 grand slam singles titles.",
+     "entail": 0.7930644278680551,
+     "contradict": 0.0020278779604577693,
+     "sim": 0.5643650964469605
+    },
+    {
+     "text": "Djokovic completes golden slam, defeats Alcaraz in Olympic final",
+     "entail": 0.7602684697124801,
+     "contradict": 0.0011086745463751197,
+     "sim": 0.5496438103577562
+    },
+    {
+     "text": "Although Novak Djokovic is the winningest male tennis player in grand slam history, there was one major title that eluded him throughout his career.",
+     "entail": 0.003737104548591851,
+     "contradict": 0.07353339249755733,
+     "sim": 0.5265483124428375
+    },
+    {
+     "text": "Manu Fernandez/AP Serbia's Novak Djokovic returns the ball to Spain's Carlos Alcaraz during the men's singles tennis final at the Roland Garros stadium during the 2024 Summer Olympics.",
+     "entail": 0.001992317766329051,
+     "contradict": 0.011187676956337114,
+     "sim": 0.5254294133959228
+    },
+    {
+     "text": "Winning gold for Serbia gave the nation its eighth Olympic gold of all time.",
+     "entail": 0.010293102578520614,
+     "contradict": 0.0033335291586563264,
+     "sim": 0.39520464755245754
+    },
+    {
+     "text": "Djokovic at age 37 became the oldest to appear in the finals.",
+     "entail": 0.0014421372859133104,
+     "contradict": 0.010928333973341574,
+     "sim": 0.3837699080329646
+    },
+    {
+     "text": "RELATED STORY | Sunisa Lee claims sixth Olympic medal, finishing in top 3 of uneven barsDjokovic last earned a medal at the Olympics in 2008, when he won a bronze medal by defeating Juan Martín del Potro after losing to Great Britain's Andy Murray.",
+     "entail": 0.0019574043854595005,
+     "contradict": 0.5295397119575578,
+     "sim": 0.3629934127483875
+    }
+   ]
+  },
+  {
+   "support": 0.00010107557796653661,
+   "refute": 0.00003247041976770682,
+   "stance": "neutral",
+   "quote": "Novak Djokovic has broken many records during his long career, but there is one achievement that his former rival Andy Murray has and the Serbian veteran could still match.",
+   "quoteProb": 0.00010630389043641041,
+   "supQuote": "Novak Djokovic has broken many records during his long career, but there is one achievement that his former rival Andy Murray has and the Serbian veteran could still match.",
+   "refQuote": "Novak Djokovic has broken many records during his long career, but there is one achievement that his former rival Andy Murray has and the Serbian veteran could still match.",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Andy Murray says he would not rule out Novak Djokovic matching his record",
+   "url": "https://www.msn.com/en-us/sports/tennis/andy-murray-says-he-would-not-rule-out-novak-djokovic-matching-his-record/ar-AA2dvvb5",
+   "date": "Sat, 03 Oct 2026 19:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4233335087466644,
+   "allSents": [
+    {
+     "text": "Novak Djokovic has broken many records during his long career, but there is one achievement that his former rival Andy Murray has and the Serbian veteran could still match.",
+     "entail": 0.0003016727735296016,
+     "contradict": 0.0038962453361128563,
+     "sim": 0.4233335087466644
+    },
+    {
+     "text": "Andy Murray says he would not rule out Novak Djokovic matching his record.",
+     "entail": 0.00044171416986511997,
+     "contradict": 0.005657018314571878,
+     "sim": 0.3676607775658327
+    }
+   ]
+  },
+  {
+   "support": 0.0018114131038686056,
+   "refute": 0.024240972069256767,
+   "stance": "neutral",
+   "quote": "3 in the world, won three Grand Slam titles, and claimed an Olympic gold medal in doubles alongside Roger Federer.",
+   "quoteProb": 0.02904126868204572,
+   "supQuote": "He beat all of them at Grand Slam level at least once\"At the end of the day, the strongest player in history is Novak Djokovic - by a huge margin,\" the former world No.",
+   "refQuote": "3 in the world, won three Grand Slam titles, and claimed an Olympic gold medal in doubles alongside Roger Federer.",
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL",
+   "title": "'I beat Federer, Nadal, Djokovic and Murray - it's clear who the GOAT is'",
+   "url": "https://www.aol.com/articles/beat-federer-nadal-djokovic-murray-190000000.html",
+   "date": "Thu, 29 Oct 2026 12:00:00 GMT",
+   "words": 676,
+   "maxSim": 0.5142815271694805,
+   "allSents": [
+    {
+     "text": "3 in the world, won three Grand Slam titles, and claimed an Olympic gold medal in doubles alongside Roger Federer.",
+     "entail": 0.002425934683967041,
+     "contradict": 0.09240814045101685,
+     "sim": 0.5142815271694805
+    },
+    {
+     "text": "He beat all of them at Grand Slam level at least once\"At the end of the day, the strongest player in history is Novak Djokovic - by a huge margin,\" the former world No.",
+     "entail": 0.003347625717260136,
+     "contradict": 0.002535706675987511,
+     "sim": 0.5007537607053926
+    },
+    {
+     "text": "Make sure you don't miss the biggest tennis news and strongest opinion by making the Daily Express one of your Google preferred sources Stan Wawrinka beat Novak Djokovic to win the 2015 French Open (Image: Getty)So many of the defining moments of Wawrinka's career have come against Djokovic.",
+     "entail": 0.0016870256174381258,
+     "contradict": 0.12041473085164106,
+     "sim": 0.4445154778687672
+    },
+    {
+     "text": "He had it all,\" Djokovic said.\"People tend to forget that he has won three Grand Slams, and three different Grand Slams, and played on the highest level for so many years.",
+     "entail": 0.0029292508287270015,
+     "contradict": 0.008512506264224595,
+     "sim": 0.42802413493851876
+    },
+    {
+     "text": "He had an incredible 3-1 record in championship matches at Majors, his sole loss coming to Nadal at the 2017 French Open.While the 41-year-old believes Djokovic is the GOAT, he still thinks Nadal on the Parisian clay was a different beast.",
+     "entail": 0.007682590409321249,
+     "contradict": 0.10199400359689517,
+     "sim": 0.40725074372827536
+    },
+    {
+     "text": "Like Andy Murray, he somehow managed to lift multiple Major trophies in the era of the Big Three, beating Rafael Nadal and Novak Djokovic in those finals.",
+     "entail": 0.001921112790349359,
+     "contradict": 0.8328553605233191,
+     "sim": 0.4066851704538722
+    },
+    {
+     "text": "When you reach match point, you suddenly feel everything - everything you have done for 20 years, all the sacrifices, all the discipline,\" he recalled.Wawrinka then beat Djokovic in the 2015 French Open final - one of the matches he still earmarks as the best of his career - and the 2016 US Open final.",
+     "entail": 0.00023641965851773129,
+     "contradict": 0.9831266878462566,
+     "sim": 0.3783596848489142
+    }
+   ]
+  },
+  {
+   "support": 0.002288111297058953,
+   "refute": 0.0025003369814465843,
+   "stance": "neutral",
+   "quote": "Nine years later, it paid off when Djokovic won his first Grand Slam, the 2008 Australian Open.It would take him another three years - Federer and Nadal getting in the way again - before he would add a second, again the Australian, but doing so opened the floodgates.",
+   "quoteProb": 0.0027775944546479725,
+   "supQuote": "Novak Djokovic will go down in history as one of the greatest tennis players of all time having won 24 Grand Slams.",
+   "refQuote": "Nine years later, it paid off when Djokovic won his first Grand Slam, the 2008 Australian Open.It would take him another three years - Federer and Nadal getting in the way again - before he would add a second, again the Australian, but doing so opened the floodgates.",
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "Novak Djokovic",
+   "url": "https://www.express.co.uk/latest/novak-djokovic",
+   "date": "Sat, 21 Nov 2026 07:27:00 GMT",
+   "words": 368,
+   "maxSim": 0.5722006630829188,
+   "allSents": [
+    {
+     "text": "Novak Djokovic",
+     "entail": 0.0012091122717309305,
+     "contradict": 0.0012906993768085967,
+     "sim": 0.5722006630829188
+    },
+    {
+     "text": "Novak Djokovic will go down in history as one of the greatest tennis players of all time having won 24 Grand Slams.",
+     "entail": 0.0034388718078525397,
+     "contradict": 0.0035405947680148724,
+     "sim": 0.5613800226659047
+    },
+    {
+     "text": "Nine years later, it paid off when Djokovic won his first Grand Slam, the 2008 Australian Open.It would take him another three years - Federer and Nadal getting in the way again - before he would add a second, again the Australian, but doing so opened the floodgates.",
+     "entail": 0.0029489918359516453,
+     "contradict": 0.039723281482989176,
+     "sim": 0.4409770770511804
+    },
+    {
+     "text": "No player has been world No.1 for as many weeks as Djokovic, who has 428 to Roger Federer's 310 and Rafael Nadal's 209.There are few players who can claim to rival Djokovic's level of success.",
+     "entail": 0.008084542131721766,
+     "contradict": 0.00274005663350483,
+     "sim": 0.3626873648971496
+    },
+    {
+     "text": "But in many ways, his greatest achievement was yet to come.From January 2015 to June 2016, he won five out of six Grand Slams; only Stan Wawrinka’s French Open triumph interrupted the streak.He has seven Wimbledon titles - one less than Federer - and 10 Australian Opens.",
+     "entail": 0.0023182135265148894,
+     "contradict": 0.37476556631360003,
+     "sim": 0.35126670697102924
+    }
+   ]
+  },
+  {
+   "support": 0.11445438886634533,
+   "refute": 0.006485627105169216,
+   "stance": "neutral",
+   "quote": "MOUTH-WATERING CLASH IN TENNIS The final day of the tennis competition at Roland Garros offers a mouth-watering men's singles final as Serbia's Djokovic tries to add a first Olympic gold medal to his 24 Grand Slam titles.",
+   "quoteProb": 0.15212131284079214,
+   "supQuote": "MOUTH-WATERING CLASH IN TENNIS The final day of the tennis competition at Roland Garros offers a mouth-watering men's singles final as Serbia's Djokovic tries to add a first Olympic gold medal to his 24 Grand Slam titles.",
+   "refQuote": "Novak Djokovic takes on Carlos Alcaraz at Roland Garros in a blockbuster men's singles tennis final, while Xander Schauffele will be hunting for back-to-back gold medals at the Le Golf National course.",
+   "read": true,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Daily Star",
+   "title": "Paris Games: What's happening on Day Nine",
+   "url": "https://www.thedailystar.net/sports/sports-special/paris-olympics-2024/news/paris-games-whats-happening-day-nine-3669266",
+   "date": "Sun, 04 Aug 2024 01:53:00 GMT",
+   "words": 855,
+   "maxSim": 0.5297617431781944,
+   "allSents": [
+    {
+     "text": "Novak Djokovic takes on Carlos Alcaraz at Roland Garros in a blockbuster men's singles tennis final, while Xander Schauffele will be hunting for back-to-back gold medals at the Le Golf National course.",
+     "entail": 0.0022143195947861628,
+     "contradict": 0.019295547792314318,
+     "sim": 0.5297617431781944
+    },
+    {
+     "text": "MOUTH-WATERING CLASH IN TENNIS The final day of the tennis competition at Roland Garros offers a mouth-watering men's singles final as Serbia's Djokovic tries to add a first Olympic gold medal to his 24 Grand Slam titles.",
+     "entail": 0.23283806012326272,
+     "contradict": 0.013150350998033094,
+     "sim": 0.5286673384329481
+    },
+    {
+     "text": "Turkey's Mete Gazoz will seek to defend his gold from Tokyo against competitors from South Korea, who have won every archery gold medal in Paris so far.",
+     "entail": 0.0008605752609938947,
+     "contradict": 0.9186524180134573,
+     "sim": 0.40254122255414165
+    },
+    {
+     "text": "Ukrainian Yaroslava Mahuchikh fights to add Olympic high jump gold to her World Championship title in the women's event, after breaking the world record - a mark that had stood since 1987 - earlier this month with 2.10 metres.",
+     "entail": 0.00029807546963179663,
+     "contradict": 0.9862873857521659,
+     "sim": 0.37874621166935674
+    },
+    {
+     "text": "SWIMMING COMPETITION ENDS The swimming competition in Paris ends with four medal events after nine days of thrills, when the fastest woman in the pool will be crowned in the 50m freestyle final.",
+     "entail": 0.0007830777280928275,
+     "contradict": 0.23562712078022569,
+     "sim": 0.3679816508283276
+    },
+    {
+     "text": "Four gold medals are on offer in the pool, three Olympic titles will be decided in artistic gymnastics, while champions will also be crowned in shooting, archery, badminton, fencing and golf.",
+     "entail": 0.0009930618160755055,
+     "contradict": 0.1018684065189087,
+     "sim": 0.3619150980916024
+    },
+    {
+     "text": "GOLD ON OFFER AT GOLF The men's golf competition concludes at Le Golf National near Paris, with the final round on Sunday.",
+     "entail": 0.001252907645171887,
+     "contradict": 0.0646837111700966,
+     "sim": 0.3403731609275289
+    }
+   ]
+  },
+  {
+   "support": 0.000019523671589400478,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Djokovic reveals the defeat that broke him: It was the hardest moment of my career.",
+   "quoteProb": 0.00002603156211920064,
+   "supQuote": "Djokovic reveals the defeat that broke him: It was the hardest moment of my career.",
+   "refQuote": "Djokovic reveals the defeat that broke him: It was the hardest moment of my career.",
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Tennis World USA",
+   "title": "Djokovic reveals the defeat that broke him: It was the hardest moment of my career",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdGw2R1BFOXlmOFNaYmNLZmwydjZpUlJMTE1WQ3JKa3RFekpLZHVVRndXeTBDMnNqQnN6TTRqMFZYSU85blFTYjZNNDdJaFQ3dHNvV1FZNFFkOW1LMDBDRXlxT3FfMk9ZU0xiTzlVV3hVTERhNTA2cG1mRGlMT0ZseFRZc0MtSlYxV0pvT2M0OTNaeEhwUDhmYkdvbmJ2d0gtc2lwSmhUWUFtTGE5NnJuOHNkMFl3ZGRnZmpqZm5jWWx3NDVXRnBWT01DZG0tLUgxeWkwc0dxU2tEYzVZS0t0RA?oc=5",
+   "date": "Mon, 03 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36417686538839594,
+   "allSents": [
+    {
+     "text": "Djokovic reveals the defeat that broke him: It was the hardest moment of my career.",
+     "entail": 0.00014196777431525385,
+     "contradict": 0.9950399047841139,
+     "sim": 0.36417686538839594
+    }
+   ]
+  },
+  {
+   "support": 0.033723044765146336,
+   "refute": 0.04866125572646336,
+   "stance": "neutral",
+   "quote": "08:23, Sat, Jul 25, 2026 Updated: 08:28, Sat, Jul 25, 2026 Novak Djokovic will face a difficult turnaround at the Olympics in 2028 (Image: Getty) This article contains affiliate links, we will receive a commission on any sales we generate from it.",
+   "quoteProb": 0.05163314263665772,
+   "supQuote": "The tennis icon, 39, won his long-awaited maiden gold medal in the men's singles at Paris 2024, following his straight sets victory over Carlos Alcaraz.The Serbian will be 41 years old in 2028 but previously announced his intention to compete in what would be his sixth Games.",
+   "refQuote": "08:23, Sat, Jul 25, 2026 Updated: 08:28, Sat, Jul 25, 2026 Novak Djokovic will face a difficult turnaround at the Olympics in 2028 (Image: Getty) This article contains affiliate links, we will receive a commission on any sales we generate from it.",
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "Novak Djokovic facing nightmare scenario that will worry Wimbledon bosses",
+   "url": "https://www.express.co.uk/sport/tennis/2232797/novak-djokovic-wimbledon-olympic-games",
+   "date": "Sat, 25 Jul 2026 01:23:00 GMT",
+   "words": 589,
+   "maxSim": 0.604522680971858,
+   "allSents": [
+    {
+     "text": "The tennis icon, 39, won his long-awaited maiden gold medal in the men's singles at Paris 2024, following his straight sets victory over Carlos Alcaraz.The Serbian will be 41 years old in 2028 but previously announced his intention to compete in what would be his sixth Games.",
+     "entail": 0.05076566599048331,
+     "contradict": 0.039243184482377944,
+     "sim": 0.604522680971858
+    },
+    {
+     "text": "Learn more Novak Djokovic could have just days to prepare for the LA 2028 Games after it was confirmed the Olympic tennis event will commence the week after Wimbledon.",
+     "entail": 0.00084509628782322,
+     "contradict": 0.008163180475893785,
+     "sim": 0.5878457009542525
+    },
+    {
+     "text": "08:23, Sat, Jul 25, 2026 Updated: 08:28, Sat, Jul 25, 2026 Novak Djokovic will face a difficult turnaround at the Olympics in 2028 (Image: Getty) This article contains affiliate links, we will receive a commission on any sales we generate from it.",
+     "entail": 0.0030995940989111364,
+     "contradict": 0.10733053119480361,
+     "sim": 0.5643200049283578
+    },
+    {
+     "text": "Two years seems a very long way for me now at this stage, but I'm working on it.\"Novak Djokovic will be 41 years old at the Olympics in 2028 (Image: Getty)Djokovic is fresh off making it to an eighth consecutive semi-final at the All England Club and was soundly defeated by eventual winner Jannik Sinner in straight sets earlier this month.",
+     "entail": 0.004218454758912658,
+     "contradict": 0.15327830589788605,
+     "sim": 0.4977910378700795
+    },
+    {
+     "text": "Djokovic won't just be two years older but will fight a nightmare schedule after World Tennis revealed the men's singles event will begin on July 20, 2028 - four days after the Wimbledon final.And it will be a concern to Wimbledon bosses if the Serb decides to pick between the events rather than playing in both.",
+     "entail": 0.002770046901025737,
+     "contradict": 0.007383924679576877,
+     "sim": 0.4610024698552888
+    },
+    {
+     "text": "Novak Djokovic is facing an unenviable situation if he decides to prolong his tennis career.",
+     "entail": 0.0005757847829345323,
+     "contradict": 0.5158916195644875,
+     "sim": 0.4276817732620922
+    },
+    {
+     "text": "Novak Djokovic facing nightmare scenario that will worry Wimbledon bosses",
+     "entail": 0.0008147439028740121,
+     "contradict": 0.9207061126369953,
+     "sim": 0.4004736774650993
+    }
+   ]
+  },
+  {
+   "support": 0.005675640847289842,
+   "refute": 0.28299607110326813,
+   "stance": "neutral",
+   "quote": "After a Grand Slam-less 2026 season and failure to qualify for the ATP Finals in Turin, Novak Djokovic has pointed to the 2028 Los Angeles Olympics as the finish line he still wants to reach.",
+   "quoteProb": 0.3609680359596927,
+   "supQuote": "Djokovic eyes Olympic finish in 2028, not a 25th Grand Slam.",
+   "refQuote": "After a Grand Slam-less 2026 season and failure to qualify for the ATP Finals in Turin, Novak Djokovic has pointed to the 2028 Los Angeles Olympics as the finish line he still wants to reach.",
+   "read": false,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Lente Desportiva on MSN",
+   "title": "Djokovic eyes Olympic finish in 2028, not a 25th Grand Slam",
+   "url": "https://www.msn.com/en-sg/sport/tennis/djokovic-eyes-olympic-finish-in-2028-not-a-25th-grand-slam/ar-AA2hd4ls",
+   "date": "Wed, 11 Nov 2026 04:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5415077659162553,
+   "allSents": [
+    {
+     "text": "After a Grand Slam-less 2026 season and failure to qualify for the ATP Finals in Turin, Novak Djokovic has pointed to the 2028 Los Angeles Olympics as the finish line he still wants to reach.",
+     "entail": 0.0013037326379671636,
+     "contradict": 0.8912221368841803,
+     "sim": 0.5415077659162553
+    },
+    {
+     "text": "Djokovic eyes Olympic finish in 2028, not a 25th Grand Slam.",
+     "entail": 0.01066186412907216,
+     "contradict": 0.12417263210890965,
+     "sim": 0.5385772799539608
+    }
+   ]
+  },
+  {
+   "support": 0.19056217817428023,
+   "refute": 0.21442274133532413,
+   "stance": "neutral",
+   "quote": "Novak Djokovic told he's 'clearly worse' than rival who has never won a Grand Slam",
+   "quoteProb": 0.2805614924054512,
+   "supQuote": "The veteran Serb hasn't won a tournament since claiming Olympic gold two years ago and appears to be nearing the twilight of his career.",
+   "refQuote": "Novak Djokovic told he's 'clearly worse' than rival who has never won a Grand Slam",
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "Novak Djokovic told he's 'clearly worse' than rival who has never won a Grand Slam",
+   "url": "https://www.express.co.uk/sport/tennis/2169740/Novak-Djokovic-Alexander-Zverev",
+   "date": "Wed, 11 Feb 2026 08:48:00 GMT",
+   "words": 638,
+   "maxSim": 0.5116353119490018,
+   "allSents": [
+    {
+     "text": "Djokovic, meanwhile, hasn't prevailed on the biggest stage aside from the Olympics since his US Open triumph in 2023.",
+     "entail": 0.11253870684518955,
+     "contradict": 0.02719510076984878,
+     "sim": 0.5116353119490018
+    },
+    {
+     "text": "Novak Djokovic told he's 'clearly worse' than rival who has never won a Grand Slam",
+     "entail": 0.0008688340560706714,
+     "contradict": 0.9357280879135924,
+     "sim": 0.5099496860346546
+    },
+    {
+     "text": "16:48, Wed, Feb 11, 2026 Updated: 16:48, Wed, Feb 11, 2026 Novak Djokovic has been knocked down a peg by Rafael Nadal's uncle (Image: Getty)Rafael Nadal's uncle and former coach, Toni, believes Novak Djokovic has declined to the extent he is now clearly worse than a player without any Grand Slam titles.",
+     "entail": 0.0010474303596941115,
+     "contradict": 0.11143437677125555,
+     "sim": 0.4630921460380214
+    },
+    {
+     "text": "More Info.Toni, best known for coaching his legendary nephew, believes Djokovic is even worse than Alexander Zverev despite the German's lack of Grand Slam titles.During an appearance on the Onda Cero radio network, Nadal said: \"He [Zverev] is a dangerous rival and, for me, he’s clearly better than Djokovic is today.\"If Zverev had won that match [the Australian Open semi-final against Alcaraz], he probably would have won the final too.",
+     "entail": 0.0010605947099911446,
+     "contradict": 0.6140051164151463,
+     "sim": 0.4256900990581295
+    },
+    {
+     "text": "The veteran Serb hasn't won a tournament since claiming Olympic gold two years ago and appears to be nearing the twilight of his career.",
+     "entail": 0.6596768208911244,
+     "contradict": 0.02592660150334183,
+     "sim": 0.4227721804677314
+    },
+    {
+     "text": "Novak Djokovic has been brutally criticised by Rafael Nadal's former coach.",
+     "entail": 0.0008099579486868537,
+     "contradict": 0.8251777488954718,
+     "sim": 0.416463420103243
+    }
+   ]
+  },
+  {
+   "support": 0.00012641253245404218,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Tim Henman calls out what some people have been saying about Novak Djokovic this year, ‘I totally disagree’.",
+   "quoteProb": 0.0001280371523850472,
+   "supQuote": "Tim Henman calls out what some people have been saying about Novak Djokovic this year, ‘I totally disagree’.",
+   "refQuote": "Novak Djokovic continues to split opinion about what he should do next after what has been a mixed 2026 season.",
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Tennishead",
+   "title": "Tim Henman calls out what some people have been saying about Novak Djokovic this year, ‘I totally disagree’",
+   "url": "https://tennishead.net/tim-henman-calls-out-what-some-people-have-been-saying-about-novak-djokovic-this-year-i-totally-disagree/",
+   "date": "Fri, 27 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4141596324913589,
+   "allSents": [
+    {
+     "text": "Novak Djokovic continues to split opinion about what he should do next after what has been a mixed 2026 season.",
+     "entail": 0.00037262326886501986,
+     "contradict": 0.9308540050827638,
+     "sim": 0.4141596324913589
+    },
+    {
+     "text": "Tim Henman calls out what some people have been saying about Novak Djokovic this year, ‘I totally disagree’.",
+     "entail": 0.0006268073258187915,
+     "contradict": 0.5467551251574873,
+     "sim": 0.37149406442598254
+    }
+   ]
+  },
+  {
+   "support": 0.0023788516329593134,
+   "refute": 0.00010133681620450317,
+   "stance": "neutral",
+   "quote": "Djokovic delivers ‘once-in-a-lifetime moment’ at Winter Olympics.",
+   "quoteProb": 0.0031718021772790847,
+   "supQuote": "Djokovic delivers ‘once-in-a-lifetime moment’ at Winter Olympics.",
+   "refQuote": "Djokovic delivers ‘once-in-a-lifetime moment’ at Winter Olympics.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ATP Tour",
+   "title": "Djokovic delivers ‘once-in-a-lifetime moment’ at Winter Olympics",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVRDS1Q4c1ExYnVMOFlyRGV6NU56eWF5VGlUU18xd2dtUGJNeXpsNnF2ZjBuVDFtQVBlcXgzMGVRekNUNlFkSUFQMTk0U010UDBKdFRic1J6Z184U2Q0N1FiTXVVWTVzTjZBSGV6cm5WbHQ3QWdSaEdTLXJkZzZUNUdn?oc=5",
+   "date": "Mon, 09 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4383542882332451,
+   "allSents": [
+    {
+     "text": "Djokovic delivers ‘once-in-a-lifetime moment’ at Winter Olympics.",
+     "entail": 0.008023826194502632,
+     "contradict": 0.0022084608221625657,
+     "sim": 0.4383542882332451
+    }
+   ]
+  },
+  {
+   "support": 0.0005397971912698527,
+   "refute": 0.15954420612690598,
+   "stance": "neutral",
+   "quote": "OPINION 07:00, Fri, Jul 3, 2026 Updated: 11:04, Fri, Jul 3, 2026 Novak Djokovic spoke about his sporting rivals.",
+   "quoteProb": 0.21181137134948638,
+   "supQuote": "And he knows a 25th, at the age of 39, will take him to a rarefied place in sporting history.The consensus is already that Djokovic is the greatest tennis player of all time but an eighth Wimbledon crown would make him the indisputable GOAT.",
+   "refQuote": "OPINION 07:00, Fri, Jul 3, 2026 Updated: 11:04, Fri, Jul 3, 2026 Novak Djokovic spoke about his sporting rivals.",
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "Novak Djokovic singling out two rivals says everything you need to know about him",
+   "url": "https://www.express.co.uk/sport/tennis/2224728/Novak-Djokovic-Wimbledon-Lebron-Messi",
+   "date": "Tue, 03 Nov 2026 08:00:00 GMT",
+   "words": 646,
+   "maxSim": 0.5059330514766414,
+   "allSents": [
+    {
+     "text": "Novak Djokovic showed the world exactly who he is with his comments.",
+     "entail": 0.0003794620573940044,
+     "contradict": 0.009575048524525826,
+     "sim": 0.5059330514766414
+    },
+    {
+     "text": "OPINION 07:00, Fri, Jul 3, 2026 Updated: 11:04, Fri, Jul 3, 2026 Novak Djokovic spoke about his sporting rivals.",
+     "entail": 0.00031877767086250526,
+     "contradict": 0.9404688929049436,
+     "sim": 0.4875656705758459
+    },
+    {
+     "text": "And he knows a 25th, at the age of 39, will take him to a rarefied place in sporting history.The consensus is already that Djokovic is the greatest tennis player of all time but an eighth Wimbledon crown would make him the indisputable GOAT.",
+     "entail": 0.0017428607724955017,
+     "contradict": 0.008024140087191682,
+     "sim": 0.4295900584969208
+    },
+    {
+     "text": "Novak Djokovic singling out two rivals says everything you need to know about him",
+     "entail": 0.0006537543465458212,
+     "contradict": 0.7322104963847581,
+     "sim": 0.4159486897013942
+    },
+    {
+     "text": "(Image: Getty)You have to be seriously self-assured to bracket yourself with Lionel Messi and LeBron James, but Novak Djokovic has never been short of confidence.",
+     "entail": 0.00035791660665122086,
+     "contradict": 0.006020254728981772,
+     "sim": 0.40353594768563683
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "French Open 2026: What awaits Novak Djokovic back on history-laden courts? How to watch the Olympic champion live",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ29YTlNjN3pmMXlkV1lkQzk4c2ZpS3BleXVtenZwRVpMbzZUSmRvdk15UkloazNjMDQ1RXJwNkFMUkJIb2dzR0dVUFN4NEh6NnhIb3VNWXBJZGJuOTNxeE1hakx1S21Fdk5lU2NaQ1NpQlktXzRMZXpBRkpfUUtNLUxSUHpvVmZiN19ISE1rNjNwQTA?oc=5",
+   "date": "Fri, 22 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5407817583110156,
+   "allSents": [
+    {
+     "text": "French Open 2026: What awaits Novak Djokovic back on history-laden courts?",
+     "entail": 0.0023814518363962627,
+     "contradict": 0.17801334126860974,
+     "sim": 0.5407817583110156
+    }
+   ]
+  },
+  {
+   "support": 0.002956467646815488,
+   "refute": 0.035857428006508,
+   "stance": "neutral",
+   "quote": "Novak Djokovic overcomes spirited challenge from Wu Yibing to start 21st Wimbledon campaign with a win.",
+   "quoteProb": 0.04780990400867733,
+   "supQuote": "Novak Djokovic overcomes spirited challenge from Wu Yibing to start 21st Wimbledon campaign with a win.",
+   "refQuote": "Novak Djokovic overcomes spirited challenge from Wu Yibing to start 21st Wimbledon campaign with a win.",
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Novak Djokovic overcomes spirited challenge from Wu Yibing to start 21st Wimbledon campaign with a win",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbWFPYUloRm9HOW5kSVg3Q21mUjc0N2pzV2pkQU1xSGRqOE9jN1hwU1ltXzMwRVcyMERPeHZTVDJHUl8waXAwSUd5bHgtTm1aM1dTUUJNNjdneWVfc0pYb2dOeGViNUJUQVlSOEktTEZCZHIwYURHUzNGdHdCdXBLQ2w1Nnk2cDQzczl5N095TQ?oc=5",
+   "date": "Mon, 29 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4435750688206507,
+   "allSents": [
+    {
+     "text": "Novak Djokovic overcomes spirited challenge from Wu Yibing to start 21st Wimbledon campaign with a win.",
+     "entail": 0.009609501936375076,
+     "contradict": 0.6083957299008775,
+     "sim": 0.4435750688206507
+    }
+   ]
+  },
+  {
+   "support": 0.003830821325320128,
+   "refute": 0.011488341323670187,
+   "stance": "neutral",
+   "quote": "Novak Djokovic breaks all-time Wimbledon men's singles win record with victory No.",
+   "quoteProb": 0.01531778843156025,
+   "supQuote": "Novak Djokovic breaks all-time Wimbledon men's singles win record with victory No.",
+   "refQuote": "Novak Djokovic breaks all-time Wimbledon men's singles win record with victory No.",
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Novak Djokovic breaks all-time Wimbledon men's singles win record with victory No. 106 against Roman Safiullin",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT0hmOFNLanE1U09fSWxjOENGekRIWjBsS0d3RExBeFFCbkNIeWZLRUlFZmJ6S01iYVdLdmNxUEZ4Nlo5bzVrbW9KS1piMlV2Ty1xWmNjdEt2NUcxWVp1QXFDYl9lR2dQQlJ5cHQ3YTFsMXlveEFuaFhKeG9UT3dRQ3lrczdXZ3JydXpjSnJkaXVwR2FUUGdobnhfNl9tN2QtWDJwcXc5MA?oc=5",
+   "date": "Sun, 05 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4509221212256467,
+   "allSents": [
+    {
+     "text": "Novak Djokovic breaks all-time Wimbledon men's singles win record with victory No.",
+     "entail": 0.01184529215442099,
+     "contradict": 0.1486100030439283,
+     "sim": 0.4509221212256467
+    }
+   ]
+  },
+  {
+   "support": 0.0020815342154928917,
+   "refute": 0.019046524064779618,
+   "stance": "neutral",
+   "quote": "Australian Open: Carlos Alcaraz makes history with victory over Novak Djokovic in men's singles final",
+   "quoteProb": 0.01962475461776209,
+   "supQuote": "It is the first time in 11 finals at Melbourne Park that Djokovic has not come out the victor, but, having beaten one of the two new kings of men's tennis, Jannik Sinner, in an extraordinary semi-final, the other one was a step too far.The man from Murcia is five years younger than Djokovic was when he reached seven Grand Slam titles, with only Bjorn Borg anywhere close to the same figures.",
+   "refQuote": "Australian Open: Carlos Alcaraz makes history with victory over Novak Djokovic in men's singles final",
+   "read": true,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "Australian Open: Carlos Alcaraz makes history with victory over Novak Djokovic in men's singles final",
+   "url": "https://www.skysports.com/tennis/news/13501778/australian-open-carlos-alcaraz-makes-history-with-victory-over-novak-djokovic-in-mens-singles-final",
+   "date": "Fri, 30 Jan 2026 08:00:00 GMT",
+   "words": 3377,
+   "maxSim": 0.4442962105830256,
+   "allSents": [
+    {
+     "text": "It is the first time in 11 finals at Melbourne Park that Djokovic has not come out the victor, but, having beaten one of the two new kings of men's tennis, Jannik Sinner, in an extraordinary semi-final, the other one was a step too far.The man from Murcia is five years younger than Djokovic was when he reached seven Grand Slam titles, with only Bjorn Borg anywhere close to the same figures.",
+     "entail": 0.006245121962814877,
+     "contradict": 0.09264706865828916,
+     "sim": 0.4442962105830256
+    },
+    {
+     "text": "As it happened between Carlos Alcaraz and Novak Djokovic in the finalLatest tennis scores & schedule 🎾Men's & Women's Draw 🔃Download the Sky Sports app for expert analysis, best video & more 📱Not got Sky?",
+     "entail": 0.0008539079810578423,
+     "contradict": 0.08296248516338564,
+     "sim": 0.4280199707114175
+    },
+    {
+     "text": "Australian Open: Carlos Alcaraz makes history with victory over Novak Djokovic in men's singles final",
+     "entail": 0.0005131712457406225,
+     "contradict": 0.9908934579355819,
+     "sim": 0.425941533207409
+    },
+    {
+     "text": "World No 1 Carlos Alcaraz completed a career Grand Slam - winning all four major singles title - at the age of 22 with a four-set victory over Novak Djokovic in the Australian Open final.Alcaraz was four years old when Djokovic first reached the final here in 2008, and in the clash of the generations it was the Spaniard who came out on top with a 2-6 6-2 6-3 7-5 victory on Rod Laver Arena.",
+     "entail": 0.001674584109041252,
+     "contradict": 0.8915001362043803,
+     "sim": 0.42582562975689664
+    },
+    {
+     "text": "Please use Chrome browser for a more accessible video player Alcaraz said the Career Grand Slam was on his mind every time he played in the Australian Open, while Djokovic was full of praise for the 22-year-old How Alcaraz came from a set down to defeat Djokovic...",
+     "entail": 0.002317547380125818,
+     "contradict": 0.6893999394611386,
+     "sim": 0.3797971467759177
+    }
+   ]
+  },
+  {
+   "support": 0.00034812625795006217,
+   "refute": 0.03955504547489734,
+   "stance": "neutral",
+   "quote": "Why Novak Djokovic's Olympic plan is dividing opinion.",
+   "quoteProb": 0.05274006063319645,
+   "supQuote": "Why Novak Djokovic's Olympic plan is dividing opinion.",
+   "refQuote": "Why Novak Djokovic's Olympic plan is dividing opinion.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "MARCA",
+   "title": "Why Novak Djokovic's Olympic plan is dividing opinion",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PQVRueXUwRUdsX0NRZ3pMR2JTQWtSRDVxSDZWeXU4Q3EtRDZzSHFVbTZPTTYtQzlTN1htdGV0ZjN5SWFpTEhJNHdpMjd3cHdYUzY3anpsYUEzcEJJRkpmWWN6bjZMdnRiMWxsTThBX1RUYzNTV0RVVkc5QlLSAXxBVV95cUxQMmJ0SHkyRElUUFFNYnpwSVJ4NE5ZUHF0VmI2Yk5XZTFNWmVQeDllQ0l0R0R3VF85VHBfSkk1YTFjWTQ4NDlDNjhBSWxXdFZ6czc3RWplZ195Nlg0OXJfWk95UlZEMTZOT2VDbUVfaldzdXNUandEMmZEdjBj?oc=5",
+   "date": "Sat, 20 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5041017220508486,
+   "allSents": [
+    {
+     "text": "Why Novak Djokovic's Olympic plan is dividing opinion.",
+     "entail": 0.000795970356076769,
+     "contradict": 0.1881295388980598,
+     "sim": 0.5041017220508486
+    }
+   ]
+  },
+  {
+   "support": 0.0034413611721256076,
+   "refute": 0.09816939140375945,
+   "stance": "neutral",
+   "quote": "‘Playing out of his mind’: Novak Djokovic hails Rinky Hijikata after Australian’s stunning win in ParisBy Australian Associated PressHijikata wins 2-6, 6-3, 6-3 to end Serb’s ATP Finals hopeshttps://www.theguardian.com/sport/2026/nov/05/novak-djokovic-rinky-hijikata-paris-masters-upset-win#Tennis #NovakDjokovic #Australiasport #Sport #TheGuardian #AustralianAssociatedPress",
+   "quoteProb": 0.13089252187167927,
+   "supQuote": "‘Playing out of his mind’: Novak Djokovic hails Rinky Hijikata after Australian’s stunning win in ParisBy Australian Associated PressHijikata wins 2-6, 6-3, 6-3 to end Serb’s ATP Finals hopeshttps://www.theguardian.com/sport/2026/nov/05/novak-djokovic-rinky-hijikata-paris-masters-upset-win#Tennis #NovakDjokovic #Australiasport #Sport #TheGuardian #AustralianAssociatedPress",
+   "refQuote": "‘Playing out of his mind’: Novak Djokovic hails Rinky Hijikata after Australian’s stunning win in ParisBy Australian Associated PressHijikata wins 2-6, 6-3, 6-3 to end Serb’s ATP Finals hopeshttps://www.theguardian.com/sport/2026/nov/05/novak-djokovic-rinky-hijikata-paris-masters-upset-win#Tennis #NovakDjokovic #Australiasport #Sport #TheGuardian #AustralianAssociatedPress",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@guardianfeeds@rssfeed.media: ‘Playing out of his mind’: Novak Djokovic hails Rinky Hijikata after Australian’s stunnin…",
+   "url": "https://rssfeed.media/@guardianfeeds/117561439336454801",
+   "date": "2026-11-05T02:20:04.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.5179326073446032,
+   "allSents": [
+    {
+     "text": "‘Playing out of his mind’: Novak Djokovic hails Rinky Hijikata after Australian’s stunning win in ParisBy Australian Associated PressHijikata wins 2-6, 6-3, 6-3 to end Serb’s ATP Finals hopeshttps://www.theguardian.com/sport/2026/nov/05/novak-djokovic-rinky-hijikata-paris-masters-upset-win#Tennis #NovakDjokovic #Australiasport #Sport #TheGuardian #AustralianAssociatedPress",
+     "entail": 0.0072333072383102374,
+     "contradict": 0.40096713062411593,
+     "sim": 0.5179326073446032
+    },
+    {
+     "text": "@guardianfeeds@rssfeed.media: ‘Playing out of his mind’: Novak Djokovic hails Rinky Hijikata after Australian’s stunnin….",
+     "entail": 0.0019079311664242237,
+     "contradict": 0.7735378737618875,
+     "sim": 0.3465347618560183
+    }
+   ]
+  },
+  {
+   "support": 0.0017473095808097968,
+   "refute": 0.028669799475008296,
+   "stance": "neutral",
+   "quote": "Novak Djokovic battled from behind to beat Valentin Vacherot 6-7 (5/7), 7-5, 6-1 in the first round of the Paris Masters on Tuesday, while Ben Shelton opened his campaign with a comfortable win. https://www.japantimes.co.jp/sports/2026/11/04/tennis/djokovic-paris-masters-opener/?utm_medium=Social&utm_source=mastodon #tennis #novakdjokovic #parismasters",
+   "quoteProb": 0.03185816092118257,
+   "supQuote": "@thejapantimes: Novak Djokovic battled from behind to beat Valentin Vacherot 6-7 (5/7), 7-5, 6-1 in the f….",
+   "refQuote": "Novak Djokovic battled from behind to beat Valentin Vacherot 6-7 (5/7), 7-5, 6-1 in the first round of the Paris Masters on Tuesday, while Ben Shelton opened his campaign with a comfortable win. https://www.japantimes.co.jp/sports/2026/11/04/tennis/djokovic-paris-masters-opener/?utm_medium=Social&utm_source=mastodon #tennis #novakdjokovic #parismasters",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@thejapantimes: Novak Djokovic battled from behind to beat Valentin Vacherot 6-7 (5/7), 7-5, 6-1 in the f…",
+   "url": "https://mastodon.social/@thejapantimes/117557298518463420",
+   "date": "2026-11-04T08:47:00.855Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.558552548919277,
+   "allSents": [
+    {
+     "text": "Novak Djokovic battled from behind to beat Valentin Vacherot 6-7 (5/7), 7-5, 6-1 in the first round of the Paris Masters on Tuesday, while Ben Shelton opened his campaign with a comfortable win. https://www.japantimes.co.jp/sports/2026/11/04/tennis/djokovic-paris-masters-opener/?utm_medium=Social&utm_source=mastodon #tennis #novakdjokovic #parismasters",
+     "entail": 0.0016674595917635403,
+     "contradict": 0.06898067448707204,
+     "sim": 0.558552548919277
+    },
+    {
+     "text": "@thejapantimes: Novak Djokovic battled from behind to beat Valentin Vacherot 6-7 (5/7), 7-5, 6-1 in the f….",
+     "entail": 0.0033256808190075867,
+     "contradict": 0.0699170995874013,
+     "sim": 0.5019744322171283
+    }
+   ]
+  },
+  {
+   "support": 0.004221851719334453,
+   "refute": 0.0572323571966082,
+   "stance": "neutral",
+   "quote": "Novak Djokovic came from behind to beat Valentin Vacherot 6-7(5), 7-5, 6-1 in the first round of the Paris Masters for his first ATP 1000 win since March.#tennisnewsandupdates #ATPTour #tennisnews #atp #ParisMasters #tennis #novakdjokovic #valentinvacherot https://www.mondiaries.com/2026/11/paris-masters-djokovic-keeps-atp-finals.html",
+   "quoteProb": 0.07511533308013503,
+   "supQuote": "Novak Djokovic came from behind to beat Valentin Vacherot 6-7(5), 7-5, 6-1 in the first round of the Paris Masters for his first ATP 1000 win since March.#tennisnewsandupdates #ATPTour #tennisnews #atp #ParisMasters #tennis #novakdjokovic #valentinvacherot https://www.mondiaries.com/2026/11/paris-masters-djokovic-keeps-atp-finals.html",
+   "refQuote": "Novak Djokovic came from behind to beat Valentin Vacherot 6-7(5), 7-5, 6-1 in the first round of the Paris Masters for his first ATP 1000 win since March.#tennisnewsandupdates #ATPTour #tennisnews #atp #ParisMasters #tennis #novakdjokovic #valentinvacherot https://www.mondiaries.com/2026/11/paris-masters-djokovic-keeps-atp-finals.html",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@ayanascroll@mastodon.world: Novak Djokovic came from behind to beat Valentin Vacherot 6-7(5), 7-5, 6-1 in the first r…",
+   "url": "https://mastodon.world/@ayanascroll/117554889458796935",
+   "date": "2026-11-03T22:34:21.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.6182745934384707,
+   "allSents": [
+    {
+     "text": "Novak Djokovic came from behind to beat Valentin Vacherot 6-7(5), 7-5, 6-1 in the first round of the Paris Masters for his first ATP 1000 win since March.#tennisnewsandupdates #ATPTour #tennisnews #atp #ParisMasters #tennis #novakdjokovic #valentinvacherot https://www.mondiaries.com/2026/11/paris-masters-djokovic-keeps-atp-finals.html",
+     "entail": 0.004965629242207622,
+     "contradict": 0.11365349202460237,
+     "sim": 0.6182745934384707
+    },
+    {
+     "text": "@ayanascroll@mastodon.world: Novak Djokovic came from behind to beat Valentin Vacherot 6-7(5), 7-5, 6-1 in the first r….",
+     "entail": 0.00509988933794101,
+     "contradict": 0.009837575815877856,
+     "sim": 0.5292778224970027
+    }
+   ]
+  },
+  {
+   "support": 0.0006566046768889376,
+   "refute": 0.16305661830814888,
+   "stance": "neutral",
+   "quote": "Djokovic sufre pero avanza en Masters 1000 de ParísEl serbio Novak Djokovic (11º del mundo) sufrió para derrotar este martes al monegasco Valentin Vacherot (27º) en la primera ronda del Masters 1000 de París.",
+   "quoteProb": 0.1858336014224179,
+   "supQuote": "El antiguo número uno del mundo se impuso 6-7 (5/7), 7-5, 6-1 tras más de dos horas y media de partido, y aún puede soñar con estar en el […]The post Djokovic sufre pero avanza en Masters 1000 de París appeared first on CR Hoy.#Deportes #Masters1000 #NovakDjokovic #Tenishttps://crhoy.com/d…",
+   "refQuote": "Djokovic sufre pero avanza en Masters 1000 de ParísEl serbio Novak Djokovic (11º del mundo) sufrió para derrotar este martes al monegasco Valentin Vacherot (27º) en la primera ronda del Masters 1000 de París.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@crhoy@bots.fedi.cr: Djokovic sufre pero avanza en Masters 1000 de ParísEl serbio Novak Djokovic (11º del mund…",
+   "url": "https://bots.fedi.cr/@crhoy/117553748849691922",
+   "date": "2026-11-03T17:44:18.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.47957904923072847,
+   "allSents": [
+    {
+     "text": "Djokovic sufre pero avanza en Masters 1000 de ParísEl serbio Novak Djokovic (11º del mundo) sufrió para derrotar este martes al monegasco Valentin Vacherot (27º) en la primera ronda del Masters 1000 de París.",
+     "entail": 0.0001998128061801529,
+     "contradict": 0.9357329656407426,
+     "sim": 0.47957904923072847
+    },
+    {
+     "text": "@crhoy@bots.fedi.cr: Djokovic sufre pero avanza en Masters 1000 de ParísEl serbio Novak Djokovic (11º del mund….",
+     "entail": 0.0012062718980377686,
+     "contradict": 0.9852230859019617,
+     "sim": 0.4488439248899516
+    },
+    {
+     "text": "El antiguo número uno del mundo se impuso 6-7 (5/7), 7-5, 6-1 tras más de dos horas y media de partido, y aún puede soñar con estar en el […]The post Djokovic sufre pero avanza en Masters 1000 de París appeared first on CR Hoy.#Deportes #Masters1000 #NovakDjokovic #Tenishttps://crhoy.com/d…",
+     "entail": 0.004505525100031827,
+     "contradict": 0.940260433720595,
+     "sim": 0.35472542322543005
+    }
+   ]
+  },
+  {
+   "support": 0.0003141374761262266,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@ItalianNews@mastodon.ozioso.online: Agi: Djokovic vince il China Open: De Minaur si ritira in finale, 102° titolo per il serb….",
+   "quoteProb": 0.00041884996816830215,
+   "supQuote": "@ItalianNews@mastodon.ozioso.online: Agi: Djokovic vince il China Open: De Minaur si ritira in finale, 102° titolo per il serb….",
+   "refQuote": "@ItalianNews@mastodon.ozioso.online: Agi: Djokovic vince il China Open: De Minaur si ritira in finale, 102° titolo per il serb….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@ItalianNews@mastodon.ozioso.online: Agi: Djokovic vince il China Open: De Minaur si ritira in finale, 102° titolo per il serb…",
+   "url": "https://mastodon.ozioso.online/@ItalianNews/117395306633777313",
+   "date": "2026-10-06T18:10:20.000Z",
+   "score": 1,
+   "words": 0,
+   "maxSim": 0.37337865674059434,
+   "allSents": [
+    {
+     "text": "@ItalianNews@mastodon.ozioso.online: Agi: Djokovic vince il China Open: De Minaur si ritira in finale, 102° titolo per il serb….",
+     "entail": 0.0019978219194874613,
+     "contradict": 0.9581665305317221,
+     "sim": 0.37337865674059434
+    }
+   ]
+  },
+  {
+   "support": 0.00030004557400674993,
+   "refute": 0.007013912616348593,
+   "stance": "neutral",
+   "quote": "KOD KUĆE JE NAJLEPŠE 🇷🇸❤️🥇 pic.twitter.com/8KPvRbcDT4— Novak Djokovic (@DjokerNole) August 12, 2024",
+   "quoteProb": 0.00935188348846479,
+   "supQuote": "KOD KUĆE JE NAJLEPŠE 🇷🇸❤️🥇 pic.twitter.com/8KPvRbcDT4— Novak Djokovic (@DjokerNole) August 12, 2024",
+   "refQuote": "KOD KUĆE JE NAJLEPŠE 🇷🇸❤️🥇 pic.twitter.com/8KPvRbcDT4— Novak Djokovic (@DjokerNole) August 12, 2024",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@DjokerNole: A golden homecoming. KOD KUĆE JE NAJLEPŠE 🇷🇸❤️🥇 pic.twitter.com/8KPvRbcDT4— Novak Djok…",
+   "url": "https://x.com/DjokerNole/status/1823113890768593187",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.5033764672888247,
+   "allSents": [
+    {
+     "text": "KOD KUĆE JE NAJLEPŠE 🇷🇸❤️🥇 pic.twitter.com/8KPvRbcDT4— Novak Djokovic (@DjokerNole) August 12, 2024",
+     "entail": 0.0006884831354208041,
+     "contradict": 0.03364936339675642,
+     "sim": 0.5033764672888247
+    }
+   ]
+  },
+  {
+   "support": 0.0011735482102495306,
+   "refute": 0.00011260565123418639,
+   "stance": "neutral",
+   "quote": "Novak Djokovic, pride of Serbia.Serbia stands proud, as their champion returns home, not just with trophies, but with the hearts of an entire nation.",
+   "quoteProb": 0.001233039721230856,
+   "supQuote": "Novak Djokovic, pride of Serbia.Serbia stands proud, as their champion returns home, not just with trophies, but with the hearts of an entire nation.",
+   "refQuote": "@NarasimhaRN5: Novak Djokovic, pride of Serbia.Serbia stands proud, as their champion returns home, not ….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@NarasimhaRN5: Novak Djokovic, pride of Serbia.Serbia stands proud, as their champion returns home, not …",
+   "url": "https://x.com/NarasimhaRN5/status/1823168902848782424",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.4516537279490247,
+   "allSents": [
+    {
+     "text": "Novak Djokovic, pride of Serbia.Serbia stands proud, as their champion returns home, not just with trophies, but with the hearts of an entire nation.",
+     "entail": 0.0028457190486992907,
+     "contradict": 0.0009410826081155994,
+     "sim": 0.4516537279490247
+    },
+    {
+     "text": "@NarasimhaRN5: Novak Djokovic, pride of Serbia.Serbia stands proud, as their champion returns home, not ….",
+     "entail": 0.0023577629598740073,
+     "contradict": 0.0012669419977366782,
+     "sim": 0.44771450437729965
+    }
+   ]
+  }
+ ]
+}

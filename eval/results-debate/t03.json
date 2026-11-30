@@ -1,0 +1,3551 @@
+{
+ "id": "t03",
+ "claim": "Did Donald Trump win the 2024 US presidential election?",
+ "label": true,
+ "ms": 71251,
+ "verdict": "MOSTLY_TRUE",
+ "truth_score": 73,
+ "confidence": 64,
+ "counts": {
+  "read": 39,
+  "words": 44311,
+  "sentences": 245,
+  "supports": 10,
+  "refutes": 4,
+  "neutral": 44
+ },
+ "statement": "Donald Trump won the 2024 US presidential election",
+ "units": [
+  {
+   "support": 0.00039949062396129145,
+   "refute": 0.0074941418867045815,
+   "stance": "neutral",
+   "quote": "Regarding the 2024 US presidential election - since my training data only goes to April 2024, I don't have information about the election results.",
+   "quoteProb": 0.009992189182272775,
+   "supQuote": "Regarding the 2024 US presidential election - since my training data only goes to April 2024, I don't have information about the election results.",
+   "refQuote": "Regarding the 2024 US presidential election - since my training data only goes to April 2024, I don't have information about the election results.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Ask HN: Claude Sonnet 4 API returning model with April 2024 knowledge cutoff”",
+   "url": "https://news.ycombinator.com/item?id=45231405",
+   "date": "2025-09-13T12:08:08Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5623548472634426,
+   "allSents": [
+    {
+     "text": "Regarding the 2024 US presidential election - since my training data only goes to April 2024, I don't have information about the election results.",
+     "entail": 0.0007105984882429129,
+     "contradict": 0.021057637392103357,
+     "sim": 0.5623548472634426
+    }
+   ]
+  },
+  {
+   "support": 0.006583383601183339,
+   "refute": 0.0011992930410988185,
+   "stance": "neutral",
+   "quote": "Comment on “Trump says Venezuela’s Maduro captured after strikes”. > There's no more proof that any Venezuelan election's results has been tampered with than with any US electionThis is false (if by “proof” you mean “evidence” and not absolute certain knowledge).Here’s how Wikipedia describes the election results:US 2024 - https://en.wikipedia.org/wiki/2024_United_States_presidentia...> The Republican Party's ticket—Donald Trump, who served as t…",
+   "quoteProb": 0.008777844801577785,
+   "supQuote": "Comment on “Trump says Venezuela’s Maduro captured after strikes”. > There's no more proof that any Venezuelan election's results has been tampered with than with any US electionThis is false (if by “proof” you mean “evidence” and not absolute certain knowledge).Here’s how Wikipedia describes the election results:US 2024 - https://en.wikipedia.org/wiki/2024_United_States_presidentia...> The Republican Party's ticket—Donald Trump, who served as t…",
+   "refQuote": "Comment on “Trump says Venezuela’s Maduro captured after strikes”. > There's no more proof that any Venezuelan election's results has been tampered with than with any US electionThis is false (if by “proof” you mean “evidence” and not absolute certain knowledge).Here’s how Wikipedia describes the election results:US 2024 - https://en.wikipedia.org/wiki/2024_United_States_presidentia...> The Republican Party's ticket—Donald Trump, who served as t…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Trump says Venezuela’s Maduro captured after strikes”",
+   "url": "https://news.ycombinator.com/item?id=46476085",
+   "date": "2026-01-03T13:02:51Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4298195986893433,
+   "allSents": [
+    {
+     "text": "Comment on “Trump says Venezuela’s Maduro captured after strikes”. > There's no more proof that any Venezuelan election's results has been tampered with than with any US electionThis is false (if by “proof” you mean “evidence” and not absolute certain knowledge).Here’s how Wikipedia describes the election results:US 2024 - https://en.wikipedia.org/wiki/2024_United_States_presidentia...> The Republican Party's ticket—Donald Trump, who served as t…",
+     "entail": 0.0236654997517291,
+     "contradict": 0.04885303683134628,
+     "sim": 0.4298195986893433
+    }
+   ]
+  },
+  {
+   "support": 0.14654879771608373,
+   "refute": 0.027742133107281755,
+   "stance": "neutral",
+   "quote": "Donald Trump defeated Kamala Harris in the 2024 elections.",
+   "quoteProb": 0.1893603010944573,
+   "supQuote": "Donald Trump defeated Kamala Harris in the 2024 elections.",
+   "refQuote": "If asked about the election, or the US election, Claude can tell the person the following information:Donald Trump is the current president of the United States and was inaugurated on January 20, 2025.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Claude: System Prompts”",
+   "url": "https://news.ycombinator.com/item?id=49320559",
+   "date": "2026-08-16T14:40:54Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.62715216679583,
+   "allSents": [
+    {
+     "text": "Donald Trump defeated Kamala Harris in the 2024 elections.",
+     "entail": 0.20258495009272498,
+     "contradict": 0.0002826492468390488,
+     "sim": 0.62715216679583
+    },
+    {
+     "text": "If asked about the election, or the US election, Claude can tell the person the following information:Donald Trump is the current president of the United States and was inaugurated on January 20, 2025.",
+     "entail": 0.027838409660647802,
+     "contradict": 0.10230922378852426,
+     "sim": 0.5277429181703311
+    },
+    {
+     "text": "Crazy that you need to hardcode this, Opus 4.6<election_info> There was a US Presidential Election in November 2024.",
+     "entail": 0.0012014249488384034,
+     "contradict": 0.002103296484093593,
+     "sim": 0.5252047346916264
+    }
+   ]
+  },
+  {
+   "support": 0.3898335248457895,
+   "refute": 0.008857762966347531,
+   "stance": "neutral",
+   "quote": "The results of the US Presidential Election in 2024 show us that slightly more than 1 in 5 Americans cast a ballot in favor of Donald Trump.assumptions: The publicly-available vote count numbers are correct and the US has a total population of around 341 million people.The view that our Republican party got a \"conservative mandate\" and \"won by a landslide\" is an interesting one when considered with the above facts.",
+   "quoteProb": 0.5197780331277193,
+   "supQuote": "The results of the US Presidential Election in 2024 show us that slightly more than 1 in 5 Americans cast a ballot in favor of Donald Trump.assumptions: The publicly-available vote count numbers are correct and the US has a total population of around 341 million people.The view that our Republican party got a \"conservative mandate\" and \"won by a landslide\" is an interesting one when considered with the above facts.",
+   "refQuote": "The results of the US Presidential Election in 2024 show us that slightly more than 1 in 5 Americans cast a ballot in favor of Donald Trump.assumptions: The publicly-available vote count numbers are correct and the US has a total population of around 341 million people.The view that our Republican party got a \"conservative mandate\" and \"won by a landslide\" is an interesting one when considered with the above facts.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Onlookers freak out as 25-year-old set loose on Treasury computer system”",
+   "url": "https://news.ycombinator.com/item?id=42937505",
+   "date": "2025-02-04T19:40:11Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6994462222539856,
+   "allSents": [
+    {
+     "text": "The results of the US Presidential Election in 2024 show us that slightly more than 1 in 5 Americans cast a ballot in favor of Donald Trump.assumptions: The publicly-available vote count numbers are correct and the US has a total population of around 341 million people.The view that our Republican party got a \"conservative mandate\" and \"won by a landslide\" is an interesting one when considered with the above facts.",
+     "entail": 0.5197780331277193,
+     "contradict": 0.012679023384036744,
+     "sim": 0.6994462222539856
+    }
+   ]
+  },
+  {
+   "support": 0.00016641419176260068,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "And I imagine it doesn’t need any web search to answer those questions, it already knows.But, is it smart enough to think “if today’s date is 2024-11-06, I need to do a web search to find out results of yesterday’s Presidential election?”For the average adult human (even very many non-American adult humans), “who is curren…",
+   "quoteProb": 0.00022188558901680092,
+   "supQuote": "And I imagine it doesn’t need any web search to answer those questions, it already knows.But, is it smart enough to think “if today’s date is 2024-11-06, I need to do a web search to find out results of yesterday’s Presidential election?”For the average adult human (even very many non-American adult humans), “who is curren…",
+   "refQuote": "And I imagine it doesn’t need any web search to answer those questions, it already knows.But, is it smart enough to think “if today’s date is 2024-11-06, I need to do a web search to find out results of yesterday’s Presidential election?”For the average adult human (even very many non-American adult humans), “who is curren…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Training is not the same as chatting: LLMs don’t remember everything you say”",
+   "url": "https://news.ycombinator.com/item?id=40519662",
+   "date": "2024-05-30T02:57:05Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.3687294824597973,
+   "allSents": [
+    {
+     "text": "And I imagine it doesn’t need any web search to answer those questions, it already knows.But, is it smart enough to think “if today’s date is 2024-11-06, I need to do a web search to find out results of yesterday’s Presidential election?”For the average adult human (even very many non-American adult humans), “who is curren…",
+     "entail": 0.0011299365770913057,
+     "contradict": 0.8569635925605937,
+     "sim": 0.3687294824597973
+    }
+   ]
+  },
+  {
+   "support": 0.5794941460787574,
+   "refute": 0.004321360888450056,
+   "stance": "supports",
+   "quote": "US election result 2024: Donald Trump set to become 47th US President; PM Modi, Sheikh Hasina offer congratulations.",
+   "quoteProb": 0.7725890874370362,
+   "supQuote": "US election result 2024: Donald Trump set to become 47th US President; PM Modi, Sheikh Hasina offer congratulations.",
+   "refQuote": "US election result 2024: Donald Trump set to become 47th US President; PM Modi, Sheikh Hasina offer congratulations.",
+   "read": false,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India.com",
+   "title": "US election result 2024: Donald Trump set to become 47th US President; PM Modi, Sheikh Hasina offer congratulations",
+   "url": "https://www.india.com/us-elections-2024/",
+   "date": "Thu, 26 Nov 2026 15:22:00 GMT",
+   "words": 0,
+   "maxSim": 0.6552314336467159,
+   "allSents": [
+    {
+     "text": "US election result 2024: Donald Trump set to become 47th US President; PM Modi, Sheikh Hasina offer congratulations.",
+     "entail": 0.7725890874370362,
+     "contradict": 0.00734827114124573,
+     "sim": 0.6552314336467159
+    },
+    {
+     "text": "Read latest News reated to Presidential candidates between Kamala Harris and Donald Trump for race to White House.",
+     "entail": 0.0013127381868432769,
+     "contradict": 0.49071566187308896,
+     "sim": 0.35580907305547693
+    }
+   ]
+  },
+  {
+   "support": 0.7315968906432737,
+   "refute": 0.013908315868614043,
+   "stance": "supports",
+   "quote": "However, gold and crude oil prices have also fallen.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Donald Trump has won the US presidential race.As Donald Trump has secured a historic win in the US presidential election 2024, crude oil, equities, gold, bitcoin and the rupee have reacted sharply presenting a mixed response for India.",
+   "quoteProb": 0.9663773718388557,
+   "supQuote": "However, gold and crude oil prices have also fallen.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Donald Trump has won the US presidential race.As Donald Trump has secured a historic win in the US presidential election 2024, crude oil, equities, gold, bitcoin and the rupee have reacted sharply presenting a mixed response for India.",
+   "refQuote": "News business markets Donald Trump Victory: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To US Election ResultsLast Updated:November 06, 2024, 17:57 ISTDonald Trump Wins US Presidential Election: While the rupee fell to an all-time low, the domestic equities markets and cryptocurrencies saw a sharp rise.",
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Donald Trump Victory: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To US Election Results",
+   "url": "https://www.news18.com/business/markets/donald-trump-victory-how-crude-oil-gold-equities-rupee-bitcoin-reacted-today-on-us-election-results-9110939.html",
+   "date": "Wed, 06 Nov 2024 04:27:00 GMT",
+   "words": 888,
+   "maxSim": 0.6634587939790384,
+   "allSents": [
+    {
+     "text": "However, gold and crude oil prices have also fallen.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Donald Trump has won the US presidential race.As Donald Trump has secured a historic win in the US presidential election 2024, crude oil, equities, gold, bitcoin and the rupee have reacted sharply presenting a mixed response for India.",
+     "entail": 0.9663773718388557,
+     "contradict": 0.001585466291779073,
+     "sim": 0.6634587939790384
+    },
+    {
+     "text": "News business markets Donald Trump Victory: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To US Election ResultsLast Updated:November 06, 2024, 17:57 ISTDonald Trump Wins US Presidential Election: While the rupee fell to an all-time low, the domestic equities markets and cryptocurrencies saw a sharp rise.",
+     "entail": 0.033962924334921735,
+     "contradict": 0.03358167288756649,
+     "sim": 0.5808770639333911
+    },
+    {
+     "text": "Analysts say Donald Trump’s victory in the US is likely to affect the rupee adversely as his inflationary policies might push up the dollar.The dollar index rose to its 4-month high of 105.12 as Donald Trump secured a clear mandate.Global Gold, Silver Prices FallInternational gold and silver prices are in the negative territory, weighed by a strong US dollar as Donald Trump wins the US presidential election with a bigger margin.",
+     "entail": 0.001292380170669294,
+     "contradict": 0.005743036832053559,
+     "sim": 0.5040001985142354
+    },
+    {
+     "text": "Donald Trump Victory: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To US Election Results",
+     "entail": 0.0026708626441097993,
+     "contradict": 0.01728047318838075,
+     "sim": 0.4377508917930618
+    }
+   ]
+  },
+  {
+   "support": 0.03895320750025219,
+   "refute": 0.3117846285845698,
+   "stance": "neutral",
+   "quote": "Whereas, Trump has won around 41% votes in the state.6 Nov 2024, 07:55:38 AM ISTMichigan, Wisconsin US Election Results Live: Kamala Harris leading on MichiganMichigan, Wisconsin US Election Results Live: Democratic Kamala Harris is leading in Michigan against Donald Trump by 53.7%.",
+   "quoteProb": 0.366745998020958,
+   "supQuote": "Michigan, Wisconsin US Election Results 2024 LIVE Updates: Donald Trump projected winner Wisconsin",
+   "refQuote": "Whereas, Trump has won around 41% votes in the state.6 Nov 2024, 07:55:38 AM ISTMichigan, Wisconsin US Election Results Live: Kamala Harris leading on MichiganMichigan, Wisconsin US Election Results Live: Democratic Kamala Harris is leading in Michigan against Donald Trump by 53.7%.",
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Michigan, Wisconsin US Election Results 2024 LIVE Updates: Donald Trump projected winner Wisconsin",
+   "url": "https://www.livemint.com/news/us-news/michigan-wisconsin-us-election-results-2024-live-updates-republican-democratic-vote-counting-trump-kamala-5-11-2024-11730807196695.html",
+   "date": "Tue, 05 Nov 2024 23:10:00 GMT",
+   "words": 1347,
+   "maxSim": 0.5646309283646775,
+   "allSents": [
+    {
+     "text": "Michigan, Wisconsin US Election Results 2024 LIVE Updates: Donald Trump projected winner Wisconsin",
+     "entail": 0.05805740687685008,
+     "contradict": 0.30470768998662245,
+     "sim": 0.5646309283646775
+    },
+    {
+     "text": "Whereas, Trump has won around 41% votes in the state.6 Nov 2024, 07:55:38 AM ISTMichigan, Wisconsin US Election Results Live: Kamala Harris leading on MichiganMichigan, Wisconsin US Election Results Live: Democratic Kamala Harris is leading in Michigan against Donald Trump by 53.7%.",
+     "entail": 0.007906021591381327,
+     "contradict": 0.7919340997690923,
+     "sim": 0.5589304986846348
+    },
+    {
+     "text": "Whereas, Donald Trump is leading in nearly 10-15 states, reported ANI.6 Nov 2024, 07:22:37 AM ISTMichigan, Wisconsin US Election Results Live: Will Trump win Rust Belt this time?Michigan, Wisconsin US Election Results Live: Michigan, Wisconsin and Pennsylvania, are known as the part of the ‘Rust Belt’.",
+     "entail": 0.02771987191703674,
+     "contradict": 0.030962243254889936,
+     "sim": 0.5482322729788834
+    },
+    {
+     "text": "However, Donald Trump won the election from the state in 2016 and became the second Republican US candidate to win from Wisconsin.6 Nov 2024, 06:03:49 AM ISTMichigan, Wisconsin US Election Results Live: Hoax bomb threats sent to two polling stations in WisconsinMichigan, Wisconsin US Election Results Live: According to Ann Jacobs, head of the Wisconsin Elections Commission, fake bomb threats were sent to two polling locations in Madison.",
+     "entail": 0.018642100289670824,
+     "contradict": 0.00744997035159572,
+     "sim": 0.5347888824017589
+    },
+    {
+     "text": "2.6 Nov 2024, 05:31:28 AM ISTMichigan, Wisconsin US Election Results Live: Exit poll result for WisconsinMichigan, Wisconsin US Election Results Live: According to the exit poll result by Edison Research, 44% of voters in Wisconson say they support Donald Trump, whereas, 47% are in favor of Harris.HomeNewsUs NewsMichigan, Wisconsin US Election Results 2024 LIVE Updates: Donald Trump projected winner Wisconsin",
+     "entail": 0.055749109006189276,
+     "contradict": 0.04093132107632573,
+     "sim": 0.45144877129095906
+    },
+    {
+     "text": "Whether he would be able to repeat the victory or not is yet to be found.6 Nov 2024, 07:05:56 AM ISTMichigan, Wisconsin US Election Results Live: US has 50 states and 270 electoral votes Michigan, Wisconsin US Election Results Live: The United States has a total of 50 states where there are a total of 538 electoral votes.",
+     "entail": 0.011196128259965472,
+     "contradict": 0.4034926787890711,
+     "sim": 0.4416630722182683
+    },
+    {
+     "text": "However, Trump won these three states in 2016.",
+     "entail": 0.0006146376755054208,
+     "contradict": 0.2966076267742668,
+     "sim": 0.41987511024035806
+    }
+   ]
+  },
+  {
+   "support": 0.02514375161524475,
+   "refute": 0.5043783338945512,
+   "stance": "refutes",
+   "quote": "US Presidential Elections 2024 Highlights: All eyes are set for the high stakes battle between US Vice President, and Democratic nominee Kamala Harris, and former US President, and Republican Donald Trump, on November 5.Poll data has revealed a close race between Harris and Trump, with the latter leading at a narrow margin of one per cent in swing states such as Pennsylvania, Georgia and North Carolina.",
+   "quoteProb": 0.6713204858554719,
+   "supQuote": "(AP)12 Oct 2024, 06:57:43 AM ISTUS Elections 2024 Live: ‘I will rescue Aurora and every town,’ claims Donald TrumpUS Elections 2024 Live: Donald Trump in a post on X said, “We are now known, all throughout the world, as OCCUPIED AMERICA...But to everyone here in Colorado and all across our nation, I make you this vow: November 5th, 2024 will be LIBERATION DAY in America.”",
+   "refQuote": "US Presidential Elections 2024 Highlights: All eyes are set for the high stakes battle between US Vice President, and Democratic nominee Kamala Harris, and former US President, and Republican Donald Trump, on November 5.Poll data has revealed a close race between Harris and Trump, with the latter leading at a narrow margin of one per cent in swing states such as Pennsylvania, Georgia and North Carolina.",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "US Presidential Elections 2024 Highlights: Trump requests military plane, increased protection amid security threats",
+   "url": "https://www.livemint.com/news/us-news/us-presidential-elections-2024-live-updates-dates-donald-trump-vs-kamala-harris-11728634396087.html",
+   "date": "Fri, 11 Oct 2024 06:25:00 GMT",
+   "words": 1534,
+   "maxSim": 0.6282796448660773,
+   "allSents": [
+    {
+     "text": "US Presidential Elections 2024 Highlights: All eyes are set for the high stakes battle between US Vice President, and Democratic nominee Kamala Harris, and former US President, and Republican Donald Trump, on November 5.Poll data has revealed a close race between Harris and Trump, with the latter leading at a narrow margin of one per cent in swing states such as Pennsylvania, Georgia and North Carolina.",
+     "entail": 0.0010297111868479043,
+     "contradict": 0.9669506873133865,
+     "sim": 0.6282796448660773
+    },
+    {
+     "text": "US Presidential Elections 2024 Highlights: Trump requests military plane, increased protection amid security threats",
+     "entail": 0.01633433930376608,
+     "contradict": 0.00815276233242214,
+     "sim": 0.5292248626708755
+    },
+    {
+     "text": "(AP)12 Oct 2024, 06:57:43 AM ISTUS Elections 2024 Live: ‘I will rescue Aurora and every town,’ claims Donald TrumpUS Elections 2024 Live: Donald Trump in a post on X said, “We are now known, all throughout the world, as OCCUPIED AMERICA...But to everyone here in Colorado and all across our nation, I make you this vow: November 5th, 2024 will be LIBERATION DAY in America.”",
+     "entail": 0.05193447881788284,
+     "contradict": 0.015094762050307868,
+     "sim": 0.4796078318152879
+    },
+    {
+     "text": "Vote for Kamala Harris and Tim Walz.\"12 Oct 2024, 07:07:44 PM ISTUS Elections 2024 Live: Donald Trump requests military plane, increased protection amid security threatsUS Elections 2024 Live: Donald Trump’s campaign is reportedly asking the government to provide increased security for the Republican candidate.",
+     "entail": 0.04077208068724048,
+     "contradict": 0.01868543899515258,
+     "sim": 0.47702640456096773
+    },
+    {
+     "text": "He proposed a reciprocal tax if elected US President11 Oct 2024, 02:11:20 PM ISTUS Elections 2024 Live: Trump and Harris in close contest, shows Emerson College pollUS Elections 2024 Live: Key battleground states such as Pennsylvania show a narrow lead for Donald Trump over Kamala Harris.",
+     "entail": 0.03646519495548211,
+     "contradict": 0.019991651872513026,
+     "sim": 0.45352881928888594
+    },
+    {
+     "text": "For the 2024 US Elections, Pennsylvania is the most important of the seven other swing states, reported The New York Times.As the world's largest economy gears to elect a President for the country, presidential candidates continue to receive endorsements, with one gaining more support than the other.At the Pennsylvania rally, former US President Barack Obama endorsed Kamala Harris, highlighting her historic candidacy.",
+     "entail": 0.00045366408399557726,
+     "contradict": 0.9140839855523695,
+     "sim": 0.4120939196788571
+    },
+    {
+     "text": "He added, “I will rescue Aurora and every town that has been invaded and conquered—and we will put these vicious and bloodthirsty criminals in jail or kick them the hell OUT OF OUR COUNTRY.”12 Oct 2024, 06:25:46 AM ISTUS Elections 2024 Live: Donald Trump his anti-immigration message in Aurora, ColoradoUS Elections 2024 Live: Donald Trump campaigned in Aurora on Friday with anti-immigration message in focus.",
+     "entail": 0.009568471734247746,
+     "contradict": 0.006482819410636168,
+     "sim": 0.39459807982093364
+    }
+   ]
+  },
+  {
+   "support": 0.0039980831473909835,
+   "refute": 0.4746328990140535,
+   "stance": "refutes",
+   "quote": "The 2024 presidential election is expected to be a close contest, with recent polls showing Harris holding a slight edge over Trump.",
+   "quoteProb": 0.525765511475269,
+   "supQuote": "US Presidential Election 2024",
+   "refQuote": "The 2024 presidential election is expected to be a close contest, with recent polls showing Harris holding a slight edge over Trump.",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "US Presidential Election 2024",
+   "url": "https://www.news18.com/elections/us-election/",
+   "date": "Sat, 28 Nov 2026 16:00:00 GMT",
+   "words": 283,
+   "maxSim": 0.7366121444879397,
+   "allSents": [
+    {
+     "text": "US Presidential Election 2024",
+     "entail": 0.0050442880343949436,
+     "contradict": 0.0007441004475618072,
+     "sim": 0.7366121444879397
+    },
+    {
+     "text": "The 2024 presidential election is expected to be a close contest, with recent polls showing Harris holding a slight edge over Trump.",
+     "entail": 0.0010564677429361826,
+     "contradict": 0.9815414609679348,
+     "sim": 0.5806958643265436
+    },
+    {
+     "text": "60th US Presedential ElectionThe 2024 race to the White House is shaping up to be a historic showdown between Vice President Kamala Harris and former President Donald Trump.",
+     "entail": 0.001337134426502816,
+     "contradict": 0.9180843680820101,
+     "sim": 0.5249691312035427
+    },
+    {
+     "text": "The Democratic Party won the presidency in 2020 with Joe Biden, while the Republicans held the office from 2016 to 2020 under Donald Trump.",
+     "entail": 0.0007729575034235365,
+     "contradict": 0.2979488404886571,
+     "sim": 0.469661239444599
+    },
+    {
+     "text": "All eyes are on the swing states that could determine the outcome of this race which sees Donald Trump seeking a return to the White House and Kamala Harris aiming to become the first female US president.",
+     "entail": 0.0002791362038722651,
+     "contradict": 0.9614187096506279,
+     "sim": 0.36966644560828793
+    }
+   ]
+  },
+  {
+   "support": 0.0002981148418502148,
+   "refute": 0.24635918968906714,
+   "stance": "neutral",
+   "quote": "'We would've won IN A LANDSLIDE if...': Donald Trump as Republicans continue to lose key turfs in US midterms.",
+   "quoteProb": 0.32847891958542286,
+   "supQuote": "'We would've won IN A LANDSLIDE if...': Donald Trump as Republicans continue to lose key turfs in US midterms.",
+   "refQuote": "'We would've won IN A LANDSLIDE if...': Donald Trump as Republicans continue to lose key turfs in US midterms.",
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Business Today on MSN",
+   "title": "'We would've won IN A LANDSLIDE if...': Donald Trump as Republicans continue to lose key turfs in US midterms",
+   "url": "https://www.msn.com/en-in/money/topstories/we-wouldve-won-in-a-landslide-if-donald-trump-as-republicans-continue-to-lose-key-turfs-in-us-midterms/ar-AA2gI0DG",
+   "date": "Tue, 03 Nov 2026 20:11:53 GMT",
+   "words": 0,
+   "maxSim": 0.5210450050071369,
+   "allSents": [
+    {
+     "text": "'We would've won IN A LANDSLIDE if...': Donald Trump as Republicans continue to lose key turfs in US midterms.",
+     "entail": 0.0006293752691928434,
+     "contradict": 0.9752453955409929,
+     "sim": 0.5210450050071369
+    }
+   ]
+  },
+  {
+   "support": 0.00454578904632485,
+   "refute": 0.5560373531743984,
+   "stance": "refutes",
+   "quote": "If he stays in the White House for another two years, a Democratic victory in the 2028 presidential election will appear more likely, if not inevitable.Donald Trump's second term as president had begun in 2024 with Republicans controlling both the House and the Senate.",
+   "quoteProb": 0.7266468984625268,
+   "supQuote": "Trump could then avoid a prison term even if convicted, while the Republican Party would get another opportunity to contest the 2028 presidential election on a cleaner slate, without the baggage of 'Trumpism' weighing it down.",
+   "refQuote": "If he stays in the White House for another two years, a Democratic victory in the 2028 presidential election will appear more likely, if not inevitable.Donald Trump's second term as president had begun in 2024 with Republicans controlling both the House and the Senate.",
+   "read": true,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "National Herald",
+   "title": "Will President Trump prefer to be impeached or choose to resign?",
+   "url": "https://www.nationalheraldindia.com/opinion/donald-trump-future-doubt-us-midterms-democratic-sweep-republicans-2028",
+   "date": "Wed, 04 Nov 2026 13:39:00 GMT",
+   "words": 988,
+   "maxSim": 0.6414177791847415,
+   "allSents": [
+    {
+     "text": "If he stays in the White House for another two years, a Democratic victory in the 2028 presidential election will appear more likely, if not inevitable.Donald Trump's second term as president had begun in 2024 with Republicans controlling both the House and the Senate.",
+     "entail": 0.00162396645072429,
+     "contradict": 0.9845373318322063,
+     "sim": 0.6414177791847415
+    },
+    {
+     "text": "Trump could quit in 2027 in return for a presidential pardon, allowing JD Vance to take over and rebuild the GOP's prospects for 2028iFollow us on:The results of the US midterm elections have been dramatic.",
+     "entail": 0.00047301895682925983,
+     "contradict": 0.29638744977013526,
+     "sim": 0.4647475600039399
+    },
+    {
+     "text": "With Democrats, humiliated and frustrated by Trump over the past two years, seemingly in no mood to forgive and forget, the next two years could be ugly.The most dramatic consequence of the US midterm elections, some analysts believe, could actually be Trump's resignation before his term ends.",
+     "entail": 0.00024438717664495294,
+     "contradict": 0.9902634134027459,
+     "sim": 0.41262961977549917
+    },
+    {
+     "text": "Whether that will improve his chances of securing the nomination in 2028 remains to be seen.One option being suggested by some analysts is to persuade Trump to resign in return for a presidential pardon from Vance after he takes office.",
+     "entail": 0.006188851494743217,
+     "contradict": 0.22261784170410118,
+     "sim": 0.36650195917401185
+    },
+    {
+     "text": "Vance to repair the damage before the next presidential election.What are Trump's options?",
+     "entail": 0.0005648764863468706,
+     "contradict": 0.9813120296093987,
+     "sim": 0.347604178296006
+    },
+    {
+     "text": "Trump could then avoid a prison term even if convicted, while the Republican Party would get another opportunity to contest the 2028 presidential election on a cleaner slate, without the baggage of 'Trumpism' weighing it down.",
+     "entail": 0.045681554459909866,
+     "contradict": 0.10542326334610329,
+     "sim": 0.34239241063827724
+    }
+   ]
+  },
+  {
+   "support": 0.004518804451360536,
+   "refute": 0.1653619627194083,
+   "stance": "neutral",
+   "quote": "In 2010, Democrats lost control of the House, a setback Obama described as a “shellacking”.Trump himself made a visit to France in 2017 after Republicans lost their majority in the House.Biden's 2024 trip came after election defeatJoe Biden's six-day visit to Peru and Brazil in November 2024 came days after Donald Trump defeated Kamala Harris in the presidential election.",
+   "quoteProb": 0.2204826169592111,
+   "supQuote": "In 2010, Democrats lost control of the House, a setback Obama described as a “shellacking”.Trump himself made a visit to France in 2017 after Republicans lost their majority in the House.Biden's 2024 trip came after election defeatJoe Biden's six-day visit to Peru and Brazil in November 2024 came days after Donald Trump defeated Kamala Harris in the presidential election.",
+   "refQuote": "In 2010, Democrats lost control of the House, a setback Obama described as a “shellacking”.Trump himself made a visit to France in 2017 after Republicans lost their majority in the House.Biden's 2024 trip came after election defeatJoe Biden's six-day visit to Peru and Brazil in November 2024 came days after Donald Trump defeated Kamala Harris in the presidential election.",
+   "read": true,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Times of India",
+   "title": "Obama did it, Biden did it, Trump follows suit: Why US presidents head abroad after poll defeats",
+   "url": "https://timesofindia.indiatimes.com/world/us/obama-did-it-biden-did-it-trump-follows-suit-why-us-presidents-head-abroad-after-poll-defeats/articleshow/135893370.cms",
+   "date": "Mon, 16 Nov 2026 07:25:00 GMT",
+   "words": 824,
+   "maxSim": 0.5239708294702679,
+   "allSents": [
+    {
+     "text": "In 2010, Democrats lost control of the House, a setback Obama described as a “shellacking”.Trump himself made a visit to France in 2017 after Republicans lost their majority in the House.Biden's 2024 trip came after election defeatJoe Biden's six-day visit to Peru and Brazil in November 2024 came days after Donald Trump defeated Kamala Harris in the presidential election.",
+     "entail": 0.008546246726067488,
+     "contradict": 0.6361859900971405,
+     "sim": 0.5239708294702679
+    },
+    {
+     "text": "Trump’s Asia tour follows a decades-old pattern of US presidents taking overseas trips after election setbacks to shift focus to foreign policy and project global leadership.US President Donald Trump is heading to Asia after a setback for Republicans in the midterm elections, following a pattern adopted by several of his predecessors.",
+     "entail": 0.005765355788470422,
+     "contradict": 0.002971580520854267,
+     "sim": 0.40129406563042275
+    },
+    {
+     "text": "Obama did it, Biden did it, Trump follows suit: Why US presidents head abroad after poll defeats",
+     "entail": 0.0031489069541178792,
+     "contradict": 0.24506772173997418,
+     "sim": 0.36532586693260927
+    }
+   ]
+  },
+  {
+   "support": 0.9132579165443063,
+   "refute": 0.014100013459036612,
+   "stance": "supports",
+   "quote": "NEW DELHI: Donald Trump, the Republican nominee for the 2024 US presidential election, has clinched several key states across the nation, securing crucial electoral votes as he aims for a return to the White House.",
+   "quoteProb": 0.9373107653322822,
+   "supQuote": "NEW DELHI: Donald Trump, the Republican nominee for the 2024 US presidential election, has clinched several key states across the nation, securing crucial electoral votes as he aims for a return to the White House.",
+   "refQuote": "GeorgiaDonald Trump has won Georgia, a key battleground state in the 2024 US presidential race.",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "US election result 2024: List of states won by Donald Trump",
+   "url": "https://timesofindia.indiatimes.com/world/us/us-election-results-2024-donald-trump-winner-list-full-list-of-winners-states-won-by-trump/articleshow/114997709.cms",
+   "date": "Wed, 06 Nov 2024 09:08:00 GMT",
+   "words": 1694,
+   "maxSim": 0.7856415361513535,
+   "allSents": [
+    {
+     "text": "US election result 2024: List of states won by Donald Trump",
+     "entail": 0.1433717239127475,
+     "contradict": 0.014095240369556295,
+     "sim": 0.7856415361513535
+    },
+    {
+     "text": "NEW DELHI: Donald Trump, the Republican nominee for the 2024 US presidential election, has clinched several key states across the nation, securing crucial electoral votes as he aims for a return to the White House.",
+     "entail": 0.9373107653322822,
+     "contradict": 0.002677529244835597,
+     "sim": 0.6812987371971687
+    },
+    {
+     "text": "IowaDonald Trump won Iowa in the 2024 presidential race, securing the state's six electoral votes.",
+     "entail": 0.9334382760929972,
+     "contradict": 0.0010262096006964127,
+     "sim": 0.6153768032689966
+    },
+    {
+     "text": "MissouriDonald Trump won Missouri in the 2024 presidential race, defeating Vice President Kamala Harris and securing the state’s 10 electoral votes.",
+     "entail": 0.8816403032516814,
+     "contradict": 0.0016241912578905877,
+     "sim": 0.5985512887195971
+    },
+    {
+     "text": "GeorgiaDonald Trump has won Georgia, a key battleground state in the 2024 US presidential race.",
+     "entail": 0.817350593227384,
+     "contradict": 0.02372518195430214,
+     "sim": 0.5983118609925726
+    },
+    {
+     "text": "KansasDonald Trump has won Kansas, securing the state’s six electoral votes in the 2024 election.",
+     "entail": 0.06841341289910825,
+     "contradict": 0.0024471101124109076,
+     "sim": 0.5748908868655487
+    },
+    {
+     "text": "This outcome strengthens Trump’s position as he edges closer to securing the Republican nomination, while Harris, seeking re-election, faces another hurdle in the highly competitive race.UtahDonald Trump secured Utah’s six electoral votes in the 2024 presidential election, maintaining the state's strong Republican voting record.",
+     "entail": 0.5517906517002755,
+     "contradict": 0.002995729317332736,
+     "sim": 0.5573446627165793
+    }
+   ]
+  },
+  {
+   "support": 0.14244114197156327,
+   "refute": 0.15983188497850254,
+   "stance": "neutral",
+   "quote": "EST.07:24 (IST) Nov 06Pennsylvania Election Results: Trump leads among white voters in Pennsylvania, Harris dominates womenAs the US presidential election unfolded on Tuesday, Democratic Vice President Kamala Harris and Republican former President Donald Trump vied for the support of Pennsylvania voters, with both candidates staking out strong positions on key issues such as abortion, the economy, and foreign policy.",
+   "quoteProb": 0.20974707923049646,
+   "supQuote": "NewsWorld NewsUS NewsPennsylvania Election Results 2024 Highlights: Donald Trump defeats Kamala Harris in key swing state PennsylvaniaTHE TIMES OF INDIA | Nov 06, 2024, 14:48:36 ISTPennsylvania Election Results 2024 Live Updates: Republican candidate Donald Trump has won Pennsylvania, one of the seven key swing states in the 2024 presidential election.",
+   "refQuote": "EST.07:24 (IST) Nov 06Pennsylvania Election Results: Trump leads among white voters in Pennsylvania, Harris dominates womenAs the US presidential election unfolded on Tuesday, Democratic Vice President Kamala Harris and Republican former President Donald Trump vied for the support of Pennsylvania voters, with both candidates staking out strong positions on key issues such as abortion, the economy, and foreign policy.",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Pennsylvania Election Results 2024 Highlights: Donald Trump defeats Kamala Harris in key swing state Pennsylvania",
+   "url": "https://timesofindia.indiatimes.com/world/us/pennsylvania-elections-results-2024-live-updates-swing-states-us-presidential-election-senators-bob-casey-dave-mccormick-vote-counting-poll-results/liveblog/114996611.cms",
+   "date": "Wed, 06 Nov 2024 01:18:00 GMT",
+   "words": 4175,
+   "maxSim": 0.6696908426784925,
+   "allSents": [
+    {
+     "text": "Pennsylvania, a critical battleground state, was considered essential for both candidates.11:57 (IST) Nov 06Pennsylvania Election Results 2024 Live: Decision Desk HQ projects Trump as winner of US presidential electionDecision Desk HQ has projected Donald Trump as the winner of the 2024 US presidential election.",
+     "entail": 0.034634881367668034,
+     "contradict": 0.0003543459804539386,
+     "sim": 0.6696908426784925
+    },
+    {
+     "text": "NewsWorld NewsUS NewsPennsylvania Election Results 2024 Highlights: Donald Trump defeats Kamala Harris in key swing state PennsylvaniaTHE TIMES OF INDIA | Nov 06, 2024, 14:48:36 ISTPennsylvania Election Results 2024 Live Updates: Republican candidate Donald Trump has won Pennsylvania, one of the seven key swing states in the 2024 presidential election.",
+     "entail": 0.20289998904395956,
+     "contradict": 0.0028140008992126766,
+     "sim": 0.5862759586675418
+    },
+    {
+     "text": "News Updates 14:48 (IST) Nov 06Pennsylvania Election Results 2024 Live: Donald Trump defeats Kamala Harris in PennsylvaniaFormer President Donald Trump has won Pennsylvania, defeating Democrat Kamala Harris in this crucial battleground state.",
+     "entail": 0.10146739681024114,
+     "contradict": 0.006494892782102433,
+     "sim": 0.5479755361780334
+    },
+    {
+     "text": "Trump, alongside Elon Musk, repeatedly posted claims of voting irregularities during early voting in Pennsylvania, which election officials have firmly denied.12:04 (IST) Nov 06Pennsylvania Election Results 2024 Live: Decision Desk HQ projects Trump win Pennsylvania swing stateDecision Desk HQ has called Pennsylvania for Donald Trump, granting him 19 pivotal electoral votes in the tight US presidential race.",
+     "entail": 0.027029632761213077,
+     "contradict": 0.004348231900011666,
+     "sim": 0.5473266692656845
+    },
+    {
+     "text": "Pennsylvania Election Results 2024 Highlights: Donald Trump defeats Kamala Harris in key swing state Pennsylvania",
+     "entail": 0.10529002187059805,
+     "contradict": 0.020789286351997973,
+     "sim": 0.502374909674829
+    },
+    {
+     "text": "Many voters, like Phil Haegele, received numerous reminders to vote, demonstrating the strategic importance of direct outreach in this election cycle.The 2024 elections in Pennsylvania have emerged as a pivotal part of the US political scene, with significant implications for both the presidential and congressional races.",
+     "entail": 0.0013936926742386707,
+     "contradict": 0.03986659645248578,
+     "sim": 0.49590040123848006
+    },
+    {
+     "text": "EST.07:24 (IST) Nov 06Pennsylvania Election Results: Trump leads among white voters in Pennsylvania, Harris dominates womenAs the US presidential election unfolded on Tuesday, Democratic Vice President Kamala Harris and Republican former President Donald Trump vied for the support of Pennsylvania voters, with both candidates staking out strong positions on key issues such as abortion, the economy, and foreign policy.",
+     "entail": 0.0008334085152911894,
+     "contradict": 0.8894974589147548,
+     "sim": 0.4907412068899224
+    }
+   ]
+  },
+  {
+   "support": 0.7168184781133086,
+   "refute": 0.20895425514037724,
+   "stance": "supports",
+   "quote": "US Election Results 2024 Highlights: Biden Congratulates Trump On Win, Invites Him To White House",
+   "quoteProb": 0.8156590927981846,
+   "supQuote": "US Election Results 2024 Highlights: Biden Congratulates Trump On Win, Invites Him To White House",
+   "refQuote": "Nov 06, 2024 16:41 (IST) US Election Results: When Donald Trump's Poll Loss In 2020 Led To Political Unrest This ongoing race for the White House brings to mind the 2020 US election, where Trump's loss to Joe Biden sparked significant political unrest.",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "US Election Results 2024 Highlights: Biden Congratulates Trump On Win, Invites Him To White House",
+   "url": "https://www.ndtv.com/world-news/us-elections-results-2024-live-updates-kamala-harris-and-donald-trump-presidential-election-results-6948523",
+   "date": "Tue, 05 Nov 2024 01:42:00 GMT",
+   "words": 6222,
+   "maxSim": 0.6195951769214365,
+   "allSents": [
+    {
+     "text": "US Election Results 2024 Highlights: Biden Congratulates Trump On Win, Invites Him To White House",
+     "entail": 0.8932571674870488,
+     "contradict": 0.0016777210542180344,
+     "sim": 0.6195951769214365
+    },
+    {
+     "text": "Nov 06, 2024 19:40 (IST) \"Save Us\": Gazans Want Trump To End War With Israel Palestinians in Gaza on Wednesday want Donald Trump, who won the US election, to end the war between Israel and Hamas that has devastated their territory.",
+     "entail": 0.0576084658222265,
+     "contradict": 0.0018929613270198772,
+     "sim": 0.5814912705136231
+    },
+    {
+     "text": "Nov 06, 2024 16:41 (IST) US Election Results: When Donald Trump's Poll Loss In 2020 Led To Political Unrest This ongoing race for the White House brings to mind the 2020 US election, where Trump's loss to Joe Biden sparked significant political unrest.",
+     "entail": 0.00975723995779019,
+     "contradict": 0.52860629899509,
+     "sim": 0.5775599946574781
+    },
+    {
+     "text": "Nov 06, 2024 15:52 (IST) US Election 2024 Results: \"Congratulations On History's Greatest Comeback,\" Israel PM Dear Donald and Melania Trump,Congratulations on history’s greatest comeback!Your historic return to the White House offers a new beginning for America and a powerful recommitment to the great alliance between Israel and America.This is a huge victory!",
+     "entail": 0.19203024318083725,
+     "contradict": 0.006032307985920597,
+     "sim": 0.5664595696684859
+    },
+    {
+     "text": "Nov 07, 2024 18:39 (IST) Nov 07, 2024 18:38 (IST) Nov 07, 2024 12:56 (IST) Donald Trump's Win Fuelled By Xenophobia, Anger Over Wars, Migration Bagging 295 electoral votes and most swing states, Republican Donald Trump raced towards a victory buoyed by issues like immigration and war.",
+     "entail": 0.5592284036614176,
+     "contradict": 0.0010978458292953183,
+     "sim": 0.5630478369078002
+    },
+    {
+     "text": "Nov 06, 2024 19:38 (IST) US Election 2024: \"No Cause Of Concern,\" Says Mexican President After Trump's Win Mexican President Claudia Sheinbaum said Wednesday that Donald Trump's election victory was \"no cause for concern\" for her country, despite his threats of tariffs and mass migrant deportations.\"We are a free, independent, sovereign country and there will be good relations with the United States,\" she told a news conference.",
+     "entail": 0.0035991947442009413,
+     "contradict": 0.0028753356861284485,
+     "sim": 0.5472446995368594
+    },
+    {
+     "text": "Nov 06, 2024 13:23 (IST) US Election Results: Trump Thanks Wife Melania, Gives A Peck On Cheek Republican Presidential nominee Donald Trump on Wednesday thanked wife Melania Trump in \"victory speech\" he delivered as he neared the halfway mark in the race for the US President's post.Trump left his speech in between to kiss wife on the cheek.He also praised her book, calling it the top-selling book in the country.",
+     "entail": 0.0028285960487392826,
+     "contradict": 0.0012974323258956317,
+     "sim": 0.5418595929263103
+    }
+   ]
+  },
+  {
+   "support": 0.9350163075997058,
+   "refute": 0.0038383719122860116,
+   "stance": "supports",
+   "quote": "Donald Trump won the 2024 Presidential election in the US.",
+   "quoteProb": 0.9881644758905177,
+   "supQuote": "Donald Trump won the 2024 Presidential election in the US.",
+   "refQuote": "US Election Result: Donald Trump wins with 277 electoral votes; Kamala Harris bags 224",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Zee Business",
+   "title": "US Election Result: Donald Trump wins with 277 electoral votes; Kamala Harris bags 224",
+   "url": "https://www.zeebiz.com/trending/politics/news-is-donald-trump-elected-potus-us-election-2024-result-breaking-trending-news-324777",
+   "date": "Wed, 06 Nov 2024 12:29:00 GMT",
+   "words": 82,
+   "maxSim": 0.9761566425629309,
+   "allSents": [
+    {
+     "text": "Donald Trump won the 2024 Presidential election in the US.",
+     "entail": 0.9881644758905177,
+     "contradict": 0.00037170558324934927,
+     "sim": 0.9761566425629309
+    },
+    {
+     "text": "Published: 1:37 PM, Nov 6, 2024 | Updated: 8:29 PM, Nov 6, 2024Donald Trump Wins White House: Donald Trump was elected the next President of the United States.",
+     "entail": 0.9460797069957607,
+     "contradict": 0.0022117216056480034,
+     "sim": 0.5869209950782305
+    },
+    {
+     "text": "US Election Result: Donald Trump wins with 277 electoral votes; Kamala Harris bags 224",
+     "entail": 0.002112415060679673,
+     "contradict": 0.012383765490341118,
+     "sim": 0.5340434904283091
+    },
+    {
+     "text": "By 4:15 pm in India, the former US President had secured 277 of the 270 electoral votes needed to win the White House while Democrat Kamala Harris bagged 224 electoral votes, according to news agency Associated Press.",
+     "entail": 0.000946633561617647,
+     "contradict": 0.9444978305991492,
+     "sim": 0.3559921760087599
+    }
+   ]
+  },
+  {
+   "support": 0.6177376589222062,
+   "refute": 0.022267024731715532,
+   "stance": "supports",
+   "quote": "U.S. election results 2024: Complete list of states won by Donald Trump and Kamala Harris",
+   "quoteProb": 0.6442021639304412,
+   "supQuote": "U.S. election results 2024: Complete list of states won by Donald Trump and Kamala Harris",
+   "refQuote": "Trump clinched the 270 Electoral College votes needed to win the presidency.",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "U.S. election results 2024: Complete list of states won by Donald Trump and Kamala Harris",
+   "url": "https://www.thehindu.com/news/international/us-elections/us-election-results-2024-list-of-states-won-by-donald-trump-and-kamala-harris/article68835376.ece",
+   "date": "Tue, 05 Nov 2024 21:39:00 GMT",
+   "words": 93,
+   "maxSim": 0.6593537926274231,
+   "allSents": [
+    {
+     "text": "U.S. election results 2024: Complete list of states won by Donald Trump and Kamala Harris",
+     "entail": 0.6442021639304412,
+     "contradict": 0.009462376221102338,
+     "sim": 0.6593537926274231
+    },
+    {
+     "text": "A screens shows images of Democratic presidential nominee Vice President Kamala Harris and Republican presidential nominee former President Donald Trump during a news program. | Photo Credit: AP Republican Donald Trump was elected as the 47th President of the United States after defeating Democrat Kamala Harris in the U.S. presidential election early on Wednesday (November 6, 2024).",
+     "entail": 0.9435481446051722,
+     "contradict": 0.0037851853278000405,
+     "sim": 0.49969352008314327
+    },
+    {
+     "text": "Trump clinched the 270 Electoral College votes needed to win the presidency.",
+     "entail": 0.009799138510068377,
+     "contradict": 0.6839943475005573,
+     "sim": 0.4319180195624108
+    }
+   ]
+  },
+  {
+   "support": 0.5885123079841321,
+   "refute": 0.29209823607474306,
+   "stance": "supports",
+   "quote": "US Election Results 2024 LIVE Updates: Donald Trump became the 47th US President, winning popular votes and grabbing the votes of 270 electors need to become the next US President.",
+   "quoteProb": 0.7145651929945204,
+   "supQuote": "US Election Results 2024 LIVE Updates: Donald Trump became the 47th US President, winning popular votes and grabbing the votes of 270 electors need to become the next US President.",
+   "refQuote": "On Thursday, Donald Trump had 72,448,303 votes to his kitty, making him the first republican to have won US Elections on popular vote.",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "US Election Results 2024: Racist texts summoning Black people to slavery sent across US",
+   "url": "https://www.livemint.com/elections/us-election-results-2024-live-updates-republican-democratic-donald-trump-kamala-harris-presidential-results-6-nov-2024-11730814462554.html",
+   "date": "Thu, 07 Nov 2024 21:01:00 GMT",
+   "words": 2554,
+   "maxSim": 0.7235265578785827,
+   "allSents": [
+    {
+     "text": "US Election Results 2024 LIVE Updates: Donald Trump became the 47th US President, winning popular votes and grabbing the votes of 270 electors need to become the next US President.",
+     "entail": 0.7145651929945204,
+     "contradict": 0.01286008460269127,
+     "sim": 0.7235265578785827
+    },
+    {
+     "text": "On Thursday, Donald Trump had 72,448,303 votes to his kitty, making him the first republican to have won US Elections on popular vote.",
+     "entail": 0.0009689550468765239,
+     "contradict": 0.878826781121631,
+     "sim": 0.550274737069315
+    },
+    {
+     "text": "On January 20, we’ll have a peaceful transfer of power here in America.\"7 Nov 2024, 10:17:36 PM ISTUS Election Results 2024 LIVE Updates: 'It's been a historic presidency…' says President Joe Biden US Election Results 2024 LIVE Updates: US President Joe Biden, while addressing the nation from the White House stated, \"I also hope we can lay to rest the question about the integrity of the American electoral system.",
+     "entail": 0.005662051398569546,
+     "contradict": 0.4353512594729239,
+     "sim": 0.4361963463203245
+    },
+    {
+     "text": "Trump has won three crucial swing states – Pennsylvania, North Carolina and Georgia, bolstering his path to 270 electoral votes.",
+     "entail": 0.0017168666988429133,
+     "contradict": 0.3800598653705418,
+     "sim": 0.4134712807108034
+    },
+    {
+     "text": "We accept the choice the country made.\"7 Nov 2024, 11:31:04 PM ISTUS Election Results 2024 LIVE Updates: Susie Wiles emerges as top contender for White House Chief of Staff postSusie Wiles, who played a crucial role in engineering Trump’s sweeping win in the presidential race, is now viewed as the leading candidate to become White House Chief of Staff.Wiles served as co-campaign chief during Trump’s campaign.",
+     "entail": 0.0977776644009445,
+     "contradict": 0.006043509769849268,
+     "sim": 0.40716833474384606
+    },
+    {
+     "text": "(NBC News)7 Nov 2024, 11:28:01 PM ISTUS Election Results 2024 LIVE Updates: Hourse Minority leader Jeffries lauds Harris-Walz for \"inspired campaign,\" congratulates Trump on victoryHouse Minority Democratic leader Hakeem Jeffries extended his congratulations to President-elect Donald J.",
+     "entail": 0.6938472539216999,
+     "contradict": 0.0008828805657133862,
+     "sim": 0.4061094904064388
+    },
+    {
+     "text": "Several world leaders, including Prime Minister Narendra Modi, British Prime Minister Keir Starmer, French President Emmanuel Macron, Italian Premier Giorgia Meloni and Canadian Prime Minister Justin Trudeau, congratulated Donald Trump on his victory.",
+     "entail": 0.002114868420741578,
+     "contradict": 0.013875610399476195,
+     "sim": 0.3968985963529901
+    }
+   ]
+  },
+  {
+   "support": 0.5153996595021979,
+   "refute": 0.0448808263601093,
+   "stance": "supports",
+   "quote": "EST (5:30 am on Wednesday, India time)Follow 2024 US election results liveDonald Trump won Kentucky for the third consecutive election, adding eight electoral votes to his tally.",
+   "quoteProb": 0.5195303786898149,
+   "supQuote": "EST (5:30 am on Wednesday, India time)Follow 2024 US election results liveDonald Trump won Kentucky for the third consecutive election, adding eight electoral votes to his tally.",
+   "refQuote": "In 2016, the year he won the presidency, and again in 2020, Donald Trump took 57 per cent of the Hoosier state vote.",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Donald Trump vs Kamala Harris: Who is winning US presidential election right now?",
+   "url": "https://www.hindustantimes.com/world-news/us-news/donald-trump-vs-kamala-harris-who-is-winning-us-presidential-election-2024-right-now-101730851016999.html",
+   "date": "Wed, 06 Nov 2024 01:41:00 GMT",
+   "words": 686,
+   "maxSim": 0.7790684303806548,
+   "allSents": [
+    {
+     "text": "US election results 2024: Republican Donald Trump won Georgia, Indiana, Kentucky, West Virginia, South Carolina, Florida and 22 other states in the US presidential election 2024, results of which are being declared on Wednesday (India time), while Democrat Kamala Harris captured New York, Vermont, Massachusetts and Maryland.US election results 2024: US Vice President and Democratic presidential candidate Kamala Harris.",
+     "entail": 0.5030075019393468,
+     "contradict": 0.029091250308400894,
+     "sim": 0.7790684303806548
+    },
+    {
+     "text": "EST (5:30 am on Wednesday, India time)Follow 2024 US election results liveDonald Trump won Kentucky for the third consecutive election, adding eight electoral votes to his tally.",
+     "entail": 0.5621826158298708,
+     "contradict": 0.018132047052835477,
+     "sim": 0.6234458473480489
+    },
+    {
+     "text": "The Republican nominee for the president has won Kentucky in every election since Democrat Bill Clinton carried the Bluegrass State in 1996.Also Read | Donald Trump wins 2024 Florida presidential election, secures 30 electoral votesKentucky's most powerful Republican, Senate GOP leader Mitch McConnell, once called Trump “morally responsible” for the January 6, 2021 Capitol attack.",
+     "entail": 0.014878521507593822,
+     "contradict": 0.024154445074999142,
+     "sim": 0.6010403766815197
+    },
+    {
+     "text": "In 2016, the year he won the presidency, and again in 2020, Donald Trump took 57 per cent of the Hoosier state vote.",
+     "entail": 0.017833004237677644,
+     "contradict": 0.12934569242133678,
+     "sim": 0.5363023308437762
+    },
+    {
+     "text": "Donald Trump vs Kamala Harris: Who is winning US presidential election right now?",
+     "entail": 0.0008654415097291435,
+     "contradict": 0.8239610645484202,
+     "sim": 0.49931423336312064
+    },
+    {
+     "text": "The Associated Press declared Donald Trump the winner at 7:00 p.m.",
+     "entail": 0.0014371077006898939,
+     "contradict": 0.028216684515060295,
+     "sim": 0.4449092814487029
+    },
+    {
+     "text": "Donald Trump also won Arkansas, Tennessee Oklahoma, Alabama and Mississippi.In Vermont, Kamala Harris won the Democratic stronghold.",
+     "entail": 0.0014125359366492093,
+     "contradict": 0.11831888328148335,
+     "sim": 0.4411337998646236
+    }
+   ]
+  },
+  {
+   "support": 0.1740923701555429,
+   "refute": 0.4509973335008918,
+   "stance": "refutes",
+   "quote": "Republican Donald Trump, who claimed victory in the US Presidential Polls on November 5, followed the rules.",
+   "quoteProb": 0.4743276611990842,
+   "supQuote": "Donald Trump won't flip burgers and fries anymore; president-elect resigns from McDonald's | US Election Results 2024US Election Results 2024: Donald Trump, the US President-elect, ‘resigned’ from his job at Mc Donald's, where he was responsible for “flipping burgers and fries”, and serving the customers.Joining a new post requires one to quit their existing job.",
+   "refQuote": "Republican Donald Trump, who claimed victory in the US Presidential Polls on November 5, followed the rules.",
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Donald Trump won't flip burgers and fries anymore; president-elect resigns from McDonald's | US Election Results 2024",
+   "url": "https://www.livemint.com/news/us-news/donald-trump-wont-flip-burgers-and-fries-anymore-president-elect-resigns-from-mcdonalds-us-election-results-2024-11730951394656.html",
+   "date": "Wed, 06 Nov 2024 21:10:00 GMT",
+   "words": 375,
+   "maxSim": 0.6429850101353152,
+   "allSents": [
+    {
+     "text": "Donald Trump won't flip burgers and fries anymore; president-elect resigns from McDonald's | US Election Results 2024",
+     "entail": 0.00686898764297548,
+     "contradict": 0.5125990534185766,
+     "sim": 0.6429850101353152
+    },
+    {
+     "text": "US Election Results 2024: A fake resignation letter from Donald Trump, shared by his son on Instagram, humorously states he resigned from McDonald's to prepare for the presidency.",
+     "entail": 0.008539765849138434,
+     "contradict": 0.5571571894913213,
+     "sim": 0.5884254739147511
+    },
+    {
+     "text": "Republican Donald Trump, who claimed victory in the US Presidential Polls on November 5, followed the rules.",
+     "entail": 0.0014015343906793312,
+     "contradict": 0.9347912774909931,
+     "sim": 0.5722246749473936
+    },
+    {
+     "text": "Donald Trump won't flip burgers and fries anymore; president-elect resigns from McDonald's | US Election Results 2024US Election Results 2024: Donald Trump, the US President-elect, ‘resigned’ from his job at Mc Donald's, where he was responsible for “flipping burgers and fries”, and serving the customers.Joining a new post requires one to quit their existing job.",
+     "entail": 0.3014600076482965,
+     "contradict": 0.07549122302902642,
+     "sim": 0.5667752781844712
+    },
+    {
+     "text": "Trump's ‘updated CV’ shows that he has begun his tenure as the 47th US President from November 2024.",
+     "entail": 0.01560357995603463,
+     "contradict": 0.011260162321952772,
+     "sim": 0.4448579004859928
+    }
+   ]
+  },
+  {
+   "support": 0.852989772366848,
+   "refute": 0.07857095427812234,
+   "stance": "supports",
+   "quote": "The Congress on Wednesday congratulated Republican presidential nominee Donald Trump, who won the US presidential elections in 2024.",
+   "quoteProb": 0.9792968823889703,
+   "supQuote": "The Congress on Wednesday congratulated Republican presidential nominee Donald Trump, who won the US presidential elections in 2024.",
+   "refQuote": "With a win in Wisconsin, Trump cleared the 270 electoral votes needed to clinch the presidency.“We’ve been through so much together, and today you showed up in record numbers to deliver a victory,” Trump told throngs of his cheering supporters in Florida.His win against Harris, the first woman of colour to lead a major party ticket, marks the second time he has defeated a female rival in a general election.",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Rahul Gandhi congratulates Donald Trump on US election 2024 victory, wishes Kamala Harris ‘all the best’",
+   "url": "https://www.hindustantimes.com/india-news/rahul-gandhi-congratulates-donald-trump-on-us-election-2024-victory-wishes-kamala-harris-all-the-best-101730890100187.html",
+   "date": "Wed, 06 Nov 2024 03:58:00 GMT",
+   "words": 366,
+   "maxSim": 0.6945326769030403,
+   "allSents": [
+    {
+     "text": "The Congress on Wednesday congratulated Republican presidential nominee Donald Trump, who won the US presidential elections in 2024.",
+     "entail": 0.9792968823889703,
+     "contradict": 0.0003243794223189594,
+     "sim": 0.6945326769030403
+    },
+    {
+     "text": "Rahul Gandhi congratulates Donald Trump on US election 2024 victory, wishes Kamala Harris ‘all the best’",
+     "entail": 0.9618667114059949,
+     "contradict": 0.000662000142917267,
+     "sim": 0.47250202428009125
+    },
+    {
+     "text": "With a win in Wisconsin, Trump cleared the 270 electoral votes needed to clinch the presidency.“We’ve been through so much together, and today you showed up in record numbers to deliver a victory,” Trump told throngs of his cheering supporters in Florida.His win against Harris, the first woman of colour to lead a major party ticket, marks the second time he has defeated a female rival in a general election.",
+     "entail": 0.0017977200792474945,
+     "contradict": 0.6670436842547175,
+     "sim": 0.46405458141567735
+    },
+    {
+     "text": "Together, let’s work for the betterment of our people and to promote global peace, stability and prosperity.\"ALSO READ: Donald Trump, the 78-year-old who defied the odds to reclaim the White HouseDonald Trump won the White House race, defeating Democratic Vice President Kamala Harris.",
+     "entail": 0.0037918868470147343,
+     "contradict": 0.15566455152969327,
+     "sim": 0.4593548446714904
+    },
+    {
+     "text": "US president-elect Donald Trump and Congress leader Rahul GandhiLeader of opposition in Lok Sabha Rahul Gandhi posted on X,\"Congratulations on your victory, @realDonaldTrump!",
+     "entail": 0.002645999986341595,
+     "contradict": 0.01557190508328029,
+     "sim": 0.3654702074671938
+    },
+    {
+     "text": "We know that he's a very transactional leader,” the former Union minister told ANI.PM Modi congratulates TrumpPrime Minister Narendra Modi congratulated Donald Trump on his election victory, saying,\"Heartiest congratulations my friend @realDonaldTrump on your historic election victory.",
+     "entail": 0.0007911025250360412,
+     "contradict": 0.010028556758430979,
+     "sim": 0.3384518673990728
+    }
+   ]
+  },
+  {
+   "support": 0.000036116345584659926,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Polls understated Democrat vote in landslide repudiation of Donald Trump.",
+   "quoteProb": 0.00004815512744621323,
+   "supQuote": "Polls understated Democrat vote in landslide repudiation of Donald Trump.",
+   "refQuote": "Polls understated Democrat vote in landslide repudiation of Donald Trump.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Conversation",
+   "title": "Polls understated Democrat vote in landslide repudiation of Donald Trump",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTG11cU9vTjh1Q2NRM1NQMndyWTd3akg2Sk9MMmhOVEpuaWpNUUxPVzh1UkdGU2ZOeUtoVlpGTkU0T2txQS1tUmgyQkQxYm9HYzB1TnpkWHN0TWNmR2l5UWxlZHdEUmwybmtXRXdUYlFrdDNvZXRnaC1lTnI2M3dhMUVpRnpTX3NOUXpDeUtEMkRZbWdTT0FVUXdFMmFFcnkwSkl3ekk1UllGRFU?oc=5",
+   "date": "Wed, 04 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3385219684301507,
+   "allSents": [
+    {
+     "text": "Polls understated Democrat vote in landslide repudiation of Donald Trump.",
+     "entail": 0.0004375242307966528,
+     "contradict": 0.9863789347101685,
+     "sim": 0.3385219684301507
+    }
+   ]
+  },
+  {
+   "support": 0.00019007498761505382,
+   "refute": 0.00031095155405720367,
+   "stance": "neutral",
+   "quote": "UPDATED: Nov 4, 2026 11:44 ISTDemocrats are poised to take control of both houses of the United States Congress following sweeping victories in the US midterm elections, delivering a significant political setback to President Donald Trump.",
+   "quoteProb": 0.00041460207207627157,
+   "supQuote": "UPDATED: Nov 4, 2026 11:44 ISTDemocrats are poised to take control of both houses of the United States Congress following sweeping victories in the US midterm elections, delivering a significant political setback to President Donald Trump.",
+   "refQuote": "UPDATED: Nov 4, 2026 11:44 ISTDemocrats are poised to take control of both houses of the United States Congress following sweeping victories in the US midterm elections, delivering a significant political setback to President Donald Trump.",
+   "read": true,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India Today",
+   "title": "US Midterms: Democrats Win Congress, Flip Republican Strongholds In Setback For Trump",
+   "url": "https://www.indiatoday.in/world/video/us-midterms-democrats-win-congress-flip-republican-strongholds-in-setback-for-trump-ytvd-3031953-2026-11-04",
+   "date": "Tue, 29 Sep 2026 07:00:00 GMT",
+   "words": 675,
+   "maxSim": 0.420417113265343,
+   "allSents": [
+    {
+     "text": "UPDATED: Nov 4, 2026 11:44 ISTDemocrats are poised to take control of both houses of the United States Congress following sweeping victories in the US midterm elections, delivering a significant political setback to President Donald Trump.",
+     "entail": 0.0005609562284518952,
+     "contradict": 0.2981938767174011,
+     "sim": 0.420417113265343
+    },
+    {
+     "text": "US Midterms: Democrats Win Congress, Flip Republican Strongholds In Setback For Trump",
+     "entail": 0.0005206124158649632,
+     "contradict": 0.9767928310872241,
+     "sim": 0.3762047249910968
+    },
+    {
+     "text": "Evaluating the political rise of Indian-Americans across party lines, Joshipura noted that while participation is steadily climbing, \"Our journey in the Indian diaspora has just begun.\"US Midterms, Donald Trump Iran Policy & Indian American Voters DebateA televised news debate analysed the outcome of the US midterm elections following major gains by the Democratic Party across key states, including Texas and Virginia.",
+     "entail": 0.0006140017537072931,
+     "contradict": 0.9310932660614494,
+     "sim": 0.35336668367194446
+    },
+    {
+     "text": "Reflecting on Donald Trump's potential reaction to Republican setbacks, Joshipura stated, \"I would not rule it out that Donald Trump does compromise to some extent, because he might even be forced by the Republicans in the legislature who are seeing the writing on the wall for 2028.\"",
+     "entail": 0.0017318258934542689,
+     "contradict": 0.24500736057982483,
+     "sim": 0.3366427097583852
+    }
+   ]
+  },
+  {
+   "support": 0.012388063706342795,
+   "refute": 0.14202969320724973,
+   "stance": "neutral",
+   "quote": "As was the case this year and in 2024, all of those mismatches were Democratic victories in states Trump had carried in the previous presidential race.",
+   "quoteProb": 0.18831742843872962,
+   "supQuote": "(Photos via Unsplash) Voters in 10 states that voted for Republican Donald Trump in 2024 elected Democratic senators this year.",
+   "refQuote": "As was the case this year and in 2024, all of those mismatches were Democratic victories in states Trump had carried in the previous presidential race.",
+   "read": true,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Pew Research Center",
+   "title": "Democrats Won Senate Races in 10 States Trump Carried in 2024. How Uncommon Is That?",
+   "url": "https://www.pewresearch.org/short-reads/2026/11/20/2024-elections-show-more-partisan-splits-between-states-presidential-and-senate-votes-than-in-recent-past/",
+   "date": "Fri, 20 Nov 2026 08:00:00 GMT",
+   "words": 1016,
+   "maxSim": 0.47693333283260275,
+   "allSents": [
+    {
+     "text": "As was the case this year and in 2024, all of those mismatches were Democratic victories in states Trump had carried in the previous presidential race.",
+     "entail": 0.0011616887804017989,
+     "contradict": 0.992304959516914,
+     "sim": 0.47693333283260275
+    },
+    {
+     "text": "Democrats Won Senate Races in 10 States Trump Carried in 2024. How Uncommon Is That?",
+     "entail": 0.005822459281865686,
+     "contradict": 0.9525471501632714,
+     "sim": 0.45896761499986005
+    },
+    {
+     "text": "The 2024 and 2026 results come from The New York Times’ election tracker.",
+     "entail": 0.0007281951475875098,
+     "contradict": 0.02509073389279358,
+     "sim": 0.4578604411454016
+    },
+    {
+     "text": "(Photos via Unsplash) Voters in 10 states that voted for Republican Donald Trump in 2024 elected Democratic senators this year.",
+     "entail": 0.03663086245585609,
+     "contradict": 0.01739211603014977,
+     "sim": 0.4559499883638822
+    },
+    {
+     "text": "About this research This analysis compares the results of Senate elections in each state to the most recent presidential vote in that state, for every election cycle from 1980 through 2026.",
+     "entail": 0.0010590257265018208,
+     "contradict": 0.05770385635400837,
+     "sim": 0.33218810974853197
+    }
+   ]
+  },
+  {
+   "support": 0.0001276675386623512,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump accepts election results as Republicans face midterm reckoning | First Thing.",
+   "quoteProb": 0.00017022338488313494,
+   "supQuote": "Trump accepts election results as Republicans face midterm reckoning | First Thing.",
+   "refQuote": "Trump accepts election results as Republicans face midterm reckoning | First Thing.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Trump accepts election results as Republicans face midterm reckoning | First Thing",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTTVDa2dCeExOVUxvelBRSzVIOUd1TWFhczJaUEJtOXN6d1FaSFg0a2F0d3RCNXMxRldFcTJXTVJzaEtzV3NuaGdWek1UUC12dUYwd3dkd01JQTVyQnJUb3Y2c3dDRmpnZF8tWWt6UHh2QzNJczBIT0pjRFhVUzVFSDFqNTZmeXU3OFEyVFdtX3hBN2lFYUFMT1UwV1NELXM?oc=5",
+   "date": "Thu, 05 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3996049142201863,
+   "allSents": [
+    {
+     "text": "Trump accepts election results as Republicans face midterm reckoning | First Thing.",
+     "entail": 0.0005981450330592513,
+     "contradict": 0.9340230291043572,
+     "sim": 0.3996049142201863
+    }
+   ]
+  },
+  {
+   "support": 0.35527160830970206,
+   "refute": 0.020007149430451482,
+   "stance": "neutral",
+   "quote": "Conversely, Democrats had to defend Senate seats in two states that Trump won in 2024—Georgia and Michigan—and in two states that Trump lost by less than five percentage points—Minnesota and New Hampshire.",
+   "quoteProb": 0.42285776645025364,
+   "supQuote": "Conversely, Democrats had to defend Senate seats in two states that Trump won in 2024—Georgia and Michigan—and in two states that Trump lost by less than five percentage points—Minnesota and New Hampshire.",
+   "refQuote": "First, come January 3, 2027, President Donald Trump will face a bicameral Democratic majority for the first time as president.",
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Cfr.org",
+   "title": "The 2026 Election by the Numbers",
+   "url": "https://www.cfr.org/articles/2026-election-by-the-numbers",
+   "date": "Tue, 10 Nov 2026 08:00:00 GMT",
+   "words": 2836,
+   "maxSim": 0.5614829516713875,
+   "allSents": [
+    {
+     "text": "Trump won all these states in 2024, with a margin of victory ranging from three points in North Carolina to twenty-three points in Mississippi.",
+     "entail": 0.2041417863750446,
+     "contradict": 0.0005306963443762649,
+     "sim": 0.5614829516713875
+    },
+    {
+     "text": "Whereas Trump won the support of 56 percent of young male voters in 2024, 59 percent of them voted for a House Democratic candidate in 2026.",
+     "entail": 0.019137987169457048,
+     "contradict": 0.020636783547141182,
+     "sim": 0.5142143678001568
+    },
+    {
+     "text": "However, twenty-one of those Republican seats were in states in which Trump won the popular vote in 2024; twenty of them were in states that Trump won by ten percentage points or more.",
+     "entail": 0.20232161623868075,
+     "contradict": 0.0013531190051080918,
+     "sim": 0.480220180823555
+    },
+    {
+     "text": "Conversely, Democrats had to defend Senate seats in two states that Trump won in 2024—Georgia and Michigan—and in two states that Trump lost by less than five percentage points—Minnesota and New Hampshire.",
+     "entail": 0.9349616089207138,
+     "contradict": 0.0009977574374605037,
+     "sim": 0.4582955030939023
+    },
+    {
+     "text": "First, come January 3, 2027, President Donald Trump will face a bicameral Democratic majority for the first time as president.",
+     "entail": 0.00406719397993846,
+     "contradict": 0.21313317498575485,
+     "sim": 0.45450784202990124
+    },
+    {
+     "text": "The 2026 Election by the Numbers",
+     "entail": 0.001356558227489029,
+     "contradict": 0.29775479209282607,
+     "sim": 0.40254566225255756
+    },
+    {
+     "text": "Of course, Democrats and Republicans both hope that the 2028 election will mark the thirteenth time in sixteen tries that control of the House, the Senate, and/or the White House changes.",
+     "entail": 0.006727813062739788,
+     "contradict": 0.24386344250330916,
+     "sim": 0.33415521897320355
+    }
+   ]
+  },
+  {
+   "support": 0.04842953277112821,
+   "refute": 0.055322818685550265,
+   "stance": "neutral",
+   "quote": "The senate seat here was already in Democratic control, though the state (narrowly) backed Trump in 2024.",
+   "quoteProb": 0.0644649894393246,
+   "supQuote": "The senate seat here was already in Democratic control, though the state (narrowly) backed Trump in 2024.",
+   "refQuote": "Some of the most hotly contested races of the night have already been called, with Democrats flipping seats in Texas, Ohio and Kansas.Donald Trump has, with characteristic grace, already blamed the results on the fact that he wasn’t on the ballot, saying if he was “we would have won IN A LANDSLIDE!”.",
+   "read": true,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL.co.uk",
+   "title": "Wednesday briefing: What the Democrat midterms victory tells us about Trump’s future as president",
+   "url": "https://www.aol.co.uk/articles/wednesday-briefing-democrat-midterms-victory-071136000.html",
+   "date": "Wed, 04 Nov 2026 08:00:00 GMT",
+   "words": 2346,
+   "maxSim": 0.4420770272237995,
+   "allSents": [
+    {
+     "text": "Some of the most hotly contested races of the night have already been called, with Democrats flipping seats in Texas, Ohio and Kansas.Donald Trump has, with characteristic grace, already blamed the results on the fact that he wasn’t on the ballot, saying if he was “we would have won IN A LANDSLIDE!”.",
+     "entail": 0.000545240890361673,
+     "contradict": 0.8642056533337654,
+     "sim": 0.4420770272237995
+    },
+    {
+     "text": "Wednesday briefing: What the Democrat midterms victory tells us about Trump’s future as president",
+     "entail": 0.000870587116613508,
+     "contradict": 0.9223588574742051,
+     "sim": 0.42992033322137124
+    },
+    {
+     "text": "The senate seat here was already in Democratic control, though the state (narrowly) backed Trump in 2024.",
+     "entail": 0.20355251789289608,
+     "contradict": 0.003796006609190628,
+     "sim": 0.4108448401293445
+    },
+    {
+     "text": "The American people have spoken all across the land.”***All eyes on the EastResults from states on US Eastern Time have been making headlines already.In Georgia, Democrat senator Jon Ossoff, who has been cited as a potential presidential contender in 2028, fought off a challenge from Mike Collins, a Trump-backed congressman.",
+     "entail": 0.0007119990088785284,
+     "contradict": 0.2924532103117851,
+     "sim": 0.3968438470515862
+    },
+    {
+     "text": "“It’s another sign Latino voters who broke Republican in 2024 won’t do so again,” says Chris.It took 22 days for Iowa to announce its final results in 2024, but we have its results far sooner this time.",
+     "entail": 0.001786920855367339,
+     "contradict": 0.03818027127714402,
+     "sim": 0.35122049861258164
+    },
+    {
+     "text": "“This midterm was fundamentally a test of whether Americans are still behind Trump,” says Chris.",
+     "entail": 0.0013416191920813188,
+     "contradict": 0.9420843496993282,
+     "sim": 0.33176746496821474
+    }
+   ]
+  },
+  {
+   "support": 0.00020203681056828724,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump says every adult American will get $5,000 if Republicans win midterms.",
+   "quoteProb": 0.0002693824140910497,
+   "supQuote": "Trump says every adult American will get $5,000 if Republicans win midterms.",
+   "refQuote": "Trump says every adult American will get $5,000 if Republicans win midterms.",
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Trump says every adult American will get $5,000 if Republicans win midterms",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16LW5ZZHNBWW40b3BGeGRQLXdaX2xmeWhWdTE5VTFTZ1VLS2M1aDZMdTB4WlQ0NHAwMzhza29uVzV2RzJxb3czMjdMTXFVd0dLYldtRjBfTFVYdw?oc=5",
+   "date": "Thu, 10 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37665460023094727,
+   "allSents": [
+    {
+     "text": "Trump says every adult American will get $5,000 if Republicans win midterms.",
+     "entail": 0.0012299828666225664,
+     "contradict": 0.9295595023378779,
+     "sim": 0.37665460023094727
+    }
+   ]
+  },
+  {
+   "support": 0.00006892517968109778,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "US Midterms 2026 Explained: What You Need To Know About The 2026 US Midterm Elections.",
+   "quoteProb": 0.00007272660714152561,
+   "supQuote": "US Midterms 2026 Explained: What You Need To Know About The 2026 US Midterm Elections.",
+   "refQuote": "The 2026 US midterm elections could reshape American politics and alter the balance of power in Washington.",
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "US Midterms 2026 Explained: What You Need To Know About The 2026 US Midterm Elections",
+   "url": "https://www.ndtv.com/video/us-midterms-2026-explained-what-you-need-to-know-about-the-2026-us-midterm-elections-1184696",
+   "date": "Tue, 03 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.34212234653189555,
+   "allSents": [
+    {
+     "text": "The 2026 US midterm elections could reshape American politics and alter the balance of power in Washington.",
+     "entail": 0.00047794854067995877,
+     "contradict": 0.29691520812342187,
+     "sim": 0.34212234653189555
+    },
+    {
+     "text": "US Midterms 2026 Explained: What You Need To Know About The 2026 US Midterm Elections.",
+     "entail": 0.0007509792121200917,
+     "contradict": 0.2912782134348027,
+     "sim": 0.33389482969531714
+    }
+   ]
+  },
+  {
+   "support": 0.000055596495964839376,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump alleges China meddled in 2020 election and questions voting security ahead of midterms.",
+   "quoteProb": 0.0000741286612864525,
+   "supQuote": "Trump alleges China meddled in 2020 election and questions voting security ahead of midterms.",
+   "refQuote": "Trump alleges China meddled in 2020 election and questions voting security ahead of midterms.",
+   "read": false,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Trump alleges China meddled in 2020 election and questions voting security ahead of midterms",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03U0ZnMDNLcEFiZktsTVlGYXVmX0xndUpXVERDN2RNOEt1UW1xWEFNa1dIeUhKWFlQZ21vRVMzX3NhQWFrNGgwSExkYXI4eXlLc1BBX3ZVYlhYZw?oc=5",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3591798166856912,
+   "allSents": [
+    {
+     "text": "Trump alleges China meddled in 2020 election and questions voting security ahead of midterms.",
+     "entail": 0.00043841013546991076,
+     "contradict": 0.295390729448056,
+     "sim": 0.3591798166856912
+    }
+   ]
+  },
+  {
+   "support": 0.0007004262634854392,
+   "refute": 0.0034561978915569353,
+   "stance": "neutral",
+   "quote": "Trump Won the Popular Vote, Contrary to Claims Online.",
+   "quoteProb": 0.004608263855409247,
+   "supQuote": "Trump Won the Popular Vote, Contrary to Claims Online.",
+   "refQuote": "Trump Won the Popular Vote, Contrary to Claims Online.",
+   "read": false,
+   "aid": "A31",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Trump Won the Popular Vote, Contrary to Claims Online",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGRrcEUycFp3WWNYZlp2a3RhT0g2Q2dWbTN5RG4wTklGWTdsbmkyTUNwLWhSck9lT1NjbS1rZllkU3E2Vk41QkRhYThRRDNoZXNJYkZzemRhVGRhWWx2MkI5WDRiY0h2QWZIT0N4V2dSN1dTN2FUbTZfWEcyN28xQkxONTM5VVVFZkZZNXVucDg?oc=5",
+   "date": "Tue, 26 Nov 2024 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4329019702373511,
+   "allSents": [
+    {
+     "text": "Trump Won the Popular Vote, Contrary to Claims Online.",
+     "entail": 0.0024594487880261317,
+     "contradict": 0.10715256129025205,
+     "sim": 0.4329019702373511
+    }
+   ]
+  },
+  {
+   "support": 0.0037128861343663903,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Here’s how we got hereTrump wants to narrow his deficit with women but he’s not changing how he talks about them1 day until Election 2024: Are you ready to cast a vote in Pa.?Pa. election 2024: How to vote, where to vote, and everything you need to know for Nov.",
+   "quoteProb": 0.0048999276737321015,
+   "supQuote": "Here’s how we got hereTrump wants to narrow his deficit with women but he’s not changing how he talks about them1 day until Election 2024: Are you ready to cast a vote in Pa.?Pa. election 2024: How to vote, where to vote, and everything you need to know for Nov.",
+   "refQuote": "Here’s how we got hereTrump wants to narrow his deficit with women but he’s not changing how he talks about them1 day until Election 2024: Are you ready to cast a vote in Pa.?Pa. election 2024: How to vote, where to vote, and everything you need to know for Nov.",
+   "read": true,
+   "aid": "A45",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "The Patriot-News",
+   "title": "Elections Archives September 2024, Page 1",
+   "url": "https://www.pennlive.com/archives/elections/2024/1/",
+   "date": "Fri, 02 Jun 2023 01:57:16 GMT",
+   "words": 957,
+   "maxSim": 0.38321578136964696,
+   "allSents": [
+    {
+     "text": "Here’s how we got hereTrump wants to narrow his deficit with women but he’s not changing how he talks about them1 day until Election 2024: Are you ready to cast a vote in Pa.?Pa. election 2024: How to vote, where to vote, and everything you need to know for Nov.",
+     "entail": 0.02060876744265931,
+     "contradict": 0.07899618999921793,
+     "sim": 0.38321578136964696
+    },
+    {
+     "text": "Elections Archives September 2024, Page 1",
+     "entail": 0.001641557475208949,
+     "contradict": 0.01563041243086162,
+     "sim": 0.3323573992969565
+    }
+   ]
+  },
+  {
+   "support": 0.002224396397919192,
+   "refute": 0.0008729050216604117,
+   "stance": "neutral",
+   "quote": "Presidential Election 2024 Archives.",
+   "quoteProb": 0.002965861863892256,
+   "supQuote": "Presidential Election 2024 Archives.",
+   "refQuote": "Presidential Election 2024 Archives.",
+   "read": false,
+   "aid": "A19",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Presidential Election 2024 Archives",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZRGpFUEJiN0hDckp4QXlXald6MWxEWkVjLTNfWVlNc09DT0pfdHpIcGVJRnctd1hhMTRaa3NQMURyb3pvdURiQ0lqVDVZdlhVREhvVlcwd0tGaXRtM1JaNFk1TUZWRlRs?oc=5",
+   "date": "Fri, 21 Apr 2023 03:56:03 GMT",
+   "words": 0,
+   "maxSim": 0.5208434058343251,
+   "allSents": [
+    {
+     "text": "Presidential Election 2024 Archives.",
+     "entail": 0.004700396864650001,
+     "contradict": 0.003462417852465241,
+     "sim": 0.5208434058343251
+    }
+   ]
+  },
+  {
+   "support": 0.01004617321039959,
+   "refute": 0.4499606149444548,
+   "stance": "neutral",
+   "quote": "TRUMP OFFICIALLY LOST THE 2024 POPULAR VOTE FOR POTUS.”",
+   "quoteProb": 0.5327846842353889,
+   "supQuote": "6, the Associated Press called the 2024 election for President-elect Donald Trump.",
+   "refQuote": "TRUMP OFFICIALLY LOST THE 2024 POPULAR VOTE FOR POTUS.”",
+   "read": true,
+   "aid": "A10",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Trump Won the Popular Vote, Contrary to Claims Online",
+   "url": "https://www.factcheck.org/2024/11/trump-won-the-popular-vote-contrary-to-claims-online/",
+   "date": "2024-11-24T00:00:00Z",
+   "words": 567,
+   "maxSim": 0.6813491129873093,
+   "rating": "False",
+   "claimText": "Donald Trump \"officially lost the 2024 popular vote for POTUS.\"",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "6, the Associated Press called the 2024 election for President-elect Donald Trump.",
+     "entail": 0.013007703361171855,
+     "contradict": 0.002632242816642086,
+     "sim": 0.6813491129873093
+    },
+    {
+     "text": "TRUMP OFFICIALLY LOST THE 2024 POPULAR VOTE FOR POTUS.”",
+     "entail": 0.00031103286556615286,
+     "contradict": 0.998509896964747,
+     "sim": 0.5800739319224392
+    },
+    {
+     "text": "24 post on Threads shared the claim, writing, “Donald Trump losing the popular vote by 2% and only won because of the electoral college means that he is a DEI president.”",
+     "entail": 0.0010476671591330348,
+     "contradict": 0.7106566893887944,
+     "sim": 0.4993765213800546
+    },
+    {
+     "text": "Quick Take President-elect Donald Trump is the first Republican presidential candidate to win the popular vote in 20 years.",
+     "entail": 0.0017901654928342214,
+     "contradict": 0.9603569670905118,
+     "sim": 0.48294172291436993
+    },
+    {
+     "text": "Trump is the first Republican presidential candidate to win the popular vote since President George W.",
+     "entail": 0.0012657223997140838,
+     "contradict": 0.97903484264258,
+     "sim": 0.44449394583303914
+    },
+    {
+     "text": "Trump Won the Popular Vote, Contrary to Claims Online",
+     "entail": 0.0029488570350131977,
+     "contradict": 0.3369943563034501,
+     "sim": 0.4378683199971264
+    },
+    {
+     "text": "Trump won 312 electoral votes to Vice President Kamala Harris’ 226 votes.",
+     "entail": 0.0024676584022313257,
+     "contradict": 0.22687293765166958,
+     "sim": 0.4376046430314958
+    }
+   ],
+   "fcSim": 0.605712178846244,
+   "fcLink": {
+    "fwd": 0.00031051699541067846,
+    "back": 0.000674084978187595
+   }
+  },
+  {
+   "support": 0.25415469200705887,
+   "refute": 0.23642385110122544,
+   "stance": "neutral",
+   "quote": "2024, https://www.centredaily.com/news/politics-government/election/article295035539.html.\"Pennsylvania Presidential Election Results.\"",
+   "quoteProb": 0.31046956366286615,
+   "supQuote": "Map Shows Trump's 2024 Reelection Victory with Red and Blue ...",
+   "refQuote": "2024, https://www.centredaily.com/news/politics-government/election/article295035539.html.\"Pennsylvania Presidential Election Results.\"",
+   "read": true,
+   "aid": "A17",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Map Shows Trump's 2024 Reelection Victory with Red and Blue ...",
+   "url": "https://www.snopes.com/fact-check/map-trump-red-blue-counties-2024/",
+   "date": "2024-11-08T16:48:48Z",
+   "words": 676,
+   "maxSim": 0.6360204115776779,
+   "rating": "Mostly True",
+   "claimText": "A map with red and blue coloring accurately shows individual county results in the 2024 U.S. presidential election.",
+   "fcValue": 0.6,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "2024, https://www.nytimes.com/2024/11/07/us/politics/trump-popular-vote-election-2024.html.\"Connecticut County Presidential Election Results 2024.\"",
+     "entail": 0.009600893646734264,
+     "contradict": 0.019840782607479596,
+     "sim": 0.6360204115776779
+    },
+    {
+     "text": "2024, https://www.centredaily.com/news/politics-government/election/article295035539.html.\"Pennsylvania Presidential Election Results.\"",
+     "entail": 0.0008425511485702259,
+     "contradict": 0.8977400158140141,
+     "sim": 0.5237503814669613
+    },
+    {
+     "text": "Sources \"2024 CT General Election Results - President.\"",
+     "entail": 0.0022445847882073865,
+     "contradict": 0.005449140742684321,
+     "sim": 0.4608787213078944
+    },
+    {
+     "text": "Red — the color associated with the Republican Party dominating the landscape of the map — purportedly represented Trump's county-by-county wins in the 2024 presidential election leading to his reelection.",
+     "entail": 0.2832178407689537,
+     "contradict": 0.006007085844598229,
+     "sim": 0.4582952190331353
+    },
+    {
+     "text": "15, 2024 Claim: A map with red and blue coloring accurately shows individual county results in the 2024 U.S. presidential election.",
+     "entail": 0.001269509162556619,
+     "contradict": 0.0250139361116287,
+     "sim": 0.4541908379980543
+    },
+    {
+     "text": "Map Shows Trump's 2024 Reelection Victory with Red and Blue ...",
+     "entail": 0.6892868161897167,
+     "contradict": 0.0008633610644833212,
+     "sim": 0.45038951921850146
+    },
+    {
+     "text": "2024, https://www.nytimes.com/interactive/2024/11/05/us/elections/results-pennsylvania-president.html.Saulnier, Beth.",
+     "entail": 0.0034452551138835523,
+     "contradict": 0.23029180004327332,
+     "sim": 0.4157635752182173
+    }
+   ],
+   "fcSim": 0.4342203079945164,
+   "fcLink": {
+    "fwd": 0.0014591872207191977,
+    "back": 0.009280513322678654
+   }
+  },
+  {
+   "support": 0.7505040591106655,
+   "refute": 0.11089609992244459,
+   "stance": "supports",
+   "quote": "Mr Trump won 312 electoral college votes in 2024, which means he will be the next US president, and Ms Harris has conceded the election.",
+   "quoteProb": 0.9754042974572671,
+   "supQuote": "Mr Trump won 312 electoral college votes in 2024, which means he will be the next US president, and Ms Harris has conceded the election.",
+   "refQuote": "In the 2016 election, Mr Trump won the presidency with just under 63 million votes, while Hillary Clinton lost with just under 65.9 million votes.",
+   "read": true,
+   "aid": "A20",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "US election: 20 million votes haven't gone 'missing' – Full Fact",
+   "url": "https://fullfact.org/us/20-million-votes-missing-us-presidential-election-claim-false/",
+   "date": "2024-11-13T00:00:00Z",
+   "words": 612,
+   "maxSim": 0.7131564458671836,
+   "rating": "This is incorrect. Votes are still being counted, and full results for candidates are yet to be announced—although enough have been counted for the election to have been definitively called for Donald Trump and Kamala Harris has conceded.",
+   "claimText": "In the 2024 presidential election, 20 million votes have “gone missing” or are unaccounted for.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Mr Trump won 312 electoral college votes in 2024, which means he will be the next US president, and Ms Harris has conceded the election.",
+     "entail": 0.9754042974572671,
+     "contradict": 0.0004252289278179559,
+     "sim": 0.7131564458671836
+    },
+    {
+     "text": "In the 2016 election, Mr Trump won the presidency with just under 63 million votes, while Hillary Clinton lost with just under 65.9 million votes.",
+     "entail": 0.00032701469973717986,
+     "contradict": 0.29799744955679197,
+     "sim": 0.5567572742088718
+    },
+    {
+     "text": "By Charlotte Green • United States • 3 mins False claims that 20 million votes have gone “missing” from the 2024 US presidential election have been circulating on social media since it was called in favour of Donald Trump.",
+     "entail": 0.17574406752579483,
+     "contradict": 0.05931641797371691,
+     "sim": 0.5516080229460866
+    },
+    {
+     "text": "This compares to 74.2 million votes lodged for Mr Trump in the 2020 presidential election, and 81.3 million for Joe Biden.",
+     "entail": 0.0011987656810671812,
+     "contradict": 0.2871198195016499,
+     "sim": 0.45766846593160193
+    },
+    {
+     "text": "In the hours and days after the election result was called people posting on X (formerly Twitter), Facebook and Threads claimed that 20 million votes have gone “unaccounted for” in the 2024 presidential election, with some adding this was despite “record turnout”.",
+     "entail": 0.0023923557027180397,
+     "contradict": 0.01564909672481024,
+     "sim": 0.36677717022869766
+    },
+    {
+     "text": "So far there have been over 155 million ballots counted, and again the 2024 count has not yet finished.",
+     "entail": 0.002424875693632325,
+     "contradict": 0.03826908197753391,
+     "sim": 0.35467087277336656
+    },
+    {
+     "text": "At the time of writing, Ms Harris’s vote total stands at around 72.3 million, while Mr Trump’s is around 75.5 million.",
+     "entail": 0.00046322446587056194,
+     "contradict": 0.9726346971574564,
+     "sim": 0.33060217926019464
+    }
+   ],
+   "fcSim": 0.4150858148642509,
+   "fcLink": {
+    "fwd": 0.0023165921604739914,
+    "back": 0.0005356087756624375
+   }
+  },
+  {
+   "support": 0.005864727108614101,
+   "refute": 0.0871138829097324,
+   "stance": "neutral",
+   "quote": "President Joe Biden won the 2020 election over Trump, by a vote count of 81,283,098 to 74,222,958.",
+   "quoteProb": 0.08744658568051131,
+   "supQuote": "2, 2024, will mark exactly 20 years since a candidate for the Republican Party won the popular vote in a presidential election.",
+   "refQuote": "President Joe Biden won the 2020 election over Trump, by a vote count of 81,283,098 to 74,222,958.",
+   "read": true,
+   "aid": "A23",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Republicans Haven't Won Popular Vote in 20 Years?",
+   "url": "https://www.snopes.com/fact-check/republican-popular-vote-20-years/",
+   "date": "2024-07-02T16:43:10Z",
+   "words": 629,
+   "maxSim": 0.5175369712909796,
+   "rating": "True",
+   "claimText": "The general election in the U.S. on Nov. 2, 2024, will mark exactly 20 years since a candidate for the Republican Party won the popular vote in a presidential election.",
+   "fcValue": 1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "2, 2024, will mark exactly 20 years since a candidate for the Republican Party won the popular vote in a presidential election.",
+     "entail": 0.011331934767804114,
+     "contradict": 0.007911631253459225,
+     "sim": 0.5175369712909796
+    },
+    {
+     "text": "President Joe Biden won the 2020 election over Trump, by a vote count of 81,283,098 to 74,222,958.",
+     "entail": 0.0005647429729579309,
+     "contradict": 0.2968205496236858,
+     "sim": 0.5083832865932405
+    },
+    {
+     "text": "Even so, Trump won the election, thanks to the Electoral College system designating a specific number of votes to each of the 50 American states.",
+     "entail": 0.004645081237474728,
+     "contradict": 0.5937241550138925,
+     "sim": 0.46351302226976804
+    },
+    {
+     "text": "2, 2024, will mark exactly 20 years since the last time Republicans won the popular vote.",
+     "entail": 0.006202205509794632,
+     "contradict": 0.028902984683196065,
+     "sim": 0.4314489895581618
+    },
+    {
+     "text": "Published July 2, 2024 Claim: The general election in the U.S. on Nov.",
+     "entail": 0.0025251540026489756,
+     "contradict": 0.7482525004992326,
+     "sim": 0.42831308793863665
+    },
+    {
+     "text": "In 2016, former Democratic Secretary of State Hillary Clinton received more votes than Republican challenger Donald Trump.",
+     "entail": 0.0012377123236250274,
+     "contradict": 0.27876237974764106,
+     "sim": 0.4271042037521424
+    },
+    {
+     "text": "\"United States Presidential Election of 2004 | George W.",
+     "entail": 0.0001238266015037788,
+     "contradict": 0.29941440175636447,
+     "sim": 0.3868334627991872
+    }
+   ],
+   "fcSim": 0.49439700750661325,
+   "fcLink": {
+    "fwd": 0.010215377369642982,
+    "back": 0.01183326532387737
+   }
+  },
+  {
+   "support": 0.2510578066252352,
+   "refute": 0.04744225122659337,
+   "stance": "neutral",
+   "quote": "President Donald Trump won the 2024 presidential election.",
+   "quoteProb": 0.2997851855304454,
+   "supQuote": "President Donald Trump won the 2024 presidential election.",
+   "refQuote": "25, 2024 Claim: Taylor Swift and Bruce Springsteen announced they would leave the United States should Donald Trump win the 2024 presidential election.",
+   "read": true,
+   "aid": "A16",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Taylor Swift, Bruce Springsteen Didn't Say They'll Leave US if Trump ...",
+   "url": "https://www.snopes.com/fact-check/swift-springsteen-leaving-usa-trump/",
+   "date": "2024-10-25T15:34:08Z",
+   "words": 516,
+   "maxSim": 0.9320164818908844,
+   "rating": "Unfounded",
+   "claimText": "Taylor Swift and Bruce Springsteen announced they would leave the United States should Donald Trump win the 2024 presidential election.",
+   "fcValue": 0,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "President Donald Trump won the 2024 presidential election.",
+     "entail": 0.2997851855304454,
+     "contradict": 0.0005536428589083078,
+     "sim": 0.9320164818908844
+    },
+    {
+     "text": "25, 2024 Claim: Taylor Swift and Bruce Springsteen announced they would leave the United States should Donald Trump win the 2024 presidential election.",
+     "entail": 0.11674604142109944,
+     "contradict": 0.09350880884612937,
+     "sim": 0.6144130971941256
+    },
+    {
+     "text": "Bush Won the 2000 Presidential Election?\"",
+     "entail": 0.00017489129899062072,
+     "contradict": 0.2985343976526371,
+     "sim": 0.49226400983914476
+    },
+    {
+     "text": "\"Taylor Swift and Miley Cyrus Said They Will Leave US If Trump Wins 2024 Election?\"",
+     "entail": 0.03993921199581234,
+     "contradict": 0.019476550452747442,
+     "sim": 0.4656188015353353
+    },
+    {
+     "text": "\"Did Tom Hanks Say He Would Leave US If Trump Wins 2024 Election?\"",
+     "entail": 0.08065965356336625,
+     "contradict": 0.02527073285297858,
+     "sim": 0.46488404540626466
+    },
+    {
+     "text": "\"Taylor Swift and Travis Kelce Said They'll Leave US If Trump Wins 2024 Election?\"",
+     "entail": 0.04834186377209778,
+     "contradict": 0.01924281890683458,
+     "sim": 0.4585728916047115
+    },
+    {
+     "text": "2024. www.reuters.com, https://www.reuters.com/fact-check/no-evidence-swift-kelce-said-they-will-leave-us-if-trump-wins-election-2024-02-20/.Izzo, Jack.",
+     "entail": 0.1586230518224776,
+     "contradict": 0.06808523388559233,
+     "sim": 0.4551425692067714
+    }
+   ],
+   "fcSim": 0.5909230125778934,
+   "fcLink": {
+    "fwd": 0.2475337417756507,
+    "back": 0.0003741771036481884
+   }
+  },
+  {
+   "support": 0.0014775070931379477,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump subsequently pardoned him in November 2025 over federal offenses connected to efforts to challenge the 2020 election.",
+   "quoteProb": 0.0019700094575172637,
+   "supQuote": "Trump subsequently pardoned him in November 2025 over federal offenses connected to efforts to challenge the 2020 election.",
+   "refQuote": "Trump subsequently pardoned him in November 2025 over federal offenses connected to efforts to challenge the 2020 election.",
+   "read": true,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Radar Online",
+   "title": "Rudy Giuliani's Son Makes Bold Claim About His Father's Legacy After Trump Awards Him Presidential Medal of Freedom — as Critics Bring Up His $148Million Legal Judgment",
+   "url": "https://radaronline.com/p/rudy-giulianis-son-claim-fathers-legacy-trump-medal-critics-bring-legal-judgment/",
+   "date": "Tue, 24 Nov 2026 11:15:00 GMT",
+   "words": 698,
+   "maxSim": 0.3833391384372469,
+   "allSents": [
+    {
+     "text": "Trump subsequently pardoned him in November 2025 over federal offenses connected to efforts to challenge the 2020 election.",
+     "entail": 0.00827346338179663,
+     "contradict": 0.2540158253659238,
+     "sim": 0.3833391384372469
+    }
+   ]
+  },
+  {
+   "support": 0.0007724281915461721,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "A majority of President Donald Trump’s 2024 supporters who abandoned him in the midterms believe he is too supportive of Israel, a new poll from Wednesday found. […] ...",
+   "quoteProb": 0.001029904255394896,
+   "supQuote": "A majority of President Donald Trump’s 2024 supporters who abandoned him in the midterms believe he is too supportive of Israel, a new poll from Wednesday found. […] ...",
+   "refQuote": "A majority of President Donald Trump’s 2024 supporters who abandoned him in the midterms believe he is too supportive of Israel, a new poll from Wednesday found. […] ...",
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "BizPac Review",
+   "title": "New data suggests majority of Trump’s 2024 base abandoned GOP over party’s support for Israel",
+   "url": "https://www.bizpacreview.com/2026/11/27/new-data-suggests-majority-of-trumps-2024-base-abandoned-gop-over-partys-support-for-israel-1669058/",
+   "date": "Fri, 27 Nov 2026 07:29:00 GMT",
+   "words": 0,
+   "maxSim": 0.35965935935643617,
+   "allSents": [
+    {
+     "text": "A majority of President Donald Trump’s 2024 supporters who abandoned him in the midterms believe he is too supportive of Israel, a new poll from Wednesday found. […] ...",
+     "entail": 0.010070129629189123,
+     "contradict": 0.8170445734743959,
+     "sim": 0.35965935935643617
+    }
+   ]
+  },
+  {
+   "support": 0.00017662516238141018,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "President Donald Trump’s approval ratings still don’t look very good, and as he prepares to spend the next two years of his final term dealing with a Democratic-controlled Congress, data show that he ...",
+   "quoteProb": 0.00020538079627857583,
+   "supQuote": "President Donald Trump’s approval ratings still don’t look very good, and as he prepares to spend the next two years of his final term dealing with a Democratic-controlled Congress, data show that he ...",
+   "refQuote": "President Donald Trump’s approval ratings still don’t look very good, and as he prepares to spend the next two years of his final term dealing with a Democratic-controlled Congress, data show that he ...",
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "National Security Journal on MSN",
+   "title": "Donald Trump’s biggest fear just came true: He is losing the Americans who first put him in office as a Democratic Congress takes over",
+   "url": "https://www.msn.com/en-us/news/other/donald-trump-s-biggest-fear-just-came-true-he-is-losing-the-americans-who-first-put-him-in-office-as-a-democratic-congress-takes-over/ar-AA2iudz5",
+   "date": "Sun, 29 Nov 2026 07:47:00 GMT",
+   "words": 0,
+   "maxSim": 0.4169426055697846,
+   "allSents": [
+    {
+     "text": "President Donald Trump’s approval ratings still don’t look very good, and as he prepares to spend the next two years of his final term dealing with a Democratic-controlled Congress, data show that he ...",
+     "entail": 0.000614688533295983,
+     "contradict": 0.9527165701542218,
+     "sim": 0.4169426055697846
+    },
+    {
+     "text": "Donald Trump’s biggest fear just came true: He is losing the Americans who first put him in office as a Democratic Congress takes over.",
+     "entail": 0.00029711052687515636,
+     "contradict": 0.992161610759801,
+     "sim": 0.40644318656120315
+    }
+   ]
+  },
+  {
+   "support": 0.2446882836813614,
+   "refute": 0.0008321340416588564,
+   "stance": "neutral",
+   "quote": "Trump had carried the state by 13.7 points in 2024, according to Associated Press election data, and an October Fox News poll showed Abbott ahead leading up to the Nov.",
+   "quoteProb": 0.28135652619019014,
+   "supQuote": "Trump had carried the state by 13.7 points in 2024, according to Associated Press election data, and an October Fox News poll showed Abbott ahead leading up to the Nov.",
+   "refQuote": "Donald Trump carried Mississippi by nearly 23 points in 2024.",
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Fox News",
+   "title": "Trump country cracked: 5 races that saw double-digit Trump territory fall to Democrats in 2026",
+   "url": "https://www.foxnews.com/politics/trump-country-cracked-5-races-double-digit-trump-territory-fall-democrats-2026",
+   "date": "Thu, 26 Nov 2026 03:00:00 GMT",
+   "words": 1367,
+   "maxSim": 0.4942406325129074,
+   "allSents": [
+    {
+     "text": "Donald Trump carried Mississippi by nearly 23 points in 2024.",
+     "entail": 0.0791525467000321,
+     "contradict": 0.003478628335330842,
+     "sim": 0.4942406325129074
+    },
+    {
+     "text": "Senate since 1998, when Fritz Hollings won his final term, and Trump carried the state by nearly 18 points in 2024, according to Associated Press election data.",
+     "entail": 0.25999830457360645,
+     "contradict": 0.0036504462532465946,
+     "sim": 0.4813059694043544
+    },
+    {
+     "text": "Trump had carried the state by 13.7 points in 2024, according to Associated Press election data, and an October Fox News poll showed Abbott ahead leading up to the Nov.",
+     "entail": 0.6097939405800265,
+     "contradict": 0.0015030746510007588,
+     "sim": 0.4614886236371894
+    },
+    {
+     "text": "Two years later, Democrat Scott Colom won the state’s Senate race, ending a Republican hold that had lasted more than four decades.Colom’s victory was part of a string of Democratic breakthroughs during the midterms in places Trump had carried by double digits.",
+     "entail": 0.0012786475083541445,
+     "contradict": 0.23177839324304955,
+     "sim": 0.3699247357064095
+    },
+    {
+     "text": "Trump country cracked: 5 races that saw double-digit Trump territory fall to Democrats in 2026",
+     "entail": 0.0005939570340208061,
+     "contradict": 0.29646961248814574,
+     "sim": 0.3526554824486352
+    }
+   ]
+  },
+  {
+   "support": 0.00013465235162274307,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Notwithstanding the Republican Party's loss of both congressional chambers and low approval ratings for President Donald Trump in the 2026 midterm elections, the administration continues to implement ...",
+   "quoteProb": 0.0001795364688303241,
+   "supQuote": "Notwithstanding the Republican Party's loss of both congressional chambers and low approval ratings for President Donald Trump in the 2026 midterm elections, the administration continues to implement ...",
+   "refQuote": "Notwithstanding the Republican Party's loss of both congressional chambers and low approval ratings for President Donald Trump in the 2026 midterm elections, the administration continues to implement ...",
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Davis Vanguard",
+   "title": "Commentary: Trump Continues ICE Crackdown Despite Overwhelming Electoral Rebuke",
+   "url": "https://davisvanguard.org/2026/11/trump-immigration-policy-midterm-rebuke/",
+   "date": "Sun, 29 Nov 2026 05:13:00 GMT",
+   "words": 0,
+   "maxSim": 0.41027109762630676,
+   "allSents": [
+    {
+     "text": "Notwithstanding the Republican Party's loss of both congressional chambers and low approval ratings for President Donald Trump in the 2026 midterm elections, the administration continues to implement ...",
+     "entail": 0.0005698479968301555,
+     "contradict": 0.2951679538907737,
+     "sim": 0.41027109762630676
+    }
+   ]
+  },
+  {
+   "support": 0.000044159881372665344,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "How Democrats won big, and why 2028 remains an open question.",
+   "quoteProb": 0.00005887984183022046,
+   "supQuote": "How Democrats won big, and why 2028 remains an open question.",
+   "refQuote": "How Democrats won big, and why 2028 remains an open question.",
+   "read": false,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Brookings",
+   "title": "How Democrats won big, and why 2028 remains an open question",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWl2NmlmcHBsU202cFdhOW9LanE4UG1XUVEzVk5fcThDTW9hc2ItWnc5b2tmbFUwNkRQc2RfNHlKazRINEkteU5YNGRPek16UFJBNDlNRFlOaUJzdTdzMWRzZXlNdENCZFo5enR2UEFlQVhoQzZ2MFR4WHN2Yy1wYzAzNHhoWF82bVVHWGZMbjNLT2EtSGlSaTVsQQ?oc=5",
+   "date": "Fri, 06 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.34186470991527007,
+   "allSents": [
+    {
+     "text": "How Democrats won big, and why 2028 remains an open question.",
+     "entail": 0.0004922509837590072,
+     "contradict": 0.2987162221883067,
+     "sim": 0.34186470991527007
+    }
+   ]
+  },
+  {
+   "support": 0.00009468415511790881,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The Trump Administration Is Interfering in the 2026 Midterm Elections To Entrench the Imperial Presidency.",
+   "quoteProb": 0.00012624554015721175,
+   "supQuote": "The Trump Administration Is Interfering in the 2026 Midterm Elections To Entrench the Imperial Presidency.",
+   "refQuote": "The Trump Administration Is Interfering in the 2026 Midterm Elections To Entrench the Imperial Presidency.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Center for American Progress",
+   "title": "The Trump Administration Is Interfering in the 2026 Midterm Elections To Entrench the Imperial Presidency",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSDM1dkxielZMa3RLOXJ3R3VUeHJ3b1NLdkVHamU4TVJWR185YW9ZX1pKRks0U05jRlVjcFlhQWZOdkp6Vl8tZ2JlZnI3SGI5TlV0NFFEbU9MZGtvNmdBTmtGYjZPSU9jUzRaSmlKMjhSS2VIc0lYT2Njcl9Nd3ZSZzZWSXBFS0pGdXhQV2ZVNEJqZ0JPd2gtUXhudC1Ib2ladUxaaE53S3JydEQyMzhkSDhLTmg0dVZzOXY1MUI3bmladVlRZDhMTDhiMFE3dmxEUWdkRld1Y19KTTl2NlVGUg?oc=5",
+   "date": "Wed, 12 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3404520813636813,
+   "allSents": [
+    {
+     "text": "The Trump Administration Is Interfering in the 2026 Midterm Elections To Entrench the Imperial Presidency.",
+     "entail": 0.0010923032280533063,
+     "contradict": 0.2941490312389375,
+     "sim": 0.3404520813636813
+    }
+   ]
+  },
+  {
+   "support": 0.00016274633418318966,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Midterm elections come to a close in referendum on Trump's presidency.",
+   "quoteProb": 0.00021699511224425287,
+   "supQuote": "Midterm elections come to a close in referendum on Trump's presidency.",
+   "refQuote": "Midterm elections come to a close in referendum on Trump's presidency.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "PBS",
+   "title": "Midterm elections come to a close in referendum on Trump's presidency",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzRjRWNra2lGcG4tYzBfV0hCVHRJbXpNUTN2dm1IQ1hJSXRjNzRMZmJwX0VHcTlMRHk0QjF2V3pMZ0thYnJLTlZmYmRNU1hUVHRmbXRGRk0xS0U3d2RJUHB1SFAwUWt4cG1OVk81b0lwbmxXeXNVWWdJU3RFejR3OGhwUXJUZExqSS1pTkNkWm0zLU1VV3VGeDRVQXhyZmtCR1otSGpldVYzUQ?oc=5",
+   "date": "Tue, 03 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3397813354383247,
+   "allSents": [
+    {
+     "text": "Midterm elections come to a close in referendum on Trump's presidency.",
+     "entail": 0.0019091437843567478,
+     "contradict": 0.663542208064525,
+     "sim": 0.3397813354383247
+    }
+   ]
+  },
+  {
+   "support": 0.00025730884998014555,
+   "refute": 0.015628571547750977,
+   "stance": "neutral",
+   "quote": "US voters rebuke Trump as Democrats win control of Congress in ‘blue wave’ | US midterm elections 2026.",
+   "quoteProb": 0.020838095397001304,
+   "supQuote": "US voters rebuke Trump as Democrats win control of Congress in ‘blue wave’ | US midterm elections 2026.",
+   "refQuote": "US voters rebuke Trump as Democrats win control of Congress in ‘blue wave’ | US midterm elections 2026.",
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "US voters rebuke Trump as Democrats win control of Congress in ‘blue wave’ | US midterm elections 2026",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmdUeDdGZGtQckFXbURIc3pBVW1Bb2ZfdVBMSkI2V05FYm5FQzdOOXB3cUdSelh0S2JJUWVNVVJYbzEydGxWdUs4bUpSX0lPcHQ4THlQQmtuYTBQUWpLVlI1R0VUUjNuekt5UFVXQmVfRXJ3WjBjSFdpN3M5LWpHZEtYLUd2VFJnTTJmTk5JWXQwOE0?oc=5",
+   "date": "Wed, 04 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.441000183920216,
+   "allSents": [
+    {
+     "text": "US voters rebuke Trump as Democrats win control of Congress in ‘blue wave’ | US midterm elections 2026.",
+     "entail": 0.000851612104222594,
+     "contradict": 0.2976844699480177,
+     "sim": 0.441000183920216
+    }
+   ]
+  },
+  {
+   "support": 0.00011160121953391008,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "What our final poll before Election Day says about midterms and Trump.",
+   "quoteProb": 0.00014880162604521345,
+   "supQuote": "What our final poll before Election Day says about midterms and Trump.",
+   "refQuote": "What our final poll before Election Day says about midterms and Trump.",
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "PBS",
+   "title": "What our final poll before Election Day says about midterms and Trump",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSHFKaGdYNWxiaEgyUGE0ekdtbHNxRE5Qc2hXNXFWLS1SaU9wQXF5bXFaWFc5V3huWU55bzVzMXhSSWlWQTc2clhsekpoakVmTUExM3ROc3kxTnl1WWQwcjc4SzRPcmhVcEJkYzNYUnNUM3l1SEVnVndtTXdJcFdDX0EtNlpFUzdCNlZnZzF1bXNyazZ5UnpWbUVLMm1maXlBbEhGN1Z5WnpOQmhybjRuclp3UlXSAboBQVVfeXFMUHFiT0NWa1V0TUFPaHFNUVlzTnd2ZzdtUm1uV3IwVlQ1cUt5SEpjVlVGcmI4Tms0bWZNUFlITG1IT3g0aWhLcllsR3ltdnI0OXplWWdYV0FKOEs5LXZyVERVQmFNZWFMSVhxRktmR0d3c2l4RE9odjZGR0RhalFLbVdRb3RWVmFxQnQtTjlWR0VXbi1BR2VBMmZCeFdFc0N6Ym1EMVhwTGZSNzlkbVRBX1dsVzFUNVI5RWx3?oc=5",
+   "date": "Tue, 27 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40982087599215045,
+   "allSents": [
+    {
+     "text": "What our final poll before Election Day says about midterms and Trump.",
+     "entail": 0.00047423195858997886,
+     "contradict": 0.983397930260651,
+     "sim": 0.40982087599215045
+    }
+   ]
+  },
+  {
+   "support": 0.001130943858769609,
+   "refute": 0.11760131466414059,
+   "stance": "neutral",
+   "quote": "Judge dismisses President Donald Trump’s 2024 Iowa Poll lawsuit.",
+   "quoteProb": 0.15680175288552078,
+   "supQuote": "Judge dismisses President Donald Trump’s 2024 Iowa Poll lawsuit.",
+   "refQuote": "Judge dismisses President Donald Trump’s 2024 Iowa Poll lawsuit.",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Iowa Capital Dispatch",
+   "title": "Judge dismisses President Donald Trump’s 2024 Iowa Poll lawsuit",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGVZclFidUVVTlF3M1pKVkpDYTJaTk1wNEJILW9qd1Z3eGNXdmdNWVFmZkZCMW9LZ0ZYbDhxem5CeXZ1eS1jbnlCcFFZVTNKLUlCSTVZajFBMi1VcFNjMHlSTW5hVlFZX21jN3c5SEMtWEJWNHJLWS1PZmZBenhCT3FtOE82aFN1eFRJUHVYVk1CRFVqOFJTRzE0N1Z4OUdmTnRsdFpmQU5jQQ?oc=5",
+   "date": "Wed, 23 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4707773175979357,
+   "allSents": [
+    {
+     "text": "Judge dismisses President Donald Trump’s 2024 Iowa Poll lawsuit.",
+     "entail": 0.0030904209539214028,
+     "contradict": 0.9264082486225824,
+     "sim": 0.4707773175979357
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": true,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Irish News",
+   "title": "Is Donald Trump a ‘lame duck president’ after US midterm elections hammering?",
+   "url": "https://www.irishnews.com/news/uk/is-donald-trump-a-lame-duck-president-after-us-midterm-elections-hammering-VXPJXNTV6BINJCB23JJN42JWZY/",
+   "date": "Wed, 04 Nov 2026 10:04:00 GMT",
+   "words": 566,
+   "maxSim": 0.45609289838146366,
+   "allSents": [
+    {
+     "text": "Is Donald Trump a ‘lame duck president’ after US midterm elections hammering?",
+     "entail": 0.00029736238699945946,
+     "contradict": 0.9929354297855179,
+     "sim": 0.45609289838146366
+    }
+   ]
+  },
+  {
+   "support": 0.0008054425526158769,
+   "refute": 0.007191574130790353,
+   "stance": "neutral",
+   "quote": "Is Donald Trump fit to be US President? Take our poll and have your say",
+   "quoteProb": 0.00958876550772047,
+   "supQuote": "Is Donald Trump fit to be US President? Take our poll and have your say",
+   "refQuote": "Is Donald Trump fit to be US President? Take our poll and have your say",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Is Donald Trump fit to be US President? Take our poll and have your say",
+   "url": "https://www.mirror.co.uk/news/us-news/donald-trump-us-president-poll-37741952",
+   "date": "Tue, 06 Oct 2026 14:45:00 GMT",
+   "words": 539,
+   "maxSim": 0.4588465962140062,
+   "allSents": [
+    {
+     "text": "Is Donald Trump fit to be US President? Take our poll and have your say",
+     "entail": 0.00228201763927042,
+     "contradict": 0.07405100916612527,
+     "sim": 0.4588465962140062
+    },
+    {
+     "text": "Fast forward two years and prices are up, Americans have to deal with yet another war in the Middle East and families seeing their loved ones ripped from their homes or family members being shot dead in the street by ICE agents.It is unsurprising then that Donald Trump's approval rating has collapsed ahead of the Midterm elections, where Republicans are expected to face a drubbing from Democrats.",
+     "entail": 0.0008226687822497987,
+     "contradict": 0.9029261090986187,
+     "sim": 0.3488013779459943
+    }
+   ]
+  },
+  {
+   "support": 0.18844825450466468,
+   "refute": 0.0015956300190351068,
+   "stance": "neutral",
+   "quote": "Trump Won the Under-25 Male Vote in 2024; in the Midterms, 68% Backed Democrats for the House",
+   "quoteProb": 0.21720917389605948,
+   "supQuote": "Trump Won the Under-25 Male Vote in 2024; in the Midterms, 68% Backed Democrats for the House",
+   "refQuote": "Trump Won the Under-25 Male Vote in 2024; in the Midterms, 68% Backed Democrats for the House",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "IBTimes UK",
+   "title": "Trump Won the Under-25 Male Vote in 2024; in the Midterms, 68% Backed Democrats for the House",
+   "url": "https://www.ibtimes.co.uk/young-voters-democrats-2026-midterms-trump-young-men-2024-1830264",
+   "date": "Wed, 04 Nov 2026 10:14:00 GMT",
+   "words": 699,
+   "maxSim": 0.6924414190535352,
+   "allSents": [
+    {
+     "text": "Donald Trump won men under 25 by two percentage points in the 2024 presidential election, according to CNN data analyst Harry Enten.",
+     "entail": 0.1021654963304803,
+     "contradict": 0.0014079351918626082,
+     "sim": 0.6924414190535352
+    },
+    {
+     "text": "Trump Won the Under-25 Male Vote in 2024; in the Midterms, 68% Backed Democrats for the House",
+     "entail": 0.35599004227508324,
+     "contradict": 0.005455569149978699,
+     "sim": 0.5135543184797163
+    },
+    {
+     "text": "The findings are consistent with separate research by the American Survey Center, which also identified a shift towards Trump among young men in the 2024 election.The age range is broader than the under-25 group in CNN's 2024 finding.",
+     "entail": 0.024264257456940632,
+     "contradict": 0.008068278800395552,
+     "sim": 0.42071254920441253
+    },
+    {
+     "text": "Bush's victory in 2000 to find the previous Republican presidential candidate to win the group.",
+     "entail": 0.0002923951637204223,
+     "contradict": 0.2983645572009046,
+     "sim": 0.39328645797627204
+    },
+    {
+     "text": "Trump's performance marked a sharp reversal from the previous presidential election.Trump's campaign actively sought young men's attention through podcasts and social media.",
+     "entail": 0.0014919505558994065,
+     "contradict": 0.6404626031575859,
+     "sim": 0.3637597791431254
+    },
+    {
+     "text": "Separate national research from Tufts University's Center for Information & Research on Civic Learning and Engagement (CIRCLE) found that a majority of men aged 18–29 also supported Democratic House candidates in 2026.Trump Made Gains With Young Men in 2024Enten reported the two-point margin on 18 November 2024, comparing it with Joe Biden's 20-point victory among men under 25 in 2020.",
+     "entail": 0.021964606741421693,
+     "contradict": 0.011733982777568765,
+     "sim": 0.3589304998200368
+    }
+   ]
+  },
+  {
+   "support": 0.00001935869922185526,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The Guardian analyzed US Senate, House and governors’ races, showing Trump’s dwindling influence over the GOP ...",
+   "quoteProb": 0.000025811598962473682,
+   "supQuote": "The Guardian analyzed US Senate, House and governors’ races, showing Trump’s dwindling influence over the GOP ...",
+   "refQuote": "The Guardian analyzed US Senate, House and governors’ races, showing Trump’s dwindling influence over the GOP ...",
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "This is how badly Trump’s Republican endorsements did in the midterms",
+   "url": "https://www.theguardian.com/us-news/2026/nov/21/trump-republican-endorsements-midterms",
+   "date": "Sat, 21 Nov 2026 04:02:00 GMT",
+   "words": 0,
+   "maxSim": 0.33173592385439465,
+   "allSents": [
+    {
+     "text": "The Guardian analyzed US Senate, House and governors’ races, showing Trump’s dwindling influence over the GOP ...",
+     "entail": 0.00028466351502210287,
+     "contradict": 0.9903940246826318,
+     "sim": 0.33173592385439465
+    }
+   ]
+  },
+  {
+   "support": 0.00008074029839993306,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump thumped in US midterms - 'failed lame-duck president'",
+   "quoteProb": 0.00010765373119991075,
+   "supQuote": "Trump thumped in US midterms - 'failed lame-duck president'",
+   "refQuote": "Trump thumped in US midterms - 'failed lame-duck president'",
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "Trump thumped in US midterms - 'failed lame-duck president'",
+   "url": "https://www.express.co.uk/news/world/2263221/donald-trump-republicans-democrats-us-midterm-elections",
+   "date": "Wed, 04 Nov 2026 06:00:00 GMT",
+   "words": 1038,
+   "maxSim": 0.39157194234338377,
+   "allSents": [
+    {
+     "text": "Trump thumped in US midterms - 'failed lame-duck president'",
+     "entail": 0.0004114667108258746,
+     "contradict": 0.9881290025253848,
+     "sim": 0.39157194234338377
+    }
+   ]
+  },
+  {
+   "support": 0.04152679063956202,
+   "refute": 0.007607044694087647,
+   "stance": "neutral",
+   "quote": "Republicans have found themselves playing defence in once-reliable red states where Trump won by double digits against his Democrat rival Kamala Harris in 2024.Article continues belowIn a bid to stave off the worst outcomes, Trump opted not to challenge Democrats in their strongholds as he did when holding a rally in New York City in 2024, and instead has flown to multiple Republican held states in the southern US.",
+   "quoteProb": 0.0553690541860827,
+   "supQuote": "Republicans have found themselves playing defence in once-reliable red states where Trump won by double digits against his Democrat rival Kamala Harris in 2024.Article continues belowIn a bid to stave off the worst outcomes, Trump opted not to challenge Democrats in their strongholds as he did when holding a rally in New York City in 2024, and instead has flown to multiple Republican held states in the southern US.",
+   "refQuote": "Republicans have found themselves playing defence in once-reliable red states where Trump won by double digits against his Democrat rival Kamala Harris in 2024.Article continues belowIn a bid to stave off the worst outcomes, Trump opted not to challenge Democrats in their strongholds as he did when holding a rally in New York City in 2024, and instead has flown to multiple Republican held states in the southern US.",
+   "read": true,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Donald Trump struggles to keep eye open at rally before blasting health concerns",
+   "url": "https://www.mirror.co.uk/news/us-news/donald-trump-struggles-keep-eye-37830364",
+   "date": "Mon, 02 Nov 2026 02:02:00 GMT",
+   "words": 453,
+   "maxSim": 0.4936586183903624,
+   "allSents": [
+    {
+     "text": "Republicans have found themselves playing defence in once-reliable red states where Trump won by double digits against his Democrat rival Kamala Harris in 2024.Article continues belowIn a bid to stave off the worst outcomes, Trump opted not to challenge Democrats in their strongholds as he did when holding a rally in New York City in 2024, and instead has flown to multiple Republican held states in the southern US.",
+     "entail": 0.10006871435004189,
+     "contradict": 0.041309733254964016,
+     "sim": 0.4936586183903624
+    }
+   ]
+  },
+  {
+   "support": 0.000018412020876524948,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "'Trump has cost us': After midterm losses, MAGA asks if it's over.",
+   "quoteProb": 0.00002454936116869993,
+   "supQuote": "'Trump has cost us': After midterm losses, MAGA asks if it's over.",
+   "refQuote": "'Trump has cost us': After midterm losses, MAGA asks if it's over.",
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "'Trump has cost us': After midterm losses, MAGA asks if it's over",
+   "url": "https://uk.news.yahoo.com/trump-cost-us-midterm-losses-110625474.html",
+   "date": "Sun, 08 Nov 2026 01:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.33847438742833424,
+   "allSents": [
+    {
+     "text": "'Trump has cost us': After midterm losses, MAGA asks if it's over.",
+     "entail": 0.0002233245798922646,
+     "contradict": 0.9947176345960664,
+     "sim": 0.33847438742833424
+    }
+   ]
+  },
+  {
+   "support": 0.00015150559254573597,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Democrats win big in US midterm elections: What it means for President Trump",
+   "quoteProb": 0.00020200745672764795,
+   "supQuote": "Democrats win big in US midterm elections: What it means for President Trump",
+   "refQuote": "Democrats win big in US midterm elections: What it means for President Trump",
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Democrats win big in US midterm elections: What it means for President Trump",
+   "url": "https://www.bbc.co.uk/newsround/articles/c98rz6j8pd10o",
+   "date": "Tue, 03 Nov 2026 23:53:00 GMT",
+   "words": 909,
+   "maxSim": 0.41982308495466336,
+   "allSents": [
+    {
+     "text": "Democrats win big in US midterm elections: What it means for President Trump",
+     "entail": 0.0005900583337628808,
+     "contradict": 0.989179440761912,
+     "sim": 0.41982308495466336
+    }
+   ]
+  },
+  {
+   "support": 0.019447735467604612,
+   "refute": 0.000731038508618419,
+   "stance": "neutral",
+   "quote": "Donald Trump took the office of the President of the United States in January 2025, and in the less than two years since, his personal wealth has ballooned by $4.1 billion – largely thanks to cryptocurrency ventures.Forbes now estimates his net worth to be approximately $6.4 billion, a significant leap from $2.3 billion in 2024.",
+   "quoteProb": 0.024397179119648834,
+   "supQuote": "Donald Trump took the office of the President of the United States in January 2025, and in the less than two years since, his personal wealth has ballooned by $4.1 billion – largely thanks to cryptocurrency ventures.Forbes now estimates his net worth to be approximately $6.4 billion, a significant leap from $2.3 billion in 2024.",
+   "refQuote": "Donald Trump took the office of the President of the United States in January 2025, and in the less than two years since, his personal wealth has ballooned by $4.1 billion – largely thanks to cryptocurrency ventures.Forbes now estimates his net worth to be approximately $6.4 billion, a significant leap from $2.3 billion in 2024.",
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Hello!",
+   "title": "The wild way President Trump increased his net worth by $4billion since taking office in 2025",
+   "url": "https://www.hellomagazine.com/celebrities/914540/wild-way-president-trumps-net-worth-has-grown-by-4billion-in-2-years/",
+   "date": "Thu, 23 Jul 2026 18:20:00 GMT",
+   "words": 625,
+   "maxSim": 0.43205289689655824,
+   "allSents": [
+    {
+     "text": "Donald Trump took the office of the President of the United States in January 2025, and in the less than two years since, his personal wealth has ballooned by $4.1 billion – largely thanks to cryptocurrency ventures.Forbes now estimates his net worth to be approximately $6.4 billion, a significant leap from $2.3 billion in 2024.",
+     "entail": 0.0646635771918431,
+     "contradict": 0.02426100596039014,
+     "sim": 0.43205289689655824
+    },
+    {
+     "text": "The wild way President Trump increased his net worth by $4billion since taking office in 2025",
+     "entail": 0.021537623162196463,
+     "contradict": 0.03453989609241869,
+     "sim": 0.3747432326627731
+    }
+   ]
+  },
+  {
+   "support": 0.0009188043464184631,
+   "refute": 0.34361724957850925,
+   "stance": "neutral",
+   "quote": "Donald Trump won the presidency five months ago by about one point.",
+   "quoteProb": 0.44207704705178846,
+   "supQuote": "Donald Trump won the presidency five months ago by about one point.",
+   "refQuote": "Donald Trump won the presidency five months ago by about one point.",
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "IBTimes UK",
+   "title": "CNN Data Expert Says Trump Would Lose to Kamala Harris by Eight Points if 2024 US Elections Repeated This Year",
+   "url": "https://www.ibtimes.co.uk/harris-leads-trump-2024-rematch-1780005",
+   "date": "Wed, 18 Feb 2026 07:09:00 GMT",
+   "words": 789,
+   "maxSim": 0.5567720334617849,
+   "allSents": [
+    {
+     "text": "Donald Trump won the presidency five months ago by about one point.",
+     "entail": 0.0015358334866166926,
+     "contradict": 0.9696654407978247,
+     "sim": 0.5567720334617849
+    },
+    {
+     "text": "CNN Data Expert Says Trump Would Lose to Kamala Harris by Eight Points if 2024 US Elections Repeated This Year",
+     "entail": 0.000565051097596843,
+     "contradict": 0.9937014989265613,
+     "sim": 0.43456308273987115
+    },
+    {
+     "text": "Within the weighted sample of confirmed 2024 Trump voters, Harris now leads by what Enten described as a meaningful margin.",
+     "entail": 0.0015608855662923057,
+     "contradict": 0.9851248079572961,
+     "sim": 0.36614759272794706
+    }
+   ]
+  },
+  {
+   "support": 0.0011935811677126764,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Vice-President's JD Vance's reflection on where the midterms went wrong for Republicans has been interpreted as him paving the way for a 2028 run.The results of Tuesday's election and the historic size of Democratic gains could shape the White House race in several ways.",
+   "quoteProb": 0.0014304483310377879,
+   "supQuote": "Vice-President's JD Vance's reflection on where the midterms went wrong for Republicans has been interpreted as him paving the way for a 2028 run.The results of Tuesday's election and the historic size of Democratic gains could shape the White House race in several ways.",
+   "refQuote": "\"That is my fervent prayer, and that is my commitment to you.\"Florida Governor Ron DeSantis, who abandoned his 2024 presidential run after being trounced by Trump early on, was similarly critical and pointed to Republican victories in Florida as a sign of what can be accomplished.Former New Jersey Governor Chris Christie was blunt in his assessment: \"The Trump era is over.\"3.",
+   "read": true,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Four things we learned from midterms about 2028 White House race",
+   "url": "https://www.bbc.com/news/articles/cq1m41n3v7mmo?at_link_type=web_link&at_link_origin=BBC_News&at_link_id=58E87462-DA29-11F1-9B19-9CDB7B7B9426&at_bbc_team=editorial&at_campaign_type=owned&at_ptr_name=facebook_page&at_format=link",
+   "date": "Fri, 06 Nov 2026 08:00:00 GMT",
+   "words": 1149,
+   "maxSim": 0.4108519780152735,
+   "allSents": [
+    {
+     "text": "\"That is my fervent prayer, and that is my commitment to you.\"Florida Governor Ron DeSantis, who abandoned his 2024 presidential run after being trounced by Trump early on, was similarly critical and pointed to Republican victories in Florida as a sign of what can be accomplished.Former New Jersey Governor Chris Christie was blunt in his assessment: \"The Trump era is over.\"3.",
+     "entail": 0.0005642726909387458,
+     "contradict": 0.9886274184396917,
+     "sim": 0.4108519780152735
+    },
+    {
+     "text": "Vice-President's JD Vance's reflection on where the midterms went wrong for Republicans has been interpreted as him paving the way for a 2028 run.The results of Tuesday's election and the historic size of Democratic gains could shape the White House race in several ways.",
+     "entail": 0.0073745097504168905,
+     "contradict": 0.06313048633180447,
+     "sim": 0.36789019647508403
+    },
+    {
+     "text": "Four things we learned from midterms about 2028 White House race",
+     "entail": 0.0038487080323823235,
+     "contradict": 0.27774170336526854,
+     "sim": 0.3439219825941002
+    }
+   ]
+  },
+  {
+   "support": 0.10236382514974407,
+   "refute": 0.025580185544373885,
+   "stance": "neutral",
+   "quote": "The Democrats would need to win three of those seats, plus the five classed as likely or leaning Democratic, to hit 51 and take control of the Senate.But winning a majority is no easy task for the Democrats, especially since all but one of the toss-up seats are in states that Trump won by double-digits in 2024.",
+   "quoteProb": 0.13604478476389806,
+   "supQuote": "The Democrats would need to win three of those seats, plus the five classed as likely or leaning Democratic, to hit 51 and take control of the Senate.But winning a majority is no easy task for the Democrats, especially since all but one of the toss-up seats are in states that Trump won by double-digits in 2024.",
+   "refQuote": "3 November 2026Mike HillsVisual Journalism teamBBCAmericans are heading to the polls in the midterm elections to decide how the rest of Donald Trump's presidency will play out.Thousands of races are taking place across the US, at different levels of government.",
+   "read": true,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Who will win the midterms? How the US elections will be won and lost",
+   "url": "https://www.bbc.com/news/articles/cr20wlp09gn3o?tblci=GiD1tFFNH-r-bulyXzVS-mm-BVNR3nb6Ojb3DSX9l1ZrFSCN1Vco8LLTnsia6-lVMO-ISg",
+   "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+   "words": 1210,
+   "maxSim": 0.45178556835574385,
+   "allSents": [
+    {
+     "text": "3 November 2026Mike HillsVisual Journalism teamBBCAmericans are heading to the polls in the midterm elections to decide how the rest of Donald Trump's presidency will play out.Thousands of races are taking place across the US, at different levels of government.",
+     "entail": 0.0030459497075845227,
+     "contradict": 0.3219094308219457,
+     "sim": 0.45178556835574385
+    },
+    {
+     "text": "Republicans spent $200m more than the Democrats and outspent them in nearly all of the Senate races classed as toss-ups.Trump will be hoping this late messaging blitz can help convince Republicans to get out and vote in November, boosting turnout and limiting the damage done to him and his party.Whatever the result, attention will quickly turn to the next presidential election in 2028.",
+     "entail": 0.0023766004604194213,
+     "contradict": 0.09464463914256337,
+     "sim": 0.40869094272578516
+    },
+    {
+     "text": "The Democrats would need to win three of those seats, plus the five classed as likely or leaning Democratic, to hit 51 and take control of the Senate.But winning a majority is no easy task for the Democrats, especially since all but one of the toss-up seats are in states that Trump won by double-digits in 2024.",
+     "entail": 0.6084275696513278,
+     "contradict": 0.005926838172858988,
+     "sim": 0.3782602187054927
+    },
+    {
+     "text": "Who will win the midterms? How the US elections will be won and lost",
+     "entail": 0.0005762400959419639,
+     "contradict": 0.9848907440151259,
+     "sim": 0.37632560770807044
+    }
+   ]
+  },
+  {
+   "support": 0.00016993860830619503,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Donald Trump: US President wins Bedminster Senior Club Championship and taunts opponents in Truth Social post.",
+   "quoteProb": 0.0002265848110749267,
+   "supQuote": "Donald Trump: US President wins Bedminster Senior Club Championship and taunts opponents in Truth Social post.",
+   "refQuote": "Donald Trump: US President wins Bedminster Senior Club Championship and taunts opponents in Truth Social post.",
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "Donald Trump: US President wins Bedminster Senior Club Championship and taunts opponents in Truth Social post",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV20yNHFYdFMwRy1mcUJBMi1laHc3Ykx2UTdzeDVjZVEwWExwT2ZwX0cyTEJFb2hCNzVLU0p2djZfMS16QURQaXZOWTJTNDJBZnFhNUFONXhrQUhFblpWNHJaSVVUZHFCbnkwWkhVWmw4N3pmSXFxdDlPbmduTzBvQnJrNXM3RkZfeTM0QUJkaVJmeXM4OURyeVR5S256eEl1amxHVmo3U2lWbWNselhYQkhzRXdmT20xTVY1bWZKbVU3ZThZdDBhZmlBWGZ2MkdzUGU3YlZ3S2N0VXE0UjEtaEp2VlBPQlY3?oc=5",
+   "date": "Mon, 03 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.39859848181147234,
+   "allSents": [
+    {
+     "text": "Donald Trump: US President wins Bedminster Senior Club Championship and taunts opponents in Truth Social post.",
+     "entail": 0.0008043195231733975,
+     "contradict": 0.9201884695913358,
+     "sim": 0.39859848181147234
+    }
+   ]
+  },
+  {
+   "support": 0.1908327947079287,
+   "refute": 0.00006023766040073311,
+   "stance": "neutral",
+   "quote": "Now They Could Sink Him. *This article by [Sugeyry Romina Gándara](https://www.sinembargo.mx/author/sugeyry_gandara/) originally appeared in the [November 2, 2026 edition of SinEmbargo](https://www.sinembargo.mx/4895773/los-latinos-llevaron-al-poder-a-trump-el-los-traiciono-ahora-ellos-podrian-hundirlo/), an independent Mexican digital news outlet.* **Mexico City, November 2 (SinEmbargo).— [Donald Trump won over in 2024]…",
+   "quoteProb": 0.25444372627723827,
+   "supQuote": "Now They Could Sink Him. *This article by [Sugeyry Romina Gándara](https://www.sinembargo.mx/author/sugeyry_gandara/) originally appeared in the [November 2, 2026 edition of SinEmbargo](https://www.sinembargo.mx/4895773/los-latinos-llevaron-al-poder-a-trump-el-los-traiciono-ahora-ellos-podrian-hundirlo/), an independent Mexican digital news outlet.* **Mexico City, November 2 (SinEmbargo).— [Donald Trump won over in 2024]…",
+   "refQuote": "Now They Could Sink Him. *This article by [Sugeyry Romina Gándara](https://www.sinembargo.mx/author/sugeyry_gandara/) originally appeared in the [November 2, 2026 edition of SinEmbargo](https://www.sinembargo.mx/4895773/los-latinos-llevaron-al-poder-a-trump-el-los-traiciono-ahora-ellos-podrian-hundirlo/), an independent Mexican digital news outlet.* **Mexico City, November 2 (SinEmbargo).— [Donald Trump won over in 2024]…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!latam",
+   "title": "Latinos Brought Trump to Power. He Betrayed Them. Now They Could Sink Him",
+   "url": "https://news.abolish.capital/post/90429",
+   "date": "2026-11-03T17:57:26.954346Z",
+   "score": 12,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.43213540731158506,
+   "allSents": [
+    {
+     "text": "Now They Could Sink Him. *This article by [Sugeyry Romina Gándara](https://www.sinembargo.mx/author/sugeyry_gandara/) originally appeared in the [November 2, 2026 edition of SinEmbargo](https://www.sinembargo.mx/4895773/los-latinos-llevaron-al-poder-a-trump-el-los-traiciono-ahora-ellos-podrian-hundirlo/), an independent Mexican digital news outlet.* **Mexico City, November 2 (SinEmbargo).— [Donald Trump won over in 2024]…",
+     "entail": 0.673970028238036,
+     "contradict": 0.0019855175472594864,
+     "sim": 0.43213540731158506
+    }
+   ]
+  },
+  {
+   "support": 0.0005350820567574731,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "With Trump in Office, 'Corruption' Becomes Key Issue for Midterm Voters. ![](https://www.commondreams.org/media-library/us-politics-vote.jpg?id=68563922&width=1200&height=400&coordinates=0%2C897%2C0%2C770) As US voters contend with an affordability crisis under President Donald Trump and a Congress controlled by his Republican Party, polling [released](https://www.theguardian.com/us-news/2026/oct/30/government-corruption-us-midterm-poll) Friday …",
+   "quoteProb": 0.0007134427423432974,
+   "supQuote": "With Trump in Office, 'Corruption' Becomes Key Issue for Midterm Voters. ![](https://www.commondreams.org/media-library/us-politics-vote.jpg?id=68563922&width=1200&height=400&coordinates=0%2C897%2C0%2C770) As US voters contend with an affordability crisis under President Donald Trump and a Congress controlled by his Republican Party, polling [released](https://www.theguardian.com/us-news/2026/oct/30/government-corruption-us-midterm-poll) Friday …",
+   "refQuote": "With Trump in Office, 'Corruption' Becomes Key Issue for Midterm Voters. ![](https://www.commondreams.org/media-library/us-politics-vote.jpg?id=68563922&width=1200&height=400&coordinates=0%2C897%2C0%2C770) As US voters contend with an affordability crisis under President Donald Trump and a Congress controlled by his Republican Party, polling [released](https://www.theguardian.com/us-news/2026/oct/30/government-corruption-us-midterm-poll) Friday …",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!pravda_news",
+   "title": "With Trump in Office, 'Corruption' Becomes Key Issue for Midterm Voters",
+   "url": "https://news.abolish.capital/post/89861",
+   "date": "2026-10-30T21:53:01.903840Z",
+   "score": 28,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.37773681655088975,
+   "allSents": [
+    {
+     "text": "With Trump in Office, 'Corruption' Becomes Key Issue for Midterm Voters. ![](https://www.commondreams.org/media-library/us-politics-vote.jpg?id=68563922&width=1200&height=400&coordinates=0%2C897%2C0%2C770) As US voters contend with an affordability crisis under President Donald Trump and a Congress controlled by his Republican Party, polling [released](https://www.theguardian.com/us-news/2026/oct/30/government-corruption-us-midterm-poll) Friday …",
+     "entail": 0.0032121840190958524,
+     "contradict": 0.14925619617306973,
+     "sim": 0.37773681655088975
+    }
+   ]
+  },
+  {
+   "support": 0.0039610217215492365,
+   "refute": 0.0010926388128142568,
+   "stance": "neutral",
+   "quote": "Elections Analyst Says Trump Has 'Uniquely Hurt' His Own Voters Ahead of 2026. ![](https://www.commondreams.org/media-library/a-banner-from-us-president-donald-trump-s-2024-campaign-hangs-on-a-barn-door-on-may-30-2026-in-sioux-rapids-iowa.jpg?id=67739075&width=5000&height=3333&coordinates=0%2C0%2C0%2C0) President Donald Trump's economic policies have hurt his own voters to such an extent that it's creating opportunities for Democrats in unexpect…",
+   "quoteProb": 0.005281362295398982,
+   "supQuote": "Elections Analyst Says Trump Has 'Uniquely Hurt' His Own Voters Ahead of 2026. ![](https://www.commondreams.org/media-library/a-banner-from-us-president-donald-trump-s-2024-campaign-hangs-on-a-barn-door-on-may-30-2026-in-sioux-rapids-iowa.jpg?id=67739075&width=5000&height=3333&coordinates=0%2C0%2C0%2C0) President Donald Trump's economic policies have hurt his own voters to such an extent that it's creating opportunities for Democrats in unexpect…",
+   "refQuote": "Elections Analyst Says Trump Has 'Uniquely Hurt' His Own Voters Ahead of 2026. ![](https://www.commondreams.org/media-library/a-banner-from-us-president-donald-trump-s-2024-campaign-hangs-on-a-barn-door-on-may-30-2026-in-sioux-rapids-iowa.jpg?id=67739075&width=5000&height=3333&coordinates=0%2C0%2C0%2C0) President Donald Trump's economic policies have hurt his own voters to such an extent that it's creating opportunities for Democrats in unexpect…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!pravda_news",
+   "title": "Elections Analyst Says Trump Has 'Uniquely Hurt' His Own Voters Ahead of 2026",
+   "url": "https://news.abolish.capital/post/77175",
+   "date": "2026-09-08T16:30:02.268007Z",
+   "score": 5,
+   "numComments": 3,
+   "words": 0,
+   "maxSim": 0.4760719494324653,
+   "allSents": [
+    {
+     "text": "Elections Analyst Says Trump Has 'Uniquely Hurt' His Own Voters Ahead of 2026. ![](https://www.commondreams.org/media-library/a-banner-from-us-president-donald-trump-s-2024-campaign-hangs-on-a-barn-door-on-may-30-2026-in-sioux-rapids-iowa.jpg?id=67739075&width=5000&height=3333&coordinates=0%2C0%2C0%2C0) President Donald Trump's economic policies have hurt his own voters to such an extent that it's creating opportunities for Democrats in unexpect…",
+     "entail": 0.010498417319441625,
+     "contradict": 0.007794548424825236,
+     "sim": 0.4760719494324653
+    }
+   ]
+  },
+  {
+   "support": 0.000022938696361871076,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Donald Trump Race Car Go ZHOOOOM ZHOOOOOOM!. > Washington DC just hosted its first racing event.",
+   "quoteProb": 0.00003058492848249477,
+   "supQuote": "Donald Trump Race Car Go ZHOOOOM ZHOOOOOOM!. > Washington DC just hosted its first racing event.",
+   "refQuote": "Donald Trump Race Car Go ZHOOOOM ZHOOOOOOM!. > Washington DC just hosted its first racing event.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!political_weirdos",
+   "title": "Donald Trump Race Car Go ZHOOOOM ZHOOOOOOM!",
+   "url": "https://lemmy.world/post/51063089",
+   "date": "2026-08-24T17:46:48.959076Z",
+   "score": 16,
+   "numComments": 3,
+   "words": 0,
+   "maxSim": 0.34569860835912414,
+   "allSents": [
+    {
+     "text": "Donald Trump Race Car Go ZHOOOOM ZHOOOOOOM!. > Washington DC just hosted its first racing event.",
+     "entail": 0.00023424619158530396,
+     "contradict": 0.9861861229426778,
+     "sim": 0.34569860835912414
+    }
+   ]
+  },
+  {
+   "support": 0.026508492858620572,
+   "refute": 0.00029229126955558827,
+   "stance": "neutral",
+   "quote": "In 2024, the voters who knew the least about politics were some of Donald Trump’s strongest supporters.",
+   "quoteProb": 0.03534465714482743,
+   "supQuote": "In 2024, the voters who knew the least about politics were some of Donald Trump’s strongest supporters.",
+   "refQuote": "In 2024, the voters who knew the least about politics were some of Donald Trump’s strongest supporters.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!usa",
+   "title": "Comment in !usa",
+   "url": "https://lemmy.ml/comment/28505998",
+   "date": "2026-10-23T23:34:58.611996Z",
+   "score": 3,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5031798471512313,
+   "allSents": [
+    {
+     "text": "In 2024, the voters who knew the least about politics were some of Donald Trump’s strongest supporters.",
+     "entail": 0.06088512307759471,
+     "contradict": 0.001405586951965258,
+     "sim": 0.5031798471512313
+    }
+   ]
+  },
+  {
+   "support": 0.0014565860128232227,
+   "refute": 0.1370073383052529,
+   "stance": "neutral",
+   "quote": "Comment in !politics. Vomit trigger warning: Newsmax Trump Snubbed for Nobel Prize, but Case Growing for 2026 By Sandy Fitzgerald | Friday, 10 October 2025 09:19 AM EDT Despite President Donald Trump's unrelenting work to stop overseas wars and his fight to preserve democracy in the United States — including coming under bullet fire while running for the White House in 2024 — the Nobel Peace Prize has gone elsewhere once again, this time to Vene…",
+   "quoteProb": 0.18267645107367056,
+   "supQuote": "Comment in !politics. Vomit trigger warning: Newsmax Trump Snubbed for Nobel Prize, but Case Growing for 2026 By Sandy Fitzgerald | Friday, 10 October 2025 09:19 AM EDT Despite President Donald Trump's unrelenting work to stop overseas wars and his fight to preserve democracy in the United States — including coming under bullet fire while running for the White House in 2024 — the Nobel Peace Prize has gone elsewhere once again, this time to Vene…",
+   "refQuote": "Comment in !politics. Vomit trigger warning: Newsmax Trump Snubbed for Nobel Prize, but Case Growing for 2026 By Sandy Fitzgerald | Friday, 10 October 2025 09:19 AM EDT Despite President Donald Trump's unrelenting work to stop overseas wars and his fight to preserve democracy in the United States — including coming under bullet fire while running for the White House in 2024 — the Nobel Peace Prize has gone elsewhere once again, this time to Vene…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!politics",
+   "title": "Comment in !politics",
+   "url": "https://lemmy.world/comment/19869536",
+   "date": "2025-10-10T20:34:00.384417Z",
+   "score": 0,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4769290131391462,
+   "allSents": [
+    {
+     "text": "Comment in !politics. Vomit trigger warning: Newsmax Trump Snubbed for Nobel Prize, but Case Growing for 2026 By Sandy Fitzgerald | Friday, 10 October 2025 09:19 AM EDT Despite President Donald Trump's unrelenting work to stop overseas wars and his fight to preserve democracy in the United States — including coming under bullet fire while running for the White House in 2024 — the Nobel Peace Prize has gone elsewhere once again, this time to Vene…",
+     "entail": 0.0038418805783024443,
+     "contradict": 0.9626538789307926,
+     "sim": 0.4769290131391462
+    }
+   ]
+  },
+  {
+   "support": 0.003230071427932582,
+   "refute": 0.0025506035956301826,
+   "stance": "neutral",
+   "quote": "The full text of Michael Goldʼs “Trump tells Christians ‘you won’t have to vote anymore’ if he’s elected.” section is [here](https://www.nytimes.com/2024/07/27/us/politics/trump-votes-christians.html?smid=url-share): > In the closing minutes of his speech to a gathering of religious conservatives on Friday night, former President Donald J.",
+   "quoteProb": 0.004306761903910109,
+   "supQuote": "The full text of Michael Goldʼs “Trump tells Christians ‘you won’t have to vote anymore’ if he’s elected.” section is [here](https://www.nytimes.com/2024/07/27/us/politics/trump-votes-christians.html?smid=url-share): > In the closing minutes of his speech to a gathering of religious conservatives on Friday night, former President Donald J.",
+   "refQuote": "The full text of Michael Goldʼs “Trump tells Christians ‘you won’t have to vote anymore’ if he’s elected.” section is [here](https://www.nytimes.com/2024/07/27/us/politics/trump-votes-christians.html?smid=url-share): > In the closing minutes of his speech to a gathering of religious conservatives on Friday night, former President Donald J.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nyt_gift_articles",
+   "title": "Comment in !nyt_gift_articles",
+   "url": "https://sopuli.xyz/comment/10895801",
+   "date": "2024-07-28T03:11:53.686533Z",
+   "score": 2,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4282042605064924,
+   "allSents": [
+    {
+     "text": "The full text of Michael Goldʼs “Trump tells Christians ‘you won’t have to vote anymore’ if he’s elected.” section is [here](https://www.nytimes.com/2024/07/27/us/politics/trump-votes-christians.html?smid=url-share): > In the closing minutes of his speech to a gathering of religious conservatives on Friday night, former President Donald J.",
+     "entail": 0.011757539573282771,
+     "contradict": 0.12435507593215832,
+     "sim": 0.4282042605064924
+    }
+   ]
+  },
+  {
+   "support": 0.0002662592743752422,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "USISPF congratulates President-elect @realDonaldTrump on his election victory to become the 47th President of the United States of America. pic.twitter.com/0Q1RF6CWYi",
+   "quoteProb": 0.0002873594994225481,
+   "supQuote": "USISPF congratulates President-elect @realDonaldTrump on his election victory to become the 47th President of the United States of America. pic.twitter.com/0Q1RF6CWYi",
+   "refQuote": "USISPF congratulates President-elect @realDonaldTrump on his election victory to become the 47th President of the United States of America. pic.twitter.com/0Q1RF6CWYi",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@USISPForum: USISPF congratulates President-elect @realDonaldTrump on his election victory to become t…",
+   "url": "https://x.com/USISPForum/status/1854272052179386638",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.3634395643865916,
+   "allSents": [
+    {
+     "text": "USISPF congratulates President-elect @realDonaldTrump on his election victory to become the 47th President of the United States of America. pic.twitter.com/0Q1RF6CWYi",
+     "entail": 0.0015853801294251832,
+     "contradict": 0.9865947914666224,
+     "sim": 0.3634395643865916
+    },
+    {
+     "text": "@USISPForum: USISPF congratulates President-elect @realDonaldTrump on his election victory to become t….",
+     "entail": 0.001863500553774989,
+     "contradict": 0.91402021073309,
+     "sim": 0.33811939287475035
+    }
+   ]
+  },
+  {
+   "support": 0.00046642459684587964,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Congratulations to President @realDonaldTrump on his decisive victory.",
+   "quoteProb": 0.0006218994624611728,
+   "supQuote": "Congratulations to President @realDonaldTrump on his decisive victory.",
+   "refQuote": "Congratulations to President @realDonaldTrump on his decisive victory.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@sundarpichai: Congratulations to President @realDonaldTrump on his decisive victory. We are in a golden…",
+   "url": "https://x.com/sundarpichai/status/1854207788290850888",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.33893308155296614,
+   "allSents": [
+    {
+     "text": "Congratulations to President @realDonaldTrump on his decisive victory.",
+     "entail": 0.005590741939224368,
+     "contradict": 0.343118008938946,
+     "sim": 0.33893308155296614
+    }
+   ]
+  },
+  {
+   "support": 0.00022407586658394025,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Donald Trump is a very big leader and he has been elected there and he has got the vote of all… pic.twitter.com/WVRh9y0Cn4",
+   "quoteProb": 0.00029876782211192034,
+   "supQuote": "Donald Trump is a very big leader and he has been elected there and he has got the vote of all… pic.twitter.com/WVRh9y0Cn4",
+   "refQuote": "Donald Trump is a very big leader and he has been elected there and he has got the vote of all… pic.twitter.com/WVRh9y0Cn4",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@ANI: #WATCH | Mumbai: On #USElections2024, Union Minister Ramdas Athawale says, \"Donald Trump …",
+   "url": "https://x.com/ANI/status/1854138665007751677",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.3748929083887317,
+   "allSents": [
+    {
+     "text": "Donald Trump is a very big leader and he has been elected there and he has got the vote of all… pic.twitter.com/WVRh9y0Cn4",
+     "entail": 0.0013962435160937803,
+     "contradict": 0.6606409154298414,
+     "sim": 0.3748929083887317
+    }
+   ]
+  },
+  {
+   "support": 0.0009254098330204736,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Dear Donald and Melania Trump,Congratulations on history’s greatest comeback!Your historic return to the White House offers a new beginning for America and a powerful recommitment to the great alliance between Israel and America.This is a huge victory!",
+   "quoteProb": 0.0012338797773606316,
+   "supQuote": "Dear Donald and Melania Trump,Congratulations on history’s greatest comeback!Your historic return to the White House offers a new beginning for America and a powerful recommitment to the great alliance between Israel and America.This is a huge victory!",
+   "refQuote": "Dear Donald and Melania Trump,Congratulations on history’s greatest comeback!Your historic return to the White House offers a new beginning for America and a powerful recommitment to the great alliance between Israel and America.This is a huge victory!",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@netanyahu: Dear Donald and Melania Trump,Congratulations on history’s greatest comeback!Your histori…",
+   "url": "https://x.com/netanyahu/status/1854070348926328965",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.3684205447029183,
+   "allSents": [
+    {
+     "text": "Dear Donald and Melania Trump,Congratulations on history’s greatest comeback!Your historic return to the White House offers a new beginning for America and a powerful recommitment to the great alliance between Israel and America.This is a huge victory!",
+     "entail": 0.00631181648657353,
+     "contradict": 0.028513562047149176,
+     "sim": 0.3684205447029183
+    }
+   ]
+  },
+  {
+   "support": 0.00028339543443350407,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Congratulations to President-Elect @realDonaldTrump on his historic victory.",
+   "quoteProb": 0.0003778605792446721,
+   "supQuote": "Congratulations to President-Elect @realDonaldTrump on his historic victory.",
+   "refQuote": "Congratulations to President-Elect @realDonaldTrump on his historic victory.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@Israel_katz: Congratulations to President-Elect @realDonaldTrump on his historic victory. Together 🇮\ud83c…",
+   "url": "https://x.com/Israel_katz/status/1854076444743282851",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.3357093048718965,
+   "allSents": [
+    {
+     "text": "Congratulations to President-Elect @realDonaldTrump on his historic victory.",
+     "entail": 0.003703550186991121,
+     "contradict": 0.8749048307756888,
+     "sim": 0.3357093048718965
+    }
+   ]
+  },
+  {
+   "support": 0.00036460497428577205,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "I just congratulated @realDonaldTrump on his election as President of the United States.",
+   "quoteProb": 0.0004004091878374413,
+   "supQuote": "I just congratulated @realDonaldTrump on his election as President of the United States.",
+   "refQuote": "I just congratulated @realDonaldTrump on his election as President of the United States.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@SecGenNATO: I just congratulated @realDonaldTrump on his election as President of the United States. …",
+   "url": "https://x.com/SecGenNATO/status/1854073276688904323",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.35063297905866714,
+   "allSents": [
+    {
+     "text": "I just congratulated @realDonaldTrump on his election as President of the United States.",
+     "entail": 0.00276782481198122,
+     "contradict": 0.8692957273255725,
+     "sim": 0.35063297905866714
+    },
+    {
+     "text": "@SecGenNATO: I just congratulated @realDonaldTrump on his election as President of the United States. ….",
+     "entail": 0.0028548586422836456,
+     "contradict": 0.9300770546691159,
+     "sim": 0.3315312693376514
+    }
+   ]
+  },
+  {
+   "support": 0.00024288915728660283,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Congratulations to @realDonaldTrump on his impressive election victory!",
+   "quoteProb": 0.00032385220971547043,
+   "supQuote": "Congratulations to @realDonaldTrump on his impressive election victory!",
+   "refQuote": "Congratulations to @realDonaldTrump on his impressive election victory!",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@ZelenskyyUa: Congratulations to @realDonaldTrump on his impressive election victory! I recall our grea…",
+   "url": "https://x.com/ZelenskyyUa/status/1854073411904938032",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.33059775046288364,
+   "allSents": [
+    {
+     "text": "Congratulations to @realDonaldTrump on his impressive election victory!",
+     "entail": 0.0037044642722317386,
+     "contradict": 0.09184526806897751,
+     "sim": 0.33059775046288364
+    }
+   ]
+  },
+  {
+   "support": 0.001981523989199469,
+   "refute": 0.04793234293684209,
+   "stance": "neutral",
+   "quote": "Donald Trump is now our President-elect, chosen by the American people for such a time as this.",
+   "quoteProb": 0.06390979058245612,
+   "supQuote": "Donald Trump is now our President-elect, chos….",
+   "refQuote": "Donald Trump is now our President-elect, chosen by the American people for such a time as this.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@MikeJohnson: There is hope and morning in America again! Donald Trump is now our President-elect, chos…",
+   "url": "https://x.com/MikeJohnson/status/1854059412454822350",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.4451865274945157,
+   "allSents": [
+    {
+     "text": "Donald Trump is now our President-elect, chosen by the American people for such a time as this.",
+     "entail": 0.004363038829091969,
+     "contradict": 0.7612378156898236,
+     "sim": 0.4451865274945157
+    },
+    {
+     "text": "Donald Trump is now our President-elect, chos….",
+     "entail": 0.00735928178343926,
+     "contradict": 0.36937491169176057,
+     "sim": 0.3969605092341515
+    }
+   ]
+  },
+  {
+   "support": 0.006222362086538212,
+   "refute": 0.0003684530807068851,
+   "stance": "neutral",
+   "quote": "They voted for Donald Trump in 2024 and Scott Colom in 2026.",
+   "quoteProb": 0.00829648278205095,
+   "supQuote": "They voted for Donald Trump in 2024 and Scott Colom in 2026.",
+   "refQuote": "They voted for Donald Trump in 2024 and Scott Colom in 2026.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "They voted for Donald Trump in 2024 and Scott Colom in 2026. Here’s why",
+   "url": "https://www.reddit.com/r/politics/comments/1y4kt20/they_voted_for_donald_trump_in_2024_and_scott/",
+   "date": "2026-11-24T18:27:58.000Z",
+   "score": 0,
+   "numComments": 21,
+   "words": 0,
+   "maxSim": 0.5259756381239182,
+   "allSents": [
+    {
+     "text": "They voted for Donald Trump in 2024 and Scott Colom in 2026.",
+     "entail": 0.012849920450829715,
+     "contradict": 0.0013907086089957755,
+     "sim": 0.5259756381239182
+    }
+   ]
+  },
+  {
+   "support": 0.00013083346094012958,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Election Deniers Despair Because Even Donald Trump Isn’t Buying What They’re Selling.",
+   "quoteProb": 0.00017444461458683945,
+   "supQuote": "Election Deniers Despair Because Even Donald Trump Isn’t Buying What They’re Selling.",
+   "refQuote": "Election Deniers Despair Because Even Donald Trump Isn’t Buying What They’re Selling.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Election Deniers Despair Because Even Donald Trump Isn’t Buying What They’re Selling",
+   "url": "https://www.reddit.com/r/politics/comments/1y4a5nu/election_deniers_despair_because_even_donald/",
+   "date": "2026-11-24T10:42:42.000Z",
+   "score": 82,
+   "numComments": 10,
+   "words": 0,
+   "maxSim": 0.35259876133304974,
+   "allSents": [
+    {
+     "text": "Election Deniers Despair Because Even Donald Trump Isn’t Buying What They’re Selling.",
+     "entail": 0.0011607804738745873,
+     "contradict": 0.23997544994648481,
+     "sim": 0.35259876133304974
+    }
+   ]
+  },
+  {
+   "support": 0.001909562226711271,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Elon Musk says he is ‘not MAGA’ after spending millions on Trump and his allies - The tech billionaire spent over $250 million to help President Donald Trump return to the White House in 2024..",
+   "quoteProb": 0.002546082968948361,
+   "supQuote": "Elon Musk says he is ‘not MAGA’ after spending millions on Trump and his allies - The tech billionaire spent over $250 million to help President Donald Trump return to the White House in 2024..",
+   "refQuote": "Elon Musk says he is ‘not MAGA’ after spending millions on Trump and his allies - The tech billionaire spent over $250 million to help President Donald Trump return to the White House in 2024..",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Elon Musk says he is ‘not MAGA’ after spending millions on Trump and his allies - The tech billionaire spent over $250 million to help President Donald Trump return to the White House in 2024.",
+   "url": "https://www.reddit.com/r/politics/comments/1xzyfnl/elon_musk_says_he_is_not_maga_after_spending/",
+   "date": "2026-11-19T02:46:55.000Z",
+   "score": 173,
+   "numComments": 98,
+   "words": 0,
+   "maxSim": 0.3382792036856026,
+   "allSents": [
+    {
+     "text": "Elon Musk says he is ‘not MAGA’ after spending millions on Trump and his allies - The tech billionaire spent over $250 million to help President Donald Trump return to the White House in 2024..",
+     "entail": 0.023279717270270523,
+     "contradict": 0.010877235791192656,
+     "sim": 0.3382792036856026
+    }
+   ]
+  },
+  {
+   "support": 0.00006147118016043988,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Donald Trump questions falling gas prices after election drubbing.",
+   "quoteProb": 0.00008196157354725317,
+   "supQuote": "Donald Trump questions falling gas prices after election drubbing.",
+   "refQuote": "Donald Trump questions falling gas prices after election drubbing.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Donald Trump questions falling gas prices after election drubbing",
+   "url": "https://www.reddit.com/r/politics/comments/1xzf75t/donald_trump_questions_falling_gas_prices_after/",
+   "date": "2026-11-18T13:27:57.000Z",
+   "score": 1670,
+   "numComments": 186,
+   "words": 0,
+   "maxSim": 0.3777461720675517,
+   "allSents": [
+    {
+     "text": "Donald Trump questions falling gas prices after election drubbing.",
+     "entail": 0.00036897701814326737,
+     "contradict": 0.9789003288449961,
+     "sim": 0.3777461720675517
+    }
+   ]
+  },
+  {
+   "support": 0.000032176458888605634,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump’s Answer to Election Bloodbath Is Even More Renovations | Food and gas prices are still high, but Donald Trump wants more granite at the White House..",
+   "quoteProb": 0.00004290194518480751,
+   "supQuote": "Trump’s Answer to Election Bloodbath Is Even More Renovations | Food and gas prices are still high, but Donald Trump wants more granite at the White House..",
+   "refQuote": "Trump’s Answer to Election Bloodbath Is Even More Renovations | Food and gas prices are still high, but Donald Trump wants more granite at the White House..",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Trump’s Answer to Election Bloodbath Is Even More Renovations | Food and gas prices are still high, but Donald Trump wants more granite at the White House.",
+   "url": "https://www.reddit.com/r/politics/comments/1xyxunx/trumps_answer_to_election_bloodbath_is_even_more/",
+   "date": "2026-11-17T22:10:04.000Z",
+   "score": 260,
+   "numComments": 47,
+   "words": 0,
+   "maxSim": 0.33020580013991585,
+   "allSents": [
+    {
+     "text": "Trump’s Answer to Election Bloodbath Is Even More Renovations | Food and gas prices are still high, but Donald Trump wants more granite at the White House..",
+     "entail": 0.0004971124997559642,
+     "contradict": 0.9206984199562008,
+     "sim": 0.33020580013991585
+    }
+   ]
+  },
+  {
+   "support": 0.000057522671269284416,
+   "refute": 0.02182810760428376,
+   "stance": "neutral",
+   "quote": "Donald Trump Torched For Declaring US Has 'Won' War In Iran.",
+   "quoteProb": 0.029104143472378347,
+   "supQuote": "Donald Trump Torched For Declaring US Has 'Won' War In Iran.",
+   "refQuote": "Donald Trump Torched For Declaring US Has 'Won' War In Iran.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Donald Trump Torched For Declaring US Has 'Won' War In Iran",
+   "url": "https://www.reddit.com/r/politics/comments/1xu7svt/donald_trump_torched_for_declaring_us_has_won_war/",
+   "date": "2026-11-12T08:50:36.000Z",
+   "score": 227,
+   "numComments": 55,
+   "words": 0,
+   "maxSim": 0.4287739798633687,
+   "allSents": [
+    {
+     "text": "Donald Trump Torched For Declaring US Has 'Won' War In Iran.",
+     "entail": 0.00020845758815159107,
+     "contradict": 0.9951291406726817,
+     "sim": 0.4287739798633687
+    }
+   ]
+  },
+  {
+   "support": 0.0004957420166821428,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "🇺🇸 Trump Urges Putin to Stop Military Aggression US President Donald Trump says he urged Russian President Vladimir Putin to stop military aggression across Europe and work toward peace in Ukraine. 📅 November 28, 2026 #Trump #USA #Russia #Ukraine #WorldNews. [removed]",
+   "quoteProb": 0.0006609893555761904,
+   "supQuote": "🇺🇸 Trump Urges Putin to Stop Military Aggression US President Donald Trump says he urged Russian President Vladimir Putin to stop military aggression across Europe and work toward peace in Ukraine. 📅 November 28, 2026 #Trump #USA #Russia #Ukraine #WorldNews. [removed]",
+   "refQuote": "🇺🇸 Trump Urges Putin to Stop Military Aggression US President Donald Trump says he urged Russian President Vladimir Putin to stop military aggression across Europe and work toward peace in Ukraine. 📅 November 28, 2026 #Trump #USA #Russia #Ukraine #WorldNews. [removed]",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/worldnews",
+   "title": "🇺🇸 Trump Urges Putin to Stop Military Aggression US President Donald Trump says he urged Russian President Vladimir Putin to stop military aggression across Europe and work toward peace in Ukraine. 📅 November 28, 2026 #Trump #USA #Russia #Ukraine #WorldNews",
+   "url": "https://www.reddit.com/r/worldnews/comments/1y7nqmv/trump_urges_putin_to_stop_military_aggression_us/",
+   "date": "2026-11-28T14:47:11.000Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.3795290324825226,
+   "allSents": [
+    {
+     "text": "🇺🇸 Trump Urges Putin to Stop Military Aggression US President Donald Trump says he urged Russian President Vladimir Putin to stop military aggression across Europe and work toward peace in Ukraine. 📅 November 28, 2026 #Trump #USA #Russia #Ukraine #WorldNews. [removed]",
+     "entail": 0.002908953714513093,
+     "contradict": 0.028199663405641152,
+     "sim": 0.3795290324825226
+    }
+   ]
+  },
+  {
+   "support": 0.0015183333132686618,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Donald Trump: Benjamin Netanyahu agreed to end $4 billion in US aid to Israel by end of 2026.",
+   "quoteProb": 0.002024444417691549,
+   "supQuote": "Donald Trump: Benjamin Netanyahu agreed to end $4 billion in US aid to Israel by end of 2026.",
+   "refQuote": "Donald Trump: Benjamin Netanyahu agreed to end $4 billion in US aid to Israel by end of 2026.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/worldnews",
+   "title": "Donald Trump: Benjamin Netanyahu agreed to end $4 billion in US aid to Israel by end of 2026",
+   "url": "https://www.reddit.com/r/worldnews/comments/1xmylr8/donald_trump_benjamin_netanyahu_agreed_to_end_4/",
+   "date": "2026-11-03T17:06:14.000Z",
+   "score": 0,
+   "numComments": 63,
+   "words": 0,
+   "maxSim": 0.33066569540477847,
+   "allSents": [
+    {
+     "text": "Donald Trump: Benjamin Netanyahu agreed to end $4 billion in US aid to Israel by end of 2026.",
+     "entail": 0.023105803955831096,
+     "contradict": 0.17200814376822568,
+     "sim": 0.33066569540477847
+    }
+   ]
+  },
+  {
+   "support": 0.000038499616472640146,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Donald Trump says US ‘will not be attacking Iran’ before midterm elections.",
+   "quoteProb": 0.00005133282196352019,
+   "supQuote": "Donald Trump says US ‘will not be attacking Iran’ before midterm elections.",
+   "refQuote": "Donald Trump says US ‘will not be attacking Iran’ before midterm elections.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/worldnews",
+   "title": "Donald Trump says US ‘will not be attacking Iran’ before midterm elections",
+   "url": "https://www.reddit.com/r/worldnews/comments/1x1soip/donald_trump_says_us_will_not_be_attacking_iran/",
+   "date": "2026-10-09T18:15:20.000Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.34650274614415033,
+   "allSents": [
+    {
+     "text": "Donald Trump says US ‘will not be attacking Iran’ before midterm elections.",
+     "entail": 0.00038635326248344804,
+     "contradict": 0.9918915648170741,
+     "sim": 0.34650274614415033
+    }
+   ]
+  },
+  {
+   "support": 0.00014798904326013886,
+   "refute": 0.04220104800761638,
+   "stance": "neutral",
+   "quote": "US President Donald Trump has offered every adult American $5,000 (£3,700) if Republicans win November's midterm elections.",
+   "quoteProb": 0.05626806401015517,
+   "supQuote": "US President Donald Trump has offered every adult American $5,000 (£3,700) if Republicans win November's midterm elections.",
+   "refQuote": "US President Donald Trump has offered every adult American $5,000 (£3,700) if Republicans win November's midterm elections.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/news",
+   "title": "US President Donald Trump has offered every adult American $5,000 (£3,700) if Republicans win November's midterm elections",
+   "url": "https://www.reddit.com/r/news/comments/1wd4e02/us_president_donald_trump_has_offered_every_adult/",
+   "date": "2026-09-11T03:10:27.000Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.4371705588756959,
+   "allSents": [
+    {
+     "text": "US President Donald Trump has offered every adult American $5,000 (£3,700) if Republicans win November's midterm elections.",
+     "entail": 0.0005034721305173202,
+     "contradict": 0.9831024910284057,
+     "sim": 0.4371705588756959
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Lol. Is that why America voted for more Republicans in 2022 and Donald Trump in 2024? How are people going to…",
+   "url": "https://www.reddit.com/r/politics/comments/1y8mstl/_/19tdrtegoqhb4/",
+   "date": "2026-11-29T19:57:40.000Z",
+   "score": 1,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5270247348639536,
+   "allSents": [
+    {
+     "text": "Is that why America voted for more Republicans in 2022 and Donald Trump in 2024?",
+     "entail": 0.02237034104395618,
+     "contradict": 0.002172281171007487,
+     "sim": 0.5270247348639536
+    },
+    {
+     "text": "Is that why America voted for more Republicans in 2022 and Donald Trump in 2024?",
+     "entail": 0.02237034104395618,
+     "contradict": 0.002172281171007487,
+     "sim": 0.5270247348639536
+    }
+   ]
+  },
+  {
+   "support": 0.00019329868349975208,
+   "refute": 0.12474136423211285,
+   "stance": "neutral",
+   "quote": "Nikki Haley won the 2024 republican primary in my county and donald only got 20% of the vote in the general.",
+   "quoteProb": 0.13828160377513976,
+   "supQuote": "Nikki Haley won the 2024 republican primary in my county and donald only got 20% of the vote in the general. ….",
+   "refQuote": "Nikki Haley won the 2024 republican primary in my county and donald only got 20% of the vote in the general.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Nikki Haley won the 2024 republican primary in my county and donald only got 20% of the vote in the general. …",
+   "url": "https://www.reddit.com/r/politics/comments/1y7wi0i/_/19tcmztnp006a/",
+   "date": "2026-11-29T04:42:27.000Z",
+   "score": 1,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4616139338028569,
+   "allSents": [
+    {
+     "text": "Nikki Haley won the 2024 republican primary in my county and donald only got 20% of the vote in the general.",
+     "entail": 0.00037408199280318066,
+     "contradict": 0.9968891989176443,
+     "sim": 0.4616139338028569
+    },
+    {
+     "text": "Nikki Haley won the 2024 republican primary in my county and donald only got 20% of the vote in the general. ….",
+     "entail": 0.0004820436798173069,
+     "contradict": 0.9964307246271001,
+     "sim": 0.4453265912593712
+    }
+   ]
+  },
+  {
+   "support": 0.0004120198661849708,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "If every president has to do that after being elected, then why has Donald Trump be…",
+   "quoteProb": 0.0005493598215799611,
+   "supQuote": "If every president has to do that after being elected, then why has Donald Trump be…",
+   "refQuote": "If every president has to do that after being elected, then why has Donald Trump be…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "> He wasn't tricked into, but forced to, s ince 1948 the US government has bowed down to Israel and obeyed th…",
+   "url": "https://www.reddit.com/r/politics/comments/1y7qc9u/_/19tch25yn4jlt/",
+   "date": "2026-11-29T02:29:23.000Z",
+   "score": 1,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.3327203014702068,
+   "allSents": [
+    {
+     "text": "If every president has to do that after being elected, then why has Donald Trump be…",
+     "entail": 0.005876349816888499,
+     "contradict": 0.45008025811288477,
+     "sim": 0.3327203014702068
+    }
+   ]
+  },
+  {
+   "support": 0.00009077617493363144,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Don, do us all a favor and just quiet quit being Donald Trump!",
+   "quoteProb": 0.00009129428959358246,
+   "supQuote": "Don, do us all a favor and just quiet quit being Donald Trump!",
+   "refQuote": "Don, do us all a favor and just quiet quit being Donald Trump!.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Don, do us all a favor and just quiet quit being Donald Trump!",
+   "url": "https://www.reddit.com/r/politics/comments/1y7qc9u/_/19tcaduksdow4/",
+   "date": "2026-11-28T23:59:43.000Z",
+   "score": 2,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.363575296709514,
+   "allSents": [
+    {
+     "text": "Don, do us all a favor and just quiet quit being Donald Trump!.",
+     "entail": 0.000491191428905266,
+     "contradict": 0.9819225885479902,
+     "sim": 0.363575296709514
+    },
+    {
+     "text": "Don, do us all a favor and just quiet quit being Donald Trump!",
+     "entail": 0.0005594857959458138,
+     "contradict": 0.9834426991951964,
+     "sim": 0.35711137188699693
+    }
+   ]
+  },
+  {
+   "support": 0.00041155258384489347,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Donald fucking Trump beat two women for a presidential run.",
+   "quoteProb": 0.00041155258384489347,
+   "supQuote": "Donald fucking Trump beat two women for a presidential run.",
+   "refQuote": "Donald fucking Trump beat two women for a presidential run.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Donald fucking Trump beat two women for a presidential run. The absolute worst possible candidate. I’d love f…",
+   "url": "https://www.reddit.com/r/politics/comments/1y7wi0i/_/19tc6ujbsnffp/",
+   "date": "2026-11-28T22:40:26.000Z",
+   "score": 0,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4169211534943147,
+   "allSents": [
+    {
+     "text": "Donald fucking Trump beat two women for a presidential run.",
+     "entail": 0.001231970435125042,
+     "contradict": 0.09068735741802623,
+     "sim": 0.4169211534943147
+    },
+    {
+     "text": "Donald fucking Trump beat two women for a presidential run.",
+     "entail": 0.001231970435125042,
+     "contradict": 0.09068735741802623,
+     "sim": 0.4169211534943147
+    }
+   ]
+  },
+  {
+   "support": 0.0004059529009930182,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "If you had bothered to vote in EVERY election you wouldn't have had Donald Trump.",
+   "quoteProb": 0.00044104609901923807,
+   "supQuote": "If you had bothered to vote in EVERY election you wouldn't have had Donald Trump.",
+   "refQuote": "If you had bothered to vote in EVERY election you wouldn't have had Donald Trump.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Guess what? If you had bothered to vote in EVERY election you wouldn't have had Donald Trump",
+   "url": "https://www.reddit.com/r/politics/comments/1y7px1n/_/19tc17au5ylep/",
+   "date": "2026-11-28T20:33:51.000Z",
+   "score": 2,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4124461608117536,
+   "allSents": [
+    {
+     "text": "If you had bothered to vote in EVERY election you wouldn't have had Donald Trump.",
+     "entail": 0.0013728004010306587,
+     "contradict": 0.05502387730024569,
+     "sim": 0.4124461608117536
+    },
+    {
+     "text": "If you had bothered to vote in EVERY election you wouldn't have had Donald Trump",
+     "entail": 0.0009475045321346346,
+     "contradict": 0.02243878849449538,
+     "sim": 0.4110661256500166
+    }
+   ]
+  },
+  {
+   "support": 0.016819926621813246,
+   "refute": 0.001003416534455642,
+   "stance": "neutral",
+   "quote": "After 2024, when nearly half of Latinos voted for Donald Trump, Republicans assumed that their party had built a lasting coalition.",
+   "quoteProb": 0.02242656882908433,
+   "supQuote": "After 2024, when nearly half of Latinos voted for Donald Trump, Republicans assumed that their party had built a lasting coalition.",
+   "refQuote": "After 2024, when nearly half of Latinos voted for Donald Trump, Republicans assumed that their party had built a lasting coalition.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Latinos upended this month’s midterms, voting in unprecedented numbers and in ways that redrew expectations a…",
+   "url": "https://www.reddit.com/r/politics/comments/1y7poih/_/19tbplvympn5u/",
+   "date": "2026-11-28T16:13:54.000Z",
+   "score": 1,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4604953183034429,
+   "allSents": [
+    {
+     "text": "After 2024, when nearly half of Latinos voted for Donald Trump, Republicans assumed that their party had built a lasting coalition.",
+     "entail": 0.048906716863473344,
+     "contradict": 0.009911432496337049,
+     "sim": 0.4604953183034429
+    }
+   ]
+  }
+ ]
+}

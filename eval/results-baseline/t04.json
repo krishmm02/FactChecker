@@ -1,0 +1,3553 @@
+{
+ "id": "t04",
+ "claim": "Did Argentina win the 2022 FIFA World Cup?",
+ "label": true,
+ "ms": 40061,
+ "verdict": "MOSTLY_TRUE",
+ "truth_score": 63,
+ "confidence": 60,
+ "counts": {
+  "read": 39,
+  "words": 27253,
+  "sentences": 297,
+  "supports": 12,
+  "refutes": 14,
+  "neutral": 61
+ },
+ "statement": "Argentina won the 2022 FIFA World Cup",
+ "units": [
+  {
+   "support": 0.00040305075577091234,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "World Cup winner Leandro Paredes collapsed during a live interview after Boca Juniors won the Copa Sudamericana amid extreme heat in Barranquilla, Colombia.",
+   "quoteProb": 0.0005065001097376786,
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Legit.ng on MSN",
+   "title": "Panic as Argentina World Cup winner Leandro Paredes collapses during live TV interview, video",
+   "url": "https://www.msn.com/en-xl/africa/nigeria/panic-as-argentina-world-cup-winner-leandro-paredes-collapses-during-live-tv-interview-video/ar-AA2hXLsl",
+   "date": "Sun, 22 Nov 2026 05:47:00 GMT",
+   "words": 0,
+   "maxSim": 0.36613432176060956,
+   "allSents": [
+    {
+     "text": "World Cup winner Leandro Paredes collapsed during a live interview after Boca Juniors won the Copa Sudamericana amid extreme heat in Barranquilla, Colombia.",
+     "entail": 0.002680530074079851,
+     "contradict": 0.4490387326456531,
+     "sim": 0.36613432176060956
+    },
+    {
+     "text": "Panic as Argentina World Cup winner Leandro Paredes collapses during live TV interview, video.",
+     "entail": 0.0010240478225169993,
+     "contradict": 0.06622974657977977,
+     "sim": 0.33168401137259984
+    }
+   ]
+  },
+  {
+   "support": 0.0009145384951358552,
+   "refute": 0.47727967243856484,
+   "stance": "refutes",
+   "quote": "The announcement comes after Argentina’s extra-time defeat to Spain in the 2026 World Cup final at MetLife Stadium in New Jersey.",
+   "quoteProb": 0.5015935543486137,
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Lionel Messi retires from Argentina after 2026 FIFA World Cup heartbreak: 5 iconic Albiceleste moments",
+   "url": "https://www.livemint.com/sports/football-news/lionel-messi-retires-from-argentina-after-2026-fifa-world-cup-heartbreak-5-iconic-albiceleste-moments-11788193427415.html",
+   "date": "Mon, 31 Aug 2026 08:24:00 GMT",
+   "words": 716,
+   "maxSim": 0.5716781961292898,
+   "allSents": [
+    {
+     "text": "The announcement comes after Argentina’s extra-time defeat to Spain in the 2026 World Cup final at MetLife Stadium in New Jersey.",
+     "entail": 0.000692348521711137,
+     "contradict": 0.9920876575847279,
+     "sim": 0.5716781961292898
+    },
+    {
+     "text": "Lionel Messi retires from Argentina after 2026 FIFA World Cup heartbreak: 5 iconic Albiceleste moments",
+     "entail": 0.0014740658159968596,
+     "contradict": 0.9551715011986509,
+     "sim": 0.5469943752093771
+    },
+    {
+     "text": "Argentina beat France on penalties after a final that swung both ways.",
+     "entail": 0.0008119194244123099,
+     "contradict": 0.013085150132513126,
+     "sim": 0.49127063825669276
+    },
+    {
+     "text": "The 2021 Copa America and the end of the droughtThe Maracanã finally gave Argentina peace.",
+     "entail": 0.0006998550752097272,
+     "contradict": 0.9441066467495293,
+     "sim": 0.48159871941599236
+    },
+    {
+     "text": "Argentina still won 2-1, but his first night in the senior side ended in tears on the bench.",
+     "entail": 0.0006603398175317509,
+     "contradict": 0.5334977867631233,
+     "sim": 0.4576357531156728
+    },
+    {
+     "text": "It was Messi’s second World Cup final defeat after 2014.",
+     "entail": 0.0005226117084357199,
+     "contradict": 0.9624648043586647,
+     "sim": 0.4164464228871191
+    },
+    {
+     "text": "Eternal glory at the 2022 World Cup in Qatar18 December 2022 at Lusail Stadium remains the high point.",
+     "entail": 0.0011671764260824165,
+     "contradict": 0.018742687387990134,
+     "sim": 0.40160800715483885
+    }
+   ]
+  },
+  {
+   "support": 0.0001665787533398106,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Argentina World Cup villain who was hit with huge ban collapses during live TV interview.",
+   "quoteProb": 0.0002221050044530808,
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Argentina World Cup villain who was hit with huge ban collapses during live TV interview",
+   "url": "https://www.mirror.co.uk/sport/football/news/leandro-paredes-argentina-boca-juniors-37903682?int_source=nba",
+   "date": "Sun, 22 Nov 2026 05:56:00 GMT",
+   "words": 0,
+   "maxSim": 0.40564949438879583,
+   "allSents": [
+    {
+     "text": "Argentina World Cup villain who was hit with huge ban collapses during live TV interview.",
+     "entail": 0.0007357986141656566,
+     "contradict": 0.9183173435195563,
+     "sim": 0.40564949438879583
+    }
+   ]
+  },
+  {
+   "support": 0.0005901872350441764,
+   "refute": 0.0044914756972125516,
+   "stance": "neutral",
+   "quote": "How many World Cups has Lionel Messi won?",
+   "quoteProb": 0.0059886342629500685,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sporting News",
+   "title": "How many World Cups has Lionel Messi won? Full history and how Argentina star compares to other legends",
+   "url": "https://www.sportingnews.com/us/soccer/news/how-many-world-cups-lionel-messi-won-history/d16a98d9a3e50c6be3d01164",
+   "date": "Sat, 28 Mar 2026 03:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4312126264783574,
+   "allSents": [
+    {
+     "text": "How many World Cups has Lionel Messi won?",
+     "entail": 0.0017849286752611524,
+     "contradict": 0.16022920966401538,
+     "sim": 0.4312126264783574
+    },
+    {
+     "text": "Full history and how Argentina star compares to other legends.",
+     "entail": 0.0012970839000813088,
+     "contradict": 0.730939298540985,
+     "sim": 0.39532659404795895
+    }
+   ]
+  },
+  {
+   "support": 0.0009521535964964684,
+   "refute": 0.0028907660962847366,
+   "stance": "neutral",
+   "quote": "Lionel Messi had crossed off virtually every item on his career checklist but one entering the 2022 FIFA World Cup in Qatar.",
+   "quoteProb": 0.003854354795046315,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Lionel Messi at the World Cup: History, results, stats",
+   "url": "https://www.espn.com/soccer/story/_/id/49085479/lionel-messi-world-cup-history-results-stats",
+   "date": "Sun, 19 Jul 2026 17:47:00 GMT",
+   "words": 0,
+   "maxSim": 0.4625019123586539,
+   "allSents": [
+    {
+     "text": "Lionel Messi had crossed off virtually every item on his career checklist but one entering the 2022 FIFA World Cup in Qatar.",
+     "entail": 0.0025793828145456795,
+     "contradict": 0.027205986139079135,
+     "sim": 0.4625019123586539
+    },
+    {
+     "text": "Lionel Messi at the World Cup: History, results, stats.",
+     "entail": 0.0014552747396943968,
+     "contradict": 0.6833674926947461,
+     "sim": 0.35191536197815193
+    }
+   ]
+  },
+  {
+   "support": 0.0002670432599650933,
+   "refute": 0.00015123286775207422,
+   "stance": "neutral",
+   "quote": "Defending champions Argentina will arrive looking to make history with a back-to-back title.",
+   "quoteProb": 0.00035605767995345775,
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "KENS",
+   "title": "Who won the last FIFA World Cup?",
+   "url": "https://www.kens5.com/article/sports/soccer/world-cup/who-won-last-world-cup/507-38e0e34c-dd9c-435f-ad9c-227eaa9f6d7a",
+   "date": "Wed, 15 Jul 2026 16:17:00 GMT",
+   "words": 0,
+   "maxSim": 0.4231282307323072,
+   "allSents": [
+    {
+     "text": "Defending champions Argentina will arrive looking to make history with a back-to-back title.",
+     "entail": 0.0010121171013546572,
+     "contradict": 0.019337814975116302,
+     "sim": 0.4231282307323072
+    }
+   ]
+  },
+  {
+   "support": 0.21855338711502748,
+   "refute": 0.46631361911515945,
+   "stance": "refutes",
+   "quote": "Published : 11 July 2026 • Updated : 11 July 2026, 15:10 Samsul Arefin Khan On July 11, 2021, Argentina ended a 28-year wait for a major international trophy by defeating Brazil 1-0 in the Copa America final at the Maracana Stadium.",
+   "quoteProb": 0.47589631866124454,
+   "read": true,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Daily Star",
+   "title": "Winning at a cost? How Argentina became football's most debated team",
+   "url": "https://www.thedailystar.net/sports/sports-special/fifa-world-cup-2026/news/winning-cost-how-argentina-became-footballs-most-debated-team-4221156",
+   "date": "Sat, 11 Jul 2026 08:10:00 GMT",
+   "words": 999,
+   "maxSim": 0.8079388564308473,
+   "allSents": [
+    {
+     "text": "Argentina followed it up by winning the Finalissima in 2022, the FIFA World Cup later that year and the Copa America in 2024.",
+     "entail": 0.2893704326174025,
+     "contradict": 0.08132202425765621,
+     "sim": 0.8079388564308473
+    },
+    {
+     "text": "They have now also reached the quarterfinals of the ongoing FIFA World Cup 2026.Yet, despite becoming one of the most successful national teams of recent times, Argentina arguably attracts more scrutiny than admiration.",
+     "entail": 0.004417281634684519,
+     "contradict": 0.4915441700674001,
+     "sim": 0.6870556668896545
+    },
+    {
+     "text": "During that streak, Argentina won the Copa America, lifted the Finalissima and completed the World Cup qualifiers without losing a match.Rather than derailing their campaign, the Saudi Arabia defeat became the turning point.",
+     "entail": 0.0005758728077580901,
+     "contradict": 0.01055963499199901,
+     "sim": 0.6278397430499228
+    },
+    {
+     "text": "Since Scaloni took charge in 2018, Argentina have lost only nine matches while winning 78 out of 101 matches.Among the greatest modern international teams?International football has witnessed several dominant eras over the past three decades.France won the 1998 World Cup and Euro 2000.",
+     "entail": 0.0020720232788744367,
+     "contradict": 0.07893095845484194,
+     "sim": 0.627389014026109
+    },
+    {
+     "text": "Argentina recovered to win the World Cup after defeating France in one of the greatest finals in the tournament's history.Their momentum did not stop there.",
+     "entail": 0.0013265235556398896,
+     "contradict": 0.0067332551762476,
+     "sim": 0.6072431148153185
+    },
+    {
+     "text": "Published : 11 July 2026 • Updated : 11 July 2026, 15:10 Samsul Arefin Khan On July 11, 2021, Argentina ended a 28-year wait for a major international trophy by defeating Brazil 1-0 in the Copa America final at the Maracana Stadium.",
+     "entail": 0.007240279957517497,
+     "contradict": 0.8158833526668975,
+     "sim": 0.594986896266116
+    },
+    {
+     "text": "Argentina went on to retain the Copa America, topped the South American World Cup qualifying table and have remained among the world's most consistent teams.",
+     "entail": 0.000634517391812331,
+     "contradict": 0.028135711960196225,
+     "sim": 0.5780437766533311
+    }
+   ]
+  },
+  {
+   "support": 0.013256671613569585,
+   "refute": 0.6231801928493395,
+   "stance": "refutes",
+   "quote": "Moments after Spain defeated Argentina in the FIFA World Cup 2026 final, the Argentine captain broke down during the medal ceremony as he collected his runners-up medal, bringing the curtain down on one of the greatest World Cup careers the game has ever seen.",
+   "quoteProb": 0.6918932098470347,
+   "read": true,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "Lionel Messi leaves FIFA World Cup in tears after Argentina’s final heartbreak- Watch",
+   "url": "https://www.financialexpress.com/sports/lionel-messi-leaves-fifa-world-cup-in-tears-after-argentina-final-heartbreak-watch/4296762/",
+   "date": "Thu, 16 Jul 2026 07:00:00 GMT",
+   "words": 563,
+   "maxSim": 0.6324846511020348,
+   "allSents": [
+    {
+     "text": "Moments after Spain defeated Argentina in the FIFA World Cup 2026 final, the Argentine captain broke down during the medal ceremony as he collected his runners-up medal, bringing the curtain down on one of the greatest World Cup careers the game has ever seen.",
+     "entail": 0.0013604380351879435,
+     "contradict": 0.9768609726753233,
+     "sim": 0.6324846511020348
+    },
+    {
+     "text": "It was not only Argentina’s attempt to retain the trophy they won in 2022 but also likely Messi’s last chance to lift football’s biggest prize.",
+     "entail": 0.017565178067441633,
+     "contradict": 0.001737757971058569,
+     "sim": 0.6312982505502626
+    },
+    {
+     "text": "Messi is crying. pic.twitter.com/qBx49Icx1g— Mukhtar (@I_amMukhtar) July 19, 2026 The defeat denied Argentina the chance to become the first nation since Brazil in 1962 to successfully defend the FIFA World Cup title.",
+     "entail": 0.003675208444242657,
+     "contradict": 0.2744046533207714,
+     "sim": 0.5996842172805289
+    },
+    {
+     "text": "Argentina's Lionel Messi walks across the pitch before the FIFA World Cup final match between Spain and Argentina in East Rutherford, N.J., near New York, Sunday, July 19, 2026.",
+     "entail": 0.0025525959611795435,
+     "contradict": 0.7829715747776566,
+     "sim": 0.5797916790177278
+    },
+    {
+     "text": "Instead, the tournament ended with Argentina applauding their captain as he left the World Cup stage one final time.",
+     "entail": 0.001291775326613452,
+     "contradict": 0.09115241516370477,
+     "sim": 0.54858803681859
+    },
+    {
+     "text": "Lionel Messi ended his FIFA World Cup journey in tears after Argentina's defeat to Spain in the 2026 final.",
+     "entail": 0.0007769780647716958,
+     "contradict": 0.9311874582179536,
+     "sim": 0.5273985853847633
+    },
+    {
+     "text": "Lionel Messi leaves FIFA World Cup in tears after Argentina’s final heartbreak- Watch",
+     "entail": 0.00037727443917808575,
+     "contradict": 0.9913339830455153,
+     "sim": 0.4995260197665804
+    }
+   ]
+  },
+  {
+   "support": 0.00035186274377421354,
+   "refute": 0.00032553754444069894,
+   "stance": "neutral",
+   "quote": "A look back at the 2022 FIFA World Cup final.",
+   "quoteProb": 0.0004691503250322847,
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CBS News",
+   "title": "A look back at the 2022 FIFA World Cup final",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUzN3M3lUdDUtOHFaM3d5QWN3SE1mS2gyR202SkYxZHc2Z1FmSXg3WmlWMXE4NlNqS05KNTUxS3BpSjdvZFRieDRPbFlucFhSaWZ2R2U2OXBrZFljTmhyT3hFd0Qyb3U1V3pqZnptUnRxNlpHVHh3eXJodWRuRnBtaEtKVFE?oc=5",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5616777186706853,
+   "allSents": [
+    {
+     "text": "A look back at the 2022 FIFA World Cup final.",
+     "entail": 0.0006274994087973704,
+     "contradict": 0.0009190931290963998,
+     "sim": 0.5616777186706853
+    }
+   ]
+  },
+  {
+   "support": 0.014559793225042387,
+   "refute": 0.1652538456434523,
+   "stance": "neutral",
+   "quote": "How many times have Argentina made the FIFA World Cup final?.",
+   "quoteProb": 0.20745230879621895,
+   "read": false,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "DAZN",
+   "title": "How many times have Argentina made the FIFA World Cup final?",
+   "url": "https://www.dazn.com/en-CA/news/soccer/fifa-world-cup-26-final-argentina-1978-1986-1990-2014-2022-2026/1fzs9wnpm90lp1mhugre9mdnn1",
+   "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.654842668954817,
+   "allSents": [
+    {
+     "text": "How many times have Argentina made the FIFA World Cup final?.",
+     "entail": 0.001329948857100603,
+     "contradict": 0.26501015729317756,
+     "sim": 0.654842668954817
+    },
+    {
+     "text": "It took a generation for the Argentines to make it back to a World Cup final, as the Lionel Messi-led squad earned runners-up medals in 2014.",
+     "entail": 0.0012047063267583958,
+     "contradict": 0.11173093772689856,
+     "sim": 0.52379879638971
+    },
+    {
+     "text": "Messi finally got the lift the famous trophy in 2022, ...",
+     "entail": 0.0407743248637535,
+     "contradict": 0.0009249169646177612,
+     "sim": 0.46283309395990774
+    }
+   ]
+  },
+  {
+   "support": 0.028919676329991078,
+   "refute": 0.3271817811743084,
+   "stance": "neutral",
+   "quote": "Mario Kempes won the Golden Boot as the tournament's stop scorer, scoring a brace in the final as Argentina beat the Netherlands, 3-1 in extra-time.Argentina would triumph again in 1986, this time with Diego Maradona as the Albiceleste continued their rivalry with Germany.",
+   "quoteProb": 0.3585473810319416,
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sporting News",
+   "title": "How many World Cups has Lionel Messi won? Full history and how Argentina star compares to other legends",
+   "url": "https://www.sportingnews.com/us/soccer/news/how-many-world-cups-lionel-messi-won-history/d16a98d9a3e50c6be3d01164",
+   "date": "Tue, 16 Jun 2026 07:00:00 GMT",
+   "words": 1667,
+   "maxSim": 0.7319596958074777,
+   "allSents": [
+    {
+     "text": "Then, he finally triumphed in 2022 at the age of 34 years old.YearGamesGoalsAssistsMinutes20063111222010501450201474169320184123602022773690MORE: Who has won the most World Cups as a player?How many World Cups has Argentina won?Argentina has won three FIFA World Cup titles in the nation's illustrious football history.The country's first World Cup championship came in 1978 on home soil, with Argentina hosting the tournament for the first time.",
+     "entail": 0.002105662244579116,
+     "contradict": 0.003842030311511358,
+     "sim": 0.7319596958074777
+    },
+    {
+     "text": "With the hosts being embarrassed 7-1 by Germany in the semifinals, the Selecao saw their bitter rivals Argentina reach the final instead, topping the Netherlands on penalties after a 0-0 semifinal draw.Argentina would return to the World Cup final with Messi eight years later when they reached the title match in 2022 in Qatar.",
+     "entail": 0.03737599201418135,
+     "contradict": 0.015183724741291814,
+     "sim": 0.6603739336467326
+    },
+    {
+     "text": "Mario Kempes won the Golden Boot as the tournament's stop scorer, scoring a brace in the final as Argentina beat the Netherlands, 3-1 in extra-time.Argentina would triumph again in 1986, this time with Diego Maradona as the Albiceleste continued their rivalry with Germany.",
+     "entail": 0.00038225204911690973,
+     "contradict": 0.9849203884649702,
+     "sim": 0.5292110748943117
+    },
+    {
+     "text": "Daniel Passarella is the only Argentine to lift the World Cup trophy twice.All other superstars in the history of the sport have either won one title or never won before.MORE: Lionel Messi vs.",
+     "entail": 0.005439547571602491,
+     "contradict": 0.3008695280571014,
+     "sim": 0.5284666565993423
+    },
+    {
+     "text": "How many World Cups has Lionel Messi won? Full history and how Argentina star compares to other legends",
+     "entail": 0.00219244490331315,
+     "contradict": 0.16542602033640152,
+     "sim": 0.5189171694954289
+    },
+    {
+     "text": "His first two World Cup appearances in 2006 and 2010 both ended in failure as Argentina exited in the quarterfinals both times.",
+     "entail": 0.0005640429474994566,
+     "contradict": 0.8025376347450903,
+     "sim": 0.5071304864134292
+    },
+    {
+     "text": "Portugal would then go on to lose to the hosts in the third place match, finishing fourth.Comparison to other soccer legendsPele is the only player in football history to win three World Cup titles.15 Brazilians have won two, including Cafu, Garrincha, Pepe, and Ronaldo Nazario.",
+     "entail": 0.0006098559728628852,
+     "contradict": 0.9438195014295567,
+     "sim": 0.4467086741458516
+    }
+   ]
+  },
+  {
+   "support": 0.014563772760579336,
+   "refute": 0.15318058377771657,
+   "stance": "neutral",
+   "quote": "How many times have Argentina made the FIFA World Cup final?.",
+   "quoteProb": 0.19071860866345802,
+   "read": false,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "DAZN",
+   "title": "How many times have Argentina made the FIFA World Cup final?",
+   "url": "https://www.dazn.com/en-CA/news/soccer/fifa-world-cup-26-final-argentina-1978-1986-1990-2014-2022-2026/1fzs9wnpm90lp1mhugre9mdnn1",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.654842668954817,
+   "allSents": [
+    {
+     "text": "How many times have Argentina made the FIFA World Cup final?.",
+     "entail": 0.0013458669992484004,
+     "contradict": 0.24363367548869705,
+     "sim": 0.654842668954817
+    },
+    {
+     "text": "It took a generation for the Argentines to make it back to a World Cup final, as the Lionel Messi-led squad earned runners-up medals in 2014.",
+     "entail": 0.0017838567893955048,
+     "contradict": 0.11724560553145413,
+     "sim": 0.52379879638971
+    },
+    {
+     "text": "Messi finally got the lift the famous trophy in 2022, ...",
+     "entail": 0.0407743248637535,
+     "contradict": 0.0009249169646177612,
+     "sim": 0.46283309395990774
+    }
+   ]
+  },
+  {
+   "support": 0.0012015044107748475,
+   "refute": 0.06242022827847908,
+   "stance": "neutral",
+   "quote": "Argentina at the men's World Cup: All-time results and stats.",
+   "quoteProb": 0.081893686891577,
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Argentina at the men's World Cup: All-time results and stats",
+   "url": "https://www.espn.com/soccer/story/_/id/49085479/lionel-messi-world-cup-history-results-stats",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5713102715360883,
+   "allSents": [
+    {
+     "text": "Argentina at the men's World Cup: All-time results and stats.",
+     "entail": 0.0013202390616954883,
+     "contradict": 0.1623690567603897,
+     "sim": 0.5713102715360883
+    },
+    {
+     "text": "Lionel Messi had crossed off virtually every item on his career checklist but one entering the 2022 FIFA World Cup in Qatar.",
+     "entail": 0.0027156844649755267,
+     "contradict": 0.02823298212159788,
+     "sim": 0.4625019123586539
+    }
+   ]
+  },
+  {
+   "support": 0.007154330475042294,
+   "refute": 0.00003252987031872011,
+   "stance": "neutral",
+   "quote": "How Lionel Messi led his team to victory in 2022.",
+   "quoteProb": 0.009539107300056393,
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "cbs8.com",
+   "title": "Who won the last FIFA World Cup? How Lionel Messi led his team to victory in 2022",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOanJOTkZyejd1YUI1Q2lkb3BuSU9DSW1jeFhQWkFqRml0NjExVm9TZzMxLWh4TkRSV1FsR1hrVDJQSF9WQWNBNlU5WEZpOEcwR1pmbEVBQVVlWi1jem1SX0VraGZFM05IN2x4aS1Yblk0ZC0tUVZ5TktaRVBFcWx3RlJiVkstUjc1WmVQNDhuaGZyS0x5TWxidVNXY2ZRV25BaEhpSGhqYXg0TTh6UW1SN1IwWEtLUVhPT2RwcTd4bGp2b0FUaVgtNkg4dVJuSU05TXpEdml4cVBHYjYwV2c?oc=5",
+   "date": "Sat, 13 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.46954862047767604,
+   "allSents": [
+    {
+     "text": "How Lionel Messi led his team to victory in 2022.",
+     "entail": 0.019691623238298962,
+     "contradict": 0.00026260969532644255,
+     "sim": 0.46954862047767604
+    }
+   ]
+  },
+  {
+   "support": 0.00040286812864133865,
+   "refute": 0.010624388034573983,
+   "stance": "neutral",
+   "quote": "Qatar, FIFA consider trimming 2022 World Cup venues to eight stadiums",
+   "quoteProb": 0.014165850712765311,
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Fox Sports",
+   "title": "Qatar, FIFA consider trimming 2022 World Cup venues to eight stadiums",
+   "url": "https://www.foxsports.com/stories/soccer/qatar-fifa-consider-trimming-2022-world-cup-venues-to-eight-stadiums",
+   "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+   "words": 417,
+   "maxSim": 0.4363273990302684,
+   "allSents": [
+    {
+     "text": "Qatar, FIFA consider trimming 2022 World Cup venues to eight stadiums",
+     "entail": 0.0013144865577017432,
+     "contradict": 0.26028366220187416,
+     "sim": 0.4363273990302684
+    },
+    {
+     "text": "You will have our full support for the success of the biggest event in football.\"Japan had bid against Qatar for the right to host 2022, and Tokyo is hosting the 2020 Olympics.Daini adds in the letter: \"The article... was not based on the facts or actual remarks I made during the interview.",
+     "entail": 0.0005713870608898118,
+     "contradict": 0.9150229237537113,
+     "sim": 0.34622747256746017
+    }
+   ]
+  },
+  {
+   "support": 0.7385574240720255,
+   "refute": 0.0004989515506428508,
+   "stance": "supports",
+   "quote": "How Argentina won the 2022 World Cup: Penalty shootouts, that Martinez save and Messi’s crowning glory.",
+   "quoteProb": 0.984743232096034,
+   "read": false,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "How Argentina won the 2022 World Cup: Penalty shootouts, that Martinez save and Messi’s crowning glory",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYU5XY3h5NXRLRmUyMTN5bDYzb3BuMzV3T2VPWC1QSE1pRG0zd014Z1dYblJVX1JGWm5EQV9sOXBCQUJIWEtEWmE0ZGhQN3laUHk0UDFQenRfSm9pRGlDNGFOY015emdvMkxIMzA2NTBIaEQyazN6N3VDeG1vNm4zSURTcE01OVp3NHVTWElDT0NGd19wTlZMaFRHZHc?oc=5",
+   "date": "Sun, 31 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7198442513045722,
+   "allSents": [
+    {
+     "text": "How Argentina won the 2022 World Cup: Penalty shootouts, that Martinez save and Messi’s crowning glory.",
+     "entail": 0.984743232096034,
+     "contradict": 0.0006656142960513614,
+     "sim": 0.7198442513045722
+    }
+   ]
+  },
+  {
+   "support": 0.00028729128219688447,
+   "refute": 0.1546817069238634,
+   "stance": "neutral",
+   "quote": "FIFA opens proceedings against Argentina FA, players over Falklands banner and World Cup final scrap.",
+   "quoteProb": 0.20624227589848454,
+   "read": false,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "nytimes.com",
+   "title": "FIFA opens proceedings against Argentina FA, players over Falklands banner and World Cup final scrap",
+   "url": "https://www.nytimes.com/athletic/7477708/2026/07/29/argentina-world-cup-final-investigation-fifa-scrap/",
+   "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5125670865961052,
+   "allSents": [
+    {
+     "text": "FIFA opens proceedings against Argentina FA, players over Falklands banner and World Cup final scrap.",
+     "entail": 0.0006307150705788958,
+     "contradict": 0.668409097063974,
+     "sim": 0.5125670865961052
+    }
+   ]
+  },
+  {
+   "support": 0.0008186090825920662,
+   "refute": 0.1946752715552127,
+   "stance": "neutral",
+   "quote": "2026 FIFA World Cup Standings: Round of 32 bracket, teams qualified and eliminated",
+   "quoteProb": 0.2595670287402836,
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Marca",
+   "title": "2026 FIFA World Cup Standings: Round of 32 bracket, teams qualified and eliminated",
+   "url": "https://www.marca.com/en/world-cup/2026/06/26/2026-fifa-world-cup-standings-round-of-32-bracket-teams-qualified-and-eliminated.html",
+   "date": "Fri, 19 Jun 2026 07:00:00 GMT",
+   "words": 659,
+   "maxSim": 0.4991989184682288,
+   "allSents": [
+    {
+     "text": "2026 FIFA World Cup Standings: Round of 32 bracket, teams qualified and eliminated",
+     "entail": 0.001151719000399097,
+     "contradict": 0.9832218687850293,
+     "sim": 0.4991989184682288
+    },
+    {
+     "text": "Egypt (July 3 / 14:00 h EST - Dallas Stadium)Argentina vs.",
+     "entail": 0.0009657489054170005,
+     "contradict": 0.8707384189125627,
+     "sim": 0.3988792868573969
+    },
+    {
+     "text": "GONZALO MENDO / TOMÁS ALHAMBRA Updated 27/06/2026 - 23:18CDTThe 2026 World Cup is beginning to leave the realm of hypotheses behind and enter that of certainties.",
+     "entail": 0.0032953427040661714,
+     "contradict": 0.7996314836078813,
+     "sim": 0.39271989983915156
+    }
+   ]
+  },
+  {
+   "support": 0.00012195569863365327,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Men’s World Cup: Full list of past winners year-by-year.",
+   "quoteProb": 0.00016260759817820437,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NBC Sports",
+   "title": "Men’s World Cup: Full list of past winners year-by-year",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMU5JcWl5WjA3dXZCaG5VNkVCeDA4R1BIM1l6RXBtTE1KVGdVMGYxaXcwZXpMdE1hUkg4VmNKbjJHR1UtM3hqS29aUTZmWkg2RWZyYkp5eE1mREZHbVNLYXpEMFlhSE4xNndYbnF5ckxZWEVNV1FJSmo4cDNFMkxNaXNzenNJd3E0UzZNa0EzZGFnWHNaZ2kzbUpRcTZtTVU?oc=5",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.34040182519704315,
+   "allSents": [
+    {
+     "text": "Men’s World Cup: Full list of past winners year-by-year.",
+     "entail": 0.001408665551241896,
+     "contradict": 0.2317728509411826,
+     "sim": 0.34040182519704315
+    }
+   ]
+  },
+  {
+   "support": 0.0001688282821379129,
+   "refute": 0.0002603991225893062,
+   "stance": "neutral",
+   "quote": "Visualizing Every FIFA World Cup Champion (1930–2022).",
+   "quoteProb": 0.00034719883011907494,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Visual Capitalist",
+   "title": "Visualizing Every FIFA World Cup Champion (1930–2022)",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWQ2T1Rzbi1FMmI4QzVrRDhCWWkzb3A1TnM1c01oSWNLMHF3aUlMZ3VJMGtBanEyY1I2bFNobmRGN1ktSUtnUTlVLVI4M0ZmSVZCODQxN2xxdktrUmxHSzdpVlVVdnI4Y0xOOXg3R2FtV0szeS1DWi02RXNHRnlUSHE4amFwX2FMd29PeWdMVzl4dw?oc=5",
+   "date": "Sat, 04 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44923427667186133,
+   "allSents": [
+    {
+     "text": "Visualizing Every FIFA World Cup Champion (1930–2022).",
+     "entail": 0.0005279385769905691,
+     "contradict": 0.0035629288935333397,
+     "sim": 0.44923427667186133
+    }
+   ]
+  },
+  {
+   "support": 0.9719362912276663,
+   "refute": 0.5673555731986596,
+   "stance": "supports",
+   "quote": "Argentina is the defending champion after winning the 2022 World Cup in Qatar.",
+   "quoteProb": 0.979269606923855,
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "FIFA World Cup winners list (1930–2026): Every champion, runner-up and title count",
+   "url": "https://timesofindia.indiatimes.com/sports/football/fifa-world-cup/fifa-world-cup-winners-list-19302026-every-champion-runner-up-and-title-count/articleshow/132499522.cms",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 481,
+   "maxSim": 0.8159260972253765,
+   "allSents": [
+    {
+     "text": "The win also updated the FIFA World Cup winners list for the first time since Argentina won the tournament in 2022.",
+     "entail": 0.9499363441391006,
+     "contradict": 0.0005537895454848958,
+     "sim": 0.8159260972253765
+    },
+    {
+     "text": "Argentina is the defending champion after winning the 2022 World Cup in Qatar.",
+     "entail": 0.979269606923855,
+     "contradict": 0.000949479378193123,
+     "sim": 0.7693195362963343
+    },
+    {
+     "text": "Until FIFA confirms the next champion, Argentina remains the defending World Cup winner after its victory over France in Qatar in 2022.When will the 2026 FIFA World Cup winner be decided?Spain are the 2026 FIFA World Cup champions after beating Argentina 1-0 in the final.",
+     "entail": 0.0829047812258226,
+     "contradict": 0.5659215434711998,
+     "sim": 0.7362779566041096
+    },
+    {
+     "text": "Germany, including West Germany’s titles, has won four times, matching Italy’s total.Argentina moved into third place with its 2022 victory over France, giving the country three World Cup titles.",
+     "entail": 0.042447934156120345,
+     "contradict": 0.5652315984689747,
+     "sim": 0.6907272508908233
+    },
+    {
+     "text": "Hungary, Czechoslovakia and Sweden also reached multiple finals but never lifted the trophy.CountryRunner-up finishesNetherlands3Hungary2Czechoslovakia2Croatia1Sweden1Why does the FIFA World Cup winners list end in 2022?Many fans search for a “1930 to 2026 winners list,” but the 2026 tournament has not crowned a champion yet.",
+     "entail": 0.0044434753274261996,
+     "contradict": 0.7673556458432301,
+     "sim": 0.6419962488777285
+    },
+    {
+     "text": "Since the 2026 FIFA World Cup final has not been played yet, the winners list officially runs through 2022.",
+     "entail": 0.0011160282489932657,
+     "contradict": 0.008328846956710512,
+     "sim": 0.6358851235458745
+    },
+    {
+     "text": "FIFA World Cup winners list from 1930 to 2022Since the first World Cup in Uruguay, football has produced some of the sport’s most memorable finals.",
+     "entail": 0.0012460016573158726,
+     "contradict": 0.035124083392100124,
+     "sim": 0.6173380136664487
+    }
+   ]
+  },
+  {
+   "support": 0.004383811220902575,
+   "refute": 0.09504566585187943,
+   "stance": "neutral",
+   "quote": "They are as follows:ArgentinaLeandro ParedesNahuel MolinaThiago AlmadaAssistant coach Roberto AyalaSpainRodriEric GarciaGaviMORE: Lionel Messi's reaction to World Cup loss looked more prideful than sad Will Argentina be punished for post-match fight?At present, it's unclear if Argentina will be punished for their role in the post-match brawl.",
+   "quoteProb": 0.10417815559639783,
+   "read": true,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sporting News",
+   "title": "Argentina-Spain fight investigation, explained: Why FIFA may discipline teams for post-World Cup final dustup",
+   "url": "https://www.sportingnews.com/us/soccer/news/argentina-spain-fight-investigation-world-cup-final/0b1920c238204a09f039e97a",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 808,
+   "maxSim": 0.5032174762810468,
+   "allSents": [
+    {
+     "text": "They are as follows:ArgentinaLeandro ParedesNahuel MolinaThiago AlmadaAssistant coach Roberto AyalaSpainRodriEric GarciaGaviMORE: Lionel Messi's reaction to World Cup loss looked more prideful than sad Will Argentina be punished for post-match fight?At present, it's unclear if Argentina will be punished for their role in the post-match brawl.",
+     "entail": 0.009711732883273962,
+     "contradict": 0.3755635003081372,
+     "sim": 0.5032174762810468
+    },
+    {
+     "text": "Argentina-Spain fight investigation, explained: Why FIFA may discipline teams for post-World Cup final dustup",
+     "entail": 0.00110887807186704,
+     "contradict": 0.26954610114163285,
+     "sim": 0.4952912355235053
+    },
+    {
+     "text": "FIFA confirmed to the BBC that no disciplinary action was taken against the Argentine midfielder during the match.MORE: Ranking the best goals from the 2026 World CupArgentina-Spain post-match fightThe skirmish took place moments after referee Slavko Vincic blew his whistle to signify the end of Sunday's match.",
+     "entail": 0.0007337406310404576,
+     "contradict": 0.9772082510752423,
+     "sim": 0.4182434632975276
+    }
+   ]
+  },
+  {
+   "support": 0.0004851688426481859,
+   "refute": 0.26766925899845667,
+   "stance": "neutral",
+   "quote": "Spain completely dominates Argentina in one‑sided World Cup final",
+   "quoteProb": 0.34709555584090523,
+   "read": true,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Conversation",
+   "title": "Spain completely dominates Argentina in one‑sided World Cup final",
+   "url": "https://theconversation.com/spain-completely-dominates-argentina-in-one-sided-world-cup-final-287371",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 821,
+   "maxSim": 0.5443037334398311,
+   "allSents": [
+    {
+     "text": "Spain completely dominates Argentina in one‑sided World Cup final",
+     "entail": 0.0004909915188423818,
+     "contradict": 0.8376954084221033,
+     "sim": 0.5443037334398311
+    },
+    {
+     "text": "Things heat up in extra time The only way Argentina were going to win the World Cup from here was through penalties.",
+     "entail": 0.0009545463400012374,
+     "contradict": 0.06269622298590834,
+     "sim": 0.487028533823496
+    },
+    {
+     "text": "At this point, Spain had 20 attempts to Argentina’s 0.",
+     "entail": 0.0009263620117774788,
+     "contradict": 0.2513897352256708,
+     "sim": 0.45507347081382715
+    },
+    {
+     "text": "This was a brave Argentina but Spain was a complete team.",
+     "entail": 0.0005097987035205479,
+     "contradict": 0.7754314605728758,
+     "sim": 0.42678425637816425
+    },
+    {
+     "text": "While Messi had not been sighted, and Argentina had not registered a shot on goal, you could argue Argentina would be the happier side because it was 0-0.",
+     "entail": 0.0008667925828232362,
+     "contradict": 0.16884994383665616,
+     "sim": 0.42416954159508474
+    },
+    {
+     "text": "The scene had been set: Spain would dominate possession, while Argentina looked to strike on the counter.",
+     "entail": 0.0007987887466410519,
+     "contradict": 0.1501341233578333,
+     "sim": 0.3917948115712035
+    },
+    {
+     "text": "The Argentina and Spain flags are seen during the national anthems ahead of the World Cup final in New Jersey.",
+     "entail": 0.0009343409696249522,
+     "contradict": 0.07939595259533459,
+     "sim": 0.38815579043263526
+    }
+   ]
+  },
+  {
+   "support": 0.0011911103066578634,
+   "refute": 0.4935379581061554,
+   "stance": "refutes",
+   "quote": "Across the four recorded meetings, Spain hold three wins to Argentina's one.StandingsSpain finished top of Group H in the 2026 FIFA World Cup group stage.",
+   "quoteProb": 0.5002132354170524,
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Spain vs Argentina FIFA World Cup 2026 Final Preview: Everything you need to know",
+   "url": "https://www.goal.com/en/news/spain-argentina-world-cup-preview/blt6ba073f5ae018b3f",
+   "date": "Fri, 05 Jun 2026 07:00:00 GMT",
+   "words": 1070,
+   "maxSim": 0.5757922986679863,
+   "allSents": [
+    {
+     "text": "Across the four recorded meetings, Spain hold three wins to Argentina's one.StandingsSpain finished top of Group H in the 2026 FIFA World Cup group stage.",
+     "entail": 0.0006621169270845459,
+     "contradict": 0.9632309934968066,
+     "sim": 0.5757922986679863
+    },
+    {
+     "text": "Spain vs Argentina FIFA World Cup 2026 Final Preview: Everything you need to know",
+     "entail": 0.0010137544041513619,
+     "contradict": 0.9848949372216659,
+     "sim": 0.5642322754270266
+    },
+    {
+     "text": "Argentina won Group J to advance to the knockout rounds.",
+     "entail": 0.00047912950333697975,
+     "contradict": 0.007793411367016129,
+     "sim": 0.5359694715478042
+    },
+    {
+     "text": "Across those five matches, Spain have scored seven goals and conceded one, keeping multiple clean sheets along the way.Argentina have also won all five of their World Cup matches.",
+     "entail": 0.0003935650952190507,
+     "contradict": 0.0064860667060659795,
+     "sim": 0.5350830115132391
+    },
+    {
+     "text": "Their tactical discipline was on full display in a composed 2-0 semi-final triumph over France.Standing in their way is Lionel Scaloni’s relentless Argentina side, determined to become the first nation since Brazil in 1962 to win back-to-back World Cups.",
+     "entail": 0.002057021759310546,
+     "contradict": 0.1527838619150955,
+     "sim": 0.5268146151999642
+    },
+    {
+     "text": "Before that, Argentina beat Spain 4-1 in a friendly in September 2010, and Spain won 2-1 in a November 2009 friendly.",
+     "entail": 0.0003662455219384913,
+     "contradict": 0.986799194048183,
+     "sim": 0.5005552299856648
+    },
+    {
+     "text": "Comprehensive match preview of Spain vs Argentina at World Cup 2026.",
+     "entail": 0.0012836620461240227,
+     "contradict": 0.9613222742555502,
+     "sim": 0.48940021462257727
+    }
+   ]
+  },
+  {
+   "support": 0.0003957741813655277,
+   "refute": 0.40020357499208936,
+   "stance": "neutral",
+   "quote": "FIFA World Cup 2026: Can Argentina and Messi defend title? - All players, full squad list, key stats and schedule.",
+   "quoteProb": 0.5336047666561191,
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "olympics.com",
+   "title": "FIFA World Cup 2026: Can Argentina and Messi defend title? - All players, full squad list, key stats and schedule",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeXBTZ1dETDRLOVYwbFFOcXBnVkZ6VTdJZkY5N1hGeW92eVhNX1ZMenQzd3A2RkpFQ1NnS2lQY0NHVkRnUzZ3ekJteElNdEV6ODNZTC1OOTNkWWtzTUQtQVYwX0VtSnB2dDhDLUYxQVVpbXYyXzJua2xJUllQc3BwcFRkYzRPZ29PSk1ZMDFuc3c1ZVBTaFNCZEZBWV9vMWhRSTA5SFVCWlRnY0V1eWc?oc=5",
+   "date": "Mon, 11 May 2026 14:19:31 GMT",
+   "words": 0,
+   "maxSim": 0.5826908857284663,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026: Can Argentina and Messi defend title? - All players, full squad list, key stats and schedule.",
+     "entail": 0.00065334479212034,
+     "contradict": 0.9839606520061254,
+     "sim": 0.5826908857284663
+    }
+   ]
+  },
+  {
+   "support": 0.00032775732899452094,
+   "refute": 0.012416952971903745,
+   "stance": "neutral",
+   "quote": "Most World Cup wins by country: Where England, France, Spain, Argentina rank on FIFA all-time men's list.",
+   "quoteProb": 0.01655593729587166,
+   "read": false,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "Most World Cup wins by country: Where England, France, Spain, Argentina rank on FIFA all-time men's list",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbXZyRm5DUkxLSUY1TEc4cGVld29mSHBvRTdBeF9pNUhWajRyMVRyaTBZdkN1bUk4dXZjdnY2WXJRT012aDQ2YkYyZEFDYXRLYUtfTERlaHJGaVlPYU1BZF9ZY2lzV1V1a25kcVJpYkVVNENMd0lGUnZjVmx1cWVpX1pB?oc=5",
+   "date": "Mon, 13 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5128507241875887,
+   "allSents": [
+    {
+     "text": "Most World Cup wins by country: Where England, France, Spain, Argentina rank on FIFA all-time men's list.",
+     "entail": 0.0007185947841203623,
+     "contradict": 0.05349211039783579,
+     "sim": 0.5128507241875887
+    }
+   ]
+  },
+  {
+   "support": 0.0004506418933801884,
+   "refute": 0.04336937637771479,
+   "stance": "neutral",
+   "quote": "The Boca captain who fainted on TV is a World Cup winner banned by FIFA.",
+   "quoteProb": 0.05782583517028639,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Nacionale",
+   "title": "Who is Leandro Paredes? The Boca captain who fainted on TV is a World Cup winner banned by FIFA",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUpsbzNlV2pDQVJKRXE4UklsWVUxaDdBNW1qcXY0bkp5emFyS19qSjhpcDg1Z2pCV3Z0bjBsRWxRSlNjRjZsamRzSlpHU3Z0RVRuc2dWWi1vQnlOMmtFN1BuNFJBWEZVeEEtOVdEUkZ4UVJEVGFGbm5uNHNGTlBkRTJucGJuWGRJOW1HTlZra0liSGthSnhrOWh4ZGYyUlp0?oc=5",
+   "date": "Sun, 22 Nov 2026 11:29:51 GMT",
+   "words": 0,
+   "maxSim": 0.4561556825291155,
+   "allSents": [
+    {
+     "text": "The Boca captain who fainted on TV is a World Cup winner banned by FIFA.",
+     "entail": 0.0013467300506651572,
+     "contradict": 0.4798070272111748,
+     "sim": 0.4561556825291155
+    }
+   ]
+  },
+  {
+   "support": 0.0005325142071993458,
+   "refute": 0.10601089704407501,
+   "stance": "neutral",
+   "quote": "Argentina World Cup winner collapses during live TV interview.",
+   "quoteProb": 0.14134786272543334,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Qazinform",
+   "title": "Argentina World Cup winner collapses during live TV interview",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOVVBSkNmVHVGcGtSQkd3TS02cEYwbEpJMTVXd0VVb1JLUFdlb2tucHlBMVN3R09kOTB1RjhaZEg3bkM2cWtkRFlPWmVmUmJ6NzRnaUxvbS1wX3hQeElVS3c0WXZrQTZhdGw0OG5hZ2RkUFVGaVF2N2ZEZmVwTVVCWjVmMEZleVJ5YXFydTFiUWxFY0N0UHlwTnNfc9IBmwFBVV95cUxQN1FrcmxaY2tUb05Fd0FleWRUa2htRm9teWgzUlVjV2N5QkVaWERoVlhvTUowZmRqeVEyRnVfS3ctNXdMalFEbDhlU1Y3bWhydm9SZVhmSGRHVVpBOFRDNFA4TzBqSFFQYXExTWFOa0c3Q3N4bTk5cHZlSHpjZVk0cy01eHhkNkxDTEdtTDNWTU81ZWVwNHFPSFZqOA?oc=5",
+   "date": "Mon, 23 Nov 2026 08:50:22 GMT",
+   "words": 0,
+   "maxSim": 0.47902826563507606,
+   "allSents": [
+    {
+     "text": "Argentina World Cup winner collapses during live TV interview.",
+     "entail": 0.001388086004993799,
+     "contradict": 0.7183737885809112,
+     "sim": 0.47902826563507606
+    }
+   ]
+  },
+  {
+   "support": 0.00027837216385510997,
+   "refute": 0.001433039179795439,
+   "stance": "neutral",
+   "quote": "Argentina is not giving all its citizens a 40-day public holiday so they can watch the World Cup.",
+   "quoteProb": 0.0019107189063939187,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Argentina is not giving all its citizens a 40-day public holiday so they can watch the World Cup",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BQTZQZHRzcmNOQTl0QWxDdmI2MFBacHFMU2t1SmlCd3J3ZGlwbkRQMFhZNUwwQVZMRmc3UkxtUldDR1RWVVBDMWNrZS1OdGdibG1xXzBpV3hiUkkwTEZGX2Mtc2YtaFVGQTJCRjN2TXFrUjU3LWw5SFVB?oc=5",
+   "date": "Thu, 30 Jun 2022 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4479264433274835,
+   "allSents": [
+    {
+     "text": "Argentina is not giving all its citizens a 40-day public holiday so they can watch the World Cup.",
+     "entail": 0.0008781865289051783,
+     "contradict": 0.020525910342261578,
+     "sim": 0.4479264433274835
+    }
+   ]
+  },
+  {
+   "support": 0.00012962927487932528,
+   "refute": 0.024372447653796217,
+   "stance": "neutral",
+   "quote": "Saudi win over Argentina at World Cup inspires social media gibe about Lionel Messi.",
+   "quoteProb": 0.03249659687172829,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Saudi win over Argentina at World Cup inspires social media gibe about Lionel Messi",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pcWxjTHJBM2tSSGxFWFpQLUU1WUFaYmZvY2xza05NMUF0Mjh3eDIwNTdIQjUwRl9kYUthSFJJVjVXM20yQVlhX0x3bDdJVDhjeV92N25seHU?oc=5",
+   "date": "Wed, 14 Dec 2022 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.43029680446083196,
+   "allSents": [
+    {
+     "text": "Saudi win over Argentina at World Cup inspires social media gibe about Lionel Messi.",
+     "entail": 0.0004642758650964196,
+     "contradict": 0.9467965618462151,
+     "sim": 0.43029680446083196
+    }
+   ]
+  },
+  {
+   "support": 0.00015613943466150605,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "No investigation into football used in 2022 World Cup.",
+   "quoteProb": 0.00020818591288200808,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "No investigation into football used in 2022 World Cup",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTSTFqTEdLMS1YNGNnMDJrQmMxVFJYZ1BFdzE2WUNwX09GY2hhWHVwQ0ZEQXhWOHhVSndhWHpRNDJtbGlIRXMwaGdSREZQS2thQmNkZDM0NS12UTVxTEdjRDR4TTh4VEFJVTQzb0NsOTROMkxUUnZwR0pwdw?oc=5",
+   "date": "Fri, 14 Jul 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36366554689572766,
+   "allSents": [
+    {
+     "text": "No investigation into football used in 2022 World Cup.",
+     "entail": 0.0011444976610040319,
+     "contradict": 0.018155385092277446,
+     "sim": 0.36366554689572766
+    }
+   ]
+  },
+  {
+   "support": 0.00013774094465990593,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Image of Netanyahu supporting Argentina at World Cup is AI-generated.",
+   "quoteProb": 0.00018365459287987456,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Image of Netanyahu supporting Argentina at World Cup is AI-generated",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kTEsxNk1qSWZXSnV1enpDVFVIbXRtM3hwNndvOUlhUnFMVGw4aDhfMEkycHMzWGxWalktWVpMekx1SXpjMUlsbVY1YUJIbzkxeWs3U24yZmY?oc=5",
+   "date": "Thu, 09 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37687838581204514,
+   "allSents": [
+    {
+     "text": "Image of Netanyahu supporting Argentina at World Cup is AI-generated.",
+     "entail": 0.0008361141669273312,
+     "contradict": 0.03512128343184227,
+     "sim": 0.37687838581204514
+    }
+   ]
+  },
+  {
+   "support": 0.6019234165730086,
+   "refute": 0.00038343622154191103,
+   "stance": "supports",
+   "quote": "Fact check: Argentina's 2022 World Cup victory parade viral as Messi's farewell.",
+   "quoteProb": 0.8025082322633114,
+   "read": false,
+   "aid": "A13",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "MSN",
+   "title": "Fact check: Argentina's 2022 World Cup victory parade viral as Messi's farewell",
+   "url": "https://www.msn.com/en-in/news/other/fact-check-argentinas-2022-world-cup-victory-parade-viral-as-messis-farewell/ar-AA2dO87I",
+   "date": "Thu, 08 Oct 2026 01:38:00 GMT",
+   "words": 0,
+   "maxSim": 0.59896999353307,
+   "allSents": [
+    {
+     "text": "Fact check: Argentina's 2022 World Cup victory parade viral as Messi's farewell.",
+     "entail": 0.9394851903794492,
+     "contradict": 0.0008569843781573578,
+     "sim": 0.59896999353307
+    },
+    {
+     "text": "Lionel Messi played his final match for Argentina's national team on Tuesday, a 3-0 win over Benin at Buenos Aires's Monumental Stadium, in front of 85,000 fans — and he scored a goal.",
+     "entail": 0.0005134590401721195,
+     "contradict": 0.9339613445237764,
+     "sim": 0.41517827345154606
+    }
+   ]
+  },
+  {
+   "support": 0.00016410236752700547,
+   "refute": 0.007359126283402879,
+   "stance": "neutral",
+   "quote": "Argentina, officially the Argentine Republic, is a country in the Southern Cone of South America.",
+   "quoteProb": 0.009812168377870505,
+   "read": false,
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Argentina",
+   "url": "https://en.wikipedia.org/wiki/Argentina",
+   "date": "",
+   "words": 0,
+   "maxSim": 0.44299233077693057,
+   "allSents": [
+    {
+     "text": "Argentina, officially the Argentine Republic, is a country in the Southern Cone of South America.",
+     "entail": 0.0005060985412696673,
+     "contradict": 0.12802749499040225,
+     "sim": 0.44299233077693057
+    },
+    {
+     "text": "Argentina is a federal state divided into twenty-three provinces, and one autonomous city, which is the federal capital and largest city of the nation, Buenos Aires.",
+     "entail": 0.00029539857078607123,
+     "contradict": 0.1689302569562807,
+     "sim": 0.33591525201842837
+    },
+    {
+     "text": "Argentina shares the bulk of the Southern Cone with Chile to the west and is bordered by Bolivia and Paraguay to the north, Brazil to the northeast, Uruguay the South Atlantic Ocean to the east, and the Drake Passage to the south.",
+     "entail": 0.000393980928039769,
+     "contradict": 0.3950764224856057,
+     "sim": 0.33207943222995023
+    }
+   ]
+  },
+  {
+   "support": 0.0001098227251831329,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Argentines, also known as Argentinians or Argentineans, are people associated with Argentina.",
+   "quoteProb": 0.00013456685480071141,
+   "read": false,
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Argentines",
+   "url": "https://en.wikipedia.org/wiki/Argentines",
+   "date": "",
+   "words": 0,
+   "maxSim": 0.3737834643346442,
+   "allSents": [
+    {
+     "text": "Argentines, also known as Argentinians or Argentineans, are people associated with Argentina.",
+     "entail": 0.000638332715940724,
+     "contradict": 0.01386559214530723,
+     "sim": 0.3737834643346442
+    },
+    {
+     "text": "Argentina is a multiethnic society, home to people of various ethnic, racial, religious, denomination, and national origins, with the majority of the population made up of Old World immigrants and their descendants.",
+     "entail": 0.0002025306269567217,
+     "contradict": 0.007611544668155773,
+     "sim": 0.3615048593035803
+    }
+   ]
+  },
+  {
+   "support": 0.0007122268021205966,
+   "refute": 0.00494055013837778,
+   "stance": "neutral",
+   "quote": "Who Lifted the FIFA World Cup Trophy in 2022? Full Final Recap",
+   "quoteProb": 0.006587400184503707,
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "jagranjosh.com",
+   "title": "Who Lifted the FIFA World Cup Trophy in 2022? Full Final Recap",
+   "url": "https://www.jagranjosh.com/general-knowledge/which-team-lifted-the-fifa-world-cup-trophy-in-2022-here-is-the-full-recap-1820010648-1",
+   "date": "Fri, 17 Jul 2026 00:26:00 GMT",
+   "words": 106,
+   "maxSim": 0.6606223942081152,
+   "allSents": [
+    {
+     "text": "Who Lifted the FIFA World Cup Trophy in 2022? Full Final Recap",
+     "entail": 0.0009496357361607954,
+     "contradict": 0.008212951507921045,
+     "sim": 0.6606223942081152
+    }
+   ]
+  },
+  {
+   "support": 0.6231548772449023,
+   "refute": 0.07006873622495736,
+   "stance": "supports",
+   "quote": "(X) Boca Juniors legend Hugo Gatti believes Emiliano Martinez deserves more credit than Lionel Messi for Argentina’s historic 2022 FIFA World Cup victory.",
+   "quoteProb": 0.7105319959524913,
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "'Argentina Won The World Cup Because Of Emi Martinez', Feels Boca Juniors Legend Hugo Gatti",
+   "url": "https://www.news18.com/football/argentina-won-the-world-cup-because-of-emi-martinez-feels-boca-juniors-legend-hugo-gatti-9222304.html",
+   "date": "Mon, 10 Feb 2025 06:51:00 GMT",
+   "words": 513,
+   "maxSim": 0.6396799621109502,
+   "allSents": [
+    {
+     "text": "Argentina won the World Cup because of Dibu Martinez, otherwise, they wouldn’t have won it.",
+     "entail": 0.0008320648811984798,
+     "contradict": 0.005092617523137105,
+     "sim": 0.6396799621109502
+    },
+    {
+     "text": "News sports football 'Argentina Won The World Cup Because Of Emi Martinez', Feels Boca Juniors Legend Hugo GattiLast Updated:February 10, 2025, 20:21 ISTIn a recent interview, the 80-year-old Gatti praised star player Lionel Messi but insisted that Martinez's contributions were even more crucial in the Albiceleste's triumph at Qatar.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Lionel Messi, Emiliano Martinez.",
+     "entail": 0.4355742293970461,
+     "contradict": 0.04194514533530673,
+     "sim": 0.5900957491623452
+    },
+    {
+     "text": "'Argentina Won The World Cup Because Of Emi Martinez', Feels Boca Juniors Legend Hugo Gatti",
+     "entail": 0.0016035411677495703,
+     "contradict": 0.17556327491137094,
+     "sim": 0.5660969795443869
+    },
+    {
+     "text": "(X) Boca Juniors legend Hugo Gatti believes Emiliano Martinez deserves more credit than Lionel Messi for Argentina’s historic 2022 FIFA World Cup victory.",
+     "entail": 0.9695303757316354,
+     "contradict": 0.0004725675409245524,
+     "sim": 0.55650170928962
+    },
+    {
+     "text": "His opinion is likely to spark debate, as many fans consider Messi the driving force behind Argentina’s triumph in Qatar.Messi delivered a stellar performance during the tournament, scoring seven goals and providing three assists across seven matches.",
+     "entail": 0.0037007400984103806,
+     "contradict": 0.0011965369981239485,
+     "sim": 0.35237517038126276
+    },
+    {
+     "text": "The former Barcelona man won his second Copa America title the following year.Martinez was also a key member of that Argentine squad which beat Columbia in the final to retain the continental championship.",
+     "entail": 0.0014130673437214483,
+     "contradict": 0.04567419894555984,
+     "sim": 0.35063092392604317
+    }
+   ]
+  },
+  {
+   "support": 0.7687787989943993,
+   "refute": 0.2962521600031339,
+   "stance": "supports",
+   "quote": "Under Lionel Scaloni, Argentina had won the 2022 World Cup in Qatar.",
+   "quoteProb": 0.9567138454765722,
+   "read": true,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Lionel Scaloni breaks down at post-match presser after Argentina 2026 World Cup final loss to Spain; ‘It hurts my soul’",
+   "url": "https://www.livemint.com/sports/football-news/lionel-scaloni-breaks-down-at-post-match-presser-after-argentina-2026-world-cup-final-loss-to-spain-it-hurts-my-soul-11784512297246.html",
+   "date": "Sun, 19 Jul 2026 19:50:00 GMT",
+   "words": 680,
+   "maxSim": 0.8293855700337731,
+   "allSents": [
+    {
+     "text": "Under Scaloni, Argentina won the Copa America titles in 2021 and 2024 and lifted the FIFA World Cup in 2022.",
+     "entail": 0.022112905418504983,
+     "contradict": 0.00031381259079387884,
+     "sim": 0.8293855700337731
+    },
+    {
+     "text": "Under Lionel Scaloni, Argentina had won the 2022 World Cup in Qatar.",
+     "entail": 0.9567138454765722,
+     "contradict": 0.0012719460605092772,
+     "sim": 0.8013313622169688
+    },
+    {
+     "text": "Having led Argentina to the title in 2022 in Qatar, Scaloni's men were favourites to win the trophy in the United States, but things took a different turn in the final.Ferran Torres' extra-time winner handed Spain a deserved 1-0 victory, thus ending Argentina's reign as world champions and denying Lionel Messi the chance to bow out from the tournament with back-to-back titles.",
+     "entail": 0.22130078658977606,
+     "contradict": 0.45956707072026926,
+     "sim": 0.6241777037817022
+    },
+    {
+     "text": "The same year Argentina won the Finalissima, beating Italy.",
+     "entail": 0.0032680820437260114,
+     "contradict": 0.4043581007159306,
+     "sim": 0.5705117706552554
+    },
+    {
+     "text": "He also guided Argentina to the runners-up finish in 2026 World Cup.About the AuthorKoushik PaulKoushik lives and breathes sports.",
+     "entail": 0.002269668929989126,
+     "contradict": 0.9830371862911117,
+     "sim": 0.495279496376857
+    },
+    {
+     "text": "Had they won in 2026, Scaloni would have become the first coach to win two World Cup titles.",
+     "entail": 0.002379120581043089,
+     "contradict": 0.01578321826502769,
+     "sim": 0.47653023062132605
+    },
+    {
+     "text": "(REUTERS)Argentina head coach Lionel Scaloni couldn't hold back his tears at the post-match press conference after the South American side lost to Spain in the final of the FIFA World Cup 2026 in New Jersey on Monday.",
+     "entail": 0.0002907872764283808,
+     "contradict": 0.9939778911092125,
+     "sim": 0.46780319956155925
+    }
+   ]
+  },
+  {
+   "support": 0.000698924052169094,
+   "refute": 0.3553886025066282,
+   "stance": "neutral",
+   "quote": "FIFA World Cup winners list (1930–2026): Every champion, runner-up and title count.",
+   "quoteProb": 0.45001390199410396,
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "FIFA World Cup winners list (1930–2026): Every champion, runner-up and title count",
+   "url": "https://timesofindia.indiatimes.com/sports/football/fifa-world-cup/fifa-world-cup-winners-list-19302026-every-champion-runner-up-and-title-count/articleshow/132499522.cms",
+   "date": "Sun, 19 Jul 2026 21:43:00 GMT",
+   "words": 0,
+   "maxSim": 0.5696732491484793,
+   "allSents": [
+    {
+     "text": "FIFA World Cup winners list (1930–2026): Every champion, runner-up and title count.",
+     "entail": 0.000995082758811984,
+     "contradict": 0.9019926497640467,
+     "sim": 0.5696732491484793
+    },
+    {
+     "text": "The FIFA World Cup is the biggest tournament in men’s football, and only eight countries have won it since the competition began in 1930.",
+     "entail": 0.000954119817238448,
+     "contradict": 0.347189747091943,
+     "sim": 0.48179275567022684
+    }
+   ]
+  },
+  {
+   "support": 0.0027540238508977086,
+   "refute": 0.43809764487799374,
+   "stance": "neutral",
+   "quote": "From breaking Miroslav Klose's goalscoring record in the 2026 tournament to lifting 45 career trophies, a look at the historic numbers behind the Argentina icon as he celebrates his 39th birthday Lionel Messi celebrates his goal at the FIFA World Cup 2026.",
+   "quoteProb": 0.525211192981046,
+   "read": true,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "Lionel Messi turns 39: Here are Argentina legend’s best FIFA World Cup Stats and major trophies won",
+   "url": "https://www.india.com/sports/lionel-messi-turns-39-here-are-argentina-legends-best-fifa-world-cup-stats-and-major-trophies-won-8456250/",
+   "date": "Wed, 24 Jun 2026 08:06:00 GMT",
+   "words": 536,
+   "maxSim": 0.5930290092892073,
+   "allSents": [
+    {
+     "text": "Lionel Messi turns 39: Here are Argentina legend’s best FIFA World Cup Stats and major trophies won",
+     "entail": 0.004004568000024592,
+     "contradict": 0.30646364091479883,
+     "sim": 0.5930290092892073
+    },
+    {
+     "text": "From breaking Miroslav Klose's goalscoring record in the 2026 tournament to lifting 45 career trophies, a look at the historic numbers behind the Argentina icon as he celebrates his 39th birthday Lionel Messi celebrates his goal at the FIFA World Cup 2026.",
+     "entail": 0.0011831004949794783,
+     "contradict": 0.9643851457035271,
+     "sim": 0.5833821908148222
+    },
+    {
+     "text": "Also Read: FIFA World Cup 2026: Zee5 adds Indian football icon Sunil Chhetri to expert panel FIFA World Cup Statistics Messi has participated in six FIFA World Cup tournaments (2006, 2010, 2014, 2018, 2022, and 2026), a feat unmatched in men’s football history.",
+     "entail": 0.0005587516800383128,
+     "contradict": 0.00390963511502987,
+     "sim": 0.5274887718975464
+    },
+    {
+     "text": "When will Lionel Messi play next in FIFA World Cup 2026?",
+     "entail": 0.001126010973219816,
+     "contradict": 0.8947216697074819,
+     "sim": 0.4561411513211758
+    },
+    {
+     "text": "(Image credits: IANS) Lionel Messi turns 39 today and fans are wondering if he can guide Argentina to another World Cup title this year.",
+     "entail": 0.000980728374853073,
+     "contradict": 0.6335941486282298,
+     "sim": 0.45586986894292364
+    },
+    {
+     "text": "He opened the 2026 FIFA World Cup with a hat-trick in a 3-0 win against Algeria.",
+     "entail": 0.0013823752484030856,
+     "contradict": 0.9849177405266625,
+     "sim": 0.4523397767653044
+    },
+    {
+     "text": "Argentina has started its title defense perfectly, winning its first two matches, with Messi scoring every single goal for the team so far.",
+     "entail": 0.0006133976665705548,
+     "contradict": 0.8162623406703963,
+     "sim": 0.43911469506946815
+    }
+   ]
+  },
+  {
+   "support": 0.004280471217962255,
+   "refute": 0.8655830786287866,
+   "stance": "refutes",
+   "quote": "FIFA World Cup 2026: Last time Messi posted THIS, Argentina won World Cup – Everything you need to know",
+   "quoteProb": 0.984439159786544,
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "FIFA World Cup 2026: Last time Messi posted THIS, Argentina won World Cup – Everything you need to know",
+   "url": "https://www.india.com/sports/fifa-world-cup-2026-last-time-messi-posted-this-argentina-won-world-cup-everything-you-need-to-know-8477169/",
+   "date": "Fri, 17 Jul 2026 22:42:00 GMT",
+   "words": 503,
+   "maxSim": 0.7362422442672089,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026: Last time Messi posted THIS, Argentina won World Cup – Everything you need to know",
+     "entail": 0.0028426948557242794,
+     "contradict": 0.984439159786544,
+     "sim": 0.7362422442672089
+    },
+    {
+     "text": "Argentina will now face Spain in Sunday’s final with another World Cup title within touching distance.",
+     "entail": 0.0013667902705701768,
+     "contradict": 0.04062767773861371,
+     "sim": 0.5907090875370428
+    },
+    {
+     "text": "(Photo: Xinhua via IANS) Lionel Messi has once again sent Argentina fans into a major excitement, this time with a familiar Instagram post after guiding the reigning champions into the FIFA World Cup 2026 final.",
+     "entail": 0.0018475973938860695,
+     "contradict": 0.9655123943973594,
+     "sim": 0.5781589748953636
+    },
+    {
+     "text": "Messi posted on Instagram with the caption, \"One more step,\" the exact words he had used after his side defeated Croatia in the 2022 semi-final Lionel Messi of Argentina attends the Fanatics Fest ahead of the final match between Argentina and Spain at the 2026 FIFA World Cup at Javits Center in New York, the United States, July 17, 2026.",
+     "entail": 0.006162392007119911,
+     "contradict": 0.07802143844571392,
+     "sim": 0.5703342305968955
+    },
+    {
+     "text": "His performances have helped Argentina reach a second straight World Cup final, keeping alive their hopes of becoming the first team since Brazil in 1962 to successfully defend the trophy.",
+     "entail": 0.0011117636638137709,
+     "contradict": 0.8412488447620479,
+     "sim": 0.5630115829627902
+    },
+    {
+     "text": "That earlier post became iconic after Argentina went on to beat France on penalties in one of the greatest World Cup finals ever.",
+     "entail": 0.0010509562461687365,
+     "contradict": 0.02284474833063383,
+     "sim": 0.491030031872863
+    },
+    {
+     "text": "While Messi himself made no reference to the coincidence, it was enough to fuel excitement among Argentina supporters around the world.",
+     "entail": 0.00030808899300094675,
+     "contradict": 0.02225537262198803,
+     "sim": 0.3922773701172485
+    }
+   ]
+  },
+  {
+   "support": 0.003027066863945219,
+   "refute": 0.17255279517990169,
+   "stance": "neutral",
+   "quote": "Has Lionel Messi ever won the FIFA World Cup Golden Boot? Full winners list and his World Cup record",
+   "quoteProb": 0.17567812886940473,
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Has Lionel Messi ever won the FIFA World Cup Golden Boot? Full winners list and his World Cup record",
+   "url": "https://timesofindia.indiatimes.com/sports/football/fifa-world-cup/has-lionel-messi-ever-won-the-fifa-world-cup-golden-boot-full-winners-list-and-his-world-cup-record/articleshow/132500999.cms",
+   "date": "Sun, 19 Jul 2026 17:54:00 GMT",
+   "words": 367,
+   "maxSim": 0.620029386308393,
+   "allSents": [
+    {
+     "text": "Despite scoring 13 goals across five World Cups and leading Argentina to the 2022 title, Messi has never won the FIFA World Cup Golden Boot.",
+     "entail": 0.004047148420010615,
+     "contradict": 0.0842310179774295,
+     "sim": 0.620029386308393
+    },
+    {
+     "text": "However, Kylian Mbappé scored a hat-trick in the final against Argentina to finish the tournament with eight goals and claim the Golden Boot.Although Messi missed out on the top scorer award, he was named the FIFA World Cup Golden Ball winner as the tournament’s best player.",
+     "entail": 0.0017081594377556645,
+     "contradict": 0.12902826642407933,
+     "sim": 0.4940099235693266
+    },
+    {
+     "text": "It was the second time he received that honor after first winning it at the 2014 World Cup in Brazil.Lionel Messi’s World Cup goals and closest Golden Boot finishMessi finished his World Cup career with 13 goals, making him Argentina’s all-time top scorer in the tournament.",
+     "entail": 0.0007101648743699468,
+     "contradict": 0.01106158111733201,
+     "sim": 0.49225480689368467
+    },
+    {
+     "text": "Lionel Messi (Image Via Getty)Lionel Messi has won almost every major trophy in football, but there is one FIFA World Cup award that has always stayed out of his reach.",
+     "entail": 0.0010021427653312818,
+     "contradict": 0.687926375868075,
+     "sim": 0.4911602868426803
+    },
+    {
+     "text": "Has Lionel Messi ever won the FIFA World Cup Golden Boot? Full winners list and his World Cup record",
+     "entail": 0.0019038480092422527,
+     "contradict": 0.8104131461327141,
+     "sim": 0.48503280322181574
+    },
+    {
+     "text": "His best chance came at the 2022 World Cup in Qatar.",
+     "entail": 0.0016144571757485482,
+     "contradict": 0.015557756022567495,
+     "sim": 0.47989546341403233
+    },
+    {
+     "text": "Messi scored seven goals and also provided three assists as Argentina lifted the trophy.",
+     "entail": 0.0005296855213394243,
+     "contradict": 0.03276264964361115,
+     "sim": 0.40432315284379566
+    }
+   ]
+  },
+  {
+   "support": 0.36454439649036174,
+   "refute": 0.5871960845784627,
+   "stance": "refutes",
+   "quote": "Andres Iniesta explains why Lionel Messi's 2022 FIFA World Cup win with Argentina won't settle GOAT debate",
+   "quoteProb": 0.6593700442165288,
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "Andres Iniesta explains why Lionel Messi's 2022 FIFA World Cup win with Argentina won't settle GOAT debate",
+   "url": "https://www.sportskeeda.com/football/news-andres-iniesta-explains-lionel-messi-s-2022-fifa-world-cup-win-argentina-settle-goat-debate",
+   "date": "Tue, 20 Dec 2022 11:23:00 GMT",
+   "words": 396,
+   "maxSim": 0.6999961287943575,
+   "allSents": [
+    {
+     "text": "Andres Iniesta spoke about the FIFA World Cup final showdown between France and Argentina Argentina v France: Final - FIFA World Cup Qatar 2022 The 2022 FIFA World Cup final between France and Argentina was one of the best games in recent memory.",
+     "entail": 0.003520813445409286,
+     "contradict": 0.0016566993675192574,
+     "sim": 0.6999961287943575
+    },
+    {
+     "text": "Andres Iniesta explains why Lionel Messi's 2022 FIFA World Cup win with Argentina won't settle GOAT debate",
+     "entail": 0.007370037074517442,
+     "contradict": 0.9719642209423012,
+     "sim": 0.6235167643035096
+    },
+    {
+     "text": "Andres Iniesta has now explained why his former teammate Lionel Messi's 2022 FIFA World Cup triumph with Argentina won't settle the so-called 'GOAT' debate.",
+     "entail": 0.0023353297386046515,
+     "contradict": 0.9876995695847052,
+     "sim": 0.5325871318806347
+    },
+    {
+     "text": "Hence, Iniesta believes people who don't feel Messi is the greatest of all time will find reasons not to believe it despite Argentina winning the 2022 FIFA World Cup.",
+     "entail": 0.9799212690447235,
+     "contradict": 0.0006813422579848212,
+     "sim": 0.47279545496362985
+    },
+    {
+     "text": "Not just for him, but for Argentina as a country.",
+     "entail": 0.00046610835009787323,
+     "contradict": 0.007874725062733972,
+     "sim": 0.39466428503412515
+    },
+    {
+     "text": "The 2010 World Cup winner said (via ESPN): \"For me, Messi is the best with or without [winning] a World Cup, I think the fact he has won a World Cup, more than what other people [think], is a huge source of happiness for himself.",
+     "entail": 0.0011225059171027555,
+     "contradict": 0.9607185405397868,
+     "sim": 0.38547344640286774
+    },
+    {
+     "text": "Speaking about the pulsating clash, Iniesta said: \"I think it was the best ever final, in terms of goals, emotions, everything that happened in the game, the twists, It was clearly an amazing game for the fans and was worthy of a World Cup final.\"",
+     "entail": 0.0006395243566014508,
+     "contradict": 0.07748138132391141,
+     "sim": 0.33974985172175504
+    }
+   ]
+  },
+  {
+   "support": 0.6714777497848012,
+   "refute": 0.034518940350730686,
+   "stance": "supports",
+   "quote": "Argentina edged past France in the FIFA World Cup 2022 final, and Lionel Messi won the only remaining trophy in his glittering career.",
+   "quoteProb": 0.8924733266406807,
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Argentina declares national holiday for FIFA World Cup 2022 glory celebration with Lionel Messi and Co. on Tuesday",
+   "url": "https://www.hindustantimes.com/sports/football/argentina-declares-national-holiday-for-fifa-world-cup-2022-glory-celebration-with-lionel-messi-and-co-on-tuesday-101671514586094.html",
+   "date": "Mon, 19 Dec 2022 21:41:00 GMT",
+   "words": 405,
+   "maxSim": 0.8010304430535466,
+   "allSents": [
+    {
+     "text": "Argentina edged past France in the FIFA World Cup 2022 final, and Lionel Messi won the only remaining trophy in his glittering career.",
+     "entail": 0.8924733266406807,
+     "contradict": 0.00408512863479184,
+     "sim": 0.8010304430535466
+    },
+    {
+     "text": "Argentina declares national holiday for FIFA World Cup 2022 glory celebration with Lionel Messi and Co. on Tuesday",
+     "entail": 0.008691074639363378,
+     "contradict": 0.03320070888050581,
+     "sim": 0.6419435281969579
+    },
+    {
+     "text": "It was only in the penalties that goalkeeper Emiliano Martinez reigned supreme as Argentina grabbed a 4-2 shootout victory.Fans in Buenos Aires celebrate after Argentina win the FIFA World Cup.",
+     "entail": 0.0016293883481583713,
+     "contradict": 0.015605295484881355,
+     "sim": 0.6246702052935192
+    },
+    {
+     "text": "Then a quick counter in the 36th-minute saw Alexis Mac Allister assist Di Maria, who made it 2-0 for Argentina.Also Read | Argentina incredibly recreate epic Diego Maradona moment for Lionel Messi after FIFA World Cup win as picture goes viralWith France edging towards a humiliating defeat, Kylian Mbappe came to his side's rescue, levelling the match in 97 seconds.",
+     "entail": 0.000839708916141821,
+     "contradict": 0.00626564704197036,
+     "sim": 0.5957390431227431
+    },
+    {
+     "text": "Gonzalo Montiel scored the winning penalty as Argentina won 4-2 in the shootout.After the victory, Messi said, \"I want to be in Argentina to see how crazy it is.",
+     "entail": 0.0005340300916464808,
+     "contradict": 0.10546421701794229,
+     "sim": 0.5276322279922481
+    },
+    {
+     "text": "As the match entered extra-time, both sides began to frantically seek a winner and it looked like Messi found it for Argentina, tapping in after a deflection of Hugo Lloris, to make it 3-2 in the 108th-minute.",
+     "entail": 0.0008982832074153958,
+     "contradict": 0.05701646328148137,
+     "sim": 0.39886680140222364
+    },
+    {
+     "text": "In a tightly-contested summit clash at the Lusail Stadium in Qatar, Argentina and France drew 2-2 in regular time, and then held each other to a 3-3 scoreline in extra-time.",
+     "entail": 0.0026027965728239477,
+     "contradict": 0.008538707771025679,
+     "sim": 0.35154378743579046
+    }
+   ]
+  },
+  {
+   "support": 0.005617522280977654,
+   "refute": 0.30380201194959117,
+   "stance": "neutral",
+   "quote": "The extra time once again saw Messi & Co. taking a 3-2 lead, in the 108th minute, before Mbappe struck once again and found the back of the net in the 118th minute to level the scores, 3-3, and take the game to the penalty shootout.In the shootouts, Argentina emerged on top, 4-2, courtesy ofEmiliano Martínez's saves, and won its first-ever World Cup title since 1986.",
+   "quoteProb": 0.37002413915924737,
+   "read": true,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WION",
+   "title": "UNMISSABLE! Argentina captain Lionel Messi's table dance with FIFA World Cup trophy goes viral - Watch",
+   "url": "https://www.wionews.com/sports/unmissable-argentina-captain-lionel-messis-table-dance-with-fifa-world-cup-trophy-goes-viral-watch-544444",
+   "date": "Sat, 14 Nov 2026 04:32:00 GMT",
+   "words": 789,
+   "maxSim": 0.5513134785712279,
+   "allSents": [
+    {
+     "text": "The extra time once again saw Messi & Co. taking a 3-2 lead, in the 108th minute, before Mbappe struck once again and found the back of the net in the 118th minute to level the scores, 3-3, and take the game to the penalty shootout.In the shootouts, Argentina emerged on top, 4-2, courtesy ofEmiliano Martínez's saves, and won its first-ever World Cup title since 1986.",
+     "entail": 0.0006597829167900834,
+     "contradict": 0.8453606054428062,
+     "sim": 0.5513134785712279
+    },
+    {
+     "text": "UNMISSABLE! Argentina captain Lionel Messi's table dance with FIFA World Cup trophy goes viral - Watch",
+     "entail": 0.001039241438917385,
+     "contradict": 0.060820432511733406,
+     "sim": 0.5047318906013518
+    },
+    {
+     "text": "Lionel Messi's dream of lifting the World Cup was fulfilled on Sunday evening (December 18) with Argentina beating France in a stunning FIFA WC final at the Lusail Stadium, Qatar.",
+     "entail": 0.012566325481410354,
+     "contradict": 0.002189724683211422,
+     "sim": 0.49744183355532556
+    },
+    {
+     "text": "Defending champions France took on Messi's Argentina and produced a final for the ages.",
+     "entail": 0.00047937927640819266,
+     "contradict": 0.8885447717871823,
+     "sim": 0.45549701725524433
+    },
+    {
+     "text": "Post his side's semi-final win, he revealed that the Qatar final will be his last World Cup appearance.",
+     "entail": 0.004671990889317617,
+     "contradict": 0.20962950513370002,
+     "sim": 0.390149182872705
+    }
+   ]
+  },
+  {
+   "support": 0.12889402935298072,
+   "refute": 0.27731324266172824,
+   "stance": "neutral",
+   "quote": "Lionel Scaloni’s team has lost only one of its last 43 international matches (W29, D13) and they have done it by sticking to a simple formula — play hard and let Messi do his thing.Prefer HTon Google A long wait came to an end on Sunday night when Argentina won the World Cup for a third time (after 1978 and 1986), 36 years since their last triumph.",
+   "quoteProb": 0.3275959807126614,
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Four reasons why Argentina won",
+   "url": "https://www.hindustantimes.com/india-news/four-reasons-why-argentina-won-101671472393828.html",
+   "date": "Mon, 19 Dec 2022 11:43:00 GMT",
+   "words": 1030,
+   "maxSim": 0.6214244296049569,
+   "allSents": [
+    {
+     "text": "Here are four factors that led to the triumph.(FIFA World Cup Twitter)A hungry, reinvigorated Messi Qatar 2022 will be known as Messi’s World Cup, just as 1986 was Diego Maradona’s and 1958 was Pele’s.",
+     "entail": 0.1690036365217412,
+     "contradict": 0.18835604314276772,
+     "sim": 0.6214244296049569
+    },
+    {
+     "text": "Lionel Scaloni’s team has lost only one of its last 43 international matches (W29, D13) and they have done it by sticking to a simple formula — play hard and let Messi do his thing.Prefer HTon Google A long wait came to an end on Sunday night when Argentina won the World Cup for a third time (after 1978 and 1986), 36 years since their last triumph.",
+     "entail": 0.0030103890283782087,
+     "contradict": 0.7499317335113691,
+     "sim": 0.5510503207453729
+    },
+    {
+     "text": "Since making his Argentina debut in June 2021, he has helped Argentina win the 2021 Copa America, the 2022 Finalissima and now the 2022 World Cup.Ashish Magotra has been a journalist for over 25 years with stints at Rediff.com, Daily News and Analysis, Mumbai Mirror, Firstpost.com, Scroll.in and now, as National Sports Editor, at the Hindustan Times.",
+     "entail": 0.003131111747188782,
+     "contradict": 0.0015954862322013705,
+     "sim": 0.5419331263816154
+    },
+    {
+     "text": "If you needed a reminder of who the best player on the planet is, you surely would have got it.Also Read | 'This guy is football…': Ronaldo reacts to Lionel Messi leading Argentina to FIFA World Cup 2022 gloryMix of youth and experienceIf you are too young, nerves become a factor.",
+     "entail": 0.07580431418747134,
+     "contradict": 0.003550576790201833,
+     "sim": 0.5306722100332731
+    },
+    {
+     "text": "Four reasons why Argentina won",
+     "entail": 0.0005149637410399423,
+     "contradict": 0.006613329747433342,
+     "sim": 0.5197789980779128
+    },
+    {
+     "text": "While Argentinian teams with far more star power failed to go all the way, the 2022 unit had something special going for them.",
+     "entail": 0.0033829808052373922,
+     "contradict": 0.016150083261215878,
+     "sim": 0.5136285683834442
+    },
+    {
+     "text": "While Argentinian teams with far more star power failed to go all the way, the 2022 unit had something special going for them.",
+     "entail": 0.0033829808052373922,
+     "contradict": 0.016150083261215878,
+     "sim": 0.5136285683834442
+    }
+   ]
+  },
+  {
+   "support": 0.7512308646065055,
+   "refute": 0.07949689489561917,
+   "stance": "supports",
+   "quote": "Real Madrid manager Carlo Ancelotti has given two reasons why Argentina won the 2022 FIFA World Cup on Sunday (December 18).",
+   "quoteProb": 0.9774870431666761,
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "\"They won for two reasons\" - Real Madrid manager Carlo Ancelotti reacts to Argentina winning FIFA World Cup",
+   "url": "https://www.sportskeeda.com/football/they-won-two-reasons-real-madrid-manager-carlo-ancelotti-reacts-argentina-winning-fifa-world-cup",
+   "date": "Mon, 19 Dec 2022 05:50:00 GMT",
+   "words": 425,
+   "maxSim": 0.6973140164537222,
+   "allSents": [
+    {
+     "text": "Real Madrid manager Carlo Ancelotti has given two reasons why Argentina won the 2022 FIFA World Cup on Sunday (December 18).",
+     "entail": 0.9774870431666761,
+     "contradict": 0.000920019104117807,
+     "sim": 0.6973140164537222
+    },
+    {
+     "text": "Ancelotti reacted to Argentina's FIFA World Cup triumph, saying (via DiarioAS): “Argentina deserved to win, and they won for two reasons: because they have good players and the best player.\"",
+     "entail": 0.001445935223802787,
+     "contradict": 0.012453278151446421,
+     "sim": 0.5758237756527906
+    },
+    {
+     "text": "Real Madrid midfielder Toni Kroos heaps praise on Messi, says he deserved to win 2022 FIFA World Cup Messi's performances impressed Kroos.",
+     "entail": 0.1044083152923635,
+     "contradict": 0.0017337968964590805,
+     "sim": 0.5429099162559962
+    },
+    {
+     "text": "\"They won for two reasons\" - Real Madrid manager Carlo Ancelotti reacts to Argentina winning FIFA World Cup",
+     "entail": 0.0008799972461216226,
+     "contradict": 0.0059072306402512655,
+     "sim": 0.5322599321468569
+    },
+    {
+     "text": "It was the fifth time he won the award during the tournament, and he also became the first to win it in every knockout round of a FIFA World Cup.Moreover, Messi is now the all-time appearance maker in the World Cup, making his 26th appearance in the final.",
+     "entail": 0.0039514129336738445,
+     "contradict": 0.34606164921572646,
+     "sim": 0.49476918596475405
+    },
+    {
+     "text": "The plaudits keep coming for Messi after the 35-year-old won the FIFA World Cup with Argentina.",
+     "entail": 0.00203088497790655,
+     "contradict": 0.2898048609681048,
+     "sim": 0.4813241282390309
+    },
+    {
+     "text": "Messi, 35, captained Argentina to the trophy in Qatar and finished as the tournament's Golden Ball winner.",
+     "entail": 0.005305216064522083,
+     "contradict": 0.0016615175560447369,
+     "sim": 0.4669305748573354
+    }
+   ]
+  },
+  {
+   "support": 0.7134108479556354,
+   "refute": 0.20877225399285662,
+   "stance": "supports",
+   "quote": "FIFA World Cup 2022: Lionel Messi won but can’t take the trophy home, Here’s why",
+   "quoteProb": 0.8241160348200748,
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "FIFA World Cup 2022: Lionel Messi won but can’t take the trophy home, Here’s why",
+   "url": "https://www.financialexpress.com/sports/fifa-world-cup-2022-lionel-messi-won-but-cant-take-the-trophy-home-heres-why/2921466/",
+   "date": "Tue, 20 Dec 2022 21:48:00 GMT",
+   "words": 406,
+   "maxSim": 0.6822166922682097,
+   "allSents": [
+    {
+     "text": "Also ReadFIFA World Cup 2022 Final Argentina vs France Highlights: ARG win after 36 years, defeat FRA 4-2 in penalties; Messi awarded Golden Ball However, in 1983, the Jules Rimet Trophy that Brazil took home (in 1970) was stolen.",
+     "entail": 0.38129528736231705,
+     "contradict": 0.1302512837429752,
+     "sim": 0.6822166922682097
+    },
+    {
+     "text": "FIFA World Cup 2022: Lionel Messi won but can’t take the trophy home, Here’s why",
+     "entail": 0.9512740571248129,
+     "contradict": 0.0028371120314105605,
+     "sim": 0.6032150514635353
+    },
+    {
+     "text": "(Image Source: AP/PTI) At the Lusail Stadium in Doha, after a superb night of football match on Sunday, Lionel Messi ultimately got the opportunity to lift the Fifa World Cup trophy with Argentina winning in the final against France.",
+     "entail": 0.001909507589486869,
+     "contradict": 0.003840370924592261,
+     "sim": 0.5972671010248921
+    },
+    {
+     "text": "Argentina's Lionel Messi kisses the World Cup trophy as he holds the the Golden Ball award for best player of the tournament, after the World Cup final soccer match between Argentina and France.",
+     "entail": 0.003589837322056752,
+     "contradict": 0.6191820934669583,
+     "sim": 0.5364830434038832
+    },
+    {
+     "text": "At that time, FIFA had a rule in place that allowed countries (which won the World Cup three times) to keep the original trophy.",
+     "entail": 0.0014177478726333263,
+     "contradict": 0.38626624575969987,
+     "sim": 0.4743277054809333
+    },
+    {
+     "text": "Also ReadFIFA World Cup 2022: Deepika Padukone unveils the trophy at Lusail Iconic Stadium in Qatar Interestingly, this was the second instance of the award being stolen.",
+     "entail": 0.0008421023620576228,
+     "contradict": 0.9542325405717675,
+     "sim": 0.4202033443679879
+    },
+    {
+     "text": "The original FIFA World Cup trophy was called the Jules Rimet Trophy.",
+     "entail": 0.0005799437561818506,
+     "contradict": 0.6422404023002504,
+     "sim": 0.3973861624205866
+    }
+   ]
+  },
+  {
+   "support": 0.020360041692893512,
+   "refute": 0.4140412924599105,
+   "stance": "neutral",
+   "quote": "The Last Time Lionel Messi Posted This, Argentina Won The World Cup",
+   "quoteProb": 0.5497478562016229,
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "The Last Time Lionel Messi Posted This, Argentina Won The World Cup",
+   "url": "https://sports.ndtv.com/fifa-world-cup-2026/the-last-time-lionel-messi-posted-this-argentina-won-the-fifa-world-cup-11785300",
+   "date": "Fri, 17 Jul 2026 07:39:00 GMT",
+   "words": 477,
+   "maxSim": 0.6450742864467011,
+   "allSents": [
+    {
+     "text": "The Last Time Lionel Messi Posted This, Argentina Won The World Cup",
+     "entail": 0.004082349332740561,
+     "contradict": 0.7327552136860465,
+     "sim": 0.6450742864467011
+    },
+    {
+     "text": "Vamos Argentina carajo!!!! #TodosJuntos.\"For many supporters, the words felt strangely familiar.That's because Messi used the exact same caption after Argentina defeated Croatia to reach the 2022 FIFA World Cup final in Qatar.",
+     "entail": 0.004458848811752255,
+     "contradict": 0.004162514157297169,
+     "sim": 0.6047157745848529
+    },
+    {
+     "text": "Victory would hand Argentina back-to-back World Cup crowns and further cement Messi's unparalleled legacy.",
+     "entail": 0.001546718675782144,
+     "contradict": 0.013275884273013492,
+     "sim": 0.5428956120939429
+    },
+    {
+     "text": "Standing between Messi and another World Cup title is a fearless Spain side led by Lamine YamalFour years ago, Lionel Messi shared a simple Instagram post after guiding Argentina into the FIFA World Cup final.",
+     "entail": 0.0006371562835881713,
+     "contradict": 0.035879510582509495,
+     "sim": 0.47787370944363505
+    },
+    {
+     "text": "After Argentina's dramatic semifinal victory over England, Messi posted the exact same caption he used after reaching the 2022 final, sparking excitement among fans who see it as more than just a coincidence.",
+     "entail": 0.0791426054063175,
+     "contradict": 0.0037397213541223396,
+     "sim": 0.4141203462110032
+    },
+    {
+     "text": "Defeat would end another remarkable campaign just one step short.Four years ago, those exact words on Instagram were followed by the greatest night of Messi's career.Now, with the same caption posted once again, Argentina's fans will be hoping history has one more chapter left to write.Featured Video Of The DayTotal Chess Highlight Show: Dramatic Blunders, Tight Group Races And Chess CreatorsTopics mentioned in this article",
+     "entail": 0.00047872739616141614,
+     "contradict": 0.9144610418732612,
+     "sim": 0.3498324078889761
+    }
+   ]
+  },
+  {
+   "support": 0.0009653765662911923,
+   "refute": 0.4460292738884361,
+   "stance": "neutral",
+   "quote": "FIFA World Cup 2026: Spain vs Argentina on penalties?",
+   "quoteProb": 0.5162345350575078,
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "FIFA World Cup 2026: Spain vs Argentina on penalties? How the finalists have performed in shootouts and extra time",
+   "url": "https://www.olympics.com/en/news/fifa-world-cup-2026-spain-argentina-penalties-shootouts-extra-time?displayAsWebViewlight=true",
+   "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5780850235571492,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026: Spain vs Argentina on penalties?",
+     "entail": 0.001299549324705424,
+     "contradict": 0.9796649741540208,
+     "sim": 0.5780850235571492
+    },
+    {
+     "text": "Ahead of the FIFA World Cup 2026 final, we look back at the historical records of the Spanish and Argentine national teams in matches decided by penalty shootouts and extra time.",
+     "entail": 0.0013668931275839197,
+     "contradict": 0.9341146798184261,
+     "sim": 0.49560532838226484
+    }
+   ]
+  },
+  {
+   "support": 0.0006364353759239583,
+   "refute": 0.12373023971110074,
+   "stance": "neutral",
+   "quote": "How many FIFA World Cup football finals has Argentina played?",
+   "quoteProb": 0.16497365294813432,
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sportstar",
+   "title": "How many FIFA World Cup football finals has Argentina played? Record before Spain clash",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOR052dHRLdnExSktvclpYRTF5TnpoTDd5VXFPVExLT0c3SEZxMnFtU2ZZcTI4Q19MOGtOTGdzWWc2MWN5bUtTM2wzUU1Ea0Rza0VJLU1RdnlQQm0ycjBfZEE2d1JBN09CX2l6a3RJOXhWNVZBNUhXbnNkV3RHQnZ6QXdFM1R2YXVaNXhnMEtGRFdUc2xVZndqckxlSWV1eGRsSXByU1hETFRCX3JiZkI3TzdqWndsTk0tbGhjYWszeWZNTGVjUVV6NHdnWDRiYVVseWliQ1ZjbFV4TEdFWVc2UzEwMTk4dGZUZWNKMUVUZW9IaWVob2tadk40Y9IBggJBVV95cUxOYjhSMVBmT21DVjdORnZDZ01yRWcxbEdEeXpzcWRDT0VjbGdkM1RST1ZBT3NUdjRmSnNmMy00VHF1VUFuY0JhQ0pQTDhPQ2U1NzJORUNHa0s3ZWVkckhXa0ZmVl9WcjBVMTF1TTRSLUI5bDBXb2hFMTFQeWVGdXp6UjdQT1FmZGpUVTd0Q3pkNTB2N0FrX2FpRFRxNUh2ZFFkaXN4b0l3Mk1ZTXVOS3ZaamtwamZHRlVIcWtrNTRpWEdaOGhwQ2RPRmExOXpaTmlUNXYtQlRrX01zallJLUZWTGFRVk05a1VKUTJjbjBXVk5uSUdobmhPU2lkampQVjdjb1E?oc=5",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6372598490372646,
+   "allSents": [
+    {
+     "text": "How many FIFA World Cup football finals has Argentina played?",
+     "entail": 0.0008806360326584976,
+     "contradict": 0.2278013913005682,
+     "sim": 0.6372598490372646
+    }
+   ]
+  },
+  {
+   "support": 0.0010584965178386321,
+   "refute": 0.6823277538286787,
+   "stance": "refutes",
+   "quote": "Who Won FIFA World Cup 2026 Final: Spain wins FIFA World Cup against Argentina 1-0 with Ferran Torres' extra-time goal",
+   "quoteProb": 0.8092793517504484,
+   "read": true,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Indiatimes",
+   "title": "Who Won FIFA World Cup 2026 Final: Spain wins FIFA World Cup against Argentina 1-0 with Ferran Torres' extra-time goal",
+   "url": "https://economictimes.indiatimes.com/news/new-updates/who-won-fifa-world-cup-2026-final-spain-wins-fifa-world-cup-against-argentina-1-0-with-ferran-torres-extra-time-goal/articleshow/132504205.cms",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 369,
+   "maxSim": 0.6656647585407731,
+   "allSents": [
+    {
+     "text": "Who Won FIFA World Cup 2026 Final: Spain wins FIFA World Cup against Argentina 1-0 with Ferran Torres' extra-time goal",
+     "entail": 0.0012433147110940195,
+     "contradict": 0.9882728274386965,
+     "sim": 0.6656647585407731
+    },
+    {
+     "text": "Messi and Argentina fell just short — this is widely expected to be Messi's last World Cup, since he'll be 43 by the 2030 tournament.",
+     "entail": 0.0008248079578898782,
+     "contradict": 0.9633184668920753,
+     "sim": 0.5138857616949883
+    },
+    {
+     "text": "It's Spain's second World Cup title, after 2010.",
+     "entail": 0.00033856043309685483,
+     "contradict": 0.9897761273488529,
+     "sim": 0.41483439796723026
+    },
+    {
+     "text": "Argentina Reduced to 10 MenArgentina’s challenge suffered a major setback late in normal time when Enzo Fernández was sent off after receiving a second yellow card.",
+     "entail": 0.00014186513809739108,
+     "contradict": 0.9882550887908017,
+     "sim": 0.34788353018749174
+    },
+    {
+     "text": "The dismissal forced Argentina to play extra time with 10 men, making their task even more difficult.Tense Finish and Emotional ReactionsDespite their numerical disadvantage, Argentina fought hard but couldn’t hold off Spain’s pressure.",
+     "entail": 0.0005052370155244551,
+     "contradict": 0.05175277643355573,
+     "sim": 0.33369813964080747
+    }
+   ]
+  },
+  {
+   "support": 0.0014781203478263726,
+   "refute": 0.5595300036241623,
+   "stance": "refutes",
+   "quote": "FIFA World Cup 2026: Spain and Argentina meet 60 years later for the first final between champions of Europe and South America.",
+   "quoteProb": 0.7416971454038965,
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "FIFA World Cup 2026: Spain and Argentina meet 60 years later for the first final between champions of Europe and South America",
+   "url": "https://www.olympics.com/en/news/fifa-world-cup-final-2026-spain-argentina-continental-champions?displayAsWebViewlight=true",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6522506462112685,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026: Spain and Argentina meet 60 years later for the first final between champions of Europe and South America.",
+     "entail": 0.00173380181058614,
+     "contradict": 0.9580560797181242,
+     "sim": 0.6522506462112685
+    },
+    {
+     "text": "European champions Spain and South American kings Argentina will make history when they face off in the men's World Cup final.",
+     "entail": 0.0010125067111404953,
+     "contradict": 0.031069147285019114,
+     "sim": 0.5458024061501165
+    }
+   ]
+  },
+  {
+   "support": 0.0007303331575969621,
+   "refute": 0.7152136446232943,
+   "stance": "refutes",
+   "quote": "LIVE BLOG Updated 20 July 2026 at 04:04 IST FIFA World Cup 2026 Final Highlights: Spain have defeated Argentina 1-0 to lift their 2nd FIFA World Cup title at MetLife Stadium.",
+   "quoteProb": 0.7152861593940352,
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "republicworld",
+   "title": "Spain vs Argentina, FIFA World Cup 2026 Final Highlights: Spain Lift 2nd World Cup Title, Beat Argentina 1-0 At MetLife Stadium",
+   "url": "https://www.republicworld.com/sports/football/fifa-world-cup-2026-final-spain-vs-argentina-live-score-updates-metlife-stadium-lamine-yamal-lionel-messi-spa-vs-arg-lineups-donald-trump-highlights-live-news-2026-07-19-132815",
+   "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+   "words": 160,
+   "maxSim": 0.6364464165401776,
+   "allSents": [
+    {
+     "text": "Spain vs Argentina, FIFA World Cup 2026 Final Highlights: Spain Lift 2nd World Cup Title, Beat Argentina 1-0 At MetLife Stadium",
+     "entail": 0.0008375585408322113,
+     "contradict": 0.9910019926502474,
+     "sim": 0.6364464165401776
+    },
+    {
+     "text": "LIVE BLOG Updated 20 July 2026 at 04:04 IST FIFA World Cup 2026 Final Highlights: Spain have defeated Argentina 1-0 to lift their 2nd FIFA World Cup title at MetLife Stadium.",
+     "entail": 0.00052743322016881,
+     "contradict": 0.9946040927942925,
+     "sim": 0.6357500148781229
+    },
+    {
+     "text": "FIFA World Cup 2026 Final Live Score & Updates | Image: Republic FIFA World Cup 2026 Final Highlights: Ferran Torres' goal at the stroke of the 106th minute proved to be the decider as Spain defeated Argentina 1-0 in the FIFA World Cup 2026 final at MetLife Stadium.",
+     "entail": 0.0004125507468800039,
+     "contradict": 0.9958297604597998,
+     "sim": 0.593540552875461
+    },
+    {
+     "text": "19 July 2026 at 23:38 IST FIFA World Cup 2026 Final Live Score & Updates: History awaits Spain If Spain lift the trophy at MetLife Stadium, they would be the first nation to hold both Men's and Women's FIFA World Cup title at the same time.",
+     "entail": 0.0005040608941430328,
+     "contradict": 0.023521068574962806,
+     "sim": 0.5225170864173144
+    },
+    {
+     "text": "FIFA World Cup 2026 Final Highlights: Kylian Mbappé has now claimed his 2nd consecutive FIFA World Cup golden boot.",
+     "entail": 0.00044950866429505895,
+     "contradict": 0.9904607186813302,
+     "sim": 0.408887942638251
+    }
+   ]
+  },
+  {
+   "support": 0.00041370795106724257,
+   "refute": 0.09964297314381285,
+   "stance": "neutral",
+   "quote": "Spain vs Argentina football, FIFA World Cup 2026 final - Know ESP vs ARG match time, h2h, and how to watch live.",
+   "quoteProb": 0.1328572975250838,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Spain vs Argentina football, FIFA World Cup 2026 final - Know ESP vs ARG match time, h2h, and how to watch live",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObGNYOEpqdDlIenhFTUl4dExjZGFqX0k1Wm1aQXZZTElsMGxMWC1GMjZ6WjV2WFlKS0N2SVRHRGJqXzFCck82Y1RaV0NwSl9paHotY3lkajRNN1hMd1lUUGx5bklTQUhzOXVTNUU2azJZSDhSaFhaZXJhVkhnOFlrV1djTHgwYy1SbUJBd0VVNVJxbW1xRmZTYTd4MlQ2c05lZG1IaWVGNFRrbXIzMlR1Rkd3LWJtSE9WRGtROW5BRkhjR1o0ck1XZ3VGUldtTV9K?oc=5",
+   "date": "Thu, 16 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.46083251234062583,
+   "allSents": [
+    {
+     "text": "Spain vs Argentina football, FIFA World Cup 2026 final - Know ESP vs ARG match time, h2h, and how to watch live.",
+     "entail": 0.0012004022550437968,
+     "contradict": 0.9761140564909515,
+     "sim": 0.46083251234062583
+    }
+   ]
+  },
+  {
+   "support": 0.00023494955163539272,
+   "refute": 0.004515398002897669,
+   "stance": "neutral",
+   "quote": "Spain vs Argentina FIFA World Cup final: Team news, prediction and lineups.",
+   "quoteProb": 0.006020530670530226,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Al Jazeera",
+   "title": "Spain vs Argentina FIFA World Cup final: Team news, prediction and lineups",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMU9wa3BMLUlPc3BqalE2bm45cFFzazZZemNVdWJvZmNNRFRDdGhsUC16T1BjYlRrMTBiek80aHBHTmF4eGpOSFJvMlN5VXhyZUhCQWxwOHVzbndWMTVUVW1sWHRDYVhiMnB3QVVCUlVSNDljcnBnLXpXaUN3VFZid3BPdF92XzRURzF6U1V6bTQzQURKRFVocjgzZlpxdnIxTndycVAxQ2doUWo0SzljX1E0UU8xSmx2OXRiMlhRQ0N0UW01Umk40gHMAUFVX3lxTE11cWtiejJhY3kwOS15aENRdktNN0llNkgwNVhZYU1KNGtOekkxa3VIUkFFd082WnZGd2Vua042bFBIZnZmMFZVeW5NYmljZmotaVV6aWZTMk5Sd01jZUdtbWl0bTg1dnRFNXM2YmdmQi1ES0JlOXNGUVhXNDFacnlfdVRZeUE0QWRxa0tNX1M4bGdwaHZ1X3hQcE9raXNYX3B2QmJDZEhPNTdmeTlCdDRkTTlSZzdmYlkwU0JQbExKZVpvYVREdkpCT2hrVQ?oc=5",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49587239897341506,
+   "allSents": [
+    {
+     "text": "Spain vs Argentina FIFA World Cup final: Team news, prediction and lineups.",
+     "entail": 0.0005597681177703756,
+     "contradict": 0.023805220681000574,
+     "sim": 0.49587239897341506
+    }
+   ]
+  },
+  {
+   "support": 0.0005718214256282429,
+   "refute": 0.07054350290327617,
+   "stance": "neutral",
+   "quote": "FIFA World Cup 2026: It's a battle of the ages as Lionel Messi and Lamine Yamal go head-to-head in historic showdown.",
+   "quoteProb": 0.0940580038710349,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "FIFA World Cup 2026: It's a battle of the ages as Lionel Messi and Lamine Yamal go head-to-head in historic showdown",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc2J6X2gtcWdLdFV4YkJiVVg2YTVOeHZ0cjVMdWUxMlA0cXNCdjR1T3lOeHU5Y1hGSkFZUlJZYzduNTdFTzBQTWlnLURuT3E2VXRBQjg2aWR1NFo2WVE3ZWdOUWN5bVFaRzRBaS1tbXo3T204SlFqQTZkOXR3OVFpdjN4SkZXMVBZZU14NGItNWRZbi1QcEdKTkE1b181a0JCU0ZZOUE1QzlHdGVl?oc=5",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4493422650762328,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026: It's a battle of the ages as Lionel Messi and Lamine Yamal go head-to-head in historic showdown.",
+     "entail": 0.0017868350830911653,
+     "contradict": 0.9616640395007029,
+     "sim": 0.4493422650762328
+    }
+   ]
+  },
+  {
+   "support": 0.000358312784558255,
+   "refute": 0.041692974954836905,
+   "stance": "neutral",
+   "quote": "How can Argentina and Messi beat Spain and Yamal to defend World Cup?.",
+   "quoteProb": 0.05559063327311587,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Al Jazeera",
+   "title": "How can Argentina and Messi beat Spain and Yamal to defend World Cup?",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX3RfMkFxdEpfTWcxS0JVdGhFTDJidGRKY2tGZlFBdm9mWmQ5czczZEJiN3hTd2c0ZmdKMlZfS0pvWVU1dnM5ZHFOdWJsZDlTT3pxVUZibGRma0lsU1NUUlNwUHRFWGlYS2g3X0lxdWZYdDlnb2FVRld3eGgza3BFZmZjb045YzYwa1Z3dW1rQVJIOXVWTTBDQkNWc0JKSzQzc01GdDQwSkFXT3lvUGVSSFRYd9IBuAFBVV95cUxNYWJhUDZydWpwNkg1YnFkZnJLVXNoUDR3aEQ2OHU4MkVRbzUzcmMtUnQ0TFZxME9qU1lIVEVPZTctTEtnMDBjQUxCVmtJNjhXQUlJRmFzUXJEeUJCRnlEM3BxU3hrMDl1SnEtT1hFV3F6cGRKSGNqYjUzM2p1RXl2Y0x3YkF0d2ZfcGhlellyM2NyRVNERUFXazM0SXZ1LUc0VWlpVElkazAzdnUxYWRXYS1CbWVobm1v?oc=5",
+   "date": "Thu, 16 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.48191489060846576,
+   "allSents": [
+    {
+     "text": "How can Argentina and Messi beat Spain and Yamal to defend World Cup?.",
+     "entail": 0.0009191805697409509,
+     "contradict": 0.26935668977269334,
+     "sim": 0.48191489060846576
+    }
+   ]
+  },
+  {
+   "support": 0.000345750360561568,
+   "refute": 0.022606862685663663,
+   "stance": "neutral",
+   "quote": "FIFA World Cup: 10 things to know before Spain-Argentina final in New York.",
+   "quoteProb": 0.030142483580884886,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Al Jazeera",
+   "title": "FIFA World Cup: 10 things to know before Spain-Argentina final in New York",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNlhCbFEyNWxqRVpBdFRFZWhFRFlOYTBfcDl3SjFpUHV4Q1VzQ01DNnlYNGQtVXNPX0ljendfV2lRNXNQRS1FN1paa3hnUEExXzJpZjU2aFZBV3FkLVlUdlA5cW1WNFJjbzBDQl9CeGpqZERic2dCVTBqNkdRdHJXM1pxVmN1aThzSWtfNlYxMy1oUmdNd3Z1S2VUYjdkQWY0ckk3YTFxME9FejBm0gGyAUFVX3lxTFBWaXJPOWpCSjlQajdzbGhkVG1SbElWYVBKcTZlLURXVURmM2d1dk5nRVFjMEpEcFk2UnBrZ3pyZW8wZmhrU2RkdkJXbEtDTVpNZXc4Y1lGWFhSWi1UWGdqUXcwa1dKU3QtVlBLVGRzdDFWRzhJUThKOEpmeTBVdkdwcE8zRldKUkRfNmlUS3FjU2R2dFpQNUZjSnZGNndXYndlSzNrVmhVSmk2VVQyV2RCTkE?oc=5",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5053107523620008,
+   "allSents": [
+    {
+     "text": "FIFA World Cup: 10 things to know before Spain-Argentina final in New York.",
+     "entail": 0.0007858826993024448,
+     "contradict": 0.10599771803552031,
+     "sim": 0.5053107523620008
+    }
+   ]
+  },
+  {
+   "support": 0.00006168110515734078,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "FIFA World Cup 2026 final: Kerala, Manipur and Meghalaya declare school holiday as football fever sweeps India.",
+   "quoteProb": 0.00008224147354312104,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "FIFA World Cup 2026 final: Kerala, Manipur and Meghalaya declare school holiday as football fever sweeps India",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRW5YMDNteDhZb3c2VzhhUUI3alptcXlZU3pBbnVuRjhlbkpjZVI4MlJfcHd5eWprMUJzTnNjY1VVWExyU0ZLMlk2bW5mNS1UQTNETG9DZk1YRXpNejZvRjhKMDl6UFlLZ0JIcVpfM09vMnFDV1V6b3FZRFQ4bjNSQW40QjctYkk?oc=5",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.396080624977034,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026 final: Kerala, Manipur and Meghalaya declare school holiday as football fever sweeps India.",
+     "entail": 0.0002995870993446668,
+     "contradict": 0.9912810482856781,
+     "sim": 0.396080624977034
+    }
+   ]
+  },
+  {
+   "support": 0.0021662405894646345,
+   "refute": 0.6460605006006174,
+   "stance": "refutes",
+   "quote": "Argentina vs Spain Highlights, FIFA World Cup 2026 Final: Spain Crowned World Cup Champions; Lionel Messi, Argentina Left In Tears",
+   "quoteProb": 0.8418241925980536,
+   "read": true,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Argentina vs Spain Highlights, FIFA World Cup 2026 Final: Spain Crowned World Cup Champions; Lionel Messi, Argentina Left In Tears",
+   "url": "https://sports.ndtv.com/fifa-world-cup-2026/argentina-vs-spain-live-score-fifa-world-cup-2026-final-arg-vs-esp-live-updates-closing-ceremony-trophy-presentation-lionel-messi-lamine-yamal-11792846",
+   "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+   "words": 268,
+   "maxSim": 0.6746125510112925,
+   "allSents": [
+    {
+     "text": "Argentina vs Spain Highlights, FIFA World Cup 2026 Final: Spain Crowned World Cup Champions; Lionel Messi, Argentina Left In Tears",
+     "entail": 0.0009535463934781648,
+     "contradict": 0.9918884861579945,
+     "sim": 0.6746125510112925
+    },
+    {
+     "text": "20 Jul 2026, 04:20 AMSpain lift the World Cup!20 Jul 2026, 04:15 AMLionel Messi in tears20 Jul 2026, 04:09 AMSpain sweep top awards20 Jul 2026, 03:53 AMFerran joins Iniesta in history books20 Jul 2026, 03:45 AMArgentina's reign ends20 Jul 2026, 03:35 AMSPAIN ARE FIFA WORLD CUP CHAMPIONS!20 Jul 2026, 03:27 AMHuge chance for Argentina!20 Jul 2026, 03:21 AMFerran scores again, but OFFSIDE!20 Jul 2026, 03:17 AMGOAL!",
+     "entail": 0.0031751940410825706,
+     "contradict": 0.10793824576486688,
+     "sim": 0.5833418002817993
+    },
+    {
+     "text": "Argentina survive scare!20 Jul 2026, 01:43 AMHalf time show on!20 Jul 2026, 01:26 AMHALF TIME!",
+     "entail": 0.0022097845433487976,
+     "contradict": 0.13924738746820373,
+     "sim": 0.3993202965158899
+    }
+   ]
+  },
+  {
+   "support": 0.0011042368012700425,
+   "refute": 0.5344738012909429,
+   "stance": "refutes",
+   "quote": "FIFA World Cup 2026: Messi's Argentina stun England in comeback to reach World Cup final",
+   "quoteProb": 0.704182343448531,
+   "read": true,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Mid Day",
+   "title": "FIFA World Cup 2026: Messi's Argentina stun England in comeback to reach World Cup final",
+   "url": "https://www.mid-day.com/sports/football/article/messis-argentina-stun-england-in-comeback-to-reach-world-cup-final-23639981",
+   "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+   "words": 256,
+   "maxSim": 0.6328609208941246,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026: Messi's Argentina stun England in comeback to reach World Cup final",
+     "entail": 0.0012170265726124455,
+     "contradict": 0.9924541439883922,
+     "sim": 0.6328609208941246
+    },
+    {
+     "text": "Pic/AFPLautaro Martinez scored a 92nd minute winner as Lionel Messi inspired World Cup holders Argentina to a stunning comeback to beat England 2-1 on Wednesday and set up a final with European champions Spain.",
+     "entail": 0.0012494474942283229,
+     "contradict": 0.05258201962182311,
+     "sim": 0.5646207753172251
+    }
+   ]
+  },
+  {
+   "support": 0.01926232711186965,
+   "refute": 0.32323501741852856,
+   "stance": "neutral",
+   "quote": "Go back a decade, and this run — Copa América champions in 2021, World Cup champions in 2022, Copa América champions again in 2024 — almost never happened for Argentina.Messi retired from the national team in 2016, after he and Argentina lost that year’s Copa América final to Chile in penalty kicks — one of which he missed.",
+   "quoteProb": 0.3268148528120364,
+   "read": true,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "ESP Vs ARG, FIFA World Cup 2026 Final Preview: Lionel Messi, Argentina Take On Spain In Mouth-Watering Clash",
+   "url": "https://www.outlookindia.com/sports/football/spain-vs-argentina-fifa-world-cup-2026-final-preview-lionel-messi-v-lamine-yamal-new-york-new-jersey-stadium",
+   "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+   "words": 1219,
+   "maxSim": 0.6433883669871264,
+   "allSents": [
+    {
+     "text": "Go back a decade, and this run — Copa América champions in 2021, World Cup champions in 2022, Copa América champions again in 2024 — almost never happened for Argentina.Messi retired from the national team in 2016, after he and Argentina lost that year’s Copa América final to Chile in penalty kicks — one of which he missed.",
+     "entail": 0.02502925508362571,
+     "contradict": 0.4388968734851851,
+     "sim": 0.6433883669871264
+    },
+    {
+     "text": "For Argentina, it’s a chance to become the first back-to-back men’s World Cup champion since Pele and Brazil did it in 1958 and 1962.",
+     "entail": 0.004048348792028039,
+     "contradict": 0.2348242380357716,
+     "sim": 0.56745600276045
+    },
+    {
+     "text": "Messi and Argentina will face a Spain squad that is unbeaten in 37 consecutive matches going back to early 2024.For Spain, it’s a chance at a second World Cup title to go along with the one from 2010 and to cement itself as the unquestioned dominant force in the game right now.",
+     "entail": 0.002813454080297572,
+     "contradict": 0.6688829707271333,
+     "sim": 0.5601570341512636
+    },
+    {
+     "text": "Win or lose, Argentina knows this is likely the end of the Messi era in blue and white.“The best footballer that the world has seen,” Argentina coach Lionel Scaloni said.Messi’s Short-lived RetirementIt wasn’t always that way.",
+     "entail": 0.004755724176895887,
+     "contradict": 0.3713844134269779,
+     "sim": 0.5487513620224862
+    },
+    {
+     "text": "ESP Vs ARG, FIFA World Cup 2026 Final Preview: Lionel Messi, Argentina Take On Spain In Mouth-Watering Clash",
+     "entail": 0.0009148450331438362,
+     "contradict": 0.9855069342121466,
+     "sim": 0.5088326734354925
+    },
+    {
+     "text": "Spain has not spent a single second trailing at this World Cup; Argentina has trailed for more than 100 minutes, including stoppage time.Defensive performances like this simply do not happen, even in the World Cup.",
+     "entail": 0.00035712537939813554,
+     "contradict": 0.9605442412944027,
+     "sim": 0.44817774564773716
+    },
+    {
+     "text": "I think that it’s going to be an amazing final.”In simplest terms, the match-up looks like best player vs. best team.The Messi-Spain historyThere is history there, given that Messi was born in Argentina but spent part of his youth and most of his club career in Spain, and would have been eligible — if he wanted — to play for that national team instead.",
+     "entail": 0.0007280344805811608,
+     "contradict": 0.01276978067394279,
+     "sim": 0.39795123965001605
+    }
+   ]
+  },
+  {
+   "support": 0.003516225787908692,
+   "refute": 0.3943794465348872,
+   "stance": "neutral",
+   "quote": "Rodri Crowned FIFA World Cup 2026 Golden Ball Winner After Leading Spain To Historic Second World Cup Triumph | Video",
+   "quoteProb": 0.4598184476935885,
+   "read": true,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Rodri Crowned FIFA World Cup 2026 Golden Ball Winner After Leading Spain To Historic Second World Cup Triumph | Video",
+   "url": "https://www.freepressjournal.in/sports/rodri-crowned-fifa-world-cup-2026-golden-ball-winner-after-leading-spain-to-historic-second-world-cup-triumph-video",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 368,
+   "maxSim": 0.5595020352361928,
+   "allSents": [
+    {
+     "text": "Rodri Crowned FIFA World Cup 2026 Golden Ball Winner After Leading Spain To Historic Second World Cup Triumph | Video | X / @brfootball New York: Spanish midfield maestro Rodri has secured the Golden Ball, awarded to the FIFA World Cup Player of the Tournament, for his performances in the 2026 global showpiece.",
+     "entail": 0.0059979907208672556,
+     "contradict": 0.012061545356443831,
+     "sim": 0.5595020352361928
+    },
+    {
+     "text": "Rodri Crowned FIFA World Cup 2026 Golden Ball Winner After Leading Spain To Historic Second World Cup Triumph | Video",
+     "entail": 0.0005085488866154982,
+     "contradict": 0.9949773746291571,
+     "sim": 0.5586418805347115
+    },
+    {
+     "text": "Spain - already reigning European champions - edged out Argentina in the World Cup final in extra time, with former City man Ferran Torres firing home the game’s only goal.",
+     "entail": 0.0002999259410460765,
+     "contradict": 0.9921502613113179,
+     "sim": 0.4798888446988883
+    },
+    {
+     "text": "He’s also become only the 11th man in football history to win the World Cup, UEFA Champions League and Ballon d’Or.Having won football’s most prestigious individual prize in 2024, Rodri has now added to an illustrious trophy cabinet with the World Cup Golden Ball after winning the same award for his exploits at the European Championships two years ago.",
+     "entail": 0.002249104280164996,
+     "contradict": 0.010454902402182194,
+     "sim": 0.41259758256964113
+    }
+   ]
+  },
+  {
+   "support": 0.000057092778167010214,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Most goals in FIFA World Cup Finals: Can Messi break Mbappe’s all-time record?.",
+   "quoteProb": 0.00007612370422268028,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Indian Express",
+   "title": "Most goals in FIFA World Cup Finals: Can Messi break Mbappe’s all-time record?",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU2NzVXdJQmkwUjdXWnAyelB1ZTlvSEhXOXlrT0xfRjRBVUtxWmFNQ0FwdV9HU1U0QWFSNk9uQnpGeXpkRTZxYmNsMUg1b0FBdGN0WmxJeElmbjhRSERwTVgtRkJ1VFY4NWplUmkwRU05YkVuc3NFN2k2cFJsWjJhRWNCQWgwSTJDZXAxZ3J3Wm93QkNYdVV4TEdNY3Z0NW45SHg2dGo4Q1RKMjkwN3M5SG8yZkdPSTlnSDlldThwY0xkb1FXZ2ItcU1n0gHQAUFVX3lxTE9GeURPMS1qZ0hFdzV1UTkxS0NpN3RvVi1ubG1lRFlPd2RUckxHV2E2MTdiVTZGd0NMY1A1R3V4RVhEb2M5WmF1TzREb01peUNoS2txam9zaUJvU2JyRjNDcmFjUlNvY1BsVi1KSXlzWmRaR1NrYUNMUVNHTkVlQlB0alBocmV5M2JCLUR0a18xdE4waTZGYjNkZW9QZk55WWtvTVVOWFMxbWlkYzBmUnUxczRzNlZ1cUY5TllueURwdHpxZHJFUEFoNGNMRHpsNEg?oc=5",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.33438834197286704,
+   "allSents": [
+    {
+     "text": "Most goals in FIFA World Cup Finals: Can Messi break Mbappe’s all-time record?.",
+     "entail": 0.0007747770014314757,
+     "contradict": 0.03795027618805755,
+     "sim": 0.33438834197286704
+    }
+   ]
+  },
+  {
+   "support": 0.00037100986975002097,
+   "refute": 0.07456855126794498,
+   "stance": "neutral",
+   "quote": "Lionel Messi re-writes record books during Argentina's epic World Cup.",
+   "quoteProb": 0.09942473502392665,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "MLSsoccer.com",
+   "title": "Lionel Messi re-writes record books during Argentina's epic World Cup",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTExpeGxScWZWLXlJQzdKMnp4Nl9wbUhLb3hxQ2RvdEt2c3kwOWthWGRpTTF0bFFqYVEtbVhJdFBTREs2b292Wkp5QUx5akpvdU5yalFsZ3QtRi1wYThaMXRmS2JjS05qVVJRZlNEaXFUb1R4UUpjaTRCcmEzMUlqTkdHb2RZNzZwYTlLU1ZUclU0TUZtVjVFNEZfdGVMZ2ZpUzZJSTVic1F2c3dEVktzWlJ3ZHRSVmhlNGNSX0RxaDBIMHZ4amRB?oc=5",
+   "date": "Thu, 16 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4626736943075518,
+   "allSents": [
+    {
+     "text": "Lionel Messi re-writes record books during Argentina's epic World Cup.",
+     "entail": 0.0010643265953580723,
+     "contradict": 0.698965041372093,
+     "sim": 0.4626736943075518
+    }
+   ]
+  },
+  {
+   "support": 0.0011667530079968783,
+   "refute": 0.0016213976189456364,
+   "stance": "neutral",
+   "quote": "Argentina Faces FIFA Sanctions Over Incidents at World Cup Final Match. ![The FIFA Disciplinary Commission opened proceedings against the Argentine Football Association (AFA), footballers and technical staff.",
+   "quoteProb": 0.002161863491927515,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!latam",
+   "title": "Argentina Faces FIFA Sanctions Over Incidents at World Cup Final Match",
+   "url": "https://news.abolish.capital/post/68118",
+   "date": "2026-07-29T20:59:36.335733Z",
+   "score": 2,
+   "numComments": 1,
+   "words": 0,
+   "maxSim": 0.5426554760964281,
+   "allSents": [
+    {
+     "text": "Argentina Faces FIFA Sanctions Over Incidents at World Cup Final Match. ![The FIFA Disciplinary Commission opened proceedings against the Argentine Football Association (AFA), footballers and technical staff.",
+     "entail": 0.002035090896305591,
+     "contradict": 0.005287648527558417,
+     "sim": 0.5426554760964281
+    },
+    {
+     "text": "Photo: EFE.](https://ikona.telesurenglish.net/content/uploads/2026/07/078efad4b76cfe9e245f3ac67d226f69c27c47abw-1024x683.jpg.webp) #### FIFA’s Disciplinary Committee has launched an official proceeding against the Argentina’s Football Association (AFA), several …",
+     "entail": 0.0013516559757414661,
+     "contradict": 0.858648440908499,
+     "sim": 0.4124371607092121
+    }
+   ]
+  },
+  {
+   "support": 0.00028128783323144393,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "From Norwegian Viking Rowing to the English Wonderwall: 2026 World Cup Most Iconic Celebrations. ![](https://ikona.telesurenglish.net/content/uploads/2026/07/Inglaterra.jpg.webp) 2026 World Cup, being held in the United States, Mexico, and Canada, has left a legacy that transcends the purely sporting aspect.",
+   "quoteProb": 0.00036792655421709423,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!latam",
+   "title": "From Norwegian Viking Rowing to the English Wonderwall: 2026 World Cup Most Iconic Celebrations",
+   "url": "https://news.abolish.capital/post/63576",
+   "date": "2026-07-10T15:19:54.391860Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.39600816918226567,
+   "allSents": [
+    {
+     "text": "From Norwegian Viking Rowing to the English Wonderwall: 2026 World Cup Most Iconic Celebrations. ![](https://ikona.telesurenglish.net/content/uploads/2026/07/Inglaterra.jpg.webp) 2026 World Cup, being held in the United States, Mexico, and Canada, has left a legacy that transcends the purely sporting aspect.",
+     "entail": 0.001341284758086708,
+     "contradict": 0.3271409243857424,
+     "sim": 0.39600816918226567
+    },
+    {
+     "text": "While France has already secured its place in the semifinals and the rest of the world awaits quarterfinals results—Spain vs.",
+     "entail": 0.00017837264394765114,
+     "contradict": 0.9889389005019604,
+     "sim": 0.3419351556972372
+    }
+   ]
+  },
+  {
+   "support": 0.7440686378662466,
+   "refute": 0.051457527511566355,
+   "stance": "supports",
+   "quote": "Lionel Messi-led Argentina won the FIFA World Cup 2022 final, beating the defending champions France in an epic clash at the Lusail Stadium, Qatar on Sunday (December 18).",
+   "quoteProb": 0.9912301690490589,
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WION",
+   "title": "'You have....' - Roger Federer lauds Lionel Messi with a heartfelt post after Argentina win FIFA World Cup",
+   "url": "https://www.wionews.com/sports/you-have-roger-federer-lauds-lionel-messi-with-a-heartfelt-post-after-argentina-win-fifa-world-cup-544521",
+   "date": "Sun, 18 Dec 2022 10:00:00 GMT",
+   "words": 925,
+   "maxSim": 0.8364238678710068,
+   "allSents": [
+    {
+     "text": "Lionel Messi-led Argentina won the FIFA World Cup 2022 final, beating the defending champions France in an epic clash at the Lusail Stadium, Qatar on Sunday (December 18).",
+     "entail": 0.9912301690490589,
+     "contradict": 0.0005488389078213142,
+     "sim": 0.8364238678710068
+    },
+    {
+     "text": "'You have....' - Roger Federer lauds Lionel Messi with a heartfelt post after Argentina win FIFA World Cup",
+     "entail": 0.0035488517010797463,
+     "contradict": 0.19979805417351268,
+     "sim": 0.5210052381436114
+    },
+    {
+     "text": "Hence, he will like to add more titles to his cabinet after ending his WC run on a high.Messi forced to cover his Argentina shirtAfter the splendid win, captain Messi was forced to cover his Argentina shirt with a black and gold robe while being given the World Cup trophy during the presentation ceremony.",
+     "entail": 0.0017675998564350298,
+     "contradict": 0.005984700186576937,
+     "sim": 0.44314756118578214
+    },
+    {
+     "text": "The robe, however, meant that's Messi's blue and white national jersey wasn't on full display while receiving the trophy.After this, the presenter Gary Lineker said: \"Amazing scenes, great pictures from above and great pictures from inside the ground as Argentina win the World Cup for the third time.\"",
+     "entail": 0.006570972729583219,
+     "contradict": 0.0684365139834398,
+     "sim": 0.43763799492905514
+    },
+    {
+     "text": "Congrats Leo & Special and historic,\" along withsharing a photo of Messi's famous World Cup trophy kiss.",
+     "entail": 0.0011192591106140245,
+     "contradict": 0.03782713961953873,
+     "sim": 0.3669166762572031
+    }
+   ]
+  },
+  {
+   "support": 0.0038861780943413565,
+   "refute": 0.09407821887956394,
+   "stance": "neutral",
+   "quote": "FIFA prosecutor has already punished Argentina for World Cup final antics with instant penalty",
+   "quoteProb": 0.12529590111415148,
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "FIFA prosecutor has already punished Argentina for World Cup final antics with instant penalty",
+   "url": "https://www.mirror.co.uk/sport/football/news/argentina-world-cup-final-punishment-37462716?int_source=nba",
+   "date": "Tue, 21 Jul 2026 17:00:00 GMT",
+   "words": 544,
+   "maxSim": 0.6048963684857338,
+   "allSents": [
+    {
+     "text": "Argentina have been at the centre of controversy after their World Cup defeat to Spain on Sunday13:50, 22 Jul 2026Argentina have already faced a hefty fine for their actions after winning the World Cup in 2022.",
+     "entail": 0.0055265859004659,
+     "contradict": 0.0006898548294106849,
+     "sim": 0.6048963684857338
+    },
+    {
+     "text": "FIFA prosecutor has already punished Argentina for World Cup final antics with instant penalty",
+     "entail": 0.0006543379984033679,
+     "contradict": 0.7166021014931504,
+     "sim": 0.47245417262372447
+    },
+    {
+     "text": "The aftermath of Sunday's World Cup final, in which Spain beat Argentina 1-0 at New Jersey's MetLife Stadium, is still unfolding.JOIN US ON FACEBOOK!",
+     "entail": 0.00026326499535385796,
+     "contradict": 0.9919066104707727,
+     "sim": 0.4050250555903975
+    },
+    {
+     "text": "Argentina were slammed for the way they celebrated after beating France via spot-kicks in Qatar in December four years ago.‌They subsequently faced charges that were related to \"offensive behaviour and violations of the principles of fair play\" and \"misconduct of players and officials\"‌One instance centred on Aston Villa goalkeeper Emiliano Martinez, who made an obscene gesture with his Goalkeeper of the Tournament award.",
+     "entail": 0.00647468750595327,
+     "contradict": 0.009738703517857753,
+     "sim": 0.35954595000822337
+    }
+   ]
+  },
+  {
+   "support": 0.7147883284011692,
+   "refute": 0.010437937402537036,
+   "stance": "supports",
+   "quote": "Argentina received a deserved bump in FIFA's updated men's world rankings but failed to overtake Brazil for top spot despite winning the 2022 World Cup.A day after beating France in a thrilling final in Qatar, Argentina moved into second place, while South American rival Brazil retained the No.",
+   "quoteProb": 0.9528009368812234,
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "theScore",
+   "title": "FIFA rankings: World Cup winner Argentina up to 2nd, Brazil still in 1st",
+   "url": "https://www.thescore.com/fra_fed/news/2520148/fifa-rankings-world-cup-winner-argentina-up-to-2-nd-brazil-still-in-1-st",
+   "date": "Mon, 19 Dec 2022 09:23:00 GMT",
+   "words": 306,
+   "maxSim": 0.7280403940555219,
+   "allSents": [
+    {
+     "text": "Argentina received a deserved bump in FIFA's updated men's world rankings but failed to overtake Brazil for top spot despite winning the 2022 World Cup.A day after beating France in a thrilling final in Qatar, Argentina moved into second place, while South American rival Brazil retained the No.",
+     "entail": 0.9528009368812234,
+     "contradict": 0.011480552571489482,
+     "sim": 0.7280403940555219
+    },
+    {
+     "text": "FIFA rankings: World Cup winner Argentina up to 2nd, Brazil still in 1st",
+     "entail": 0.0008627884453956812,
+     "contradict": 0.01188954335191454,
+     "sim": 0.6044501091247355
+    },
+    {
+     "text": "1 spot even though the Selecao crashed out of the World Cup in the quarterfinals.Argentina or France would've usurped Brazil had Sunday's finale been decided within the allotted 120 minutes of playing time.",
+     "entail": 0.0013630221253693388,
+     "contradict": 0.8656343797895111,
+     "sim": 0.4116770215288642
+    }
+   ]
+  },
+  {
+   "support": 0.0003559308335786317,
+   "refute": 0.00875198257888457,
+   "stance": "neutral",
+   "quote": "Fifa reduce Argentina players’ punishments for disgraceful World Cup final antics including Leandro Paredes punch-up.",
+   "quoteProb": 0.010127509498350552,
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Sun",
+   "title": "Fifa reduce Argentina players’ punishments for disgraceful World Cup final antics including Leandro Paredes punch-up",
+   "url": "https://www.thesun.co.uk/sport/40196952/fifa-reduces-argentina-world-cup-final-punishments-paredes/",
+   "date": "Thu, 27 Aug 2026 15:37:00 GMT",
+   "words": 0,
+   "maxSim": 0.4910923458595491,
+   "allSents": [
+    {
+     "text": "FIFA have reduced the punishments for Argentina’s disgraceful World Cup final antics.",
+     "entail": 0.0005236094574532184,
+     "contradict": 0.019518564612952684,
+     "sim": 0.4910923458595491
+    },
+    {
+     "text": "Fifa reduce Argentina players’ punishments for disgraceful World Cup final antics including Leandro Paredes punch-up.",
+     "entail": 0.0008160867956924166,
+     "contradict": 0.0712124249010366,
+     "sim": 0.46266464530210005
+    }
+   ]
+  },
+  {
+   "support": 0.0003547940413484393,
+   "refute": 0.026966784816516418,
+   "stance": "neutral",
+   "quote": "Messi's most memorable Argentina moments: World Cup, Copa America, more.",
+   "quoteProb": 0.03595571308868856,
+   "read": false,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Messi's most memorable Argentina moments: World Cup, Copa America, more",
+   "url": "https://www.espn.co.uk/football/story/_/id/49786401/lionel-messi-argentina-memorable-moments-world-cup-copa-america",
+   "date": "Mon, 31 Aug 2026 15:51:00 GMT",
+   "words": 0,
+   "maxSim": 0.5066622697985177,
+   "allSents": [
+    {
+     "text": "Messi's most memorable Argentina moments: World Cup, Copa America, more.",
+     "entail": 0.0008011648802207205,
+     "contradict": 0.12446839843549845,
+     "sim": 0.5066622697985177
+    }
+   ]
+  },
+  {
+   "support": 0.0202856890718362,
+   "refute": 0.8191322472413072,
+   "stance": "refutes",
+   "quote": "World Cup 2022: Argentina 1-2 Saudi Arabia: Salem Al-Dawsari scores winner as Lionel Messi penalty is cancelled out by famous second-half comeback",
+   "quoteProb": 0.8895791240268669,
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "World Cup 2022: Argentina 1-2 Saudi Arabia: Salem Al-Dawsari scores winner as Lionel Messi penalty is cancelled out by famous second-half comeback",
+   "url": "https://www.skysports.com/football/news/12752965/world-cup-2022-argentina-1-2-saudi-arabia-salem-al-dawsari-scores-winner-as-lionel-messi-penalty-is-cancelled-out-by-famous-second-half-comeback?pubDate=20260624",
+   "date": "Tue, 22 Nov 2022 21:58:00 GMT",
+   "words": 3506,
+   "maxSim": 0.6987945905651003,
+   "allSents": [
+    {
+     "text": "World Cup 2022: Argentina 1-2 Saudi Arabia: Salem Al-Dawsari scores winner as Lionel Messi penalty is cancelled out by famous second-half comeback",
+     "entail": 0.025348300700634305,
+     "contradict": 0.9572414467121568,
+     "sim": 0.6987945905651003
+    },
+    {
+     "text": "When Argentina last lost their opening World Cup group game in 1990 - against Cameroon - they went on to reach the final where they lost to Germany, but that will be of little consolation to the South Americans right now following defeat to the nation ranked 51st in world football.",
+     "entail": 0.0002524952385711025,
+     "contradict": 0.9636052082374544,
+     "sim": 0.6092242627028809
+    },
+    {
+     "text": "Huge.\"Argentina lose from winning position - Opta stats Image: Messi scored the opening goal from the spot Saudi Arabia became the first non-European team to beat Argentina at the World Cup since Cameroon in 1990, with Argentina winning their such 13 games since then before today.",
+     "entail": 0.0005652916514578019,
+     "contradict": 0.9701417814253508,
+     "sim": 0.6072663110313243
+    },
+    {
+     "text": "How the teams lined up | Match statsWorld Cup results | Fixtures | Group tablesRenard's rise from Cambridge United to conquering Messi's ArgentinaFull schedule for Qatar 2022 | World Cup team guides | Download the Sky Sports AppThe result ended Argentina's 36-game unbeaten run, stretching back to defeat against Brazil three years ago but this was the greatest day in Saudi Arabian football history.\"This hurts a lot.",
+     "entail": 0.0012065604898481774,
+     "contradict": 0.9733252172638459,
+     "sim": 0.5602487607173844
+    },
+    {
+     "text": "World Cup's biggest shocks June 1950: USA 1-0 England July 1966: North Korea 1-0 Italy June 1978 Scotland 3-2 Netherlands June 1990: Argentina 0-1 Cameroon June 1994: Republic of Ireland 1-0 Italy May 2002: France 0-1 Senegal June 2002: Italy 1-2 South Korea June 2010: Spain 0-1 Switzerland November 2022: Argentina 1-2 Saudi Arabia Should Argentina have been awarded a penalty?",
+     "entail": 0.006862296028005193,
+     "contradict": 0.8888575825919512,
+     "sim": 0.5600075772923663
+    },
+    {
+     "text": "The group has well and truly been ripped wide open.\"'Deserved' defeat leaves Argentina's World Cup hopes in the balance Please use Chrome browser for a more accessible video player South American football expert Tim Vickery says that Saudi Arabia's win over Argentina wasn't a 'fluke' and the better team won.",
+     "entail": 0.0013191155090159807,
+     "contradict": 0.49745362522674114,
+     "sim": 0.48253967413215826
+    },
+    {
+     "text": "This may not yet be a defining defeat for Argentina's World Cup hopes but it was a humbling story to send shockwaves around the world.\"The little magician didn't know where to turn.",
+     "entail": 0.0008003390756234305,
+     "contradict": 0.7462218998827254,
+     "sim": 0.4681537146019671
+    }
+   ]
+  },
+  {
+   "support": 0.24991362241168133,
+   "refute": 0.00018540114028018105,
+   "stance": "neutral",
+   "quote": "The adrenaline rush was so evident around the iconic Obelisk of Buenos Aires that the air smelled of euphoria with fans banging drums, horns, and whatnot after Argentina's majestic win in FIFA 2022.",
+   "quoteProb": 0.333049195840551,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "‘Cheers, Car Horns, Music’ in Buenos Aires As Ecstatic Fans Celebrate Argentina’s FIFA Victory",
+   "url": "https://www.news18.com/buzz/cheers-car-horns-music-in-buenos-aires-as-ecstatic-fans-celebrate-argentinas-fifa-victory-6648223.html",
+   "date": "Mon, 19 Dec 2022 00:34:00 GMT",
+   "words": 0,
+   "maxSim": 0.4356339129826107,
+   "allSents": [
+    {
+     "text": "‘Cheers, Car Horns, Music’ in Buenos Aires As Ecstatic Fans Celebrate Argentina’s FIFA Victory.",
+     "entail": 0.0013080485541850212,
+     "contradict": 0.004743563316142252,
+     "sim": 0.4356339129826107
+    },
+    {
+     "text": "The adrenaline rush was so evident around the iconic Obelisk of Buenos Aires that the air smelled of euphoria with fans banging drums, horns, and whatnot after Argentina's majestic win in FIFA 2022.",
+     "entail": 0.9782964773057002,
+     "contradict": 0.00023880045605767782,
+     "sim": 0.4191532641160351
+    }
+   ]
+  },
+  {
+   "support": 0.0009423133997978527,
+   "refute": 0.043561001826960266,
+   "stance": "neutral",
+   "quote": "Leandro Paredes makes Lionel Messi ‘last match’ revelation after 2026 World Cup final - with Argentina hoping GOAT will make a U-turn on future plans",
+   "quoteProb": 0.04605058758866749,
+   "read": true,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Leandro Paredes makes Lionel Messi ‘last match’ revelation after 2026 World Cup final - with Argentina hoping GOAT will make a U-turn on future plans",
+   "url": "https://www.goal.com/en-in/lists/leandro-paredes-lionel-messi-last-match-2026-world-cup-final-argentina-goat/bltfd98509536cf5786",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 503,
+   "maxSim": 0.44512334662721825,
+   "allSents": [
+    {
+     "text": "The Inter Miami superstar was left in tears following Argentina's defeat to Spain, and his long-time team-mate has now shed light on the captain's mindset during that emotional night in North America.Heartbreak for the AlbicelesteThe heartbreak of Argentina's 2026 World Cup final defeat has been magnified by revelations from Paredes regarding Messi’s international future.",
+     "entail": 0.002715015476686233,
+     "contradict": 0.4309805346880434,
+     "sim": 0.44512334662721825
+    },
+    {
+     "text": "Leandro Paredes makes Lionel Messi ‘last match’ revelation after 2026 World Cup final - with Argentina hoping GOAT will make a U-turn on future plans",
+     "entail": 0.0010239088720470151,
+     "contradict": 0.9868964463457125,
+     "sim": 0.4339986077847936
+    },
+    {
+     "text": "IMAGO / Sports Press Photo26 Jul 2026 05:18-04:00Leandro Paredes has sent shockwaves through the footballing world after revealing that Lionel Messi viewed the 2026 World Cup final as his farewell to international football.",
+     "entail": 0.0007149299329961625,
+     "contradict": 0.9861024754125488,
+     "sim": 0.3929584270690618
+    }
+   ]
+  },
+  {
+   "support": 0.0005773855821461811,
+   "refute": 0.10852405262784917,
+   "stance": "neutral",
+   "quote": "Will England or Argentina reach the World Cup final?",
+   "quoteProb": 0.1396207920402523,
+   "read": false,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Will England or Argentina reach the World Cup final? What stats, charts say",
+   "url": "https://www.espn.co.uk/football/story/_/id/49369105/england-argentina-2026-fifa-world-cup-semifinal-final",
+   "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5749132645899545,
+   "allSents": [
+    {
+     "text": "Will England or Argentina reach the World Cup final?",
+     "entail": 0.0006646859733189809,
+     "contradict": 0.27038509402629834,
+     "sim": 0.5749132645899545
+    },
+    {
+     "text": "ATLANTA -- Argentina sealed a dramatic semifinal comeback against England at Mercedes-Benz Stadium with two goals in the closing minutes to clinch a 2-1 win Wednesday and book a World Cup final clash ...",
+     "entail": 0.0008088889120517718,
+     "contradict": 0.033163694345116526,
+     "sim": 0.5578058267463472
+    }
+   ]
+  },
+  {
+   "support": 0.00004940770863336986,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Which Premier League players will win the 2026 World Cup?.",
+   "quoteProb": 0.00006587694484449315,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Premier League",
+   "title": "Which Premier League players will win the 2026 World Cup?",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVzNKT0hhVHZQa1FmNnI4YURGLUdMYUE2S0hIN2JkTDFYdEVfMmtiQ3ZpR3dFWXBNaTVRLUhjcjd2Vlc0bDJfSEo0Wkt5aDVfTldKRXpPVzVobkZFcHRMaXlzaUgzU3RFcFBMd05mS1ZVVGR0cW10X3JpWFYwUUo0LUlkc3NaeWMydmo4a1VsWllvOGZHcVZfS19DcDB6aTBkS3FGcg?oc=5",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.362860076003548,
+   "allSents": [
+    {
+     "text": "Which Premier League players will win the 2026 World Cup?.",
+     "entail": 0.0003667976903857257,
+     "contradict": 0.989740403721759,
+     "sim": 0.362860076003548
+    }
+   ]
+  },
+  {
+   "support": 0.0012527272306957194,
+   "refute": 0.6609242409651916,
+   "stance": "refutes",
+   "quote": "World Cup 2026: Winners predicted as holders Argentina defend title in USA, Canada, Mexico tournament",
+   "quoteProb": 0.7816788643731337,
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "World Cup 2026: Winners predicted as holders Argentina defend title in USA, Canada, Mexico tournament",
+   "url": "https://www.skysports.com/football/news/13564766/world-cup-2026-spain-and-argentina-meet-in-a-final-like-no-other-with-donald-trump-involved-winners-rings-and-a-first-ever-half-time-show",
+   "date": "Thu, 11 Jun 2026 07:00:00 GMT",
+   "words": 1181,
+   "maxSim": 0.657671793211404,
+   "allSents": [
+    {
+     "text": "World Cup 2026: Winners predicted as holders Argentina defend title in USA, Canada, Mexico tournament",
+     "entail": 0.0013643664578649036,
+     "contradict": 0.9866701308697329,
+     "sim": 0.657671793211404
+    },
+    {
+     "text": "The 2026 World Cup final will be like no other.Spain and Argentina face off in New York/New Jersey in what should be a brilliant football contest - but surrounded by pomp, fanfare and controversy not seen in the previous 22 editions of this showpiece match…",
+     "entail": 0.0014864044344860881,
+     "contradict": 0.9322031770475587,
+     "sim": 0.5161143594320088
+    },
+    {
+     "text": "Argentina are looking to go back-to-back, while if Spain match their trick in 2010 of adding a World Cup to a European crown, they really will be feted in the history books.Opta's stats-based predictions make Spain favourites, giving them a 59.6 per cent chance of success.",
+     "entail": 0.000618142405501725,
+     "contradict": 0.903619973150513,
+     "sim": 0.5080604971993676
+    },
+    {
+     "text": "Tricky question!During this tournament, Argentina have moved to No 1 in the FIFA world rankings, while Spain are now second.",
+     "entail": 0.000805569055697327,
+     "contradict": 0.016731110883326156,
+     "sim": 0.49676755404856265
+    },
+    {
+     "text": "It didn't last long and since then he's won a World Cup and two Copa Americas.Now 39, he's gearing up for his third World Cup final and is well-placed to claim the golden boot as top scorer and golden ball as best player… amazing, considering most assumed the 2022 World Cup win would be his moment to bow out.So who is going to win?",
+     "entail": 0.001267421972437201,
+     "contradict": 0.013965916864429358,
+     "sim": 0.4780384349110115
+    },
+    {
+     "text": "There's a big circus around this match but on the pitch will be some excellent players.European champions Spain can call on standout midfielders Rodri and Fabian Ruiz, brilliant young winger Lamine Yamal, and their goalkeeper Unai Simon is going to finish the tournament with the most clean sheets.Reigning world champions Argentina have Enzo Fernandez, Julian Alvarez and a certain Lionel Messi.Will this be Messi's last match for Argentina?",
+     "entail": 0.0009544848839360773,
+     "contradict": 0.09506100277226587,
+     "sim": 0.467762004008703
+    },
+    {
+     "text": "It's quite possible it will be the longest World Cup final ever.",
+     "entail": 0.0005810125777107175,
+     "contradict": 0.020008903168647254,
+     "sim": 0.42197791185891453
+    }
+   ]
+  },
+  {
+   "support": 0.00023289757334648512,
+   "refute": 0.06558071107088279,
+   "stance": "neutral",
+   "quote": "The official was in charge as Spain lifted their second world title as they beat Argentina in the final in New ...",
+   "quoteProb": 0.08744094809451038,
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Sun",
+   "title": "World Cup final referee, 46, sensationally QUITS just days after chaotic Spain vs Argentina clash as statement released",
+   "url": "https://www.thesun.co.uk/sport/39881539/world-cup-final-referee-quits-after-chaotic-clash/",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44661585547018573,
+   "allSents": [
+    {
+     "text": "The official was in charge as Spain lifted their second world title as they beat Argentina in the final in New ...",
+     "entail": 0.0005028964554248329,
+     "contradict": 0.9855886262133374,
+     "sim": 0.44661585547018573
+    },
+    {
+     "text": "World Cup final referee, 46, sensationally QUITS just days after chaotic Spain vs Argentina clash as statement released.",
+     "entail": 0.0010797005827940158,
+     "contradict": 0.5918169094329078,
+     "sim": 0.3778993771301197
+    }
+   ]
+  },
+  {
+   "support": 0.000057195892233690424,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "World Cup final: Everything you need to know.",
+   "quoteProb": 0.00007626118964492057,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "World Cup final: Everything you need to know",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lOVNLX1d4UHZDemc4QldLbldHTll2UHkwTDNRUWlDVmtSNXI3aDU3TlZycG5qOTRrY3diLVlhdVdIN3lnOUVBQWJVWlY0c3VLSDVjdmxIUjNLNVdEOFB3Q3I1aw?oc=5",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3485721417366695,
+   "allSents": [
+    {
+     "text": "World Cup final: Everything you need to know.",
+     "entail": 0.0005495210921607668,
+     "contradict": 0.008705818037028228,
+     "sim": 0.3485721417366695
+    }
+   ]
+  },
+  {
+   "support": 0.0014717933038787356,
+   "refute": 0.385734670126384,
+   "stance": "neutral",
+   "quote": "World Cup 2026: Jordan 1-3 Argentina - Lionel Messi breaks World Cup record by scoring in seventh game in a row",
+   "quoteProb": 0.48841218900276573,
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "World Cup 2026: Jordan 1-3 Argentina - Lionel Messi breaks World Cup record by scoring in seventh game in a row",
+   "url": "https://www.skysports.com/football/news/13556713/world-cup-2026-jordan-1-3-argentina-lionel-messi-breaks-world-cup-record-by-scoring-in-seventh-game-in-a-row",
+   "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+   "words": 656,
+   "maxSim": 0.5677934643689493,
+   "allSents": [
+    {
+     "text": "World Cup 2026: Jordan 1-3 Argentina - Lionel Messi breaks World Cup record by scoring in seventh game in a row",
+     "entail": 0.000813126912656622,
+     "contradict": 0.991408228546902,
+     "sim": 0.5677934643689493
+    },
+    {
+     "text": "Image: Giovani Lo Celso and Nicolas Otamendi celebrate the opener for Argentina As it happened | Teams | StatsWorld Cup day-by-day schedule | Latest: World CupFollow our World Cup coverage in the Sky Sports AppThe key moments from Dallas...19: GOAL!",
+     "entail": 0.0031220190817225317,
+     "contradict": 0.35707705829695136,
+     "sim": 0.48528180264604437
+    },
+    {
+     "text": "Lionel Messi came off the bench to become the first man to score in seven World Cup games in a row in Argentina’s 3-1 win over Jordan.Lionel Scaloni made nine changes to the team with the holders already assured of top spot in Group J but it did not stop Argentina taking control in the first half.",
+     "entail": 0.0020667816174987216,
+     "contradict": 0.48714420643766004,
+     "sim": 0.45732221179373556
+    },
+    {
+     "text": "Now 39, Messi has scored six goals at this World Cup, a record 19 in total, and has also done something else no one has done before - scored in seven consecutive World Cup matches.But he and Argentina have much bigger ambitions at this tournament.",
+     "entail": 0.0006322480412855958,
+     "contradict": 0.15965843345863506,
+     "sim": 0.4209965430887
+    },
+    {
+     "text": "They have one of the older teams at the tournament and are in the half of the draw that makes the route to the final more testing.While, say, Germany have five days between each knockout match on their way to a potential final, Argentina will have only four if they want to go all the way.",
+     "entail": 0.0008368167238500879,
+     "contradict": 0.09518100998789857,
+     "sim": 0.4074323329075666
+    }
+   ]
+  },
+  {
+   "support": 0.00047813559769394797,
+   "refute": 0.42817946470489915,
+   "stance": "neutral",
+   "quote": "Lionel Messi has accepted that Argentina's 2026 World Cup extra-time defeat to Spain was a part of his football journey.",
+   "quoteProb": 0.43751611347368524,
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Lionel Messi: Argentina's 2026 World Cup final heartbreak \"part of my football journey\"",
+   "url": "https://www.espn.co.uk/football/story/_/id/50256249/lionel-messi-argentina-2026-world-cup-final-spain",
+   "date": "Tue, 21 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5528518758953906,
+   "allSents": [
+    {
+     "text": "Lionel Messi has accepted that Argentina's 2026 World Cup extra-time defeat to Spain was a part of his football journey.",
+     "entail": 0.0006875430552244516,
+     "contradict": 0.9879787783008602,
+     "sim": 0.5528518758953906
+    },
+    {
+     "text": "Lionel Messi: Argentina's 2026 World Cup final heartbreak \"part of my football journey\".",
+     "entail": 0.0006135077265775786,
+     "contradict": 0.9922250557988724,
+     "sim": 0.5409915581328526
+    }
+   ]
+  },
+  {
+   "support": 0.0009187766773948597,
+   "refute": 0.32747122820379226,
+   "stance": "neutral",
+   "quote": "World Cup 2026: England 1-2 Argentina - Three Lions suffer semi-final loss after stunning late turnaround by holders",
+   "quoteProb": 0.40620778384234607,
+   "read": true,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "World Cup 2026: England 1-2 Argentina - Three Lions suffer semi-final loss after stunning late turnaround by holders",
+   "url": "https://www.skysports.com/football/england-vs-argentina/4656210956489279232",
+   "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+   "words": 1565,
+   "maxSim": 0.5429856020743999,
+   "allSents": [
+    {
+     "text": "World Cup 2026: England 1-2 Argentina - Three Lions suffer semi-final loss after stunning late turnaround by holders",
+     "entail": 0.0007100831429712073,
+     "contradict": 0.990866679491339,
+     "sim": 0.5429856020743999
+    },
+    {
+     "text": "Trusted him up until this point.\"Argentina boss Scaloni hails his 'unique' sideArgentina are aiming to become the first team to win back-to-back World Cups since Brazil in 1958 and 1962.Head coach Scaloni said: \"I'm speechless, it's a joy for the group, for our people; they never stop surprising me.\"It's hard to try to convey what the players demonstrate.",
+     "entail": 0.002448585879758641,
+     "contradict": 0.05774802532354404,
+     "sim": 0.4514377575065464
+    },
+    {
+     "text": "2018 World Cup – Semi-finals Euro 2020 – Runners Up 2022 World Cup – Quarter-finals Euro 2024 – Runners Up 2026 World Cup – Semi-finals A damning indictment of Tuchel's changesSky Sports' Ron Walker:\"Did England need to go so deep so early?",
+     "entail": 0.0006061558535609971,
+     "contradict": 0.9780057300084082,
+     "sim": 0.44799417993819307
+    },
+    {
+     "text": "Argentina complete the turnaround as Lautaro Martinez heads in.",
+     "entail": 0.0015327323264846663,
+     "contradict": 0.8299475838139423,
+     "sim": 0.41343290754037265
+    },
+    {
+     "text": "You gave the game to Argentina with your awful tactics.",
+     "entail": 0.0005295017222867722,
+     "contradict": 0.016287907863029624,
+     "sim": 0.41124669586446877
+    },
+    {
+     "text": "Just seven passes in the opposition half and only a single touch in the final third after Ezri Konsa's introduction and Argentina's second goal.\"That classic English anxiousness, and Tuchel's unhelpful gamble, invited the reigning World Cup holders and the greatest player of all time onto them.",
+     "entail": 0.001109475557394407,
+     "contradict": 0.03329742074743618,
+     "sim": 0.4053197333363004
+    },
+    {
+     "text": "England missed out on their first World Cup final since 1966 after a stunning late turnaround from rivals Argentina saw the holders earn a 2-1 victory thanks to Lautaro Martinez's stoppage-time winner.The Three Lions were leading 1-0 with five minutes of normal time remaining in Atlanta through Anthony Gordon's early second-half opener.",
+     "entail": 0.0013841535701035336,
+     "contradict": 0.9460313260034543,
+     "sim": 0.36305424058132646
+    }
+   ]
+  },
+  {
+   "support": 0.0011666686319903765,
+   "refute": 0.5637414488561326,
+   "stance": "refutes",
+   "quote": "Spain vs Argentina highlight: Lionel Messi lose as Ferran Torres goal help Spain beat Argentina to win 2026 Fifa World Cup afta 16 years.",
+   "quoteProb": 0.7516552651415102,
+   "read": false,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Spain vs Argentina highlight: Lionel Messi lose as Ferran Torres goal help Spain beat Argentina to win 2026 Fifa World Cup afta 16 years",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBneW12S2JRdFk3TDk3VWw3UFNEZDBkLWJEY2NNOUZrckdfaTNiNjVIeWtVVnJzeDAyQmVtUVF0aGhMd2RraFB0WDU0ZlZxTzlrX2NEODFQdnJaM0dr0gFiQVVfeXFMUFc2X2k4U3RtS2tEcmYtUGJzdTF6aU55MkZNcUk3ejh0OU9JV2VKS2xLRmRubjVncTRoV3hsUWlrLXZsakFoZHRlaVdhS3BQRFpkQmxvYjRObG5tSFFWak1KbHc?oc=5",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6500170080454115,
+   "allSents": [
+    {
+     "text": "Spain vs Argentina highlight: Lionel Messi lose as Ferran Torres goal help Spain beat Argentina to win 2026 Fifa World Cup afta 16 years.",
+     "entail": 0.0015555581759871687,
+     "contradict": 0.9803474163003372,
+     "sim": 0.6500170080454115
+    }
+   ]
+  },
+  {
+   "support": 0.00039857932928883663,
+   "refute": 0.00958149477504508,
+   "stance": "neutral",
+   "quote": "Argentina - Who is the referee for World Cup semi-final?.",
+   "quoteProb": 0.012775326366726774,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "DAZN",
+   "title": "England vs. Argentina - Who is the referee for World Cup semi-final?",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN1hKNXNOYU9fRFIzbGJpajJDZ2d6bm5JM1dLZDNqX0lrSlZzYlpxRTNvZTdrdGRQSnc4c3pybW5UWVgyaGx3ZFJPdDJjWlJaUTRhejJLTjR5WnR5Ry10dU9iWXRPbzNHOFU5M29vS0Jha3VrdzVqSFdmcWozSk1TSlRqMDF5OWlQeWRhNWt0QkgxanlsV0NSU2lYbndvdldsLVIyelF6TXlEMlpOZlB0N25VZ2dxV1hKMTZzVWZRdzAwblJoamFmcC1OVlRhWG84aUlsZHlNbkNCUHBIVTlpTTFB?oc=5",
+   "date": "Tue, 14 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.541952118147805,
+   "allSents": [
+    {
+     "text": "Argentina - Who is the referee for World Cup semi-final?.",
+     "entail": 0.0007687623833399556,
+     "contradict": 0.031427071281967846,
+     "sim": 0.541952118147805
+    }
+   ]
+  },
+  {
+   "support": 0.00023649286863444352,
+   "refute": 0.005874007410071741,
+   "stance": "neutral",
+   "quote": "England 1-2 Argentina: Fernández, Martínez score late goals as Tuchel's team crash out in World Cup semifinal.",
+   "quoteProb": 0.007832009880095655,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "England 1-2 Argentina: Fernández, Martínez score late goals as Tuchel's team crash out in World Cup semifinal",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSzFBWmlaV2dNZE1tRXlHNVVtQm9IOXZtOFNIcnRTNW95S1NaWHBCRklfbTFoOGkwckpOVVVBdzlQcGlPQlpQa3J5RE9BNHlPTGppN3JyazJHMWhkM3hjcEVwTnc1NENwTDVGVS1FRFdaV0EtY0Z0U0ZHU2VMZklpZl9mdFVRTDNsMmMzZTdmbEhCYWpFV3lLdWhwUVdpUkZJU2M3dGwyNkFFY3lCdl90VVlFMHR5a1ZZYldrNTg5RHJXX3RRVmJGd2ZFR0xrMEhXQnFJN0NEakVvM09DaDJtY3pYd0FKUHJJYVE?oc=5",
+   "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4458822960808808,
+   "allSents": [
+    {
+     "text": "England 1-2 Argentina: Fernández, Martínez score late goals as Tuchel's team crash out in World Cup semifinal.",
+     "entail": 0.0007565231810917304,
+     "contradict": 0.0907803139522981,
+     "sim": 0.4458822960808808
+    }
+   ]
+  },
+  {
+   "support": 0.974608936851464,
+   "refute": 0.0065811840376867785,
+   "stance": "supports",
+   "quote": "Argentina won the FIFA World Cup 2022 after defeating France on penalties 4-2 on 18 December 2022.",
+   "quoteProb": 0.9905286374756646,
+   "read": true,
+   "aid": "A51",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FACTLY",
+   "title": "Video of Argentines celebrating 2022 FIFA World Cup win shared as ...",
+   "url": "https://factly.in/video-of-argentina-people-celebrating-2022-fifa-world-cup-win-shared-as-visuals-from-a-jai-bhim-rally/",
+   "date": "2023-01-03T00:00:00Z",
+   "words": 282,
+   "maxSim": 0.9465766109133037,
+   "rating": "FALSE",
+   "claimText": "Video showing a massive crowd gathered for a Jai Bhim rally",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Argentina won the FIFA World Cup 2022 after defeating France on penalties 4-2 on 18 December 2022.",
+     "entail": 0.9905286374756646,
+     "contradict": 0.00040699611057235283,
+     "sim": 0.9465766109133037
+    },
+    {
+     "text": "A few more videos showing Argentines celebrating the World Cup win at Obelisk de Buenos Aires can be seen here, here and here.To sum it up, video of Argentines celebrating 2022 FIFA World Cup win is shared as visuals from a Jai Bhim rally.",
+     "entail": 0.1868879714705162,
+     "contradict": 0.009402320295808685,
+     "sim": 0.6700365925932462
+    },
+    {
+     "text": "This Instagram user published this video on 19 December 2022, describing it as the visuals of Argentines celebrating the FIFA World cup win at the historic monument of Obelisk in Buenos Aires, Argentina.An extended version of the video published by this Instagram user shows people holding Argentina national flags and the banners of Argentina’s late legendary Football player Diego Maradona.",
+     "entail": 0.07747107377213244,
+     "contradict": 0.0017300896316934835,
+     "sim": 0.6571233305255629
+    },
+    {
+     "text": "Several sports and news websites published the same video describing it as the visuals of Argentina fans celebrating their Football team winning the FIFA World Cup 2022.",
+     "entail": 0.9329944697168634,
+     "contradict": 0.0008816105861866139,
+     "sim": 0.6476949250739363
+    },
+    {
+     "text": "Video of Argentines celebrating 2022 FIFA World Cup win shared as ...",
+     "entail": 0.9606684657322718,
+     "contradict": 0.0006352725327583266,
+     "sim": 0.6316933486243432
+    },
+    {
+     "text": "Let’s verify the claim made in the post.Claim: Video showing a massive crowd gathered for a Jai Bhim rally.Fact: The video shows the visuals of Argentines celebrating the FIFA World Cup win at the historic monument of Obelisk in Buenos Aires, Argentina.",
+     "entail": 0.001600532710173019,
+     "contradict": 0.00911040625241319,
+     "sim": 0.5127124909822128
+    }
+   ],
+   "fcSim": 0.04310477085786428
+  },
+  {
+   "support": 0.8569729373092551,
+   "refute": 0.021529607352744992,
+   "stance": "supports",
+   "quote": "Fact Check: Argentina's 2022 World Cup victory parade VIRAL as ...",
+   "quoteProb": 0.8823120688053642,
+   "read": true,
+   "aid": "A25",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "India Today",
+   "title": "Fact Check: Argentina's 2022 World Cup victory parade VIRAL as ...",
+   "url": "https://www.indiatoday.in/fact-check/story/argentina-world-cup-victory-parade-video-fact-check-old-clip-shared-as-messi-farewell-3012254-2026-10-08",
+   "date": "2026-10-08T00:00:00Z",
+   "words": 311,
+   "maxSim": 0.6975846184916853,
+   "rating": "Mostly false",
+   "claimText": "This video shows massive crowds in Argentina celebrating ahead of Lionel Messi’s farewell match.",
+   "fcValue": -0.7,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Apart from ESPN FC, several other football-related accounts also posted this video on December 20, 2022.CBS News and others reported at the time that the visuals showed Argentina's chaotic homecoming celebrations on December 20, 2022, two days after the team won the World Cup by beating France.",
+     "entail": 0.2824098080837457,
+     "contradict": 0.030494961211444654,
+     "sim": 0.6975846184916853
+    },
+    {
+     "text": "Fact Check: Argentina's 2022 World Cup victory parade VIRAL as ...",
+     "entail": 0.8855938141225271,
+     "contradict": 0.0019270944959600127,
+     "sim": 0.6487030048734643
+    },
+    {
+     "text": "It is nearly four years old and shows crowds that had gathered in Buenos Aires in December 2022 to celebrate Argentina's World Cup victory.",
+     "entail": 0.8372295633023119,
+     "contradict": 0.0016921373737172776,
+     "sim": 0.6264749024260475
+    },
+    {
+     "text": "The caption said, \"4 MILLION people in the streets of Argentina\", making it evident that the video is related to Argentina's victory in the 2022 Qatar World Cup.",
+     "entail": 0.9146015384730937,
+     "contradict": 0.002888678171343208,
+     "sim": 0.5354795335997247
+    },
+    {
+     "text": "Lionel Messi played his final match for Argentina's national team on Tuesday, a 3-0 win over Benin at Buenos Aires's Monumental Stadium, in front of 85,000 fans — and he scored a goal.",
+     "entail": 0.000634530978935762,
+     "contradict": 0.8989035077173183,
+     "sim": 0.41517827345154606
+    }
+   ],
+   "fcSim": 0.35914118987533034
+  },
+  {
+   "support": 0.0003771094450691322,
+   "refute": 0.0003105891596356621,
+   "stance": "neutral",
+   "quote": "@FOXSports: Tempers flare after the final whistle of the FIFA World Cup Final as Argentina head coach….",
+   "quoteProb": 0.0004383709393878583,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@FOXSports: Tempers flare after the final whistle of the FIFA World Cup Final as Argentina head coach…",
+   "url": "https://x.com/FOXSports/status/2078964292808831214",
+   "date": "",
+   "foundIn": "Sporting News",
+   "words": 0,
+   "maxSim": 0.42920637517879034,
+   "allSents": [
+    {
+     "text": "@FOXSports: Tempers flare after the final whistle of the FIFA World Cup Final as Argentina head coach….",
+     "entail": 0.0011874787801564794,
+     "contradict": 0.013494525417612662,
+     "sim": 0.42920637517879034
+    },
+    {
+     "text": "Tempers flare after the final whistle of the FIFA World Cup Final as Argentina head coach Lionel Scaloni is there to break it up pic.twitter.com/43wXZDGgCO",
+     "entail": 0.0009827597207257928,
+     "contradict": 0.014238664004828528,
+     "sim": 0.3688507427731801
+    }
+   ]
+  },
+  {
+   "support": 0.00018700866484408732,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "0 - Argentina no tuvo remates en el primer tiempo de la final ante Espana.",
+   "quoteProb": 0.00019874354535893556,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@OptaJavier: 0 - Argentina no tuvo remates en el primer tiempo de la final ante Espana. Es la primera …",
+   "url": "https://x.com/OptaJavier/status/2078933162009231728",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.3738713323083395,
+   "allSents": [
+    {
+     "text": "0 - Argentina no tuvo remates en el primer tiempo de la final ante Espana.",
+     "entail": 0.0009416405349951243,
+     "contradict": 0.9211271791488066,
+     "sim": 0.3738713323083395
+    },
+    {
+     "text": "@OptaJavier: 0 - Argentina no tuvo remates en el primer tiempo de la final ante Espana.",
+     "entail": 0.0010190881892223947,
+     "contradict": 0.8785990851331383,
+     "sim": 0.3521362220823904
+    }
+   ]
+  },
+  {
+   "support": 0.0002751876794602288,
+   "refute": 0.017291409291189472,
+   "stance": "neutral",
+   "quote": "SPAIN vs ARGENTINA Starting XI's confirmed for World Cup final! pic.twitter.com/7CYOxrUKKD",
+   "quoteProb": 0.02305521238825263,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@eurofootcom: SPAIN vs ARGENTINA Starting XI's confirmed for World Cup final! pic.twitter.com/7CYOxrUKKD",
+   "url": "https://x.com/eurofootcom/status/2078898921875640808",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.46500122964486745,
+   "allSents": [
+    {
+     "text": "SPAIN vs ARGENTINA Starting XI's confirmed for World Cup final! pic.twitter.com/7CYOxrUKKD",
+     "entail": 0.0006363386482332303,
+     "contradict": 0.15369721607739767,
+     "sim": 0.46500122964486745
+    },
+    {
+     "text": "@eurofootcom: SPAIN vs ARGENTINA Starting XI's confirmed for World Cup final! pic.twitter.com/7CYOxrUKKD.",
+     "entail": 0.0006183478797961942,
+     "contradict": 0.5369473889213687,
+     "sim": 0.41364601586468563
+    }
+   ]
+  },
+  {
+   "support": 0.0007805716046240373,
+   "refute": 0.0011409845065484593,
+   "stance": "neutral",
+   "quote": "@Argentina: #FIFAWorldCup Once inicial confirmado!",
+   "quoteProb": 0.0015213126753979458,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@Argentina: #FIFAWorldCup Once inicial confirmado! Asi formara #Argentina para la final ante #Espana …",
+   "url": "https://x.com/Argentina/status/2078907847019057426",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.45507892993883364,
+   "allSents": [
+    {
+     "text": "@Argentina: #FIFAWorldCup Once inicial confirmado!",
+     "entail": 0.000925664814283417,
+     "contradict": 0.01301048245813619,
+     "sim": 0.45507892993883364
+    },
+    {
+     "text": "Asi formara #Argentina para la final ante #Espana …. #FIFAWorldCup Once inicial confirmado!",
+     "entail": 0.002654390641879172,
+     "contradict": 0.36505934493731024,
+     "sim": 0.419204903078437
+    },
+    {
+     "text": "Asi formara #Argentina para la final ante #Espana ​Alentemos todos juntos en este ultimo paso! pic.twitter.com/PstmprUp7f",
+     "entail": 0.0019811747182766014,
+     "contradict": 0.25800061134530766,
+     "sim": 0.3498244911568849
+    }
+   ]
+  }
+ ]
+}

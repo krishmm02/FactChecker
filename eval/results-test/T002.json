@@ -1,0 +1,3686 @@
+{
+ "id": "T002",
+ "claim": "Did Finland join NATO in 2023?",
+ "label": true,
+ "cat": "politics",
+ "type": "event",
+ "ms": 45448,
+ "verdict": "TRUE",
+ "truth_score": 86,
+ "confidence": 88,
+ "counts": {
+  "read": 26,
+  "words": 13613,
+  "sentences": 257,
+  "supports": 28,
+  "refutes": 5,
+  "neutral": 37
+ },
+ "statement": "Finland joined NATO in 2023",
+ "units": [
+  {
+   "support": 0.001101937691695729,
+   "refute": 0.6363192880212656,
+   "stance": "refutes",
+   "quote": "Finland hasn’t joined NATO yet.",
+   "quoteProb": 0.8484257173616874,
+   "supQuote": "Finland hasn’t joined NATO yet.",
+   "refQuote": "Finland hasn’t joined NATO yet.",
+   "read": false,
+   "aid": "A5",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "Finland hasn’t joined NATO yet",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaGV4WlY0bG5wTXh5aTY1Z09RcHdlNDJINzh6ZloybTlacE1SYkFEN0pqZ1RPR1J2YTM2aXBhUWR1ZV9vY0ZyVERRN3dvLWYxNEZqaFNyWnVqZ2x2bkE0MHB5RGNKaVFNb0hhbDBTZnIzbUVSY3ZlRlFLdjVhNlplTkpzRVpiZnVNalFjNFViQzFiQUE1TC1qbUoxTWw?oc=5",
+   "date": "Mon, 16 May 2022 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7979566207166618,
+   "allSents": [
+    {
+     "text": "Finland hasn’t joined NATO yet.",
+     "entail": 0.0014692502555943053,
+     "contradict": 0.8484257173616874,
+     "sim": 0.7979566207166618
+    }
+   ]
+  },
+  {
+   "support": 0.904912015901934,
+   "refute": 0.6014565437362346,
+   "stance": "supports",
+   "quote": "It definitely didn’t come up,” Kremlin spokesman Dmitry Peskov said.Finland joined NATO in April 2023, having applied for membership shortly after Russia launched its full-scale war against Ukraine.",
+   "quoteProb": 0.9593332508441696,
+   "supQuote": "It definitely didn’t come up,” Kremlin spokesman Dmitry Peskov said.Finland joined NATO in April 2023, having applied for membership shortly after Russia launched its full-scale war against Ukraine.",
+   "refQuote": "Finland doesn’t want that, and NATO doesn’t want that,” he said.“We’re a security guarantor for NATO, just as NATO is a security guarantor for us.",
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Meduza",
+   "title": "Moscow and Helsinki agree on one thing: Russia never demanded Finland leave NATO",
+   "url": "https://meduza.io/en/news/2026/11/18/moscow-and-helsinki-agree-on-one-thing-russia-never-demanded-finland-leave-nato",
+   "date": "Tue, 17 Nov 2026 23:24:00 GMT",
+   "words": 361,
+   "maxSim": 0.8875791217911129,
+   "allSents": [
+    {
+     "text": "It definitely didn’t come up,” Kremlin spokesman Dmitry Peskov said.Finland joined NATO in April 2023, having applied for membership shortly after Russia launched its full-scale war against Ukraine.",
+     "entail": 0.9593332508441696,
+     "contradict": 0.00034119536102395745,
+     "sim": 0.8875791217911129
+    },
+    {
+     "text": "I can say this directly: Finland joined NATO in 2023 and will remain a member of NATO for as long as it stands,” Stubb said.Finland’s NATO membership “will not be reversed in any form.",
+     "entail": 0.4498123808163888,
+     "contradict": 0.0029556737777630933,
+     "sim": 0.8517527599047356
+    },
+    {
+     "text": "Moscow and Helsinki agree on one thing: Russia never demanded Finland leave NATO",
+     "entail": 0.03573380562042953,
+     "contradict": 0.4115289065479484,
+     "sim": 0.6640756615210319
+    },
+    {
+     "text": "Finland has no intention of leaving NATO and will remain a member of the alliance, Finnish President Alexander Stubb said in an interview with the newspaper Ilta-Sanomat.Reporters asked Stubb to respond to a report in the German tabloid Bild that Russia had demanded Finland leave NATO as part of peace talks on Ukraine.“That’s not a claim to be taken seriously in any form.",
+     "entail": 0.03697296617040558,
+     "contradict": 0.007402453149122749,
+     "sim": 0.6558918325565501
+    },
+    {
+     "text": "Finland doesn’t want that, and NATO doesn’t want that,” he said.“We’re a security guarantor for NATO, just as NATO is a security guarantor for us.",
+     "entail": 0.0036870239902243532,
+     "contradict": 0.9034820234458241,
+     "sim": 0.6492256131498705
+    },
+    {
+     "text": "Commenting on the decision, Russian President Vladimir Putin said Russia had no problems with Finland until it was “dragged into NATO.”",
+     "entail": 0.8140793096801252,
+     "contradict": 0.0007424590794562195,
+     "sim": 0.6188594843152623
+    }
+   ]
+  },
+  {
+   "support": 0.7459654560695886,
+   "refute": 0.12117211096537381,
+   "stance": "supports",
+   "quote": "Finland, which shares a 1,340-kilometer border with Russia, joined NATO in 2023 in a foreign policy U-turn prompted by the full-scale invasion of Ukraine.",
+   "quoteProb": 0.9935168044560656,
+   "supQuote": "Finland, which shares a 1,340-kilometer border with Russia, joined NATO in 2023 in a foreign policy U-turn prompted by the full-scale invasion of Ukraine.",
+   "refQuote": "Finland rejects reported Russian demand to leave NATO as part of peace talks",
+   "read": true,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Politico Europe",
+   "title": "Finland rejects reported Russian demand to leave NATO as part of peace talks",
+   "url": "https://www.politico.eu/article/finland-rejects-reported-russian-demand-to-leave-nato-as-part-of-peace-talks/",
+   "date": "Sat, 14 Nov 2026 02:58:00 GMT",
+   "words": 357,
+   "maxSim": 0.8827127170965483,
+   "allSents": [
+    {
+     "text": "Finland, which shares a 1,340-kilometer border with Russia, joined NATO in 2023 in a foreign policy U-turn prompted by the full-scale invasion of Ukraine.",
+     "entail": 0.9935168044560656,
+     "contradict": 0.00041201688130542314,
+     "sim": 0.8827127170965483
+    },
+    {
+     "text": "Finland rejects reported Russian demand to leave NATO as part of peace talks",
+     "entail": 0.0043138195264814825,
+     "contradict": 0.3257392093727877,
+     "sim": 0.5686699829328702
+    },
+    {
+     "text": "German newspaper Bild reported that a Russian proposal made during talks in Abu Dhabi this week included Moscow keeping occupied Ukrainian territories, gaining control of new swathes of land, demilitarizing ports in Ukraine, removing NATO bases from the Baltics, and Finland leaving NATO.",
+     "entail": 0.0002106317839444342,
+     "contradict": 0.9224838601541968,
+     "sim": 0.3952444494531523
+    }
+   ]
+  },
+  {
+   "support": 0.06060512255046288,
+   "refute": 0.6592711182044639,
+   "stance": "refutes",
+   "quote": "Russia demands Finland leave NATO, Bild reports. Moscow denies it, and Helsinki is outraged.",
+   "quoteProb": 0.7271824453155369,
+   "supQuote": "If Moldova joins the EU, Moscow wants it to allow independence referendums in Transnistria and Gagauzia.In exchange, Russia is offering to withdraw nuclear weapons from Belarus, refrain from deploying intermediate-range missiles there, and withdraw its troops from Transnistria.Finland joined NATO in April 2023.",
+   "refQuote": "Russia demands Finland leave NATO, Bild reports. Moscow denies it, and Helsinki is outraged.",
+   "read": true,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Meduza",
+   "title": "Russia demands Finland leave NATO, Bild reports. Moscow denies it, and Helsinki is outraged.",
+   "url": "https://meduza.io/en/news/2026/11/14/russia-demands-finland-leave-nato-bild-reports-moscow-denies-it-and-helsinki-is-outraged",
+   "date": "Fri, 13 Nov 2026 16:11:00 GMT",
+   "words": 414,
+   "maxSim": 0.7789094923386148,
+   "allSents": [
+    {
+     "text": "If Moldova joins the EU, Moscow wants it to allow independence referendums in Transnistria and Gagauzia.In exchange, Russia is offering to withdraw nuclear weapons from Belarus, refrain from deploying intermediate-range missiles there, and withdraw its troops from Transnistria.Finland joined NATO in April 2023.",
+     "entail": 0.07349150272263895,
+     "contradict": 0.003951529841029637,
+     "sim": 0.7789094923386148
+    },
+    {
+     "text": "It applied to join the alliance shortly after Russia launched its full-scale invasion of Ukraine in February 2022.Commenting on Finland’s decision to join the alliance, Vladimir Putin said Russia had had no problems with the country before it was “dragged into NATO.”",
+     "entail": 0.0014890509074693672,
+     "contradict": 0.024234150078841908,
+     "sim": 0.6715217461355111
+    },
+    {
+     "text": "Russia demands Finland leave NATO, Bild reports. Moscow denies it, and Helsinki is outraged.",
+     "entail": 0.0003033888617637353,
+     "contradict": 0.9889803409558952,
+     "sim": 0.6405855107127857
+    },
+    {
+     "text": "The German tabloid Bild reported on November 13 that Russia had demanded Finland’s withdrawal from NATO as part of peace talks on Ukraine.",
+     "entail": 0.00026908496309479055,
+     "contradict": 0.9174106609266854,
+     "sim": 0.5689639775096256
+    },
+    {
+     "text": "Now there will be,” Putin said.Finland has the longest land border with Russia of any NATO country — about 1,300 kilometers (810 miles).At Meduza, we are committed to transparency about our use of artificial intelligence in the newsroom.",
+     "entail": 0.031262732666649286,
+     "contradict": 0.016530232861526935,
+     "sim": 0.5456948915432218
+    },
+    {
+     "text": "It certainly wasn’t discussed.”Finnish Defense Minister Antti Häkkänen called Russia’s demand for a reduced NATO presence in countries bordering Russia a test of U.S. and European resolve during the negotiations.“Russia wants European NATO countries to set limits on their own operations to serve Russian interests, and such things are not negotiable,” Häkkänen said.",
+     "entail": 0.02574272490864987,
+     "contradict": 0.009547068715038454,
+     "sim": 0.4957705542457076
+    }
+   ]
+  },
+  {
+   "support": 0.0040149466460189485,
+   "refute": 0.5347176757178106,
+   "stance": "refutes",
+   "quote": "Finland's defense minister called the Russian suggestion that Finland leave NATO, \"outrageous.\" ...",
+   "quoteProb": 0.5396732007297597,
+   "supQuote": "Finland's defense minister called the Russian suggestion that Finland leave NATO, \"outrageous.\" ...",
+   "refQuote": "Finland's defense minister called the Russian suggestion that Finland leave NATO, \"outrageous.\" ...",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "UPI on MSN",
+   "title": "Finnish defense chief: Russia's demand that Finland leave NATO is 'Outrageous'",
+   "url": "https://www.msn.com/en-us/news/other/finnish-defense-chief-russias-demand-that-finland-leave-nato-is-outrageous/ar-AA2hqZ9U",
+   "date": "Sat, 14 Nov 2026 07:42:22 GMT",
+   "words": 0,
+   "maxSim": 0.6605254509457421,
+   "allSents": [
+    {
+     "text": "Finland's defense minister called the Russian suggestion that Finland leave NATO, \"outrageous.\" ...",
+     "entail": 0.005063042041011709,
+     "contradict": 0.6731177909960548,
+     "sim": 0.6605254509457421
+    },
+    {
+     "text": "Finnish defense chief: Russia's demand that Finland leave NATO is 'Outrageous'.",
+     "entail": 0.0009369705039299467,
+     "contradict": 0.7599041661264402,
+     "sim": 0.6252302608098079
+    }
+   ]
+  },
+  {
+   "support": 0.02255339844221352,
+   "refute": 0.028402397005239995,
+   "stance": "neutral",
+   "quote": "Russia rebuilding key military base along border with Finland.",
+   "quoteProb": 0.03731262442420673,
+   "supQuote": "Russia is rebuilding a major military base just 37 miles from its border with Finland, further stoking concerns about Moscow’s military maneuvering along its border with NATO.",
+   "refQuote": "Russia rebuilding key military base along border with Finland.",
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Washington Examiner on MSN",
+   "title": "Russia rebuilding key military base along border with Finland",
+   "url": "https://www.msn.com/en-us/news/other/russia-rebuilding-key-military-base-along-border-with-finland/ar-AA2i4zRo",
+   "date": "Mon, 23 Nov 2026 11:47:04 GMT",
+   "words": 0,
+   "maxSim": 0.46329515724003284,
+   "allSents": [
+    {
+     "text": "Russia is rebuilding a major military base just 37 miles from its border with Finland, further stoking concerns about Moscow’s military maneuvering along its border with NATO.",
+     "entail": 0.06340785314921527,
+     "contradict": 0.011583614807575165,
+     "sim": 0.46329515724003284
+    },
+    {
+     "text": "Russia rebuilding key military base along border with Finland.",
+     "entail": 0.0034573803582264944,
+     "contradict": 0.3978078096987629,
+     "sim": 0.4481386816808308
+    }
+   ]
+  },
+  {
+   "support": 0.5980015113218817,
+   "refute": 0.3822284493814068,
+   "stance": "supports",
+   "quote": "Finland has no intention of giving up its NATO membership despite Russia's demands and ultimatums, states Finnish President Alexander Stubb, according to Ilta-Sanomat.",
+   "quoteProb": 0.7970644425020753,
+   "supQuote": "Finland has no intention of giving up its NATO membership despite Russia's demands and ultimatums, states Finnish President Alexander Stubb, according to Ilta-Sanomat.",
+   "refQuote": "Stubb responds to alleged Russian demand for Finland to leave NATO.",
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "RBC Ukraine on MSN",
+   "title": "Stubb responds to alleged Russian demand for Finland to leave NATO",
+   "url": "https://www.msn.com/en-ca/news/other/stubb-responds-to-alleged-russian-demand-for-finland-to-leave-nato/ar-AA2hH9E2",
+   "date": "Wed, 18 Nov 2026 05:55:12 GMT",
+   "words": 0,
+   "maxSim": 0.6321802693605088,
+   "allSents": [
+    {
+     "text": "Finland has no intention of giving up its NATO membership despite Russia's demands and ultimatums, states Finnish President Alexander Stubb, according to Ilta-Sanomat.",
+     "entail": 0.8398227727757149,
+     "contradict": 0.0005141411745037832,
+     "sim": 0.6321802693605088
+    },
+    {
+     "text": "Stubb responds to alleged Russian demand for Finland to leave NATO.",
+     "entail": 0.0010122015056308964,
+     "contradict": 0.9492783899712827,
+     "sim": 0.581022327938546
+    }
+   ]
+  },
+  {
+   "support": 0.6604069372332873,
+   "refute": 0.0024335715345072577,
+   "stance": "supports",
+   "quote": "NATO launches new command in Finland near Russian border.",
+   "quoteProb": 0.7450721948219593,
+   "supQuote": "NATO launches new command in Finland near Russian border.",
+   "refQuote": "NATO launches new command in Finland near Russian border.",
+   "read": false,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "NATO launches new command in Finland near Russian border",
+   "url": "https://www.yahoo.com/news/articles/nato-launches-command-finland-near-080428297.html",
+   "date": "Tue, 02 Sep 2025 01:04:00 GMT",
+   "words": 0,
+   "maxSim": 0.6264286327731017,
+   "allSents": [
+    {
+     "text": "NATO launches new command in Finland near Russian border.",
+     "entail": 0.7988737567912704,
+     "contradict": 0.0037507526845494215,
+     "sim": 0.6264286327731017
+    },
+    {
+     "text": "A new NATO command center began operations in Finland on Sept.",
+     "entail": 0.49101840270251773,
+     "contradict": 0.0035210793560276456,
+     "sim": 0.589691601741703
+    }
+   ]
+  },
+  {
+   "support": 0.7035803747363258,
+   "refute": 0.46155081695168604,
+   "stance": "supports",
+   "quote": "Finland will stay in NATO, Stubb says, dismissing reported Russian demand to leave alliance",
+   "quoteProb": 0.8385552937713125,
+   "supQuote": "Finland will stay in NATO, Stubb says, dismissing reported Russian demand to leave alliance",
+   "refQuote": "Finland does not want that, and NATO does not want that.",
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "hromadske",
+   "title": "Finland will stay in NATO, Stubb says, dismissing reported Russian demand to leave alliance",
+   "url": "https://hromadske.ua/en/heopolityka/274591-finland-will-stay-in-nato-stubb-says-dismissing-reported-russian-demand-to-leave-alliance",
+   "date": "Wed, 18 Nov 2026 06:44:00 GMT",
+   "words": 349,
+   "maxSim": 0.876603413869103,
+   "allSents": [
+    {
+     "text": "I can say directly that Finland joined NATO in 2023 and will remain a NATO member for as long as the alliance exists,\" Stubb said.\"Finland's NATO membership will not be reversed in any way.",
+     "entail": 0.1431041582530933,
+     "contradict": 0.006739941573880651,
+     "sim": 0.876603413869103
+    },
+    {
+     "text": "Finland will stay in NATO, Stubb says, dismissing reported Russian demand to leave alliance",
+     "entail": 0.8385552937713125,
+     "contradict": 0.0009483190664295696,
+     "sim": 0.6750532821159211
+    },
+    {
+     "text": "Finland does not want that, and NATO does not want that.",
+     "entail": 0.0027726553540278675,
+     "contradict": 0.7244744822280829,
+     "sim": 0.6736404797785205
+    },
+    {
+     "text": "We are a security guarantee for NATO, just as NATO is a security guarantee for us,\" he added.Stubb also emphasized that he had not personally heard such a demand from any Russian official.German newspaper Bild previously reported that Moscow had sought Finland's withdrawal from NATO during peace negotiations in Abu Dhabi.",
+     "entail": 0.0055809731240030365,
+     "contradict": 0.01472038072779686,
+     "sim": 0.5961377379491787
+    },
+    {
+     "text": "Finnish President Alexander Stubb has firmly rejected reports that Russia wants Finland to withdraw from NATO as part of negotiations over ending the war in Ukraine, saying his country has no intention of leaving the alliance.Speaking to Finnish journalists in Berlin on November 17, Stubb dismissed the reported demand as unserious, according to Finnish newspaper Ilta-Sanomat.\"This is not a serious claim in any form.",
+     "entail": 0.4044740626274159,
+     "contradict": 0.00495224672775723,
+     "sim": 0.5584330512863218
+    }
+   ]
+  },
+  {
+   "support": 0.5609680690182923,
+   "refute": 0.0033600566441664217,
+   "stance": "supports",
+   "quote": "Finland tears up nuclear weapons ban in NATO shift",
+   "quoteProb": 0.7479574253577231,
+   "supQuote": "Finland tears up nuclear weapons ban in NATO shift",
+   "refQuote": "Finland tears up nuclear weapons ban in NATO shift",
+   "read": true,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Politico Europe",
+   "title": "Finland tears up nuclear weapons ban in NATO shift",
+   "url": "https://www.politico.eu/article/finland-lifts-nuclear-weapons-ban-nato-security-shift/",
+   "date": "Wed, 17 Jun 2026 08:26:00 GMT",
+   "words": 101,
+   "maxSim": 0.6344122306388751,
+   "allSents": [
+    {
+     "text": "Finland tears up nuclear weapons ban in NATO shift",
+     "entail": 0.7828215444604939,
+     "contradict": 0.006268404809099933,
+     "sim": 0.6344122306388751
+    }
+   ]
+  },
+  {
+   "support": 0.09297897480319336,
+   "refute": 0.04259063863247777,
+   "stance": "neutral",
+   "quote": "“And this is the main objective for Russia and especially China in [the] long term — to separate this alliance or bring mistrust into that alliance.”Finland’s decision to abandon decades of neutrality and join NATO was a strategic gamble.",
+   "quoteProb": 0.09885413972388986,
+   "supQuote": "“And this is the main objective for Russia and especially China in [the] long term — to separate this alliance or bring mistrust into that alliance.”Finland’s decision to abandon decades of neutrality and join NATO was a strategic gamble.",
+   "refQuote": "Finland President Alexander Stubb speaking at a NATO summit in Washington, D.C. on July 11, 2024.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Washington Examiner",
+   "title": "Finland’s NATO nerves: A country on Russia’s doorstep wonders about the alliance’s future",
+   "url": "https://www.washingtonexaminer.com/premium/4593245/finland-nato-bet-russia/",
+   "date": "Sun, 07 Jun 2026 12:01:00 GMT",
+   "words": 1278,
+   "maxSim": 0.7804598966781835,
+   "allSents": [
+    {
+     "text": "And, that’s why Finland has always kept our guard up.”When Finland joined the alliance in 2023, it entered with one of the most effective militaries in Europe.",
+     "entail": 0.009650967112218911,
+     "contradict": 0.0004956770859826884,
+     "sim": 0.7804598966781835
+    },
+    {
+     "text": "Finland’s NATO nerves: A country on Russia’s doorstep wonders about the alliance’s future",
+     "entail": 0.030774458281629488,
+     "contradict": 0.0027829951517816644,
+     "sim": 0.6999562757678988
+    },
+    {
+     "text": "“And this is the main objective for Russia and especially China in [the] long term — to separate this alliance or bring mistrust into that alliance.”Finland’s decision to abandon decades of neutrality and join NATO was a strategic gamble.",
+     "entail": 0.09885413972388986,
+     "contradict": 0.002358188384298097,
+     "sim": 0.663841205617112
+    },
+    {
+     "text": "Finland President Alexander Stubb speaking at a NATO summit in Washington, D.C. on July 11, 2024.",
+     "entail": 0.04558326630666013,
+     "contradict": 0.08653679871116869,
+     "sim": 0.6040559131252932
+    },
+    {
+     "text": "“So we take pride in that.”Prior to 2025, multiple NATO members routinely failed to meet the alliance’s 2014 agreement to spend at least 2% of GDP on defense.",
+     "entail": 0.0005510412812211667,
+     "contradict": 0.0014538133741710533,
+     "sim": 0.4687983402745556
+    },
+    {
+     "text": "(Alessandro RAMPAZZO / AFP / Getty Images) This system has resulted in approximately 80% of Finns reporting that they would be willing to take up arms to defend their country, dramatically higher than most other NATO member states, which fail to clear 50%.“Independent of our smaller size, we have actually one of the largest armies in Europe … and not in relative terms, but in actual terms,” Valtonen said.",
+     "entail": 0.18929239806957326,
+     "contradict": 0.0062835307856505766,
+     "sim": 0.4393279301406116
+    },
+    {
+     "text": "Civilian volunteers during a weekend with the National Defence Training Association of Finland at a military base in Helsinki, Finland, May 14, 2022.",
+     "entail": 0.0007811820599766327,
+     "contradict": 0.17670745754023504,
+     "sim": 0.43882171747643695
+    }
+   ]
+  },
+  {
+   "support": 0.5386112719935304,
+   "refute": 0.10358137720660249,
+   "stance": "supports",
+   "quote": "‘Unpredictable Times’: Finland Fortifies NATO Frontier with 200-km Russia Border Fence",
+   "quoteProb": 0.7163160749468468,
+   "supQuote": "‘Unpredictable Times’: Finland Fortifies NATO Frontier with 200-km Russia Border Fence",
+   "refQuote": "Finland has completed a 200-kilometer fence along selected sections of its border with Russia, as Helsinki strengthens its eastern frontier against what it sees as a growing security threat from Moscow.",
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Kyiv Post",
+   "title": "‘Unpredictable Times’: Finland Fortifies NATO Frontier with 200-km Russia Border Fence",
+   "url": "https://www.kyivpost.com/post/83992",
+   "date": "Tue, 08 Sep 2026 01:54:00 GMT",
+   "words": 552,
+   "maxSim": 0.7329179689880085,
+   "allSents": [
+    {
+     "text": "The country joined NATO in April 2023, ending decades of military non-alignment in response to Russia’s full-scale invasion of Ukraine.",
+     "entail": 0.0006194712201717776,
+     "contradict": 0.0008382995973351347,
+     "sim": 0.7329179689880085
+    },
+    {
+     "text": "Finland shares a 1,340-kilometer border with Russia, the longest of any EU or NATO member.",
+     "entail": 0.006368865037629929,
+     "contradict": 0.14763350123925903,
+     "sim": 0.6020792692868098
+    },
+    {
+     "text": "‘Unpredictable Times’: Finland Fortifies NATO Frontier with 200-km Russia Border Fence",
+     "entail": 0.8316519495683881,
+     "contradict": 0.0031728680827419068,
+     "sim": 0.601460997429887
+    },
+    {
+     "text": "The fence covers selected sections of Finland’s 1,340-kilometer frontier with Russia – the longest border Russia shares with any EU or NATO member.",
+     "entail": 0.00778373522647314,
+     "contradict": 0.036235410246207515,
+     "sim": 0.49634590330761263
+    },
+    {
+     "text": "Photo: Thomas Trutschel/Photothek via Getty Images From non-alignment to NATO Finnish political parties agreed in October 2022 on the need to build a partial fence along the Russian frontier, months after Moscow launched its full-scale invasion of Ukraine.",
+     "entail": 0.008680320420619489,
+     "contradict": 0.022848725963284067,
+     "sim": 0.4581484874508871
+    },
+    {
+     "text": "Finland has completed a 200-kilometer fence along selected sections of its border with Russia, as Helsinki strengthens its eastern frontier against what it sees as a growing security threat from Moscow.",
+     "entail": 0.0007899454230544731,
+     "contradict": 0.8805268188150612,
+     "sim": 0.4568781698026039
+    },
+    {
+     "text": "Rantanen said Finland could eventually extend the barrier and called for additional EU funding to help eastern member states strengthen their borders.",
+     "entail": 0.0010347153413009077,
+     "contradict": 0.384423003605722,
+     "sim": 0.4314327742040823
+    }
+   ]
+  },
+  {
+   "support": 0.010643311431176672,
+   "refute": 0.4622968330156533,
+   "stance": "refutes",
+   "quote": "Russia says Finland’s withdrawal from NATO has not been discussed as part of negotiations over a new European security architecture.",
+   "quoteProb": 0.47053198623410236,
+   "supQuote": "Kremlin denies demanding Finland leave NATO.",
+   "refQuote": "Russia says Finland’s withdrawal from NATO has not been discussed as part of negotiations over a new European security architecture.",
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Verkkouutiset",
+   "title": "Kremlin denies demanding Finland leave NATO",
+   "url": "https://www.verkkouutiset.fi/a/en/kremlin-denies-demanding-finland-leave-nato/",
+   "date": "Fri, 13 Nov 2026 04:01:00 GMT",
+   "words": 0,
+   "maxSim": 0.5738075939670289,
+   "allSents": [
+    {
+     "text": "Kremlin denies demanding Finland leave NATO.",
+     "entail": 0.017864874972239528,
+     "contradict": 0.8535171029086719,
+     "sim": 0.5738075939670289
+    },
+    {
+     "text": "Russia says Finland’s withdrawal from NATO has not been discussed as part of negotiations over a new European security architecture.",
+     "entail": 0.000849831188307442,
+     "contradict": 0.9671146060217295,
+     "sim": 0.5659595326048246
+    }
+   ]
+  },
+  {
+   "support": 0.5209345487171448,
+   "refute": 0.20745525690757105,
+   "stance": "supports",
+   "quote": "US Marine Reconnaissance Unit Deploys To Finland As Part Of NATO Operation.",
+   "quoteProb": 0.6945614015708399,
+   "supQuote": "US Marine Reconnaissance Unit Deploys To Finland As Part Of NATO Operation.",
+   "refQuote": "Finland welcomed several dozen United States Marines to its shores and waters in October 2026 as the U.S. troops took part in an enhanced vigilance activity ...",
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Eurasia Review",
+   "title": "US Marine Reconnaissance Unit Deploys To Finland As Part Of NATO Operation",
+   "url": "https://www.eurasiareview.com/25112026-us-marine-reconnaissance-unit-deploys-to-finland-as-part-of-nato-operation/",
+   "date": "Tue, 24 Nov 2026 16:23:00 GMT",
+   "words": 0,
+   "maxSim": 0.5963024094042056,
+   "allSents": [
+    {
+     "text": "US Marine Reconnaissance Unit Deploys To Finland As Part Of NATO Operation.",
+     "entail": 0.8204337286308395,
+     "contradict": 0.0010600976192111022,
+     "sim": 0.5963024094042056
+    },
+    {
+     "text": "Finland welcomed several dozen United States Marines to its shores and waters in October 2026 as the U.S. troops took part in an enhanced vigilance activity ...",
+     "entail": 0.00009274012749164029,
+     "contradict": 0.9899911454665481,
+     "sim": 0.5037581264114516
+    }
+   ]
+  },
+  {
+   "support": 0.7493395732768385,
+   "refute": 0.023097219051796073,
+   "stance": "supports",
+   "quote": "\"There was certainly no discussion of that whatsoever,\" Peskov said, according to Russian news agency RBC.It is pertinent to note that Finland joined Nato in April 2023 after applying for membership following Russia's full-scale invasion of Ukraine in February 2022.",
+   "quoteProb": 0.9843451318690516,
+   "supQuote": "\"There was certainly no discussion of that whatsoever,\" Peskov said, according to Russian news agency RBC.It is pertinent to note that Finland joined Nato in April 2023 after applying for membership following Russia's full-scale invasion of Ukraine in February 2022.",
+   "refQuote": "Finland on Friday rejected Russia's reported demand that it withdraw its membership from Nato as part of negotiations to end the war in Ukraine.",
+   "read": true,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Firstpost",
+   "title": "Finland rejects Russia's reported 'proposal' to reverse its Nato membership",
+   "url": "https://www.firstpost.com/world/finland-rejects-russias-reported-proposal-to-reverse-its-nato-membership-14059942.html",
+   "date": "Fri, 13 Nov 2026 21:59:00 GMT",
+   "words": 546,
+   "maxSim": 0.8849396988348853,
+   "allSents": [
+    {
+     "text": "\"There was certainly no discussion of that whatsoever,\" Peskov said, according to Russian news agency RBC.It is pertinent to note that Finland joined Nato in April 2023 after applying for membership following Russia's full-scale invasion of Ukraine in February 2022.",
+     "entail": 0.9843451318690516,
+     "contradict": 0.00046522682602208765,
+     "sim": 0.8849396988348853
+    },
+    {
+     "text": "Finland rejects Russia's reported 'proposal' to reverse its Nato membership",
+     "entail": 0.02929072987816896,
+     "contradict": 0.009259622859713176,
+     "sim": 0.6468820700663938
+    },
+    {
+     "text": "Finland on Friday rejected Russia's reported demand that it withdraw its membership from Nato as part of negotiations to end the war in Ukraine.",
+     "entail": 0.058678855554115825,
+     "contradict": 0.05428041694175355,
+     "sim": 0.564371449964
+    },
+    {
+     "text": "He admitted that Russia was attempting to expand the negotiations beyond Ukraine to secure restrictions on European defence arrangements.Meanwhile, the country's Foreign Minister Elina Valtonen also rejected any suggestion that Moscow should influence Finland's Nato membership.",
+     "entail": 0.010128812592227398,
+     "contradict": 0.043976126306990375,
+     "sim": 0.5156663471719256
+    },
+    {
+     "text": "Prime Minister Petteri Orpo, on the other hand, said that he did not know about the reported Russian proposal.More from WorldRussia denies making such demandsSoon after the reports started to circulate, Kremlin spokesman Dmitry Peskov denied that Moscow had demanded Finland's withdrawal from Nato.",
+     "entail": 0.012491724774123613,
+     "contradict": 0.02727126478371401,
+     "sim": 0.49992593026772664
+    },
+    {
+     "text": "German news outlet Bild first reported that Russian negotiators had presented an unofficial proposal during the Abu Dhabi talks seeking to reverse Finland's Nato membership and restrict the alliance's military presence in Eastern Europe.However, Russia quickly denied the report and insisted that no such demands were made.",
+     "entail": 0.003954006609343952,
+     "contradict": 0.0062020158104452655,
+     "sim": 0.4923756562381008
+    },
+    {
+     "text": "\"It is clear that this is a decision for Finland and the alliance alone to make,\" she said.",
+     "entail": 0.0034391060296598856,
+     "contradict": 0.004307309493207344,
+     "sim": 0.4882432510591126
+    }
+   ]
+  },
+  {
+   "support": 0.6354708521403747,
+   "refute": 0.09346124953385578,
+   "stance": "supports",
+   "quote": "Finland has no intention of leaving NATO and will remain a member of the Alliance.",
+   "quoteProb": 0.7297518518880246,
+   "supQuote": "Finland has no intention of leaving NATO and will remain a member of the Alliance.",
+   "refQuote": "Earlier in Finland, Defense Minister Antti Hykkänen responded to reports of a demand by representatives of the Russian Federation—an aggressor state—that the country withdraw from NATO.",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "UA.NEWS",
+   "title": "Finland Will Not Withdraw from NATO Despite Threats from Russia, Says Stubb",
+   "url": "https://ua.news/en/world/finliandiia-ne-viide-z-nato-popri-pogrozi-z-boku-rosiyi-stubb",
+   "date": "Wed, 18 Nov 2026 02:37:00 GMT",
+   "words": 249,
+   "maxSim": 0.8580191758018187,
+   "allSents": [
+    {
+     "text": "I can state quite clearly: Finland joined NATO in 2023 and will remain a member of the Alliance for as long as it exists,” Stubb emphasized.According to the president, Finland’s NATO membership will not be subject to review.",
+     "entail": 0.10009710268482234,
+     "contradict": 0.03957108078667804,
+     "sim": 0.8580191758018187
+    },
+    {
+     "text": "Finland Will Not Withdraw from NATO Despite Threats from Russia, Says Stubb",
+     "entail": 0.3569823994447429,
+     "contradict": 0.01848315200004853,
+     "sim": 0.6457306262327445
+    },
+    {
+     "text": "Finland has no intention of leaving NATO and will remain a member of the Alliance.",
+     "entail": 0.8168730218704632,
+     "contradict": 0.000592209343349933,
+     "sim": 0.6126717878085477
+    },
+    {
+     "text": "This was stated by the country’s president, Alexander Stubb, in an interview with the newspaper Ilta-Sanomat.Journalists asked the head of state to comment on a report by the German tabloid Bild claiming that Russia had allegedly demanded Finland’s withdrawal from NATO during peace talks on Ukraine.“This is a demand that under no circumstances should be taken seriously.",
+     "entail": 0.0006716661551577779,
+     "contradict": 0.15862622995561232,
+     "sim": 0.5533956935779606
+    },
+    {
+     "text": "Earlier in Finland, Defense Minister Antti Hykkänen responded to reports of a demand by representatives of the Russian Federation—an aggressor state—that the country withdraw from NATO.",
+     "entail": 0.0012128690926525919,
+     "contradict": 0.22759911648202635,
+     "sim": 0.553265665940062
+    },
+    {
+     "text": "Russia has declared its readiness to conclude bilateral non-aggression agreements with individual NATO countries and to provide them with additional individual security guarantees.",
+     "entail": 0.0007497745069702596,
+     "contradict": 0.016586546155950913,
+     "sim": 0.4018282914513638
+    },
+    {
+     "text": "He noted that neither the country itself nor the Alliance wants such a decision.“We serve as a security guarantor for NATO, and NATO, in turn, serves as a security guarantor for us.",
+     "entail": 0.0017681340264274008,
+     "contradict": 0.023282040605870594,
+     "sim": 0.3814820313562689
+    }
+   ]
+  },
+  {
+   "support": 0.9112691247335514,
+   "refute": 0.4960381067488895,
+   "stance": "supports",
+   "quote": "Finland joined NATO in April 2023, after Russia launched its full-scale invasion of Ukraine in February 2022.",
+   "quoteProb": 0.9866883493455852,
+   "supQuote": "Finland joined NATO in April 2023, after Russia launched its full-scale invasion of Ukraine in February 2022.",
+   "refQuote": "Finland: Russia’s demands that we leave NATO are unacceptable",
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Fakti.bg",
+   "title": "Finland: Russia’s demands that we leave NATO are unacceptable",
+   "url": "https://fakti.bg/en/world/1100717-finland-russias-demands-that-we-leave-nato-are-unacceptable",
+   "date": "Fri, 13 Nov 2026 21:39:00 GMT",
+   "words": 480,
+   "maxSim": 0.9284173786283846,
+   "allSents": [
+    {
+     "text": "Finland joined NATO in April 2023, after Russia launched its full-scale invasion of Ukraine in February 2022.",
+     "entail": 0.9866883493455852,
+     "contradict": 0.0008498426194288335,
+     "sim": 0.9284173786283846
+    },
+    {
+     "text": "Finland: Russia’s demands that we leave NATO are unacceptable",
+     "entail": 0.0006428109779531765,
+     "contradict": 0.7389796543854429,
+     "sim": 0.6820473713778828
+    },
+    {
+     "text": "According to the report, Moscow demanded that Finland return to the status it held before joining NATO, and that the construction of Alliance military bases in Finland, Estonia, Latvia and Lithuania be prohibited.",
+     "entail": 0.6850114508974497,
+     "contradict": 0.003726479597454543,
+     "sim": 0.6540755419981904
+    },
+    {
+     "text": "Finland has dismissed as unacceptable reports that Russia wants the country to leave NATO as part of a possible agreement to end the war in Ukraine.",
+     "entail": 0.027771943687092057,
+     "contradict": 0.05969628165131176,
+     "sim": 0.5992105150327072
+    },
+    {
+     "text": "The Kremlin denies it, Helsinki stands firm Kremlin spokesman Dmitry Peskov denied that Moscow had insisted that Finland leave NATO.",
+     "entail": 0.023107587585173606,
+     "contradict": 0.10722199685832563,
+     "sim": 0.5533933401486705
+    },
+    {
+     "text": "Foreign Minister Elina Valtonen also said that the decision on Finland’s membership was entirely up to the country and the Alliance.",
+     "entail": 0.09820843596191725,
+     "contradict": 0.00429151775832293,
+     "sim": 0.4733655526553914
+    },
+    {
+     "text": "Finnish Prime Minister Petteri Orpo said that he was not aware of any such Russian proposal, but stressed that the country’s NATO membership could not be negotiated.",
+     "entail": 0.23990520363834736,
+     "contradict": 0.011064630035695416,
+     "sim": 0.4718670959429124
+    }
+   ]
+  },
+  {
+   "support": 0.27836400050581117,
+   "refute": 0.027785169903368552,
+   "stance": "neutral",
+   "quote": "Nordic Minilateralism: How Finland and Sweden Are Quietly Redefining EU-NATO Cooperation in the North.",
+   "quoteProb": 0.3711520006744149,
+   "supQuote": "Nordic Minilateralism: How Finland and Sweden Are Quietly Redefining EU-NATO Cooperation in the North.",
+   "refQuote": "Nordic Minilateralism: How Finland and Sweden Are Quietly Redefining EU-NATO Cooperation in the North.",
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Arctic Institute – Center for Circumpolar Security Studies",
+   "title": "Nordic Minilateralism: How Finland and Sweden Are Quietly Redefining EU-NATO Cooperation in the North",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUV9obUdlUUpCaXN2c2hsb1V5ZzBLaEI3b1NRN0JMZUNpUjdVd2ZfR19uazloay03OWxBbnlzNDQzX3RnSHZrdzVISU9CVmtDYlIxa01FdkZOTDlldkFqNVRKNlFLTWo4YzJnSzJVb0U4NC1VaE1UZnBWLU0xQ3Q0Vkd6cG5oU19fNnBqWmxqQ25naXFiNjVCQU1KUllEQ19XY1hEbTh4YXRISTh0dXc1OGRjUUpVUzRfRDRUejZR?oc=5",
+   "date": "Thu, 16 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6235213406398108,
+   "allSents": [
+    {
+     "text": "Nordic Minilateralism: How Finland and Sweden Are Quietly Redefining EU-NATO Cooperation in the North.",
+     "entail": 0.4015289995372256,
+     "contradict": 0.054608857854454386,
+     "sim": 0.6235213406398108
+    }
+   ]
+  },
+  {
+   "support": 0.0033324692325223558,
+   "refute": 0.3894833793492325,
+   "stance": "neutral",
+   "quote": "Finnish defense chief: 'Outrageous' to demand Finland leave NATO.",
+   "quoteProb": 0.5193111724656433,
+   "supQuote": "Finnish defense chief: 'Outrageous' to demand Finland leave NATO.",
+   "refQuote": "Finnish defense chief: 'Outrageous' to demand Finland leave NATO.",
+   "read": false,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "upi",
+   "title": "Finnish defense chief: 'Outrageous' to demand Finland leave NATO",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1BLckt2ckRYSUdzS0FwZG5kaWdVRjZlaXlOMmpNSXhwdWxFeGZNMDYzcUwycTVyR3VSLXdvYS1vbjRaUXFHampmbV9ELWk4QzB6Y2IyendOM0pNbGlURnUwVnNiTUF3Q2NtNzBNUG9Zd0VWOGctdmJ4LVlma3dKaGJsMllZN0hPT09waEd2T3l2RUhBb2fSAZsBQVVfeXFMUHlmMWNqWklHUWpDMjJHTWhoemY3S3lzb0Z1c0FWczdkTmtkX2UtWjd6aW9UZnN5bi00dEJxdC1jNjZvWkx0QV9kQ3ExdDZDOG4zd21hWHBDSEY4Q1FZZ3RWMjlReTNCRGl3VE05bTBMRDNyU1Ywa2F3RDRQUUZkdUZVcE91c0FnTzZLZDdoQXptcmRzazJmc3VScm8?oc=5",
+   "date": "Sat, 14 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.647334078366751,
+   "allSents": [
+    {
+     "text": "Finnish defense chief: 'Outrageous' to demand Finland leave NATO.",
+     "entail": 0.004477396274569819,
+     "contradict": 0.6853057529208461,
+     "sim": 0.647334078366751
+    }
+   ]
+  },
+  {
+   "support": 0.000412981539624602,
+   "refute": 0.000358005748850441,
+   "stance": "neutral",
+   "quote": "NATO’s new Arctic presence shows that European allies are stepping up.",
+   "quoteProb": 0.0005506420528328026,
+   "supQuote": "NATO’s new Arctic presence shows that European allies are stepping up.",
+   "refQuote": "NATO’s new Arctic presence shows that European allies are stepping up.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Atlantic Council",
+   "title": "NATO’s new Arctic presence shows that European allies are stepping up",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNmdBdjdzMVBzT1psc3VnR2NmSFh5SUhMMThPTjItMUlJVE11cmlWTkV3VWR5UGdqQ21UNmp3N0xzaUlfbTNvTGY4LXlyeEhGbmdsLXYybzZTNERabTNkRTNETW1YTl9RaGo3cFhXR0xnOHM5bDBOMW9yV2ZINEF3M3RfRzZIOS1JXzFuX18yXzRjV0pKX0tUZXl1d05xUEM1RWJQeGJKQV8tOW5QX09DTWtn?oc=5",
+   "date": "Mon, 06 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5417205441128402,
+   "allSents": [
+    {
+     "text": "NATO’s new Arctic presence shows that European allies are stepping up.",
+     "entail": 0.0007973038419171891,
+     "contradict": 0.0011764842211633695,
+     "sim": 0.5417205441128402
+    }
+   ]
+  },
+  {
+   "support": 0.0003433675091849284,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "On the Ground Along NATO’s Eastern Flank — as Russia Threatens.",
+   "quoteProb": 0.00045782334557990453,
+   "supQuote": "On the Ground Along NATO’s Eastern Flank — as Russia Threatens.",
+   "refQuote": "On the Ground Along NATO’s Eastern Flank — as Russia Threatens.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Politico",
+   "title": "On the Ground Along NATO’s Eastern Flank — as Russia Threatens",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORlB5V3V0T0ltc3NrTHJlc2N5QkVfWGJ0aFNSNWI1QWkxUWNoM0d1NnNFdXBtbnV2dkIyekhoQUQtYlE2YXpzOUZlRmR6VXZwNDNBV1BhQ1dNX2JyQ1NqX05sbndVbG5hUXVhTkktM0ZJMXJXeVkzWHBTY1JyUVVtVnZSTlExNmVFU25sdm9jOHJzU3QteXFyX0xCemsyTkE?oc=5",
+   "date": "Sun, 05 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4141273912700073,
+   "allSents": [
+    {
+     "text": "On the Ground Along NATO’s Eastern Flank — as Russia Threatens.",
+     "entail": 0.0014040290343084111,
+     "contradict": 0.024603362702505734,
+     "sim": 0.4141273912700073
+    }
+   ]
+  },
+  {
+   "support": 0.6172025804756901,
+   "refute": 0.00017591220431121938,
+   "stance": "supports",
+   "quote": "Finland's parliament has backed a bill to lift the country's ban on nuclear weapons, marking a major shift in security policy since joining NATO in 2023.",
+   "quoteProb": 0.8227846575525168,
+   "supQuote": "Finland's parliament has backed a bill to lift the country's ban on nuclear weapons, marking a major shift in security policy since joining NATO in 2023.",
+   "refQuote": "Finland's parliament has backed a bill to lift the country's ban on nuclear weapons, marking a major shift in security policy since joining NATO in 2023.",
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Facebook",
+   "title": "Finland's parliament has backed a bill to lift the country's ban on nuclear weapons, marking a major shift in security policy since joining NATO in 2023. The proposal must now be signed into law by Finland's President, Alexander Stubb, after securing parliamen",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONDVlaUtYQUhZV2NOVEJMMkVaRDZCakY5VFh5azZCUzcyRVRVYlhFYlpkN3pBcThfaTFDdDdPVVJsM2dMN3B2b05mbUNwZzRfaS1MSlJHTkUwY2ZPNEZwWUs3YVFPN2RRRWZHMmxyclJvNUtzVGQzZVBTU29kd2VzZ0VsVU9qNUc3cVZzTXZHd0F6REFYcy1DanlMR1BxdXI2QVhPb1pIV0g3al9kYVh2NUhwR20zTmFMUXZFYVNoMzBBdU5VMG5WbzZkZnVvSnNidlZEUGpYV2JoNlBOUV85NA?oc=5",
+   "date": "Thu, 18 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5915202582472328,
+   "allSents": [
+    {
+     "text": "Finland's parliament has backed a bill to lift the country's ban on nuclear weapons, marking a major shift in security policy since joining NATO in 2023.",
+     "entail": 0.9878374555333822,
+     "contradict": 0.00041024239610846656,
+     "sim": 0.5915202582472328
+    },
+    {
+     "text": "The proposal must now be signed into law by Finland's President, Alexander Stubb, after securing parliamen.",
+     "entail": 0.002210084484495118,
+     "contradict": 0.0171310462879814,
+     "sim": 0.3722697421496746
+    }
+   ]
+  },
+  {
+   "support": 0.00046126734523556086,
+   "refute": 0.5335369233007079,
+   "stance": "refutes",
+   "quote": "Russia’s Reported Demand That Finland Leave NATO: What the Law Allows.",
+   "quoteProb": 0.7113825644009439,
+   "supQuote": "Russia’s Reported Demand That Finland Leave NATO: What the Law Allows.",
+   "refQuote": "Russia’s Reported Demand That Finland Leave NATO: What the Law Allows.",
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Diplomacy and Law",
+   "title": "Russia’s Reported Demand That Finland Leave NATO: What the Law Allows",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RUGl4dU5ENTJxaE44TEJoYkFNRTRaeFZPT2RWMGNLczRvUk9pOFFPdTRZek9xaEZxRE9wM2d0SGdUVFdWaUlQWW9vS0lQMDBNTTl4aFdiY050Q1FDb1VrdHk3N3BWOHlITkFWU3FmLW1DUHZGWHJvVlhn?oc=5",
+   "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6485059358505968,
+   "allSents": [
+    {
+     "text": "Russia’s Reported Demand That Finland Leave NATO: What the Law Allows.",
+     "entail": 0.0006176597650134201,
+     "contradict": 0.9339572231498589,
+     "sim": 0.6485059358505968
+    }
+   ]
+  },
+  {
+   "support": 0.03165261896097421,
+   "refute": 0.012121442321115158,
+   "stance": "neutral",
+   "quote": "Finland says it ‘makes no sense’ for Russia to risk attack on a Nato nation.",
+   "quoteProb": 0.04220349194796562,
+   "supQuote": "Finland says it ‘makes no sense’ for Russia to risk attack on a Nato nation.",
+   "refQuote": "Finland says it ‘makes no sense’ for Russia to risk attack on a Nato nation.",
+   "read": false,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "South China Morning Post",
+   "title": "Finland says it ‘makes no sense’ for Russia to risk attack on a Nato nation",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa25RTkUxMUhmNzZHMERoTWhjVzl0Y3ZPS052QmhqcDJ1VlRVRTJJWDdaeHZkdG43ZkN6NzRqRmtpaEZWNk9JU2FLWU1ZVHVUdFhlQXdJZ1QtMjNJaXFxTUVRQVVsVEE0U2FOaFdQb09iUVN2ajhndVFEaFRTZnlZSGFVSFBfMkx0c1NKME1yQ2tYWWxWN0JiQXB0NlNaUnpacENjbVJaZ1F1VmpmYlNNdkxqWFRCMExkUTZyYmduS1ROaU9NSWJwedIByAFBVV95cUxPM0lwck1NeTM3ZFB4QmItbk9Ubk9scGhLNzNfbDZ1NjZXYUxsbGlBWktWZEpqV3NUR2RRc0pvNzFYMlJ1cU83NWR2SFBkWHY1UG5wU0kySzh2eV9FUC1qRFFpX19fYTE5UlFhSDdxVzhzZjNJaEtZQm02MllLem9sYklVRy0xYmo2czJucDNnX1RNZWFHUDI3cUZyM1RNRzJkM29PVExZMS1Kc1luNDNHdHNCQmdhM0tPRDhfTGVackhQVFFjdEpkcw?oc=5",
+   "date": "Sun, 30 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.571086037036445,
+   "allSents": [
+    {
+     "text": "Finland says it ‘makes no sense’ for Russia to risk attack on a Nato nation.",
+     "entail": 0.05448905573768859,
+     "contradict": 0.032091495836087676,
+     "sim": 0.571086037036445
+    }
+   ]
+  },
+  {
+   "support": 0.000014344562155720412,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Finnish public opposed to lifting nuclear weapons ban – new poll.",
+   "quoteProb": 0.000019126082874293883,
+   "supQuote": "Finnish public opposed to lifting nuclear weapons ban – new poll.",
+   "refQuote": "Finnish public opposed to lifting nuclear weapons ban – new poll.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "International Campaign to Abolish Nuclear Weapons",
+   "title": "Finnish public opposed to lifting nuclear weapons ban – new poll",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1dwb2ZOQmExUjdfRVFYeTFqb1ZRV2ZuTTZzdU8zN3BMdk5LMTREbUJUNExJR1Z5YWd1SDdDU18wXzlTUlhvbDRNMzlZTncxbGJXbGtzLXBRT3lwN1FwZzFrMmM4UmVZdzd4WkRMTEpRUG9QOUhlTGE2dDRva3lDQWF5czItaXo0UHI4aQ?oc=5",
+   "date": "Wed, 03 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3357665121528634,
+   "allSents": [
+    {
+     "text": "Finnish public opposed to lifting nuclear weapons ban – new poll.",
+     "entail": 0.00018716191775682933,
+     "contradict": 0.9890338329209072,
+     "sim": 0.3357665121528634
+    }
+   ]
+  },
+  {
+   "support": 0.0005903639413724702,
+   "refute": 0.003896417583720919,
+   "stance": "neutral",
+   "quote": "Nato calls urgent meeting as Russia tensions escalate",
+   "quoteProb": 0.0051952234449612255,
+   "supQuote": "Nato calls urgent meeting as Russia tensions escalate",
+   "refQuote": "Nato calls urgent meeting as Russia tensions escalate",
+   "read": true,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NZ Herald",
+   "title": "Nato calls urgent meeting as Russia tensions escalate",
+   "url": "https://www.nzherald.co.nz/world/nato-calls-urgent-meeting-as-russia-tensions-escalate/TJOT7RZCXREU5PYQ3B3KCABYSE/",
+   "date": "Wed, 08 Jul 2026 07:00:00 GMT",
+   "words": 83,
+   "maxSim": 0.45395566707629925,
+   "allSents": [
+    {
+     "text": "Nato calls urgent meeting as Russia tensions escalate",
+     "entail": 0.0016691394106004684,
+     "contradict": 0.04590005638782554,
+     "sim": 0.45395566707629925
+    },
+    {
+     "text": "Catherine BeltonWashington Post·23 Nov, 2026 06:57 PM5 mins to readUkrainian Defence Minister Yevhenii Khmara attends a meeting of the Ukraine Defence Contact Group (UDCG) at Nato Headquarters in Brussels this month.",
+     "entail": 0.0005034584296269876,
+     "contradict": 0.9849584663484218,
+     "sim": 0.4104144859698465
+    }
+   ]
+  },
+  {
+   "support": 0.6294605236484827,
+   "refute": 0.0004731330108254583,
+   "stance": "supports",
+   "quote": "In Russia’s Karelia, Neighboring Finland’s NATO Membership Deepens Divides.",
+   "quoteProb": 0.839280698197977,
+   "supQuote": "In Russia’s Karelia, Neighboring Finland’s NATO Membership Deepens Divides.",
+   "refQuote": "In Russia’s Karelia, Neighboring Finland’s NATO Membership Deepens Divides.",
+   "read": false,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Moscow Times",
+   "title": "In Russia’s Karelia, Neighboring Finland’s NATO Membership Deepens Divides",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTGdZRUpJVEpDOXRFZWg5RUI0MmtrM2tqTGlUVXBlaVp0OFAxS0F4ZG51NmtKNFZrb3lITlo5Rk5jb1NjM29iVEpyTDZZU29EVHp6Xy1BbTllRnF0ZVFEV3V3NnU0RkNiWFRLVGwxNjMyd1lmaEEyM2h5blFXeWI3ckNtREZpWi1TdWpwRWRDTWswd3dldTRyUEY5OGU5bTlNZXZMbGVzWDI4MWxwdWRwMVNnTGdzb2ltR0RmUw?oc=5",
+   "date": "Tue, 09 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6705434758616915,
+   "allSents": [
+    {
+     "text": "In Russia’s Karelia, Neighboring Finland’s NATO Membership Deepens Divides.",
+     "entail": 0.839280698197977,
+     "contradict": 0.0007553707143212841,
+     "sim": 0.6705434758616915
+    }
+   ]
+  },
+  {
+   "support": 0.35514307580625937,
+   "refute": 0.0006527039855915829,
+   "stance": "neutral",
+   "quote": "NATO Air Defense Specialists Train Together in Finland [Image 8 of 15].",
+   "quoteProb": 0.47352410107501247,
+   "supQuote": "NATO Air Defense Specialists Train Together in Finland [Image 8 of 15].",
+   "refQuote": "NATO Air Defense Specialists Train Together in Finland [Image 8 of 15].",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "DVIDS",
+   "title": "NATO Air Defense Specialists Train Together in Finland [Image 8 of 15]",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2Zvb1NvRi1FMExtb3RzVHNtTzI3c1QzUU1QcVMydHRfeTVlT3BmYlFwOEhNMjRVZno4b2prcDl3N1FVa1lhclZVUXpHNTJiOEtadnhwVEZmLXR5VjFBV3dCMnM4SUxHcWRnOGh3Vnc5bk9ZT1daNEl1c29ZVlo3aC1SSGNSZDBUZjlEWVlOd0FHa3hiUVE?oc=5",
+   "date": "Wed, 18 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.601352254265374,
+   "allSents": [
+    {
+     "text": "NATO Air Defense Specialists Train Together in Finland [Image 8 of 15].",
+     "entail": 0.5499658058980629,
+     "contradict": 0.0014396379868241982,
+     "sim": 0.601352254265374
+    }
+   ]
+  },
+  {
+   "support": 0.37932560730248055,
+   "refute": 0.12945463310593303,
+   "stance": "neutral",
+   "quote": "Finland has rejected a reported Russian demand that it leave NATO as part of Ukraine peace talks, with Defense Minister Antti Häkkänen saying its membership in the alliance wasn’t up for negotiation.",
+   "quoteProb": 0.5009052591504075,
+   "supQuote": "Finland has rejected a reported Russian demand that it leave NATO as part of Ukraine peace talks, with Defense Minister Antti Häkkänen saying its membership in the alliance wasn’t up for negotiation.",
+   "refQuote": "Finland rejects reported Russian demand to leave NATO as part of peace talks.",
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Politico Europe",
+   "title": "Finland rejects reported Russian demand to leave NATO as part of peace talks",
+   "url": "https://www.politico.eu/article/finland-rejects-reported-russian-demand-to-leave-nato-as-part-of-peace-talks/",
+   "date": "Sat, 14 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5719207730073848,
+   "allSents": [
+    {
+     "text": "Finland has rejected a reported Russian demand that it leave NATO as part of Ukraine peace talks, with Defense Minister Antti Häkkänen saying its membership in the alliance wasn’t up for negotiation.",
+     "entail": 0.6447350041104856,
+     "contradict": 0.011165601151631207,
+     "sim": 0.5719207730073848
+    },
+    {
+     "text": "Finland rejects reported Russian demand to leave NATO as part of peace talks.",
+     "entail": 0.02094538114311604,
+     "contradict": 0.4138874268312788,
+     "sim": 0.5437448180417963
+    }
+   ]
+  },
+  {
+   "support": 0.039249222905901805,
+   "refute": 0.0016532356318085606,
+   "stance": "neutral",
+   "quote": "NATO Bolsters Defenses Around Sweden and Finland.",
+   "quoteProb": 0.052332297207869076,
+   "supQuote": "NATO Bolsters Defenses Around Sweden and Finland.",
+   "refQuote": "NATO Bolsters Defenses Around Sweden and Finland.",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Defense Post",
+   "title": "NATO Bolsters Defenses Around Sweden and Finland",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XZE5RQWdXUDdLbWE3SVd4M0dJcWdDdGR6UU5mWGl6Zm9BUElubm9uNk84NmtNN1VETG50d3dIMVFNRWUtZzZ0NWdzbEVRcXhyS3lmclBUMVc1d0FERlN1YV91M2RCSERuSDNGcnViOTFkdmNiS0VDLUh0MnB3U2_SAYQBQVVfeXFMTjNLX0ZjNEdqNGVjNTR3Mm5pelZ4OXEtb1ctWmlyUzJqOGZ2c3pRSG5BeHhZa043VWZFbEtPOGFWRjVhUk1iVHNLWjF6ZURVNWdmYVo5QTJneWRqeHV6bFRWMndfTl9YaEREVHROLVZaWlZUVkNBa0FyOUgxdjZyYlF4aXYy?oc=5",
+   "date": "Sun, 07 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6569000710313047,
+   "allSents": [
+    {
+     "text": "NATO Bolsters Defenses Around Sweden and Finland.",
+     "entail": 0.052332297207869076,
+     "contradict": 0.002791448098114073,
+     "sim": 0.6569000710313047
+    }
+   ]
+  },
+  {
+   "support": 0.00029813060335629306,
+   "refute": 0.00037278542699409437,
+   "stance": "neutral",
+   "quote": "Finland: New security outlook.",
+   "quoteProb": 0.0004970472359921258,
+   "supQuote": "Finland: New security outlook.",
+   "refQuote": "Finland: New security outlook.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The House of Commons Library",
+   "title": "Finland: New security outlook",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pQ2xZaWZSZWRhazZBZEEyYnRSX3VnalFvWmtrUmxaMXA2ZnhzVmpRQ2lDekJkU3E0Z3ZlaWVfT0dnY29kVzRrVVViM0FJVFZpTVViLVQ0ZWllV1ZyR1NQUXI4MXJpLXp2b3Uzb1g5V011OUFa?oc=5",
+   "date": "Fri, 13 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.42774407339411497,
+   "allSents": [
+    {
+     "text": "Finland: New security outlook.",
+     "entail": 0.0010891120910977061,
+     "contradict": 0.01925526311656025,
+     "sim": 0.42774407339411497
+    }
+   ]
+  },
+  {
+   "support": 0.00012058942857442572,
+   "refute": 0.004873485850434318,
+   "stance": "neutral",
+   "quote": "Finland Lifts Nuclear Weapons Ban as Security Risks Grow.",
+   "quoteProb": 0.006497981133912424,
+   "supQuote": "Finland Lifts Nuclear Weapons Ban as Security Risks Grow.",
+   "refQuote": "Finland Lifts Nuclear Weapons Ban as Security Risks Grow.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Bloomberg.com",
+   "title": "Finland Lifts Nuclear Weapons Ban as Security Risks Grow",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFFiYlJndVBNSEhvd3hfakRHekpJcUpJSGNzdFYtdmdhMjVLMW5uRzI4b3NZTlFyUEFGT3k1WlNuUHZDamlyYXdpWW0taEF4cjRsSGktUUhwTVB0TElZYktfNUgzYmJ6TWVPX3dncHBWODJhNWFpaUV5c1BxUG9JVlRrQi1OVk9sdjRJZ1MzdFRWRkRKdzQtSDA5RWMwcEhrOGl1dG01dUFwRFU?oc=5",
+   "date": "Wed, 17 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4422467544685942,
+   "allSents": [
+    {
+     "text": "Finland Lifts Nuclear Weapons Ban as Security Risks Grow.",
+     "entail": 0.00039561582180414507,
+     "contradict": 0.08762601047832357,
+     "sim": 0.4422467544685942
+    }
+   ]
+  },
+  {
+   "support": 0.00010681562315959647,
+   "refute": 0.08624292142830725,
+   "stance": "neutral",
+   "quote": "Finland amends laws to allow deployment of nuclear weapons.",
+   "quoteProb": 0.11499056190440968,
+   "supQuote": "Finland amends laws to allow deployment of nuclear weapons.",
+   "refQuote": "Finland amends laws to allow deployment of nuclear weapons.",
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "World Socialist Web Site",
+   "title": "Finland amends laws to allow deployment of nuclear weapons",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHeDNkMlpEV0tnSWR5UGo4RmZwa2cwN2JEVTg1UUozN2FHMXQyWWxCUG5fLUljekRNRkN0UkMxa0pCZXVWbTFvZzNWTzVRakxmZEdkLXFFeVlxMTcwc1EwRnlPLUpzM2F2?oc=5",
+   "date": "Sun, 28 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45743632813652063,
+   "allSents": [
+    {
+     "text": "Finland amends laws to allow deployment of nuclear weapons.",
+     "entail": 0.00031661873341321006,
+     "contradict": 0.9214891066645375,
+     "sim": 0.45743632813652063
+    }
+   ]
+  },
+  {
+   "support": 0.0004179988692080027,
+   "refute": 0.0016481516785893055,
+   "stance": "neutral",
+   "quote": "Three years of patrolling NATO's eastern border.",
+   "quoteProb": 0.002197535571452407,
+   "supQuote": "Three years of patrolling NATO's eastern border.",
+   "refQuote": "Three years of patrolling NATO's eastern border.",
+   "read": false,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Barents Observer",
+   "title": "Three years of patrolling NATO's eastern border",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0pHQlQ4bFQ5b1RZMWN2ZkJOZWRGTWtTMjdadWY0VW1McTNfZ19LRmxhZFRWVEJLbzR1NGlIRDhwT2pjOS1uc3B1NGZOOGJRc0Jwc1ZGc2I1LVlQLVlBQWlUTHpVclN3N0pUYVZLaW5pZ080WnM5SnV6TFo1dmhZb2doSGUwMXF3WUcta1ktMlA4N2xvTFo1Qw?oc=5",
+   "date": "Sat, 04 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4538783604547967,
+   "allSents": [
+    {
+     "text": "Three years of patrolling NATO's eastern border.",
+     "entail": 0.0012676645266248285,
+     "contradict": 0.019459639208791173,
+     "sim": 0.4538783604547967
+    }
+   ]
+  },
+  {
+   "support": 0.5521995862613505,
+   "refute": 0.005893894885197645,
+   "stance": "supports",
+   "quote": "Stubb says Finland joined NATO at last moment.",
+   "quoteProb": 0.736266115015134,
+   "supQuote": "Stubb says Finland joined NATO at last moment.",
+   "refQuote": "Stubb says Finland joined NATO at last moment.",
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TVP World",
+   "title": "Stubb says Finland joined NATO at last moment",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONlZYTkNpOXQxY1VvU2pHbWRjTXd6cVpGeUdCZ01TWjhXbk4wREpRQ3ByMWNlM2NiRnpmMGlIVWlNODl4eDdrMFpHa09hZzEtd1NXM3NVMG5tNzkzVXprbXVKYVF1QTgxU3RTc0ZpLVlpNTc0QVZBZUhUaGI1YTZDajl4ZWtwNlpIWlhfc0ttM1BSdUFsN191REY0TGRxa2o0c1AybTZB?oc=5",
+   "date": "Tue, 09 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7978001916914224,
+   "allSents": [
+    {
+     "text": "Stubb says Finland joined NATO at last moment.",
+     "entail": 0.736266115015134,
+     "contradict": 0.007858526513596859,
+     "sim": 0.7978001916914224
+    }
+   ]
+  },
+  {
+   "support": 0.00794029030353892,
+   "refute": 0.10743750243340824,
+   "stance": "neutral",
+   "quote": "UK troops join Nato exercise as Finland trains for potential Russian invasion.",
+   "quoteProb": 0.14325000324454432,
+   "supQuote": "UK troops join Nato exercise as Finland trains for potential Russian invasion.",
+   "refQuote": "UK troops join Nato exercise as Finland trains for potential Russian invasion.",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Independent",
+   "title": "UK troops join Nato exercise as Finland trains for potential Russian invasion",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcW1DV0hCWHUxSVNkcG9ieUk3X2h5cWxkbm45dG93RFpoWExFLWZPOXdVZkJtMWU2aGl1WXI5Tm1zbmZNRG1UckphU2R1RndpYnNSX2I4T1BldmUzQ2FrUkZ6eVY0WWJGNTFLN3ZTQWtFXzdSc0N2bVk0OGVCZVIzTjhha0daTm0xQ2JRbEhlMUlweWM?oc=5",
+   "date": "Tue, 09 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6471235451012494,
+   "allSents": [
+    {
+     "text": "UK troops join Nato exercise as Finland trains for potential Russian invasion.",
+     "entail": 0.010674783835931808,
+     "contradict": 0.18921420478095072,
+     "sim": 0.6471235451012494
+    }
+   ]
+  },
+  {
+   "support": 0.4943732026171117,
+   "refute": 0.0059212187033737314,
+   "stance": "supports",
+   "quote": "‘Historic reform’: Finland votes to allow hosting of NATO nuclear weapons.",
+   "quoteProb": 0.659164270156149,
+   "supQuote": "‘Historic reform’: Finland votes to allow hosting of NATO nuclear weapons.",
+   "refQuote": "‘Historic reform’: Finland votes to allow hosting of NATO nuclear weapons.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TVP World",
+   "title": "‘Historic reform’: Finland votes to allow hosting of NATO nuclear weapons",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNEh1QzZ1dG9jMEhmT3NGcDg2bVVfYndRNnFlVXdwekRGMnAzRThlcWJkVlFBSEFNY18xcmxFTkR1ZEdyMjZJT2F2bll2MmZWeXJZYlJNM3lnbVhWaE5ScGZzbzZISnZNWnd2bE96clF3TzRYenVWdzVKakQtYVZ4X0NEaXUzaFlxVDkxSmJpU3NFZw?oc=5",
+   "date": "Thu, 18 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6251521176220327,
+   "allSents": [
+    {
+     "text": "‘Historic reform’: Finland votes to allow hosting of NATO nuclear weapons.",
+     "entail": 0.7095371121735518,
+     "contradict": 0.01154503062801982,
+     "sim": 0.6251521176220327
+    }
+   ]
+  },
+  {
+   "support": 0.0003965024897868246,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "What can we learn from Finland? A lot actually [INTERVIEW].",
+   "quoteProb": 0.0005286699863824328,
+   "supQuote": "What can we learn from Finland? A lot actually [INTERVIEW].",
+   "refQuote": "What can we learn from Finland? A lot actually [INTERVIEW].",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Defence24.com",
+   "title": "What can we learn from Finland? A lot actually [INTERVIEW]",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNmV5ZVZxTnhVS3hlcWExbnBzNTFYRXo4bDctSW1hMHBJbGJ5aUpnWGRUOVhPV2VDbTJQYXBQbmd5OWFNdWN2SV9PY1YzaDZhYzVfMk1qT1E1TmpUSEpFOEpuVEJ5V2F3aWNPUDM4ZUdaM2FXR0VfSnAzVThkXzdUY2pubw?oc=5",
+   "date": "Thu, 23 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4106554062451519,
+   "allSents": [
+    {
+     "text": "What can we learn from Finland? A lot actually [INTERVIEW].",
+     "entail": 0.0016721685953952955,
+     "contradict": 0.17622927255752316,
+     "sim": 0.4106554062451519
+    }
+   ]
+  },
+  {
+   "support": 0.026465441258854687,
+   "refute": 0.0110263933196931,
+   "stance": "neutral",
+   "quote": "Former NATO chief says Sweden, Finland accession his proudest decision.",
+   "quoteProb": 0.03528725501180625,
+   "supQuote": "Former NATO chief says Sweden, Finland accession his proudest decision.",
+   "refQuote": "Former NATO chief says Sweden, Finland accession his proudest decision.",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Anadolu Ajansı",
+   "title": "Former NATO chief says Sweden, Finland accession his proudest decision",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2lPcFg3LVA0MUpUdjZxQ1VNTXE4ejNEbkU5ck5QZ1hBYjFIVWhqaFdGRFc3dlh1N2ltU2k0M1N3a2l3M2dwQ3I5SnRZVUhPVUZnSVczSHhsbUFPdEREYXZDZTk5VDB3TUZZdUhJQjFVa09iWkw4cHhaeEg4Y3ZFRGR2ZHlCWmJmWnpGdlhTaXhyWURmUFNVcEdydDlHM0FQMWNJc0NhNmdkX2ZZ?oc=5",
+   "date": "Fri, 03 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5916668012796377,
+   "allSents": [
+    {
+     "text": "Former NATO chief says Sweden, Finland accession his proudest decision.",
+     "entail": 0.042344686470816455,
+     "contradict": 0.025692546811614647,
+     "sim": 0.5916668012796377
+    }
+   ]
+  },
+  {
+   "support": 0.7162262336681662,
+   "refute": 0.0005526140842762569,
+   "stance": "supports",
+   "quote": "Finland joined NATO in 2023, after seeing what Russia was doing in Ukraine.It's a narrow corridor to patrol.",
+   "quoteProb": 0.9548614431415408,
+   "supQuote": "Finland joined NATO in 2023, after seeing what Russia was doing in Ukraine.It's a narrow corridor to patrol.",
+   "refQuote": "Finland joined NATO in 2023, after seeing what Russia was doing in Ukraine.It's a narrow corridor to patrol.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Cable-cutting tanker seized by Finland 'was loaded with spying equipment'”",
+   "url": "https://news.ycombinator.com/item?id=42534855",
+   "date": "2024-12-28T21:21:03Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.9107136242578049,
+   "allSents": [
+    {
+     "text": "Finland joined NATO in 2023, after seeing what Russia was doing in Ukraine.It's a narrow corridor to patrol.",
+     "entail": 0.9548614431415408,
+     "contradict": 0.0007368187790350092,
+     "sim": 0.9107136242578049
+    },
+    {
+     "text": "NATO is now patrolling that area, probably looking for that.",
+     "entail": 0.0010425561628511085,
+     "contradict": 0.003717895294379815,
+     "sim": 0.4076314550843829
+    }
+   ]
+  },
+  {
+   "support": 0.4553197766949768,
+   "refute": 0.012990756900953832,
+   "stance": "supports",
+   "quote": "Comment on “Why does Switzerland have so many bunkers?”. > Having NATO on the border with Russia is a recipe for disaster.With Finland having joined NATO in 2023 there is a land border with Russia, so…But yes, as you touch on later land invasion through Ukraine is far more a threat to Russia than invasion through Finland.",
+   "quoteProb": 0.6070930355933024,
+   "supQuote": "Comment on “Why does Switzerland have so many bunkers?”. > Having NATO on the border with Russia is a recipe for disaster.With Finland having joined NATO in 2023 there is a land border with Russia, so…But yes, as you touch on later land invasion through Ukraine is far more a threat to Russia than invasion through Finland.",
+   "refQuote": "Comment on “Why does Switzerland have so many bunkers?”. > Having NATO on the border with Russia is a recipe for disaster.With Finland having joined NATO in 2023 there is a land border with Russia, so…But yes, as you touch on later land invasion through Ukraine is far more a threat to Russia than invasion through Finland.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Why does Switzerland have so many bunkers?”",
+   "url": "https://news.ycombinator.com/item?id=43906508",
+   "date": "2025-05-06T15:52:00Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6966919168067435,
+   "allSents": [
+    {
+     "text": "Comment on “Why does Switzerland have so many bunkers?”. > Having NATO on the border with Russia is a recipe for disaster.With Finland having joined NATO in 2023 there is a land border with Russia, so…But yes, as you touch on later land invasion through Ukraine is far more a threat to Russia than invasion through Finland.",
+     "entail": 0.6070930355933024,
+     "contradict": 0.018780103229437344,
+     "sim": 0.6966919168067435
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “US stops sharing intelligence on Russia with Ukraine”",
+   "url": "https://news.ycombinator.com/item?id=43271586",
+   "date": "2025-03-05T20:03:57Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.9346278581380919,
+   "allSents": [
+    {
+     "text": "The same Finland that joined NATO in 2023?",
+     "entail": 0.992766367278623,
+     "contradict": 0.0003816171662492006,
+     "sim": 0.9346278581380919
+    }
+   ]
+  },
+  {
+   "support": 0.7418010001194263,
+   "refute": 0.3674528019626206,
+   "stance": "supports",
+   "quote": "85% Finland joined NATO on 4 April 2023.",
+   "quoteProb": 0.9888652635442515,
+   "supQuote": "85% Finland joined NATO on 4 April 2023.",
+   "refQuote": "The unprovoked nature of Russian invasion of Ukraine utterly discredited this long-standing approach to national security and Finland abandoned it.Share of Finnish adults saying that they agree with their country seeking NATO membership: Nov 1991 ...",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “The Euro-American Split (I): Dread Possibility”",
+   "url": "https://news.ycombinator.com/item?id=43130285",
+   "date": "2025-02-21T17:26:10Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8886101554998624,
+   "allSents": [
+    {
+     "text": "85% Finland joined NATO on 4 April 2023.",
+     "entail": 0.9888652635442515,
+     "contradict": 0.00032736309248834695,
+     "sim": 0.8886101554998624
+    },
+    {
+     "text": "The unprovoked nature of Russian invasion of Ukraine utterly discredited this long-standing approach to national security and Finland abandoned it.Share of Finnish adults saying that they agree with their country seeking NATO membership: Nov 1991 ...",
+     "entail": 0.000644115557091877,
+     "contradict": 0.6981268219829054,
+     "sim": 0.6304895269005975
+    }
+   ]
+  },
+  {
+   "support": 0.12554628208281082,
+   "refute": 0.025332806693478118,
+   "stance": "neutral",
+   "quote": "Comment on “Who's behind the SWAT USA reshipping service?”. >(presumably, Finland is considered an ally to the US)Finland only joined NATO in 2023; before then it was explicitly neutral.",
+   "quoteProb": 0.16680835347988968,
+   "supQuote": "Comment on “Who's behind the SWAT USA reshipping service?”. >(presumably, Finland is considered an ally to the US)Finland only joined NATO in 2023; before then it was explicitly neutral.",
+   "refQuote": "During the Cold War, East and West discreetly (and sometimes not so discreetly) fought for Finland's allegiance but, generally speaking, the Soviet Union had great influence over its foreign policy (cf. finlanization) while the West had great influence over its culture and economy.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Who's behind the SWAT USA reshipping service?”",
+   "url": "https://news.ycombinator.com/item?id=38169978",
+   "date": "2023-11-06T22:25:54Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8001434696555656,
+   "allSents": [
+    {
+     "text": "Comment on “Who's behind the SWAT USA reshipping service?”. >(presumably, Finland is considered an ally to the US)Finland only joined NATO in 2023; before then it was explicitly neutral.",
+     "entail": 0.16680835347988968,
+     "contradict": 0.0014857612567577747,
+     "sim": 0.8001434696555656
+    },
+    {
+     "text": "During the Cold War, East and West discreetly (and sometimes not so discreetly) fought for Finland's allegiance but, generally speaking, the Soviet Union had great influence over its foreign policy (cf. finlanization) while the West had great influence over its culture and economy.",
+     "entail": 0.004209634082650499,
+     "contradict": 0.3791122033618194,
+     "sim": 0.4463366530097855
+    }
+   ]
+  },
+  {
+   "support": 0.013902899587650348,
+   "refute": 0.0016851798276682148,
+   "stance": "neutral",
+   "quote": "It didn't do that when Finland aligned with NATO by joining the PfP in 1997, or joined NATO in 2023.",
+   "quoteProb": 0.018537199450200464,
+   "supQuote": "It didn't do that when Finland aligned with NATO by joining the PfP in 1997, or joined NATO in 2023.",
+   "refQuote": "It didn't do that when Finland aligned with NATO by joining the PfP in 1997, or joined NATO in 2023.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “South Korea proposes talks to officially end war with North”",
+   "url": "https://news.ycombinator.com/item?id=49337352",
+   "date": "2026-08-17T20:43:04Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8585124493082663,
+   "allSents": [
+    {
+     "text": "It didn't do that when Finland aligned with NATO by joining the PfP in 1997, or joined NATO in 2023.",
+     "entail": 0.018537199450200464,
+     "contradict": 0.002246906436890953,
+     "sim": 0.8585124493082663
+    }
+   ]
+  },
+  {
+   "support": 0.6021768522822285,
+   "refute": 0.006678248794120585,
+   "stance": "supports",
+   "quote": "Trying to matter on the world stage.With the border Russia has with the EU, they don't have enough resources to defend it.And I'm not even talking about Finland's military who joined NATO...Ps.",
+   "quoteProb": 0.802902469709638,
+   "supQuote": "Trying to matter on the world stage.With the border Russia has with the EU, they don't have enough resources to defend it.And I'm not even talking about Finland's military who joined NATO...Ps.",
+   "refQuote": "Trying to matter on the world stage.With the border Russia has with the EU, they don't have enough resources to defend it.And I'm not even talking about Finland's military who joined NATO...Ps.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Europe Can No Longer Ignore That It's Under Russian Attack”",
+   "url": "https://news.ycombinator.com/item?id=45462940",
+   "date": "2025-10-03T13:43:00Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.665410726851026,
+   "allSents": [
+    {
+     "text": "Trying to matter on the world stage.With the border Russia has with the EU, they don't have enough resources to defend it.And I'm not even talking about Finland's military who joined NATO...Ps.",
+     "entail": 0.802902469709638,
+     "contradict": 0.010885015304444365,
+     "sim": 0.665410726851026
+    }
+   ]
+  },
+  {
+   "support": 0.04071918692272028,
+   "refute": 0.002819989895974649,
+   "stance": "neutral",
+   "quote": "Don't trust anything the Kremlin says.Note they accepted Finlands entry to NATO alliance without so much as a whimper.While complete calculus behind the reasons for the invasion may never surface, these offer excellent commentary why more countries joining NATO was not really the real reason for the war.'Moreover, this is not even primarily about NATO. ...",
+   "quoteProb": 0.05429224923029371,
+   "supQuote": "Don't trust anything the Kremlin says.Note they accepted Finlands entry to NATO alliance without so much as a whimper.While complete calculus behind the reasons for the invasion may never surface, these offer excellent commentary why more countries joining NATO was not really the real reason for the war.'Moreover, this is not even primarily about NATO. ...",
+   "refQuote": "Don't trust anything the Kremlin says.Note they accepted Finlands entry to NATO alliance without so much as a whimper.While complete calculus behind the reasons for the invasion may never surface, these offer excellent commentary why more countries joining NATO was not really the real reason for the war.'Moreover, this is not even primarily about NATO. ...",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “British F-35Bs to bring vertical landing abilities to highways”",
+   "url": "https://news.ycombinator.com/item?id=36762217",
+   "date": "2023-07-17T18:39:03Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6034787737146664,
+   "allSents": [
+    {
+     "text": "Don't trust anything the Kremlin says.Note they accepted Finlands entry to NATO alliance without so much as a whimper.While complete calculus behind the reasons for the invasion may never surface, these offer excellent commentary why more countries joining NATO was not really the real reason for the war.'Moreover, this is not even primarily about NATO. ...",
+     "entail": 0.06261488076417801,
+     "contradict": 0.006147828086882907,
+     "sim": 0.6034787737146664
+    }
+   ]
+  },
+  {
+   "support": 0.003734228660775871,
+   "refute": 0.7298343487869469,
+   "stance": "refutes",
+   "quote": "Note how Finland has joined NATO since 2022, and faces no repercussions from Russia, despite a third of their land-based nuclear missiles within 400 km of the Finnish border.",
+   "quoteProb": 0.9705044839893492,
+   "supQuote": "Note how Finland has joined NATO since 2022, and faces no repercussions from Russia, despite a third of their land-based nuclear missiles within 400 km of the Finnish border.",
+   "refQuote": "Note how Finland has joined NATO since 2022, and faces no repercussions from Russia, despite a third of their land-based nuclear missiles within 400 km of the Finnish border.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Two undersea cables in Baltic Sea disrupted”",
+   "url": "https://news.ycombinator.com/item?id=42187648",
+   "date": "2024-11-19T20:18:56Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8094341275295582,
+   "allSents": [
+    {
+     "text": "Note how Finland has joined NATO since 2022, and faces no repercussions from Russia, despite a third of their land-based nuclear missiles within 400 km of the Finnish border.",
+     "entail": 0.004874396768397051,
+     "contradict": 0.9705044839893492,
+     "sim": 0.8094341275295582
+    },
+    {
+     "text": "Ukraine wasn't a candidate for NATO membership in 2014 or 2022, and this was agreed to in all major treaties/agreements with Russia.",
+     "entail": 0.0005669985583648695,
+     "contradict": 0.009436378306161392,
+     "sim": 0.4936574910983388
+    },
+    {
+     "text": "It's still not a candidate, and can't be while it's actively engaged in war.NATO membership has never had anything to do with it.",
+     "entail": 0.0002770929644254567,
+     "contradict": 0.9707318443549784,
+     "sim": 0.42241795194787446
+    }
+   ]
+  },
+  {
+   "support": 0.3817096089342892,
+   "refute": 0.0015232780059738753,
+   "stance": "neutral",
+   "quote": "That's what Sweden and Finland smelled when they joined NATO.At that scale, our squabbles with China seem petty and minor, and therefore entirely Russian-serving.",
+   "quoteProb": 0.5089461452457189,
+   "supQuote": "That's what Sweden and Finland smelled when they joined NATO.At that scale, our squabbles with China seem petty and minor, and therefore entirely Russian-serving.",
+   "refQuote": "That's what Sweden and Finland smelled when they joined NATO.At that scale, our squabbles with China seem petty and minor, and therefore entirely Russian-serving.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “US and Germany foiled Russian plot to assassinate CEO of arms manufacturer”",
+   "url": "https://news.ycombinator.com/item?id=40949591",
+   "date": "2024-07-12T21:25:26Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5191705459357896,
+   "allSents": [
+    {
+     "text": "That's what Sweden and Finland smelled when they joined NATO.At that scale, our squabbles with China seem petty and minor, and therefore entirely Russian-serving.",
+     "entail": 0.8127513214672042,
+     "contradict": 0.006144074297867268,
+     "sim": 0.5191705459357896
+    }
+   ]
+  },
+  {
+   "support": 0.0003436773157391552,
+   "refute": 0.0009288185883074722,
+   "stance": "neutral",
+   "quote": "NATO expansion was an initiative of countries in Central and Eastern Europe, against heavy skepticism by existing NATO members (incl…",
+   "quoteProb": 0.0012384247844099629,
+   "supQuote": "NATO expansion was an initiative of countries in Central and Eastern Europe, against heavy skepticism by existing NATO members (incl…",
+   "refQuote": "NATO expansion was an initiative of countries in Central and Eastern Europe, against heavy skepticism by existing NATO members (incl…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Silicon Valley, the new lobbying monster”",
+   "url": "https://news.ycombinator.com/item?id=41790282",
+   "date": "2024-10-09T17:17:29Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5278440105020172,
+   "allSents": [
+    {
+     "text": "NATO expansion was an initiative of countries in Central and Eastern Europe, against heavy skepticism by existing NATO members (incl…",
+     "entail": 0.0005642432648436383,
+     "contradict": 0.003445044686241887,
+     "sim": 0.5278440105020172
+    },
+    {
+     "text": "Comment on “Silicon Valley, the new lobbying monster”. > It's hard not to be sympathetic to Russia's perspective that the US arming Ukraine and promoting NATO expansion violates the spirit of the Budapest memorandum and also the informal assurances that were apparently given to Russia by the US.1.",
+     "entail": 0.002015362202282337,
+     "contradict": 0.34621923858641657,
+     "sim": 0.3473710863707383
+    }
+   ]
+  },
+  {
+   "support": 0.5225005947262078,
+   "refute": 0.0005965852320124785,
+   "stance": "supports",
+   "quote": "First of all, it is historic that now Finland is member of the Alliance.",
+   "quoteProb": 0.6966674596349437,
+   "supQuote": "First of all, it is historic that now Finland is member of the Alliance.",
+   "refQuote": "First of all, it is historic that now Finland is member of the Alliance.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Alexei Navalny has died”",
+   "url": "https://news.ycombinator.com/item?id=39404327",
+   "date": "2024-02-16T23:16:33Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6005243212815049,
+   "allSents": [
+    {
+     "text": "First of all, it is historic that now Finland is member of the Alliance.",
+     "entail": 0.8113606573753086,
+     "contradict": 0.0013218944190510021,
+     "sim": 0.6005243212815049
+    }
+   ]
+  },
+  {
+   "support": 0.0008799055400989562,
+   "refute": 0.09730362675070318,
+   "stance": "neutral",
+   "quote": "Unfortunately \"has not joined NATO\" has strong overtones of a bully's \"stop hitting yourself!\" routine.",
+   "quoteProb": 0.12967364631068634,
+   "supQuote": "Unfortunately \"has not joined NATO\" has strong overtones of a bully's \"stop hitting yourself!\" routine.",
+   "refQuote": "Unfortunately \"has not joined NATO\" has strong overtones of a bully's \"stop hitting yourself!\" routine.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “You've just been fucked by psyops [video]”",
+   "url": "https://news.ycombinator.com/item?id=38811709",
+   "date": "2023-12-30T00:12:00Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5445552431854529,
+   "allSents": [
+    {
+     "text": "Unfortunately \"has not joined NATO\" has strong overtones of a bully's \"stop hitting yourself!\" routine.",
+     "entail": 0.00144961350414959,
+     "contradict": 0.3123280313080338,
+     "sim": 0.5445552431854529
+    },
+    {
+     "text": "This is all happening according to achieve strategic objectives held by NATO.",
+     "entail": 0.0009498366646554542,
+     "contradict": 0.001014751153917653,
+     "sim": 0.47722626774250976
+    },
+    {
+     "text": "Russia has invaded Ukraine and encountered NATO materiel paid for by NATO money and NATO trained soldiers using NATO intelligence to kill Russian troops and generals.",
+     "entail": 0.000723727019958766,
+     "contradict": 0.3048643951517422,
+     "sim": 0.3980199074939854
+    }
+   ]
+  },
+  {
+   "support": 0.0005566725357088105,
+   "refute": 0.1849053474712951,
+   "stance": "neutral",
+   "quote": "Comment on “You've just been fucked by psyops [video]”. > But the issue here is that Russia's actions if Ukraine joins NATO were very easy to predict.Ukraine has not joined NATO, and is not going to in any foreseeable future.",
+   "quoteProb": 0.24654046329506016,
+   "supQuote": "Comment on “You've just been fucked by psyops [video]”. > But the issue here is that Russia's actions if Ukraine joins NATO were very easy to predict.Ukraine has not joined NATO, and is not going to in any foreseeable future.",
+   "refQuote": "Comment on “You've just been fucked by psyops [video]”. > But the issue here is that Russia's actions if Ukraine joins NATO were very easy to predict.Ukraine has not joined NATO, and is not going to in any foreseeable future.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “You've just been fucked by psyops [video]”",
+   "url": "https://news.ycombinator.com/item?id=38805573",
+   "date": "2023-12-29T14:53:57Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.496387332297856,
+   "allSents": [
+    {
+     "text": "Comment on “You've just been fucked by psyops [video]”. > But the issue here is that Russia's actions if Ukraine joins NATO were very easy to predict.Ukraine has not joined NATO, and is not going to in any foreseeable future.",
+     "entail": 0.0012371917031191117,
+     "contradict": 0.9682513679116136,
+     "sim": 0.496387332297856
+    },
+    {
+     "text": "At Russia's request, Ukraine and Georgia were denied entry into NATO already in 2008.",
+     "entail": 0.000487391990251198,
+     "contradict": 0.29552043770326963,
+     "sim": 0.40347977942052465
+    }
+   ]
+  },
+  {
+   "support": 0.000022196846536989178,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Comment on “Anduril announces Roadrunner, jet-powered VTOL drone”. > But none of that even addresses my argument, Russia opposed NATO expansion, Russia threatened severe consequences, NATO gave no signs that Ukraine would not be allowed to join NATO or entered any kind of negotiations, Russia delivered on its promise.",
+   "quoteProb": 0.000029595795382652235,
+   "supQuote": "Comment on “Anduril announces Roadrunner, jet-powered VTOL drone”. > But none of that even addresses my argument, Russia opposed NATO expansion, Russia threatened severe consequences, NATO gave no signs that Ukraine would not be allowed to join NATO or entered any kind of negotiations, Russia delivered on its promise.",
+   "refQuote": "Comment on “Anduril announces Roadrunner, jet-powered VTOL drone”. > But none of that even addresses my argument, Russia opposed NATO expansion, Russia threatened severe consequences, NATO gave no signs that Ukraine would not be allowed to join NATO or entered any kind of negotiations, Russia delivered on its promise.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Anduril announces Roadrunner, jet-powered VTOL drone”",
+   "url": "https://news.ycombinator.com/item?id=38486510",
+   "date": "2023-12-01T13:40:14Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.41192090430456174,
+   "allSents": [
+    {
+     "text": "Comment on “Anduril announces Roadrunner, jet-powered VTOL drone”. > But none of that even addresses my argument, Russia opposed NATO expansion, Russia threatened severe consequences, NATO gave no signs that Ukraine would not be allowed to join NATO or entered any kind of negotiations, Russia delivered on its promise.",
+     "entail": 0.0000925522220204763,
+     "contradict": 0.9927184351764315,
+     "sim": 0.41192090430456174
+    },
+    {
+     "text": "The outcome was rather predictable, at least ignoring that Russia did not react as strongly to previous NATO expansions.Oh, so we're supposed to just listen and obey every dictator out there now?",
+     "entail": 0.0010376156500262134,
+     "contradict": 0.05679513429170254,
+     "sim": 0.3779158456048739
+    }
+   ]
+  },
+  {
+   "support": 0.13075919043417175,
+   "refute": 0.047991133314141496,
+   "stance": "neutral",
+   "quote": "Russia is busy with Ukraine so can't deal with Finland however they have been talking tough and posturing.NATO members are NATO members, attacking them after they've joined NATO an orginisation basically created to fight Russia would mean you go to war with all NATO members.Russia's preference methodogly of defence is creating distance.",
+   "quoteProb": 0.13350976250443286,
+   "supQuote": "Russia is busy with Ukraine so can't deal with Finland however they have been talking tough and posturing.NATO members are NATO members, attacking them after they've joined NATO an orginisation basically created to fight Russia would mean you go to war with all NATO members.Russia's preference methodogly of defence is creating distance.",
+   "refQuote": "Finland is further away but they're still not happy about it.NATO expanding into that region was w…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “CERN drafts plans to idle accelerators due to Europe’s energy crunch”",
+   "url": "https://news.ycombinator.com/item?id=32741000",
+   "date": "2022-09-06T18:20:50Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6773364951513332,
+   "allSents": [
+    {
+     "text": "Finland is further away but they're still not happy about it.NATO expanding into that region was w…",
+     "entail": 0.12250747422338847,
+     "contradict": 0.06017786206950584,
+     "sim": 0.6773364951513332
+    },
+    {
+     "text": "Russia is busy with Ukraine so can't deal with Finland however they have been talking tough and posturing.NATO members are NATO members, attacking them after they've joined NATO an orginisation basically created to fight Russia would mean you go to war with all NATO members.Russia's preference methodogly of defence is creating distance.",
+     "entail": 0.13350976250443286,
+     "contradict": 0.04415323126489083,
+     "sim": 0.6721101927554778
+    },
+    {
+     "text": "With Ukraine, NATO would have been extremely close to Moscow.",
+     "entail": 0.001506137088323654,
+     "contradict": 0.2976567174872469,
+     "sim": 0.4271809799108863
+    }
+   ]
+  },
+  {
+   "support": 0.016933019172602315,
+   "refute": 0.2101849872376135,
+   "stance": "neutral",
+   "quote": "Ukraine has flirted with NATO since it split from the Soviet Union, but it wasn’t until the annexation of Crimea and the Donbas war that it began seriously pursuing membership.",
+   "quoteProb": 0.2666993790498573,
+   "supQuote": "Now Finland and Sweden have joined, and whatever’s left of Ukraine after the war will probably join too.",
+   "refQuote": "Ukraine has flirted with NATO since it split from the Soviet Union, but it wasn’t until the annexation of Crimea and the Donbas war that it began seriously pursuing membership.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Portugal's democracy turns 50”",
+   "url": "https://news.ycombinator.com/item?id=40182148",
+   "date": "2024-04-27T18:14:58Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6005589190944509,
+   "allSents": [
+    {
+     "text": "Now Finland and Sweden have joined, and whatever’s left of Ukraine after the war will probably join too.",
+     "entail": 0.02599104391640361,
+     "contradict": 0.017630053454272775,
+     "sim": 0.6005589190944509
+    },
+    {
+     "text": "If Russia doesn’t want countries to join NATO, it should stop giving them reasons to.> It was written by William J Burns - the current head of the CIAWhen Burns joined the CIA in March 2021, Russia was already buildin…",
+     "entail": 0.0010986387897215452,
+     "contradict": 0.09645857457016926,
+     "sim": 0.5464018631272133
+    },
+    {
+     "text": "Ukraine has flirted with NATO since it split from the Soviet Union, but it wasn’t until the annexation of Crimea and the Donbas war that it began seriously pursuing membership.",
+     "entail": 0.00047789615853485403,
+     "contradict": 0.9333351101675083,
+     "sim": 0.5057246372105273
+    }
+   ]
+  },
+  {
+   "support": 0.00019749610434433758,
+   "refute": 0.041031355753418396,
+   "stance": "neutral",
+   "quote": "Only 1 of those countries was considered for NATO membership after the conflict kept going since 91 (considered membership in 2008).> What evidence do you have to the contrary?- Russia invading the North Caucasus (Chechnya, Dagestan, ...), without NATO having anything to do with it. *Please answer why they invaded.*- Russia kept at…",
+   "quoteProb": 0.054708474337891194,
+   "supQuote": "Only 1 of those countries was considered for NATO membership after the conflict kept going since 91 (considered membership in 2008).> What evidence do you have to the contrary?- Russia invading the North Caucasus (Chechnya, Dagestan, ...), without NATO having anything to do with it. *Please answer why they invaded.*- Russia kept at…",
+   "refQuote": "Only 1 of those countries was considered for NATO membership after the conflict kept going since 91 (considered membership in 2008).> What evidence do you have to the contrary?- Russia invading the North Caucasus (Chechnya, Dagestan, ...), without NATO having anything to do with it. *Please answer why they invaded.*- Russia kept at…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Anduril announces Roadrunner, jet-powered VTOL drone”",
+   "url": "https://news.ycombinator.com/item?id=38497154",
+   "date": "2023-12-02T08:54:17Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4373770331216165,
+   "allSents": [
+    {
+     "text": "Only 1 of those countries was considered for NATO membership after the conflict kept going since 91 (considered membership in 2008).> What evidence do you have to the contrary?- Russia invading the North Caucasus (Chechnya, Dagestan, ...), without NATO having anything to do with it. *Please answer why they invaded.*- Russia kept at…",
+     "entail": 0.0011181496474794409,
+     "contradict": 0.944496231692775,
+     "sim": 0.4373770331216165
+    }
+   ]
+  },
+  {
+   "support": 0.43452470326256043,
+   "refute": 0.09736546845617318,
+   "stance": "neutral",
+   "quote": "Vladimir Putin has vowed to create “problems” for Finland by placing troops near its border as punishment for joining Nato.",
+   "quoteProb": 0.5791836479302954,
+   "supQuote": "Vladimir Putin has vowed to create “problems” for Finland by placing troops near its border as punishment for joining Nato.",
+   "refQuote": "The Russian leader said his country had been at peace with Finland until the ...",
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Daily Telegraph",
+   "title": "Vladimir Putin to create 'problems' for Finland with new border troops",
+   "url": "https://www.telegraph.co.uk/world-news/2023/12/17/putin-threatens-finland-join-nato-new-military-unit/",
+   "date": "Sun, 17 Dec 2023 11:33:00 GMT",
+   "words": 0,
+   "maxSim": 0.5467294317394413,
+   "allSents": [
+    {
+     "text": "Vladimir Putin has vowed to create “problems” for Finland by placing troops near its border as punishment for joining Nato.",
+     "entail": 0.8216055755751094,
+     "contradict": 0.002013387144215766,
+     "sim": 0.5467294317394413
+    },
+    {
+     "text": "The Russian leader said his country had been at peace with Finland until the ...",
+     "entail": 0.0009778949789253611,
+     "contradict": 0.5107340625064432,
+     "sim": 0.49608878755583885
+    },
+    {
+     "text": "Vladimir Putin to create 'problems' for Finland with new border troops.",
+     "entail": 0.0002568847560350176,
+     "contradict": 0.964939202141421,
+     "sim": 0.4188224170780264
+    }
+   ]
+  },
+  {
+   "support": 0.015489147131632294,
+   "refute": 0.23457877858471335,
+   "stance": "neutral",
+   "quote": "UK troops join Nato exercise as Finland prepares for potential Russian invasion",
+   "quoteProb": 0.3127717047796178,
+   "supQuote": "UK troops join Nato exercise as Finland prepares for potential Russian invasion",
+   "refQuote": "UK troops join Nato exercise as Finland prepares for potential Russian invasion",
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "London Evening",
+   "title": "UK troops join Nato exercise as Finland prepares for potential Russian invasion",
+   "url": "https://www.standard.co.uk/news/politics/finland-russian-nato-soldiers-morocco-b1261486.html",
+   "date": "Sat, 06 Dec 2025 16:00:00 GMT",
+   "words": 504,
+   "maxSim": 0.6650445991835174,
+   "allSents": [
+    {
+     "text": "UK troops join Nato exercise as Finland prepares for potential Russian invasion",
+     "entail": 0.020652196175509726,
+     "contradict": 0.3829160558793363,
+     "sim": 0.6650445991835174
+    }
+   ]
+  },
+  {
+   "support": 0.010097758379922663,
+   "refute": 0.03670488796054104,
+   "stance": "neutral",
+   "quote": "British troops team up with Finland for epic arctic training.",
+   "quoteProb": 0.04893985061405472,
+   "supQuote": "British troops team up with Finland for epic arctic training.",
+   "refQuote": "British troops team up with Finland for epic arctic training.",
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The British Army",
+   "title": "British troops team up with Finland for epic arctic training",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb1Noc0FDSVlydHduT29laEMtX0ptdmgteUVtMjFaWWNyUEhfcC1Md3g1M1JnNGhZX1Qyc2tZakZXU2VDWnByN3VPVEFuUm5Hdm1aaUNmWlNvbjQ0TjFlTVRBQjVJTXV2OVRkUlBlNHV3SG9OVm9VOV9GLV9FZGdDcTNqT2NoNGdCQXIzMEx2TUtIZ1Rv?oc=5",
+   "date": "Wed, 10 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5161343431213646,
+   "allSents": [
+    {
+     "text": "British troops team up with Finland for epic arctic training.",
+     "entail": 0.021802584336714347,
+     "contradict": 0.15272331101988396,
+     "sim": 0.5161343431213646
+    }
+   ]
+  },
+  {
+   "support": 0.00028794477527112886,
+   "refute": 0.0022949552015179737,
+   "stance": "neutral",
+   "quote": "Finland plans to lift decades-old ban on hosting nuclear weapons.",
+   "quoteProb": 0.003059940268690632,
+   "supQuote": "Finland plans to lift decades-old ban on hosting nuclear weapons.",
+   "refQuote": "Finland plans to lift decades-old ban on hosting nuclear weapons.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Finland plans to lift decades-old ban on hosting nuclear weapons",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xUEktelV4MGV0QTY0VlRVV0tjdHZCNUQ3VFpDa293NGFNbllDZWo5QUFEN1JDRHB2SkVtZ3huM0pOQTc2eklfbVd0RVVJQ3hVN3YwRHAyM1NJemtf?oc=5",
+   "date": "Thu, 05 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44382618657640394,
+   "allSents": [
+    {
+     "text": "Finland plans to lift decades-old ban on hosting nuclear weapons.",
+     "entail": 0.0009342820779613543,
+     "contradict": 0.038528283897361265,
+     "sim": 0.44382618657640394
+    }
+   ]
+  },
+  {
+   "support": 0.0002990295172653652,
+   "refute": 0.0004118466934484908,
+   "stance": "neutral",
+   "quote": "All three countries are members of NATO, so an attack on any one of them could trigger Article ...",
+   "quoteProb": 0.0005491289245979878,
+   "supQuote": "All three countries are members of NATO, so an attack on any one of them could trigger Article ...",
+   "refQuote": "All three countries are members of NATO, so an attack on any one of them could trigger Article ...",
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "Putin’s horror plot to attack 3 NATO countries exposed by Kremlin insider",
+   "url": "https://www.express.co.uk/news/world/2267702/putins-horror-plot-attack-3",
+   "date": "Fri, 29 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4435689958195688,
+   "allSents": [
+    {
+     "text": "All three countries are members of NATO, so an attack on any one of them could trigger Article ...",
+     "entail": 0.0008615629597075123,
+     "contradict": 0.006989634969624683,
+     "sim": 0.4435689958195688
+    },
+    {
+     "text": "Putin’s horror plot to attack 3 NATO countries exposed by Kremlin insider.",
+     "entail": 0.0011532728454706732,
+     "contradict": 0.042986237783537946,
+     "sim": 0.3412392760972981
+    }
+   ]
+  },
+  {
+   "support": 0.07589973020966045,
+   "refute": 0.0019342286893805922,
+   "stance": "neutral",
+   "quote": "In Conversation with Minna Ålander | Finland’s History, Defense, and Path to NATO.",
+   "quoteProb": 0.10119964027954728,
+   "supQuote": "In Conversation with Minna Ålander | Finland’s History, Defense, and Path to NATO.",
+   "refQuote": "In Conversation with Minna Ålander | Finland’s History, Defense, and Path to NATO.",
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Foreign Policy Research Institute",
+   "title": "In Conversation with Minna Ålander | Finland’s History, Defense, and Path to NATO",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLW5yeHgwd0VtNmtscFZvdFl3TzNzVjVaV0lfcWhZRW5ESm1lZ29USndqdUVBYURUaE8xRnJxaVRucjVGSzFYeDNCa19LQUtqaUlnOWVaZHoxNW5FME1ESlpnRmtyOC11QTlXejRuZ0toNUYxVUpuS3E2WlZ4Ym9fYkNHZkdzUGw3aUFBdm4zd0lwRGpaT1pBaGl5UHdHTTY2MFkzNDlzbHJUZlRLSUcyVURXQno?oc=5",
+   "date": "Thu, 18 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6084396685488869,
+   "allSents": [
+    {
+     "text": "In Conversation with Minna Ålander | Finland’s History, Defense, and Path to NATO.",
+     "entail": 0.11483566385763895,
+     "contradict": 0.004105778160777852,
+     "sim": 0.6084396685488869
+    }
+   ]
+  },
+  {
+   "support": 0.00006696768600182357,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The exercise Avenger Triad 26 brought together 32 NATO countries, 4,000 personnel and more that 2 million simulated participants to test how the United States ...",
+   "quoteProb": 0.00007034614495761595,
+   "supQuote": "The exercise Avenger Triad 26 brought together 32 NATO countries, 4,000 personnel and more that 2 million simulated participants to test how the United States ...",
+   "refQuote": "The exercise Avenger Triad 26 brought together 32 NATO countries, 4,000 personnel and more that 2 million simulated participants to test how the United States ...",
+   "read": false,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Eurasia Review",
+   "title": "Exercise Avenger Triad 26 Enhances Security Along NATO’s Eastern Flank",
+   "url": "https://www.eurasiareview.com/21112026-exercise-avenger-triad-26-enhances-security-along-natos-eastern-flank/",
+   "date": "Tue, 29 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3689760930256856,
+   "allSents": [
+    {
+     "text": "The exercise Avenger Triad 26 brought together 32 NATO countries, 4,000 personnel and more that 2 million simulated participants to test how the United States ...",
+     "entail": 0.0003569519474812388,
+     "contradict": 0.026113702720446167,
+     "sim": 0.3689760930256856
+    },
+    {
+     "text": "Exercise Avenger Triad 26 Enhances Security Along NATO’s Eastern Flank.",
+     "entail": 0.0006555956883386709,
+     "contradict": 0.009814365761750517,
+     "sim": 0.33034081607135385
+    }
+   ]
+  },
+  {
+   "support": 0.00014469880475062968,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Ukraine war briefing: Russian cargo ship hit by drone in Baltic Sea as Finland PM says conflict ‘spilling over’.",
+   "quoteProb": 0.00019293173966750623,
+   "supQuote": "Ukraine war briefing: Russian cargo ship hit by drone in Baltic Sea as Finland PM says conflict ‘spilling over’.",
+   "refQuote": "Ukraine war briefing: Russian cargo ship hit by drone in Baltic Sea as Finland PM says conflict ‘spilling over’.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Ukraine war briefing: Russian cargo ship hit by drone in Baltic Sea as Finland PM says conflict ‘spilling over’",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNLXpOdWlXckdpLXNuT053QVpxMFlxNkVKbjRtY29vam5PSEgtdWw5VkI3T19HWkg0eGE2MUxrTUdkSlg0WGN1Z19NOHhQSDh2YVlmMHZoOTQ1UmFFQ2tqYkVrU0p2aGsxNkdydlVYOVJzTUFkVm5xcEJGMUt2ZGEwaDFzLXoxMkVibnZMcUx1MUhIZUJtS2MzTnNBbTl0Z0tfSkdoUWVaZ0V5VktzMU9OZEcweEZ2Y00xeFJDNmh2Yzg0QndsUm9NRklNWDVLSkJuU0thMnFCZmdPV2x4S0ZLdmtybVBRM3FGOHc?oc=5",
+   "date": "Mon, 23 Nov 2026 04:18:00 GMT",
+   "words": 0,
+   "maxSim": 0.3392239705307717,
+   "allSents": [
+    {
+     "text": "Ukraine war briefing: Russian cargo ship hit by drone in Baltic Sea as Finland PM says conflict ‘spilling over’.",
+     "entail": 0.0017215521011737474,
+     "contradict": 0.7333827894905363,
+     "sim": 0.3392239705307717
+    }
+   ]
+  },
+  {
+   "support": 0.00041254512591353253,
+   "refute": 0.00730895742033765,
+   "stance": "neutral",
+   "quote": "The transformation of Finland’s Baltic Sea strategy.",
+   "quoteProb": 0.009745276560450199,
+   "supQuote": "The transformation of Finland’s Baltic Sea strategy.",
+   "refQuote": "The transformation of Finland’s Baltic Sea strategy.",
+   "read": false,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Engelsberg Ideas",
+   "title": "The transformation of Finland’s Baltic Sea strategy",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSGhpcE9kSHRJTkM5dGdXUGs4Vmh3dVJfdVZXeEVOZ0tjSWNzNU1KQlZ5VHNnbFk1cWRreGF0THJab0tQenBwMW13S21VeWMwRzBYNkgzOVIwYVl0NEU3ckJEQWNTVDVkX190Z1JnVGNxdm9jaGhuRzRMTnVIdWIwVnljOGdDcmRYOUJBdjY3NA?oc=5",
+   "date": "Thu, 25 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45096077320695754,
+   "allSents": [
+    {
+     "text": "The transformation of Finland’s Baltic Sea strategy.",
+     "entail": 0.0012753051979650003,
+     "contradict": 0.09442861612635911,
+     "sim": 0.45096077320695754
+    }
+   ]
+  },
+  {
+   "support": 0.0008953812671555117,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "When innovation becomes security: Finland’s innovation ecosystem in transition.",
+   "quoteProb": 0.0011938416895406823,
+   "supQuote": "When innovation becomes security: Finland’s innovation ecosystem in transition.",
+   "refQuote": "When innovation becomes security: Finland’s innovation ecosystem in transition.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Atlantic Council",
+   "title": "When innovation becomes security: Finland’s innovation ecosystem in transition",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZkJkOC1yejd5LUtlUkF6MkUtOUNmSmtCejkwOVMyVFpZQ3BOSGNvYmFaZjNYa3BucDB1RkFBbTlLOEhtdjZmUm9VOVN4OHViWGtnZmFRQTFFNmhlbHdLSTBCUjFCRkVOZ0dGdTAxTmxsUjBGVVpVZTNsV3FXMnJDdWYzdXZlVHJ4LU9TdWtpY2gwa29DaTZINWcyTlVfSjF2M2k1SHh5VEdNMHB6TTRscTZjeWRJU1JTRHREVG5SMzJ4UThfdTZ6anZONVVRc0VWZ0plUDhWUWlfbkg2UGVTMw?oc=5",
+   "date": "Wed, 01 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4072120853054752,
+   "allSents": [
+    {
+     "text": "When innovation becomes security: Finland’s innovation ecosystem in transition.",
+     "entail": 0.003897364650157587,
+     "contradict": 0.09085798832602707,
+     "sim": 0.4072120853054752
+    }
+   ]
+  },
+  {
+   "support": 0.0006133465436075309,
+   "refute": 0.0028157912196766603,
+   "stance": "neutral",
+   "quote": "How Nato is preparing for war in the Arctic.",
+   "quoteProb": 0.0037543882929022138,
+   "supQuote": "How Nato is preparing for war in the Arctic.",
+   "refQuote": "How Nato is preparing for war in the Arctic.",
+   "read": false,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Financial Times",
+   "title": "How Nato is preparing for war in the Arctic",
+   "url": "https://www.ft.com/content/4130ee07-5586-47bc-8631-f0d055e63ce7",
+   "date": "Mon, 02 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.515141144556168,
+   "allSents": [
+    {
+     "text": "How Nato is preparing for war in the Arctic.",
+     "entail": 0.0013304214198884706,
+     "contradict": 0.011838374376563507,
+     "sim": 0.515141144556168
+    }
+   ]
+  },
+  {
+   "support": 0.18925681122537627,
+   "refute": 0.004074513214219284,
+   "stance": "neutral",
+   "quote": "Santa at war: ‘home’ town in Finland hosts Nato soldiers as Russian threat looms.",
+   "quoteProb": 0.25234241496716836,
+   "supQuote": "Santa at war: ‘home’ town in Finland hosts Nato soldiers as Russian threat looms.",
+   "refQuote": "Santa at war: ‘home’ town in Finland hosts Nato soldiers as Russian threat looms.",
+   "read": false,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Santa at war: ‘home’ town in Finland hosts Nato soldiers as Russian threat looms",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUHZrSkxYRHF2Mi1FRHlhN0gzS0JKQVZpaU81QXBVNklSdi0tOVFvNXowUmxDaGthREN6d3ZzMS11ZkkwVEhIRUJhX1MtTUFtSVBQR09xZXJ1T1p1c0k5a2dLeHNvMFhwR2p6UFBhalJuYkdoUEF6NTVqZUtObVNmMEhjcXp3cW5GZ2JkQ0Q5b3lFZ2xrTHc?oc=5",
+   "date": "Wed, 10 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5395709717897561,
+   "allSents": [
+    {
+     "text": "Santa at war: ‘home’ town in Finland hosts Nato soldiers as Russian threat looms.",
+     "entail": 0.3686583753394676,
+     "contradict": 0.0136304427512175,
+     "sim": 0.5395709717897561
+    }
+   ]
+  },
+  {
+   "support": 0.00064505026104062,
+   "refute": 0.0004609307980402589,
+   "stance": "neutral",
+   "quote": "NATO summits.",
+   "quoteProb": 0.0008600670147208267,
+   "supQuote": "NATO summits.",
+   "refQuote": "NATO summits.",
+   "read": false,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "North Atlantic Treaty Organization | NATO",
+   "title": "NATO summits",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VcGF4MENMR1BoZjIyZ2dESWx2TzVsS1hhMk5WVHRyTUFJajNqTFVzZkNYamtvbU1vR00tMEI4Yk5KN21VT0VkdkNrcmtvR3hfWk5vSS1QdXdiVTR1TzdTVjJqTzZGRzhpOFF6VTdIeEFSLTdRNXVF?oc=5",
+   "date": "Wed, 08 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.47585909347506694,
+   "allSents": [
+    {
+     "text": "NATO summits.",
+     "entail": 0.0017117309614413999,
+     "contradict": 0.0033006679440367084,
+     "sim": 0.47585909347506694
+    }
+   ]
+  },
+  {
+   "support": 0.9430742232471125,
+   "refute": 0.011091886266053761,
+   "stance": "supports",
+   "quote": "On April 4, 2023, Finland finally became the 31st country to join the North Atlantic Treaty Organization (NATO) after applying last May.",
+   "quoteProb": 0.9855180056812803,
+   "supQuote": "On April 4, 2023, Finland finally became the 31st country to join the North Atlantic Treaty Organization (NATO) after applying last May.",
+   "refQuote": "However, the annexation of Crimea by Russia in 2014, Russia’s invasion of Ukraine in 2022, and a declining Russian influence made the decision for the risk-averse Finns easy.What lies ahead?The continuation of the Ukraine invasion, a declining Russian might, and now a confirmed security umbrella by NATO gives the impression that Finland’s security concerns are mostly assuaged.",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Explained | On Finland’s journey to join NATO",
+   "url": "https://www.thehindu.com/news/international/explained-on-finlands-journey-to-join-nato/article66722064.ece",
+   "date": "Mon, 10 Apr 2023 10:17:00 GMT",
+   "words": 926,
+   "maxSim": 0.8456247092712119,
+   "allSents": [
+    {
+     "text": "On April 4, 2023, Finland finally became the 31st country to join the North Atlantic Treaty Organization (NATO) after applying last May.",
+     "entail": 0.9855180056812803,
+     "contradict": 0.0005887633872326716,
+     "sim": 0.8456247092712119
+    },
+    {
+     "text": "Explained | On Finland’s journey to join NATO",
+     "entail": 0.8157428759446093,
+     "contradict": 0.002225566236981309,
+     "sim": 0.7419846027916714
+    },
+    {
+     "text": "Military personnel raise the flag of Finland on the sidelines of a NATO foreign ministers meeting at NATO headquarters in Brussels on April 4. | Photo Credit: AP The story so far: On April 4, 2023, Finland finally became the 31st country to join the North Atlantic Treaty Organization (NATO) after applying last May.",
+     "entail": 0.04376764526638436,
+     "contradict": 0.0015684435024720463,
+     "sim": 0.7305251398739803
+    },
+    {
+     "text": "The Russian Foreign Ministry said that while it will respond with “military-technical measures”, the specifics of its actions will depend on the terms under which Finland joins NATO.",
+     "entail": 0.8262700923844012,
+     "contradict": 0.0015535161649336425,
+     "sim": 0.614605045065306
+    },
+    {
+     "text": "The Russian Foreign Ministry said that while it will respond with “military-technical measures”, the specifics of its actions will depend on the terms under which Finland joins NATO.",
+     "entail": 0.8262700923844012,
+     "contradict": 0.0015535161649336425,
+     "sim": 0.614605045065306
+    },
+    {
+     "text": "The move to join the security alliance was precipitated by the Russian invasion of Ukraine last year, Finland’s historical experience with Moscow, and the changing nature of international geopolitics with a declining Russian influence.What has been Russia’s response?The Kremlin spokesperson, Dmitry Peskov, responded to Finland joining NATO with “naturally, this forces us to take countermeasures to ensure our own tactical and strategic security”.",
+     "entail": 0.00791807931877853,
+     "contradict": 0.0037792773705478157,
+     "sim": 0.5916951892220828
+    },
+    {
+     "text": "However, the annexation of Crimea by Russia in 2014, Russia’s invasion of Ukraine in 2022, and a declining Russian influence made the decision for the risk-averse Finns easy.What lies ahead?The continuation of the Ukraine invasion, a declining Russian might, and now a confirmed security umbrella by NATO gives the impression that Finland’s security concerns are mostly assuaged.",
+     "entail": 0.07422131184312789,
+     "contradict": 0.0313367890714138,
+     "sim": 0.5544808452812311
+    }
+   ]
+  },
+  {
+   "support": 0.8945375513036945,
+   "refute": 0.012029987709140459,
+   "stance": "supports",
+   "quote": "‘Finland’s NATO membership can be viewed through the lens of ‘conventional deterrence’ | Photo Credit: AP On April 4, 2023, Finland joined the North Atlantic Treaty Organization (NATO), becoming its 31st member.",
+   "quoteProb": 0.9646833365276248,
+   "supQuote": "‘Finland’s NATO membership can be viewed through the lens of ‘conventional deterrence’ | Photo Credit: AP On April 4, 2023, Finland joined the North Atlantic Treaty Organization (NATO), becoming its 31st member.",
+   "refQuote": "Though they have blamed NATO for aggravating the tensions, this development must be seen as an independent decision of both Finland and Sweden, triggered largely by the Russia-Ukraine conflict.",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Finland’s journey, from neutral to NATO",
+   "url": "https://www.thehindu.com/opinion/op-ed/finlands-journey-from-neutral-to-nato/article66721378.ece",
+   "date": "Mon, 10 Apr 2023 22:18:00 GMT",
+   "words": 154,
+   "maxSim": 0.8818756984581457,
+   "allSents": [
+    {
+     "text": "‘Finland’s NATO membership can be viewed through the lens of ‘conventional deterrence’ | Photo Credit: AP On April 4, 2023, Finland joined the North Atlantic Treaty Organization (NATO), becoming its 31st member.",
+     "entail": 0.9646833365276248,
+     "contradict": 0.000399650886829229,
+     "sim": 0.8818756984581457
+    },
+    {
+     "text": "Finland’s journey, from neutral to NATO",
+     "entail": 0.6841001956319035,
+     "contradict": 0.0027052166539477613,
+     "sim": 0.7218381687979458
+    },
+    {
+     "text": "Though they have blamed NATO for aggravating the tensions, this development must be seen as an independent decision of both Finland and Sweden, triggered largely by the Russia-Ukraine conflict.",
+     "entail": 0.03450112297739093,
+     "contradict": 0.0252836035531257,
+     "sim": 0.5996212873184354
+    },
+    {
+     "text": "During the flag-raising ceremony in Brussels, the NATO Secretary-General, Jens Stoltenberg, said, “Finland is safer, and NATO is stronger with Finland as an ally.”As predicted, Russian authorities have signalled possible ‘countermeasures’ to the alleged ‘assault on its security and national interests’.",
+     "entail": 0.5983505473005373,
+     "contradict": 0.004876620220611857,
+     "sim": 0.5850261377033613
+    },
+    {
+     "text": "Undoubtedly, this is a significant event, given that NATO security guarantees will extend to this country which shares a 1,340 kilometre border with Russia.",
+     "entail": 0.0005268250091296541,
+     "contradict": 0.0018217318425959481,
+     "sim": 0.4300464578781936
+    },
+    {
+     "text": "This historical moment in NATO’s history was full of symbolism, since NATO had clearly scored an additional point against Russia.",
+     "entail": 0.0006272555124224775,
+     "contradict": 0.0017736518070657198,
+     "sim": 0.38834051840471007
+    }
+   ]
+  },
+  {
+   "support": 0.8251409568752995,
+   "refute": 0.05901533309556533,
+   "stance": "supports",
+   "quote": "BRUSSELS/HELSINKI: Finland will join NATO on Tuesday, marking the completion of a swift journey into the military alliance for the Nordic nation following Russia's invasion of Ukraine, officials said.",
+   "quoteProb": 0.8367689110815191,
+   "supQuote": "BRUSSELS/HELSINKI: Finland will join NATO on Tuesday, marking the completion of a swift journey into the military alliance for the Nordic nation following Russia's invasion of Ukraine, officials said.",
+   "refQuote": "Finland to join NATO on Tuesday, Sweden still waiting",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Finland to join NATO on Tuesday, Sweden still waiting",
+   "url": "https://timesofindia.indiatimes.com/world/europe/finland-to-join-nato-on-tuesday-sweden-still-waiting/articleshow/99217754.cms",
+   "date": "Mon, 03 Apr 2023 11:48:00 GMT",
+   "words": 410,
+   "maxSim": 0.716121116819023,
+   "allSents": [
+    {
+     "text": "BRUSSELS/HELSINKI: Finland will join NATO on Tuesday, marking the completion of a swift journey into the military alliance for the Nordic nation following Russia's invasion of Ukraine, officials said.",
+     "entail": 0.8367689110815191,
+     "contradict": 0.0007535475758548292,
+     "sim": 0.716121116819023
+    },
+    {
+     "text": "Finland to join NATO on Tuesday, Sweden still waiting",
+     "entail": 0.5051555628014879,
+     "contradict": 0.07834818238371334,
+     "sim": 0.7110800535702606
+    },
+    {
+     "text": "\"Tomorrow we will welcome Finland as the 31st member of NATO making Finland safer and our alliance stronger,\" NATO Secretary-General Jens Stoltenberg told reporters in Brussels, hailing the move as \"historic\".",
+     "entail": 0.7902570942566408,
+     "contradict": 0.00041025155098642883,
+     "sim": 0.6723819493127307
+    },
+    {
+     "text": "Russia's invasion of Ukraine in February last year pushed Finland and its neighbour Sweden to apply for NATO membership, abandoning decades of military non-alignment.",
+     "entail": 0.6420880086230096,
+     "contradict": 0.012551260869047709,
+     "sim": 0.6113449464228299
+    },
+    {
+     "text": "Finland has a 1,300-km (810-mile) border with Russia, meaning NATO's frontier with Russia will roughly double in length, and the move drew a pledge from Moscow that it will beef up its forces in border regions.",
+     "entail": 0.08955298552847357,
+     "contradict": 0.012791698770227398,
+     "sim": 0.5968567141921248
+    },
+    {
+     "text": "Grushko told state-owned news agency RIA reported: \"In the event that the forces and resources of other NATO members are deployed in Finland, we will take additional steps to reliably ensure Russia's military security.\"",
+     "entail": 0.2842632314772116,
+     "contradict": 0.009115709968922537,
+     "sim": 0.5797484109940142
+    },
+    {
+     "text": "It will be a good day for Finland's security, for Nordic security and for NATO as a whole,\" Stoltenberg said.Finnish President Sauli Niinisto will travel to Brussels to take part in the ceremony, his office said.",
+     "entail": 0.007563481035295711,
+     "contradict": 0.007573041354051564,
+     "sim": 0.5424669972039395
+    }
+   ]
+  },
+  {
+   "support": 0.7968497397949275,
+   "refute": 0.016078161937113363,
+   "stance": "supports",
+   "quote": "Finland's membership could help NATO to dominate the Baltic Sea and alleviate longstanding concerns about how to protect Estonia, Latvia and Lithuania from a possible attack by Russia.",
+   "quoteProb": 0.8294288282929225,
+   "supQuote": "Finland's membership could help NATO to dominate the Baltic Sea and alleviate longstanding concerns about how to protect Estonia, Latvia and Lithuania from a possible attack by Russia.",
+   "refQuote": "(Photo by Vesa Moilanen / Lehtikuva / AFP) / Finland OUT(AFP)Finland cleared the final hurdle before NATO entry this week, with Turkey ratifying itse membership on Friday.",
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Finland set to join NATO after clearing final hurdle - What comes next?",
+   "url": "https://www.livemint.com/news/world/finland-set-to-join-nato-after-clearing-final-hurdle-what-comes-next-11680271338690.html",
+   "date": "Fri, 31 Mar 2023 10:23:00 GMT",
+   "words": 565,
+   "maxSim": 0.7466634615491067,
+   "allSents": [
+    {
+     "text": "Finland set to join NATO after clearing final hurdle - What comes next?",
+     "entail": 0.806414879252231,
+     "contradict": 0.005848733000335818,
+     "sim": 0.7466634615491067
+    },
+    {
+     "text": "Finland received the green light to join NATO when Turkiye ratified the Nordic country's membership late Thursday, becoming the last country in the 30-member Western military alliance to sign off.Social Democratic Party SDP chair and Finnish Prime Minister Sanna Marin addresses supposters during her elections rally in Vantaa, Finland, on March 31, 2023, ahead of Finnish parliamentary elections on April 2.",
+     "entail": 0.6817603888701702,
+     "contradict": 0.004177084440468751,
+     "sim": 0.7319920686993201
+    },
+    {
+     "text": "Following this, NATO will send a letter invite to Finland.",
+     "entail": 0.10850565290357184,
+     "contradict": 0.006967574832802271,
+     "sim": 0.6814993688748652
+    },
+    {
+     "text": "Marin had played a prominent role - along with President Sauli Niinistö - in advocating for Finland's application to join NATO.\"Finland is now ready to join NATO.",
+     "entail": 0.07205170155147693,
+     "contradict": 0.006263604509305007,
+     "sim": 0.6472086135292582
+    },
+    {
+     "text": "Finland's membership could help NATO to dominate the Baltic Sea and alleviate longstanding concerns about how to protect Estonia, Latvia and Lithuania from a possible attack by Russia.",
+     "entail": 0.8432339410030207,
+     "contradict": 0.00026909367433120365,
+     "sim": 0.6442699300709042
+    },
+    {
+     "text": "(Photo by Vesa Moilanen / Lehtikuva / AFP) / Finland OUT(AFP)Finland cleared the final hurdle before NATO entry this week, with Turkey ratifying itse membership on Friday.",
+     "entail": 0.7473620847514586,
+     "contradict": 0.031456519532247575,
+     "sim": 0.6051420962752379
+    },
+    {
+     "text": "The latter will in turn send a signed acceptance document to the US State Department.The inclusion of Finland within the US-led alliance will effectively double NATO's border with Russia.",
+     "entail": 0.8072699878515921,
+     "contradict": 0.004329367449908648,
+     "sim": 0.6031072252004903
+    }
+   ]
+  },
+  {
+   "support": 0.6717197549000588,
+   "refute": 0.09332675082758862,
+   "stance": "supports",
+   "quote": "“In case of deployment of forces of other NATO members on the territory of Finland, we will take addition steps to ensure Russia’s military security.”The announcement of Finland's entry comes just after Finnish voters gave a boost to conservative parties in a weekend election, depriving left-wing Prime Minister Sanna Marin of another term.",
+   "quoteProb": 0.7741729542539288,
+   "supQuote": "“In case of deployment of forces of other NATO members on the territory of Finland, we will take addition steps to ensure Russia’s military security.”The announcement of Finland's entry comes just after Finnish voters gave a boost to conservative parties in a weekend election, depriving left-wing Prime Minister Sanna Marin of another term.",
+   "refQuote": "Finland to join NATO Tuesday, military alliance chief says",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Finland to join NATO Tuesday, military alliance chief says",
+   "url": "https://www.livemint.com/news/world/finland-to-join-nato-tuesday-military-alliance-chief-says-11680526814579.html",
+   "date": "Mon, 03 Apr 2023 06:03:00 GMT",
+   "words": 497,
+   "maxSim": 0.7359861778906214,
+   "allSents": [
+    {
+     "text": "Finland to join NATO Tuesday, military alliance chief says",
+     "entail": 0.23221333851241452,
+     "contradict": 0.11488757967394904,
+     "sim": 0.7359861778906214
+    },
+    {
+     "text": "“In case of deployment of forces of other NATO members on the territory of Finland, we will take addition steps to ensure Russia’s military security.”The announcement of Finland's entry comes just after Finnish voters gave a boost to conservative parties in a weekend election, depriving left-wing Prime Minister Sanna Marin of another term.",
+     "entail": 0.7966008477632496,
+     "contradict": 0.005476612236896357,
+     "sim": 0.6401459272227699
+    },
+    {
+     "text": "\"We seek to promote stability and security throughout the Euro-Atlantic region.”Russia’s Deputy Foreign Minister Alexander Grushko said that Moscow would respond to Finland becoming NATO’s member by bolstering its defenses if needed.“We will strengthen our military potential in the west and in the northwest,” Grushko said in remarks carried by the state RIA Novosti news agency.",
+     "entail": 0.050657554502062704,
+     "contradict": 0.0017817651589062795,
+     "sim": 0.6228591031876094
+    },
+    {
+     "text": "It will be a good day for Finland’s security, for Nordic security, and for NATO as a whole.”Stoltenberg said that Turkey, the last country to have ratified Finland’s membership, will hand its official texts to U.S.",
+     "entail": 0.4123243925248951,
+     "contradict": 0.04539845042263129,
+     "sim": 0.6092857400760185
+    },
+    {
+     "text": "“From tomorrow, Finland will be a full member of the alliance.”",
+     "entail": 0.0287799703254795,
+     "contradict": 0.002452795007197886,
+     "sim": 0.5943625282214585
+    },
+    {
+     "text": "Marin had championed her country's NATO accession.Fearing that they might be targeted after Russia invaded Ukraine a year ago, the Nordic neighbors Finland and Sweden abandoned their traditional positions of military non-alignment to seek protection under NATO’s security umbrella.All 30 allies signed Finland’s and Sweden’s accession protocols.",
+     "entail": 0.008960083216062719,
+     "contradict": 0.004353562678837204,
+     "sim": 0.5895557944304908
+    },
+    {
+     "text": "For Finland, the most important objective at the meeting will be to emphasize NATO’s support to Ukraine as Russia continues its illegal aggression,\" Haavisto said in a statement.",
+     "entail": 0.03955989091869393,
+     "contradict": 0.009193219926787363,
+     "sim": 0.5759188812139253
+    }
+   ]
+  },
+  {
+   "support": 0.7908119426513645,
+   "refute": 0.0046487731271974315,
+   "stance": "supports",
+   "quote": "'From tomorrow, Finland will be full member of NATO', says its chief Stoltenberg despite Russia's concerns",
+   "quoteProb": 0.8329156796134044,
+   "supQuote": "'From tomorrow, Finland will be full member of NATO', says its chief Stoltenberg despite Russia's concerns",
+   "refQuote": "For Finland, the most important objective at the meeting will be to emphasise NATO's support for Ukraine as Russia continues its illegal aggression.",
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "'From tomorrow, Finland will be full member of NATO', says its chief Stoltenberg despite Russia's concerns",
+   "url": "https://www.indiatvnews.com/news/world/finland-nato-member-from-tuesday-live-updates-chief-jens-stoltenberg-amid-russia-ukraine-war-vladimir-putin-concerns-over-expansion-sanna-marin-2023-04-03-860145",
+   "date": "Mon, 03 Apr 2023 08:36:00 GMT",
+   "words": 398,
+   "maxSim": 0.7141602316239318,
+   "allSents": [
+    {
+     "text": "Finland to join NATO: After a series of twists and turns, Finland is set to become the official member of the North Atlantic Treaty Organization (NATO) on Tuesday.",
+     "entail": 0.06570367992473512,
+     "contradict": 0.000654522463384779,
+     "sim": 0.7141602316239318
+    },
+    {
+     "text": "'From tomorrow, Finland will be full member of NATO', says its chief Stoltenberg despite Russia's concerns",
+     "entail": 0.8329156796134044,
+     "contradict": 0.0007176893142553334,
+     "sim": 0.663940044319915
+    },
+    {
+     "text": "“From tomorrow, Finland will be a full member of the alliance.”",
+     "entail": 0.023546947560661616,
+     "contradict": 0.0019211037190016737,
+     "sim": 0.5943625282214585
+    },
+    {
+     "text": "NATO Secretary-General Jens Stoltenberg, on Monday, confirmed Helsinki will become the 31st member of the world's biggest military alliance on Tuesday, and that he hopes its neighbour Sweden can join in the coming months.",
+     "entail": 0.8015572550504904,
+     "contradict": 0.0060486867479661996,
+     "sim": 0.5901542649042402
+    },
+    {
+     "text": "It will be a good day for Finland's security, for Nordic security, and for NATO as a whole.”",
+     "entail": 0.013886965216482606,
+     "contradict": 0.005049570820840242,
+     "sim": 0.5868824873588934
+    },
+    {
+     "text": "For Finland, the most important objective at the meeting will be to emphasise NATO's support for Ukraine as Russia continues its illegal aggression.",
+     "entail": 0.07296425566371453,
+     "contradict": 0.009566326344453762,
+     "sim": 0.5785184580995836
+    },
+    {
+     "text": "Fearing that they might be targeted after Russia invaded Ukraine a year ago, the Nordic neighbours Finland and Sweden abandoned their traditional positions of military non-alignment to seek protection under NATO's security umbrella.",
+     "entail": 0.8084308889894125,
+     "contradict": 0.002970467809226049,
+     "sim": 0.5515099844243735
+    }
+   ]
+  },
+  {
+   "support": 0.8121911666736998,
+   "refute": 0.2789476495910945,
+   "stance": "supports",
+   "quote": "Finland joins NATO as its 31st member",
+   "quoteProb": 0.8412368383916023,
+   "supQuote": "Finland joins NATO as its 31st member",
+   "refQuote": "\"My father was in the war with the Russians so this is like a personal thing to me.\"People in the Russian city of St Petersburg, only out 150 km (93 miles) from the Finnish border, said Finland could be making problems for itself by joining NATO.\"I don't think this is a very pleasant thing because we had good, neighbourly relations with Finland for quite a long time.",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Finland joins NATO as its 31st member",
+   "url": "https://www.hindustantimes.com/world-news/finland-joins-nato-as-its-31st-member-101680613320639.html",
+   "date": "Tue, 04 Apr 2023 08:56:00 GMT",
+   "words": 837,
+   "maxSim": 0.7483586845879501,
+   "allSents": [
+    {
+     "text": "Finland joins NATO as its 31st member",
+     "entail": 0.8412368383916023,
+     "contradict": 0.0003704477701798489,
+     "sim": 0.7483586845879501
+    },
+    {
+     "text": "In addition, Finland's ground, naval and air forces are all trained and equipped with one primary aim - to repel any Russian attack.On their way to work on Tuesday, Helsinki residents welcomed Finland's entry into NATO, saying they felt more secure.\"I feel it's a good thing that Finland is joining NATO.",
+     "entail": 0.5974260343667411,
+     "contradict": 0.0022459149840805405,
+     "sim": 0.6687236680217836
+    },
+    {
+     "text": "\"My father was in the war with the Russians so this is like a personal thing to me.\"People in the Russian city of St Petersburg, only out 150 km (93 miles) from the Finnish border, said Finland could be making problems for itself by joining NATO.\"I don't think this is a very pleasant thing because we had good, neighbourly relations with Finland for quite a long time.",
+     "entail": 0.006051372976564075,
+     "contradict": 0.4372338019889352,
+     "sim": 0.6540052163753329
+    },
+    {
+     "text": "Moscow would watch closely for any NATO military deployments in Finland, he said.Since the end of the Cold War three decades ago, Moscow has watched successive waves of NATO enlargement to the formerly communist east of Europe with consternation, and the issue was a bone of contention even before the invasion of Ukraine.NATO has repeatedly stressed that it is solely a defensive alliance and does not threaten Russia.",
+     "entail": 0.00496300559914898,
+     "contradict": 0.1360242756172321,
+     "sim": 0.6243180017692505
+    },
+    {
+     "text": "There is still significant work to be done to coordinate this with NATO, he said.\"It is a great day for Finland and I want to say that it is an important day for NATO,\" Niinisto said at a joint news conference with Stoltenberg.The Kremlin said Russia would be forced to take \"counter-measures\" to Finland's accession.",
+     "entail": 0.06972338970839821,
+     "contradict": 0.004071907388934673,
+     "sim": 0.6227783880575573
+    },
+    {
+     "text": "Moscow says the funnelling of heavy weaponry to Ukraine by NATO countries since the war began proves the West is bent on destroying Russia.Finland's accession brings NATO significant military capabilities developed over the years as it is one of the few European countries to have retained a conscription army through decades of peace, wary of Russia next door.",
+     "entail": 0.8414461866089487,
+     "contradict": 0.0010690310958915838,
+     "sim": 0.6015866695583864
+    },
+    {
+     "text": "Defence Minister Sergei Shoigu said the move raised the prospect of the conflict in Ukraine escalating further.Russia had said on Monday it would strengthen its military capacity in its western and northwestern regions in response to Finland joining NATO.The Ukrainian government also hailed Finland's move.",
+     "entail": 0.0011441187200821466,
+     "contradict": 0.029630893107086952,
+     "sim": 0.5277305689937448
+    }
+   ]
+  },
+  {
+   "support": 0.5543790564667445,
+   "refute": 0.06578153174691598,
+   "stance": "supports",
+   "quote": "In other words, the enlargement of NATO on its northern flank to include Finland and Sweden could start World War III.",
+   "quoteProb": 0.7129048678252536,
+   "supQuote": "In other words, the enlargement of NATO on its northern flank to include Finland and Sweden could start World War III.",
+   "refQuote": "Sweden will probably have to wait for a few more months before it becomes the 32nd member of NATO.",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Finland joined NATO today, but has the world become safer?",
+   "url": "https://timesofindia.indiatimes.com/blogs/mind-the-gap/finland-joined-nato-today-but-has-the-world-become-safer/",
+   "date": "Tue, 04 Apr 2023 04:27:00 GMT",
+   "words": 563,
+   "maxSim": 0.7740343200415354,
+   "allSents": [
+    {
+     "text": "Finland joined NATO today, but has the world become safer?",
+     "entail": 0.8441530142821788,
+     "contradict": 0.00038680805404287124,
+     "sim": 0.7740343200415354
+    },
+    {
+     "text": "In other words, the enlargement of NATO on its northern flank to include Finland and Sweden could start World War III.",
+     "entail": 0.7129048678252536,
+     "contradict": 0.0029185139486228133,
+     "sim": 0.6999003459682236
+    },
+    {
+     "text": "Finland will join the the military alliance, ending its policy of military neutrality that had brought peace and prosperity for its people.",
+     "entail": 0.08770241118943871,
+     "contradict": 0.0039835847159890095,
+     "sim": 0.6144790144634836
+    },
+    {
+     "text": "Finland and Sweden were already de facto part of the military cooperation.",
+     "entail": 0.005306725725883872,
+     "contradict": 0.014594981668161302,
+     "sim": 0.5706301486994935
+    },
+    {
+     "text": "But one thing is sure that with the sudden piling up of nuclear weapons pointing at Finland and Sweden in future and on the other hand, if NATO also adjusts its weapon systems to bring lethal weapons at the 1,340 kms long border between Russia and Finland, the title of the most dangerous border could easily be awarded to them.",
+     "entail": 0.04679291067427159,
+     "contradict": 0.015869595900480146,
+     "sim": 0.5604086029304247
+    },
+    {
+     "text": "Sweden will probably have to wait for a few more months before it becomes the 32nd member of NATO.",
+     "entail": 0.004083543866159083,
+     "contradict": 0.1876202704201616,
+     "sim": 0.5562852214476558
+    },
+    {
+     "text": "There are many who celebrate the joining of Finland as a historical moment as a strenthening of the Western alliance.",
+     "entail": 0.09174276294730056,
+     "contradict": 0.006825009080762112,
+     "sim": 0.5321431127415451
+    }
+   ]
+  },
+  {
+   "support": 0.6841113040870187,
+   "refute": 0.0015619682888369578,
+   "stance": "supports",
+   "quote": "NATO Secretary-General Jens Stoltenberg has announced that Finland will become the 31st member of NATO on April 4, adding it will be a good day for Finland as well Nordic countries’ security, and for ...",
+   "quoteProb": 0.8282334608643064,
+   "supQuote": "NATO Secretary-General Jens Stoltenberg has announced that Finland will become the 31st member of NATO on April 4, adding it will be a good day for Finland as well Nordic countries’ security, and for ...",
+   "refQuote": "Finland to join NATO military alliance, says NATO Secretary General Jens Stoltenberg.",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Zee Business",
+   "title": "Finland to join NATO military alliance, says NATO Secretary General Jens Stoltenberg",
+   "url": "https://www.zeebiz.com/world/video-gallery-finland-to-join-nato-military-alliance-says-nato-secretary-general-jens-stoltenberg-228994",
+   "date": "Tue, 04 Apr 2023 00:04:00 GMT",
+   "words": 0,
+   "maxSim": 0.7014222932258284,
+   "allSents": [
+    {
+     "text": "Finland to join NATO military alliance, says NATO Secretary General Jens Stoltenberg.",
+     "entail": 0.2517448337551557,
+     "contradict": 0.0017148006802344313,
+     "sim": 0.7014222932258284
+    },
+    {
+     "text": "NATO Secretary-General Jens Stoltenberg has announced that Finland will become the 31st member of NATO on April 4, adding it will be a good day for Finland as well Nordic countries’ security, and for ...",
+     "entail": 0.8282334608643064,
+     "contradict": 0.0015718328724747103,
+     "sim": 0.6914108697589035
+    }
+   ]
+  },
+  {
+   "support": 0.8380142772149468,
+   "refute": 0.0039054163102899735,
+   "stance": "supports",
+   "quote": "The Geopolitical Fallout Of Finland Joining NATO And How Russia Could Respond To It",
+   "quoteProb": 0.838150392906623,
+   "supQuote": "The Geopolitical Fallout Of Finland Joining NATO And How Russia Could Respond To It",
+   "refQuote": "This question requires an in-depth analysis.The geopolitical context of Finland-NATO relationshipAfter maintaining its neutral position for a long time, Finland joined NATO quite hurriedly.",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "The Geopolitical Fallout Of Finland Joining NATO And How Russia Could Respond To It",
+   "url": "https://www.outlookindia.com/international/the-geopolitical-fallout-of-finland-joining-nato-and-how-russia-could-respond-to-it-news-284173",
+   "date": "Sat, 06 May 2023 03:38:00 GMT",
+   "words": 1433,
+   "maxSim": 0.7716065352491985,
+   "allSents": [
+    {
+     "text": "This question requires an in-depth analysis.The geopolitical context of Finland-NATO relationshipAfter maintaining its neutral position for a long time, Finland joined NATO quite hurriedly.",
+     "entail": 0.040401984413477796,
+     "contradict": 0.004917421682752858,
+     "sim": 0.7716065352491985
+    },
+    {
+     "text": "However, it is necessary to look at strategic developments that have taken place in the past one month since Finland joined NATO.",
+     "entail": 0.8079876029573863,
+     "contradict": 0.0008694001929013208,
+     "sim": 0.7443746123078059
+    },
+    {
+     "text": "The question that arises is whether Finland is aggravating its security by joining NATO?",
+     "entail": 0.5086400988630563,
+     "contradict": 0.011174995533364965,
+     "sim": 0.7184296936623472
+    },
+    {
+     "text": "The Geopolitical Fallout Of Finland Joining NATO And How Russia Could Respond To It",
+     "entail": 0.838150392906623,
+     "contradict": 0.0004795994472340411,
+     "sim": 0.7115799308227234
+    },
+    {
+     "text": "Though a European country joining NATO is an expected geopolitical move, what raises apprehensions is the timing of Finland’s admission after maintaining neutrality even during the height of the Cold War.",
+     "entail": 0.8376059301399182,
+     "contradict": 0.0008939839681079124,
+     "sim": 0.690746727696733
+    },
+    {
+     "text": "Will Finnish policymakers emulate the Baltic countries who have joined NATO as its frontline ally against Russia?",
+     "entail": 0.42887156534194004,
+     "contradict": 0.04338844400977616,
+     "sim": 0.6840108023260523
+    },
+    {
+     "text": "The Finland government further said “NATO membership will strengthen stability and security in Finland and throughout the Baltic Sea region and Northern Europe”.",
+     "entail": 0.8209775822616513,
+     "contradict": 0.0008398274429848761,
+     "sim": 0.6749311748907617
+    }
+   ]
+  },
+  {
+   "support": 0.8452588369611416,
+   "refute": 0.00957088821402793,
+   "stance": "supports",
+   "quote": "Finland Officially Joins NATO, Dealing Major Blow to Russia",
+   "quoteProb": 0.8454379709705939,
+   "supQuote": "Finland Officially Joins NATO, Dealing Major Blow to Russia",
+   "refQuote": "“We will closely monitor what will be going on in Finland and how NATO will use the territory of Finland for the deployment of weapons, equipment and infrastructure next to our border that would potentially threaten us.",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NBC 6 South Florida",
+   "title": "Finland Officially Joins NATO, Dealing Major Blow to Russia",
+   "url": "https://www.nbcmiami.com/news/national-international/finland-officially-joins-nato-on-tuesday-dealing-major-blow-to-russia/3007513/?os=roku",
+   "date": "Tue, 04 Apr 2023 03:21:00 GMT",
+   "words": 618,
+   "maxSim": 0.8051422083564459,
+   "allSents": [
+    {
+     "text": "Finland officially joined NATO on Tuesday, a historic realignment triggered by Russia's invasion of Ukraine, but the head of the military alliance said no more troops would be sent to the Nordic country unless it asked for help.",
+     "entail": 0.8447214349327845,
+     "contradict": 0.00039263582061696046,
+     "sim": 0.8051422083564459
+    },
+    {
+     "text": "Finland Officially Joins NATO, Dealing Major Blow to Russia",
+     "entail": 0.8454379709705939,
+     "contradict": 0.00035981308057763474,
+     "sim": 0.7418720610749525
+    },
+    {
+     "text": "Finland officially became the 31st member of NATO and takes its place among the ranks of the world’s biggest security alliance.",
+     "entail": 0.8439823529014671,
+     "contradict": 0.0002987640167505352,
+     "sim": 0.716922570949057
+    },
+    {
+     "text": "“By (Finland) become a full-fledged member, we are removing the room for miscalculation in Moscow about NATO’s readiness to protect Finland, and that makes Finland safer and stronger, and all of us safer,” Stoltenberg said.",
+     "entail": 0.7985659134759143,
+     "contradict": 0.0005491461058403271,
+     "sim": 0.6548109140255254
+    },
+    {
+     "text": "Stoltenberg said that once it joins, Finland will benefit from NATO’s “iron-clad security guarantee,” under which all member countries vow to come to the defense of any ally that comes under attack.",
+     "entail": 0.8042326405391464,
+     "contradict": 0.0010674605474363487,
+     "sim": 0.6540776287802952
+    },
+    {
+     "text": "“There will be no NATO troops in Finland without the consent of Finland,” NATO Secretary-General Jens Stoltenberg told reporters at the alliance's headquarters in Brussels a few hours before the country joins.",
+     "entail": 0.08963564818150593,
+     "contradict": 0.0077632731693390794,
+     "sim": 0.6447302442295295
+    },
+    {
+     "text": "“We will closely monitor what will be going on in Finland and how NATO will use the territory of Finland for the deployment of weapons, equipment and infrastructure next to our border that would potentially threaten us.",
+     "entail": 0.15839513473246022,
+     "contradict": 0.015264199910728285,
+     "sim": 0.6327073727727547
+    }
+   ]
+  },
+  {
+   "support": 0.844594015378053,
+   "refute": 0.0035968580550371117,
+   "stance": "supports",
+   "quote": "\"Finland has today become a member of the defence alliance NATO.",
+   "quoteProb": 0.8452625766228121,
+   "supQuote": "\"Finland has today become a member of the defence alliance NATO.",
+   "refQuote": "Earlier, it had also warned it would bolster forces near Finland if NATO sends any additional troops or equipment to what is its 31st member country.",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "It's official! Finland joins NATO, ignoring threats posed by Russia amid Ukraine war",
+   "url": "https://www.indiatvnews.com/news/world/finland-joins-nato-ignoring-updates-threats-posed-by-russia-ukraine-war-jens-stoltenberg-vladimir-putin-replies-to-nato-pekka-haavisto-sauli-niinisto-2023-04-04-860436",
+   "date": "Tue, 04 Apr 2023 08:00:00 GMT",
+   "words": 481,
+   "maxSim": 0.8120125682620875,
+   "allSents": [
+    {
+     "text": "Brussels: Finland joined NATO: In a major development, after a year of twists and turns, Finland has officially joined the NATO military alliance, ignoring the threats posed by Russia.",
+     "entail": 0.013547889727214154,
+     "contradict": 0.0003682128586834606,
+     "sim": 0.8120125682620875
+    },
+    {
+     "text": "\"Finland has today become a member of the defence alliance NATO.",
+     "entail": 0.8452625766228121,
+     "contradict": 0.00030321634805824675,
+     "sim": 0.7342112265917153
+    },
+    {
+     "text": "It's official! Finland joins NATO, ignoring threats posed by Russia amid Ukraine war",
+     "entail": 0.8425883316437756,
+     "contradict": 0.0002559992176537207,
+     "sim": 0.7024560722797079
+    },
+    {
+     "text": "In the future, Finland will make a contribution to NATO's collective deterrence and defence,\" he argued.",
+     "entail": 0.08024504243125519,
+     "contradict": 0.0014914627427913792,
+     "sim": 0.6678629805061239
+    },
+    {
+     "text": "Earlier, it had also warned it would bolster forces near Finland if NATO sends any additional troops or equipment to what is its 31st member country.",
+     "entail": 0.24807055505270703,
+     "contradict": 0.005105292362560132,
+     "sim": 0.6664202102733913
+    },
+    {
+     "text": "Kremlin spokesman Dmitry Peskov said Finland’s membership reflects the alliance’s anti-Russian course and warned that Moscow will respond depending on what weapons NATO allies place there.",
+     "entail": 0.696432586901232,
+     "contradict": 0.003074015485105558,
+     "sim": 0.5829499450527237
+    },
+    {
+     "text": "NATO Secretary-General Jens Stoltenberg said no more troops would be sent to Finland unless it asked for help.",
+     "entail": 0.12522278577354753,
+     "contradict": 0.005184469959480803,
+     "sim": 0.5245599680996516
+    }
+   ]
+  },
+  {
+   "support": 0.4627127077184293,
+   "refute": 0.011350950748785147,
+   "stance": "supports",
+   "quote": "Turkey, Hungary put Finland on course to join NATO",
+   "quoteProb": 0.6169502769579057,
+   "supQuote": "Turkey, Hungary put Finland on course to join NATO",
+   "refQuote": "Turkey, Hungary put Finland on course to join NATO",
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "Turkey, Hungary put Finland on course to join NATO",
+   "url": "https://www.newindianexpress.com/world/2023/mar/18/turkey-hungary-put-finland-on-course-to-join-nato-2557268.html",
+   "date": "Sat, 18 Mar 2023 01:14:00 GMT",
+   "words": 706,
+   "maxSim": 0.7309680528076091,
+   "allSents": [
+    {
+     "text": "Turkey, Hungary put Finland on course to join NATO",
+     "entail": 0.6169502769579057,
+     "contradict": 0.015134600998380196,
+     "sim": 0.7309680528076091
+    }
+   ]
+  },
+  {
+   "support": 0.33336356375064574,
+   "refute": 0.013811596945299407,
+   "stance": "neutral",
+   "quote": "Finland and Sweden dropped decades of military non-alignment and applied to join the US-led defence alliance in response to Russia's invasion of Ukraine.",
+   "quoteProb": 0.3747706103999672,
+   "supQuote": "Finland and Sweden dropped decades of military non-alignment and applied to join the US-led defence alliance in response to Russia's invasion of Ukraine.",
+   "refQuote": "Finland wants to join Nato alongside Sweden: PM Marin",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Finland wants to join Nato alongside Sweden: PM Marin",
+   "url": "https://timesofindia.indiatimes.com/world/europe/finland-wants-to-join-nato-alongside-sweden-pm-marin/articleshow/98043128.cms",
+   "date": "Sat, 18 Feb 2023 09:43:00 GMT",
+   "words": 269,
+   "maxSim": 0.6978787115414975,
+   "allSents": [
+    {
+     "text": "(Reuters)MUNICH: Finland still wants to join NATO together with Sweden despite Turkey's objections to its neighbour's membership bid, Finnish Prime Minister Sanna Marin said on Saturday.",
+     "entail": 0.17974942781453337,
+     "contradict": 0.007549611226537816,
+     "sim": 0.6978787115414975
+    },
+    {
+     "text": "Finland wants to join Nato alongside Sweden: PM Marin",
+     "entail": 0.04870956132788005,
+     "contradict": 0.015672677857817285,
+     "sim": 0.6965498583877578
+    },
+    {
+     "text": "During a visit to Turkey on Thursday, NATO chief Jens Stoltenberg said it was time to ratify Sweden and Finland's bids to join the alliance.",
+     "entail": 0.2094043788624511,
+     "contradict": 0.006219430673587193,
+     "sim": 0.5927469268901093
+    },
+    {
+     "text": "Turkey has signalled it is ready to receive Finland into the alliance -- but not Sweden.",
+     "entail": 0.2828500749616589,
+     "contradict": 0.004307180073175054,
+     "sim": 0.5587938091968367
+    },
+    {
+     "text": "\"We have sent a very clear signal and a very clear message to Turkey and also to Hungary... that we want to enter NATO together and this is in the interest of everyone,\" Marin told the Munich Security Conference.",
+     "entail": 0.0021455693219772773,
+     "contradict": 0.053268173177087125,
+     "sim": 0.4870397649282706
+    },
+    {
+     "text": "Finland and Sweden dropped decades of military non-alignment and applied to join the US-led defence alliance in response to Russia's invasion of Ukraine.",
+     "entail": 0.7083830900728041,
+     "contradict": 0.00845778831345688,
+     "sim": 0.4851677651233989
+    },
+    {
+     "text": "\"I continue to believe that the time is now to ratify both Finland and Sweden,\" Stoltenberg said.",
+     "entail": 0.01416808566213574,
+     "contradict": 0.008599986618123862,
+     "sim": 0.4579015315544842
+    }
+   ]
+  },
+  {
+   "support": 0.00023063633622156143,
+   "refute": 0.003591449709316022,
+   "stance": "neutral",
+   "quote": "NATO Countries List 2026, Meaning, Full Form, 32 Members, Flags.",
+   "quoteProb": 0.004788599612421363,
+   "supQuote": "NATO Countries List 2026, Meaning, Full Form, 32 Members, Flags.",
+   "refQuote": "NATO Countries List 2026, Meaning, Full Form, 32 Members, Flags.",
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Vajiram & Ravi",
+   "title": "NATO Countries List 2026, Meaning, Full Form, 32 Members, Flags",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DYUN3TXpiZWtYOXBZcEVkeWJxRkRMZUl2c0dYQlFQdEJ0TVpYTkl4Y3RIZ2lJdFEtSjdUaXFKNWZjWE1sVGNUX1ZMX05ZRDBEeWZpODN6NzR6Y1NxUG9xUzlLTnNCVTJhZURpUHV4VTk?oc=5",
+   "date": "Tue, 08 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.46718483462161775,
+   "allSents": [
+    {
+     "text": "NATO Countries List 2026, Meaning, Full Form, 32 Members, Flags.",
+     "entail": 0.0006437802237285676,
+     "contradict": 0.030445796732076258,
+     "sim": 0.46718483462161775
+    }
+   ]
+  },
+  {
+   "support": 0.0002475036954014378,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Finland's parliament backs lifting total ban on nuclear weapons.",
+   "quoteProb": 0.0003300049272019171,
+   "supQuote": "Finland's parliament backs lifting total ban on nuclear weapons.",
+   "refQuote": "Finland's parliament backs lifting total ban on nuclear weapons.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Euronews.com",
+   "title": "Finland's parliament backs lifting total ban on nuclear weapons",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSnQ5LXhrM1lOUVZlQ194MnVUUTUxWTJMUEhOLWtZRVNMOTh3YmpBNjUyTFBSNUlDNzRMakhiUTREWmxMb2tLWE5rM2trX2ZLN2xrdnNmX1dMczY5elNtSS1nUE9KblBsdVFfY0hkMFFfcFNyYk5CajBwTlhLaVRveDduYU9ibzE0SG9xa3VZVjVjNmw2eU82eV9IOVJLQkNMLWd0dWZCeFJFaUJOOFVoTVB0WEk1VUhEX3c?oc=5",
+   "date": "Wed, 17 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4180301774159498,
+   "allSents": [
+    {
+     "text": "Finland's parliament backs lifting total ban on nuclear weapons.",
+     "entail": 0.0009785779115931658,
+     "contradict": 0.18038378194718005,
+     "sim": 0.4180301774159498
+    }
+   ]
+  },
+  {
+   "support": 0.014271601107997117,
+   "refute": 0.0025356663528420084,
+   "stance": "neutral",
+   "quote": "Military build-up along Nato's northern border: Russia expands bases near Finland, Norway",
+   "quoteProb": 0.01902880147732949,
+   "supQuote": "Military build-up along Nato's northern border: Russia expands bases near Finland, Norway",
+   "refQuote": "Military build-up along Nato's northern border: Russia expands bases near Finland, Norway",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Military build-up along Nato's northern border: Russia expands bases near Finland, Norway",
+   "url": "https://timesofindia.indiatimes.com/defence/international/military-build-up-along-natos-norther-border-russia-expands-bases-near-finland-norway/articleshow/131715613.cms",
+   "date": "Tue, 10 Mar 2026 07:00:00 GMT",
+   "words": 482,
+   "maxSim": 0.5924581606024426,
+   "allSents": [
+    {
+     "text": "Military build-up along Nato's northern border: Russia expands bases near Finland, Norway",
+     "entail": 0.022772763472717047,
+     "contradict": 0.005881232512243539,
+     "sim": 0.5924581606024426
+    }
+   ]
+  },
+  {
+   "support": 0.0000961538276498736,
+   "refute": 0.005626426276714985,
+   "stance": "neutral",
+   "quote": "INTERVIEW/ Finland eyes deeper defense, tech cooperation with Japan.",
+   "quoteProb": 0.007501901702286646,
+   "supQuote": "INTERVIEW/ Finland eyes deeper defense, tech cooperation with Japan.",
+   "refQuote": "INTERVIEW/ Finland eyes deeper defense, tech cooperation with Japan.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "朝日新聞",
+   "title": "INTERVIEW/ Finland eyes deeper defense, tech cooperation with Japan",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10d0lITXk5cE5IeDFFLXViTk5nTnJ1V3ZKQTEzOEJwMUdQb2pSLVM5ZXFYdEE1dHRsSE5SM2NzQUpFS1dLbjQ1SlNHRkVBcmNwanhLWkJ3?oc=5",
+   "date": "Wed, 07 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.42231657648396737,
+   "allSents": [
+    {
+     "text": "INTERVIEW/ Finland eyes deeper defense, tech cooperation with Japan.",
+     "entail": 0.00036684959247930914,
+     "contradict": 0.9715071038067585,
+     "sim": 0.42231657648396737
+    }
+   ]
+  },
+  {
+   "support": 0.000291406388490808,
+   "refute": 0.0007425733152584124,
+   "stance": "neutral",
+   "quote": "To Provide $20 Million for TNT Plant in Finland. ![](https://ikona.telesurenglish.net/content/uploads/2026/09/Finnish-military-1024x577.jpg.webp) The new factory will produce TNT to meet needs of Finland, NATO, and Ukraine. ----------------------------------------------------------------------------- On Tuesday, Defense Minister Antti Häkkänen announced that the United States will provide US$20 million to build a TNT explosives plant in Finland…",
+   "quoteProb": 0.0009900977536778832,
+   "supQuote": "To Provide $20 Million for TNT Plant in Finland. ![](https://ikona.telesurenglish.net/content/uploads/2026/09/Finnish-military-1024x577.jpg.webp) The new factory will produce TNT to meet needs of Finland, NATO, and Ukraine. ----------------------------------------------------------------------------- On Tuesday, Defense Minister Antti Häkkänen announced that the United States will provide US$20 million to build a TNT explosives plant in Finland…",
+   "refQuote": "To Provide $20 Million for TNT Plant in Finland. ![](https://ikona.telesurenglish.net/content/uploads/2026/09/Finnish-military-1024x577.jpg.webp) The new factory will produce TNT to meet needs of Finland, NATO, and Ukraine. ----------------------------------------------------------------------------- On Tuesday, Defense Minister Antti Häkkänen announced that the United States will provide US$20 million to build a TNT explosives plant in Finland…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!latam",
+   "title": "U.S. To Provide $20 Million for TNT Plant in Finland",
+   "url": "https://news.abolish.capital/post/78732",
+   "date": "2026-09-15T17:54:01.749393Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.4447100295420602,
+   "allSents": [
+    {
+     "text": "To Provide $20 Million for TNT Plant in Finland. ![](https://ikona.telesurenglish.net/content/uploads/2026/09/Finnish-military-1024x577.jpg.webp) The new factory will produce TNT to meet needs of Finland, NATO, and Ukraine. ----------------------------------------------------------------------------- On Tuesday, Defense Minister Antti Häkkänen announced that the United States will provide US$20 million to build a TNT explosives plant in Finland…",
+     "entail": 0.0009397389275140151,
+     "contradict": 0.012020597773781541,
+     "sim": 0.4447100295420602
+    }
+   ]
+  },
+  {
+   "support": 0.0008905966249922344,
+   "refute": 0.20499025393004355,
+   "stance": "neutral",
+   "quote": "How Finland Destroyed Itself For NATO. [![](https://worldbeyondwar.org/wp-content/uploads/2026/08/finland_nato.webp)](https://worldbeyondwar.org/how-finland-destroyed-itself-for-nato/finland_nato/) By [Nate Bear](https://substack.com/@donotpanic), Aug 18, 2026 Finland, often known as the happiest country in the world, now has the [highest unemployment rate in Europe](https://www.statista.com/statistics/1115276/unemployment-in-europe-b…",
+   "quoteProb": 0.2733203385733914,
+   "supQuote": "How Finland Destroyed Itself For NATO. [![](https://worldbeyondwar.org/wp-content/uploads/2026/08/finland_nato.webp)](https://worldbeyondwar.org/how-finland-destroyed-itself-for-nato/finland_nato/) By [Nate Bear](https://substack.com/@donotpanic), Aug 18, 2026 Finland, often known as the happiest country in the world, now has the [highest unemployment rate in Europe](https://www.statista.com/statistics/1115276/unemployment-in-europe-b…",
+   "refQuote": "How Finland Destroyed Itself For NATO. [![](https://worldbeyondwar.org/wp-content/uploads/2026/08/finland_nato.webp)](https://worldbeyondwar.org/how-finland-destroyed-itself-for-nato/finland_nato/) By [Nate Bear](https://substack.com/@donotpanic), Aug 18, 2026 Finland, often known as the happiest country in the world, now has the [highest unemployment rate in Europe](https://www.statista.com/statistics/1115276/unemployment-in-europe-b…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!pravda_news",
+   "title": "How Finland Destroyed Itself For NATO",
+   "url": "https://news.abolish.capital/post/72760",
+   "date": "2026-08-19T15:40:47.026076Z",
+   "score": 0,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.6263705108037829,
+   "allSents": [
+    {
+     "text": "How Finland Destroyed Itself For NATO. [![](https://worldbeyondwar.org/wp-content/uploads/2026/08/finland_nato.webp)](https://worldbeyondwar.org/how-finland-destroyed-itself-for-nato/finland_nato/) By [Nate Bear](https://substack.com/@donotpanic), Aug 18, 2026 Finland, often known as the happiest country in the world, now has the [highest unemployment rate in Europe](https://www.statista.com/statistics/1115276/unemployment-in-europe-b…",
+     "entail": 0.0012734353888350504,
+     "contradict": 0.39732470134737075,
+     "sim": 0.6263705108037829
+    }
+   ]
+  },
+  {
+   "support": 0.588601302479772,
+   "refute": 0.004629212338111215,
+   "stance": "supports",
+   "quote": "Russia Vows Response to NATO Military Expansion in Finland. ![NATO maintains a military presence in other countries on the European eastern flank, including Bulgaria, Estonia, Hungary, Latvia, Lithuania, Poland, Romania and Slovakia.",
+   "quoteProb": 0.784801736639696,
+   "supQuote": "Russia Vows Response to NATO Military Expansion in Finland. ![NATO maintains a military presence in other countries on the European eastern flank, including Bulgaria, Estonia, Hungary, Latvia, Lithuania, Poland, Romania and Slovakia.",
+   "refQuote": "Russia Vows Response to NATO Military Expansion in Finland. ![NATO maintains a military presence in other countries on the European eastern flank, including Bulgaria, Estonia, Hungary, Latvia, Lithuania, Poland, Romania and Slovakia.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!latam",
+   "title": "Russia Vows Response to NATO Military Expansion in Finland",
+   "url": "https://news.abolish.capital/post/70960",
+   "date": "2026-08-11T21:43:57.566120Z",
+   "score": 4,
+   "numComments": 2,
+   "words": 0,
+   "maxSim": 0.6856837747103204,
+   "allSents": [
+    {
+     "text": "Russia Vows Response to NATO Military Expansion in Finland. ![NATO maintains a military presence in other countries on the European eastern flank, including Bulgaria, Estonia, Hungary, Latvia, Lithuania, Poland, Romania and Slovakia.",
+     "entail": 0.784801736639696,
+     "contradict": 0.006969507028659955,
+     "sim": 0.6856837747103204
+    }
+   ]
+  },
+  {
+   "support": 0.8761281438965085,
+   "refute": 0.0032524057890479085,
+   "stance": "supports",
+   "quote": "Finland’s government has proposed an amendment to parliament that would lift restrictions on importing nuclear weapons, a move to align the country with NATO, an alliance it joined in 2023.",
+   "quoteProb": 0.9907803289614653,
+   "supQuote": "Finland’s government has proposed an amendment to parliament that would lift restrictions on importing nuclear weapons, a move to align the country with NATO, an alliance it joined in 2023.",
+   "refQuote": "“The Government proposes to remove the legal barriers on importing nuclear devices into Finland and on transporting, supplying or possessing them in Finland in the […] --- **From [News From Antiwar.com](https:…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!pravda_news",
+   "title": "Finland’s Government Proposes Lifting Nuclear Weapons Import Ban to Align With NATO",
+   "url": "https://news.abolish.capital/post/45478",
+   "date": "2026-04-28T06:21:02.300036Z",
+   "score": 4,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.7235393475060601,
+   "allSents": [
+    {
+     "text": "Finland’s government has proposed an amendment to parliament that would lift restrictions on importing nuclear weapons, a move to align the country with NATO, an alliance it joined in 2023.",
+     "entail": 0.9907803289614653,
+     "contradict": 0.00030359884366903587,
+     "sim": 0.7235393475060601
+    },
+    {
+     "text": "Finland’s Government Proposes Lifting Nuclear Weapons Import Ban to Align With NATO.",
+     "entail": 0.6443387907491456,
+     "contradict": 0.0020728951198864557,
+     "sim": 0.589071616857052
+    },
+    {
+     "text": "“The Government proposes to remove the legal barriers on importing nuclear devices into Finland and on transporting, supplying or possessing them in Finland in the […] --- **From [News From Antiwar.com](https:…",
+     "entail": 0.0004898577893013633,
+     "contradict": 0.0949608846068679,
+     "sim": 0.43246976314535535
+    }
+   ]
+  },
+  {
+   "support": 0.00019397623799435524,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "In Finnish border town, worry mounts over Russian military build-up. > Kuhmo (Finland) (AFP) – In a Finnish town a stone's throw from Russia, Moscow's reported military build-up on its side of the border is raising concerns about the Nordic country's security, locals told AFP. > Kuhmo (Finland) (AFP) – In a Finnish town a stone's throw from Russia, Moscow's reported military build-up on its side of the border is raising concerns about the Nordic…",
+   "quoteProb": 0.00025863498399247365,
+   "supQuote": "In Finnish border town, worry mounts over Russian military build-up. > Kuhmo (Finland) (AFP) – In a Finnish town a stone's throw from Russia, Moscow's reported military build-up on its side of the border is raising concerns about the Nordic country's security, locals told AFP. > Kuhmo (Finland) (AFP) – In a Finnish town a stone's throw from Russia, Moscow's reported military build-up on its side of the border is raising concerns about the Nordic…",
+   "refQuote": "In Finnish border town, worry mounts over Russian military build-up. > Kuhmo (Finland) (AFP) – In a Finnish town a stone's throw from Russia, Moscow's reported military build-up on its side of the border is raising concerns about the Nordic country's security, locals told AFP. > Kuhmo (Finland) (AFP) – In a Finnish town a stone's throw from Russia, Moscow's reported military build-up on its side of the border is raising concerns about the Nordic…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!WorldCultureMosaic",
+   "title": "In Finnish border town, worry mounts over Russian military build-up",
+   "url": "https://sh.itjust.works/post/41007527",
+   "date": "2025-06-26T14:25:55.796023Z",
+   "score": 2,
+   "numComments": 1,
+   "words": 0,
+   "maxSim": 0.35555723279876417,
+   "allSents": [
+    {
+     "text": "In Finnish border town, worry mounts over Russian military build-up. > Kuhmo (Finland) (AFP) – In a Finnish town a stone's throw from Russia, Moscow's reported military build-up on its side of the border is raising concerns about the Nordic country's security, locals told AFP. > Kuhmo (Finland) (AFP) – In a Finnish town a stone's throw from Russia, Moscow's reported military build-up on its side of the border is raising concerns about the Nordic…",
+     "entail": 0.0016293512084241057,
+     "contradict": 0.014296572751817118,
+     "sim": 0.35555723279876417
+    }
+   ]
+  },
+  {
+   "support": 0.00003340193783977087,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "A Russian military aircraft is suspected of violating Finland's airspace on June 10, the country's Defense Ministry said in a statement.",
+   "quoteProb": 0.00004453591711969449,
+   "supQuote": "A Russian military aircraft is suspected of violating Finland's airspace on June 10, the country's Defense Ministry said in a statement.",
+   "refQuote": "A Russian military aircraft is suspected of violating Finland's airspace on June 10, the country's Defense Ministry said in a statement.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!kyivindependent",
+   "title": "Russian jet suspected of violating Finnish airspace, Defense Ministry says",
+   "url": "https://rss.ponder.cat/post/203731",
+   "date": "2025-06-11T03:16:53.477876Z",
+   "score": 2,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.37427609611732027,
+   "allSents": [
+    {
+     "text": "A Russian military aircraft is suspected of violating Finland's airspace on June 10, the country's Defense Ministry said in a statement.",
+     "entail": 0.00020985985810660073,
+     "contradict": 0.9840545857109088,
+     "sim": 0.37427609611732027
+    }
+   ]
+  },
+  {
+   "support": 0.00003713941524839056,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Two Russian military aircraft are suspected of violating Finland's airspace, the country's defense ministry reported on May 23.",
+   "quoteProb": 0.000049519220331187416,
+   "supQuote": "Two Russian military aircraft are suspected of violating Finland's airspace, the country's defense ministry reported on May 23.",
+   "refQuote": "Two Russian military aircraft are suspected of violating Finland's airspace, the country's defense ministry reported on May 23.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!kyivindependent",
+   "title": "Russian jets violate Finnish airspace, defense ministry says",
+   "url": "https://rss.ponder.cat/post/189790",
+   "date": "2025-05-23T21:49:29.822617Z",
+   "score": 3,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.37600896134951173,
+   "allSents": [
+    {
+     "text": "Two Russian military aircraft are suspected of violating Finland's airspace, the country's defense ministry reported on May 23.",
+     "entail": 0.00022802215433808092,
+     "contradict": 0.9744241677157235,
+     "sim": 0.37600896134951173
+    }
+   ]
+  },
+  {
+   "support": 0.0002513013541277393,
+   "refute": 0.05206109774644956,
+   "stance": "neutral",
+   "quote": "The comments come after reports that [Finland expects a Russian military build-up](https://kyivindependent.com/finland-expecting-russian-military-build-up-at-border-after-ukraine-war-ends/) on its borders after the [war](https:…",
+   "quoteProb": 0.062472222329422754,
+   "supQuote": "The comments come after reports that [Finland expects a Russian military build-up](https://kyivindependent.com/finland-expecting-russian-military-build-up-at-border-after-ukraine-war-ends/) on its borders after the [war](https:…",
+   "refQuote": "The comments come after reports that [Finland expects a Russian military build-up](https://kyivindependent.com/finland-expecting-russian-military-build-up-at-border-after-ukraine-war-ends/) on its borders after the [war](https:…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!kyivindependent",
+   "title": "Finland ‘closely monitoring’ borders amid reports of Russian military preparations",
+   "url": "https://rss.ponder.cat/post/189185",
+   "date": "2025-05-23T11:19:18.265869Z",
+   "score": 5,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.4431594631043102,
+   "allSents": [
+    {
+     "text": "The comments come after reports that [Finland expects a Russian military build-up](https://kyivindependent.com/finland-expecting-russian-military-build-up-at-border-after-ukraine-war-ends/) on its borders after the [war](https:…",
+     "entail": 0.0006330599305179797,
+     "contradict": 0.8092444377667289,
+     "sim": 0.4431594631043102
+    },
+    {
+     "text": "Finland ‘closely monitoring’ borders amid reports of Russian military preparations.",
+     "entail": 0.000413846109344266,
+     "contradict": 0.3290743354727377,
+     "sim": 0.4389875554721788
+    },
+    {
+     "text": "Finland is \"closely monitoring and assessing Russia’s activities and intentions\" near the Finnish border, the country's Defense Minister Antti Hakkanen told AFP on May 22.",
+     "entail": 0.0007168281216615247,
+     "contradict": 0.06103059208112923,
+     "sim": 0.4115139516236251
+    }
+   ]
+  },
+  {
+   "support": 0.0002060920923810024,
+   "refute": 0.20505251352748632,
+   "stance": "neutral",
+   "quote": "Finland expecting further Russian military build-up at border after Ukraine war ends.",
+   "quoteProb": 0.2185505173873611,
+   "supQuote": "Maj Gen Sami Nurmi, the head of strategy of the Finnish defence forces said in [an interview](https://www.theguardian.com/world/2025/may/21/finland-expects-russia-to-build-up-troops-at-border-after-ukraine-war-ends) that the [Russian military](https://kyivindependent.com/tag/…",
+   "refQuote": "Finland expecting further Russian military build-up at border after Ukraine war ends.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!kyivindependent",
+   "title": "Finland expecting further Russian military build-up at border after Ukraine war ends",
+   "url": "https://rss.ponder.cat/post/188120",
+   "date": "2025-05-22T09:42:37.426432Z",
+   "score": 2,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.4862213467835239,
+   "allSents": [
+    {
+     "text": "Finland expecting further Russian military build-up at border after Ukraine war ends.",
+     "entail": 0.00012109873715193415,
+     "contradict": 0.9900909359415374,
+     "sim": 0.4862213467835239
+    },
+    {
+     "text": "Finland expects a Russian military build up on its borders after the war in Ukraine ends, the Guardian reported on May 21.",
+     "entail": 0.0002081039642229174,
+     "contradict": 0.964420452214778,
+     "sim": 0.47118882586011807
+    },
+    {
+     "text": "Maj Gen Sami Nurmi, the head of strategy of the Finnish defence forces said in [an interview](https://www.theguardian.com/world/2025/may/21/finland-expects-russia-to-build-up-troops-at-border-after-ukraine-war-ends) that the [Russian military](https://kyivindependent.com/tag/…",
+     "entail": 0.000543490151385335,
+     "contradict": 0.666463074832976,
+     "sim": 0.4551109714356394
+    }
+   ]
+  },
+  {
+   "support": 0.0020298830781623734,
+   "refute": 0.2112765051526179,
+   "stance": "neutral",
+   "quote": "Russia's military building up at Finland's border over potential NATO clash, WSJ reports.",
+   "quoteProb": 0.2414172713307375,
+   "supQuote": "Russia is expanding its military infrastructure near the border with Finland in what experts and officials say could be a preparation for a potential clash with NATO, the Wall Street Journal reported on April 28.",
+   "refQuote": "Russia's military building up at Finland's border over potential NATO clash, WSJ reports.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!kyivindependent",
+   "title": "Russia's military building up at Finland's border over potential NATO clash, WSJ reports",
+   "url": "https://rss.ponder.cat/post/168217",
+   "date": "2025-04-28T10:57:50.804811Z",
+   "score": 13,
+   "numComments": 1,
+   "words": 0,
+   "maxSim": 0.5792396026158201,
+   "allSents": [
+    {
+     "text": "Russia's military building up at Finland's border over potential NATO clash, WSJ reports.",
+     "entail": 0.0010355399879582827,
+     "contradict": 0.4548189031465591,
+     "sim": 0.5792396026158201
+    },
+    {
+     "text": "Russia is expanding its military infrastructure near the border with Finland in what experts and officials say could be a preparation for a potential clash with NATO, the Wall Street Journal reported on April 28.",
+     "entail": 0.0031046248591763714,
+     "contradict": 0.235320203335484,
+     "sim": 0.5740720323693967
+    },
+    {
+     "text": "These efforts include expanding military bases near the [Russian](https://kyivindependent.com/tag/russia/) city of Petrozavodsk, around 160 kilometers (100 miles) east of [Finland](https…",
+     "entail": 0.0006446158156488165,
+     "contradict": 0.8928437366938629,
+     "sim": 0.40313216471459473
+    }
+   ]
+  },
+  {
+   "support": 0.4995127903886875,
+   "refute": 0.00036158748537473554,
+   "stance": "supports",
+   "quote": "Finland said that a Russian military aircraft violated its airspace on Monday in the first such move since the Nordic country joined the NATO alliance last year.",
+   "quoteProb": 0.6659945140462786,
+   "supQuote": "Finland said that a Russian military aircraft violated its airspace on Monday in the first such move since the Nordic country joined the NATO alliance last year.",
+   "refQuote": "Finland said that a Russian military aircraft violated its airspace on Monday in the first such move since the Nordic country joined the NATO alliance last year.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!globalnews",
+   "title": "Russian Military Plane Suspected of Violating Finnish Airspace",
+   "url": "https://feddit.de/post/13051276",
+   "date": "2024-06-11T05:46:43.897823Z",
+   "score": 15,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.5791534433217187,
+   "allSents": [
+    {
+     "text": "Finland said that a Russian military aircraft violated its airspace on Monday in the first such move since the Nordic country joined the NATO alliance last year.",
+     "entail": 0.8350177491722954,
+     "contradict": 0.000908777033856086,
+     "sim": 0.5791534433217187
+    },
+    {
+     "text": "The incident happened in the eastern part of the Gulf of Finland, with the aircraft reaching as deep as 2.5 kilometers …",
+     "entail": 0.00034773311338975123,
+     "contradict": 0.9002794204795218,
+     "sim": 0.365387501943958
+    },
+    {
+     "text": "The plane flew in Finland’s airspace for about 2 minutes on Monday morning, the Defense Ministry said in a statement.",
+     "entail": 0.0005638532359703787,
+     "contradict": 0.010867187952961602,
+     "sim": 0.3419733257878678
+    }
+   ]
+  },
+  {
+   "support": 0.009361624805919275,
+   "refute": 0.01670243578285662,
+   "stance": "neutral",
+   "quote": "Ukrainskt drönarbefäl: Nato lär sig inget av vårt krigDet viktigaste är att bevara viljan att strida för självständighet och frihet, säger drönarbefälhavaren Serhii Kostynskyj.https://yle.fi/a/7-10109216#Rysktanfallmotukraina #Ukraina #Krig #Finland #Nato #Försvarsmakten #Ukrainare #Vapenslag #Utrikes",
+   "quoteProb": 0.022269914377142163,
+   "supQuote": "Ukrainskt drönarbefäl: Nato lär sig inget av vårt krigDet viktigaste är att bevara viljan att strida för självständighet och frihet, säger drönarbefälhavaren Serhii Kostynskyj.https://yle.fi/a/7-10109216#Rysktanfallmotukraina #Ukraina #Krig #Finland #Nato #Försvarsmakten #Ukrainare #Vapenslag #Utrikes",
+   "refQuote": "Ukrainskt drönarbefäl: Nato lär sig inget av vårt krigDet viktigaste är att bevara viljan att strida för självständighet och frihet, säger drönarbefälhavaren Serhii Kostynskyj.https://yle.fi/a/7-10109216#Rysktanfallmotukraina #Ukraina #Krig #Finland #Nato #Försvarsmakten #Ukrainare #Vapenslag #Utrikes",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@svenska_yle@ahlroos.me: Ukrainskt drönarbefäl: Nato lär sig inget av vårt krigDet viktigaste är att bevara viljan…",
+   "url": "https://social.ahlroos.me/@svenska_yle/117699717693982692",
+   "date": "2026-11-29T12:28:22.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.5674107764090918,
+   "allSents": [
+    {
+     "text": "Ukrainskt drönarbefäl: Nato lär sig inget av vårt krigDet viktigaste är att bevara viljan att strida för självständighet och frihet, säger drönarbefälhavaren Serhii Kostynskyj.https://yle.fi/a/7-10109216#Rysktanfallmotukraina #Ukraina #Krig #Finland #Nato #Försvarsmakten #Ukrainare #Vapenslag #Utrikes",
+     "entail": 0.01496114154705259,
+     "contradict": 0.045322156737047,
+     "sim": 0.5674107764090918
+    },
+    {
+     "text": "@svenska_yle@ahlroos.me: Ukrainskt drönarbefäl: Nato lär sig inget av vårt krigDet viktigaste är att bevara viljan….",
+     "entail": 0.012047039947279315,
+     "contradict": 0.1812103499898066,
+     "sim": 0.3916377219571966
+    }
+   ]
+  },
+  {
+   "support": 0.00033451621317569143,
+   "refute": 0.17004341895331462,
+   "stance": "neutral",
+   "quote": "Ryssland sänder kärnvapenhot och lugnande ord samtidigt – så ska vi tolka detUtrikespolitiska institutets chef Hiski Haukkala tror att finländarna inte alltid förstår vilka hot som Ryssland anser sig vara utsatt för.https://yle.fi/a/7-10109534#Rysktanfallmotukraina #Östersjön #Säkerhet #Ryssland #Ukraina #Finland #Nato #Utrikespolitiskainstitutetifinland #Konflikter #Hiskihaukkala #Utrikespolitiskainstitutet #Inrikes #Utrikes",
+   "quoteProb": 0.2267245586044195,
+   "supQuote": "Ryssland sänder kärnvapenhot och lugnande ord samtidigt – så ska vi tolka detUtrikespolitiska institutets chef Hiski Haukkala tror att finländarna inte alltid förstår vilka hot som Ryssland anser sig vara utsatt för.https://yle.fi/a/7-10109534#Rysktanfallmotukraina #Östersjön #Säkerhet #Ryssland #Ukraina #Finland #Nato #Utrikespolitiskainstitutetifinland #Konflikter #Hiskihaukkala #Utrikespolitiskainstitutet #Inrikes #Utrikes",
+   "refQuote": "Ryssland sänder kärnvapenhot och lugnande ord samtidigt – så ska vi tolka detUtrikespolitiska institutets chef Hiski Haukkala tror att finländarna inte alltid förstår vilka hot som Ryssland anser sig vara utsatt för.https://yle.fi/a/7-10109534#Rysktanfallmotukraina #Östersjön #Säkerhet #Ryssland #Ukraina #Finland #Nato #Utrikespolitiskainstitutetifinland #Konflikter #Hiskihaukkala #Utrikespolitiskainstitutet #Inrikes #Utrikes",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@svenska_yle@ahlroos.me: Ryssland sänder kärnvapenhot och lugnande ord samtidigt – så ska vi tolka detUtrikespolit…",
+   "url": "https://social.ahlroos.me/@svenska_yle/117694761226211853",
+   "date": "2026-11-28T15:27:52.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.4962764558462675,
+   "allSents": [
+    {
+     "text": "Ryssland sänder kärnvapenhot och lugnande ord samtidigt – så ska vi tolka detUtrikespolitiska institutets chef Hiski Haukkala tror att finländarna inte alltid förstår vilka hot som Ryssland anser sig vara utsatt för.https://yle.fi/a/7-10109534#Rysktanfallmotukraina #Östersjön #Säkerhet #Ryssland #Ukraina #Finland #Nato #Utrikespolitiskainstitutetifinland #Konflikter #Hiskihaukkala #Utrikespolitiskainstitutet #Inrikes #Utrikes",
+     "entail": 0.0007953453483535816,
+     "contradict": 0.8917216567903,
+     "sim": 0.4962764558462675
+    }
+   ]
+  }
+ ]
+}

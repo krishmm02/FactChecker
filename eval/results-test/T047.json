@@ -1,0 +1,3225 @@
+{
+ "id": "T047",
+ "claim": "Did a major earthquake hit Turkey and Syria in February 2023?",
+ "label": true,
+ "cat": "disaster",
+ "type": "event",
+ "ms": 43167,
+ "verdict": "TRUE",
+ "truth_score": 90,
+ "confidence": 86,
+ "counts": {
+  "read": 30,
+  "words": 28624,
+  "sentences": 232,
+  "supports": 22,
+  "refutes": 0,
+  "neutral": 45
+ },
+ "statement": "a major earthquake hit Turkey and Syria in February 2023",
+ "units": [
+  {
+   "support": 0.00027088702223543613,
+   "refute": 0.08494974033049585,
+   "stance": "neutral",
+   "quote": "Old video of building collapse in Turkey misrepresented as footage of 2026 Venezuela earthquakes.",
+   "quoteProb": 0.11326632044066114,
+   "supQuote": "Old video of building collapse in Turkey misrepresented as footage of 2026 Venezuela earthquakes.",
+   "refQuote": "Old video of building collapse in Turkey misrepresented as footage of 2026 Venezuela earthquakes.",
+   "read": false,
+   "aid": "A44",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Old video of building collapse in Turkey misrepresented as footage of 2026 Venezuela earthquakes",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbGdCN0IzM2lqRDlXdllKTW45VjFWeXlWbGxTZWJxRjZpVUN3cE51UUtOTGtaZ1BZRHJieE84emRtSTJyeGtRb2Z2dHZxbXl4WDNCU1l2Yno?oc=5",
+   "date": "Tue, 14 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45986431319001964,
+   "allSents": [
+    {
+     "text": "Old video of building collapse in Turkey misrepresented as footage of 2026 Venezuela earthquakes.",
+     "entail": 0.0007907577444104781,
+     "contradict": 0.8523888514077167,
+     "sim": 0.45986431319001964
+    }
+   ]
+  },
+  {
+   "support": 0.0009568913171890115,
+   "refute": 0.00034268325022748824,
+   "stance": "neutral",
+   "quote": "Clip from 2023 Turkey quake falsely shared as recent.",
+   "quoteProb": 0.0012758550895853487,
+   "supQuote": "Clip from 2023 Turkey quake falsely shared as recent.",
+   "refQuote": "Clip from 2023 Turkey quake falsely shared as recent.",
+   "read": false,
+   "aid": "A30",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Clip from 2023 Turkey quake falsely shared as recent",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mWEhWd1E2LVFQZ01WLVYtWTlDMHRGQlVETXRJRnhPY29QajdnZ2xxNGlXOUFXbmxNdVhsQnBfN2tkZFlUWTIyMXB1VkFZWWdaVHhQaTBGWGk?oc=5",
+   "date": "Wed, 30 Apr 2025 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5273758107210341,
+   "allSents": [
+    {
+     "text": "Clip from 2023 Turkey quake falsely shared as recent.",
+     "entail": 0.001963926065568779,
+     "contradict": 0.0012765752283548871,
+     "sim": 0.5273758107210341
+    }
+   ]
+  },
+  {
+   "support": 0.00033046118298050346,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Turkey earthquake video falsely shared as 'filmed in Taiwan'.",
+   "quoteProb": 0.0004406149106406713,
+   "supQuote": "Turkey earthquake video falsely shared as 'filmed in Taiwan'.",
+   "refQuote": "Turkey earthquake video falsely shared as 'filmed in Taiwan'.",
+   "read": false,
+   "aid": "A58",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Turkey earthquake video falsely shared as 'filmed in Taiwan'",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84Sk5TMkRERUpVcE1kSDNtMU93dVdMeF8yX0xvX29xMkFwWHNUNDRUcGwwSVR3QlZiU3VsOHM5dlFSWkpqQXNqY09DYk50YW5NelA2Zzg3bHY?oc=5",
+   "date": "Tue, 09 Apr 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3750426815103568,
+   "allSents": [
+    {
+     "text": "Turkey earthquake video falsely shared as 'filmed in Taiwan'.",
+     "entail": 0.002055033423918245,
+     "contradict": 0.016025064688862566,
+     "sim": 0.3750426815103568
+    }
+   ]
+  },
+  {
+   "support": 0.004629632013887038,
+   "refute": 0.0016738718741105372,
+   "stance": "neutral",
+   "quote": "Old TikTok video of toddler and baby falsely linked to Turkey-Syria earthquake.",
+   "quoteProb": 0.006172842685182717,
+   "supQuote": "Old TikTok video of toddler and baby falsely linked to Turkey-Syria earthquake.",
+   "refQuote": "Old TikTok video of toddler and baby falsely linked to Turkey-Syria earthquake.",
+   "read": false,
+   "aid": "A34",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Old TikTok video of toddler and baby falsely linked to Turkey-Syria earthquake",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yWDVJbG5KR19GWFBfWGZKOVV3Nm91UlNTOUNnV19qN1ktV2syVVN2VkRPUzdsQmRobW1MSXNrS0JZVmlBQXNnRG1PQ245dXpHT2d4MGN2NDY?oc=5",
+   "date": "Thu, 16 Feb 2023 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5216426466993144,
+   "allSents": [
+    {
+     "text": "Old TikTok video of toddler and baby falsely linked to Turkey-Syria earthquake.",
+     "entail": 0.00974764997615702,
+     "contradict": 0.006587281730521202,
+     "sim": 0.5216426466993144
+    }
+   ]
+  },
+  {
+   "support": 0.006976078151066144,
+   "refute": 0.0007530399046351826,
+   "stance": "neutral",
+   "quote": "Old clip from Japan falsely shared as 'footage of earthquake in Turkey and Syria'.",
+   "quoteProb": 0.00930143753475486,
+   "supQuote": "Old clip from Japan falsely shared as 'footage of earthquake in Turkey and Syria'.",
+   "refQuote": "Old clip from Japan falsely shared as 'footage of earthquake in Turkey and Syria'.",
+   "read": false,
+   "aid": "A39",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Old clip from Japan falsely shared as 'footage of earthquake in Turkey and Syria'",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6ZTdzTzJCTW9OTzFnbjk0c0FCLWxhRk9DVUJjbXNWOWt2ajQtVEZDTTk2WDByc1J2YXd6Rmc3ckdYTDNoRnp6SG5vYVE2alNTTUlTQ0NIaXU?oc=5",
+   "date": "Mon, 13 Feb 2023 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4959608756849665,
+   "allSents": [
+    {
+     "text": "Old clip from Japan falsely shared as 'footage of earthquake in Turkey and Syria'.",
+     "entail": 0.016613026073622267,
+     "contradict": 0.00396540928652942,
+     "sim": 0.4959608756849665
+    }
+   ]
+  },
+  {
+   "support": 0.0001360458670132282,
+   "refute": 0.14337047326869728,
+   "stance": "neutral",
+   "quote": "Years-old building collapse video from Turkey falsely linked to 2026 Venezuela quakes.",
+   "quoteProb": 0.19116063102492972,
+   "supQuote": "Years-old building collapse video from Turkey falsely linked to 2026 Venezuela quakes.",
+   "refQuote": "Years-old building collapse video from Turkey falsely linked to 2026 Venezuela quakes.",
+   "read": false,
+   "aid": "A42",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Years-old building collapse video from Turkey falsely linked to 2026 Venezuela quakes",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42ZnpESHpHNjhpRkhXdHJTOTlhSHBERFhZeS04Q1lVMVhvb3ZDNW12WkRYWURRZHAyV1pnbll6bDhfbXUzTVEwQ0lqcWVxX05oVUVsS0pkVms?oc=5",
+   "date": "Fri, 26 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4785771889337801,
+   "allSents": [
+    {
+     "text": "Years-old building collapse video from Turkey falsely linked to 2026 Venezuela quakes.",
+     "entail": 0.0003555217306975441,
+     "contradict": 0.9790191429689372,
+     "sim": 0.4785771889337801
+    }
+   ]
+  },
+  {
+   "support": 0.002506318976776349,
+   "refute": 0.0005199271206453513,
+   "stance": "neutral",
+   "quote": "Video of quake damage in Turkey falsely shared as war impact in Israel.",
+   "quoteProb": 0.0033417586357017987,
+   "supQuote": "Video of quake damage in Turkey falsely shared as war impact in Israel.",
+   "refQuote": "Video of quake damage in Turkey falsely shared as war impact in Israel.",
+   "read": false,
+   "aid": "A52",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Video of quake damage in Turkey falsely shared as war impact in Israel",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jeXhDZS1Mb1M1N2k4VmtxVUEtUTk0TVNzRlBxTDRCN2M4ZDlMUGRPbXRDaG9WQmRkeUNsZ1NISUVzZkJjckhVampPUnYxZ1FhaTE3bkRnZ0o?oc=5",
+   "date": "Fri, 06 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4359148749810588,
+   "allSents": [
+    {
+     "text": "Video of quake damage in Turkey falsely shared as war impact in Israel.",
+     "entail": 0.008605500484465942,
+     "contradict": 0.013067702291451131,
+     "sim": 0.4359148749810588
+    }
+   ]
+  },
+  {
+   "support": 0.00025744052610536506,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Video does not show last moments of Turkish family during earthquake.",
+   "quoteProb": 0.00034325403480715345,
+   "supQuote": "Video does not show last moments of Turkish family during earthquake.",
+   "refQuote": "Video does not show last moments of Turkish family during earthquake.",
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Video does not show last moments of Turkish family during earthquake",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EaGRiWW9zUmdsZHFoY3FobG1seVRlUlhWWjJEVHl0dXkwLVRILWNmYUV1dDhqMDRzR013VE1GSTZBWWRJOWZ1eG9xRnJvQ3M5SzE5bkFWeDk0U3g0Yktua0VCQlQyZlFnX3ZOY0VHQU91VVE?oc=5",
+   "date": "Wed, 08 Feb 2023 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.33437144287060455,
+   "allSents": [
+    {
+     "text": "Video does not show last moments of Turkish family during earthquake.",
+     "entail": 0.0034953118679009517,
+     "contradict": 0.01467247641052522,
+     "sim": 0.33437144287060455
+    }
+   ]
+  },
+  {
+   "support": 0.0017609313524253939,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Old photo of Turkey quake falsely linked to Tibet jolt.",
+   "quoteProb": 0.0023479084699005253,
+   "supQuote": "Old photo of Turkey quake falsely linked to Tibet jolt.",
+   "refQuote": "Old photo of Turkey quake falsely linked to Tibet jolt.",
+   "read": false,
+   "aid": "A54",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Old photo of Turkey quake falsely linked to Tibet jolt",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oT2ZHekdVanpHRE5kS0Q1bFVHS3gxY0lmNXgtVXd5aHAyRjNYMlFCZFJhTExNTFcwQ3FYVlMxNE55TDVWNkRwV0ZnX3d2czNTNWdJaVFoRVY?oc=5",
+   "date": "Thu, 09 Jan 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41580130485303746,
+   "allSents": [
+    {
+     "text": "Old photo of Turkey quake falsely linked to Tibet jolt.",
+     "entail": 0.007096361871812093,
+     "contradict": 0.09154021152271616,
+     "sim": 0.41580130485303746
+    }
+   ]
+  },
+  {
+   "support": 0.0010698330642810925,
+   "refute": 0.0027280289145377675,
+   "stance": "neutral",
+   "quote": "Turkey Earthquake: Watch Out for Old, Unrelated Photos.",
+   "quoteProb": 0.0036373718860503567,
+   "supQuote": "Turkey Earthquake: Watch Out for Old, Unrelated Photos.",
+   "refQuote": "Turkey Earthquake: Watch Out for Old, Unrelated Photos.",
+   "read": false,
+   "aid": "A21",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes.com",
+   "title": "Turkey Earthquake: Watch Out for Old, Unrelated Photos",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFVnNEb2VteFNkLTUyLWVGVU4zNTVlYk5aaWtOUlJBVmtWMG9fYUdOTVNKY3ItY21ITkVWdlllYVJoR0h1Y3FiTjI1RnZ5WG9MOW9NY3dZcUMtcWFzQjBvZ2JuR0VVbnM3RVBmN1U2NUg5QXk5SHM5ZTBRYmMydw?oc=5",
+   "date": "Tue, 07 Feb 2023 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5873283444177865,
+   "allSents": [
+    {
+     "text": "Turkey Earthquake: Watch Out for Old, Unrelated Photos.",
+     "entail": 0.0017375780694713033,
+     "contradict": 0.00652137908620289,
+     "sim": 0.5873283444177865
+    }
+   ]
+  },
+  {
+   "support": 0.00021603524907222546,
+   "refute": 0.30020565552869116,
+   "stance": "neutral",
+   "quote": "Video claiming to be from this week’s earthquake in Turkey actually from 2020.",
+   "quoteProb": 0.40027420737158825,
+   "supQuote": "Video claiming to be from this week’s earthquake in Turkey actually from 2020.",
+   "refQuote": "Video claiming to be from this week’s earthquake in Turkey actually from 2020.",
+   "read": false,
+   "aid": "A28",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Video claiming to be from this week’s earthquake in Turkey actually from 2020",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YcWRRNnN6dl95R0xtU3pJSzhkYTc5SHRSQ3haR3FsTGdfZ0Fwd3VhdTdDeHZ2azVFdTNnV0pDRjN4ZklDbXI1N3NqN1puV2RKV2ZGeEkxQ2pkbkJNaUhha2dRejdDVnZGQktJZG9FQQ?oc=5",
+   "date": "Tue, 07 Feb 2023 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5420406818114515,
+   "allSents": [
+    {
+     "text": "Video claiming to be from this week’s earthquake in Turkey actually from 2020.",
+     "entail": 0.0004165268780955346,
+     "contradict": 0.9839527314096727,
+     "sim": 0.5420406818114515
+    }
+   ]
+  },
+  {
+   "support": 0.0012685800886386466,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Building collapse video from Saudi Arabia, not Turkey.",
+   "quoteProb": 0.001691440118184862,
+   "supQuote": "Building collapse video from Saudi Arabia, not Turkey.",
+   "refQuote": "Building collapse video from Saudi Arabia, not Turkey.",
+   "read": false,
+   "aid": "A55",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Building collapse video from Saudi Arabia, not Turkey",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfVXEwckhHUjZsaURYS3F4b1ZPbFF1LUJNUHpHOFd3cUxoTS1nR25VNU9hOHNNZ3BGclUtLVpCY3dKMUFZaUh1b0hnSzZyUHFLY1V3Y3JOTmk?oc=5",
+   "date": "Wed, 08 Feb 2023 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4096443847602563,
+   "allSents": [
+    {
+     "text": "Building collapse video from Saudi Arabia, not Turkey.",
+     "entail": 0.005399310166764603,
+     "contradict": 0.6376642627412906,
+     "sim": 0.4096443847602563
+    }
+   ]
+  },
+  {
+   "support": 0.00021224249031376866,
+   "refute": 0.05331243006428375,
+   "stance": "neutral",
+   "quote": "Strange cloud in Turkey not linked to earthquake or US HAARP project.",
+   "quoteProb": 0.07108324008571167,
+   "supQuote": "Strange cloud in Turkey not linked to earthquake or US HAARP project.",
+   "refQuote": "Strange cloud in Turkey not linked to earthquake or US HAARP project.",
+   "read": false,
+   "aid": "A49",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Strange cloud in Turkey not linked to earthquake or US HAARP project",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9faE1kN1VJVFpXUndnRkJwWFZBaUtCSWNZY0c3ZldaTzhuWmZXakZtY2llMksxRFJRUi1HNUtnX1lldElfQUhUSzVlcUxyLWNXMXF2WVdWWGM?oc=5",
+   "date": "Fri, 17 Feb 2023 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44321298266222875,
+   "allSents": [
+    {
+     "text": "Strange cloud in Turkey not linked to earthquake or US HAARP project.",
+     "entail": 0.0006916027697947066,
+     "contradict": 0.918665745630898,
+     "sim": 0.44321298266222875
+    }
+   ]
+  },
+  {
+   "support": 0.0012380021290182093,
+   "refute": 0.0013216845111442192,
+   "stance": "neutral",
+   "quote": "(is associated with: «Magnitude-5.4 quake hits Turkey, no ...",
+   "quoteProb": 0.0014117130911138064,
+   "supQuote": "(is associated with: «Magnitude-5.4 quake hits Turkey, no ...",
+   "refQuote": "(is associated with: «Magnitude-5.4 quake hits Turkey, no ...",
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "Magnitude-5.4 quake hits Turkey, no injuries reported so far",
+   "url": "https://www.yahoo.com/news/world/articles/magnitude-5-4-quake-hits-103349417.html",
+   "date": "Thu, 24 Sep 2026 03:33:00 GMT",
+   "words": 0,
+   "maxSim": 0.5240438142861262,
+   "allSents": [
+    {
+     "text": "(is associated with: «Magnitude-5.4 quake hits Turkey, no ...",
+     "entail": 0.002205370335548822,
+     "contradict": 0.0038935786009402355,
+     "sim": 0.5240438142861262
+    },
+    {
+     "text": "Magnitude-5.4 quake hits Turkey, no injuries reported so far.",
+     "entail": 0.001456065761964256,
+     "contradict": 0.007085961826832452,
+     "sim": 0.47231655431381214
+    }
+   ]
+  },
+  {
+   "support": 0.0011100025627420237,
+   "refute": 0.14445490720863835,
+   "stance": "neutral",
+   "quote": "More than 90 percent of the buildings were destroyed leaving much of the population homeless and almost 1,000 people dead.Izmit, August 17 - 1999 The 7.6 magnitude earthquake struck the city of Izmit, 90km southeast of Istanbul at 3:01 am local time.",
+   "quoteProb": 0.19181768061504012,
+   "supQuote": "Major earthquakes to hit Turkey in recent decades",
+   "refQuote": "More than 90 percent of the buildings were destroyed leaving much of the population homeless and almost 1,000 people dead.Izmit, August 17 - 1999 The 7.6 magnitude earthquake struck the city of Izmit, 90km southeast of Istanbul at 3:01 am local time.",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TRT World",
+   "title": "Major earthquakes to hit Turkey in recent decades",
+   "url": "https://www.trtworld.com/article/13115207",
+   "date": "Fri, 30 Oct 2020 09:19:00 GMT",
+   "words": 471,
+   "maxSim": 0.6890722074816192,
+   "allSents": [
+    {
+     "text": "Major earthquakes to hit Turkey in recent decades",
+     "entail": 0.0013596830092819652,
+     "contradict": 0.0026386080653774645,
+     "sim": 0.6890722074816192
+    },
+    {
+     "text": "More than 90 percent of the buildings were destroyed leaving much of the population homeless and almost 1,000 people dead.Izmit, August 17 - 1999 The 7.6 magnitude earthquake struck the city of Izmit, 90km southeast of Istanbul at 3:01 am local time.",
+     "entail": 0.00021443789873330424,
+     "contradict": 0.9905178725601304,
+     "sim": 0.47809617956289696
+    },
+    {
+     "text": "The surrounding region is one of Turkey’s most important industrial regions.It left more than 17,118 dead, 50,000 injured and upwards of 500,000 people homeless.",
+     "entail": 0.00031012381685462386,
+     "contradict": 0.9644450053393984,
+     "sim": 0.39854420402218316
+    },
+    {
+     "text": "RECOMMENDEDBingol, May 22 -1971Bingol was nearly destroyed after a 6.9 magnitude struck at 18:44 pm in the eastern city of Turkey.",
+     "entail": 0.003230499214973393,
+     "contradict": 0.02607311103649375,
+     "sim": 0.3391074009574741
+    }
+   ]
+  },
+  {
+   "support": 0.006291556787583131,
+   "refute": 0.10712648928217658,
+   "stance": "neutral",
+   "quote": "Research published in 2025 said the fault line beneath the Sea of Marmara, just south of Istanbul, is capable of a magnitude 7 earthquake, similar to the recent one in Colombia that killed at least 287 people.",
+   "quoteProb": 0.1409774687566339,
+   "supQuote": "(Image: Getty)Istanbul could face another mass casualty earthquake soon, experts have warned.",
+   "refQuote": "Research published in 2025 said the fault line beneath the Sea of Marmara, just south of Istanbul, is capable of a magnitude 7 earthquake, similar to the recent one in Colombia that killed at least 287 people.",
+   "read": true,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "Horror warning of mass casualty earthquake in holiday hotspot filled with Brits",
+   "url": "https://www.express.co.uk/news/world/2239208/turkey-earthquake-warning-mass-casualty",
+   "date": "Fri, 14 Aug 2026 08:24:00 GMT",
+   "words": 494,
+   "maxSim": 0.6209977365995208,
+   "allSents": [
+    {
+     "text": "15:25, Fri, Aug 14, 2026 Updated: 15:39, Fri, Aug 14, 2026 Istanbul could have another major earthquake soon.",
+     "entail": 0.0003157403596725473,
+     "contradict": 0.008318826300879704,
+     "sim": 0.6209977365995208
+    },
+    {
+     "text": "More Info.An earthquake hit Istanbul last year.",
+     "entail": 0.001508893126574995,
+     "contradict": 0.003539546474549437,
+     "sim": 0.6079297297527343
+    },
+    {
+     "text": "Research published in 2025 said the fault line beneath the Sea of Marmara, just south of Istanbul, is capable of a magnitude 7 earthquake, similar to the recent one in Colombia that killed at least 287 people.",
+     "entail": 0.0008856501762208017,
+     "contradict": 0.47192876972209985,
+     "sim": 0.5096178477355703
+    },
+    {
+     "text": "(Image: Getty)Istanbul could face another mass casualty earthquake soon, experts have warned.",
+     "entail": 0.014205530873610038,
+     "contradict": 0.006074316614677753,
+     "sim": 0.4957816413001126
+    },
+    {
+     "text": "The densely populated city could be hit by a major earthquake soon.",
+     "entail": 0.0007219401458310429,
+     "contradict": 0.013876926934416202,
+     "sim": 0.4570985195176917
+    },
+    {
+     "text": "With a densely packed population of 15 million, the Turkish city is packed with houses built on slopes, some of which reach six or seven storeys high.Istanbul is also split by the Bosporus Strait, the entrance to which is just a few miles from the North Anatolian Fault, which runs across northern Turkey parallel to the Black Sea, under the Sea of Marmara, and across the Gallipoli Peninsula.",
+     "entail": 0.0003732034259915398,
+     "contradict": 0.8837121282696551,
+     "sim": 0.3791339756027302
+    }
+   ]
+  },
+  {
+   "support": 0.0005981501771276895,
+   "refute": 0.017868753161093306,
+   "stance": "neutral",
+   "quote": "Two powerful earthquakes of magnitude 7.8 and 7.5 struck Turkey just 9 hours apart.",
+   "quoteProb": 0.023755555121256516,
+   "supQuote": "Two powerful earthquakes of magnitude 7.8 and 7.5 struck Turkey just 9 hours apart.",
+   "refQuote": "Two powerful earthquakes of magnitude 7.8 and 7.5 struck Turkey just 9 hours apart.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Two powerful earthquakes of magnitude 7.8 and 7.5 struck Turkey just 9 hours apart",
+   "url": "https://www.msn.com/en-us/video/news/two-powerful-earthquakes-of-magnitude-78-and-75-struck-turkey-just-9-hours-apart/vi-AA2e8iMj",
+   "date": "Mon, 12 Oct 2026 19:53:00 GMT",
+   "words": 0,
+   "maxSim": 0.48334241508399506,
+   "allSents": [
+    {
+     "text": "Between 2023 and 2024, devastating natural disasters struck countries across the world, bringing deadly earthquakes, catastrophic flooding, powerful cyclones, and volcanic unrest.",
+     "entail": 0.00036253965891792483,
+     "contradict": 0.0009867666728244856,
+     "sim": 0.48334241508399506
+    },
+    {
+     "text": "Two powerful earthquakes of magnitude 7.8 and 7.5 struck Turkey just 9 hours apart.",
+     "entail": 0.001659523304796808,
+     "contradict": 0.20448390296719518,
+     "sim": 0.45485196845797815
+    }
+   ]
+  },
+  {
+   "support": 0.5811862776399375,
+   "refute": 0.00039084078164742804,
+   "stance": "supports",
+   "quote": "Why were the earthquakes in Turkey and Syria so devastating?.",
+   "quoteProb": 0.77491503685325,
+   "supQuote": "Why were the earthquakes in Turkey and Syria so devastating?.",
+   "refQuote": "Why were the earthquakes in Turkey and Syria so devastating?.",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The University of North Carolina at Chapel Hill",
+   "title": "Why were the earthquakes in Turkey and Syria so devastating?",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWXk4LVJhVWxtZjg3RW9kbUFXeXc1R2ZrNkR5NUZLSFdTSHo1ZVJTaG5zcmh6bjR1QnJ2OHRjaC1uRGR0YngxTVFUQXJFZ3piOFB1TnpLTGY2Q1NtQmZGbE5qTXo4bkxBU3pVcmQzN1duX0RmWGtKRlNZNk5CbnMxTDQ3blRKUXBLcExYTHkzdVU0N0E?oc=5",
+   "date": "Sun, 11 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6315570409801727,
+   "allSents": [
+    {
+     "text": "Why were the earthquakes in Turkey and Syria so devastating?.",
+     "entail": 0.8180199162618796,
+     "contradict": 0.000738979482482094,
+     "sim": 0.6315570409801727
+    }
+   ]
+  },
+  {
+   "support": 0.0007506020746002435,
+   "refute": 0.0009792168031561208,
+   "stance": "neutral",
+   "quote": "Preparing for the next big one: health ministers gather in Istanbul where scientists predict a major earthquake in the coming decades.",
+   "quoteProb": 0.001305622404208161,
+   "supQuote": "Preparing for the next big one: health ministers gather in Istanbul where scientists predict a major earthquake in the coming decades.",
+   "refQuote": "Preparing for the next big one: health ministers gather in Istanbul where scientists predict a major earthquake in the coming decades.",
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "World Health Organization (WHO)",
+   "title": "Preparing for the next big one: health ministers gather in Istanbul where scientists predict a major earthquake in the coming decades",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT2ZZdFV5bWhUdkIwR0xEYUx0RXJJa203bTg3S0c2c1hPMmhHNWRESmlpSEp2ekVYSHhrY0ExSm1vWVZtSTQ1d3h2ZF84aklTQWdJdHZ3LWc4bjBvdVRaMzYwWVFZLW03QTFYTFJ3dTFYZ3gxbDhSSjhTbk9jUDBfTHVTWUltaXhFTVJmWE5ZbEJoYkRoUlBhVS0wek01a3FWSm9Mc29rMVVteXE3c014NDFTRjRHUjg4WGh5TkI4SW5TVzlVSmNXZmRBSGNoTWIwd1BEWUVXRFBJOWgwWjhxdWdLZDZUcVBSYU53UVB3SkxIWGRCeWFKX3NFMGdkWkd5VUszaVBxMnlQc2hoOEE?oc=5",
+   "date": "Wed, 01 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.541239476219648,
+   "allSents": [
+    {
+     "text": "Preparing for the next big one: health ministers gather in Istanbul where scientists predict a major earthquake in the coming decades.",
+     "entail": 0.001452005176084242,
+     "contradict": 0.003230686352956809,
+     "sim": 0.541239476219648
+    }
+   ]
+  },
+  {
+   "support": 0.0025627669192112767,
+   "refute": 0.21923212330742972,
+   "stance": "neutral",
+   "quote": "To record aftershocks of the earthquake sequence, in July 2023, the U.S.",
+   "quoteProb": 0.2919431931900226,
+   "supQuote": "At 4:17 am local time on February 6, 2023, a Mw 7.8 earthquake occurred in southeastern Turkiye.",
+   "refQuote": "To record aftershocks of the earthquake sequence, in July 2023, the U.S.",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "US Geological Survey",
+   "title": "Nodal Seismometer Recordings of Aftershocks from the 2023 Kahramanmaras, Turkiye Earthquake Sequence",
+   "url": "https://www.usgs.gov/data/nodal-seismometer-recordings-aftershocks-2023-kahramanmaras-turkiye-earthquake-sequence",
+   "date": "Tue, 03 Feb 2026 08:00:00 GMT",
+   "words": 186,
+   "maxSim": 0.6259423746130574,
+   "allSents": [
+    {
+     "text": "At 4:17 am local time on February 6, 2023, a Mw 7.8 earthquake occurred in southeastern Turkiye.",
+     "entail": 0.0035031140657112037,
+     "contradict": 0.001600807500227906,
+     "sim": 0.6259423746130574
+    },
+    {
+     "text": "To record aftershocks of the earthquake sequence, in July 2023, the U.S.",
+     "entail": 0.000486276083576619,
+     "contradict": 0.9498960536323185,
+     "sim": 0.5122026758844794
+    },
+    {
+     "text": "Nodal Seismometer Recordings of Aftershocks from the 2023 Kahramanmaras, Turkiye Earthquake Sequence",
+     "entail": 0.0008940106652612822,
+     "contradict": 0.0014441031463081869,
+     "sim": 0.4816910489466918
+    }
+   ]
+  },
+  {
+   "support": 0.00005821054096452766,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "How seismic activity around the world is renewing fear of a Middle East quake.",
+   "quoteProb": 0.00007761405461937022,
+   "supQuote": "How seismic activity around the world is renewing fear of a Middle East quake.",
+   "refQuote": "How seismic activity around the world is renewing fear of a Middle East quake.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "アラブニュース",
+   "title": "How seismic activity around the world is renewing fear of a Middle East quake",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRTdYTHF5VEFpNTR3TlFXTURoSTRJcTA1aGJlV1JDVV9paW81cHBlcHJHNUZ6aGRfd3M3aFhEbllVUEJZaGZGREVqVHFFTERlcVVobUtJeE5lNG8wU0lEODV5N1RjN0Q1a1o2RDF2NlBFRVZzcERYbWtTUk1oVVNzUmljZ1JZTS11VGwwVlU0TmxFWFR4azMwckFlMVRUeDgwTy13LVF4X181RVJaWUxLU2Q2M1hEWVVaeDJYMFdoTHo?oc=5",
+   "date": "Thu, 13 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3464481656447392,
+   "allSents": [
+    {
+     "text": "How seismic activity around the world is renewing fear of a Middle East quake.",
+     "entail": 0.0005848437444128931,
+     "contradict": 0.00420060739533635,
+     "sim": 0.3464481656447392
+    }
+   ]
+  },
+  {
+   "support": 0.0006278539918563498,
+   "refute": 0.00038398740609257723,
+   "stance": "neutral",
+   "quote": "Turkey’s Largest City Is Threatened by a Lurking Seismic Catastrophe.",
+   "quoteProb": 0.0008371386558084664,
+   "supQuote": "Turkey’s Largest City Is Threatened by a Lurking Seismic Catastrophe.",
+   "refQuote": "Turkey’s Largest City Is Threatened by a Lurking Seismic Catastrophe.",
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Turkey’s Largest City Is Threatened by a Lurking Seismic Catastrophe",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc3FoSFYydmN4MXR1R3ZPNzlnYlRsMHVGdlhmX3VzSkVLaHV5Qzhwd0JiS1o1V2d0dEpqUG5QYVI4c3FtYzlfX0d3T3BlOThrWEhZNmJlODNEeDNScG1CTm9TVTUtU0VkTEdLZWVoc2NxR05id0owdURGYjEzMzAyeXlUekhpX1h1dWRNRHN3?oc=5",
+   "date": "Thu, 11 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5222868724157352,
+   "allSents": [
+    {
+     "text": "Turkey’s Largest City Is Threatened by a Lurking Seismic Catastrophe.",
+     "entail": 0.0013181099106247646,
+     "contradict": 0.0015016097257599078,
+     "sim": 0.5222868724157352
+    }
+   ]
+  },
+  {
+   "support": 0.0012966949908250693,
+   "refute": 0.01116380826907797,
+   "stance": "neutral",
+   "quote": "Syria EQ 2023, PRCS-Syria Response: DREF Final Report (MDRPS014).",
+   "quoteProb": 0.014885077692103961,
+   "supQuote": "Syria EQ 2023, PRCS-Syria Response: DREF Final Report (MDRPS014).",
+   "refQuote": "Syria EQ 2023, PRCS-Syria Response: DREF Final Report (MDRPS014).",
+   "read": false,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "ReliefWeb",
+   "title": "Syria EQ 2023, PRCS-Syria Response: DREF Final Report (MDRPS014)",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQXzV2MEdOamcybC15MTVOQUJWRkV5U3dHcWswQVhzX2ppUWtYU2kyZ3U5SENRelZIZE02TmFFV0VIeUFnbGQwMHhRXzYtcjhiZWpVRXRBS1pwaVMwMkQ2bXViS0w2bngxOTdyY29ha2lrYTNUdXcyVlhLd0IydVZ6d0JmMWp2REt3b1JYMEsyNEdsaDJGblkwZ1hsOEFpTmtiVV9UdUZjTThkWHhScDZ3?oc=5",
+   "date": "Wed, 18 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44193396652157,
+   "allSents": [
+    {
+     "text": "Syria EQ 2023, PRCS-Syria Response: DREF Final Report (MDRPS014).",
+     "entail": 0.00426342153243309,
+     "contradict": 0.2035894102072125,
+     "sim": 0.44193396652157
+    }
+   ]
+  },
+  {
+   "support": 0.00004271616152545013,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Van earthquake of 2011.",
+   "quoteProb": 0.000056954882033933505,
+   "supQuote": "Van earthquake of 2011.",
+   "refQuote": "Van earthquake of 2011.",
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Britannica",
+   "title": "Van earthquake of 2011",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ySDJ3czB2UEhoVnF0TVlhTFpsazU2UW1KdVh5ZnJXNzQzT2VkY0JJMkZUQ05MeGQtNnRKa2k4NHhWVHl6OXFJNW5XVmMxbzV4X2k3Y3l5RW1rVFpBYUpTX1V3RXRTQQ?oc=5",
+   "date": "Fri, 16 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37782481034518983,
+   "allSents": [
+    {
+     "text": "Van earthquake of 2011.",
+     "entail": 0.0002561420789007912,
+     "contradict": 0.9972024819786305,
+     "sim": 0.37782481034518983
+    }
+   ]
+  },
+  {
+   "support": 0.0004360219635797995,
+   "refute": 0.0016053973180001286,
+   "stance": "neutral",
+   "quote": "Stress-mediated multi-fault rupture dynamics of the 2023 Kahramanmaraş earthquake sequence, Türkiye.",
+   "quoteProb": 0.002140529757333505,
+   "supQuote": "Stress-mediated multi-fault rupture dynamics of the 2023 Kahramanmaraş earthquake sequence, Türkiye.",
+   "refQuote": "Stress-mediated multi-fault rupture dynamics of the 2023 Kahramanmaraş earthquake sequence, Türkiye.",
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Nature",
+   "title": "Stress-mediated multi-fault rupture dynamics of the 2023 Kahramanmaraş earthquake sequence, Türkiye",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83RU1kNnV6ZkZaYVd1aGxyWmxwVnp2RGItUWsyR2dpVlBGM2pkVmxJUXVyaE9ldzFZSDUxN3FjcFVyekxUZm1IdGtpbVZwYTVSOUE4LWdSNkVTaEJsSDBR?oc=5",
+   "date": "Sun, 29 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5216349991499499,
+   "allSents": [
+    {
+     "text": "Stress-mediated multi-fault rupture dynamics of the 2023 Kahramanmaraş earthquake sequence, Türkiye.",
+     "entail": 0.0009180721326399124,
+     "contradict": 0.006318285360071926,
+     "sim": 0.5216349991499499
+    }
+   ]
+  },
+  {
+   "support": 0.0007092394919337653,
+   "refute": 0.0006245633655125948,
+   "stance": "neutral",
+   "quote": "Magnitude 5.5 earthquake hits northeastern Turkey.",
+   "quoteProb": 0.000945652655911687,
+   "supQuote": "Magnitude 5.5 earthquake hits northeastern Turkey.",
+   "refQuote": "Magnitude 5.5 earthquake hits northeastern Turkey.",
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Turkish Minute",
+   "title": "Magnitude 5.5 earthquake hits northeastern Turkey",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFo4MEk0cGtWdVFIcHN6VkRWZk9hUExfbGRFc2twcUw2X0NtdFlpXy1IVG1LYWdiVlFVdkFFRnVwSVR6N1Z2REUyME51bDhHUHdxc2tzXy1hM0RWUDVjN0pjNjdqRnRwbWlfamNxLUVINEdOSE9kMlQ2VnIzT1pPVjF3NUhHdzNDSnpZVVZsVDbSAZYBQVVfeXFMTkFoTVNYcGxNbVdoTDkySHhVOXBDZ0QwcS1SbU1yczI3RzJ3MHBRMGMzczVXMDdDRXpiVU5NQUJWWVdXTEVCYUVydXpIdFhKWDF2R1NTZnFoVlA4blB3WEJkR1RrNlIxTnBtcXBLRUM0SnZGWGx3S1RxV1BQb01CZW9LVzdzYldDaV9EMDNMRmZtRkxqZmxR?oc=5",
+   "date": "Fri, 13 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5892599954307809,
+   "allSents": [
+    {
+     "text": "Magnitude 5.5 earthquake hits northeastern Turkey.",
+     "entail": 0.0011442246933461376,
+     "contradict": 0.0014759857789740061,
+     "sim": 0.5892599954307809
+    }
+   ]
+  },
+  {
+   "support": 0.0015044513211189383,
+   "refute": 0.004599038788474842,
+   "stance": "neutral",
+   "quote": "Exploring end-to-end earthquake early warning performance in large earthquakes using the February 2023 Kahramanmaraş, Türkiye sequence.",
+   "quoteProb": 0.006132051717966456,
+   "supQuote": "Exploring end-to-end earthquake early warning performance in large earthquakes using the February 2023 Kahramanmaraş, Türkiye sequence.",
+   "refQuote": "Exploring end-to-end earthquake early warning performance in large earthquakes using the February 2023 Kahramanmaraş, Türkiye sequence.",
+   "read": false,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Nature",
+   "title": "Exploring end-to-end earthquake early warning performance in large earthquakes using the February 2023 Kahramanmaraş, Türkiye sequence",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWc3lLd2RZWk9zQ2YxZS1UX1hvN2QxUFBBU0dyS19TQnl3X2xoZ1lKSmVmY1BrMFExN3RGaXQ4c3E0Mi13SHFvWWpMTXFrbG1nM1ZNLXctc0h4VW5uTktv?oc=5",
+   "date": "Fri, 12 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5889975595869658,
+   "allSents": [
+    {
+     "text": "Exploring end-to-end earthquake early warning performance in large earthquakes using the February 2023 Kahramanmaraş, Türkiye sequence.",
+     "entail": 0.0024293536741010683,
+     "contradict": 0.010885456097034788,
+     "sim": 0.5889975595869658
+    }
+   ]
+  },
+  {
+   "support": 0.0005631470952375473,
+   "refute": 0.09283472905072027,
+   "stance": "neutral",
+   "quote": "Israel, Turkey, Iran offer aid as Venezuela’s 2 quakes kill at least 188.",
+   "quoteProb": 0.12377963873429368,
+   "supQuote": "Israel, Turkey, Iran offer aid as Venezuela’s 2 quakes kill at least 188.",
+   "refQuote": "Israel, Turkey, Iran offer aid as Venezuela’s 2 quakes kill at least 188.",
+   "read": false,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Al-Monitor",
+   "title": "Israel, Turkey, Iran offer aid as Venezuela’s 2 quakes kill at least 188",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUDZNUFd6SHUyX1hvLUEwSVhxeVhsaUYzY0dFb2JWeUl6RV9faEFFb2xHV3c2WlVnVGlZS3dGNUtXUm5nWk1NVXZySTVsdUZHTWMtb0NvRGVueHRTNDBYQVVwWjZzandXelNvdVloSXZ5WnZFcmZ0V1VoU0d4LW56VE5QMzUtZEdYeURIaFloR05DVUp5LWJRS09XbFJUS1V0djluVnJZek1CTlNQ?oc=5",
+   "date": "Thu, 25 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4578589061350584,
+   "allSents": [
+    {
+     "text": "Israel, Turkey, Iran offer aid as Venezuela’s 2 quakes kill at least 188.",
+     "entail": 0.0016647903131463363,
+     "contradict": 0.9808495651674694,
+     "sim": 0.4578589061350584
+    }
+   ]
+  },
+  {
+   "support": 0.0003291842455821776,
+   "refute": 0.25791114959897926,
+   "stance": "neutral",
+   "quote": "Turkey offers aid after powerful earthquakes hit Venezuela.",
+   "quoteProb": 0.34388153279863903,
+   "supQuote": "Turkey offers aid after powerful earthquakes hit Venezuela.",
+   "refQuote": "Turkey offers aid after powerful earthquakes hit Venezuela.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Turkish Minute",
+   "title": "Turkey offers aid after powerful earthquakes hit Venezuela",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM3dDQmoxQ1U4RXQ5eWotMFREdjlRdHZqd1ptQXg3dTFRUzVqaUZMZ1Utb3Z4UnMtSDNpanFBTjl3R1BlUTJvaVV5aDdDWWstMHBXdGg1bDV1NlhjS2otc1BpQWk0al9vWGN0ZXl5andTd2pkU2tORW10WC1JaGoxaldLNjNkNmR2V1YyQkQwOUJmRWZ2TXBzNS1wQl_SAaIBQVVfeXFMTjJlNVZSN1FCMkhmUHNOTWF6ZHdFbnRkTmF6SmFsWjc2UU1na3p5TFVHUndBUkZlblRfWllGQ01oY2FmQjZ4ZjZNTm5kV3lsVHZwMG10UmE3NXZUWmd0ckE3NW9meE9uMmc0a3VZeXQteUZTWXF4YUtnVEp6VkMybnpCeVFiMW1HMjg5MXJnbGl1OGJ6YmxCemhfaE50ZTVoWVp3?oc=5",
+   "date": "Thu, 25 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5250524619488767,
+   "allSents": [
+    {
+     "text": "Turkey offers aid after powerful earthquakes hit Venezuela.",
+     "entail": 0.0006825933530107866,
+     "contradict": 0.982028007014212,
+     "sim": 0.5250524619488767
+    }
+   ]
+  },
+  {
+   "support": 0.0005059582137825036,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Thousands of Turkish earthquake survivors in Canada face return after visa program ends.",
+   "quoteProb": 0.0006746109517100048,
+   "supQuote": "Thousands of Turkish earthquake survivors in Canada face return after visa program ends.",
+   "refQuote": "Thousands of Turkish earthquake survivors in Canada face return after visa program ends.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Turkish Minute",
+   "title": "Thousands of Turkish earthquake survivors in Canada face return after visa program ends",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQck1qTDltMzFTOHlqeHh0ak0wRnowNW9UdjRsZzc1a1ppWTNWNlNXWTl3RzBnNktpX2tLeTVHYV84TUxPTjlVNWpsMjNVdXhPVUhhblZRcVZMclpFa1gxR2lKa1BVVklSMFBtencta094S201T2Q2dks5SXJCb1FKVG9pV3dCU0JmNXNzRlIxU2l5aWZqYVBEaVBKa1NBMWszYTlNWHNMcnpXeVBOWFJQMW9FeGpNZ1NvU3BPNDlka05OQXlmS1NTM9IBzgFBVV95cUxObGhyNW5HNTZ1X1ZEcWNIbFhsa29ndFBQTmFVY3ZuMFh3TTBsSXVhQ0g4VERaQV9OV2RNRDJMU0g4Wng0VWJhWURGc1I3RklDQW5yNnExd05PcWVoUzViWkxDS01hSXFIQi1veFVaZ1dsT1hXWXFvZk9LVGlhZ09WREtQcFFKcXdmZE4xNUFxX1gwYmlJN051aElXTWZxMkdyMkd6d3dTdW13c2FVUHlXVTV0QVR4cFRUY1RFT2U5RHVXcUpXZks5VXMwQ0lwUQ?oc=5",
+   "date": "Mon, 16 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36359549497555566,
+   "allSents": [
+    {
+     "text": "Thousands of Turkish earthquake survivors in Canada face return after visa program ends.",
+     "entail": 0.003712744639997805,
+     "contradict": 0.10058513848706954,
+     "sim": 0.36359549497555566
+    }
+   ]
+  },
+  {
+   "support": 0.00024667344914748867,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Shaping the new Syria.",
+   "quoteProb": 0.00032889793219665155,
+   "supQuote": "Shaping the new Syria.",
+   "refQuote": "Shaping the new Syria.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Brookings",
+   "title": "Shaping the new Syria",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9saVZoenVRSkRleUxWaXZGeVBqOFdMUGlIckVMTEdGSGFYRmI5OXFyUWptVFQyRVJPOUE3b1RSM21DV2J2enBkNTl1eGZSZjlKVVJpeWpMWDB0ODJWc0EtNWlzUjlaRFFQ?oc=5",
+   "date": "Thu, 12 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.35162467043421297,
+   "allSents": [
+    {
+     "text": "Shaping the new Syria.",
+     "entail": 0.002229830724353426,
+     "contradict": 0.8747673227921675,
+     "sim": 0.35162467043421297
+    }
+   ]
+  },
+  {
+   "support": 0.9871172085265812,
+   "refute": 0.008155414822226844,
+   "stance": "supports",
+   "quote": "Read MoreFeb 07, 2023 16:07 ISTEarthquake-hit Turkey, Syria: Alia Bhatt, Priyanka Chopra, Shilpa Shetty Extend PrayersThe countries of Syria and Turkey were left devastated when an earthquake of magnitude 7.5 rocked the two nations, leaving more than 4,800 people dead and 23,000 injured.",
+   "quoteProb": 0.9876197883254509,
+   "supQuote": "Read MoreFeb 07, 2023 16:07 ISTEarthquake-hit Turkey, Syria: Alia Bhatt, Priyanka Chopra, Shilpa Shetty Extend PrayersThe countries of Syria and Turkey were left devastated when an earthquake of magnitude 7.5 rocked the two nations, leaving more than 4,800 people dead and 23,000 injured.",
+   "refQuote": "READ MOREFeb 07, 2023 14:17 ISTVideo Shows Destruction in Kurdish Region after Quakes Rock TurkeyFeb 07, 2023 14:07 IST5th Major Temblor Hits Turkey's Eastern Region: ReportAn earthquake of magnitude 5.7 struck eastern Turkey on Tuesday, the European Mediterranean Seismological Centre (EMSC) said.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Turkey-Syria Earthquake: Over 6,200 Killed; Turkish Prez Erdogan Declares 3-month State of Emergency in 10 Provinces",
+   "url": "https://www.news18.com/news/world/turkey-syria-earthquake-live-updates-death-toll-rescue-operation-livenews-7014367.html",
+   "date": "Tue, 07 Feb 2023 09:09:00 GMT",
+   "words": 3016,
+   "maxSim": 0.7533609196346698,
+   "allSents": [
+    {
+     "text": "Feb 07, 2023 14:42 ISTTurkey-Syria Earthquake: Rain Hampers Rescue Efforts, Death Toll Crosses 5,100The combined death toll from the 7.9-magnitude earthquake that struck southern Turkey on Monday has crossed the grim milestone of 5,000, leaving tens of thousands injured in southern Turkey and northern Syria.",
+     "entail": 0.9856094691299719,
+     "contradict": 0.0004275675324818053,
+     "sim": 0.7533609196346698
+    },
+    {
+     "text": "Read MoreFeb 07, 2023 16:07 ISTEarthquake-hit Turkey, Syria: Alia Bhatt, Priyanka Chopra, Shilpa Shetty Extend PrayersThe countries of Syria and Turkey were left devastated when an earthquake of magnitude 7.5 rocked the two nations, leaving more than 4,800 people dead and 23,000 injured.",
+     "entail": 0.9876197883254509,
+     "contradict": 0.0005825482546998684,
+     "sim": 0.7449775776239613
+    },
+    {
+     "text": "(Image: Reuters) Turkey-Syria Earthquake updates: Fifth major aftershock of magnitude 5.7 hit the eastern region of Turkey on Tuesday.",
+     "entail": 0.8311723849033519,
+     "contradict": 0.0007256206891533063,
+     "sim": 0.7382954922115892
+    },
+    {
+     "text": "Feb 07, 2023 15:32 ISTTurkey Earthquake: Up to 23 Million People Could Be Affected by Turkey, Syria Quake, Says WHOUp to 23 million people could be affected by the massive earthquake that has killed thousands in Turkey and Syria, the World Health Organization warned Tuesday.",
+     "entail": 0.982558116920671,
+     "contradict": 0.00027912115853147534,
+     "sim": 0.7301421344319621
+    },
+    {
+     "text": "It is being tried to prevent from the sea by navy vessels. pic.twitter.com/K5Jh6JpjT6— focuSEA (@focuseatv) February 7, 2023 Feb 07, 2023 13:08 ISTVestiges of Life After an Earthquake | Turkey & Syria Quake So Far, In Chilling PicturesRescuers in Turkey and Syria dug with their bare hands through the freezing night Tuesday hunting for survivors among the rubble of thousands of buildings felled in a series of violent earthquakes.",
+     "entail": 0.9122284289962184,
+     "contradict": 0.0025422804119273083,
+     "sim": 0.6808562094837275
+    },
+    {
+     "text": "READ MOREFeb 07, 2023 14:17 ISTVideo Shows Destruction in Kurdish Region after Quakes Rock TurkeyFeb 07, 2023 14:07 IST5th Major Temblor Hits Turkey's Eastern Region: ReportAn earthquake of magnitude 5.7 struck eastern Turkey on Tuesday, the European Mediterranean Seismological Centre (EMSC) said.",
+     "entail": 0.006771744661744201,
+     "contradict": 0.011898138371226153,
+     "sim": 0.6755953956919152
+    },
+    {
+     "text": "As of now, 21,103 people were injured, almost 6,000 buildings were collapsed and three airports were damaged.”Feb 07, 2023 15:44 ISTEarthquake in Turkey: PM Modi Recalls 2001 Bhuj EarthquakePrime Minister Narendra Modi on Tuesday spoke about the devastating earthquake which has hit Turkey and Syria and noted that India is providing all possible assistance.",
+     "entail": 0.9768352554457536,
+     "contradict": 0.0005624109204022778,
+     "sim": 0.673405167332925
+    }
+   ]
+  },
+  {
+   "support": 0.9446908196511659,
+   "refute": 0.019737842959867132,
+   "stance": "supports",
+   "quote": "News explainers Turkey, Syria Earthquake: As Over a 150 Killed, Deja Vu of Deadly 1999 Devastation | ExplainedLast Updated:February 06, 2023, 11:03 ISTExplained: Turkey sits on top of major fault lines and is frequently shaken by earthquakes.",
+   "quoteProb": 0.9508789137898344,
+   "supQuote": "News explainers Turkey, Syria Earthquake: As Over a 150 Killed, Deja Vu of Deadly 1999 Devastation | ExplainedLast Updated:February 06, 2023, 11:03 ISTExplained: Turkey sits on top of major fault lines and is frequently shaken by earthquakes.",
+   "refQuote": "Turkey, Syria Earthquake: As Over a 150 Killed, Deja Vu of Deadly 1999 Devastation | Explained",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Turkey, Syria Earthquake: As Over a 150 Killed, Deja Vu of Deadly 1999 Devastation | Explained",
+   "url": "https://www.news18.com/news/explainers/turkey-syria-earthquake-death-toll-1999-izmit-quake-reminder-explained-7006213.html",
+   "date": "Sun, 05 Feb 2023 21:33:00 GMT",
+   "words": 1152,
+   "maxSim": 0.7738890027125397,
+   "allSents": [
+    {
+     "text": "News explainers Turkey, Syria Earthquake: As Over a 150 Killed, Deja Vu of Deadly 1999 Devastation | ExplainedLast Updated:February 06, 2023, 11:03 ISTExplained: Turkey sits on top of major fault lines and is frequently shaken by earthquakes.",
+     "entail": 0.9508789137898344,
+     "contradict": 0.0007811244306578783,
+     "sim": 0.7738890027125397
+    },
+    {
+     "text": "Some 18,000 were killed in powerful earthquakes that hit northwest Turkey in 1999Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Rescuers carry a person on a stretcher work at the site of a collapsed building, following an earthquake, in Hama, Syria, in this handout released by SANA on February 6, 2023.",
+     "entail": 0.9261265372351604,
+     "contradict": 0.005546955743886206,
+     "sim": 0.7454991603232407
+    },
+    {
+     "text": "The earthquake farther west in Istanbul resulted in a large amount of destruction and hundreds of fatalities.The Faultline Where the 2023 Earthquake OccurredAccording to a report by USGS, the 7.8-magnitude earthquake occurred in southern Turkey, close to Syria’s northern border.A magnitude 6.7 aftershock occurred 11 minutes after the initial earthquake.",
+     "entail": 0.0023845062738092945,
+     "contradict": 0.002077906036698452,
+     "sim": 0.7337587154953711
+    },
+    {
+     "text": "Turkey, Syria Earthquake: As Over a 150 Killed, Deja Vu of Deadly 1999 Devastation | Explained",
+     "entail": 0.0009084846303368718,
+     "contradict": 0.02429978141616629,
+     "sim": 0.6828721583029674
+    },
+    {
+     "text": "SANA/Handout via REUTERSA powerful 7.8 magnitude earthquake hit southeast Turkey and Syria early Monday, toppling buildings and sending panicked residents pouring outside in a cold winter night.",
+     "entail": 0.8406539871761223,
+     "contradict": 0.0002878154421065417,
+     "sim": 0.6563909982818532
+    },
+    {
+     "text": "Along with several cities, the area is home to home to millions of Syrian refugees who fled their country’s long-running civil war.Turkey sits on top of major fault lines and is frequently shaken by earthquakes.",
+     "entail": 0.002330182730870737,
+     "contradict": 0.0029653143772271225,
+     "sim": 0.5355762539354041
+    },
+    {
+     "text": "Rescuers carry a person on a stretcher work at the site of a collapsed building, following an earthquake, in Hama, Syria, in this handout released by SANA on February 6, 2023.",
+     "entail": 0.020304291012584293,
+     "contradict": 0.049503855145758106,
+     "sim": 0.5113505337524029
+    }
+   ]
+  },
+  {
+   "support": 0.7327572503151036,
+   "refute": 0.003830024157355762,
+   "stance": "supports",
+   "quote": "Turkey-Syria earthquake: Turkey was hit by a series of devastating earthquakes on Monday, 6 February.",
+   "quoteProb": 0.8239063567748659,
+   "supQuote": "Turkey-Syria earthquake: Turkey was hit by a series of devastating earthquakes on Monday, 6 February.",
+   "refQuote": "Another 6.6 magnitude earthquake was measured shortly after in Gaziantep province of Turkey.Turkey is known to be prone to earthquakes, lying as it does at the junction of three tectonic plates, Eurasian, Arabian and African.",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WION",
+   "title": "Earthquake in Turkey, Syria: Why earthquakes happen, how are they measured, what makes Turkey earthquake-prone",
+   "url": "https://www.wionews.com/world/earthquake-in-turkey-syria-why-earthquakes-happen-how-are-they-measured-what-makes-turkey-earthquake-prone-559875",
+   "date": "Mon, 16 Nov 2026 01:33:00 GMT",
+   "words": 1181,
+   "maxSim": 0.8077175157698955,
+   "allSents": [
+    {
+     "text": "Turkey-Syria earthquake: Turkey was hit by a series of devastating earthquakes on Monday, 6 February.",
+     "entail": 0.8239063567748659,
+     "contradict": 0.0006205061766019834,
+     "sim": 0.8077175157698955
+    },
+    {
+     "text": "Earthquake in Turkey, Syria: Why earthquakes happen, how are they measured, what makes Turkey earthquake-prone",
+     "entail": 0.007899844200534287,
+     "contradict": 0.0024654492234658675,
+     "sim": 0.6453838392869721
+    },
+    {
+     "text": "Another 6.6 magnitude earthquake was measured shortly after in Gaziantep province of Turkey.Turkey is known to be prone to earthquakes, lying as it does at the junction of three tectonic plates, Eurasian, Arabian and African.",
+     "entail": 0.0028154923490614396,
+     "contradict": 0.006894124320470658,
+     "sim": 0.5943737489089971
+    },
+    {
+     "text": "According to Disaster and Management Authority (AFAD), out of these 33,000 earthquakes, 332 were of magnitudes more than 4.0.Turkey is located on the Anatolian tectonic plate, which is wedged between the Eurasian and African plates.",
+     "entail": 0.0006498899538561767,
+     "contradict": 0.007851177132384176,
+     "sim": 0.5460404729794867
+    },
+    {
+     "text": "Temperatures in the affected areas are also playing on the enemy side and are frequently dropping below freezing.The epicentre of the 7.4 magnitude earthquake was located in the Turkish province of Kahramanmaras near the Syrian border.",
+     "entail": 0.7905489173133528,
+     "contradict": 0.0013203832775505497,
+     "sim": 0.5033504471473653
+    },
+    {
+     "text": "The length of the wiggle depends on the size of the fault, and the size of the wiggle depends on the amount of slip.Why is Turkey prone to earthquakes?This is not the first time that Turkey has experienced seismic activity, in 2020 itself, it recorded almost 33,000 small earthquakes in the region.",
+     "entail": 0.0003935923139392931,
+     "contradict": 0.004902610104840567,
+     "sim": 0.4723798944694521
+    },
+    {
+     "text": "Pictures coming out of Turkey and Syria as emergency workers rescue people from the rubble are heart-wrenching and horrifying.",
+     "entail": 0.004632330995055319,
+     "contradict": 0.003089633351658515,
+     "sim": 0.4678981296800456
+    }
+   ]
+  },
+  {
+   "support": 0.3350653801731881,
+   "refute": 0.0007170785041655866,
+   "stance": "neutral",
+   "quote": "French satirical magazine Charlie Hebdo has become controversy's hot topic yet again after it mocked the devastating earthquake that hit Turkey and Syria on February 6th.",
+   "quoteProb": 0.3653584731489829,
+   "supQuote": "French satirical magazine Charlie Hebdo has become controversy's hot topic yet again after it mocked the devastating earthquake that hit Turkey and Syria on February 6th.",
+   "refQuote": "This is hate speech!,\" another user wrote in reply.Add WION as a Preferred SourceALSO READ |Death toll crosses 8,300 in Turkey-Syria earthquake, thousands left injured\"You are so dishonorable, you are not human that you can have fun with it while innocent people, children, babies lose their lives here!,\" reacted another user.President Recep Tayyip Erdoğan has declared a three-month state of emergency in ten of Turkey’s provinces.",
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WION",
+   "title": "Charlie Hebdo under fire for cartoon mocking Turkey-Syria earthquake tragedy",
+   "url": "https://www.wionews.com/world/charlie-hebdo-under-fire-for-satire-mocking-turkiye-syria-earthquake-tragedy-560003",
+   "date": "Thu, 19 Nov 2026 03:35:00 GMT",
+   "words": 835,
+   "maxSim": 0.5495971803557466,
+   "allSents": [
+    {
+     "text": "This is hate speech!,\" another user wrote in reply.Add WION as a Preferred SourceALSO READ |Death toll crosses 8,300 in Turkey-Syria earthquake, thousands left injured\"You are so dishonorable, you are not human that you can have fun with it while innocent people, children, babies lose their lives here!,\" reacted another user.President Recep Tayyip Erdoğan has declared a three-month state of emergency in ten of Turkey’s provinces.",
+     "entail": 0.3424122632884688,
+     "contradict": 0.0020831467961232126,
+     "sim": 0.5495971803557466
+    },
+    {
+     "text": "Charlie Hebdo under fire for cartoon mocking Turkey-Syria earthquake tragedy",
+     "entail": 0.02880916374578577,
+     "contradict": 0.0005168753142496006,
+     "sim": 0.5178656756670907
+    },
+    {
+     "text": "French satirical magazine Charlie Hebdo has become controversy's hot topic yet again after it mocked the devastating earthquake that hit Turkey and Syria on February 6th.",
+     "entail": 0.8119440275256756,
+     "contradict": 0.0008907308772114126,
+     "sim": 0.4574929567396815
+    },
+    {
+     "text": "Combined with the 2,470 known deaths in Syria.",
+     "entail": 0.0013502747183044127,
+     "contradict": 0.09643418918340833,
+     "sim": 0.4112389001990826
+    },
+    {
+     "text": "A similar-sized earthquake in the region in 1999 killed at least 17,000 people.WATCH WION LIVE HEREYou can now write for wionews.com and be a part of the community.",
+     "entail": 0.0002585425459475936,
+     "contradict": 0.959221010833262,
+     "sim": 0.3581726487586085
+    }
+   ]
+  },
+  {
+   "support": 0.856741700852114,
+   "refute": 0.01730723467408355,
+   "stance": "supports",
+   "quote": "(Reuters)As per a report by BBC, the tech giant admitted that its early warning system for earthquakes failed to send accurate alerts to around 10 million people during the 2023 deadly quake.Two major earthquakes - of magnitudes 7.8 and 7.7 - struck southern and central Turkey, near the border with Syria on February 6, 2023.",
+   "quoteProb": 0.9716000400789574,
+   "supQuote": "(Reuters)As per a report by BBC, the tech giant admitted that its early warning system for earthquakes failed to send accurate alerts to around 10 million people during the 2023 deadly quake.Two major earthquakes - of magnitudes 7.8 and 7.7 - struck southern and central Turkey, near the border with Syria on February 6, 2023.",
+   "refQuote": "Two years after around 55,000 people died in the devastating earthquake in Turkey, Google has admitted that its earthquake alert system failed to send warnings.Turkey earthquake: An aerial view shows collapsed and damaged buildings following an earthquake in Hatay, Turkey.",
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Google admits it failed to warn 10 million people during deadly Turkey earthquake in 2023",
+   "url": "https://www.hindustantimes.com/world-news/google-admits-it-failed-to-warn-10-million-people-during-deadly-turkey-earthquake-in-2023-bbc-report-101753684260437.html",
+   "date": "Mon, 28 Jul 2025 04:27:00 GMT",
+   "words": 641,
+   "maxSim": 0.7713105132324726,
+   "allSents": [
+    {
+     "text": "(Reuters)As per a report by BBC, the tech giant admitted that its early warning system for earthquakes failed to send accurate alerts to around 10 million people during the 2023 deadly quake.Two major earthquakes - of magnitudes 7.8 and 7.7 - struck southern and central Turkey, near the border with Syria on February 6, 2023.",
+     "entail": 0.9716000400789574,
+     "contradict": 0.002240148678402809,
+     "sim": 0.7713105132324726
+    },
+    {
+     "text": "Due to the slow movement of earthquake, the Google system is often at times able to send out timely alerts.The most serious alert in this system is the \"Take Action\" alert which sets off a loud alarm and will override the user's Do Not Disturb setting as well to alert of a major earthquake.The 2023 earthquake in Turkey started at 4:17 AM.",
+     "entail": 0.0006230865168759173,
+     "contradict": 0.0034400070520283414,
+     "sim": 0.5828108749613057
+    },
+    {
+     "text": "Google admits it failed to warn 10 million people during deadly Turkey earthquake in 2023",
+     "entail": 0.001208182663697612,
+     "contradict": 0.0014169663877195019,
+     "sim": 0.5753102297054695
+    },
+    {
+     "text": "Two years after around 55,000 people died in the devastating earthquake in Turkey, Google has admitted that its earthquake alert system failed to send warnings.Turkey earthquake: An aerial view shows collapsed and damaged buildings following an earthquake in Hatay, Turkey.",
+     "entail": 0.0025991919570882488,
+     "contradict": 0.04509183426087628,
+     "sim": 0.5685608006770616
+    },
+    {
+     "text": "The strong tremors resulted in the deaths of around 55,000 people in Turkey and over 5,000 in Syria.",
+     "entail": 0.8213361575274906,
+     "contradict": 0.0013104591456302639,
+     "sim": 0.5182520974721053
+    },
+    {
+     "text": "Trending NewsThe strong tremors resulted in the deaths of around 55,000 people in Turkey and over 5,000 in Syria.",
+     "entail": 0.7880882992339608,
+     "contradict": 0.00367185938710783,
+     "sim": 0.5064504181950144
+    }
+   ]
+  },
+  {
+   "support": 0.00009886632735399956,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Turkey’s Sultansuyu Dam returns to full capacity after major post-earthquake rehabilitation.",
+   "quoteProb": 0.00013182176980533274,
+   "supQuote": "Turkey’s Sultansuyu Dam returns to full capacity after major post-earthquake rehabilitation.",
+   "refQuote": "Turkey’s Sultansuyu Dam returns to full capacity after major post-earthquake rehabilitation.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "International Water Power",
+   "title": "Turkey’s Sultansuyu Dam returns to full capacity after major post-earthquake rehabilitation",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYnhQaVpmTVRCeVI4eHNxMHZFc0RTZFlfZGlqSlUyVHNHeE96QjFjaE5TRHlRYnVCSTl3cWIyM2JiOXBpRGNiVFJ6NF9nQXloNVRTTnRJOU92SkU1bnRaWFBVY253YnBYTHY2NURyRGFSVXlFeHdmTEwyajdpdEx4bDdFRHp4UXZSMWoxNzRscWhlNHNDdV9FbW5FUk9HQmE3WjF0RUZZdFBMU1pJUElrM2hvQU1zOXpjX1pfWE5pU0N5cHBlMUhVa0wtMA?oc=5",
+   "date": "Fri, 17 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3432560782722995,
+   "allSents": [
+    {
+     "text": "Turkey’s Sultansuyu Dam returns to full capacity after major post-earthquake rehabilitation.",
+     "entail": 0.0010666158670563591,
+     "contradict": 0.002484748485112976,
+     "sim": 0.3432560782722995
+    }
+   ]
+  },
+  {
+   "support": 0.00018887399697094768,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "What recent developments in Syria mean for the Kurds.",
+   "quoteProb": 0.0002518319959612636,
+   "supQuote": "What recent developments in Syria mean for the Kurds.",
+   "refQuote": "What recent developments in Syria mean for the Kurds.",
+   "read": false,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Chatham House",
+   "title": "What recent developments in Syria mean for the Kurds",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTFMSURxdUViQkg1bWplVWd4OEI3NkZJYjVRZzRZRWxIQWpBTUJoTTdvSC1KVC00cnl2S2JMZ195UjRodFFoS3lTUVhySFFxQ3JGR3hpT3dHMTZqeHR1cGlJRFQ0U21IWFN3c015M3JSeHJHT0xYTUNIVF8zVXZxdk11Tms?oc=5",
+   "date": "Tue, 10 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3655856188976403,
+   "allSents": [
+    {
+     "text": "What recent developments in Syria mean for the Kurds.",
+     "entail": 0.0013439104496978905,
+     "contradict": 0.5389066006253683,
+     "sim": 0.3655856188976403
+    }
+   ]
+  },
+  {
+   "support": 0.00027448950666076125,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "After the 2025 quake off Istanbul, seismologists say a locked fault near 18 million people is likely to break next.",
+   "quoteProb": 0.000365986008881015,
+   "supQuote": "After the 2025 quake off Istanbul, seismologists say a locked fault near 18 million people is likely to break next.",
+   "refQuote": "After the 2025 quake off Istanbul, seismologists say a locked fault near 18 million people is likely to break next.",
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Futura, le média qui explore le monde",
+   "title": "After the 2025 quake off Istanbul, seismologists say a locked fault near 18 million people is likely to break next",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOclAwekVtYWl6QUxWaXRtelR5cG9BTnJYRW5pWi1fSXhmMHI0NWNTY0JUZ3JqaW9HOC10VkNyOHVSUVdHMHpFU0h2VjBZR2ItOXdlclpZV2RVRFN2NFNvRzVqVGdoQ1dPZzBfdkZJVU5wemVJVjlMMTV6TmFlMWZ4TnlUT0tNbzYxOW1nQUJjYUp2cE1leURUWnRTNVNxWGc4ZWJTdWxjSjF6dGJPTUF4NWxmZ2ZLN0ZNcEZSOUV1bHRUQkQzMmhWNC05eWpVSGgxT0RGLWpfX1RqZ0dYV1IwejU4VFZtcXpESFJNRA?oc=5",
+   "date": "Sun, 25 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37616578831998815,
+   "allSents": [
+    {
+     "text": "After the 2025 quake off Istanbul, seismologists say a locked fault near 18 million people is likely to break next.",
+     "entail": 0.0016817931768814804,
+     "contradict": 0.7994929300174113,
+     "sim": 0.37616578831998815
+    }
+   ]
+  },
+  {
+   "support": 0.7401238333193279,
+   "refute": 0.0316760483291031,
+   "stance": "supports",
+   "quote": "The death countfrom the February 6, 2023, earthquakes in Turkey and Syria had surpassed 50,000, making it one of the deadliest quakes of this decade.",
+   "quoteProb": 0.9868234664268793,
+   "supQuote": "The death countfrom the February 6, 2023, earthquakes in Turkey and Syria had surpassed 50,000, making it one of the deadliest quakes of this decade.",
+   "refQuote": "A magnitude 7.0 earthquake hit Haiti and devastated the capital, Port-au-Prince, on January 13, 2010.",
+   "read": true,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Twin Quakes Rock Venezuela: Top 10 Deadliest Earthquakes On Record",
+   "url": "https://www.ndtv.com/world-news/twin-earthquakes-rock-venezuela-top-10-deadliest-earthquakes-on-record-11684871",
+   "date": "Mon, 06 Jul 2026 07:00:00 GMT",
+   "words": 478,
+   "maxSim": 0.7043350115207996,
+   "allSents": [
+    {
+     "text": "The death countfrom the February 6, 2023, earthquakes in Turkey and Syria had surpassed 50,000, making it one of the deadliest quakes of this decade.",
+     "entail": 0.9868234664268793,
+     "contradict": 0.0004087803553132348,
+     "sim": 0.7043350115207996
+    },
+    {
+     "text": "A magnitude 7.0 earthquake hit Haiti and devastated the capital, Port-au-Prince, on January 13, 2010.",
+     "entail": 0.0000618995949219583,
+     "contradict": 0.9902859526770613,
+     "sim": 0.4327555841574324
+    },
+    {
+     "text": "On September 28, 2018, a magnitude 7.5 earthquake struck Indonesia's Sulawesi island.",
+     "entail": 0.00006911691246293676,
+     "contradict": 0.9966224139764429,
+     "sim": 0.4119580107769107
+    },
+    {
+     "text": "On December 26, 2003, a magnitude 6.6 earthquake was reported in Iran's southeastern Kerman province.",
+     "entail": 0.00008985840972314282,
+     "contradict": 0.996136690195666,
+     "sim": 0.39711833163620236
+    },
+    {
+     "text": "Nearly 9,000 people were killed when a magnitude 7.8 earthquake hit Nepal on April 25, 2015.",
+     "entail": 0.00007222282547609004,
+     "contradict": 0.989755795496324,
+     "sim": 0.3877122120830352
+    },
+    {
+     "text": "On October 8, 2005, a magnitude 7.6 earthquake occurred northeast of Islamabad in Pakistan, in which at least 73,000 people were killed.",
+     "entail": 0.00007012178936561396,
+     "contradict": 0.987909215353028,
+     "sim": 0.37573214794722976
+    },
+    {
+     "text": "On December 26, 2004, a magnitude 9.1 earthquake struck off the coast of Aceh in Indonesia's Sumatra island.",
+     "entail": 0.00010712823489621547,
+     "contradict": 0.9950259253388102,
+     "sim": 0.3646767209682633
+    }
+   ]
+  },
+  {
+   "support": 0.9001657686549752,
+   "refute": 0.0027024301261203637,
+   "stance": "supports",
+   "quote": "What's been happening?published at 22:55 GMT 8 February 2023 A major international rescue effort is under way after more than 12,000 people in Turkey and Syria were killed in Monday's earthquake.Here are the latest developments: EU aid: The EU said it would send €3.5m (£3.1m) in aid to Syria and an initial €3m (£2.7m) in aid to Turkey.",
+   "quoteProb": 0.9490156126008729,
+   "supQuote": "What's been happening?published at 22:55 GMT 8 February 2023 A major international rescue effort is under way after more than 12,000 people in Turkey and Syria were killed in Monday's earthquake.Here are the latest developments: EU aid: The EU said it would send €3.5m (£3.1m) in aid to Syria and an initial €3m (£2.7m) in aid to Turkey.",
+   "refQuote": "What's been happening?published at 22:55 GMT 8 February 2023 A major international rescue effort is under way after more than 12,000 people in Turkey and Syria were killed in Monday's earthquake.Here are the latest developments: EU aid: The EU said it would send €3.5m (£3.1m) in aid to Syria and an initial €3m (£2.7m) in aid to Turkey.",
+   "read": true,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Impossible to prepare for disasters this big, Turkey's president says",
+   "url": "https://www.bbc.com/news/live/64533954?pinned_post_locator=urn:asset:3b6c9a2d-e75f-4221-bb8e-9fda94ff56d6&pinned_post_asset_id=63e3afe729a1622a16c41a37",
+   "date": "Sat, 04 Feb 2023 16:00:00 GMT",
+   "words": 3603,
+   "maxSim": 0.7258716600115896,
+   "allSents": [
+    {
+     "text": "What's been happening?published at 22:55 GMT 8 February 2023 A major international rescue effort is under way after more than 12,000 people in Turkey and Syria were killed in Monday's earthquake.Here are the latest developments: EU aid: The EU said it would send €3.5m (£3.1m) in aid to Syria and an initial €3m (£2.7m) in aid to Turkey.",
+     "entail": 0.9490156126008729,
+     "contradict": 0.0031985175356211556,
+     "sim": 0.7258716600115896
+    },
+    {
+     "text": "WATCH: Baby among those rescued two days after quakepublished at 19:18 GMT 8 February 2023 Media caption, Turkey-Syria earthquake: Baby among those still being rescued days laterA video released by Turkish rescuers shows people, including a baby, being freed from the rubble days after the massive earthquake hit.The video contains some upsetting scenes.",
+     "entail": 0.04545777091369245,
+     "contradict": 0.00045120799707837924,
+     "sim": 0.5958216228372104
+    },
+    {
+     "text": "We're pausing our coveragepublished at 22:59 GMT 8 February 2023 We're pausing our coverage of the aftermath of Monday's earthquakes, which claimed the lives of more than 12,000 people in Turkey and Syria.",
+     "entail": 0.946365737781085,
+     "contradict": 0.001589020458434465,
+     "sim": 0.578714319798276
+    },
+    {
+     "text": "What caused the earthquake?published at 22:20 GMT 8 February 2023 The Earth's crust is made up of separate bits, called plates, which nestle alongside one another.These plates often try to move but are prevented by the friction of rubbing up against an adjoining one.",
+     "entail": 0.0004953699759497585,
+     "contradict": 0.002852131590609754,
+     "sim": 0.48982379195797565
+    },
+    {
+     "text": "In pictures: Survivors pulled from the rubble in Turkey's Hatay provincepublished at 18:46 GMT 8 February 2023 Image source, EPAImage caption, Rescuers carry a survivor from the wreckage of a building in Hatay, TurkeyPictures show survivors being pulled from the rubble in Turkey's Hatay province, which sits immediately south of earthquakes' epicentres.",
+     "entail": 0.001594620482264842,
+     "contradict": 0.005463847434256985,
+     "sim": 0.4866655454179844
+    },
+    {
+     "text": "\"There are some difficulties in terms of Turkey's and the international community's aid [reaching Syria].",
+     "entail": 0.00037368200176094595,
+     "contradict": 0.00840222614808443,
+     "sim": 0.4541747545606243
+    },
+    {
+     "text": "Impossible to prepare for disasters this big, Turkey's president says",
+     "entail": 0.0004736247598071684,
+     "contradict": 0.0018606744226994155,
+     "sim": 0.4412045247674874
+    }
+   ]
+  },
+  {
+   "support": 0.9848896606812283,
+   "refute": 0.00272248054211908,
+   "stance": "supports",
+   "quote": "Feb 06, 2023 20:50 ISTTurkey Earthquake: Syria Requests for International Aid After Quake Kills Over 800The Syrian government has urged the international community to come to its aid after more than 800 people died across the country following a 7.8-magnitude earthquake in neighbouring Turkey.",
+   "quoteProb": 0.9852844991668305,
+   "supQuote": "Feb 06, 2023 20:50 ISTTurkey Earthquake: Syria Requests for International Aid After Quake Kills Over 800The Syrian government has urged the international community to come to its aid after more than 800 people died across the country following a 7.8-magnitude earthquake in neighbouring Turkey.",
+   "refQuote": "Feb 06, 2023 21:34 ISTTurkey Earthquake: Building Collapse After Massive Quake in Turkey's Kahramanmaras | In PicsA man stands in front of collapsed buildings following an earthquake in Kahramanmaras, Turkey February 6, 2023.",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Turkey Earthquake Updates: Death Toll Crosses 2,600-mark in Turkey, Syria After Massive Quakes",
+   "url": "https://www.news18.com/news/world/turkey-earthquake-live-updates-7-9-magnitude-earthquake-strikes-south-turkey-at-least-10-reported-dead-toll-expected-to-rise-livenews-7005613.html",
+   "date": "Sun, 05 Feb 2023 23:08:00 GMT",
+   "words": 2244,
+   "maxSim": 0.7870617060054046,
+   "allSents": [
+    {
+     "text": "Feb 06, 2023 19:16 ISTIn Pics | Maps Shows Areas Hit Due to 7.8 Magnitude Earthquake in Turkey, SyriaA map by AFP shows the areas affected by the 7.8-magnitude earthquake in Turkey and Syria.",
+     "entail": 0.4121156310372252,
+     "contradict": 0.0004816296137309006,
+     "sim": 0.7870617060054046
+    },
+    {
+     "text": "Feb 06, 2023 19:13 IST Turkey Earthquakes: Rescue Workers Search Rubble for Survivors in Turkish City of Diyarbakir | WATCHFeb 06, 2023 18:50 ISTIsrael's Netanyahu Says has Approved Request to Aid Quake-hit SyriaIsrael’s Prime Minister Benjamin Netanyahu said he had given the go-ahead to send aid to earthquake-hit Syria, after receiving a request through diplomatic channels as the neighbours have no official relations.",
+     "entail": 0.15766016183426937,
+     "contradict": 0.0005578421685192783,
+     "sim": 0.7266185551323561
+    },
+    {
+     "text": "READ MOREFeb 06, 2023 19:30 ISTEarthquake LIVE Updates: Death Toll Rises Over 1,900 for Quake-hit Turkey, SyriaThe combined death toll due to the massive 7.8-magnitude earthquake has risen to 1,904 with authorities updating the figures to 1,121 deaths in Turkey and 783 confirmed fatalities in Syria, according to an AFP report.",
+     "entail": 0.9837051452244217,
+     "contradict": 0.0003901733149768991,
+     "sim": 0.7041443139530983
+    },
+    {
+     "text": "Feb 06, 2023 20:50 ISTTurkey Earthquake: Syria Requests for International Aid After Quake Kills Over 800The Syrian government has urged the international community to come to its aid after more than 800 people died across the country following a 7.8-magnitude earthquake in neighbouring Turkey.",
+     "entail": 0.9852844991668305,
+     "contradict": 0.0003344158064504654,
+     "sim": 0.7016842883896615
+    },
+    {
+     "text": "Feb 06, 2023 21:34 ISTTurkey Earthquake: Building Collapse After Massive Quake in Turkey's Kahramanmaras | In PicsA man stands in front of collapsed buildings following an earthquake in Kahramanmaras, Turkey February 6, 2023.",
+     "entail": 0.004270347535552498,
+     "contradict": 0.00298819305535823,
+     "sim": 0.6940069127164652
+    },
+    {
+     "text": "Duzce was one of the regions hit by the 7.4-magnitude earthquake, which was the worst to hit Turkey in decades.Feb 06, 2023 22:16 ISTTurkey, Syria Earthquakes: Death Toll Crosses 2,400-mark Turkey’s Vice President Fuat Oktay announced that at least 1,541 people died, 9,733 were injured and 3,471 buildings were destroyed due to the massive 7.8 magnitude earthquake and following aftershocks that struck the country in the morning.",
+     "entail": 0.9830094561271258,
+     "contradict": 0.002967272923947308,
+     "sim": 0.6890464229122096
+    },
+    {
+     "text": "Turkey Earthquake Updates: Death Toll Crosses 2,600-mark in Turkey, Syria After Massive Quakes",
+     "entail": 0.8187657027292534,
+     "contradict": 0.0032271312315496486,
+     "sim": 0.6711890379664452
+    }
+   ]
+  },
+  {
+   "support": 0.0035228683026048272,
+   "refute": 0.0010809911662631264,
+   "stance": "neutral",
+   "quote": "May our Lord protect our country and nation from all kinds of disasters.\"27.10.202520:42 GMTQuake is close to cities with large populations in TurkeyThe earthquake is close to densely populated cities like Istanbul and Izmir.Istanbul has a population of 15 million people and Izmir is the country's third-largest city.‌",
+   "quoteProb": 0.0042138969315949635,
+   "supQuote": "May our Lord protect our country and nation from all kinds of disasters.\"27.10.202520:42 GMTQuake is close to cities with large populations in TurkeyThe earthquake is close to densely populated cities like Istanbul and Izmir.Istanbul has a population of 15 million people and Izmir is the country's third-largest city.‌",
+   "refQuote": "Turkey earthquake LIVE: Panic as buildings collapse in 6.1 magnitude tremor",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Turkey earthquake LIVE: Panic as buildings collapse in 6.1 magnitude tremor",
+   "url": "https://www.mirror.co.uk/news/world-news/breaking-turkey-earthquake-live-balikesir-36142500?ref=cupure",
+   "date": "Sun, 26 Oct 2025 23:01:00 GMT",
+   "words": 1155,
+   "maxSim": 0.5588925388635496,
+   "allSents": [
+    {
+     "text": "Turkey earthquake LIVE: Panic as buildings collapse in 6.1 magnitude tremor",
+     "entail": 0.001959978637080329,
+     "contradict": 0.0025032039497937942,
+     "sim": 0.5588925388635496
+    },
+    {
+     "text": "May our Lord protect our country and nation from all kinds of disasters.\"27.10.202520:42 GMTQuake is close to cities with large populations in TurkeyThe earthquake is close to densely populated cities like Istanbul and Izmir.Istanbul has a population of 15 million people and Izmir is the country's third-largest city.‌",
+     "entail": 0.008251932691246133,
+     "contradict": 0.004327642493665748,
+     "sim": 0.47872951479873455
+    }
+   ]
+  },
+  {
+   "support": 0.6295876114470822,
+   "refute": 0.00018253051681783644,
+   "stance": "supports",
+   "quote": "Earthquake hits Turkey and Syria: Powerful 7.9 magnitude quake kills over 1,200 and injures over 3,000.",
+   "quoteProb": 0.8394501485961097,
+   "supQuote": "Earthquake hits Turkey and Syria: Powerful 7.9 magnitude quake kills over 1,200 and injures over 3,000.",
+   "refQuote": "Earthquake hits Turkey and Syria: Powerful 7.9 magnitude quake kills over 1,200 and injures over 3,000.",
+   "read": false,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Shields Gazette",
+   "title": "Earthquake hits Turkey and Syria: Powerful 7.9 magnitude quake kills over 1,200 and injures over 3,000",
+   "url": "https://www.shieldsgazette.com/read-this/turkey-syria-earthquake-4015467",
+   "date": "Mon, 06 Feb 2023 03:28:00 GMT",
+   "words": 0,
+   "maxSim": 0.6742702560016488,
+   "allSents": [
+    {
+     "text": "Earthquake hits Turkey and Syria: Powerful 7.9 magnitude quake kills over 1,200 and injures over 3,000.",
+     "entail": 0.8394501485961097,
+     "contradict": 0.0002871441114475502,
+     "sim": 0.6742702560016488
+    }
+   ]
+  },
+  {
+   "support": 0.7665769628717369,
+   "refute": 0.26337673790712324,
+   "stance": "supports",
+   "quote": "More than 3,400 dead after powerful earthquake hits Turkey and Syria",
+   "quoteProb": 0.8381020072625718,
+   "supQuote": "More than 3,400 dead after powerful earthquake hits Turkey and Syria",
+   "refQuote": "Some 18,000 people were killed in a similarly powerful earthquakes that hit north-west Turkey in 1999.",
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "LBC",
+   "title": "More than 3,400 dead after powerful earthquake hits Turkey and Syria",
+   "url": "https://www.lbc.co.uk/article/128139b126354eae9888ef8f4ec31235-DWzRBd_2/",
+   "date": "Mon, 06 Feb 2023 13:44:00 GMT",
+   "words": 1162,
+   "maxSim": 0.6549674525658336,
+   "allSents": [
+    {
+     "text": "More than 3,400 dead after powerful earthquake hits Turkey and Syria",
+     "entail": 0.8381020072625718,
+     "contradict": 0.0003794065887790337,
+     "sim": 0.6549674525658336
+    },
+    {
+     "text": "I have directed my team to continue to closely monitor the situation in coordination with Turkiye and provide any and all needed assistance. — President Biden (@POTUS) February 6, 2023 Turkish President Recep Tayyip Erdogan said: “Because the debris removal efforts are continuing in many buildings in the earthquake zone, we do not know how high the number of dead and injured will rise.",
+     "entail": 0.00300976460753376,
+     "contradict": 0.012101954813760205,
+     "sim": 0.5963272650546904
+    },
+    {
+     "text": "I am deeply saddened by the loss of life and devastation caused by the earthquake in Turkiye and Syria.",
+     "entail": 0.7944362747753284,
+     "contradict": 0.00017460369392556827,
+     "sim": 0.543192118146128
+    },
+    {
+     "text": "Some 18,000 people were killed in a similarly powerful earthquakes that hit north-west Turkey in 1999.",
+     "entail": 0.00018640005442978225,
+     "contradict": 0.9766651492487293,
+     "sim": 0.5271394773448861
+    },
+    {
+     "text": "More than 3,400 people have died after a powerful 7.8-magnitude earthquake toppled hundreds of buildings across wide swathes of Turkey and Syria.",
+     "entail": 0.841128985843126,
+     "contradict": 0.0003894312867869492,
+     "sim": 0.5235384241200911
+    },
+    {
+     "text": "My thoughts are with the people of Türkiye and Syria this morning, particularly with those first responders working so valiantly to save those trapped by the earthquake.",
+     "entail": 0.4247912401381131,
+     "contradict": 0.001285898297477044,
+     "sim": 0.5119853124475477
+    },
+    {
+     "text": "An official from Turkey’s disaster management agency said it was a new earthquake, not an aftershock, though its effects were not immediately clear.",
+     "entail": 0.000790593404115271,
+     "contradict": 0.004758191900772298,
+     "sim": 0.4871613071197499
+    }
+   ]
+  },
+  {
+   "support": 0.24811359176131614,
+   "refute": 0.00015749937711692158,
+   "stance": "neutral",
+   "quote": "Haringey remembers those lost ahead of third anniversary of Turkey and Syria earthquake.",
+   "quoteProb": 0.3308181223484215,
+   "supQuote": "Haringey remembers those lost ahead of third anniversary of Turkey and Syria earthquake.",
+   "refQuote": "Haringey remembers those lost ahead of third anniversary of Turkey and Syria earthquake.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Haringey Council",
+   "title": "Haringey remembers those lost ahead of third anniversary of Turkey and Syria earthquake",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM3JVZjVTZWxKVEZtZ0RCNW5kYlV4NW9MYm9aMEYwVmEyNjVTWDNSTFdQdV9KVmdXblpWa0kzSmZhd0RPWXpoMF84bC1RT0hCTmViYTYwUkYtb0FiUVdid0dHenhMcEd1UGVJUUZleFM1d0JJazNYejVLdkgtSGY4OHFzOGJXYUFEV05sa3FMWjZ4eW1zTEFBVEN2Q2w3bTFVWjI3NFkxSm9mVU9JRkhJU05ZRkQzQQ?oc=5",
+   "date": "Tue, 03 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5247639497278849,
+   "allSents": [
+    {
+     "text": "Haringey remembers those lost ahead of third anniversary of Turkey and Syria earthquake.",
+     "entail": 0.5151464145479142,
+     "contradict": 0.0006013495196621064,
+     "sim": 0.5247639497278849
+    }
+   ]
+  },
+  {
+   "support": 0.0005886905430097652,
+   "refute": 0.0007192967697366988,
+   "stance": "neutral",
+   "quote": "5.4 Magnitude Earthquake Rattles Southeastern Turkey.",
+   "quoteProb": 0.0009590623596489317,
+   "supQuote": "5.4 Magnitude Earthquake Rattles Southeastern Turkey.",
+   "refQuote": "5.4 Magnitude Earthquake Rattles Southeastern Turkey.",
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Channels Television",
+   "title": "5.4 Magnitude Earthquake Rattles Southeastern Turkey",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTlN4WXRoRWJYOG52RDN3U21rSk9ZWHlHWDV5TnVFSkNpNnk4emhfNGZmNnpFVW9lY01MQjBlWnpnMFVqLU9tTDV6ZTJWVl9FS053emxrYnF2dWU2TjY1MlhmWDJWajk0Y1hDNm5ZdjlZN25VUTNGaUNPZkNjQURIQ3lZcjNwQzZCTU5BbGdnel9JMDRnekE?oc=5",
+   "date": "Thu, 24 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5597168634587768,
+   "allSents": [
+    {
+     "text": "5.4 Magnitude Earthquake Rattles Southeastern Turkey.",
+     "entail": 0.0010577759554999476,
+     "contradict": 0.002059298360784991,
+     "sim": 0.5597168634587768
+    }
+   ]
+  },
+  {
+   "support": 0.48636223356229,
+   "refute": 0.15060665618013253,
+   "stance": "supports",
+   "quote": "The second features a cloud in the shape of praying hands above a mosque.Turkey is no stranger to devastating earthquakes.In February 2023, 45,000 people were killed in Turkey and Syria when an earthquake measuring 7.8 struck a border region between the two countries (archived here and here).Further tremors followed a month later.However, the claim that an earthquake of similar size rocked Turkey again in 2025 is false.",
+   "quoteProb": 0.6476659474440016,
+   "supQuote": "The second features a cloud in the shape of praying hands above a mosque.Turkey is no stranger to devastating earthquakes.In February 2023, 45,000 people were killed in Turkey and Syria when an earthquake measuring 7.8 struck a border region between the two countries (archived here and here).Further tremors followed a month later.However, the claim that an earthquake of similar size rocked Turkey again in 2025 is false.",
+   "refQuote": "However, this is false: Turkey has had no earthquakes this year.",
+   "read": true,
+   "aid": "A37",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Video compilation shared on social media falsely claims large ...",
+   "url": "https://factcheck.afp.com/doc.afp.com.36WF8P8",
+   "date": "2025-01-29T12:33:00Z",
+   "words": 689,
+   "maxSim": 0.8168891202344222,
+   "rating": "False",
+   "claimText": "Video shows 2025 earthquake in Turkey",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "The second features a cloud in the shape of praying hands above a mosque.Turkey is no stranger to devastating earthquakes.In February 2023, 45,000 people were killed in Turkey and Syria when an earthquake measuring 7.8 struck a border region between the two countries (archived here and here).Further tremors followed a month later.However, the claim that an earthquake of similar size rocked Turkey again in 2025 is false.",
+     "entail": 0.6476659474440016,
+     "contradict": 0.000823180819501286,
+     "sim": 0.8168891202344222
+    },
+    {
+     "text": "Turkey has experienced several deadly earthquakes in recent years.",
+     "entail": 0.00025089695299722347,
+     "contradict": 0.004162431344017289,
+     "sim": 0.5640656119016384
+    },
+    {
+     "text": "The video published on Facebook contains a text overlay reading “2025 Pray for Turkey” and “7.9 earthquake”.",
+     "entail": 0.0035460051927122377,
+     "contradict": 0.17212376473704205,
+     "sim": 0.5419291919728204
+    },
+    {
+     "text": "However, this is false: Turkey has had no earthquakes this year.",
+     "entail": 0.00012001792426489669,
+     "contradict": 0.9938304845477153,
+     "sim": 0.47357757295170533
+    },
+    {
+     "text": "A video shared on Facebook claims that a 7.9 magnitude earthquake struck the country in 2025.",
+     "entail": 0.0023080864150134706,
+     "contradict": 0.2658597706662878,
+     "sim": 0.45400058719407776
+    },
+    {
+     "text": "We located the mosque on Google Maps, which shows the entire compound in January 2023, before the war in Gaza reduced much of the enclave to rubble (archived here).",
+     "entail": 0.0005482475613533485,
+     "contradict": 0.17918261784207304,
+     "sim": 0.36659013608141733
+    },
+    {
+     "text": "AFP Fact Check also found that the video contains footage of a thunderstorm in Dubai in January 2023 and an altered image of a mosque in Gaza from the same year and month.",
+     "entail": 0.00005417812021942608,
+     "contradict": 0.9974433225995409,
+     "sim": 0.3430038431800129
+    }
+   ],
+   "fcSim": 0.6368287547271633,
+   "fcLink": {
+    "fwd": 0.0026250567263362483,
+    "back": 0.0034319126695989146
+   }
+  },
+  {
+   "support": 0.4965792563134055,
+   "refute": 0.10000004641409317,
+   "stance": "supports",
+   "quote": "An old photo of an elderly man crying in front of a destroyed building has been shared in posts misleadingly linking it to the deadly earthquake that struck Turkey and Syria in February 2023.",
+   "quoteProb": 0.5112518674370933,
+   "supQuote": "An old photo of an elderly man crying in front of a destroyed building has been shared in posts misleadingly linking it to the deadly earthquake that struck Turkey and Syria in February 2023.",
+   "refQuote": "The photo has actually appeared in news reports since November 1999 about a powerful quake that jolted the northwestern part of Turkey that year.",
+   "read": true,
+   "aid": "A36",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Posts misleadingly reshare old photo following deadly Turkey quake",
+   "url": "https://factcheck.afp.com/doc.afp.com.339W99B",
+   "date": "2023-03-01T04:40:00Z",
+   "words": 503,
+   "maxSim": 0.5655883297601104,
+   "rating": "Misleading",
+   "claimText": "Photo shows a victim of 2023 earthquake in Turkey",
+   "fcValue": -0.6,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "The decades-old photo was shared on Facebook on February 15, 2023.The Burmese-language post partly says: \"This person owned three buildings before the earthquakes in Turkey.",
+     "entail": 0.0011967029841868755,
+     "contradict": 0.007895603762416912,
+     "sim": 0.5655883297601104
+    },
+    {
+     "text": "I didn't even get his name, I was in turmoil at that moment,\" he wrote about the picture.AFP has debunked a wave of misinformation following the Turkey-Syria earthquake in 2023.",
+     "entail": 0.005414535336595193,
+     "contradict": 0.0009500830849149604,
+     "sim": 0.5333534744686448
+    },
+    {
+     "text": "This is a photo of him standing with the food others have distributed.\"It circulated after a massive earthquake killed more then 44,000 people in Turkey and thousands more in neighbouring Syria.",
+     "entail": 0.8411166300420806,
+     "contradict": 0.0005499117936822791,
+     "sim": 0.48831692582501346
+    },
+    {
+     "text": "An old photo of an elderly man crying in front of a destroyed building has been shared in posts misleadingly linking it to the deadly earthquake that struck Turkey and Syria in February 2023.",
+     "entail": 0.9607461766877513,
+     "contradict": 0.00034161349108800056,
+     "sim": 0.48624914461786994
+    },
+    {
+     "text": "The photo has actually appeared in news reports since November 1999 about a powerful quake that jolted the northwestern part of Turkey that year.",
+     "entail": 0.00025872354668627875,
+     "contradict": 0.9825833480683148,
+     "sim": 0.46031907256395266
+    },
+    {
+     "text": "Posts misleadingly reshare old photo following deadly Turkey quake",
+     "entail": 0.002215139212140376,
+     "contradict": 0.0032142383866538646,
+     "sim": 0.3847976684833154
+    }
+   ],
+   "fcSim": 0.6995421631353033,
+   "fcLink": {
+    "fwd": 0.0012186593597681632,
+    "back": 0.023371907414480756
+   }
+  },
+  {
+   "support": 0.82144229738463,
+   "refute": 0.0041360284352912145,
+   "stance": "supports",
+   "quote": "7, 2023 The Washington Post, \"Toll from quakes passes 20,000; U.N. aid convoy enters Syria from Turkey,\" Feb.",
+   "quoteProb": 0.8357444399678061,
+   "supQuote": "7, 2023 The Washington Post, \"Toll from quakes passes 20,000; U.N. aid convoy enters Syria from Turkey,\" Feb.",
+   "refQuote": "“According to a firsthand source I have in Istanbul, Turkey, this ‘earthquake’ is a systemic attack against Kurdish people, who are anti-Islam,” read the post, published Feb.",
+   "read": true,
+   "aid": "A14",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "The earthquake in Syria and Turkey was a real natural disaster, and ...",
+   "url": "https://politifact.com/factchecks/2023/feb/09/instagram-posts/earthquake-syria-and-turkey-was-real-natural-disas/",
+   "date": "2023-02-06T00:00:00Z",
+   "words": 889,
+   "maxSim": 0.6829348343565889,
+   "rating": "Pants on Fire",
+   "claimText": "\"This 'earthquake' is a systemic attack against Kurdish people.\"",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "8, 2023 The New York Times, \"Mapping the damage from the earthquake in Turkey and Syria,\" Feb.",
+     "entail": 0.2623553494963094,
+     "contradict": 0.0007538170861763411,
+     "sim": 0.6829348343565889
+    },
+    {
+     "text": "7, 2023 NPR, \"Here's what we know about what caused the Turkey earthquake,\" Feb.",
+     "entail": 0.003214831147358243,
+     "contradict": 0.0014555610150480433,
+     "sim": 0.6587713443981857
+    },
+    {
+     "text": "6, 2023 Lead Stories, \"Fact Check: Turkey's Massive Earthquake Is Not Political Attack -- It's A True 7.8 Magnitude Temblor,\" Feb.",
+     "entail": 0.004349832485880492,
+     "contradict": 0.002575309390291554,
+     "sim": 0.6391475892777496
+    },
+    {
+     "text": "7, 2023 The Washington Post, \"Toll from quakes passes 20,000; U.N. aid convoy enters Syria from Turkey,\" Feb.",
+     "entail": 0.8699437271960749,
+     "contradict": 0.0050363220124717886,
+     "sim": 0.6362407760919503
+    },
+    {
+     "text": "The earthquake in Syria and Turkey was a real natural disaster, and ...",
+     "entail": 0.8224210034264255,
+     "contradict": 0.00034022118600934544,
+     "sim": 0.6313236812253452
+    },
+    {
+     "text": "7, 2023 The Washington Post, \"What triggered the Turkey quakes?",
+     "entail": 0.0018515821085291972,
+     "contradict": 0.0021960856492416764,
+     "sim": 0.6202220961790916
+    },
+    {
+     "text": "“According to a firsthand source I have in Istanbul, Turkey, this ‘earthquake’ is a systemic attack against Kurdish people, who are anti-Islam,” read the post, published Feb.",
+     "entail": 0.0048983610806214405,
+     "contradict": 0.008586176950902183,
+     "sim": 0.5704036066294716
+    }
+   ],
+   "fcSim": 0.43911569634289027,
+   "fcLink": {
+    "fwd": 0.0004976924418257637,
+    "back": 0.0012881994616807536
+   }
+  },
+  {
+   "support": 0.7455693865538486,
+   "refute": 0.0009187180793358721,
+   "stance": "supports",
+   "quote": "On February 6, 2023, a powerful earthquake of magnitude 7.8 shook Turkey and Syria.Â More than 1,900 people died, thousands have been injured.",
+   "quoteProb": 0.9917549634294037,
+   "supQuote": "On February 6, 2023, a powerful earthquake of magnitude 7.8 shook Turkey and Syria.Â More than 1,900 people died, thousands have been injured.",
+   "refQuote": "ReutersÂ and other fact-checkers had debunked the claim.Â Thus, it is clear that these two videos are old and unrelated to the recent Turkey-Syria earthquake.Â Â --- ENDS ---",
+   "read": true,
+   "aid": "A16",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "India Today",
+   "title": "Fact Check: Old tsunami videos falsely shared as after-effects of Feb ...",
+   "url": "https://www.indiatoday.in/fact-check/story/old-tsunami-videos-falsely-shared-as-after-effects-of-feb-6-turkey-syria-earthquake-2331240-2023-02-06",
+   "date": "2023-02-06T00:00:00Z",
+   "words": 421,
+   "maxSim": 0.8220625919661795,
+   "rating": "False",
+   "claimText": "These videos show tsunami waves hitting the Turkey-Syria coastline following the massive earthquake on February 6.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "On February 6, 2023, a powerful earthquake of magnitude 7.8 shook Turkey and Syria.Â More than 1,900 people died, thousands have been injured.",
+     "entail": 0.9917549634294037,
+     "contradict": 0.00018250790068679733,
+     "sim": 0.8220625919661795
+    },
+    {
+     "text": "ReutersÂ and other fact-checkers had debunked the claim.Â Thus, it is clear that these two videos are old and unrelated to the recent Turkey-Syria earthquake.Â Â --- ENDS ---",
+     "entail": 0.021340631833660657,
+     "contradict": 0.004871702697472787,
+     "sim": 0.4916867311806274
+    },
+    {
+     "text": "A rough translation of the Spanish report informed that on June 2017, a tsunami hit Greenland following a magnitude 4.1 earthquake.A keyword search on YouTube yielded the same video on a channel called Licet StudiosÂ on April 25, 2021, that claimed it was from Greenland.",
+     "entail": 0.00006423360356647556,
+     "contradict": 0.9972002024113588,
+     "sim": 0.41287735015405425
+    },
+    {
+     "text": "Per the video, a deadly tsunami hit a remote region of Greenland in June 2017.",
+     "entail": 0.00004315705045095259,
+     "contradict": 0.9990616900716235,
+     "sim": 0.38530887585402257
+    },
+    {
+     "text": "People sharing these two videos claimed they were from the Turkey-Syria coastline.",
+     "entail": 0.0008802653297614565,
+     "contradict": 0.9392275449410775,
+     "sim": 0.38498121401906515
+    }
+   ],
+   "fcSim": 0.6292853277031427,
+   "fcLink": {
+    "fwd": 0.034591190400934994,
+    "back": 0.0016746349022291175
+   }
+  },
+  {
+   "support": 0.8637401294895318,
+   "refute": 0.047914077643191326,
+   "stance": "supports",
+   "quote": "Screenshot of the first false post, taken on March 4, 2023 Similar posts were shared here and here and also circulated in other languages such as English, Romanian, German and Greek.The posts circulated days after a devastating earthquake struck southeastern Turkey and neighbouring Syria in the early morning hours of February 6, 2023.",
+   "quoteProb": 0.9865375118957458,
+   "supQuote": "Screenshot of the first false post, taken on March 4, 2023 Similar posts were shared here and here and also circulated in other languages such as English, Romanian, German and Greek.The posts circulated days after a devastating earthquake struck southeastern Turkey and neighbouring Syria in the early morning hours of February 6, 2023.",
+   "refQuote": "US research station HAARP did not cause Turkey-Syria earthquake ...",
+   "read": true,
+   "aid": "A9",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "US research station HAARP did not cause Turkey-Syria earthquake ...",
+   "url": "https://factcheck.afp.com/doc.afp.com.33AN6CP",
+   "date": "2023-03-09T05:51:00Z",
+   "words": 1384,
+   "maxSim": 0.7441124514727218,
+   "rating": "False",
+   "claimText": "Video shows proof Turkey-Syria quake in February 2023 was caused by HAARP",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "Screenshot of the first false post, taken on March 4, 2023 Similar posts were shared here and here and also circulated in other languages such as English, Romanian, German and Greek.The posts circulated days after a devastating earthquake struck southeastern Turkey and neighbouring Syria in the early morning hours of February 6, 2023.",
+     "entail": 0.9865375118957458,
+     "contradict": 0.0005367479595084969,
+     "sim": 0.7441124514727218
+    },
+    {
+     "text": "Following the devastating earthquake in Turkey and Syria in February 2023, social media posts in various languages have shared videos they falsely claim show the disaster was \"man-made\" and triggered by the US-based High-frequency Active Auroral Research Program (HAARP) research facility.",
+     "entail": 0.9922985967843215,
+     "contradict": 0.0002517639664556813,
+     "sim": 0.5911956044223083
+    },
+    {
+     "text": "\"The recent earthquake and tragic loss of life in Turkey highlight the destruction that natural disasters can cause.",
+     "entail": 0.0017609054103297926,
+     "contradict": 0.00248001886649871,
+     "sim": 0.5543333397650151
+    },
+    {
+     "text": "By the month's end, the death toll in both countries exceeded 50,000 people.Another video -- 40 seconds long and showing flashing light amid rattling sounds during nighttime -- was posted on Facebook on February 7, 2023.The post's lengthy Indonesian-language caption partly says: \"Moments before the nearly 8 magnitude devastating earthquake in Turkey that left thousands dead, the HAARP weapon appeared with a strange flash of lightning.",
+     "entail": 0.002645923387505379,
+     "contradict": 0.007770422000665655,
+     "sim": 0.5517608073109541
+    },
+    {
+     "text": "Scientists called the claim \"ridiculous\" and \"science fiction\", while one of the clips actually predates this year's Turkey-Syria quake.",
+     "entail": 0.7080951573106654,
+     "contradict": 0.001486892277766332,
+     "sim": 0.4966965034344829
+    },
+    {
+     "text": "US research station HAARP did not cause Turkey-Syria earthquake ...",
+     "entail": 0.003165246064066409,
+     "contradict": 0.23924285523284677,
+     "sim": 0.4874071665265254
+    },
+    {
+     "text": "Hatay and Kahramanmaras were the two hardest hit provinces by the February 2023 quake, AFP reported.",
+     "entail": 0.01733506018217688,
+     "contradict": 0.14023207504358767,
+     "sim": 0.485012545953628
+    }
+   ],
+   "fcSim": 0.6933705574259454,
+   "fcLink": {
+    "fwd": 0.8703995077237434,
+    "back": 0.0003240753416074452
+   }
+  },
+  {
+   "support": 0.28817946267668687,
+   "refute": 0.35535491706098077,
+   "stance": "neutral",
+   "quote": "(IHA via AP).\"Below is a screenshot comparison between the photo in the false posts (left) and the photo as it appears on the AP photo archive website (right): Below is a screenshot comparison between the photo in the false posts (left) and the photo as it appears on the AP photo archive website (right) The 6.8-magnitude earthquake hit the small lakeside town of Sivrice in Turkey's Elazig province in January 2020 killed 29 people, AFP reported.",
+   "quoteProb": 0.41567567204772743,
+   "supQuote": "Photos of a dog sitting among rubble, a crying child, an elderly man shedding tears and a heavily damaged building have been shared in multiple social media posts that falsely claim they show the aftermath of a series of violent earthquakes that rocked parts of Turkey and Syria in February 2023.",
+   "refQuote": "(IHA via AP).\"Below is a screenshot comparison between the photo in the false posts (left) and the photo as it appears on the AP photo archive website (right): Below is a screenshot comparison between the photo in the false posts (left) and the photo as it appears on the AP photo archive website (right) The 6.8-magnitude earthquake hit the small lakeside town of Sivrice in Turkey's Elazig province in January 2020 killed 29 people, AFP reported.",
+   "read": true,
+   "aid": "A5",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Old photos recirculated with false 'aftermath of Turkey earthquake ...",
+   "url": "https://factcheck.afp.com/doc.afp.com.338N9EQ",
+   "date": "2023-02-07T09:20:00Z",
+   "words": 964,
+   "maxSim": 0.5479975439983221,
+   "rating": "False",
+   "claimText": "Photos shows aftermath of February 2023 earthquake in Turkey",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "(IHA via AP).\"Below is a screenshot comparison between the photo in the false posts (left) and the photo as it appears on the AP photo archive website (right): Below is a screenshot comparison between the photo in the false posts (left) and the photo as it appears on the AP photo archive website (right) The 6.8-magnitude earthquake hit the small lakeside town of Sivrice in Turkey's Elazig province in January 2020 killed 29 people, AFP reported.",
+     "entail": 0.00026083518650413576,
+     "contradict": 0.9742585499605594,
+     "sim": 0.5479975439983221
+    },
+    {
+     "text": "Photos of a dog sitting among rubble, a crying child, an elderly man shedding tears and a heavily damaged building have been shared in multiple social media posts that falsely claim they show the aftermath of a series of violent earthquakes that rocked parts of Turkey and Syria in February 2023.",
+     "entail": 0.9381285934663467,
+     "contradict": 0.0011527059717462637,
+     "sim": 0.5385969644440312
+    },
+    {
+     "text": "Old photos recirculated with false 'aftermath of Turkey earthquake ...",
+     "entail": 0.0017322858499568398,
+     "contradict": 0.004449637980506404,
+     "sim": 0.5348527621427142
+    },
+    {
+     "text": "\"Photos of the site of the tragic Turkey earthquake.",
+     "entail": 0.002456972348541719,
+     "contradict": 0.004759679728151599,
+     "sim": 0.5234072194965305
+    },
+    {
+     "text": "Elderly man photoThe image of an elderly man carrying what appear to be loaves of bread was published in a Turkish-language news report from CNN Turk after a 6.1-magnitude earthquake that hit the town of Duzce in northern Turkey on November 23, 2022.The report, however, refers to an earlier, larger, and more devastating 7.2-earthquake that hit the same area on November 12, 1999, and killed more than 17,000 people.",
+     "entail": 0.000506391030326807,
+     "contradict": 0.5916284427489277,
+     "sim": 0.5084301562432227
+    },
+    {
+     "text": "The earthquake rocked eastern Turkey on Friday, causing some buildings to collapse and killing scores of people, Turkish officials said.",
+     "entail": 0.0007008352831343663,
+     "contradict": 0.004432026384379615,
+     "sim": 0.507230584285861
+    },
+    {
+     "text": "Its caption on the Associated Press photo archive website reads, \"Rescuers work on a collapsed building after a strong earthquake struck in Elazig in the eastern Turkey, Saturday, Jan.",
+     "entail": 0.0030296545668833863,
+     "contradict": 0.2384546069418633,
+     "sim": 0.37746909913056825
+    }
+   ],
+   "fcSim": 0.7387594467144984,
+   "fcLink": {
+    "fwd": 0.0022149449504182952,
+    "back": 0.01983120573910245
+   }
+  },
+  {
+   "support": 0.0035308946135890872,
+   "refute": 0.03024900239220813,
+   "stance": "neutral",
+   "quote": "Screenshot comparison of the falsely shared video (L) and the Daily Sabah clip Turkey's state-run Anadolu Agency shared aerial footage of the destruction at the same location in a Facebook post on February 6, 2025, the second anniversary of the quake (archived link).",
+   "quoteProb": 0.039914877352133504,
+   "supQuote": "Screenshot comparison of the falsely shared video (L) and the Daily Sabah clip Turkey's state-run Anadolu Agency shared aerial footage of the destruction at the same location in a Facebook post on February 6, 2025, the second anniversary of the quake (archived link).",
+   "refQuote": "Screenshot comparison of the falsely shared video (L) and the Daily Sabah clip Turkey's state-run Anadolu Agency shared aerial footage of the destruction at the same location in a Facebook post on February 6, 2025, the second anniversary of the quake (archived link).",
+   "read": true,
+   "aid": "A43",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Video of quake damage in Turkey falsely shared as war impact in ...",
+   "url": "https://factcheck.afp.com/doc.afp.com.99ZG2NQ",
+   "date": "2026-03-06T09:17:00Z",
+   "words": 470,
+   "maxSim": 0.6836045021410309,
+   "rating": "False",
+   "claimText": "Video shows damage in Tel Aviv from Iranian attack.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "The footage was shot in southeastern Turkey and shows the devastation after a deadly earthquake struck the region in February 2023.",
+     "entail": 0.0027002298386396744,
+     "contradict": 0.0005185193156299877,
+     "sim": 0.6836045021410309
+    },
+    {
+     "text": "Screenshot comparison of the falsely shared video (L) and the Daily Sabah clip Turkey's state-run Anadolu Agency shared aerial footage of the destruction at the same location in a Facebook post on February 6, 2025, the second anniversary of the quake (archived link).",
+     "entail": 0.006099752063106451,
+     "contradict": 0.12158268794805763,
+     "sim": 0.5184882256489983
+    },
+    {
+     "text": "Video of quake damage in Turkey falsely shared as war impact in ...",
+     "entail": 0.0024945037989732733,
+     "contradict": 0.00562532214006294,
+     "sim": 0.4867363120515268
+    },
+    {
+     "text": "Screenshot of the false post captured on March 5, 2026 with a red X added by AFP Iran has vowed retribution for a joint US-Israel attack on February 28 that killed its supreme leader Ayatollah Ali Khamenei, sending missile barrages towards Israeli cities that have killed several people and caused a blaze at a residential building in Tel Aviv (archived here and here).",
+     "entail": 0.0002832463819048727,
+     "contradict": 0.9942351052024161,
+     "sim": 0.3568505480908061
+    },
+    {
+     "text": "Screenshot comparison of the buildings in the circulating video (L) and in Google Street View imagery of the intersection in Kahramanmaras, Turkey AFP has debunked other misinformation related to the Iran war.",
+     "entail": 0.00023284015506420342,
+     "contradict": 0.9895154809211086,
+     "sim": 0.3532670771483881
+    }
+   ],
+   "fcSim": 0.2772255263016676,
+   "fcLink": {
+    "fwd": 0.00021502956769875,
+    "back": 0.00004454145079725495
+   }
+  },
+  {
+   "support": 0.617086585709154,
+   "refute": 0.25722299353517103,
+   "stance": "supports",
+   "quote": "Misleading posts have recirculated old video clips of flattened buildings following the devastating earthquake that hit Turkey and Syria in February 2023.",
+   "quoteProb": 0.8221524859474384,
+   "supQuote": "Misleading posts have recirculated old video clips of flattened buildings following the devastating earthquake that hit Turkey and Syria in February 2023.",
+   "refQuote": "These clips, which have racked up hundreds of thousands of views, actually show the aftermath of an earlier earthquake that rocked Turkey in October 2020.",
+   "read": true,
+   "aid": "A27",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Misleading posts resurface old earthquake clips as Turkey reels ...",
+   "url": "https://factcheck.afp.com/doc.afp.com.338P4FY",
+   "date": "2023-02-09T10:26:00Z",
+   "words": 484,
+   "maxSim": 0.5925534008768311,
+   "rating": "Misleading",
+   "claimText": "Video of building collapse due to Turkey earthquake in 2023",
+   "fcValue": -0.6,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Misleading posts have recirculated old video clips of flattened buildings following the devastating earthquake that hit Turkey and Syria in February 2023.",
+     "entail": 0.9835926337521931,
+     "contradict": 0.0003309396023132399,
+     "sim": 0.5925534008768311
+    },
+    {
+     "text": "The Entire buildings collapsed in South #Turkey the epicenter of 7.8 magnitude earthquake in last hour, #Turkey #earthquake.\"",
+     "entail": 0.0027851760953278267,
+     "contradict": 0.006665607384622319,
+     "sim": 0.5373673065463649
+    },
+    {
+     "text": "These clips, which have racked up hundreds of thousands of views, actually show the aftermath of an earlier earthquake that rocked Turkey in October 2020.",
+     "entail": 0.00027954283590403786,
+     "contradict": 0.9517454722219788,
+     "sim": 0.5278317949644585
+    },
+    {
+     "text": "A video that shows a collapsing building followed by scenes from a destroyed neighbourhood block has been viewed more than 400,000 times on Twitter.The February 6, 2023 tweet reads: \"February 6, 2023 ....There are reports of several hundred dead.",
+     "entail": 0.0012335984012581073,
+     "contradict": 0.299287155788572,
+     "sim": 0.40981968181415773
+    },
+    {
+     "text": "Misleading posts resurface old earthquake clips as Turkey reels ...",
+     "entail": 0.0010338426451747984,
+     "contradict": 0.00748499603767657,
+     "sim": 0.4042060327116054
+    }
+   ],
+   "fcSim": 0.6163064897342536,
+   "fcLink": {
+    "fwd": 0.0020163713151391633,
+    "back": 0.0027102003364769403
+   }
+  },
+  {
+   "support": 0.1199118831835853,
+   "refute": 0.0682160074187941,
+   "stance": "neutral",
+   "quote": "Claim: A tweet shows four pictures from the aftermath of the earthquake that struck Turkey and Syria in early February 2023.",
+   "quoteProb": 0.15248980198322704,
+   "supQuote": "Claim: A tweet shows four pictures from the aftermath of the earthquake that struck Turkey and Syria in early February 2023.",
+   "refQuote": "2020, https://teyit.org/kopeklerin-fotograflarinin-elazig-depreminden-oldugu-iddiasi.\"Strong Earthquake Rocks Western Turkey near Duzce.\"",
+   "read": true,
+   "aid": "A1",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes.com",
+   "title": "Turkey Earthquake: Watch Out for Old, Unrelated Photos",
+   "url": "https://www.snopes.com/fact-check/turkey-earthquake-old-unrelated-photos/",
+   "date": "2023-02-07T14:12:39Z",
+   "words": 813,
+   "maxSim": 0.7575756146503773,
+   "rating": "Mostly False",
+   "claimText": "A tweet shows four pictures from the aftermath of the earthquake that struck Turkey and Syria in early February 2023.",
+   "fcValue": -0.7,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Claim: A tweet shows four pictures from the aftermath of the earthquake that struck Turkey and Syria in early February 2023.",
+     "entail": 0.15248980198322704,
+     "contradict": 0.00042832906497451874,
+     "sim": 0.7575756146503773
+    },
+    {
+     "text": "2023, https://www.gettyimages.no/detail/news-photo/woman-cries-as-personnel-conduct-search-and-rescue-news-photo/1246847119.\"Live Updates | Turkey-Syria Earthquake Search Intensifies.\"",
+     "entail": 0.0020244300302177357,
+     "contradict": 0.0015632794562163226,
+     "sim": 0.7134638086046261
+    },
+    {
+     "text": "6, 2023, a Twitter user posted four pictures that were purportedly captured in the aftermath of the magnitude 7.8 earthquake that struck Turkey and Syria on the same day.",
+     "entail": 0.022178126784660065,
+     "contradict": 0.00215289149646124,
+     "sim": 0.6626966071748597
+    },
+    {
+     "text": "Turkey Earthquake: Watch Out for Old, Unrelated Photos",
+     "entail": 0.0012580302920425722,
+     "contradict": 0.0034712797594676856,
+     "sim": 0.5883189574245917
+    },
+    {
+     "text": "2020, https://teyit.org/kopeklerin-fotograflarinin-elazig-depreminden-oldugu-iddiasi.\"Strong Earthquake Rocks Western Turkey near Duzce.\"",
+     "entail": 0.0014396925149187637,
+     "contradict": 0.1752570322980751,
+     "sim": 0.5398274973502204
+    },
+    {
+     "text": "According to the online Turkish newspaper T24, the picture was taken in the aftermath of the magnitude 7.2 earthquake that struck Düzce, Turkey, on Nov.",
+     "entail": 0.0012616887499333012,
+     "contradict": 0.0183280028510881,
+     "sim": 0.5283724878423791
+    },
+    {
+     "text": "2023, https://apnews.com/article/politics-russia-government-turkey-middle-east-289196a793b1354f4e3be57f2afc890b.Mulato, Abril.",
+     "entail": 0.003842732334983369,
+     "contradict": 0.1986003150198502,
+     "sim": 0.5149513810224966
+    }
+   ],
+   "fcSim": 0.7543813238869862,
+   "fcLink": {
+    "fwd": 0.20789043156456355,
+    "back": 0.0005641524329421928
+   }
+  },
+  {
+   "support": 0.640741480947702,
+   "refute": 0.002629488509968564,
+   "stance": "supports",
+   "quote": "A claim swept across the web following the magnitude 7.8 earthquake that struck Turkey and Syria at 4:17 a.m. local time on Feb.",
+   "quoteProb": 0.7300551496551377,
+   "supQuote": "A claim swept across the web following the magnitude 7.8 earthquake that struck Turkey and Syria at 4:17 a.m. local time on Feb.",
+   "refQuote": "2023, https://www.nbcnews.com/news/world/78-magnitude-earthquake-shakes-central-turkey-rcna69251.",
+   "read": true,
+   "aid": "A18",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes.com",
+   "title": "Turkey's Gaziantep Castle Partially Destroyed by Early 2023 ...",
+   "url": "https://www.snopes.com/fact-check/gaziantep-castle-turkey-earthquake/",
+   "date": "2023-02-06T17:27:59Z",
+   "words": 839,
+   "maxSim": 0.6869947922873244,
+   "rating": "True",
+   "claimText": "The ancient Gaziantep Castle was partially destroyed in an earthquake that struck Turkey on Feb. 6, 2023.",
+   "fcValue": 1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "2023, https://apnews.com/article/turkey-earthquake-live-updates-19e7d84fefdeed4c8a355dedf23d914f.",
+     "entail": 0.001722121163426445,
+     "contradict": 0.0013113843186921782,
+     "sim": 0.6869947922873244
+    },
+    {
+     "text": "2023, https://www.cnn.com/travel/article/gaziantep-castle-destroyed-turkey-earthquake/index.html.",
+     "entail": 0.004333480956296566,
+     "contradict": 0.0021886219596477063,
+     "sim": 0.6779426179919734
+    },
+    {
+     "text": "2023, https://www.nbcnews.com/news/world/78-magnitude-earthquake-shakes-central-turkey-rcna69251.",
+     "entail": 0.004542386938663992,
+     "contradict": 0.003414875147730561,
+     "sim": 0.6728981999647273
+    },
+    {
+     "text": "2023, https://apnews.com/article/earthquake-shakes-turkey-b927808f6a5c54bdb669120faa40b7bc.",
+     "entail": 0.0024429577856381916,
+     "contradict": 0.0007779731306370779,
+     "sim": 0.6702922813476769
+    },
+    {
+     "text": "\"Live Updates | Thousands Dead after Turkey, Syria Earthquake.\"",
+     "entail": 0.4067273607530316,
+     "contradict": 0.000354112308077785,
+     "sim": 0.6208049882538315
+    },
+    {
+     "text": "A claim swept across the web following the magnitude 7.8 earthquake that struck Turkey and Syria at 4:17 a.m. local time on Feb.",
+     "entail": 0.837692560201872,
+     "contradict": 0.00032682995820853134,
+     "sim": 0.6050275417483971
+    },
+    {
+     "text": "6, 2023 Claim: The ancient Gaziantep Castle was partially destroyed in an earthquake that struck Turkey on Feb.",
+     "entail": 0.002572790655994052,
+     "contradict": 0.001764115270714357,
+     "sim": 0.6045754917947441
+    }
+   ],
+   "fcSim": 0.5993548141536649,
+   "fcLink": {
+    "fwd": 0.0014723570440841535,
+    "back": 0.000451471171523589
+   }
+  },
+  {
+   "support": 0.6084299319236255,
+   "refute": 0.14034886747167027,
+   "stance": "supports",
+   "quote": "An earthquake of 7.8 magnitude hit Turkey and Syria early this morning.\"",
+   "quoteProb": 0.8101620386465666,
+   "supQuote": "An earthquake of 7.8 magnitude hit Turkey and Syria early this morning.\"",
+   "refQuote": "It was also shared here and here in Spanish-language Twitter posts viewed hundreds of thousands of times.However, the video predates the Turkey earthquake in February 2023.Old clipA reverse image search with keyframes on Google found a shorter, 48-second version of the clip posted in a report from Turkish news outlet Yeni Safak on October 30, 2020 about an earthquake that hit Turkey and neighbouring Greece.",
+   "read": true,
+   "aid": "A26",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "CCTV of shaking kitchen has circulated online since 2020 -- does ...",
+   "url": "https://factcheck.afp.com/doc.afp.com.33944VD",
+   "date": "2023-02-14T03:49:00Z",
+   "words": 541,
+   "maxSim": 0.7022508244660888,
+   "rating": "Misleading",
+   "claimText": "Video of shaking kitchen shows earthquake in Turkey in February 2023.",
+   "fcValue": -0.6,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "An earthquake of 7.8 magnitude hit Turkey and Syria early this morning.\"",
+     "entail": 0.8101620386465666,
+     "contradict": 0.00024392649222415312,
+     "sim": 0.7022508244660888
+    },
+    {
+     "text": "It was also shared here and here in Spanish-language Twitter posts viewed hundreds of thousands of times.However, the video predates the Turkey earthquake in February 2023.Old clipA reverse image search with keyframes on Google found a shorter, 48-second version of the clip posted in a report from Turkish news outlet Yeni Safak on October 30, 2020 about an earthquake that hit Turkey and neighbouring Greece.",
+     "entail": 0.003165876307574051,
+     "contradict": 0.20877761142952267,
+     "sim": 0.6787842198362897
+    },
+    {
+     "text": "A video has been viewed hundreds of thousands of times in posts that misleadingly claim it shows a hotel kitchen shaking in Turkey after the devastating earthquake that hit the country and neighbouring Syria in 2023.",
+     "entail": 0.0040893841352868405,
+     "contradict": 0.0003401693093248642,
+     "sim": 0.5767566158470985
+    },
+    {
+     "text": "Turkey is in one of the most active earthquake zones in the world.",
+     "entail": 0.0006662377025647808,
+     "contradict": 0.0018735016372062718,
+     "sim": 0.5467125960260388
+    },
+    {
+     "text": "In fact, the clip has circulated in reports since October 2020 about another deadly earthquake that rocked the Turkish province of Izmir.",
+     "entail": 0.0005430024511345161,
+     "contradict": 0.0812520394804619,
+     "sim": 0.49794988442484744
+    },
+    {
+     "text": "The February 2023 quake was the largest it has seen since 1939, when 33,000 people died in the eastern Erzincan province.",
+     "entail": 0.006838021859570958,
+     "contradict": 0.013652217957726255,
+     "sim": 0.45941342566809173
+    },
+    {
+     "text": "The 56-second clip was shared here on Facebook on February 6, 2023.",
+     "entail": 0.002936703313227825,
+     "contradict": 0.4508141684103149,
+     "sim": 0.34835452533510636
+    }
+   ],
+   "fcSim": 0.6968313395848833,
+   "fcLink": {
+    "fwd": 0.0018424429627526052,
+    "back": 0.01923669781837687
+   }
+  },
+  {
+   "support": 0.7472347508011322,
+   "refute": 0.00423108656956276,
+   "stance": "supports",
+   "quote": "In early February 2023, a major earthquake hit parts of Turkey and Syria, leading to a death toll of 19,000 (as of this writing) that steadily rose as rescue efforts continued.",
+   "quoteProb": 0.9943890650636255,
+   "supQuote": "In early February 2023, a major earthquake hit parts of Turkey and Syria, leading to a death toll of 19,000 (as of this writing) that steadily rose as rescue efforts continued.",
+   "refQuote": "Claim: Earthquakes, such as the ones in Turkey and Syria in February 2023, can be scientifically and accurately predicted.",
+   "read": true,
+   "aid": "A10",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "No, It Is Not Possible to Predict an Earthquake",
+   "url": "https://www.snopes.com/fact-check/can-you-predict-an-earthquake/",
+   "date": "2023-02-09T13:33:02Z",
+   "words": 1807,
+   "maxSim": 0.8795198575699467,
+   "rating": "False",
+   "claimText": "Earthquakes, such as the ones in Turkey and Syria in February 2023, can be scientifically and accurately predicted.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "In early February 2023, a major earthquake hit parts of Turkey and Syria, leading to a death toll of 19,000 (as of this writing) that steadily rose as rescue efforts continued.",
+     "entail": 0.9943890650636255,
+     "contradict": 0.00042339598899389716,
+     "sim": 0.8795198575699467
+    },
+    {
+     "text": "Claim: Earthquakes, such as the ones in Turkey and Syria in February 2023, can be scientifically and accurately predicted.",
+     "entail": 0.0057718080136525025,
+     "contradict": 0.004862413321974001,
+     "sim": 0.7226023043801149
+    },
+    {
+     "text": "Wright was awaiting data from a European satellite that will pass over southern Turkey after the 2023 earthquake to figure out how strain builds at known faults, to calculate how much energy could be released in a specific area, and the rate at which it would be released.",
+     "entail": 0.0033631933363794508,
+     "contradict": 0.001870028611960242,
+     "sim": 0.458720288672333
+    },
+    {
+     "text": "The area in Turkey is the site of frequent seismic activity, where three tectonic plates converge.",
+     "entail": 0.0002933590874158552,
+     "contradict": 0.007406299055556573,
+     "sim": 0.4572896014458052
+    },
+    {
+     "text": "This falls into the pattern described by USGS as \"so general that there will always be an earthquake that fits; such as, (a) There will be a M4 earthquake somewhere in the U.S. in the next 30 days.",
+     "entail": 0.0006589811555348796,
+     "contradict": 0.4729972620776179,
+     "sim": 0.4214823170236103
+    },
+    {
+     "text": "Even with that information, scientists don't know when the next earthquake could be.",
+     "entail": 0.0004896071104292943,
+     "contradict": 0.007900950025774664,
+     "sim": 0.4197346349788018
+    },
+    {
+     "text": "No, It Is Not Possible to Predict an Earthquake",
+     "entail": 0.001851443641523514,
+     "contradict": 0.16252628006222158,
+     "sim": 0.40580353720325346
+    }
+   ],
+   "fcSim": 0.7362094281067768,
+   "fcLink": {
+    "fwd": 0.007945186002440792,
+    "back": 0.01870778720901928
+   }
+  },
+  {
+   "support": 0.02741116032964507,
+   "refute": 0.00017408062578708577,
+   "stance": "neutral",
+   "quote": "Claim checked: \"A video shows a building collapsing in Turkey during the recent earthquake in Turkey and Syria.\".",
+   "quoteProb": 0.03654821377286009,
+   "supQuote": "Claim checked: \"A video shows a building collapsing in Turkey during the recent earthquake in Turkey and Syria.\".",
+   "refQuote": "Claim checked: \"A video shows a building collapsing in Turkey during the recent earthquake in Turkey and Syria.\".",
+   "read": false,
+   "aid": "A40",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "misbar.com",
+   "title": "Video of a Building Collapsing Was Not Taken During the Recent ...",
+   "url": "https://www.misbar.com/en/factcheck/2023/02/07/video-of-a-building-collapsing-was-not-taken-during-the-recent-earthquake-in-turkey-and-syria",
+   "date": "2023-02-07T09:02:00Z",
+   "words": 0,
+   "maxSim": 0.5295574273713588,
+   "rating": "misleading",
+   "claimText": "A video shows a building collapsing in Turkey during the recent earthquake in Turkey and Syria.",
+   "fcValue": -0.6,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Claim checked: \"A video shows a building collapsing in Turkey during the recent earthquake in Turkey and Syria.\".",
+     "entail": 0.05572407291273309,
+     "contradict": 0.0006355776325306265,
+     "sim": 0.5295574273713588
+    }
+   ],
+   "fcSim": 0.5431701085611687,
+   "fcLink": {
+    "fwd": 0.000550016577237146,
+    "back": 0.0006301616534991184
+   }
+  },
+  {
+   "support": 0.1800579755432811,
+   "refute": 0.09375021022083413,
+   "stance": "neutral",
+   "quote": "Turkey quakeA reverse image search on Google using one of the video's keyframes found the same footage published by Reuters on its X and YouTube accounts on February 6, 2023 (archived links here and here).Reuters' X post read, \"Video shows a building collapse after a major earthquake of magnitude 7.8 struck central Turkey and northwest Syria.\"Further keyword searches led to a BBC report published on February 6, 2023, featuring the same footage.",
+   "quoteProb": 0.2398484804807213,
+   "supQuote": "Turkey quakeA reverse image search on Google using one of the video's keyframes found the same footage published by Reuters on its X and YouTube accounts on February 6, 2023 (archived links here and here).Reuters' X post read, \"Video shows a building collapse after a major earthquake of magnitude 7.8 struck central Turkey and northwest Syria.\"Further keyword searches led to a BBC report published on February 6, 2023, featuring the same footage.",
+   "refQuote": "Turkey quakeA reverse image search on Google using one of the video's keyframes found the same footage published by Reuters on its X and YouTube accounts on February 6, 2023 (archived links here and here).Reuters' X post read, \"Video shows a building collapse after a major earthquake of magnitude 7.8 struck central Turkey and northwest Syria.\"Further keyword searches led to a BBC report published on February 6, 2023, featuring the same footage.",
+   "read": true,
+   "aid": "A48",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Turkey earthquake video falsely shared as 'filmed in Taiwan'",
+   "url": "https://factcheck.afp.com/doc.afp.com.34NG2N9",
+   "date": "2024-04-09T05:44:00Z",
+   "words": 579,
+   "maxSim": 0.8028713671530493,
+   "rating": "False",
+   "claimText": "The video shows a building collapse in Taiwan in April 2024.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Turkey quakeA reverse image search on Google using one of the video's keyframes found the same footage published by Reuters on its X and YouTube accounts on February 6, 2023 (archived links here and here).Reuters' X post read, \"Video shows a building collapse after a major earthquake of magnitude 7.8 struck central Turkey and northwest Syria.\"Further keyword searches led to a BBC report published on February 6, 2023, featuring the same footage.",
+     "entail": 0.2398484804807213,
+     "contradict": 0.12310298357642716,
+     "sim": 0.8028713671530493
+    },
+    {
+     "text": "A video of a building collapsing in Turkey after a huge earthquake in 2023 has recirculated in online posts that falsely claimed it was filmed in Taiwan in April 2024.",
+     "entail": 0.002429356401492998,
+     "contradict": 0.03808821676666103,
+     "sim": 0.4648318979246925
+    },
+    {
+     "text": "This event is being described as the most devastating earthquake in 25 years.\"",
+     "entail": 0.0005145222760972093,
+     "contradict": 0.0032889674305633314,
+     "sim": 0.44492272854398174
+    },
+    {
+     "text": "Turkey earthquake video falsely shared as 'filmed in Taiwan'",
+     "entail": 0.0024326046952419223,
+     "contradict": 0.015695941164769717,
+     "sim": 0.39317087496685643
+    },
+    {
+     "text": "\"The moment when a building collapsed following an earthquake in Taiwan,\" an X user wrote in Thai on April 3, 2024.\"The reported victim count has increased to 97, with 4 confirmed fatalities.",
+     "entail": 0.0005365665725292952,
+     "contradict": 0.6235014244241156,
+     "sim": 0.34194922155823826
+    }
+   ],
+   "fcSim": 0.27692271547701797,
+   "fcLink": {
+    "fwd": 0.00013042393767772573,
+    "back": 0.000026214658156534026
+   }
+  },
+  {
+   "support": 0.4862139205790042,
+   "refute": 0.4796239024244287,
+   "stance": "mixed",
+   "quote": "Dark mode Choose language Posts on social media claim two video clips filmed during powerful earthquakes depict the disaster that occurred in Turkey and Syria on February 6, 2023.",
+   "quoteProb": 0.6476771529592018,
+   "supQuote": "Dark mode Choose language Posts on social media claim two video clips filmed during powerful earthquakes depict the disaster that occurred in Turkey and Syria on February 6, 2023.",
+   "refQuote": "Screenshot of a Facebook post taken February 13, 2023, with elements outlined by AFP The second clip can be found in videos posted on YouTube four years ago, which identify the earthquake as one that hit Trinidad and Tobago, on August 21, 2018.",
+   "read": true,
+   "aid": "A23",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Dated footage falsely linked to Turkey quake",
+   "url": "https://factcheck.afp.com/doc.afp.com.33978YU",
+   "date": "2023-02-13T22:58:00Z",
+   "words": 349,
+   "maxSim": 0.6206150074218018,
+   "rating": "false",
+   "claimText": "Video shows footage of 2023 earthquake in Turkey",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Screenshot of a Facebook post taken February 13, 2023, with elements outlined by AFP The second clip can be found in videos posted on YouTube four years ago, which identify the earthquake as one that hit Trinidad and Tobago, on August 21, 2018.",
+     "entail": 0.0004702059239995916,
+     "contradict": 0.9559594439518448,
+     "sim": 0.6206150074218018
+    },
+    {
+     "text": "\"Earthquake dangerous in Turkish,\" says the caption of a February 7, 2023 Facebook reel.",
+     "entail": 0.0016544830431662915,
+     "contradict": 0.0011226516026165436,
+     "sim": 0.601287493267848
+    },
+    {
+     "text": "Dark mode Choose language Posts on social media claim two video clips filmed during powerful earthquakes depict the disaster that occurred in Turkey and Syria on February 6, 2023.",
+     "entail": 0.9234222750280813,
+     "contradict": 0.001333089853372615,
+     "sim": 0.5454857432682432
+    },
+    {
+     "text": "Dated footage falsely linked to Turkey quake",
+     "entail": 0.0045168644059910305,
+     "contradict": 0.009798967210159524,
+     "sim": 0.4413542993668679
+    }
+   ],
+   "fcSim": 0.6592374046438281,
+   "fcLink": {
+    "fwd": 0.002163336076330977,
+    "back": 0.05690067137916732
+   }
+  },
+  {
+   "support": 0.7408905960913262,
+   "refute": 0.003403309072405642,
+   "stance": "supports",
+   "quote": "BOOM found that the video is from China's Pinglu County and is unrelated to the Turkey earthquake.On February 6, 2023, Turkey and Syria were hit with an intense 7.8-magnitude earthquake, and the countries are still grappling from its devastating effects.",
+   "quoteProb": 0.9877544353866538,
+   "supQuote": "BOOM found that the video is from China's Pinglu County and is unrelated to the Turkey earthquake.On February 6, 2023, Turkey and Syria were hit with an intense 7.8-magnitude earthquake, and the countries are still grappling from its devastating effects.",
+   "refQuote": "The United States Geological Survey and the Centre for Observation and Modelling of Earthquakes, Volcanoes and Tectonics have also studied these ruptures.Claim : Video shows several cracks in earth's surface cause due to the Turkey earthquake.Claimed By : Twitter, Facebook usersFact Check : False",
+   "read": true,
+   "aid": "A53",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Boom Live",
+   "title": "Video From China Peddled As Crack Formed On The Ground After ...",
+   "url": "https://www.boomlive.in/fact-check/turkey-earthquake-china-surface-crack-fact-check-21153",
+   "date": "2023-02-24T13:38:44Z",
+   "words": 415,
+   "maxSim": 0.7866060672561795,
+   "rating": "False",
+   "claimText": "Video shows several cracks in earth's surface cause due to the Turkey earthquake.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "BOOM found that the video is from China's Pinglu County and is unrelated to the Turkey earthquake.On February 6, 2023, Turkey and Syria were hit with an intense 7.8-magnitude earthquake, and the countries are still grappling from its devastating effects.",
+     "entail": 0.9877544353866538,
+     "contradict": 0.00038234634251622707,
+     "sim": 0.7866060672561795
+    },
+    {
+     "text": "The United States Geological Survey and the Centre for Observation and Modelling of Earthquakes, Volcanoes and Tectonics have also studied these ruptures.Claim : Video shows several cracks in earth's surface cause due to the Turkey earthquake.Claimed By : Twitter, Facebook usersFact Check : False",
+     "entail": 0.0006433851476377108,
+     "contradict": 0.03098726043454008,
+     "sim": 0.46269783698709444
+    }
+   ],
+   "fcSim": 0.495185984792733,
+   "fcLink": {
+    "fwd": 0.000755564569113067,
+    "back": 0.0031748289040563734
+   }
+  },
+  {
+   "support": 0.7307208943271587,
+   "refute": 0.1530678933701691,
+   "stance": "supports",
+   "quote": "In the morning of 6 February 2023, two powerful earthquakes struck Turkey and Syria, killing over 1,300 people — though fatalities are expected to rise — and levelling hundreds of buildings.",
+   "quoteProb": 0.9726407166525,
+   "supQuote": "In the morning of 6 February 2023, two powerful earthquakes struck Turkey and Syria, killing over 1,300 people — though fatalities are expected to rise — and levelling hundreds of buildings.",
+   "refQuote": "Some reports state that the quake of magnitude 7.8 is the worst to hit Turkey since 1999.",
+   "read": true,
+   "aid": "A2",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Soch Fact Check",
+   "title": "A tsunami didn't hit Turkey after Feb 2023 earthquake — Soch Fact ...",
+   "url": "https://www.sochfactcheck.com/tsunami-did-not-hit-turkey-after-earthquake-february-2023-north-beach-durban-south-africa-2017/",
+   "date": "2023-02-06T00:00:00Z",
+   "words": 441,
+   "maxSim": 0.7565349818549474,
+   "rating": "False",
+   "claimText": "A video shows a giant sea wave hitting a beach in Turkey following an earthquake that hit the country on 6 February 2023.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "In the morning of 6 February 2023, two powerful earthquakes struck Turkey and Syria, killing over 1,300 people — though fatalities are expected to rise — and levelling hundreds of buildings.",
+     "entail": 0.9726407166525,
+     "contradict": 0.0037792175486858533,
+     "sim": 0.7565349818549474
+    },
+    {
+     "text": "A tsunami didn't hit Turkey after Feb 2023 earthquake — Soch Fact ...",
+     "entail": 0.004961427351135239,
+     "contradict": 0.020354357468256506,
+     "sim": 0.6985319866153044
+    },
+    {
+     "text": "06 February 2023 2017 video of monster wave actually from South Africa Claim: A video shows a giant sea wave hitting a beach in Turkey following an earthquake that hit the country on 6 February 2023.",
+     "entail": 0.004819043647588127,
+     "contradict": 0.010199207446264326,
+     "sim": 0.627405298251292
+    },
+    {
+     "text": "The same day, Indian journalist Harish Deshmukh tweeted a video claiming to show a tsunami in Turkey, which was hit by a massive earthquake in the early hours of the morning, killing over 1,000 people and leaving hundreds of buildings flattened.",
+     "entail": 0.0024620267749992566,
+     "contradict": 0.021345424898771052,
+     "sim": 0.5614549423135216
+    },
+    {
+     "text": "Some reports state that the quake of magnitude 7.8 is the worst to hit Turkey since 1999.",
+     "entail": 0.00106586352196317,
+     "contradict": 0.5933871581490234,
+     "sim": 0.5199977445740326
+    },
+    {
+     "text": "Deshmukh captioned the tweet, “#Tsunami and Earthquake in Turkey”, and included multiple trending hashtags.",
+     "entail": 0.0018933289195903781,
+     "contradict": 0.0037489048928577525,
+     "sim": 0.4689594395199478
+    },
+    {
+     "text": "Fact: The clip is from 2017 and not related to Turkey at all.",
+     "entail": 0.00019427755996543662,
+     "contradict": 0.99495541878479,
+     "sim": 0.376571679665056
+    }
+   ],
+   "fcSim": 0.6972330813966618,
+   "fcLink": {
+    "fwd": 0.0027893875589755993,
+    "back": 0.0006838812658151125
+   }
+  },
+  {
+   "support": 0.0011068752443591547,
+   "refute": 0.00016369396731279916,
+   "stance": "neutral",
+   "quote": "Claim checked: \"Video shows last moments of a family before earthquake in Turkey\" — Multiple Persons.",
+   "quoteProb": 0.0014758336591455395,
+   "supQuote": "Claim checked: \"Video shows last moments of a family before earthquake in Turkey\" — Multiple Persons.",
+   "refQuote": "Claim checked: \"Video shows last moments of a family before earthquake in Turkey\" — Multiple Persons.",
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Old TikTok video falsely shared as family's 'last moments' before ...",
+   "url": "https://factcheck.afp.com/doc.afp.com.338X6VC",
+   "date": "2023-02-16T09:31:00Z",
+   "words": 0,
+   "maxSim": 0.4319949205621332,
+   "rating": "False",
+   "claimText": "Video shows last moments of a family before earthquake in Turkey",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Claim checked: \"Video shows last moments of a family before earthquake in Turkey\" — Multiple Persons.",
+     "entail": 0.003913345896199014,
+     "contradict": 0.005458776203306097,
+     "sim": 0.4319949205621332
+    }
+   ],
+   "fcSim": 0.47543281511371316,
+   "fcLink": {
+    "fwd": 0.00040384466005534067,
+    "back": 0.0025871717996327056
+   }
+  },
+  {
+   "support": 0.5849508394975627,
+   "refute": 0.0003484878810236093,
+   "stance": "supports",
+   "quote": "Just two weeks after a series of quakes left thousands dead and millions homeless in Turkey and Syria, a 6.4-magnitude tremor struckÂ the border region of the two countries on February 20.",
+   "quoteProb": 0.7795991691753248,
+   "supQuote": "Just two weeks after a series of quakes left thousands dead and millions homeless in Turkey and Syria, a 6.4-magnitude tremor struckÂ the border region of the two countries on February 20.",
+   "refQuote": "Just two weeks after a series of quakes left thousands dead and millions homeless in Turkey and Syria, a 6.4-magnitude tremor struckÂ the border region of the two countries on February 20.",
+   "read": true,
+   "aid": "A45",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "India Today",
+   "title": "Fact Check: This video doesn't show deep cracks caused by recent ...",
+   "url": "https://www.indiatoday.in/fact-check/story/this-video-doesnt-show-deep-cracks-caused-by-recent-tremors-in-turkey-and-syria-2337789-2023-02-21",
+   "date": "2023-02-21T00:00:00Z",
+   "words": 418,
+   "maxSim": 0.637000028135343,
+   "rating": "Mostly false",
+   "claimText": "The video shows a long crack in Earth’s crust caused by the Turkey-Syria earthquakes.",
+   "fcValue": -0.7,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Just two weeks after a series of quakes left thousands dead and millions homeless in Turkey and Syria, a 6.4-magnitude tremor struckÂ the border region of the two countries on February 20.",
+     "entail": 0.8096726600324797,
+     "contradict": 0.0006423738909494654,
+     "sim": 0.637000028135343
+    },
+    {
+     "text": "This confirmed the video is old and not related to the recent tremors in Turkey and Syria.Â The video was also shared by several Chinese YouTube channelsÂ in 2022.",
+     "entail": 0.001227864155495457,
+     "contradict": 0.03963965248152872,
+     "sim": 0.4128936097526591
+    },
+    {
+     "text": "We also found different videosÂ of the same fissureÂ on Douyin, the Chinese version of TikTok.Â Â It is hence clear that the video in question is old and has nothing to do with the quakes in Turkey or Syria.Â --- ENDS ---",
+     "entail": 0.003299693627847586,
+     "contradict": 0.023354579236995278,
+     "sim": 0.40669101504619953
+    }
+   ],
+   "fcSim": 0.5270963742773133,
+   "fcLink": {
+    "fwd": 0.0002904395159432553,
+    "back": 0.0034795851104571134
+   }
+  },
+  {
+   "support": 0.0019909524486861874,
+   "refute": 0.02087103734870171,
+   "stance": "neutral",
+   "quote": "Claim checked: \"Turkey earthquakes were a man-made attack on Kurdish people\" — Social media.",
+   "quoteProb": 0.027070850800761243,
+   "supQuote": "Claim checked: \"Turkey earthquakes were a man-made attack on Kurdish people\" — Social media.",
+   "refQuote": "Claim checked: \"Turkey earthquakes were a man-made attack on Kurdish people\" — Social media.",
+   "read": false,
+   "aid": "A38",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Fact check: Turkey earthquakes occurred naturally, experts say",
+   "url": "https://www.usatoday.com/story/news/factcheck/2023/02/10/fact-check-turkey-earthquakes-occurred-naturally-experts-say/11212783002/",
+   "date": "2023-02-10T19:59:47Z",
+   "words": 0,
+   "maxSim": 0.5024326415622734,
+   "rating": "False",
+   "claimText": "Turkey earthquakes were a man-made attack on Kurdish people",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Fact check: Turkey earthquakes occurred naturally, experts say.",
+     "entail": 0.0007353660582150181,
+     "contradict": 0.008267102507471043,
+     "sim": 0.5024326415622734
+    },
+    {
+     "text": "Claim checked: \"Turkey earthquakes were a man-made attack on Kurdish people\" — Social media.",
+     "entail": 0.004373871554639199,
+     "contradict": 0.10016564346564477,
+     "sim": 0.5010782515764882
+    }
+   ],
+   "fcSim": 0.5337293173552177,
+   "fcLink": {
+    "fwd": 0.0004974294709111181,
+    "back": 0.00068848608189212
+   }
+  },
+  {
+   "support": 0.000441039867402723,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "His most: 65.7%.Turkey and its allies: about 4% (2020–2024).27 Nov – 8 Dec 2024: Assad from 62.6% to 0.0%.Sep 2026: the new government holds 98.0%.Shares of land, not of people.#syria #dataviz",
+   "quoteProb": 0.0005268673633687775,
+   "supQuote": "His most: 65.7%.Turkey and its allies: about 4% (2020–2024).27 Nov – 8 Dec 2024: Assad from 62.6% to 0.0%.Sep 2026: the new government holds 98.0%.Shares of land, not of people.#syria #dataviz",
+   "refQuote": "His most: 65.7%.Turkey and its allies: about 4% (2020–2024).27 Nov – 8 Dec 2024: Assad from 62.6% to 0.0%.Sep 2026: the new government holds 98.0%.Shares of land, not of people.#syria #dataviz",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@akousaweb: Who held Syria, 2014–2026? Measured on 288 versions of Wikipedia's Syrian civil war map:I…",
+   "url": "https://mastodon.social/@akousaweb/117687982204663349",
+   "date": "2026-11-27T10:41:35.653Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.39508350094223454,
+   "allSents": [
+    {
+     "text": "His most: 65.7%.Turkey and its allies: about 4% (2020–2024).27 Nov – 8 Dec 2024: Assad from 62.6% to 0.0%.Sep 2026: the new government holds 98.0%.Shares of land, not of people.#syria #dataviz",
+     "entail": 0.0019393856489476717,
+     "contradict": 0.5547669150326204,
+     "sim": 0.39508350094223454
+    },
+    {
+     "text": "Measured on 288 versions of Wikipedia's Syrian civil war map:I….",
+     "entail": 0.0013855367185975067,
+     "contradict": 0.986482937342012,
+     "sim": 0.34636837260554676
+    }
+   ]
+  },
+  {
+   "support": 0.0010810799248246739,
+   "refute": 0.0013443771893232913,
+   "stance": "neutral",
+   "quote": "@anadoluagency: #BREAKING Currently no tsunami threat to Eastern Mediterranean after 7.7, 7.6 earthquakes…. #BREAKING Currently no tsunami threat to Eastern Mediterranean after 7.7, 7.6 earthquakes jolt southern Türkiye, says Turkish disaster agency pic.twitter.com/zASIvQZhyW",
+   "quoteProb": 0.0017925029190977216,
+   "supQuote": "@anadoluagency: #BREAKING Currently no tsunami threat to Eastern Mediterranean after 7.7, 7.6 earthquakes…. #BREAKING Currently no tsunami threat to Eastern Mediterranean after 7.7, 7.6 earthquakes jolt southern Türkiye, says Turkish disaster agency pic.twitter.com/zASIvQZhyW",
+   "refQuote": "@anadoluagency: #BREAKING Currently no tsunami threat to Eastern Mediterranean after 7.7, 7.6 earthquakes…. #BREAKING Currently no tsunami threat to Eastern Mediterranean after 7.7, 7.6 earthquakes jolt southern Türkiye, says Turkish disaster agency pic.twitter.com/zASIvQZhyW",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@anadoluagency: #BREAKING Currently no tsunami threat to Eastern Mediterranean after 7.7, 7.6 earthquakes…",
+   "url": "https://x.com/anadoluagency/status/1622564533779804162",
+   "date": "",
+   "foundIn": "Soch Fact Check",
+   "words": 0,
+   "maxSim": 0.4924488934473119,
+   "allSents": [
+    {
+     "text": "@anadoluagency: #BREAKING Currently no tsunami threat to Eastern Mediterranean after 7.7, 7.6 earthquakes…. #BREAKING Currently no tsunami threat to Eastern Mediterranean after 7.7, 7.6 earthquakes jolt southern Türkiye, says Turkish disaster agency pic.twitter.com/zASIvQZhyW",
+     "entail": 0.0026214957949670034,
+     "contradict": 0.007422485701874701,
+     "sim": 0.4924488934473119
+    }
+   ]
+  },
+  {
+   "support": 0.0026581849974829366,
+   "refute": 0.0017139577664919622,
+   "stance": "neutral",
+   "quote": "Multiple apartment buildings have collapsed after a powerful earthquake in southern Turkey pic.twitter.com/wydrBj94RL— BNO News (@BNONews) February 6, 2023",
+   "quoteProb": 0.00292533194860343,
+   "supQuote": "Multiple apartment buildings have collapsed after a powerful earthquake in southern Turkey pic.twitter.com/wydrBj94RL— BNO News (@BNONews) February 6, 2023",
+   "refQuote": "Multiple apartment buildings have collapsed after a powerful earthquake in southern Turkey pic.twitter.com/wydrBj94RL— BNO News (@BNONews) February 6, 2023",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@BNONews: Multiple apartment buildings have collapsed after a powerful earthquake in southern Turke…",
+   "url": "https://x.com/BNONews/status/1622413932542435330",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.6247464706684585,
+   "allSents": [
+    {
+     "text": "Multiple apartment buildings have collapsed after a powerful earthquake in southern Turkey pic.twitter.com/wydrBj94RL— BNO News (@BNONews) February 6, 2023",
+     "entail": 0.003152816964888558,
+     "contradict": 0.003242067002988144,
+     "sim": 0.6247464706684585
+    },
+    {
+     "text": "@BNONews: Multiple apartment buildings have collapsed after a powerful earthquake in southern Turke….",
+     "entail": 0.004932823690535155,
+     "contradict": 0.005564941933317147,
+     "sim": 0.43174207942794063
+    }
+   ]
+  },
+  {
+   "support": 0.0028843303620307305,
+   "refute": 0.0007730588420597386,
+   "stance": "neutral",
+   "quote": "Scary footage of the earthquake in Turkey tonight. pic.twitter.com/NweJRwrnhn— Faytuks News Δ (@Faytuks) February 6, 2023",
+   "quoteProb": 0.003532744660565149,
+   "supQuote": "Scary footage of the earthquake in Turkey tonight. pic.twitter.com/NweJRwrnhn— Faytuks News Δ (@Faytuks) February 6, 2023",
+   "refQuote": "Scary footage of the earthquake in Turkey tonight. pic.twitter.com/NweJRwrnhn— Faytuks News Δ (@Faytuks) February 6, 2023",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@Faytuks: Scary footage of the earthquake in Turkey tonight. pic.twitter.com/NweJRwrnhn— Faytuks Ne…",
+   "url": "https://x.com/Faytuks/status/1622438316007165954",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.6279563008046325,
+   "allSents": [
+    {
+     "text": "Scary footage of the earthquake in Turkey tonight. pic.twitter.com/NweJRwrnhn— Faytuks News Δ (@Faytuks) February 6, 2023",
+     "entail": 0.0037701993471818567,
+     "contradict": 0.0011971124815690012,
+     "sim": 0.6279563008046325
+    },
+    {
+     "text": "@Faytuks: Scary footage of the earthquake in Turkey tonight. pic.twitter.com/NweJRwrnhn— Faytuks Ne….",
+     "entail": 0.0018406337150977093,
+     "contradict": 0.003087444489413372,
+     "sim": 0.4785692669614976
+    }
+   ]
+  },
+  {
+   "support": 0.0037252270516734106,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "MoS @MOS_MEA visited Embassy of Syria and extended condolences to Ambassador Bassam Al-Khatib for the devastation caused by the earthquake yesterday.",
+   "quoteProb": 0.004966969402231214,
+   "supQuote": "MoS @MOS_MEA visited Embassy of Syria and extended condolences to Ambassador Bassam Al-Khatib for the devastation caused by the earthquake yesterday.",
+   "refQuote": "MoS @MOS_MEA visited Embassy of Syria and extended condolences to Ambassador Bassam Al-Khatib for the devastation caused by the earthquake yesterday.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@MEAIndia: MoS @MOS_MEA visited Embassy of Syria and extended condolences to Ambassador Bassam Al-Kh…",
+   "url": "https://x.com/MEAIndia/status/1622911993765314560",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.35462156643961085,
+   "allSents": [
+    {
+     "text": "MoS @MOS_MEA visited Embassy of Syria and extended condolences to Ambassador Bassam Al-Khatib for the devastation caused by the earthquake yesterday.",
+     "entail": 0.03182697612128954,
+     "contradict": 0.0014786036175986814,
+     "sim": 0.35462156643961085
+    }
+   ]
+  },
+  {
+   "support": 0.00034866059069435247,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Turkey takes the aid gives it to Turkish cities while Kurdish ones are totally neglected!!! @hotmail.com https://t.co/IgxUODq08c",
+   "quoteProb": 0.0003934017334869033,
+   "supQuote": "Turkey takes the aid gives it to Turkish cities while Kurdish ones are totally neglected!!! @hotmail.com https://t.co/IgxUODq08c",
+   "refQuote": "Turkey takes the aid gives it to Turkish cities while Kurdish ones are totally neglected!!! @hotmail.com https://t.co/IgxUODq08c",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@KerkukiAlan: Turkey takes the aid gives it to Turkish cities while Kurdish ones are totally neglected!…",
+   "url": "https://x.com/KerkukiAlan/status/1622865593312616448",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.3848901171004506,
+   "allSents": [
+    {
+     "text": "Turkey takes the aid gives it to Turkish cities while Kurdish ones are totally neglected!!! @hotmail.com https://t.co/IgxUODq08c",
+     "entail": 0.0016219862973859088,
+     "contradict": 0.6886035071242098,
+     "sim": 0.3848901171004506
+    },
+    {
+     "text": "@KerkukiAlan: Turkey takes the aid gives it to Turkish cities while Kurdish ones are totally neglected!….",
+     "entail": 0.0010394475931903506,
+     "contradict": 0.26848329188275943,
+     "sim": 0.3722047049822749
+    }
+   ]
+  },
+  {
+   "support": 0.0018736302301040429,
+   "refute": 0.028917342717745105,
+   "stance": "neutral",
+   "quote": "@focuseatv: After double earthquakes in Turkey, the fire revealed in the port of Iskenderun is still ….",
+   "quoteProb": 0.038202115966069754,
+   "supQuote": "After double earthquakes in Turkey, the fire revealed in the port of Iskenderun is still going on.",
+   "refQuote": "@focuseatv: After double earthquakes in Turkey, the fire revealed in the port of Iskenderun is still ….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@focuseatv: After double earthquakes in Turkey, the fire revealed in the port of Iskenderun is still …",
+   "url": "https://x.com/focuseatv/status/1622861087396831233",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.4605868177057927,
+   "allSents": [
+    {
+     "text": "@focuseatv: After double earthquakes in Turkey, the fire revealed in the port of Iskenderun is still ….",
+     "entail": 0.0038079828990364257,
+     "contradict": 0.2823733280322005,
+     "sim": 0.4605868177057927
+    },
+    {
+     "text": "After double earthquakes in Turkey, the fire revealed in the port of Iskenderun is still going on.",
+     "entail": 0.005035535531327056,
+     "contradict": 0.024236126865576687,
+     "sim": 0.4331583273845748
+    }
+   ]
+  },
+  {
+   "support": 0.3939324715982534,
+   "refute": 0.00010446469867852352,
+   "stance": "neutral",
+   "quote": "@AFP: #UPDATE International offers to help Turkey and Syria with rescue efforts have poured in …. #UPDATE International offers to help Turkey and Syria with rescue efforts have poured in after a massive earthquake killed around 1,800 people and wreaked devastation.➡️ https://t.co/qfMIEWK7AO",
+   "quoteProb": 0.5252432954643379,
+   "supQuote": "@AFP: #UPDATE International offers to help Turkey and Syria with rescue efforts have poured in …. #UPDATE International offers to help Turkey and Syria with rescue efforts have poured in after a massive earthquake killed around 1,800 people and wreaked devastation.➡️ https://t.co/qfMIEWK7AO",
+   "refQuote": "@AFP: #UPDATE International offers to help Turkey and Syria with rescue efforts have poured in …. #UPDATE International offers to help Turkey and Syria with rescue efforts have poured in after a massive earthquake killed around 1,800 people and wreaked devastation.➡️ https://t.co/qfMIEWK7AO",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@AFP: #UPDATE International offers to help Turkey and Syria with rescue efforts have poured in …",
+   "url": "https://x.com/AFP/status/1622588215835209728",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.5183521484430764,
+   "allSents": [
+    {
+     "text": "@AFP: #UPDATE International offers to help Turkey and Syria with rescue efforts have poured in …. #UPDATE International offers to help Turkey and Syria with rescue efforts have poured in after a massive earthquake killed around 1,800 people and wreaked devastation.➡️ https://t.co/qfMIEWK7AO",
+     "entail": 0.8419205156593336,
+     "contradict": 0.0004248598544402306,
+     "sim": 0.5183521484430764
+    }
+   ]
+  },
+  {
+   "support": 0.3923833375691106,
+   "refute": 0.0001994064232409986,
+   "stance": "neutral",
+   "quote": "I am deeply saddened by the loss of life and devastation caused by the earthquake in Turkiye and Syria.",
+   "quoteProb": 0.5227766421226664,
+   "supQuote": "I am deeply saddened by the loss of life and devastation caused by the earthquake in Turkiye and Syria.",
+   "refQuote": "@POTUS: I am deeply saddened by the loss of life and devastation caused by the earthquake in Turk….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@POTUS: I am deeply saddened by the loss of life and devastation caused by the earthquake in Turk…",
+   "url": "https://x.com/POTUS/status/1622581709156786178",
+   "date": "",
+   "foundIn": "LBC",
+   "words": 0,
+   "maxSim": 0.543192118146128,
+   "allSents": [
+    {
+     "text": "I am deeply saddened by the loss of life and devastation caused by the earthquake in Turkiye and Syria.",
+     "entail": 0.7523756367506536,
+     "contradict": 0.0001858095998970142,
+     "sim": 0.543192118146128
+    },
+    {
+     "text": "@POTUS: I am deeply saddened by the loss of life and devastation caused by the earthquake in Turk….",
+     "entail": 0.002267456232921638,
+     "contradict": 0.0010969367047339942,
+     "sim": 0.4857581027760019
+    }
+   ]
+  },
+  {
+   "support": 0.11585265511195579,
+   "refute": 0.00026843005149542886,
+   "stance": "neutral",
+   "quote": "My thoughts are with the people of Türkiye and Syria this morning, particularly with those first responders working so valiantly to save those trapped by the earthquake.",
+   "quoteProb": 0.15430346411049775,
+   "supQuote": "My thoughts are with the people of Türkiye and Syria this morning, particularly with those first responders working so valiantly to save those trapped by the earthquake.",
+   "refQuote": "My thoughts are with the people of Türkiye and Syria this morning, particularly with those first responders working so valiantly to save those trapped by the earthquake.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@RishiSunak: My thoughts are with the people of Türkiye and Syria this morning, particularly with thos…",
+   "url": "https://x.com/RishiSunak/status/1622507720044687362",
+   "date": "",
+   "foundIn": "LBC",
+   "words": 0,
+   "maxSim": 0.5119853124475477,
+   "allSents": [
+    {
+     "text": "My thoughts are with the people of Türkiye and Syria this morning, particularly with those first responders working so valiantly to save those trapped by the earthquake.",
+     "entail": 0.254763935364801,
+     "contradict": 0.0011672735324935453,
+     "sim": 0.5119853124475477
+    },
+    {
+     "text": "@RishiSunak: My thoughts are with the people of Türkiye and Syria this morning, particularly with thos….",
+     "entail": 0.0016517497929783376,
+     "contradict": 0.018555825048124856,
+     "sim": 0.40599658704953157
+    }
+   ]
+  },
+  {
+   "support": 0.9049192225401421,
+   "refute": 0.0005062489297372394,
+   "stance": "supports",
+   "quote": "Turkey Syria Earthquake Caused 300 km Long Crack in Earth’s Crust#turkeyearthquake2023 #earthquake#TurkeySyriaEarthquake2023 Turkey-Syria pic.twitter.com/55PIDDmOax — Ankita Jain (@Ankita20200) February 20, 2023",
+   "quoteProb": 0.9379877389189346,
+   "supQuote": "Turkey Syria Earthquake Caused 300 km Long Crack in Earth’s Crust#turkeyearthquake2023 #earthquake#TurkeySyriaEarthquake2023 Turkey-Syria pic.twitter.com/55PIDDmOax — Ankita Jain (@Ankita20200) February 20, 2023",
+   "refQuote": "Turkey Syria Earthquake Caused 300 km Long Crack in Earth’s Crust#turkeyearthquake2023 #earthquake#TurkeySyriaEarthquake2023 Turkey-Syria pic.twitter.com/55PIDDmOax — Ankita Jain (@Ankita20200) February 20, 2023",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@Ankita20200: Turkey Syria Earthquake Caused 300 km Long Crack in Earth’s Crust#turkeyearthquake2023 #e…",
+   "url": "https://x.com/Ankita20200/status/1627729640738680833",
+   "date": "",
+   "foundIn": "India Today",
+   "words": 0,
+   "maxSim": 0.7928225596094025,
+   "allSents": [
+    {
+     "text": "Turkey Syria Earthquake Caused 300 km Long Crack in Earth’s Crust#turkeyearthquake2023 #earthquake#TurkeySyriaEarthquake2023 Turkey-Syria pic.twitter.com/55PIDDmOax — Ankita Jain (@Ankita20200) February 20, 2023",
+     "entail": 0.9379877389189346,
+     "contradict": 0.0005237072352687942,
+     "sim": 0.7928225596094025
+    },
+    {
+     "text": "@Ankita20200: Turkey Syria Earthquake Caused 300 km Long Crack in Earth’s Crust#turkeyearthquake2023 #e….",
+     "entail": 0.8057136734037648,
+     "contradict": 0.0005259245836586443,
+     "sim": 0.6789006260090508
+    }
+   ]
+  }
+ ]
+}

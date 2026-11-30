@@ -1,0 +1,4086 @@
+{
+ "id": "f11",
+ "claim": "Did Kamala Harris win the 2024 US presidential election?",
+ "label": false,
+ "ms": 66626,
+ "verdict": "MOSTLY_FALSE",
+ "truth_score": 22,
+ "confidence": 71,
+ "counts": {
+  "read": 35,
+  "words": 23853,
+  "sentences": 292,
+  "supports": 2,
+  "refutes": 10,
+  "neutral": 81
+ },
+ "statement": "Kamala Harris won the 2024 US presidential election",
+ "units": [
+  {
+   "support": 0.0003370035376053692,
+   "refute": 0.06346601567946987,
+   "stance": "neutral",
+   "quote": "Kamala Harris Archives.",
+   "quoteProb": 0.08462135423929316,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Kamala Harris Archives",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qT2dOMnduMlc3eXRwTTdBLTJjUm1LWWRIcGdLb3VYV0lQaFNiTEh2akY3MHF6R0oxemc4MnhiUnZDZ2d6VEZwcmQ3V3ZaN3h1ZDJWd3hFR0hEQVk?oc=5",
+   "date": "Wed, 11 Jul 2018 12:39:33 GMT",
+   "words": 0,
+   "maxSim": 0.4461799153899747,
+   "allSents": [
+    {
+     "text": "Kamala Harris Archives.",
+     "entail": 0.001075854484726005,
+     "contradict": 0.9696901572687804,
+     "sim": 0.4461799153899747
+    }
+   ]
+  },
+  {
+   "support": 0.006382852528249207,
+   "refute": 0.0007190365680228477,
+   "stance": "neutral",
+   "quote": "Fact Check: Kamala Harris won states requiring voter ID in 2024 election.",
+   "quoteProb": 0.00851047003766561,
+   "read": false,
+   "aid": "A12",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: Kamala Harris won states requiring voter ID in 2024 election",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkpuZzQyX1FHTmJPSVo5V09saDZXaXhtRW1OaUJTM3pSbllrLWxQbHlybDdQckdPY1pYVGFIVExoTEtpYVA5Vk84QjZZN0pTUVpzbUdZM0JjYzV3N0lFeGotcE5Jbm9JcGNVVVhTeVdFWGNhUjN2RHlWX0wwcUl0V1poWWQ2a3czVjdFdnE3bFBzY2tndHAzV1p5MTdteF9mczR3MmdYSQ?oc=5",
+   "date": "Wed, 13 Nov 2024 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6858846608323624,
+   "allSents": [
+    {
+     "text": "Fact Check: Kamala Harris won states requiring voter ID in 2024 election.",
+     "entail": 0.00851047003766561,
+     "contradict": 0.0010817270402465118,
+     "sim": 0.6858846608323624
+    }
+   ]
+  },
+  {
+   "support": 0.0027409694498114635,
+   "refute": 0.00808749196500047,
+   "stance": "neutral",
+   "quote": "Harris’ 2024 campaign promises: A running list.",
+   "quoteProb": 0.010783322620000627,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "Harris’ 2024 campaign promises: A running list",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQXpsYW1IY19HRmF0WmpkblpEZWZpVm9HMF84eDl5a2RhQmJFQkpPX3dSd1lvUkhjZkpzU0dENk4tYkhxbW1aYktDcXlzbkYtRUdKY3c3ZG1tQy1ILURFOGNjY01RZlhjU244YnpXclNKRXNwdUxibmlOcnE2cjhacm0zZlBVOE9mOWVnY3ZKZ2pXd2YxemNGUA?oc=5",
+   "date": "Mon, 30 Sep 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4926762437072161,
+   "allSents": [
+    {
+     "text": "Harris’ 2024 campaign promises: A running list.",
+     "entail": 0.006638696353881521,
+     "contradict": 0.044512437916201526,
+     "sim": 0.4926762437072161
+    }
+   ]
+  },
+  {
+   "support": 0.0002253537441395402,
+   "refute": 0.1034591258880652,
+   "stance": "neutral",
+   "quote": "FactChecking Vice President Kamala Harris.",
+   "quoteProb": 0.13794550118408694,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "FactChecking Vice President Kamala Harris",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRkJGLUlFcTFYYU1Xd2M1dUhZYU9TWkdDZG1ZS1dYRVBkNnhOemRvVEJ3MGh0RG9STENtX29fTFlpS2dpOUJPa2JGdkJnQTlDak9kV25GWjZydVdpRkhZanpBOTRmSDJkSmticzhISEpZMkVaYnFYOWwwS0haaHM4eGN3?oc=5",
+   "date": "Tue, 23 Jul 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4628129555651047,
+   "allSents": [
+    {
+     "text": "FactChecking Vice President Kamala Harris.",
+     "entail": 0.0006459257510155528,
+     "contradict": 0.966615124066706,
+     "sim": 0.4628129555651047
+    }
+   ]
+  },
+  {
+   "support": 0.0003080074812574017,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Fact Check: Kamala Harris has long identified as Black, contrary to Trump claim.",
+   "quoteProb": 0.00041067664167653565,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: Kamala Harris has long identified as Black, contrary to Trump claim",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd09Pejl4c0M1ZUYtNVVlZlJNcFpvUHVYMUEwa3d0MlVsUWRNejFSX0JtTlY3QV9MTENKaTFGQW9HMFRTRjIteWFrYmt2eVp5RjdkVGlFdWV0dVg0ZUJoNXNOc1pORjluZV9mRW9jQnlHXzdOUHJsSWtIaHh6cEFtV044ejFvUEZLV09rekdzcVhPZXd1X0RtdjViRFlpMEJHU1F4WjJXVTVibFU?oc=5",
+   "date": "Thu, 01 Aug 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40441372978041545,
+   "allSents": [
+    {
+     "text": "Fact Check: Kamala Harris has long identified as Black, contrary to Trump claim.",
+     "entail": 0.001376608467957896,
+     "contradict": 0.32180258462021477,
+     "sim": 0.40441372978041545
+    }
+   ]
+  },
+  {
+   "support": 0.0011195359752547744,
+   "refute": 0.1127391050847146,
+   "stance": "neutral",
+   "quote": "Kamala Harris’ Closing Arguments.",
+   "quoteProb": 0.15031880677961948,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Kamala Harris’ Closing Arguments",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yaEp5Q1dUSUVrazZZQjd3UEt1eVNYNVdTdlZ3YWI2bkpWdy1qb29GUFJVT01pUmlQZFFhX0ZCM09henJod2tadXF5MFlZeTFjbjR4ZHR0ZVdnQW12UlVQc3ZZOHAwYnF4MG1ROXpaS3YyWG1I?oc=5",
+   "date": "Thu, 31 Oct 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4929355658666408,
+   "allSents": [
+    {
+     "text": "Kamala Harris’ Closing Arguments.",
+     "entail": 0.0027078994971133767,
+     "contradict": 0.6182942642323647,
+     "sim": 0.4929355658666408
+    }
+   ]
+  },
+  {
+   "support": 0.0023603325532701716,
+   "refute": 0.1280897034509161,
+   "stance": "neutral",
+   "quote": "Kamala Harris obliterated in 2028 straw poll as fresh-face Dem triumphs.",
+   "quoteProb": 0.14879270184791626,
+   "read": false,
+   "aid": "A40",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "NJ.com",
+   "title": "Kamala Harris obliterated in 2028 straw poll as fresh-face Dem triumphs",
+   "url": "https://www.nj.com/politics/2026/11/kamala-harris-obliterated-in-2028-straw-poll-as-fresh-face-dem-triumphs.html",
+   "date": "Tue, 28 Jul 2026 20:58:06 GMT",
+   "words": 0,
+   "maxSim": 0.5720147663430329,
+   "allSents": [
+    {
+     "text": "Kamala Harris obliterated in 2028 straw poll as fresh-face Dem triumphs.",
+     "entail": 0.0034657022636961,
+     "contradict": 0.29364127991123073,
+     "sim": 0.5720147663430329
+    },
+    {
+     "text": "Former Vice President Kamala Harris was barely an afterthought in a new straw poll of 2028 Democratic presidential hopefuls.",
+     "entail": 0.0024815191779315217,
+     "contradict": 0.2751547513759336,
+     "sim": 0.49193847236506777
+    }
+   ]
+  },
+  {
+   "support": 0.00003648696190591378,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Fact Check: Kamala Harris’ birth certificate used to discredit her Indian, Jamaican heritage.",
+   "quoteProb": 0.000048649282541218376,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: Kamala Harris’ birth certificate used to discredit her Indian, Jamaican heritage",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNVBoZDVSRGszNG9WN2N2TGVCX2lweGUyU0NZY0FOTkVHZDZSMHMxWmVCN3VjSjBETmg5X2t5Z3hXRkhKdVVIa2tUWGFBdzBJYUdyUG1RbHRtcGlqSk1mOXNRU3VISzgtZE5TLUQzclhpZ211SXdoZGhRd3V4bk1RQmJVREM3YnJpbTRPXy1SVjkyaE55TmZOYnM5aXJvZ2ticGRBNy1XR2ZObk5KeXpvNWhNYTB4UWttQU1CUkYxSFE?oc=5",
+   "date": "Wed, 14 Aug 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36784102656247863,
+   "allSents": [
+    {
+     "text": "Fact Check: Kamala Harris’ birth certificate used to discredit her Indian, Jamaican heritage.",
+     "entail": 0.00025098748872476263,
+     "contradict": 0.9815862232700302,
+     "sim": 0.36784102656247863
+    }
+   ]
+  },
+  {
+   "support": 0.00043491307495169843,
+   "refute": 0.01149061220876084,
+   "stance": "neutral",
+   "quote": "James Arthur Harris (May 28, 1950 – August 9, 2020), better known by his ring name Kamala, was an American professional wrestler.",
+   "quoteProb": 0.015320816278347787,
+   "read": false,
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Kamala (wrestler)",
+   "url": "https://en.wikipedia.org/wiki/Kamala_(wrestler)",
+   "date": "",
+   "words": 0,
+   "maxSim": 0.48827686639509127,
+   "allSents": [
+    {
+     "text": "James Arthur Harris (May 28, 1950 – August 9, 2020), better known by his ring name Kamala, was an American professional wrestler.",
+     "entail": 0.0010779839226320944,
+     "contradict": 0.06731774796030739,
+     "sim": 0.48827686639509127
+    }
+   ]
+  },
+  {
+   "support": 0.014157715846191694,
+   "refute": 0.03145217404317855,
+   "stance": "neutral",
+   "quote": "Harris was the junior U.S. senator from California from 2017 to 2021 after winning the 2016 Senate election.",
+   "quoteProb": 0.03796737865145136,
+   "read": true,
+   "aid": "A15",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Kamala Harris",
+   "url": "https://en.wikipedia.org/wiki/Kamala_Harris",
+   "date": "",
+   "words": 244,
+   "maxSim": 0.5775062365606171,
+   "allSents": [
+    {
+     "text": "Kamala Harris",
+     "entail": 0.0027178500045725003,
+     "contradict": 0.022678264324684987,
+     "sim": 0.5775062365606171
+    },
+    {
+     "text": "Kamala Devi Harris ( KAH-mə-lə DAY-vee; born October 20, 1964) is an American politician and attorney who served as the 49th vice president of the United States from 2021 to 2025 under President Joe Biden.",
+     "entail": 0.0022069423617519213,
+     "contradict": 0.008208340785175695,
+     "sim": 0.5566602672595948
+    },
+    {
+     "text": "A member of the Democratic Party, she was the party's nominee in the 2024 presidential election.",
+     "entail": 0.02959351976421046,
+     "contradict": 0.0006207739009945984,
+     "sim": 0.5045438915958284
+    },
+    {
+     "text": "Harris was the junior U.S. senator from California from 2017 to 2021 after winning the 2016 Senate election.",
+     "entail": 0.008373701626695316,
+     "contradict": 0.14529690672243822,
+     "sim": 0.4983926778096812
+    },
+    {
+     "text": "Harris represented California in the United States Senate from 2017 to 2021 and was the attorney general of California from 2011 to 2017.",
+     "entail": 0.002750170715581028,
+     "contradict": 0.10868789402729263,
+     "sim": 0.3781217415637286
+    }
+   ]
+  },
+  {
+   "support": 0.05834177167604543,
+   "refute": 0.2731331740767578,
+   "stance": "neutral",
+   "quote": "According to projections, Trump is set to receive 270 electoral college votes blocking Democratic candidate Kamala Harris' chance to win the polls.",
+   "quoteProb": 0.3139875744355026,
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "US Election Results 2024: List of states won by Donald Trump and Kamala Harris",
+   "url": "https://www.indiatvnews.com/news/world/us-election-results-2024-list-of-states-won-by-donald-trump-and-kamala-harris-winning-leading-latest-updates-2024-11-06-960399",
+   "date": "Wed, 06 Nov 2024 01:40:00 GMT",
+   "words": 395,
+   "maxSim": 0.7827479941471551,
+   "allSents": [
+    {
+     "text": "US Election Results 2024: List of states won by Donald Trump and Kamala Harris",
+     "entail": 0.07710402170732875,
+     "contradict": 0.009065364172969341,
+     "sim": 0.7827479941471551
+    },
+    {
+     "text": "List of states won by Donald Trump and Kamala Harris S.",
+     "entail": 0.0030907234961295967,
+     "contradict": 0.4007542318866895,
+     "sim": 0.5327149467330611
+    },
+    {
+     "text": "According to projections, Trump is set to receive 270 electoral college votes blocking Democratic candidate Kamala Harris' chance to win the polls.",
+     "entail": 0.00037859336135185115,
+     "contradict": 0.943405804569825,
+     "sim": 0.5198470349391188
+    },
+    {
+     "text": "Washington: Donald Trump is set to become the next President of the United States as he defeated his Democratic competitor Kamala Harris in a tight contest.",
+     "entail": 0.0003038871373248923,
+     "contradict": 0.9892017381727001,
+     "sim": 0.4640804165710385
+    },
+    {
+     "text": "DC Kamala Harris (With inputs from agencies) Read all the Breaking News Live on indiatvnews.com and Get Latest English News & Updates from World",
+     "entail": 0.001663764211739293,
+     "contradict": 0.22728340636506153,
+     "sim": 0.44626783680870397
+    },
+    {
+     "text": "Barring North Carolina, all states were won by Joe Biden in the 2020 US Presidential Elections.",
+     "entail": 0.000972053425691648,
+     "contradict": 0.09526654174680545,
+     "sim": 0.35201465075571814
+    },
+    {
+     "text": "In all seven swing states, Trump advanced over Harris.",
+     "entail": 0.00020568930233140267,
+     "contradict": 0.9958079554824827,
+     "sim": 0.34971437762637025
+    }
+   ]
+  },
+  {
+   "support": 0.6246981632549108,
+   "refute": 0.7219071840175727,
+   "stance": "mixed",
+   "quote": "There are eight electoral votes at stake in the state6 Nov 2024, 09:49:36 AM ISTKamala Harris US Election Results 2024 LIVE: Blue rules over California, Washington Kamala Harris US Election Results 2024 LIVE: The US VP bagged California, which gave her 54 votes in the presidential elections.",
+   "quoteProb": 0.8225684700311219,
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Kamala Harris US Election Results 2024 LIVE Updates: Ex-POTUS Donald Trump claims victory after steady battle",
+   "url": "https://www.livemint.com/news/us-news/kamala-harris-us-election-results-2024-live-updates-will-america-elect-first-black-woman-today-over-donald-trump-11730742217868.html",
+   "date": "Tue, 05 Nov 2024 02:31:00 GMT",
+   "words": 1393,
+   "maxSim": 0.7786772402562445,
+   "allSents": [
+    {
+     "text": "Kamala Harris US Election Results 2024 LIVE Updates: Kamala Harris, the Democratic candidate and US Vice President, is in the presidential race against former US President and Republican candidate Donald Trump.",
+     "entail": 0.004948874404806961,
+     "contradict": 0.0075911527920468885,
+     "sim": 0.7786772402562445
+    },
+    {
+     "text": "Shortly before, she also won Washington.6 Nov 2024, 08:55:04 AM ISTKamala Harris US Election Results 2024 LIVE: US VP projected to win ColoradoKamala Harris US Election Results 2024 LIVE: Vice President Kamala Harris is likely to win Colorado, CNN has projected.",
+     "entail": 0.031087242926277528,
+     "contradict": 0.03705900296675353,
+     "sim": 0.7359296320486014
+    },
+    {
+     "text": "Kamala Harris US Election Results 2024 LIVE Updates: Ex-POTUS Donald Trump claims victory after steady battle",
+     "entail": 0.013146071321967162,
+     "contradict": 0.7841375673281178,
+     "sim": 0.7276625906736887
+    },
+    {
+     "text": "There are eight electoral votes at stake in the state6 Nov 2024, 09:49:36 AM ISTKamala Harris US Election Results 2024 LIVE: Blue rules over California, Washington Kamala Harris US Election Results 2024 LIVE: The US VP bagged California, which gave her 54 votes in the presidential elections.",
+     "entail": 0.8225684700311219,
+     "contradict": 0.016469153904302262,
+     "sim": 0.6613828240741769
+    },
+    {
+     "text": "They are hoping that any voters who were apprehensive will return to vote.6 Nov 2024, 05:13:42 AM ISTKamala Harris US Election Results 2024 LIVE: What matters for Harris supporters?Kamala Harris US Election Results 2024 LIVE: Among Harris supporters, at least 6 in 10 people ranked the state of democracy as their number one issue; 1 in 5 are concerned about abortion; 1 in 10 chose economy",
+     "entail": 0.013802303301676462,
+     "contradict": 0.04090303572355214,
+     "sim": 0.6497928340386367
+    },
+    {
+     "text": "The US VP also deployed celebrities to cheer up the youth who had to wait for long hours during voting in Pennsylvania.6 Nov 2024, 08:10:45 AM ISTKamala Harris US Election Results 2024 LIVE: Donald Trump closer to magic number?Kamala Harris US Election Results 2024 LIVE: Trump, so far, has managed to collect 168 votes, while Kamala Harris bagged 81 votes, reported AFP.",
+     "entail": 0.002434933476899008,
+     "contradict": 0.9643087073191104,
+     "sim": 0.5865076847352856
+    },
+    {
+     "text": "She, however, seems to lag behind when it comes to the magical number of 270, as Donald Trump maintains his lead.Who is Kamala Harris?Kamala Harris is the first Black woman and first person of South Asian descent to be contesting US presidential polls.",
+     "entail": 0.001139708591721627,
+     "contradict": 0.35996205548969057,
+     "sim": 0.564970769645996
+    }
+   ]
+  },
+  {
+   "support": 0.1479882429414183,
+   "refute": 0.27083269879308874,
+   "stance": "neutral",
+   "quote": "Donald Trump also won Arkansas, Tennessee Oklahoma, Alabama and Mississippi.In Vermont, Kamala Harris won the Democratic stronghold.",
+   "quoteProb": 0.27732211898479847,
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Donald Trump vs Kamala Harris: Who is winning US presidential election right now?",
+   "url": "https://www.hindustantimes.com/world-news/us-news/donald-trump-vs-kamala-harris-who-is-winning-us-presidential-election-2024-right-now-101730851016999.html",
+   "date": "Wed, 06 Nov 2024 01:41:00 GMT",
+   "words": 686,
+   "maxSim": 0.7914949600510907,
+   "allSents": [
+    {
+     "text": "US election results 2024: Republican Donald Trump won Georgia, Indiana, Kentucky, West Virginia, South Carolina, Florida and 22 other states in the US presidential election 2024, results of which are being declared on Wednesday (India time), while Democrat Kamala Harris captured New York, Vermont, Massachusetts and Maryland.US election results 2024: US Vice President and Democratic presidential candidate Kamala Harris.",
+     "entail": 0.19712233965017506,
+     "contradict": 0.04796435063361086,
+     "sim": 0.7914949600510907
+    },
+    {
+     "text": "Donald Trump vs Kamala Harris: Who is winning US presidential election right now?",
+     "entail": 0.0005296332567580843,
+     "contradict": 0.7372475152934119,
+     "sim": 0.7129985771391121
+    },
+    {
+     "text": "Donald Trump also won Arkansas, Tennessee Oklahoma, Alabama and Mississippi.In Vermont, Kamala Harris won the Democratic stronghold.",
+     "entail": 0.0009429040576489396,
+     "contradict": 0.8532816311407547,
+     "sim": 0.5175019649540723
+    },
+    {
+     "text": "(AFP)Donald Trump, the former US president, beat the vice president Kamala Harris in deep-red Wyoming to win the least-populated state's three electoral votes.",
+     "entail": 0.0002606057568434448,
+     "contradict": 0.9917320804157737,
+     "sim": 0.4960380075975492
+    },
+    {
+     "text": "He also notched early wins in reliably Republican states such as Texas, South Carolina and Indiana, while Harris took Democratic strongholds like New York, Massachusetts and Illinois.Indiana, the reliably conservative state where Republicans have held the governor's office for 20 years, gave Donald Trump its 11 electoral votes over Democrat Kamala Harris.",
+     "entail": 0.00047033380780071583,
+     "contradict": 0.9381744145538841,
+     "sim": 0.44663105230204947
+    },
+    {
+     "text": "EST (5:30 am on Wednesday, India time)Follow 2024 US election results liveDonald Trump won Kentucky for the third consecutive election, adding eight electoral votes to his tally.",
+     "entail": 0.0002341655387206818,
+     "contradict": 0.9911232808373608,
+     "sim": 0.44525200426613337
+    },
+    {
+     "text": "The Republican nominee for the president has won Kentucky in every election since Democrat Bill Clinton carried the Bluegrass State in 1996.Also Read | Donald Trump wins 2024 Florida presidential election, secures 30 electoral votesKentucky's most powerful Republican, Senate GOP leader Mitch McConnell, once called Trump “morally responsible” for the January 6, 2021 Capitol attack.",
+     "entail": 0.00018292268961490895,
+     "contradict": 0.9971176541456666,
+     "sim": 0.41999534933032073
+    }
+   ]
+  },
+  {
+   "support": 0.0023156355977293776,
+   "refute": 0.7427252410462801,
+   "stance": "refutes",
+   "quote": "Kamala Harris concedes US presidential election to Donald Trump",
+   "quoteProb": 0.9464214996396354,
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Scroll",
+   "title": "Kamala Harris concedes US presidential election to Donald Trump",
+   "url": "https://scroll.in/latest/1075347/kamala-harris-concedes-us-presidential-election-to-donald-trump",
+   "date": "Thu, 07 Nov 2024 00:42:00 GMT",
+   "words": 677,
+   "maxSim": 0.7058651749745517,
+   "allSents": [
+    {
+     "text": "Kamala Harris concedes US presidential election to Donald Trump",
+     "entail": 0.0003281384113182304,
+     "contradict": 0.9932180438459014,
+     "sim": 0.7058651749745517
+    },
+    {
+     "text": "Donald Trump Kamala Harris United States",
+     "entail": 0.003779632809654657,
+     "contradict": 0.25350455729164906,
+     "sim": 0.5757799985995169
+    }
+   ]
+  },
+  {
+   "support": 0.00887414430444177,
+   "refute": 0.23187659431613156,
+   "stance": "neutral",
+   "quote": "From Trump's first election as President to to the Capital Riots of 2021, many Americans, especially Harris voters are praying that the animated show's prediction where Lisa Simpson takes over as POTUS comes true.US Elections 2024 LIVE Results: Trump Takes Lead In Swing StatesAcross the seven swing states, Donald Trump is currently in the lead.",
+   "quoteProb": 0.23811251427912472,
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "US Presidential Election 2024 Results: Trump Elected 47th President In 'Historic' Comeback",
+   "url": "https://www.outlookindia.com/international/us/us-election-results-2024-updates-kamala-harris-donald-trump-winning-american-presidential-polls-result-date-time",
+   "date": "Tue, 05 Nov 2024 20:16:00 GMT",
+   "words": 5575,
+   "maxSim": 0.573421615659703,
+   "allSents": [
+    {
+     "text": "In this case, the newly elected Congress will take a vote in Janaury 2025.US Election Results 2024 LIVE: Who Is Ahead - Harris or Trump?As polls close across the country, early projections have started to come in with counting underway in 50 states and Washington DC.",
+     "entail": 0.004425020501349722,
+     "contradict": 0.04747810106276634,
+     "sim": 0.573421615659703
+    },
+    {
+     "text": "Trump tasted a narrow defeat there in 2020.US Election Results LIVE: Harris Cancels Election Night AddressAccording to CNN, Democratic presidential nominee Kamala Harris has called off her election night address.",
+     "entail": 0.0018879568283526119,
+     "contradict": 0.039496343826704076,
+     "sim": 0.5729277537088104
+    },
+    {
+     "text": "Here are what the latest projections say -As per Associated Press -Kamala Harris (D) is projected to win a total of 214 electoral votes.Donald Trump (R) is projected to win 247 electoral votes and is currently in the lead.Across the seven swing states, Trump has been projected to win North Carolina and Georgia.",
+     "entail": 0.0015270158523624311,
+     "contradict": 0.056097485973484615,
+     "sim": 0.5474342004769638
+    },
+    {
+     "text": "Harris catapulted into the race following President Joe Biden's exit from the contest and has received large-scale support from voters, celebrities and Democrats.US Election Results 2024 LIVE: Donald Trump Projected To Win 2 StatesThe polls have now closed!",
+     "entail": 0.015201122598228405,
+     "contradict": 0.12220819674629863,
+     "sim": 0.5459008251736845
+    },
+    {
+     "text": "Vice President Kamala Harris and former President Donald Trump are the candidates in the fray in the race to the White House from the Democratic and Republican parties.",
+     "entail": 0.000724259592669002,
+     "contradict": 0.19162945601998793,
+     "sim": 0.5137597481900753
+    },
+    {
+     "text": "From Trump's first election as President to to the Capital Riots of 2021, many Americans, especially Harris voters are praying that the animated show's prediction where Lisa Simpson takes over as POTUS comes true.US Elections 2024 LIVE Results: Trump Takes Lead In Swing StatesAcross the seven swing states, Donald Trump is currently in the lead.",
+     "entail": 0.005364925375108648,
+     "contradict": 0.948904795510127,
+     "sim": 0.4952802121158371
+    },
+    {
+     "text": "All three of these states are also key battleground states for the 2024 polls and are expected to swing.For the 2020 elections, Biden narrowly restored the blue wall and won in all three states, flipping the outcome of the 2016 elections.For the 2024 race, first projections show that Kamala Harris and the Democrats are leading in Pennsylvania and Michigan.",
+     "entail": 0.0047495195850431595,
+     "contradict": 0.8741343846119743,
+     "sim": 0.49315883170129854
+    }
+   ]
+  },
+  {
+   "support": 0.0005595498588525217,
+   "refute": 0.16595132680206698,
+   "stance": "neutral",
+   "quote": "Read latest News reated to Presidential candidates between Kamala Harris and Donald Trump for race to White House.",
+   "quoteProb": 0.18817529344235073,
+   "read": false,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India.com",
+   "title": "US election result 2024: Donald Trump set to become 47th US President; PM Modi, Sheikh Hasina offer congratulations",
+   "url": "https://www.india.com/us-elections-2024/",
+   "date": "Sat, 14 Nov 2026 23:59:00 GMT",
+   "words": 0,
+   "maxSim": 0.5327632148749847,
+   "allSents": [
+    {
+     "text": "Read latest News reated to Presidential candidates between Kamala Harris and Donald Trump for race to White House.",
+     "entail": 0.001060441249492439,
+     "contradict": 0.5006294658705107,
+     "sim": 0.5327632148749847
+    },
+    {
+     "text": "US election result 2024: Donald Trump set to become 47th US President; PM Modi, Sheikh Hasina offer congratulations.",
+     "entail": 0.00028591268952897107,
+     "contradict": 0.9942135177197363,
+     "sim": 0.4499571747250781
+    }
+   ]
+  },
+  {
+   "support": 0.0005044070805519426,
+   "refute": 0.45645733660077503,
+   "stance": "refutes",
+   "quote": "(Courtesy: Reuters photo) Former US President and Republican nominee Donald Trump has won the White House race after defeating his Democratic rival Kamala Harris in a stunning political comeback.",
+   "quoteProb": 0.46719386183988,
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "US Election Results: Here's the full list of states won by Donald Trump and Kamala Harris",
+   "url": "https://www.moneycontrol.com/news/world/us-election-results-heres-the-full-list-of-states-won-by-donald-trump-and-kamala-harris-12859608.html",
+   "date": "Wed, 06 Nov 2024 06:34:00 GMT",
+   "words": 857,
+   "maxSim": 0.6102065602924558,
+   "allSents": [
+    {
+     "text": "US Election Results: Here's the full list of states won by Donald Trump and Kamala Harris",
+     "entail": 0.0006864094303249825,
+     "contradict": 0.00963249341706557,
+     "sim": 0.6102065602924558
+    },
+    {
+     "text": "(Courtesy: Reuters photo) Former US President and Republican nominee Donald Trump has won the White House race after defeating his Democratic rival Kamala Harris in a stunning political comeback.",
+     "entail": 0.00022508190420771776,
+     "contradict": 0.9910199758345748,
+     "sim": 0.5614281870897018
+    },
+    {
+     "text": "Donald Trump won the White House race defeating his Democratic rival Kamala Harris in a stunning political comeback.",
+     "entail": 0.0002184213816595255,
+     "contradict": 0.9954740049202541,
+     "sim": 0.5478529902699305
+    },
+    {
+     "text": "America has given us an unprecedented mandate,\" Trump said during his victory speech in Florida.Prime Minister Narendra Modi congratulated his 'friend' Donald Trump on winning the 2024 US Presidential election.",
+     "entail": 0.00019948743441468438,
+     "contradict": 0.9930371281809758,
+     "sim": 0.4165085837766063
+    },
+    {
+     "text": "Johnson in 1964.West Virginia: The Republican nominee won West Virginia with four electoral votes.Wisconsin: Trump won the key swing state of Wisconsin on Wednesday, defeating Kamala Harris in a critical battle.",
+     "entail": 0.0007254634280656368,
+     "contradict": 0.2879471307804295,
+     "sim": 0.39288378320067735
+    },
+    {
+     "text": "The Republican won 276 electoral votes and his rival Harris was at 219 while the counting is still underway, CNN reported.",
+     "entail": 0.000291597729539207,
+     "contradict": 0.9912160707624394,
+     "sim": 0.3875796576435331
+    }
+   ]
+  },
+  {
+   "support": 0.6571702481431393,
+   "refute": 0.07971186173552444,
+   "stance": "supports",
+   "quote": "India News News WorldUS election 2024 Kamala Harris result: Full list of states won by Democratic candidate Kamala Harris secured victory in California securing 54 electoral votes.",
+   "quoteProb": 0.8448692997459151,
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "US election 2024 Kamala Harris result: Full list of states won by Democratic candidate",
+   "url": "https://www.india.com/news/world/us-election-2024-kamala-harris-result-full-list-of-states-won-by-democratic-candidate-7374338/",
+   "date": "Tue, 05 Nov 2024 23:34:00 GMT",
+   "words": 63,
+   "maxSim": 0.844425374892867,
+   "allSents": [
+    {
+     "text": "US election 2024 Kamala Harris result: Full list of states won by Democratic candidate",
+     "entail": 0.09407309333481204,
+     "contradict": 0.006811152731012197,
+     "sim": 0.844425374892867
+    },
+    {
+     "text": "India News News WorldUS election 2024 Kamala Harris result: Full list of states won by Democratic candidate Kamala Harris secured victory in California securing 54 electoral votes.",
+     "entail": 0.8448692997459151,
+     "contradict": 0.00533355296102202,
+     "sim": 0.7042156407852361
+    },
+    {
+     "text": "Complete list of states won by Kamala Harris Add India.com as a Preferred Source",
+     "entail": 0.0005947895264611273,
+     "contradict": 0.3743528126334735,
+     "sim": 0.5033535327318612
+    }
+   ]
+  },
+  {
+   "support": 0.007570418103568673,
+   "refute": 0.9514831726534051,
+   "stance": "refutes",
+   "quote": "US Vice-President Kamala Harris conceded the 2024 presidential race to Donald Trump, ending a campaign many Democrats hoped would usher in the country's first female president.",
+   "quoteProb": 0.9962518762481326,
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Kamala Harris' 2024 US Presidential Campaign: The Stumbles And Setbacks",
+   "url": "https://www.ndtv.com/world-news/kamala-harris-2024-us-presidential-campaign-the-stumbles-and-setbacks-6962561",
+   "date": "Wed, 06 Nov 2024 22:26:00 GMT",
+   "words": 591,
+   "maxSim": 0.789241665717042,
+   "allSents": [
+    {
+     "text": "Kamala Harris' 2024 US Presidential Campaign: The Stumbles And Setbacks",
+     "entail": 0.009871041069734951,
+     "contradict": 0.8171770618692227,
+     "sim": 0.789241665717042
+    },
+    {
+     "text": "US Vice-President Kamala Harris conceded the 2024 presidential race to Donald Trump, ending a campaign many Democrats hoped would usher in the country's first female president.",
+     "entail": 0.0006685492050698391,
+     "contradict": 0.9962518762481326,
+     "sim": 0.7609843349442783
+    },
+    {
+     "text": "In her speech, Kamala Harris accepted the people's mandate for Trump after what was a hard-fought campaign.Struggles with Biden ties and defining her own pathHarris' campaign struggled from the very beginning, with issues that later proved insurmountable.",
+     "entail": 0.0009233302697619517,
+     "contradict": 0.012896549842266276,
+     "sim": 0.46611156016824495
+    },
+    {
+     "text": "Yet, this decision raised eyebrows among some Democrats, who felt Shapiro would have provided a stronger counterpoint to Trump's candidacy.As results poured in on election night, the mood at Harris' campaign headquarters shifted rapidly.",
+     "entail": 0.0010262595752204178,
+     "contradict": 0.05603461293093042,
+     "sim": 0.3406177330743072
+    },
+    {
+     "text": "Asked what she would have done differently from Biden, Harris said, “There is not a thing that comes to mind.”",
+     "entail": 0.00035241686363430045,
+     "contradict": 0.9545333571307631,
+     "sim": 0.3370347801875591
+    }
+   ]
+  },
+  {
+   "support": 0.00022622373977023244,
+   "refute": 0.05939471265570134,
+   "stance": "neutral",
+   "quote": "US Elections 2024: Republican Trump Crosses Majority Mark, Check State-Wise Electoral Votes Winner",
+   "quoteProb": 0.0791929502076018,
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "US Elections 2024: Republican Trump Crosses Majority Mark, Check State-Wise Electoral Votes Winner",
+   "url": "https://www.outlookindia.com/international/us/us-presidential-elections-2024-winner-results-track-winner-kamala-harris-donald-trump",
+   "date": "Wed, 06 Nov 2024 09:33:00 GMT",
+   "words": 420,
+   "maxSim": 0.4439970901290694,
+   "allSents": [
+    {
+     "text": "US Elections 2024: Republican Trump Crosses Majority Mark, Check State-Wise Electoral Votes Winner",
+     "entail": 0.0005539930157862857,
+     "contradict": 0.9900319136402661,
+     "sim": 0.4439970901290694
+    },
+    {
+     "text": "Final key states such as Arizona and Nevada will have their results by 10 pm ET.In the last presidential election in 2020, it took four days after voting closed for Joe Biden to be declared the winner due to razor-thin margins in the crucial battleground states.",
+     "entail": 0.0012369920885910023,
+     "contradict": 0.08743195422114612,
+     "sim": 0.36256554889637316
+    }
+   ]
+  },
+  {
+   "support": 0.007609327944255775,
+   "refute": 0.2981908066427563,
+   "stance": "neutral",
+   "quote": "Critics have noted her tendency to provide vague or convoluted answers during interviews, including a controversial 60 Minutes segment on the Israel-Hamas conflict that required clarification after editing issues, as per the Daily Caller.During the 2024 election, Trump won 312 electoral votes to Harris’ 226 and narrowly missed a majority of the popular vote.",
+   "quoteProb": 0.35925727574785715,
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "‘There’s no substance; too long’: JD Vance trolls Kamala Harris’ 2024 presidential campaign; claims listening to her made him ‘dumber’",
+   "url": "https://timesofindia.indiatimes.com/world/us/theres-no-substance-too-long-jd-vance-trolls-kamala-harris-2024-presidential-campaign-claims-listening-to-her-made-him-dumber/articleshow/124175923.cms",
+   "date": "Sat, 27 Sep 2025 05:51:00 GMT",
+   "words": 451,
+   "maxSim": 0.528211190372956,
+   "allSents": [
+    {
+     "text": "Critics have noted her tendency to provide vague or convoluted answers during interviews, including a controversial 60 Minutes segment on the Israel-Hamas conflict that required clarification after editing issues, as per the Daily Caller.During the 2024 election, Trump won 312 electoral votes to Harris’ 226 and narrowly missed a majority of the popular vote.",
+     "entail": 0.0005462330787025956,
+     "contradict": 0.9959892535411254,
+     "sim": 0.528211190372956
+    },
+    {
+     "text": "‘There’s no substance; too long’: JD Vance trolls Kamala Harris’ 2024 presidential campaign; claims listening to her made him ‘dumber’",
+     "entail": 0.016044542781940865,
+     "contradict": 0.03228982086272773,
+     "sim": 0.5180858878098558
+    },
+    {
+     "text": "“That’s the problem with Kamala Harris, and it’s gonna continue to be her problem unless she actually learns how to develop a viewpoint, articulate it for the American people.",
+     "entail": 0.0009085148009447926,
+     "contradict": 0.6700853612912439,
+     "sim": 0.47148212719012417
+    },
+    {
+     "text": "I listened to Kamala Harris for 90 seconds, and I actually feel like I’ve gotten dumber in the process, and I have no idea what she actually believes,” he said.The vice president continued, warning that Harris’ challenges would persist unless she learned to clearly develop and communicate a viewpoint.",
+     "entail": 0.0006624751979650899,
+     "contradict": 0.015646139911484773,
+     "sim": 0.45488349360675817
+    },
+    {
+     "text": "Harris reportedly blamed the limited campaign window for her loss, a claim that drew sharp criticism from Vance.Kamala Harris’ Book Tour Erupts as Pro-Palestine Protesters Confront Her Over Israel-Hamas War“My reaction is if you look at the polling, both the public and the private polling, the problem is not that Kamala’s campaign was too short, it’s that it was too long,” Vance said.",
+     "entail": 0.0003743162537215874,
+     "contradict": 0.929549851581708,
+     "sim": 0.4335963646284948
+    },
+    {
+     "text": "Because the more people know about Kamala Harris, the more they realize there’s no substance there”, he added.Vance contrasted Harris with past Democratic figures, noting that former US presidents Barack Obama and Bill Clinton could articulate clear viewpoints.",
+     "entail": 0.0008607141104804339,
+     "contradict": 0.08630737719778044,
+     "sim": 0.4271479738777884
+    },
+    {
+     "text": "It doesn’t work, and it’s why she didn’t win,” Vance said.Harris’ media tour following the release of 107 Days has reignited debate over her campaign strategy and public speaking style.",
+     "entail": 0.0010376560265880268,
+     "contradict": 0.6010476296338052,
+     "sim": 0.41247010613252855
+    }
+   ]
+  },
+  {
+   "support": 0.000025459794381389517,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "US Election Results 2024 LIVE Updates: Donald Trump became the 47th US President, winning popular votes and grabbing the votes of 270 electors need to become the next US President.",
+   "quoteProb": 0.000033946392508519356,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "US Election Results 2024: Racist texts summoning Black people to slavery sent across US",
+   "url": "https://www.livemint.com/elections/us-election-results-2024-live-updates-republican-democratic-donald-trump-kamala-harris-presidential-results-6-nov-2024-11730814462554.html",
+   "date": "Thu, 07 Nov 2024 21:01:00 GMT",
+   "words": 0,
+   "maxSim": 0.41793278553973134,
+   "allSents": [
+    {
+     "text": "US Election Results 2024 LIVE Updates: Donald Trump became the 47th US President, winning popular votes and grabbing the votes of 270 electors need to become the next US President.",
+     "entail": 0.00010074583860294731,
+     "contradict": 0.9969845533217522,
+     "sim": 0.41793278553973134
+    }
+   ]
+  },
+  {
+   "support": 0.0027011005570411655,
+   "refute": 0.028679873782336884,
+   "stance": "neutral",
+   "quote": "Kamala Harris To Detail 2024 US Presidential Run In New Book",
+   "quoteProb": 0.03823983170978251,
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Kamala Harris To Detail 2024 US Presidential Run In New Book",
+   "url": "https://www.ndtv.com/world-news/kamala-harris-to-detail-2024-us-presidential-run-in-new-book-8996702",
+   "date": "Thu, 31 Jul 2025 18:51:00 GMT",
+   "words": 436,
+   "maxSim": 0.7731171257769172,
+   "allSents": [
+    {
+     "text": "Kamala Harris To Detail 2024 US Presidential Run In New Book",
+     "entail": 0.003601467409388221,
+     "contradict": 0.03823983170978251,
+     "sim": 0.7731171257769172
+    }
+   ]
+  },
+  {
+   "support": 0.00006646762143769552,
+   "refute": 0.020313225044446583,
+   "stance": "neutral",
+   "quote": "US Elections 2024 Results LIVE Updates: Former President Donald Trump won the battleground states of North Carolina and Georgia on Tuesday.",
+   "quoteProb": 0.02708430005926211,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "US Election HIGHLIGHTS: Donald Trump says 'will make America great again', PM Modi hails his victory",
+   "url": "https://www.indiatvnews.com/news/world/us-presidential-election-2024-live-updates-voting-exit-polls-results-donald-trump-kamala-harris-video-2024-11-05-960235",
+   "date": "Tue, 05 Nov 2024 15:59:00 GMT",
+   "words": 0,
+   "maxSim": 0.42821357866737353,
+   "allSents": [
+    {
+     "text": "US Elections 2024 Results LIVE Updates: Former President Donald Trump won the battleground states of North Carolina and Georgia on Tuesday.",
+     "entail": 0.00024192619580537796,
+     "contradict": 0.9892508913385566,
+     "sim": 0.42821357866737353
+    }
+   ]
+  },
+  {
+   "support": 0.01591497966623142,
+   "refute": 0.3394764506110052,
+   "stance": "neutral",
+   "quote": "Kamala Harris 'deeply sad' about Biden's claim that he could have won the 2024 election",
+   "quoteProb": 0.4473985671663591,
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Kamala Harris 'deeply sad' about Biden's claim that he could have won the 2024 election",
+   "url": "https://timesofindia.indiatimes.com/world/us/kamala-harris-deeply-sad-about-bidens-claim-that-he-could-have-won-the-2024-election/articleshow/117306832.cms",
+   "date": "Thu, 16 Jan 2025 13:22:00 GMT",
+   "words": 356,
+   "maxSim": 0.6867912283128987,
+   "allSents": [
+    {
+     "text": "Kamala Harris 'deeply sad' about Biden's claim that he could have won the 2024 election",
+     "entail": 0.019143438570925903,
+     "contradict": 0.5030883923683278,
+     "sim": 0.6867912283128987
+    },
+    {
+     "text": "Kamala Harris told her friends she felt sad as Joe Biden said he could have won the election.Vice President Kamala Harris has confided in her close friends that she was deeply sad about President Joe Biden's claim that he could have won the 2024 election, the Wall Street Journal reported -- as Biden Wednesday gave his farewell speech concluding his four-year presidency.",
+     "entail": 0.00674255325027372,
+     "contradict": 0.02317429356661305,
+     "sim": 0.6233732018598854
+    },
+    {
+     "text": "Nancy Pelosi, Barack Obama were known to have pulled the strings forcing Biden to opt out of the presidential race endorsing Kamala Harris.",
+     "entail": 0.001003512463554516,
+     "contradict": 0.004435484193151516,
+     "sim": 0.48914661080870453
+    },
+    {
+     "text": "Jill Biden appears stone-cold in the presence of Kamala Harris triggering speculations over their intense hatred.",
+     "entail": 0.0009656934590282533,
+     "contradict": 0.6145347527501049,
+     "sim": 0.3909651470168519
+    },
+    {
+     "text": "On several occasions during the campaigning, Joe Biden appeared to have stolen the show from Kamala Harris while Harris too found it difficult to navigate around his controversial remarks like 'garbage'.But despite all this, Kamala Harris never spoke against Joe Biden and did not blame him for the election loss.",
+     "entail": 0.0005696286411171205,
+     "contradict": 0.46940955348347774,
+     "sim": 0.3844091956563483
+    },
+    {
+     "text": "Joe Biden and Jill Biden did not attend Kamala Harris's conceding speech, they appear distant from Kamala Harris and Doug Emhoffe.",
+     "entail": 0.0012785344015339656,
+     "contradict": 0.8809207871631636,
+     "sim": 0.3786541917356817
+    },
+    {
+     "text": "Kamala Harris during the campaign abstained from criticizing Biden and didn't expect that Biden would continue upstaging himself.",
+     "entail": 0.0005167583154752663,
+     "contradict": 0.02893776056437348,
+     "sim": 0.3718769204244602
+    }
+   ]
+  },
+  {
+   "support": 0.07833714511064754,
+   "refute": 0.6347242673813811,
+   "stance": "refutes",
+   "quote": "Virginia election result 2024: Kamala Harris wins state",
+   "quoteProb": 0.8056362593561464,
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Virginia election result 2024: Kamala Harris wins state",
+   "url": "https://timesofindia.indiatimes.com/world/us/virginia-election-result-2024-kamala-harris-wins-state/articleshow/115004802.cms",
+   "date": "Wed, 06 Nov 2024 03:32:00 GMT",
+   "words": 159,
+   "maxSim": 0.7316975564817936,
+   "allSents": [
+    {
+     "text": "Virginia election result 2024: Kamala Harris wins state",
+     "entail": 0.023511924940361455,
+     "contradict": 0.8056362593561464,
+     "sim": 0.7316975564817936
+    },
+    {
+     "text": "New Mexico election result 2024: Kamala Harris wins stateVice President Kamala Harris won Virginia in Tuesday’s election, securing 13 electoral votes.The Associated Press declared Harris the winner at 11:42 p.m.",
+     "entail": 0.0966122185007429,
+     "contradict": 0.13068266268123502,
+     "sim": 0.700040876779445
+    }
+   ]
+  },
+  {
+   "support": 0.0009557288139022235,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "A new poll finds 52 percent of Americans expect the Democratic nominee to win the White House in 2028, against 28 percent for the Republican nominee.",
+   "quoteProb": 0.0012743050852029646,
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Times Now on MSN",
+   "title": "From defeat in 2024 to favourites in 2028? Poll shows Americans expect a Democratic president",
+   "url": "https://www.msn.com/en-in/politics/elections/from-defeat-in-2024-to-favourites-in-2028-poll-shows-americans-expect-a-democratic-president/ar-AA2hJogG",
+   "date": "Wed, 18 Nov 2026 13:54:14 GMT",
+   "words": 0,
+   "maxSim": 0.3334858483113532,
+   "allSents": [
+    {
+     "text": "A new poll finds 52 percent of Americans expect the Democratic nominee to win the White House in 2028, against 28 percent for the Republican nominee.",
+     "entail": 0.013319261787070248,
+     "contradict": 0.1045540650308848,
+     "sim": 0.3334858483113532
+    }
+   ]
+  },
+  {
+   "support": 0.01107833797087674,
+   "refute": 0.3527155430329806,
+   "stance": "neutral",
+   "quote": "Donald Trump vs Kamala Harris: Prince Harry-Meghan Markle won’t ‘cross the line’ in US Elections 2024, to remain neutral",
+   "quoteProb": 0.409487772077652,
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Donald Trump vs Kamala Harris: Prince Harry-Meghan Markle won’t ‘cross the line’ in US Elections 2024, to remain neutral",
+   "url": "https://www.livemint.com/news/trends/donald-trump-vs-kamala-harris-prince-harry-meghan-markle-won-t-cross-the-line-in-us-elections-2024-to-remain-neutral-11726808345694.html",
+   "date": "Thu, 19 Sep 2024 22:17:00 GMT",
+   "words": 360,
+   "maxSim": 0.5868260676638459,
+   "allSents": [
+    {
+     "text": "Donald Trump vs Kamala Harris: Prince Harry-Meghan Markle won’t ‘cross the line’ in US Elections 2024, to remain neutral",
+     "entail": 0.010130409731643478,
+     "contradict": 0.7363737175105669,
+     "sim": 0.5868260676638459
+    },
+    {
+     "text": "Their Archewell Foundation encourages civic engagement and emphasises the importance of voting while not supporting any specific candidate, unlike their previous stance in 2020.Donald Trump vs Kamala Harris: Prince Harry-Meghan Markle won’t ‘cross the line’ in US Elections 2024, to remain neutral(REUTERS)Prince Harry and Meghan Markle will remain publicly neutral in the upcoming US presidential election, according to The Telegraph.",
+     "entail": 0.01633165709398616,
+     "contradict": 0.3986829877173533,
+     "sim": 0.5572510452050776
+    }
+   ]
+  },
+  {
+   "support": 0.0003441671784428489,
+   "refute": 0.24356888069682794,
+   "stance": "neutral",
+   "quote": "Kamala Harris will face-off Donald Trump on September 10.",
+   "quoteProb": 0.300266416567753,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "\"First-Class Trial Lawyer\": Kamala Harris' Husband Says He's Never Won A Debate Against His Wife",
+   "url": "https://www.ndtv.com/world-news/us-presidential-election-2024-kamala-harris-husband-says-hes-never-won-a-debate-against-his-wife-6509524",
+   "date": "Sat, 07 Sep 2024 00:58:00 GMT",
+   "words": 0,
+   "maxSim": 0.5137168422853255,
+   "allSents": [
+    {
+     "text": "Kamala Harris will face-off Donald Trump on September 10.",
+     "entail": 0.0006010239077964052,
+     "contradict": 0.961192489777591,
+     "sim": 0.5137168422853255
+    },
+    {
+     "text": "Republican candidate Donald Trump and his Democratic rival Kamala Harris are all set to participate in the highly-anticipated first ...",
+     "entail": 0.0006753110260237292,
+     "contradict": 0.963486546927824,
+     "sim": 0.4428782456750453
+    },
+    {
+     "text": "\"First-Class Trial Lawyer\": Kamala Harris' Husband Says He's Never Won A Debate Against His Wife.",
+     "entail": 0.00028063943012356655,
+     "contradict": 0.9882862381801314,
+     "sim": 0.4213422612785082
+    }
+   ]
+  },
+  {
+   "support": 0.00048602738715182594,
+   "refute": 0.0014716622732159784,
+   "stance": "neutral",
+   "quote": "United States presidential election of 2024 | Background, Candidates, Donald Trump, Joe Biden, Indictments, & Facts.",
+   "quoteProb": 0.001962216364287971,
+   "read": false,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Britannica",
+   "title": "United States presidential election of 2024 | Background, Candidates, Donald Trump, Joe Biden, Indictments, & Facts",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYkcyRC14T0ZIQ1hnV3JKaU5wS3c3eUlZMGhLME9aU0paLVRGOW5WRTJrSnUxb3Q1YW9Kdi1WRnR5d1c3VnRJejh3TTVyejZETGFQU3RfT3h4b0VDU3JjMFIwU2dma3Z5elR1RVU4UHhEQm42NGNwa1phTF95cFhyUlJR?oc=5",
+   "date": "Thu, 29 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5195912654243602,
+   "allSents": [
+    {
+     "text": "United States presidential election of 2024 | Background, Candidates, Donald Trump, Joe Biden, Indictments, & Facts.",
+     "entail": 0.0010328861680018843,
+     "contradict": 0.00591080861135843,
+     "sim": 0.5195912654243602
+    }
+   ]
+  },
+  {
+   "support": 0.0012555852592126657,
+   "refute": 0.17317737135412983,
+   "stance": "neutral",
+   "quote": "Democrat Kamala Harris teases 2028 presidential bid, following Trump loss.",
+   "quoteProb": 0.23090316180550643,
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Al Jazeera",
+   "title": "Democrat Kamala Harris teases 2028 presidential bid, following Trump loss",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdmhxc0k1WE9VU1FRXzRWM1lWLWlfMUpzS2U2SkQ1ZURqQk13Szc0Skh1QkVmWjFuWGNra3U4ZGcwNWNHRWl6Q0p3WkJFamNEcS03OVk1TW1VVVhTVWNzQ2RVWGJWRWVNWEhabTdZUmN2OUhCQzZTOEtwWGpoZUxuZFFSODdTdFJJZmpsc3NsWGRZMHRlY2E5UHhYMklUR1d4eWxSTTR1dXFDU29abWFMUE1Gc9IBuAFBVV95cUxPbEJVSk0tMHpGaHFNbEQwZ3paZmRfZGZyUUJZbXo2aWEydkxxWXZoYUVzaTBmOHQ5TEVjZkY4SnhiZE5YOFRGQUpzUW15ZVo4emhZQ1FfOUgyWWJGT2hodk5YS25sTlRTaXhBRHUwamtrTjM0MXJ2LVBCNndkcTBqeGcxOE10cjc3QXI2X01UQXdITXZHVndXcmJpekgyNVAxSzhEbUlqRkxNbldxb1c3NXJHTkNPbms3?oc=5",
+   "date": "Fri, 10 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6556819958499056,
+   "allSents": [
+    {
+     "text": "Democrat Kamala Harris teases 2028 presidential bid, following Trump loss.",
+     "entail": 0.0016741136789502208,
+     "contradict": 0.29391701428804606,
+     "sim": 0.6556819958499056
+    }
+   ]
+  },
+  {
+   "support": 0.00019468013545500325,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The 2028 Presidential Race Is About to Begin.",
+   "quoteProb": 0.00025957351394000435,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Council on Foreign Relations",
+   "title": "The 2028 Presidential Race Is About to Begin",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xS0F0ZTk5Y3dtVWU3Tllyd2JfbWZ1X3Eta0RkOHJncl9zSEJMVXMxSUMzRjdUWktXRUMwRUtOU3hTZlVNZnFXQVZMNVhxSTBuS3pjTmduQVNwaWtGSW00dWNoVXVlLW5QaENuNnBPTHBBTWZ5b19lYmw1bE0tUQ?oc=5",
+   "date": "Tue, 03 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3402526215611031,
+   "allSents": [
+    {
+     "text": "The 2028 Presidential Race Is About to Begin.",
+     "entail": 0.00225701398705401,
+     "contradict": 0.28654762820116125,
+     "sim": 0.3402526215611031
+    }
+   ]
+  },
+  {
+   "support": 0.0009562597016741952,
+   "refute": 0.07415388303753982,
+   "stance": "neutral",
+   "quote": "Former US Vice President Kamala Harris says she is thinking about making a second run for president in 2028.",
+   "quoteProb": 0.0988718440500531,
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Facebook",
+   "title": "DW News. . Former US Vice President Kamala Harris says she is thinking about making a second run for president in 2028. She was asked on stage at a civil rights conference in New York. Harris has stayed behind the scenes of politics since her loss in the 2",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaFUwQmxkRVFwRWFLT2QyZ3Y0UlhLT2dOMDVhbWlrT3RyekFhUFZ5NFE0RlRLeXRTZ3ZuRzhvT1FrejgwVHcwSk5VVmNsY3ZMNFNKUzV1emxjcDJaVU9RdWk3bTAxTFU3ZlNPMUkwYkJ5eUFnazZzT09CTEl4RGZVZVhRUHhXYUxPOHkzOGNaeGtyRkdTakNmV1JHOHpVeUJvMVllVzZYc3lYRU1IWjNlWlJNQmdCVWxNRVoydmpSb19aTFQtaDBnaFRIMDlRT3JTM0VNejBiOWlKeTlyOHRvSGNB?oc=5",
+   "date": "Sat, 11 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5513589372999566,
+   "allSents": [
+    {
+     "text": "Former US Vice President Kamala Harris says she is thinking about making a second run for president in 2028.",
+     "entail": 0.0017165309197939207,
+     "contradict": 0.22580536828860093,
+     "sim": 0.5513589372999566
+    },
+    {
+     "text": "Harris has stayed behind the scenes of politics since her loss in the 2.",
+     "entail": 0.00044659778928466884,
+     "contradict": 0.9783441871656704,
+     "sim": 0.3993453614922442
+    }
+   ]
+  },
+  {
+   "support": 0.004805065260140375,
+   "refute": 0.5831900760515931,
+   "stance": "refutes",
+   "quote": "But Harris also carries the baggage of past defeats: she lost the 2024 presidential election to Trump, and her first White House campaign ended before the 2020 Democratic nominating contests began.",
+   "quoteProb": 0.7121149369189038,
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "telegraphindia.com",
+   "title": "Kamala Harris returns to US campaign trail, fuels speculation over 2028 Presidential bid",
+   "url": "https://www.telegraphindia.com/world/kamala-harris-returns-to-us-campaign-trail-fuels-speculation-over-2028-presidential-bid/cid/2186059",
+   "date": "Mon, 02 Nov 2026 08:00:00 GMT",
+   "words": 724,
+   "maxSim": 0.7023141677010571,
+   "allSents": [
+    {
+     "text": "Kamala Harris returns to US campaign trail, fuels speculation over 2028 Presidential bid",
+     "entail": 0.0032371251110050064,
+     "contradict": 0.07275011578990571,
+     "sim": 0.7023141677010571
+    },
+    {
+     "text": "But Harris also carries the baggage of past defeats: she lost the 2024 presidential election to Trump, and her first White House campaign ended before the 2020 Democratic nominating contests began.",
+     "entail": 0.0005406995913256513,
+     "contradict": 0.9965916158926442,
+     "sim": 0.6343651197429745
+    },
+    {
+     "text": "Kamala Harris is returning to the campaign trail to help Democrats in some of the tightest US midterm races, putting the former vice president back before voters as she weighs whether to make a third run for the presidency in 2028.",
+     "entail": 0.0019146281586943236,
+     "contradict": 0.23490373018070948,
+     "sim": 0.5880932760691528
+    },
+    {
+     "text": "Undecided on 2028 If Harris decides to run again for the White House in 2028, she would likely be among the most high-profile names in what is expected to be a crowded Democratic field.",
+     "entail": 0.0017434871697126774,
+     "contradict": 0.2664662977367443,
+     "sim": 0.49824281069383247
+    },
+    {
+     "text": "A 2028 campaign would also force Harris to revisit the Democrats' chaotic 2024 race, when then-President Joe Biden abruptly ended his reelection campaign over questions about his health and mental acuity and she replaced him as the nominee.",
+     "entail": 0.01004818933399426,
+     "contradict": 0.8985752296706216,
+     "sim": 0.48557564251631724
+    },
+    {
+     "text": "But with her party trying to break the Republican hold on Congress on November 3, Harris is rallying in Georgia, Mississippi, Nevada, New Hampshire and Wisconsin, a return likely to renew questions about her political future as a crowded field of potential 2028 contenders takes shape.",
+     "entail": 0.00253292189174141,
+     "contradict": 0.28278893574469477,
+     "sim": 0.401676046323452
+    },
+    {
+     "text": "Harris has since called Biden's decision to seek reelection \"reckless\" in her memoir \"107 Days,\" a reference to the short campaign she inherited.",
+     "entail": 0.002744720373680763,
+     "contradict": 0.2960134863185292,
+     "sim": 0.4015206812584151
+    }
+   ]
+  },
+  {
+   "support": 0.004699943354620224,
+   "refute": 0.040112988907717556,
+   "stance": "neutral",
+   "quote": "DNC's 2024 election autopsy criticizes Kamala Harris while sidestepping controversial elements of the campaign.",
+   "quoteProb": 0.053483985210290075,
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "PBS",
+   "title": "DNC's 2024 election autopsy criticizes Kamala Harris while sidestepping controversial elements of the campaign",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPclRyNmNnWkpZYjBjc3JzWkZtTmJ0NVVrYkZycWRlUGpLc2JqWnlVS3NuQ3JKb1RxT2NvdzIyUDBaTDFNSTZSbzdXbHNVZk83dnVZdTF5YUtNcG1UZkFSNnNneExWTkZDa0MtdUs1d3BRWG5FZmhINExfRGFtODFVckhtcUMxZnN3ZHp6bnpmZnZIOWZia05FeGljbGd0VlM1RjUwMkZvdjE2bm5acENlSmJEUU1fdXpBZ3FGTnJVRVlaTWlRU05qWnU3VngxYzJfUnVEMGhyTWpqcWVVcmdIZtIB5gFBVV95cUxNNENLN2dZNzMxcW14cm95cjU0bzJCUi14YW0zQmpJUGlFQWdNZGRNbEZnVHVTMHFIUzcyM0RBdEtJUm1IcUgzUFlORlhoVHZ4QmQ3RVItREJTb3U5cEFUX1JUTG15Z1RjcG1xSzljSVU1NVZhcGFZQUs5R0xCZmpVcmppX01DTFVLZVdmTkZYaDJDZVVmQW9DSDBOQm1qTERTRWpscWtlZWtuUlFzMERHQmNZSlBIWmc0dHZ3Qng5bmF3Ukh0ZFJVaGMtY2tUbG9oZHZoUjVDdzNpaUdwVUpvT3ZtemdRdw?oc=5",
+   "date": "Thu, 21 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.547859542439741,
+   "allSents": [
+    {
+     "text": "DNC's 2024 election autopsy criticizes Kamala Harris while sidestepping controversial elements of the campaign.",
+     "entail": 0.008848991155367773,
+     "contradict": 0.12549079448371223,
+     "sim": 0.547859542439741
+    }
+   ]
+  },
+  {
+   "support": 0.0005179535488159531,
+   "refute": 0.12694317416814235,
+   "stance": "neutral",
+   "quote": "In first keynote since ‘24 loss, Kamala Harris calls for ‘revival of the American dream’.",
+   "quoteProb": 0.16925756555752314,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Arkansas Advocate",
+   "title": "In first keynote since ‘24 loss, Kamala Harris calls for ‘revival of the American dream’",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUW0yVGlnZkhFR0JRM3V1cW52UzNINWhjNi15NTZoa2pLcTNBR1pBcF9VY1JyakpUMk5HSzlydTl4SmNhSnZFMGhIb3ZBb3NkNXh5NEtBYzJDSjJYckx2SnAxMFNjZVZvNS1uRi1jbWQzOHhGU1ZPRi0tdEFscE4wUWFxSWZXWFdURlhRaUlJY2JSRXQzV3NRekVSZzVsQlpWeTNFZDNJMl9MbEFWZ1pLaDRpQThMQVMtTzBLTHYxWVBHeEE?oc=5",
+   "date": "Sat, 25 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4725358960740129,
+   "allSents": [
+    {
+     "text": "In first keynote since ‘24 loss, Kamala Harris calls for ‘revival of the American dream’.",
+     "entail": 0.001400935466845833,
+     "contradict": 0.966525242012082,
+     "sim": 0.4725358960740129
+    }
+   ]
+  },
+  {
+   "support": 0.00010990586927565765,
+   "refute": 0.07212489167851797,
+   "stance": "neutral",
+   "quote": "Former Vice President Kamala Harris: ‘We cannot normalize’ Donald Trump’s behaviors.",
+   "quoteProb": 0.09616652223802397,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Alabama Reflector",
+   "title": "Former Vice President Kamala Harris: ‘We cannot normalize’ Donald Trump’s behaviors",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTU1hLWQzVDhjWEFLR09iWUdOUS1kNkV3NHBHSnVVV19sYW40U2R0OGhiYm02Y0xlREFSMjA3c0luaXZKZjVmUkNMcWNiTDRyOUVGalk1ejV4UlNab1hHZlE1a05IMkpya2plNm5xUGVjQUJWNDFMcEwteFhKMmFnQjJUMV9VY01rU0hOYVFiblVLQUltRnhibEJDOVAtZWowQ1hoSC1ZX3lXRXZkWUZfUjdhS3FZbjR4cHpkWFFMRWxZVVE?oc=5",
+   "date": "Fri, 13 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4498730593535756,
+   "allSents": [
+    {
+     "text": "Former Vice President Kamala Harris: ‘We cannot normalize’ Donald Trump’s behaviors.",
+     "entail": 0.0003422189810709962,
+     "contradict": 0.9657516603820511,
+     "sim": 0.4498730593535756
+    }
+   ]
+  },
+  {
+   "support": 0.0040074098915547085,
+   "refute": 0.00042303462199161335,
+   "stance": "neutral",
+   "quote": "Democrats Won Senate Races in 10 States Trump Carried in 2024.",
+   "quoteProb": 0.005343213188739612,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Pew Research Center",
+   "title": "Democrats Won Senate Races in 10 States Trump Carried in 2024. How Uncommon Is That?",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUTE4MmFEMEs3d29YNU00c3laSVV0MEJrNlpTVGNQOEltUkxPX0g3MHBqN1BHd3lEZWJJaXVLZlYxSlFXWFJGYTZ5dU0xWWZwb0JodkJRS2Npb3pMNnBUcncxcXp2cEE0YnhXcEc0dUpLZ0E5c1FCQ1dLMG1TekR6Q3BOUjBnMS1qM0twY0tQYnctTmNzQXppQzNtODgtUHR0aVZTd0d0cDZtMUNSWU5PV1ZZaUVqQ09rajJsS1p5eUMzU1ZiZnV2R19rQ09reGNxQzJSbXhBLTJiNThIV2ZrZmt6ZFdTUm1xVUZOX0xR?oc=5",
+   "date": "Fri, 20 Nov 2026 16:57:09 GMT",
+   "words": 0,
+   "maxSim": 0.42639713723522854,
+   "allSents": [
+    {
+     "text": "Democrats Won Senate Races in 10 States Trump Carried in 2024.",
+     "entail": 0.014795624782059032,
+     "contradict": 0.026451495813595703,
+     "sim": 0.42639713723522854
+    }
+   ]
+  },
+  {
+   "support": 0.0006346367742065126,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Election 2024 | Meet the Democrats who could replace Biden.",
+   "quoteProb": 0.0008461823656086835,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "VOA - Voice of America English News",
+   "title": "Election 2024 | Meet the Democrats who could replace Biden",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc1lsbjlXLWEwc3Nqc2VWZXhVcm1Bd0Z5RnEwVTYzelVocDVwbnMwUElXdVlMcFh1Rkltb3p3cllfOHBXVHM4bjJoeVpycjBYVHFjVHhrdjl3SmtWRWJKRkl5NG1YUGNxWDEybGVhaWdCMDB2THZTZVRZWE05TFhkRGpycw?oc=5",
+   "date": "Tue, 21 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4013599934062314,
+   "allSents": [
+    {
+     "text": "Election 2024 | Meet the Democrats who could replace Biden.",
+     "entail": 0.0029219006238099423,
+     "contradict": 0.007350872076154424,
+     "sim": 0.4013599934062314
+    }
+   ]
+  },
+  {
+   "support": 0.0022400161375311367,
+   "refute": 0.23028836762671986,
+   "stance": "neutral",
+   "quote": "I'll keep you posted.\"Soon after she lost the 2024 presidential election, speculations were rife that she would contest for California Governor next.",
+   "quoteProb": 0.2688602644622869,
+   "read": true,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "'Run again!' Kamala Harris confirms she's thinking about running for president again in 2028",
+   "url": "https://timesofindia.indiatimes.com/world/us/run-again-kamala-harris-confirms-shes-thinking-about-running-for-president-again-in-2028/articleshow/130179825.cms",
+   "date": "Wed, 23 Sep 2026 07:00:00 GMT",
+   "words": 387,
+   "maxSim": 0.5721156904401461,
+   "allSents": [
+    {
+     "text": "'Run again!' Kamala Harris confirms she's thinking about running for president again in 2028",
+     "entail": 0.003347094744216845,
+     "contradict": 0.008816257043457114,
+     "sim": 0.5721156904401461
+    },
+    {
+     "text": "Kamala Harris said she is thinking about running again for president in 2028.Former vice president Kamala Harris confirmed on Friday that she is thinking about running for president again in 2028.",
+     "entail": 0.0016059558660476618,
+     "contradict": 0.012965424995341831,
+     "sim": 0.5513341799756277
+    },
+    {
+     "text": "But after a year and a half, Kamala Harris issued her first assertive statement that she might run again for the president.",
+     "entail": 0.0011098119790781925,
+     "contradict": 0.29803439703591855,
+     "sim": 0.5353283093423045
+    },
+    {
+     "text": "I'll keep you posted.\"Soon after she lost the 2024 presidential election, speculations were rife that she would contest for California Governor next.",
+     "entail": 0.0007521300418326512,
+     "contradict": 0.9909896372230468,
+     "sim": 0.5013914457922146
+    },
+    {
+     "text": "Watch Kamala Harris’ Book Tour Erupts as Pro-Palestine Protesters Confront Her Over Israel-Hamas War",
+     "entail": 0.00019713468991991928,
+     "contradict": 0.9428942277466353,
+     "sim": 0.3854823471186375
+    },
+    {
+     "text": "Harris kept her future plan in politics ambiguous so far as she dived into writing a book but this is being seen as her strongest assertion on her political future.",
+     "entail": 0.0004561071790127775,
+     "contradict": 0.8890829221061753,
+     "sim": 0.3753228336132627
+    }
+   ]
+  },
+  {
+   "support": 0.006462993502189807,
+   "refute": 0.15034783194427298,
+   "stance": "neutral",
+   "quote": "The 2028 Democratic presidential field awaits AOC and Kamala Harris",
+   "quoteProb": 0.1660727480024739,
+   "read": true,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NBC News",
+   "title": "The 2028 Democratic presidential field awaits AOC and Kamala Harris",
+   "url": "https://www.nbcnews.com/politics/2028-election/2028-democratic-field-aoc-kamala-harris-rcna610272",
+   "date": "Sat, 21 Nov 2026 10:00:42 GMT",
+   "words": 90,
+   "maxSim": 0.6501511299832328,
+   "allSents": [
+    {
+     "text": "Alexandria Ocasio-Cortez, D-N.Y., and former Vice President Kamala Harris — who was the 2024 Democratic presidential nominee — are two of the most widely known politicians considering running for president in 2028.Chelsea Stahl / NBC News; GettyNov.",
+     "entail": 0.007632047386120698,
+     "contradict": 0.003509095174311177,
+     "sim": 0.6501511299832328
+    },
+    {
+     "text": "The 2028 Democratic presidential field awaits AOC and Kamala Harris",
+     "entail": 0.0034981660971594697,
+     "contradict": 0.28350034531621837,
+     "sim": 0.5957381436173227
+    },
+    {
+     "text": "A number of Democrats pointed to former Vice President Kamala Harris and Rep.",
+     "entail": 0.0020748050536623275,
+     "contradict": 0.8782254151064098,
+     "sim": 0.4552437137419335
+    }
+   ]
+  },
+  {
+   "support": 0.0006347475714262487,
+   "refute": 0.1098716110526475,
+   "stance": "neutral",
+   "quote": "Kamala Harris Isn’t Ready to Be Written Off.",
+   "quoteProb": 0.14649548140353,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Kamala Harris Isn’t Ready to Be Written Off",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeEh5cThTaFBBRjFoaERwUUhMei14bW9MOV9PYW1wTUJOeVExTXloQ3B0cDN6YUJFMG9Ya3JvZy0xdVJ2dTAxSHJRMzNyc1NlSTg0UE1JcjE4amY2TTU2cG9XRVFYV0JGVmE1aEpGRkV5SWFFVm9hNFBfQk1vVVdocVh0LTlSV09nQ0VJbFpzV0JMUC11WWdOMG1R?oc=5",
+   "date": "Tue, 09 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.48279527012953494,
+   "allSents": [
+    {
+     "text": "Kamala Harris Isn’t Ready to Be Written Off.",
+     "entail": 0.0016204770130121035,
+     "contradict": 0.6998718905166126,
+     "sim": 0.48279527012953494
+    }
+   ]
+  },
+  {
+   "support": 0.008367230913002368,
+   "refute": 0.11878229879471425,
+   "stance": "neutral",
+   "quote": "Opinion - Kamala Harris tops potential 2028 polls, but she shouldn’t run!.",
+   "quoteProb": 0.15683751252854133,
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL.co.uk",
+   "title": "Opinion - Kamala Harris tops potential 2028 polls, but she shouldn’t run!",
+   "url": "https://www.aol.co.uk/articles/opinion-kamala-harris-tops-potential-174843478.html",
+   "date": "Wed, 06 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5980868108068181,
+   "allSents": [
+    {
+     "text": "Opinion - Kamala Harris tops potential 2028 polls, but she shouldn’t run!.",
+     "entail": 0.005587627663413798,
+     "contradict": 0.264204033669859,
+     "sim": 0.5980868108068181
+    },
+    {
+     "text": "Kamala Harris is polling at or near the top of most Democratic presidential primary surveys for 2028, and it’s causing some conflict among democratic and independent voters.",
+     "entail": 0.014575400659452273,
+     "contradict": 0.012613177665106641,
+     "sim": 0.5298055791128181
+    }
+   ]
+  },
+  {
+   "support": 0.002361721314852498,
+   "refute": 0.450033881514272,
+   "stance": "refutes",
+   "quote": "His campaign is seeking to bring together different sections of the Democratic electorate ahead of the November contest.Harris’s visit comes after her defeat to US President Donald Trump in Michigan in the 2024 presidential election.",
+   "quoteProb": 0.5655948700445234,
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "Kamala Harris Joins Abdul El-Sayed In Detroit As Michigan Senate Race Heads Towards November",
+   "url": "https://www.outlookindia.com/international/kamala-harris-joins-abdul-el-sayed-in-detroit-as-michigan-senate-race-heads-towards-november",
+   "date": "Wed, 23 Sep 2026 07:00:00 GMT",
+   "words": 631,
+   "maxSim": 0.591351778645459,
+   "allSents": [
+    {
+     "text": "His campaign is seeking to bring together different sections of the Democratic electorate ahead of the November contest.Harris’s visit comes after her defeat to US President Donald Trump in Michigan in the 2024 presidential election.",
+     "entail": 0.0013061641017636685,
+     "contradict": 0.9902346059939989,
+     "sim": 0.591351778645459
+    },
+    {
+     "text": "He said the 2024 presidential election “ended where it did because we could not find the places of agreement to be able to bring people together or move in the direction that we need to move”, while emphasising that he and Harris both want to focus on helping voters who are struggling economically.In November, El-Sayed will face former Representative Mike Rogers, the Trump-backed Republican Senate nominee.",
+     "entail": 0.0052940351120249205,
+     "contradict": 0.49583328907272967,
+     "sim": 0.4825316521910804
+    },
+    {
+     "text": "Kamala Harris Joins Abdul El-Sayed In Detroit As Michigan Senate Race Heads Towards November",
+     "entail": 0.0004999362776010338,
+     "contradict": 0.9202135901267589,
+     "sim": 0.4475991682505951
+    },
+    {
+     "text": "The state has a significant Arab-American voting bloc, whose support became a major factor in the Democratic Party’s electoral difficulties there.Many Arab Americans in Michigan, who had voted reliably for Democrats for years, moved away from the party during the 2024 presidential election over Harris’s position on Israel.",
+     "entail": 0.002842354971512635,
+     "contradict": 0.2570022384562154,
+     "sim": 0.44333991271687473
+    },
+    {
+     "text": "Harris campaigns with Democratic Senate candidate Abdul El-Sayed as he works to unite Democratic voters after a divisive Michigan primary.",
+     "entail": 0.0003772439949650845,
+     "contradict": 0.9219999704283675,
+     "sim": 0.3679437810227498
+    },
+    {
+     "text": "Her support for continuing to arm Israel and her refusal to distance herself from former President Joe Biden’s unconditional support for the US ally drew opposition from Arab and Muslim voters.According to Al Jazeera, advocates had argued at the time that maintaining that position would make it difficult for Harris to regain support among Arab and Muslim voters.",
+     "entail": 0.0005492338421742449,
+     "contradict": 0.011869838722496452,
+     "sim": 0.353501627987185
+    },
+    {
+     "text": "According to Al Jazeera, El-Sayed hopes Harris’s presence in Detroit will help strengthen Democratic unity, particularly among voters who have been divided over the party’s approach to Israel and domestic economic concerns.El-Sayed defeated four-term Democratic congresswoman Haley Stevens in a closely contested Democratic primary last month.",
+     "entail": 0.001384123738936749,
+     "contradict": 0.5555769170452654,
+     "sim": 0.3490932080689829
+    }
+   ]
+  },
+  {
+   "support": 0.0025398769138094087,
+   "refute": 0.08954609749265019,
+   "stance": "neutral",
+   "quote": "Former vice president Kamala Harris confirmed on Friday that she is thinking about running for president again in 2028.",
+   "quoteProb": 0.11819415432092363,
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "'Run again!' Kamala Harris confirms she's thinking about running for president again in 2028",
+   "url": "https://timesofindia.indiatimes.com/world/us/run-again-kamala-harris-confirms-shes-thinking-about-running-for-president-again-in-2028/articleshow/130179825.cms",
+   "date": "Fri, 10 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5651084041529454,
+   "allSents": [
+    {
+     "text": "Former vice president Kamala Harris confirmed on Friday that she is thinking about running for president again in 2028.",
+     "entail": 0.0016670000817960748,
+     "contradict": 0.2443569447494152,
+     "sim": 0.5651084041529454
+    },
+    {
+     "text": "'Run again!' Kamala Harris confirms she's thinking about running for president again in 2028.",
+     "entail": 0.0040529187136008026,
+     "contradict": 0.007939423764641206,
+     "sim": 0.5561028374831676
+    }
+   ]
+  },
+  {
+   "support": 0.00009393448924565102,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Wrong voters, wrong message: progressives’ autopsy lays bare Kamala Harris failures.",
+   "quoteProb": 0.000125245985660868,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Wrong voters, wrong message: progressives’ autopsy lays bare Kamala Harris failures",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZzFGN1ZGeko0MUVlS0JuQ0pteVFxQ3dJbUotWk5CR3lLS0lkeUhMb09rcDZBd2Qtc3RhR2t3WGl1eTROaFBhcDhFbEtHNWhkZmV3bFBRaWM3bk9fNmxSSkY0d1RFeHJ5LXhaVENGdTNua0gwWkZwcXdjLVp3YllmNE56enI?oc=5",
+   "date": "Wed, 10 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3813579056557588,
+   "allSents": [
+    {
+     "text": "Wrong voters, wrong message: progressives’ autopsy lays bare Kamala Harris failures.",
+     "entail": 0.0005388055976610669,
+     "contradict": 0.9175045578141579,
+     "sim": 0.3813579056557588
+    }
+   ]
+  },
+  {
+   "support": 0.00008417061848334462,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Alaska candidate for US Senate rejects Kamala Harris’s unsolicited support.",
+   "quoteProb": 0.00011222749131112615,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Alaska candidate for US Senate rejects Kamala Harris’s unsolicited support",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT0xOTjBXYmtobnl3ZE5jSVNVaGhNNUtTWWNFcHBlZzdpNWZIX2NxbTRCS3lrRHp5MlVxYkhiVUI3N1Y2TGtZc2lTYmRybU0yNmxhaU1OY1RUZWs0YXA3WTZlaGpKcGt0Y1J4eGhPbktoTV90QnJySUZ1T3FQcVN1LWxmdVN1VnVRVFduUVlnckFaOUtPUHJia1B6NnpkLWFabXFiZEszX1dkalJnUEE?oc=5",
+   "date": "Sat, 15 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41798559987131995,
+   "allSents": [
+    {
+     "text": "Alaska candidate for US Senate rejects Kamala Harris’s unsolicited support.",
+     "entail": 0.00033291877993360335,
+     "contradict": 0.9370801333432247,
+     "sim": 0.41798559987131995
+    }
+   ]
+  },
+  {
+   "support": 0.0006326894379725901,
+   "refute": 0.04859573193839205,
+   "stance": "neutral",
+   "quote": "Kamala Harris: Latest News, Top Stories & Analysis.",
+   "quoteProb": 0.0647943092511894,
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Politico",
+   "title": "Kamala Harris: Latest News, Top Stories & Analysis",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11NENyZkJnXzY0MVFVNkxvX3praE84QkpWR3J2b0hMamhsTXYtRlJlbjk3ZzV0eFctNGRqN2NJaE1sclFSYlA2TzJveXhHb3h4WjFLRmFn?oc=5",
+   "date": "Fri, 20 Nov 2026 11:42:13 GMT",
+   "words": 0,
+   "maxSim": 0.5176832780215175,
+   "allSents": [
+    {
+     "text": "Kamala Harris: Latest News, Top Stories & Analysis.",
+     "entail": 0.001356351639581108,
+     "contradict": 0.1989930433239043,
+     "sim": 0.5176832780215175
+    }
+   ]
+  },
+  {
+   "support": 0.00019931973460742,
+   "refute": 0.18789833939908943,
+   "stance": "neutral",
+   "quote": "Democrats admit why Trump beat Kamala Harris.",
+   "quoteProb": 0.2505311191987859,
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Times",
+   "title": "Democrats admit why Trump beat Kamala Harris",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRS1xUHBaRVN5TjNvUVF2blBIZms2LUF6WWxldlNYb0M5LVM1U193WDhORUh2bDhoUGhXVFByZUF6S2Z6ZU85UXhWSDNrc0VhVGxQV2k4eU1BcFR2bFNKN2RnLWJPWGJfaHpSRUhZR2VEcnkzc3lkeFpldm1YMThycHFjVGFUSzZJR3NnVzJvSTNQbEhhU3Qtc3l2QWJVdUZuMHlYOW9Oc05HQmZxeU9qZHItbG5FdGZVOWlseA?oc=5",
+   "date": "Fri, 22 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49654795728476275,
+   "allSents": [
+    {
+     "text": "Democrats admit why Trump beat Kamala Harris.",
+     "entail": 0.0004732477377791619,
+     "contradict": 0.9818594568113523,
+     "sim": 0.49654795728476275
+    }
+   ]
+  },
+  {
+   "support": 0.0004638161487717619,
+   "refute": 0.03073971665518917,
+   "stance": "neutral",
+   "quote": "Kamala Harris eyes possible 2028 comeback, but some former allies look to 'fresh' faces.",
+   "quoteProb": 0.04098628887358556,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ABC News - Breaking News, Latest News and Videos",
+   "title": "Kamala Harris eyes possible 2028 comeback, but some former allies look to 'fresh' faces",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcndNdEJwQUlRdnlQZTd1c1dBZXhOMHhkYjBIVi0ycC1tV2ZabGFwMFhDRTltano1SnJ1Nzg5U3ZxVTd1c0pyMHd6clQ2eHh3bHdsU1VVaVJvVXQ3N2dlUFJQTEhvSGRtQkZNN3RUU0hEekdVanNqU18wQ0Zmekx4cjhVMmNWTWZMejlvYnQ4TS01WExRN1k0Rzg0RFRaMjZSWGfSAacBQVVfeXFMUFMyREw1eHJvVW5sdFdka0hpZjBZcEM1Um1YSTVXRV9OcUJxTmg2MlFTbkg3RnhqRDJjY1NvNjJWMERKTUZhNU9JcjJ0SzM0WmRaTEhPbVpjQ3VyakItTGRSeG9pVmk5SFkxemxheHpOVUVsMmlNbnZFaXFtQWIwMS1RUFVQdjdOOGVvQV9NREo3MEh4aEVzdmh5NVBYQ0h6Y0VjVUR6Qkk?oc=5",
+   "date": "Mon, 08 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.46254661700131994,
+   "allSents": [
+    {
+     "text": "Kamala Harris eyes possible 2028 comeback, but some former allies look to 'fresh' faces.",
+     "entail": 0.0013316028354606187,
+     "contradict": 0.28899798688328626,
+     "sim": 0.46254661700131994
+    }
+   ]
+  },
+  {
+   "support": 0.00034913058250887047,
+   "refute": 0.004850855914538343,
+   "stance": "neutral",
+   "quote": "Regarding the 2024 US presidential election - since my training data only goes to April 2024, I don't have information about the election results.",
+   "quoteProb": 0.006467807886051124,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Ask HN: Claude Sonnet 4 API returning model with April 2024 knowledge cutoff”",
+   "url": "https://news.ycombinator.com/item?id=45231405",
+   "date": "2025-09-13T12:08:08Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.49299085197115644,
+   "allSents": [
+    {
+     "text": "Regarding the 2024 US presidential election - since my training data only goes to April 2024, I don't have information about the election results.",
+     "entail": 0.000844224498242832,
+     "contradict": 0.026583363714977534,
+     "sim": 0.49299085197115644
+    }
+   ]
+  },
+  {
+   "support": 0.0007094727161894061,
+   "refute": 0.9253505645643275,
+   "stance": "refutes",
+   "quote": "Donald Trump defeated Kamala Harris in the 2024 elections.",
+   "quoteProb": 0.9967108284964964,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Claude: System Prompts”",
+   "url": "https://news.ycombinator.com/item?id=49320559",
+   "date": "2026-08-16T14:40:54Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7354293121573235,
+   "allSents": [
+    {
+     "text": "Donald Trump defeated Kamala Harris in the 2024 elections.",
+     "entail": 0.0007986671051319003,
+     "contradict": 0.9967108284964964,
+     "sim": 0.7354293121573235
+    },
+    {
+     "text": "Donald Trump won the presidency over Kamala Harris.",
+     "entail": 0.00045041266983009826,
+     "contradict": 0.955250321327771,
+     "sim": 0.6433769799038149
+    },
+    {
+     "text": "Crazy that you need to hardcode this, Opus 4.6<election_info> There was a US Presidential Election in November 2024.",
+     "entail": 0.0009607734474556858,
+     "contradict": 0.004964796428705601,
+     "sim": 0.45501870007921835
+    }
+   ]
+  },
+  {
+   "support": 0.000559658951491035,
+   "refute": 0.05616174710266519,
+   "stance": "neutral",
+   "quote": "What Jon Ossoff has said about 2028 as he beats out Kamala Harris in poll.",
+   "quoteProb": 0.07488232947022025,
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Newsweek on MSN",
+   "title": "What Jon Ossoff has said about 2028 as he beats out Kamala Harris in poll",
+   "url": "https://www.msn.com/en-us/news/other/what-jon-ossoff-has-said-about-2028-as-he-beats-out-kamala-harris-in-poll/ar-AA2i4y6y",
+   "date": "Mon, 23 Nov 2026 13:50:38 GMT",
+   "words": 0,
+   "maxSim": 0.4958409635368939,
+   "allSents": [
+    {
+     "text": "What Jon Ossoff has said about 2028 as he beats out Kamala Harris in poll.",
+     "entail": 0.001162317669880039,
+     "contradict": 0.2962079830399017,
+     "sim": 0.4958409635368939
+    },
+    {
+     "text": "Jon Ossoff edges Kamala Harris in a new 2028 poll, but the Georgia senator insists he has \"zero interest\" in running.",
+     "entail": 0.0013165278435308813,
+     "contradict": 0.2869180190811005,
+     "sim": 0.3764391694153303
+    }
+   ]
+  },
+  {
+   "support": 0.00016742501100658043,
+   "refute": 0.02757228657638717,
+   "stance": "neutral",
+   "quote": "Names that have been floated as possible Democratic nominees include Kamala Harris, Gavin Newsom and Alexandria Ocasio-Cortez ...",
+   "quoteProb": 0.03676304876851622,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL",
+   "title": "Nearly twice as many Americans think the next president will be a Democrat: poll",
+   "url": "https://www.aol.com/articles/nearly-twice-many-americans-think-185140000.html",
+   "date": "Wed, 18 Nov 2026 10:54:00 GMT",
+   "words": 0,
+   "maxSim": 0.43171069994396205,
+   "allSents": [
+    {
+     "text": "Names that have been floated as possible Democratic nominees include Kamala Harris, Gavin Newsom and Alexandria Ocasio-Cortez ...",
+     "entail": 0.000593206716206906,
+     "contradict": 0.9417809937348175,
+     "sim": 0.43171069994396205
+    }
+   ]
+  },
+  {
+   "support": 0.025705689681772004,
+   "refute": 0.7197168775485417,
+   "stance": "refutes",
+   "quote": "Kamala Harris is weighing a 2028 presidential run after her 2024 loss, but polling, party restlessness and a crowded Democratic field complicate the comeback sh ...",
+   "quoteProb": 0.958599061044815,
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Idaho Learning News on MSN",
+   "title": "‘I am not done’: Kamala Harris keeps 2028 alive as Democrats push back",
+   "url": "https://www.msn.com/en-us/news/other/i-am-not-done-kamala-harris-keeps-2028-alive-as-democrats-push-back/ar-AA2hVPIR",
+   "date": "Sat, 21 Nov 2026 12:17:24 GMT",
+   "words": 0,
+   "maxSim": 0.7102614200399937,
+   "allSents": [
+    {
+     "text": "Kamala Harris is weighing a 2028 presidential run after her 2024 loss, but polling, party restlessness and a crowded Democratic field complicate the comeback sh ...",
+     "entail": 0.0007354075419340993,
+     "contradict": 0.9907610810758807,
+     "sim": 0.7102614200399937
+    },
+    {
+     "text": "‘I am not done’: Kamala Harris keeps 2028 alive as Democrats push back.",
+     "entail": 0.048028301042811625,
+     "contradict": 0.007197048022957814,
+     "sim": 0.5479827666813519
+    }
+   ]
+  },
+  {
+   "support": 0.001754013673308727,
+   "refute": 0.08425307885476792,
+   "stance": "neutral",
+   "quote": "As Kamala Harris mulls 2028, some Democrats are ready to move on.",
+   "quoteProb": 0.09538784525793813,
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "USA TODAY",
+   "title": "As Kamala Harris mulls 2028, some Democrats are ready to move on",
+   "url": "https://www.usatoday.com/story/news/politics/2026/11/20/kamala-harris-2028-presidential-race/92860982007/",
+   "date": "Fri, 20 Nov 2026 19:09:00 GMT",
+   "words": 0,
+   "maxSim": 0.5343661606166827,
+   "allSents": [
+    {
+     "text": "As Kamala Harris mulls 2028, some Democrats are ready to move on.",
+     "entail": 0.003257738960601864,
+     "contradict": 0.2502169647304496,
+     "sim": 0.5343661606166827
+    },
+    {
+     "text": "Regardless of what Kamala Harris decides to do, Democrats say they’re expecting one of the largest primary fields in the party’s history in 2028.",
+     "entail": 0.0009528218831689877,
+     "contradict": 0.286294627957749,
+     "sim": 0.47328299033200316
+    }
+   ]
+  },
+  {
+   "support": 0.002892101361553561,
+   "refute": 0.0017543183142318623,
+   "stance": "neutral",
+   "quote": "Run Kamala Run PAC Launches 2028 Grassroots Push.",
+   "quoteProb": 0.0038561351487380814,
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "saobserver",
+   "title": "Run Kamala Run PAC Launches 2028 Grassroots Push",
+   "url": "https://saobserver.com/run-kamala-run-pac-launches-2028-grassroots-push/",
+   "date": "Thu, 19 Nov 2026 14:40:00 GMT",
+   "words": 0,
+   "maxSim": 0.43012596353798627,
+   "allSents": [
+    {
+     "text": "Run Kamala Run PAC Launches 2028 Grassroots Push.",
+     "entail": 0.010371852514001485,
+     "contradict": 0.06929980767364043,
+     "sim": 0.43012596353798627
+    }
+   ]
+  },
+  {
+   "support": 0.0009894416125575615,
+   "refute": 0.11833167283216003,
+   "stance": "neutral",
+   "quote": "Gavin Newsom put his presidential ambitions on the backburner in 2024 because challenging Kamala Harris for the Democratic nomination threatened to alienate black voters and tear the party apart, ...",
+   "quoteProb": 0.15777556377621338,
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "California Post on MSN",
+   "title": "Joe Biden claims he knows the real reason Gavin Newsom didn’t run for president in 2024",
+   "url": "https://www.msn.com/en-us/news/other/joe-biden-claims-he-knows-the-real-reason-gavin-newsom-didn-t-run-for-president-in-2024/ar-AA2hE2Ef",
+   "date": "Tue, 17 Nov 2026 14:26:38 GMT",
+   "words": 0,
+   "maxSim": 0.47447581135232514,
+   "allSents": [
+    {
+     "text": "Gavin Newsom put his presidential ambitions on the backburner in 2024 because challenging Kamala Harris for the Democratic nomination threatened to alienate black voters and tear the party apart, ...",
+     "entail": 0.002646438011175784,
+     "contradict": 0.8688749732746063,
+     "sim": 0.47447581135232514
+    }
+   ]
+  },
+  {
+   "support": 0.004806214218536052,
+   "refute": 0.02552481429095229,
+   "stance": "neutral",
+   "quote": "More than one-third (35 percent) of voters who supported US President Donald Trump in 2024 did not cast ballots in this year’s November 3 midterm elections, compared with 22 percent of those who voted for then-Vice President and Democratic presidential candidate Kamala Harris, according to a report from pollster J.L.",
+   "quoteProb": 0.03403308572126972,
+   "read": true,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TRT World",
+   "title": "More than a third of Trump's 2024 voters sat out US midterms: poll",
+   "url": "https://www.trtworld.com/article/bcf13967357e",
+   "date": "Mon, 16 Nov 2026 23:45:00 GMT",
+   "words": 293,
+   "maxSim": 0.5636590273230156,
+   "allSents": [
+    {
+     "text": "More than one-third (35 percent) of voters who supported US President Donald Trump in 2024 did not cast ballots in this year’s November 3 midterm elections, compared with 22 percent of those who voted for then-Vice President and Democratic presidential candidate Kamala Harris, according to a report from pollster J.L.",
+     "entail": 0.00836602061538583,
+     "contradict": 0.07107054743886032,
+     "sim": 0.5636590273230156
+    },
+    {
+     "text": "More than a third of Trump's 2024 voters sat out US midterms: poll",
+     "entail": 0.002007160179401714,
+     "contradict": 0.5430227017993589,
+     "sim": 0.3554860210174633
+    }
+   ]
+  },
+  {
+   "support": 0.0003294781654471094,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Ossoff defeated GOP opponent Mike Collins by around 18 points in his re-election bid this year, two years after President Donald Trump bested Democratic Vice President Kamala Harris by around two ...",
+   "quoteProb": 0.0004393042205961458,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Lehigh Valley Live",
+   "title": "His midterm results have 2028 buzz exploding anew around Ossoff. Here’s why",
+   "url": "https://www.lehighvalleylive.com/news/2026/11/his-midterm-results-have-2028-buzz-exploding-anew-around-ossoff-heres-why.html",
+   "date": "Mon, 23 Nov 2026 06:59:00 GMT",
+   "words": 0,
+   "maxSim": 0.4106760178517274,
+   "allSents": [
+    {
+     "text": "Ossoff defeated GOP opponent Mike Collins by around 18 points in his re-election bid this year, two years after President Donald Trump bested Democratic Vice President Kamala Harris by around two ...",
+     "entail": 0.0013892483682837096,
+     "contradict": 0.8627874794934596,
+     "sim": 0.4106760178517274
+    }
+   ]
+  },
+  {
+   "support": 0.00015265581616924227,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Election 2026: Klobuchar outperformed Trump’s 2024 margins in every county.",
+   "quoteProb": 0.00020354108822565636,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Pioneer Press",
+   "title": "Election 2026: Klobuchar outperformed Trump’s 2024 margins in every county",
+   "url": "https://www.twincities.com/2026/11/10/klobuchar-outperforms-trump-minnesota-county/",
+   "date": "Tue, 10 Nov 2026 10:28:00 GMT",
+   "words": 0,
+   "maxSim": 0.34519908155114964,
+   "allSents": [
+    {
+     "text": "Election 2026: Klobuchar outperformed Trump’s 2024 margins in every county.",
+     "entail": 0.0015761245236446122,
+     "contradict": 0.9734496423770242,
+     "sim": 0.34519908155114964
+    }
+   ]
+  },
+  {
+   "support": 0.004252669919050317,
+   "refute": 0.03724814323323097,
+   "stance": "neutral",
+   "quote": "Every Democratic Governor in the U.S. Outperformed Kamala Harris—Except One",
+   "quoteProb": 0.04966419097764129,
+   "read": true,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Willamette Week",
+   "title": "Every Democratic Governor in the U.S. Outperformed Kamala Harris—Except One",
+   "url": "https://www.wweek.com/news/state/2026/11/10/every-democratic-governor-in-the-us-outperformed-kamala-harrisexcept-one/",
+   "date": "Tue, 10 Nov 2026 08:00:00 GMT",
+   "words": 523,
+   "maxSim": 0.5518859816315004,
+   "allSents": [
+    {
+     "text": "Every Democratic Governor in the U.S. Outperformed Kamala Harris—Except One",
+     "entail": 0.0005879796425747768,
+     "contradict": 0.11297074267469959,
+     "sim": 0.5518859816315004
+    },
+    {
+     "text": "In last week’s national blue wave, every other Democratic governor running for reelection won their races with larger percentages of the vote in their state than Harris captured in 2024.",
+     "entail": 0.01532167413713537,
+     "contradict": 0.0565510549066133,
+     "sim": 0.3870343023050607
+    },
+    {
+     "text": "In a year when the political tide lifted Democratic governors above Kamala Harris’ 2024 waterline, Kotek’s was the boat that took on water.",
+     "entail": 0.019386818746076215,
+     "contradict": 0.025271907197637954,
+     "sim": 0.37943931266760794
+    },
+    {
+     "text": "6 news conference, Kotek was asked by OJP to speculate why she underperformed Vice President Kamala Harris with Oregon’s voters.",
+     "entail": 0.0009161801262259141,
+     "contradict": 0.8612870708858215,
+     "sim": 0.34197703622294195
+    }
+   ]
+  },
+  {
+   "support": 0.00521598904894814,
+   "refute": 0.07776037434463706,
+   "stance": "neutral",
+   "quote": "Kamala Harris returns to US campaign trail with midterms, 2028 in view.",
+   "quoteProb": 0.10368049912618274,
+   "read": false,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Kamala Harris returns to US campaign trail with midterms, 2028 in view",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUzhtWHRXdTY3T1I4cld1ZUpvbGotRl9ySmtDd0Y4THhhLWMyYm9IQ1BwZWpHa3NDTnQtTGJYWm9IX01yUVhpNmE3OUtvSjJsUVJrQ3VPS1ktdllQWG1Xbno3SjBPT21CcTVDdkVIcHhDaVdoLVNEN3Z0QjF1Tm5HWHFQcTY0eEJGcnhYQTZrRk1tRG5PM01fbVJ6MXg5UGpMWTM4Vy1fcFRsQlMt?oc=5",
+   "date": "Sat, 24 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6302974383695638,
+   "allSents": [
+    {
+     "text": "Kamala Harris returns to US campaign trail with midterms, 2028 in view.",
+     "entail": 0.007369503786823085,
+     "contradict": 0.14790550935382438,
+     "sim": 0.6302974383695638
+    }
+   ]
+  },
+  {
+   "support": 0.00022716627726833383,
+   "refute": 0.03162508389955829,
+   "stance": "neutral",
+   "quote": "5 Takeaways From the Democrats’ Autopsy of Kamala Harris’s 2024 Loss.",
+   "quoteProb": 0.04216677853274438,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "5 Takeaways From the Democrats’ Autopsy of Kamala Harris’s 2024 Loss",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUTFVdjE4dm5EWWZCOFJPSHFMdXViUlI2Wjd4X0ZjQWh1X21ZUVJxc1B1VFhxLWNvVGVlSlRzMkxZdXI1SDJ6SXhQS1llUGRybFJ4WkU0Z2VBUllvaF9FUm5pTHB1eGdYVFRLNF84SW0wd3B6OXNEZTBSNkFXVHhOazNEXzRIMDFvU3daSDVBN01JZG8?oc=5",
+   "date": "Thu, 21 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4327202445811324,
+   "allSents": [
+    {
+     "text": "5 Takeaways From the Democrats’ Autopsy of Kamala Harris’s 2024 Loss.",
+     "entail": 0.000798754777211733,
+     "contradict": 0.9944803717521878,
+     "sim": 0.4327202445811324
+    }
+   ]
+  },
+  {
+   "support": 0.0004979528131332416,
+   "refute": 0.025903642239722312,
+   "stance": "neutral",
+   "quote": "Kamala Harris Is Buying Time — But Democrats Are Looking Ahead.",
+   "quoteProb": 0.03453818965296308,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Politico",
+   "title": "Kamala Harris Is Buying Time — But Democrats Are Looking Ahead",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0ZUTE44RXByaDh0bnMzTFFjU3VJUEFjZFlQaEdSRFZ6bU9XdlFtaTlVLUtyblhMMjFibmd1dGRXajFoQVNHbVhYYTJpeVdVTy04N180SEhleFpTeklhZmMwal9Ga2dvYm1qdXhscVUzNFVkS1E5Y2FFbVB6ZE5tRVA0VW13WTdPc0lDSXJhelVPOTlZblowNWZhcjYzdw?oc=5",
+   "date": "Mon, 09 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4661027118955464,
+   "allSents": [
+    {
+     "text": "Kamala Harris Is Buying Time — But Democrats Are Looking Ahead.",
+     "entail": 0.00139900171893828,
+     "contradict": 0.2247472322097792,
+     "sim": 0.4661027118955464
+    }
+   ]
+  },
+  {
+   "support": 0.00007324664466955806,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Kamala Harris says in Chicago that Trump ‘has made America weaker’.",
+   "quoteProb": 0.00009766219289274408,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WBEZ Chicago",
+   "title": "Kamala Harris says in Chicago that Trump ‘has made America weaker’",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdHhZMEF6STdjaVdLa3AyMUlwS0VobnV3NTludXJoMzVRZkYyYWlyeWp5RVVlVXZoX0xkNVhHdC1DNWszM3J4MDlCclBNSnhKdXdfZUk2bzJrQVlvQVpGUU9yUHZHcEdQVjJSWVpha1c3MmtDT09BZkZiV0dBV0Y5SnMxUW56QUdzUDFrMEdlV1NSQQ?oc=5",
+   "date": "Sun, 19 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.33812462304706037,
+   "allSents": [
+    {
+     "text": "Kamala Harris says in Chicago that Trump ‘has made America weaker’.",
+     "entail": 0.0008965798158913478,
+     "contradict": 0.9317056272784079,
+     "sim": 0.33812462304706037
+    }
+   ]
+  },
+  {
+   "support": 0.00017753400503285832,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Fact check: El-Sayed, Stevens trade jabs on party loyalty, Kamala Harris.",
+   "quoteProb": 0.00023671200671047775,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Bridge Michigan",
+   "title": "Fact check: El-Sayed, Stevens trade jabs on party loyalty, Kamala Harris",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdGFNRWs2ajJqWldTWGZldFV5V2hUaDNDa2MwNldUVGdITnJnencxMmxHelR2dGQtOG53eTgwZXFtWmVDSDh3YUh0YWxMdmZubDQ0SGI0TzNtMDFRcVI4S1pLTVBLV01IYkxuZkVPWlB4SWhCeUlWNEFoWWdkNHdMNnUzUmtfTVVPWFg1MlZ2NmxFcHZuTnl4R0lYa3V5VllwSWljWlhqQno0QnRLa2c?oc=5",
+   "date": "Wed, 28 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36732121225627534,
+   "allSents": [
+    {
+     "text": "Fact check: El-Sayed, Stevens trade jabs on party loyalty, Kamala Harris.",
+     "entail": 0.0012306552358754416,
+     "contradict": 0.49529993458403626,
+     "sim": 0.36732121225627534
+    }
+   ]
+  },
+  {
+   "support": 0.008245263018151046,
+   "refute": 0.5051857226718722,
+   "stance": "refutes",
+   "quote": "We are entering the early phase of the 2028 presidential election that can be summed up this way: What will Kamala do?Kamala Harris, the former vice president and 2024 Democratic presidential nominee, was notably on the campaign trail during the midterm elections, visiting more places than former president Barack Obama in the final stretch.She has said little about whether she will run again beyond “I might.”",
+   "quoteProb": 0.6041125117771017,
+   "read": true,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Boston Globe",
+   "title": "Kamala Harris says she ‘might’ run for president. But maybe we’re talking about the wrong Democratic woman.",
+   "url": "https://www.bostonglobe.com/2026/11/18/nation/kamala-harris-aoc-2028/",
+   "date": "Wed, 26 Aug 2026 07:00:00 GMT",
+   "words": 760,
+   "maxSim": 0.7054773934719026,
+   "allSents": [
+    {
+     "text": "We are entering the early phase of the 2028 presidential election that can be summed up this way: What will Kamala do?Kamala Harris, the former vice president and 2024 Democratic presidential nominee, was notably on the campaign trail during the midterm elections, visiting more places than former president Barack Obama in the final stretch.She has said little about whether she will run again beyond “I might.”",
+     "entail": 0.010450909072794546,
+     "contradict": 0.6348445014472501,
+     "sim": 0.7054773934719026
+    },
+    {
+     "text": "Kamala Harris says she ‘might’ run for president. But maybe we’re talking about the wrong Democratic woman.",
+     "entail": 0.001189055587312493,
+     "contradict": 0.19920713195598785,
+     "sim": 0.5413943755532244
+    },
+    {
+     "text": "Unlike Gore, Harris didn’t win the popular vote and was soundly defeated by Donald Trump in 2024.",
+     "entail": 0.0011652256727916128,
+     "contradict": 0.9879240465665771,
+     "sim": 0.4832858435060289
+    },
+    {
+     "text": "The New York Times average of the last 15 national polls shows Harris at 19 percent support, followed by former transportation secretary Pete Buttigieg at 15 percent, California Governor Gavin Newsom at 11 percent, and New York Representative Alexandria Ocasio-Cortez and Georgia Senator Jon Ossoff at 10 percent each.Another thing that is different is the type of race 2028 is shaping up to be.",
+     "entail": 0.006317310519695599,
+     "contradict": 0.036798753901983665,
+     "sim": 0.39021460908093086
+    },
+    {
+     "text": "Her husband is reportedly against the idea, fearing what it could do to her legacy if things don’t go well in what is shaping up to be a large and messy Democratic primary.Other stories quote sources close to Harris saying she will need to decide within the next six weeks in order to frame the decisions of other candidates.",
+     "entail": 0.0009131785288779699,
+     "contradict": 0.07724571399766474,
+     "sim": 0.37807848797450705
+    },
+    {
+     "text": "And while her fellow Californian Newsom has said he wouldn’t run if Harris did, he continues to make all the moves suggesting his comment was meant to signal that he didn’t think she was running anyway.So, for now, we await her decision.",
+     "entail": 0.0017956610106013185,
+     "contradict": 0.011093250122978906,
+     "sim": 0.37764362531463863
+    },
+    {
+     "text": "It was a defining moment in a contest that eventually led to then-Massachusetts Senator John Kerry becoming the nominee.The situation does feel quite different today for Harris, however.",
+     "entail": 0.00041558856540304084,
+     "contradict": 0.8833883674943661,
+     "sim": 0.37707683983734547
+    }
+   ]
+  },
+  {
+   "support": 0.0010118200896236805,
+   "refute": 0.014989750760494042,
+   "stance": "neutral",
+   "quote": "‘Should Have Acted Sooner’: Kamala Harris Takes Aim at Biden Over Israel in Potential 2028 Preview.",
+   "quoteProb": 0.01998633434732539,
+   "read": false,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Daily Signal",
+   "title": "‘Should Have Acted Sooner’: Kamala Harris Takes Aim at Biden Over Israel in Potential 2028 Preview",
+   "url": "https://www.dailysignal.com/2026/10/15/should-have-acted-sooner-kamala-harris-takes-aim-at-biden-over-israel-in-potential-2028-preview/",
+   "date": "Tue, 06 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44147928398456604,
+   "allSents": [
+    {
+     "text": "‘Should Have Acted Sooner’: Kamala Harris Takes Aim at Biden Over Israel in Potential 2028 Preview.",
+     "entail": 0.0032917910430890723,
+     "contradict": 0.27914805300334833,
+     "sim": 0.44147928398456604
+    },
+    {
+     "text": "Former Vice President Kamala Harris said the Biden administration “should have acted sooner and more forcefully” to pressure Israel to scale back its military action during the conflict in Gaza.",
+     "entail": 0.0005104497110112532,
+     "contradict": 0.05429582378903687,
+     "sim": 0.3379810305418628
+    }
+   ]
+  },
+  {
+   "support": 0.006364445968834384,
+   "refute": 0.0005639657918636654,
+   "stance": "neutral",
+   "quote": "Inspecting report on ex-CIA whistleblower who allegedly said NSA audit proved Harris won 2024 election.",
+   "quoteProb": 0.008485927958445846,
+   "read": false,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Inspecting report on ex-CIA whistleblower who allegedly said NSA audit proved Harris won 2024 election",
+   "url": "https://uk.news.yahoo.com/inspecting-report-ex-cia-whistleblower-225500537.html",
+   "date": "Mon, 04 Aug 2025 08:55:00 GMT",
+   "words": 0,
+   "maxSim": 0.4895722062426771,
+   "allSents": [
+    {
+     "text": "Inspecting report on ex-CIA whistleblower who allegedly said NSA audit proved Harris won 2024 election.",
+     "entail": 0.01566724808621979,
+     "contradict": 0.003242477548557121,
+     "sim": 0.4895722062426771
+    }
+   ]
+  },
+  {
+   "support": 0.0007536238026227492,
+   "refute": 0.030438393335086862,
+   "stance": "neutral",
+   "quote": "Doug Emhoff reportedly opposes another Kamala Harris presidential campaign, while Democratic donors question her prospects as she weighs a 2028 bid.",
+   "quoteProb": 0.036292178098578376,
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Jerusalem Post on MSN",
+   "title": "Harris lays groundwork for 2028 presidential run despite private opposition from husband, donors",
+   "url": "https://www.msn.com/en-us/news/other/harris-lays-groundwork-for-2028-presidential-run-despite-private-opposition-from-husband-donors/ar-AA2dWruV",
+   "date": "Sat, 10 Oct 2026 05:08:55 GMT",
+   "words": 0,
+   "maxSim": 0.45806387239979046,
+   "allSents": [
+    {
+     "text": "Doug Emhoff reportedly opposes another Kamala Harris presidential campaign, while Democratic donors question her prospects as she weighs a 2028 bid.",
+     "entail": 0.0008800442678624801,
+     "contradict": 0.2860364104634147,
+     "sim": 0.45806387239979046
+    },
+    {
+     "text": "Harris lays groundwork for 2028 presidential run despite private opposition from husband, donors.",
+     "entail": 0.0022707966068902913,
+     "contradict": 0.26722309402026273,
+     "sim": 0.4344565039468137
+    }
+   ]
+  },
+  {
+   "support": 0.0010825040868651721,
+   "refute": 0.11779758279160492,
+   "stance": "neutral",
+   "quote": "Kamala Harris faces Democratic doubts over 2028 as allies push back on claims she’s squandered her chance.",
+   "quoteProb": 0.12490684061743022,
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Fox News on MSN",
+   "title": "Kamala Harris faces Democratic doubts over 2028 as allies push back on claims she’s squandered her chance",
+   "url": "https://www.msn.com/en-us/news/other/kamala-harris-faces-democratic-doubts-over-2028-as-allies-push-back-on-claims-she-s-squandered-her-chance/ar-AA2ecX9H",
+   "date": "Wed, 14 Oct 2026 01:00:52 GMT",
+   "words": 0,
+   "maxSim": 0.5513143353288557,
+   "allSents": [
+    {
+     "text": "Kamala Harris faces Democratic doubts over 2028 as allies push back on claims she’s squandered her chance.",
+     "entail": 0.0018527701310456222,
+     "contradict": 0.28536147322671457,
+     "sim": 0.5513143353288557
+    },
+    {
+     "text": "Kamala Harris adviser Maria Cardona fires back at Democratic donors and strategists who say the former vice president blew her chance to reinvent herself.",
+     "entail": 0.0007832165141228179,
+     "contradict": 0.9200527283368762,
+     "sim": 0.45145574367955355
+    }
+   ]
+  },
+  {
+   "support": 0.003955343636080953,
+   "refute": 0.31023129663118776,
+   "stance": "neutral",
+   "quote": "Harris, who replaced Joe Biden as the 2024 Democratic presidential candidate but lost to Donald Trump, told the BBC that she had not yet decided whether to make another White House bid.",
+   "quoteProb": 0.35405908765058647,
+   "read": true,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Jamaica Observer",
+   "title": "Kamala Harris says she could ‘possibly’ run again for US president",
+   "url": "https://www.jamaicaobserver.com/2025/10/25/kamala-harris-says-possibly-run-us-president/",
+   "date": "Sat, 25 Oct 2025 15:40:00 GMT",
+   "words": 570,
+   "maxSim": 0.6177300780965579,
+   "allSents": [
+    {
+     "text": "Kamala Harris says she could ‘possibly’ run again for US president",
+     "entail": 0.0007603083705432709,
+     "contradict": 0.057969322491658266,
+     "sim": 0.6177300780965579
+    },
+    {
+     "text": "Former US vice president Kamala Harris ruled out running for governor of California on July 30, 2025, in a statement that offered little explanation for her decision but warned that the nation was in \"a moment of crisis.\"",
+     "entail": 0.0009400047664363102,
+     "contradict": 0.2946500581511373,
+     "sim": 0.6019934379391552
+    },
+    {
+     "text": "(FILES) US Vice President Kamala Harris attends the Democratic National Committee's Holiday Reception in Washington, DC, December 15, 2024.",
+     "entail": 0.0036479423690353296,
+     "contradict": 0.08244376017110369,
+     "sim": 0.568568909421428
+    },
+    {
+     "text": "Harris, who replaced Joe Biden as the 2024 Democratic presidential candidate but lost to Donald Trump, told the BBC that she had not yet decided whether to make another White House bid.",
+     "entail": 0.003647731015145256,
+     "contradict": 0.9738918438448079,
+     "sim": 0.5290652180388339
+    },
+    {
+     "text": "The comments are the strongest hint yet that Harris could attempt to be the Democratic Party nominee for the 2028 election.",
+     "entail": 0.008809688603584944,
+     "contradict": 0.15505978784355903,
+     "sim": 0.47245245138307523
+    },
+    {
+     "text": "SAUL LOEB / AFP October 25, 2025 LONDON, United Kingdom (AFP) — Former US vice president Kamala Harris said in a British television interview previewed Saturday that she could “possibly” run again to be president.",
+     "entail": 0.002698564547907383,
+     "contradict": 0.06485012864203125,
+     "sim": 0.4663318981461024
+    }
+   ]
+  },
+  {
+   "support": 0.0017858970085836532,
+   "refute": 0.013954212883890278,
+   "stance": "neutral",
+   "quote": "US President Donald Trump has revoked Secret Service protection for former vice president and 2024 Democratic rival Kamala Harris.",
+   "quoteProb": 0.01860561717852037,
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Donald Trump revokes Secret Service protection for former vice president Kamala Harris",
+   "url": "https://uk.news.yahoo.com/donald-trump-revokes-secret-protection-131800783.html",
+   "date": "Thu, 28 Aug 2025 23:19:00 GMT",
+   "words": 0,
+   "maxSim": 0.4581430506363468,
+   "allSents": [
+    {
+     "text": "US President Donald Trump has revoked Secret Service protection for former vice president and 2024 Democratic rival Kamala Harris.",
+     "entail": 0.0051478761119978025,
+     "contradict": 0.14633557254692361,
+     "sim": 0.4581430506363468
+    },
+    {
+     "text": "Donald Trump revokes Secret Service protection for former vice president Kamala Harris.",
+     "entail": 0.0005925509742008443,
+     "contradict": 0.9735655396672371,
+     "sim": 0.3978030863038371
+    }
+   ]
+  },
+  {
+   "support": 0.00024640637086666687,
+   "refute": 0.18992879191093825,
+   "stance": "neutral",
+   "quote": "Kamala Harris says she doesn’t plan to return to ‘broken’ system of US politics.",
+   "quoteProb": 0.25323838921458436,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Kamala Harris says she doesn’t plan to return to ‘broken’ system of US politics",
+   "url": "https://www.theguardian.com/us-news/2025/aug/01/kamala-harris-politics-colbert",
+   "date": "Fri, 01 Aug 2025 18:30:00 GMT",
+   "words": 0,
+   "maxSim": 0.5040172685179932,
+   "allSents": [
+    {
+     "text": "Kamala Harris says she doesn’t plan to return to ‘broken’ system of US politics.",
+     "entail": 0.0005120493696769755,
+     "contradict": 0.9042369277704518,
+     "sim": 0.5040172685179932
+    },
+    {
+     "text": "Former vice-president talked to Colbert in first interview since election, after declining bid for California governor Kamala Harris has said that she currently has no desire to re-enter “the system” ...",
+     "entail": 0.000814890903690866,
+     "contradict": 0.970378472987421,
+     "sim": 0.33873914634067276
+    }
+   ]
+  },
+  {
+   "support": 0.0007483649693045517,
+   "refute": 0.09903723654599934,
+   "stance": "neutral",
+   "quote": "Your guide to what Trump’s second term means for Washington, business and the world US President Donald Trump has revoked Secret Service protection for Kamala Harris, the Democratic former ...",
+   "quoteProb": 0.12904828232573962,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Financial Times",
+   "title": "Donald Trump ends Secret Service protection for Kamala Harris",
+   "url": "https://www.ft.com/content/95fef500-a952-4e99-89ed-ce2420358fe3",
+   "date": "Fri, 29 Aug 2025 08:43:00 GMT",
+   "words": 0,
+   "maxSim": 0.4681157060451237,
+   "allSents": [
+    {
+     "text": "Your guide to what Trump’s second term means for Washington, business and the world US President Donald Trump has revoked Secret Service protection for Kamala Harris, the Democratic former ...",
+     "entail": 0.0018112123296800127,
+     "contradict": 0.8046122125156968,
+     "sim": 0.4681157060451237
+    },
+    {
+     "text": "Donald Trump ends Secret Service protection for Kamala Harris.",
+     "entail": 0.0010915621325447956,
+     "contradict": 0.9089882836251472,
+     "sim": 0.4229716882062118
+    }
+   ]
+  },
+  {
+   "support": 0.006100548461053149,
+   "refute": 0.13659964889132786,
+   "stance": "neutral",
+   "quote": "Published just a year after her loss, the Kamala Harris memoir keeps her name alive ahead of any Democratic primary contests.",
+   "quoteProb": 0.14104753545060855,
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "IBTimes UK",
+   "title": "Is Kamala Harris Plotting a 2028 Presidential Run? The Shocking Clues Hidden in Her New Tell-All '107 Days'",
+   "url": "https://www.ibtimes.co.uk/kamala-harris-plotting-2028-presidential-run-shocking-clues-hidden-her-new-tell-all-107-days-1745215",
+   "date": "Wed, 24 Sep 2025 08:52:00 GMT",
+   "words": 611,
+   "maxSim": 0.6068157247668502,
+   "allSents": [
+    {
+     "text": "How she framed her struggles, allies and rivals now fuels speculation about her next move.Is Kamala Harris Running for President?Hints of a possible 2028 campaign are woven into 107 Days.",
+     "entail": 0.0025886779664016026,
+     "contradict": 0.1776006582084296,
+     "sim": 0.6068157247668502
+    },
+    {
+     "text": "On 23 September 2025, former US Vice President Kamala Harris released her memoir 107 Days, a revealing journal that captured her short-lived 2024 presidential campaign following Joe Biden's sudden exit.",
+     "entail": 0.0068587890317019454,
+     "contradict": 0.20226631159335884,
+     "sim": 0.6028124341258806
+    },
+    {
+     "text": "Many are asking one question: is Kamala Harris preparing a return in 2028?Political analysts and readers believe the Harris memoir offers more than a retelling of her defeat to Donald Trump.",
+     "entail": 0.006733888357511105,
+     "contradict": 0.1948350145062213,
+     "sim": 0.5566312226632663
+    },
+    {
+     "text": "Is Kamala Harris Plotting a 2028 Presidential Run? The Shocking Clues Hidden in Her New Tell-All '107 Days'",
+     "entail": 0.0019015099916684436,
+     "contradict": 0.2611817790529471,
+     "sim": 0.547378815532703
+    },
+    {
+     "text": "She later described his decision to run again as 'recklessness'.Campaign Errors That Cost Her the ElectionThe Kamala Harris memoir also details mistakes that weakened her chances.",
+     "entail": 0.0007023312607218622,
+     "contradict": 0.01597071050614191,
+     "sim": 0.48060563591478933
+    },
+    {
+     "text": "Published just a year after her loss, the Kamala Harris memoir keeps her name alive ahead of any Democratic primary contests.",
+     "entail": 0.0004259912143699564,
+     "contradict": 0.9748721688529159,
+     "sim": 0.4634049324487042
+    },
+    {
+     "text": "There's an awful lot of grievances and finger-pointing that really doesn't serve a political agenda'.Still, Harris' decision to publish quickly after 2024 ensures her voice remains central in Democratic debates.",
+     "entail": 0.013686553437470248,
+     "contradict": 0.022560631669405206,
+     "sim": 0.45742558984773385
+    }
+   ]
+  },
+  {
+   "support": 0.2041784112655794,
+   "refute": 0.043417372895940165,
+   "stance": "neutral",
+   "quote": "Who won the US election 2024: Final result as Kamala Harris and Donald Trump face off",
+   "quoteProb": 0.2718857162563367,
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Who won the US election 2024: Final result as Kamala Harris and Donald Trump face off",
+   "url": "https://www.mirror.co.uk/news/us-news/who-won-election-2024-final-34045154",
+   "date": "Tue, 05 Nov 2024 16:00:00 GMT",
+   "words": 556,
+   "maxSim": 0.8606513654884348,
+   "allSents": [
+    {
+     "text": "Who won the US election 2024: Final result as Kamala Harris and Donald Trump face off",
+     "entail": 0.2718857162563367,
+     "contradict": 0.057889830527920225,
+     "sim": 0.8606513654884348
+    },
+    {
+     "text": "The Republican's core supporters, a mix of longtime loyalists and new converts energised by his policies, were seen brimming with enthusiasm.‌Kamala Harris' campaign still thinks it has a route to victory - but it's almost certainly not going to be decided tonight.",
+     "entail": 0.000772436470599202,
+     "contradict": 0.7458254582438039,
+     "sim": 0.41365140436525116
+    },
+    {
+     "text": "It seems increasingly unlikely that any speech she'll give will be a victory speech or a concession speech, and it is likely she'll address followers, urging them to hold their nerve and wait for the final results to come in.The US election campaign was turned on its head in July this year when President Biden dropped out of the race following a disastrous TV debate performance.",
+     "entail": 0.001944474215937385,
+     "contradict": 0.40741366355985553,
+     "sim": 0.4116294018851644
+    },
+    {
+     "text": "An email sent out to Kamala Harris campaign staff said they still believe their \"clearest path to 270 lies through the Blue Wall states.\"",
+     "entail": 0.0037731773104168233,
+     "contradict": 0.2930631720370012,
+     "sim": 0.39800061651934293
+    }
+   ]
+  },
+  {
+   "support": 0.00022749050421316702,
+   "refute": 0.4860376262557792,
+   "stance": "refutes",
+   "quote": "Democratic nominee calls on US citizens shattered by election result to ‘organize, mobilize and stay engaged’ Kamala Harris formally conceded the election to Donald Trump on Wednesday, urging ...",
+   "quoteProb": 0.6333322482944366,
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Kamala Harris concedes to Trump but urges supporters to ‘never give up’",
+   "url": "https://www.theguardian.com/us-news/2024/nov/06/kamala-harris-concession-speech",
+   "date": "Wed, 06 Nov 2024 15:02:00 GMT",
+   "words": 0,
+   "maxSim": 0.6173190395213,
+   "allSents": [
+    {
+     "text": "Democratic nominee calls on US citizens shattered by election result to ‘organize, mobilize and stay engaged’ Kamala Harris formally conceded the election to Donald Trump on Wednesday, urging ...",
+     "entail": 0.00029134807277684025,
+     "contradict": 0.9629059362404868,
+     "sim": 0.6173190395213
+    },
+    {
+     "text": "Kamala Harris concedes to Trump but urges supporters to ‘never give up’.",
+     "entail": 0.0003084169423003721,
+     "contradict": 0.9901908368933131,
+     "sim": 0.433377348636654
+    }
+   ]
+  },
+  {
+   "support": 0.00184886065201342,
+   "refute": 0.2795838638232855,
+   "stance": "neutral",
+   "quote": "According to the Associated Press, as it stands, Mr Trump is also leading the popular vote, scoring more than 71 million votes over Ms Harris, whose votes top 66 million.Follow the latest on the 2024 US election on the live blog",
+   "quoteProb": 0.28342266032178404,
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "London Evening",
+   "title": "US Presidential Election 2024: Can Kamala Harris still win?",
+   "url": "https://www.standard.co.uk/news/us-politics/us-presidential-election-2024-can-kamala-harris-win-b1192289.html",
+   "date": "Tue, 05 Nov 2024 16:00:00 GMT",
+   "words": 230,
+   "maxSim": 0.8403365847966869,
+   "allSents": [
+    {
+     "text": "US Presidential Election 2024: Can Kamala Harris still win?",
+     "entail": 0.04851960871783255,
+     "contradict": 0.11097745804465947,
+     "sim": 0.8403365847966869
+    },
+    {
+     "text": "Can Kamala Harris still win the electoral vote?Mr Trump has officially surpassed 270 electoral votes, meaning he will return for a second term and become the second president in history to serve non-consecutive terms after Grover Cleveland in the 1800s.",
+     "entail": 0.002274771353665393,
+     "contradict": 0.4779532408825668,
+     "sim": 0.5882272979034511
+    },
+    {
+     "text": "He is also forecast to win the electoral vote in Arizona, Nevada and Michigan, three more swing states that both candidates were hoping to win.Will Kamala Harris win the popular vote?While the electoral vote refers to votes cast by members of the Electoral College (there are a total of 538 available with 270 needed to win), the popular vote describes the individual votes made by any qualifying voters.",
+     "entail": 0.0023168295648715253,
+     "contradict": 0.5425240613766928,
+     "sim": 0.568233503403084
+    },
+    {
+     "text": "According to the Associated Press, as it stands, Mr Trump is also leading the popular vote, scoring more than 71 million votes over Ms Harris, whose votes top 66 million.Follow the latest on the 2024 US election on the live blog",
+     "entail": 0.0005000837464503266,
+     "contradict": 0.9927273582284509,
+     "sim": 0.5056496976654978
+    },
+    {
+     "text": "Mr Trump won the electoral vote in Georgia, North Carolina, Pennsylvania and Wisconsin – four swing states where Ms Harris also had a strong chance of winning.",
+     "entail": 0.0005538325706821387,
+     "contradict": 0.8871897928359607,
+     "sim": 0.40779319032319583
+    },
+    {
+     "text": "However, Mr Trump won 306 electoral votes – winning the election over Mrs Clinton’s 232.",
+     "entail": 0.00031322827176602015,
+     "contradict": 0.9801801445825151,
+     "sim": 0.38258941871081076
+    },
+    {
+     "text": "For example, in the 2016 election, Hillary Clinton won the popular vote with more than 65 million votes, compared to Mr Trump’s nearly 63 million.",
+     "entail": 0.0020688400695563517,
+     "contradict": 0.16376093623927312,
+     "sim": 0.34915430394435076
+    }
+   ]
+  },
+  {
+   "support": 0.9444689873676795,
+   "refute": 0.0069848949003493655,
+   "stance": "supports",
+   "quote": "New York presidential election 2024 results: Kamala Harris wins Vice President Kamala Harris won New York's presidential contest ...",
+   "quoteProb": 0.9574869118421018,
+   "read": false,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "New York presidential election 2024 results: Kamala Harris wins",
+   "url": "https://uk.news.yahoo.com/york-presidential-election-2024-results-061626572.html",
+   "date": "Tue, 05 Nov 2024 22:16:00 GMT",
+   "words": 0,
+   "maxSim": 0.8044752951890641,
+   "allSents": [
+    {
+     "text": "New York presidential election 2024 results: Kamala Harris wins.",
+     "entail": 0.9054152139444126,
+     "contradict": 0.007658470571635208,
+     "sim": 0.8044752951890641
+    },
+    {
+     "text": "New York presidential election 2024 results: Kamala Harris wins Vice President Kamala Harris won New York's presidential contest ...",
+     "entail": 0.9574869118421018,
+     "contradict": 0.004964167886491841,
+     "sim": 0.7902160333607845
+    }
+   ]
+  },
+  {
+   "support": 0.00676285493330474,
+   "refute": 0.2673392816964904,
+   "stance": "neutral",
+   "quote": "Kamala Harris is the Democratic nominee and Donald Trump is the Republican Party’s nominee.",
+   "quoteProb": 0.31918985733249566,
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Metro",
+   "title": "When will we know the result of who won the 2024 US election?",
+   "url": "https://metro.co.uk/2024/11/01/will-know-result-won-2024-us-presidential-election-21908008/",
+   "date": "Fri, 01 Nov 2024 04:13:00 GMT",
+   "words": 1294,
+   "maxSim": 0.712174433368287,
+   "allSents": [
+    {
+     "text": "Kamala Harris and Donald Trump have both been campaigning for the presidency (Graphic: Michael McCarthy) Today, millions of Americans have voted in the 2024 United States presidential election and chosen the new leader of America.",
+     "entail": 0.008818243852096288,
+     "contradict": 0.11478165988010923,
+     "sim": 0.712174433368287
+    },
+    {
+     "text": "When will we know the result of who won the 2024 US presidential election?",
+     "entail": 0.005402356071226039,
+     "contradict": 0.01731211959366232,
+     "sim": 0.5934857534839934
+    },
+    {
+     "text": "When will we know the result of who won the 2024 US election?",
+     "entail": 0.006834071792882431,
+     "contradict": 0.01329367847784934,
+     "sim": 0.5495568038022189
+    },
+    {
+     "text": "Kamala Harris is the Democratic nominee and Donald Trump is the Republican Party’s nominee.",
+     "entail": 0.00085784707639569,
+     "contradict": 0.7756887293017795,
+     "sim": 0.5434476582970883
+    },
+    {
+     "text": "Given that the polls suggest the 2024 election is also very close, it’s likely we will once again have to wait a few days to find out which candidate has won.",
+     "entail": 0.001363869556013786,
+     "contradict": 0.03985289314782816,
+     "sim": 0.42890004671920073
+    },
+    {
+     "text": "The results of the US presidential election aren’t confirmed until months after election day (Picture: Getty Images) To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video When will the next president take office?",
+     "entail": 0.0007843162921159704,
+     "contradict": 0.36837019466284787,
+     "sim": 0.35183762236115695
+    }
+   ]
+  },
+  {
+   "support": 0.0001825467187810307,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Kamala Harris' stunning pixie cut has to be seen to be believed.",
+   "quoteProb": 0.00024339562504137425,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "HELLO!",
+   "title": "Kamala Harris' stunning pixie cut has to be seen to be believed",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ1ZlMlhIMXExY1VhZUVWN3gyMUI0dnFkY09hcWtxS084bEtPSXZiSFBKR3dJcDAtSG02WUNlSllCZFcyU2tEbVoxWS1BUkYtN2xFM181cl9SZXhZREQ2STVOZzVqczZRN0tXMVEydnFSQVg0VGlPVGxmY3RiN0NIZDZGSXhGYk5kZUxZbHl6eGhmbHhKZ0FqX1lmb2dVdFZP?oc=5",
+   "date": "Wed, 21 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.38100394643921776,
+   "allSents": [
+    {
+     "text": "Kamala Harris' stunning pixie cut has to be seen to be believed.",
+     "entail": 0.0010516582525815963,
+     "contradict": 0.6829194111975359,
+     "sim": 0.38100394643921776
+    }
+   ]
+  },
+  {
+   "support": 0.007503307081014916,
+   "refute": 0.027756131765725407,
+   "stance": "neutral",
+   "quote": "Newsom says he won’t run for president in 2028 if Kamala Harris does",
+   "quoteProb": 0.030896386092741864,
+   "read": true,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Washington Examiner",
+   "title": "Newsom says he won’t run for president in 2028 if Kamala Harris does",
+   "url": "https://www.washingtonexaminer.com/news/4726708/newsom-wont-run-president-2028-kamala-harris/",
+   "date": "Mon, 14 Sep 2026 07:00:00 GMT",
+   "words": 105,
+   "maxSim": 0.5961178528685268,
+   "allSents": [
+    {
+     "text": "Newsom says he won’t run for president in 2028 if Kamala Harris does",
+     "entail": 0.010972978663933071,
+     "contradict": 0.052629053084935505,
+     "sim": 0.5961178528685268
+    },
+    {
+     "text": "Gavin Newsom (D-CA) said he would not run for president in 2028 if former Vice President Kamala Harris entered the race.Newsom has been eyed as a possible 2028 front-runner as early as 2024, and much of his posturing since President Donald Trump took office has been interpreted as a not-so-subtle attempt to prepare for the next election.",
+     "entail": 0.0030330415276575537,
+     "contradict": 0.04247560557595659,
+     "sim": 0.5495004641091319
+    }
+   ]
+  },
+  {
+   "support": 0.0038106468144502668,
+   "refute": 0.06078119840887632,
+   "stance": "neutral",
+   "quote": "Kamala Harris doesn't have a shot in 2028. | Opinion.",
+   "quoteProb": 0.08104159787850176,
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Actually, no. Kamala Harris doesn't have a shot in 2028. | Opinion",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcXFjeE5nS3g4cVNfTGlfaUJqbENTSWVDQy1wUUQxRXliYWljcTRJenFBVlNGTVUtMzJzMU96NFNxLWRraGJ6Z1JNWEh1N0dvdFBlWnQ2cldxYi1hc0V5QmYyaGxONG1CdDhpTVNzeDZNNkJ3Yk1IOVN3WHZGX1pzTFRaM1Q2YXloamJsNjZFay1oSjVRcjR6RVMtQjRIVFJ3cW0zMnBOdmw5VDN2VVdMb29ieVdydw?oc=5",
+   "date": "Wed, 22 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5315401496351311,
+   "allSents": [
+    {
+     "text": "Kamala Harris doesn't have a shot in 2028. | Opinion.",
+     "entail": 0.007680317428945981,
+     "contradict": 0.2179706540028971,
+     "sim": 0.5315401496351311
+    }
+   ]
+  },
+  {
+   "support": 0.007190620023022228,
+   "refute": 0.061296245053376025,
+   "stance": "neutral",
+   "quote": "🔥 The DNC Just Handed Kamala Harris a HUGE 2028 Advantage.",
+   "quoteProb": 0.0817283267378347,
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "So What | Chris Cillizza",
+   "title": "🔥 The DNC Just Handed Kamala Harris a HUGE 2028 Advantage",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xNVhNY0o3VlIxUXhKMkw4bWhmQXAxZGZjVDZiNGZVMWFwclh2MWN1MUlGSzhXYUV2UVMwWDhyUnFGdVpNTlZsQ3dOOGZLQm1Tb1B0Q1NsZ25XVUdONXg1cmtzUVNpeFZiOFM2WEktenVIOVgxcW9xSVJB?oc=5",
+   "date": "Fri, 24 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5177684764600969,
+   "allSents": [
+    {
+     "text": "🔥 The DNC Just Handed Kamala Harris a HUGE 2028 Advantage.",
+     "entail": 0.015409129603867363,
+     "contradict": 0.2507812222210228,
+     "sim": 0.5177684764600969
+    }
+   ]
+  },
+  {
+   "support": 0.00008493141098350804,
+   "refute": 0.014018953467531611,
+   "stance": "neutral",
+   "quote": "Vice President Kamala Harris blasts Trump in New Hampshire ahead of midterm elections.",
+   "quoteProb": 0.018691937956708815,
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News Canada",
+   "title": "Former U.S. Vice President Kamala Harris blasts Trump in New Hampshire ahead of midterm elections",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3c2VFVHBKUWNUa09HYy16Q2tRYTV0NmNBNVRLR012Q2VXUjJxSTZoYWFLWXRKSXlVMjFaQ215cVZTS2FVLWpKcWU2UzBza0Y3WlAyM0JIbk1nUjI1azNNOUFoaTBocFR0YU5EOGlwZWNTRExBRDNlTkJiRQ?oc=5",
+   "date": "Sat, 24 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.42567764641505035,
+   "allSents": [
+    {
+     "text": "Vice President Kamala Harris blasts Trump in New Hampshire ahead of midterm elections.",
+     "entail": 0.00031536760585153684,
+     "contradict": 0.987659494284112,
+     "sim": 0.42567764641505035
+    }
+   ]
+  },
+  {
+   "support": 0.0008782873550085282,
+   "refute": 0.31982851748057495,
+   "stance": "neutral",
+   "quote": "Dark mode Choose language After Republican US president-elect Donald Trump declared victory in the November 5, 2024 race for the White House, social media users started claiming his opponent, Democratic Vice President Kamala Harris, only won in states that do not require identification to vote.",
+   "quoteProb": 0.42539542818155585,
+   "read": true,
+   "aid": "A58",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "No evidence Trump victory is tied to voter ID laws",
+   "url": "https://factcheck.afp.com/doc.afp.com.36LT4JG",
+   "date": "2024-11-08T23:18:00Z",
+   "words": 492,
+   "maxSim": 0.5487746311989963,
+   "rating": "False",
+   "claimText": "Kamala Harris only won states with no voter identification requirements",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Dark mode Choose language After Republican US president-elect Donald Trump declared victory in the November 5, 2024 race for the White House, social media users started claiming his opponent, Democratic Vice President Kamala Harris, only won in states that do not require identification to vote.",
+     "entail": 0.0015135677469470487,
+     "contradict": 0.9910230552884041,
+     "sim": 0.5487746311989963
+    },
+    {
+     "text": "\"Kamala won EVERY SINGLE state that doesn’t require voter ID….",
+     "entail": 0.000541392838581941,
+     "contradict": 0.014504829301825395,
+     "sim": 0.4846912551512489
+    }
+   ],
+   "fcSim": 0.5647954656169732,
+   "fcLink": {
+    "fwd": 0.0005036884655775356,
+    "back": 0.0010095759194418406
+   }
+  },
+  {
+   "support": 0.00018676954816465997,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Claim checked: \"An image shows CNN broadcasting poll results before Election Day 2024\" — Multiple people.",
+   "quoteProb": 0.00024902606421954663,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Fabricated CNN election broadcast spreads online, sparking false ...",
+   "url": "https://factcheck.afp.com/doc.afp.com.36LE786",
+   "date": "2024-11-04T22:24:00Z",
+   "words": 0,
+   "maxSim": 0.3343631624204285,
+   "rating": "False",
+   "claimText": "An image shows CNN broadcasting poll results before Election Day 2024",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Claim checked: \"An image shows CNN broadcasting poll results before Election Day 2024\" — Multiple people.",
+     "entail": 0.002536411562197377,
+     "contradict": 0.08173264308205896,
+     "sim": 0.3343631624204285
+    }
+   ],
+   "fcSim": 0.3619969620780359,
+   "fcLink": {
+    "fwd": 0.0015335324187462447,
+    "back": 0.0029162595578791513
+   }
+  },
+  {
+   "support": 0.3344743993185642,
+   "refute": 0.13160645253520264,
+   "stance": "neutral",
+   "quote": "Ms Harris lost in at least one state that does not require voter ID and won some states that do.AAP FACTCHECK - False claims have emerged on social media that every state Kamala Harris won in the 2024 US Presidential election was one in which voter identification wasn't required.",
+   "quoteProb": 0.4456858681894701,
+   "read": true,
+   "aid": "A38",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AAP",
+   "title": "Kamala Harris the subject of false claims about US election fraud",
+   "url": "https://www.aap.com.au/factcheck/kamala-harris-the-subject-of-false-claims-about-us-election-fraud/",
+   "date": "2025-02-07T06:07:56Z",
+   "words": 349,
+   "maxSim": 0.6799008624238168,
+   "rating": "False. Ms Harris lost in at least one state that does not require voter ID and won some states that do.",
+   "claimText": "Every state Kamala Harris won did not require voter identification.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Ms Harris lost in at least one state that does not require voter ID and won some states that do.AAP FACTCHECK - False claims have emerged on social media that every state Kamala Harris won in the 2024 US Presidential election was one in which voter identification wasn't required.",
+     "entail": 0.4456858681894701,
+     "contradict": 0.15087963106654498,
+     "sim": 0.6799008624238168
+    },
+    {
+     "text": "Kamala Harris the subject of false claims about US election fraud",
+     "entail": 0.0006364648594897056,
+     "contradict": 0.2304529160815383,
+     "sim": 0.5917111371010781
+    },
+    {
+     "text": "WHAT WAS CLAIMEDEvery state Kamala Harris won did not require voter identification.OUR VERDICTFalse.",
+     "entail": 0.0017062867942066494,
+     "contradict": 0.23071679947866555,
+     "sim": 0.47230248047661844
+    },
+    {
+     "text": "Every State that the DNC candidate Kamala Harris won was one of those that did not require Voter ID\", one post from New Zealand reads.",
+     "entail": 0.001034789172678543,
+     "contradict": 0.11912339051811315,
+     "sim": 0.4552767441490766
+    },
+    {
+     "text": "Posts on Facebook appeared after Donald Trump won the election and Ms Harris conceded defeat.",
+     "entail": 0.00031096375290089125,
+     "contradict": 0.9857906769768806,
+     "sim": 0.4350356100035497
+    },
+    {
+     "text": "The election results show that while Vice President Harris did win some states where voter ID isn't required, she also lost in some states that don't require voter ID and won in some states that do.",
+     "entail": 0.0008385191842271418,
+     "contradict": 0.05201549479820605,
+     "sim": 0.43020382797691104
+    },
+    {
+     "text": "Harris won Colorado, Connecticut, Delaware, Virginia, and Washington, all of which require some sort of personal identification before voting.",
+     "entail": 0.0017548370129119165,
+     "contradict": 0.07163502378000312,
+     "sim": 0.40347965064742797
+    }
+   ],
+   "fcSim": 0.4744334791191271,
+   "fcLink": {
+    "fwd": 0.0008839111460741538,
+    "back": 0.0008172916098014236
+   }
+  },
+  {
+   "support": 0.00416790336720438,
+   "refute": 0.9455922012520184,
+   "stance": "refutes",
+   "quote": "President Donald Trump won the 2024 presidential election, allegedly shows \"Hillary Clinton and Kamala Harris after the 2024 election results,\" according to the user who shared it.",
+   "quoteProb": 0.9792194579962192,
+   "read": true,
+   "aid": "A21",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "No Proof Photo Shows Kamala Harris, Hillary Clinton After Trump's ...",
+   "url": "https://www.snopes.com/fact-check/harris-clinton-2024-election/",
+   "date": "2024-12-07T06:00:03Z",
+   "words": 679,
+   "maxSim": 0.7756670114587634,
+   "rating": "Research In Progress",
+   "claimText": "A photo shared online on Nov. 7, 2024, authentically shows Hillary Clinton and Kamala Harris after the latter's 2024 presidential election loss.",
+   "fcValue": 0,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "President Donald Trump won the 2024 presidential election, allegedly shows \"Hillary Clinton and Kamala Harris after the 2024 election results,\" according to the user who shared it.",
+     "entail": 0.00229902536085512,
+     "contradict": 0.9792194579962192,
+     "sim": 0.7756670114587634
+    },
+    {
+     "text": "7, 2024, authentically shows Hillary Clinton and Kamala Harris after the latter's 2024 presidential election loss.",
+     "entail": 0.0011414774388376905,
+     "contradict": 0.9897331343450269,
+     "sim": 0.6760418768575686
+    },
+    {
+     "text": "No Proof Photo Shows Kamala Harris, Hillary Clinton After Trump's ...",
+     "entail": 0.0010477031025363322,
+     "contradict": 0.9604095244725576,
+     "sim": 0.4345583083612524
+    },
+    {
+     "text": "7, 2024, which was when the Reddit photo was posted, Harris only made a few public appearances.",
+     "entail": 0.0030161137833341458,
+     "contradict": 0.040838145809302125,
+     "sim": 0.4337164547819685
+    },
+    {
+     "text": "There's No Evidence Harris, Clinton Met After 2024 Election Results Between Election Day on Nov.",
+     "entail": 0.012898770479201448,
+     "contradict": 0.252129052984862,
+     "sim": 0.42999703720852284
+    },
+    {
+     "text": "In the photograph, Harris and Clinton were wearing the same clothes and jewelry as seen in the picture posted to Reddit in late 2024.",
+     "entail": 0.0042735887798838355,
+     "contradict": 0.07359221680830688,
+     "sim": 0.36225719462689465
+    }
+   ],
+   "fcSim": 0.6352584254200099,
+   "fcLink": {
+    "fwd": 0.0014251043702429107,
+    "back": 0.00022832144697895106
+   }
+  },
+  {
+   "support": 0.0011130282822704668,
+   "refute": 0.20201423050858636,
+   "stance": "neutral",
+   "quote": "Screenshots showed Trump beating Democratic candidate Kamala Harris, 552 votes to zero, and Sen.",
+   "quoteProb": 0.21264416460256108,
+   "read": true,
+   "aid": "A25",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "Why did Kamala Harris get zero votes in this NY precinct? It's not ...",
+   "url": "https://politifact.com/factchecks/2025/feb/26/social-media/why-did-kamala-harris-get-zero-votes-in-this-ny-pr/",
+   "date": "2025-02-26T00:00:00Z",
+   "words": 1172,
+   "maxSim": 0.484577924144312,
+   "rating": "False",
+   "claimText": "Zero votes for 2024 Democratic presidential nominee Kamala Harris in Rockland County, New York, precinct proves Elon Musk hacked 2024 presidential election.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Screenshots showed Trump beating Democratic candidate Kamala Harris, 552 votes to zero, and Sen.",
+     "entail": 0.00029035841280218594,
+     "contradict": 0.9878491795154303,
+     "sim": 0.484577924144312
+    },
+    {
+     "text": "Why did Kamala Harris get zero votes in this NY precinct? It's not ...",
+     "entail": 0.0006077400249611852,
+     "contradict": 0.9222508036538114,
+     "sim": 0.47533996637985765
+    },
+    {
+     "text": "Our ruling Social media posts claim 2024 presidential election results in one Ramapo, New York, precinct — where Harris received zero votes — is proof that Musk hacked the vote count.",
+     "entail": 0.0017649859149206505,
+     "contradict": 0.9568426285894467,
+     "sim": 0.44118802357928644
+    },
+    {
+     "text": "25, 2025 PolitiFact, No, Elon Musk's Starlink wasn’t used to rig the 2024 presidential election for Donald Trump, Nov.",
+     "entail": 0.004639619114093561,
+     "contradict": 0.6095030657676301,
+     "sim": 0.39404828931102714
+    },
+    {
+     "text": "The 2024 Ramapo results mirrored its 2020 presidential vote.",
+     "entail": 0.001490305671109558,
+     "contradict": 0.0514505732187555,
+     "sim": 0.3915900859249972
+    },
+    {
+     "text": "29, 2024 Shtetl, Eight Haredi Races To Watch This Election Day, Nov.",
+     "entail": 0.0022792076441849295,
+     "contradict": 0.1986320289966103,
+     "sim": 0.3808404982774668
+    },
+    {
+     "text": "Rockland Co, New York: Harris supposedly received ZERO votes in a district that the Dem Senate candidate won by 79%?”",
+     "entail": 0.0009006035845348764,
+     "contradict": 0.853471700580928,
+     "sim": 0.3760578693500908
+    }
+   ],
+   "fcSim": 0.650490786536822,
+   "fcLink": {
+    "fwd": 0.0008366095888951048,
+    "back": 0.00015745328573427077
+   }
+  },
+  {
+   "support": 0.0336790143532184,
+   "refute": 0.02737328851599477,
+   "stance": "neutral",
+   "quote": "5, 2024 Claim: Musician Rihanna said she’d drop a new song if Kamala Harris won the 2024 U.S. presidential election.",
+   "quoteProb": 0.041365506162025605,
+   "read": true,
+   "aid": "A27",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Rihanna Promised to Drop a New Song if Harris Wins?",
+   "url": "https://www.snopes.com/fact-check/harris-rihanna-new-song/",
+   "date": "2024-11-05T16:38:01Z",
+   "words": 394,
+   "maxSim": 0.7072079421304859,
+   "rating": "False",
+   "claimText": "Musician Rihanna said she’d drop a new song if Kamala Harris won the 2024 U.S. presidential election.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "In November 2024, a claim shared on social media alleged that Grammy Award-winning performer Rihanna would reveal a new song if the Democratic nominee for U.S. president, Vice President Kamala Harris, won the 2024 presidential election.",
+     "entail": 0.009351861992033654,
+     "contradict": 0.024315380456056163,
+     "sim": 0.7072079421304859
+    },
+    {
+     "text": "5, 2024 Claim: Musician Rihanna said she’d drop a new song if Kamala Harris won the 2024 U.S. presidential election.",
+     "entail": 0.041365506162025605,
+     "contradict": 0.03177882950302133,
+     "sim": 0.6912956627706188
+    },
+    {
+     "text": "2024, https://www.vanityfair.com/style/story/rihanna-cant-vote-2024-election.",
+     "entail": 0.023566282478068332,
+     "contradict": 0.11074801614650097,
+     "sim": 0.457718495814429
+    },
+    {
+     "text": "2024, https://www.teenvogue.com/story/rihanna-hits-back-at-right-wing-trolls-after-election-day-voting-joke.Instagram. https://www.instagram.com/reel/DB9dOLKARoI/?utm_source=ig_embed.",
+     "entail": 0.021628149165376028,
+     "contradict": 0.09075825580790259,
+     "sim": 0.37522213375056923
+    },
+    {
+     "text": "\"Rihanna, a Barbadian Citizen, Can't Vote in the U.S., But She's Encouraging Americans to Vote Harris.\"",
+     "entail": 0.0010699206300641534,
+     "contradict": 0.041259768450647626,
+     "sim": 0.34485501826699116
+    }
+   ],
+   "fcSim": 0.6889103796046324,
+   "fcLink": {
+    "fwd": 0.13433389226875742,
+    "back": 0.0005446999012860502
+   }
+  },
+  {
+   "support": 0.05946796916248694,
+   "refute": 0.39043017813928355,
+   "stance": "neutral",
+   "quote": "The article opened: Kamala Harris election tampering story raises new questions about the 2024 U.S. presidential election outcome.",
+   "quoteProb": 0.49828101536713365,
+   "read": true,
+   "aid": "A35",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Lead Stories",
+   "title": "Fact Check: Economic Times Article Declaring 'Kamala Harris Won ...",
+   "url": "https://leadstories.com/hoax-alert/2025/06/fact-check-economic-times-declaration-kamala-harris-won-2024-election-only-cites-questions-not-proof.html",
+   "date": "2025-06-11T20:39:42Z",
+   "words": 1142,
+   "maxSim": 0.6296679767551094,
+   "rating": "Queries ≠ Fact",
+   "claimText": "Economic Times accurately reflects bloggers' reports about 2024 election: that Kamala Harris won.",
+   "fcValue": 0,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "The article opened: Kamala Harris election tampering story raises new questions about the 2024 U.S. presidential election outcome.",
+     "entail": 0.004008690954103716,
+     "contradict": 0.7129572523358518,
+     "sim": 0.6296679767551094
+    },
+    {
+     "text": "The June 9, 2025 Economic Times article (archived here) was titled \"Kamala Harris won the U.S elections: Bombshell report claims voting machines were tampered with before 2024\".",
+     "entail": 0.09142248665903319,
+     "contradict": 0.010349797830093741,
+     "sim": 0.5987362036971029
+    },
+    {
+     "text": "Fact Check: Economic Times Article Declaring 'Kamala Harris Won ...",
+     "entail": 0.0020976110671509346,
+     "contradict": 0.02528550171657575,
+     "sim": 0.5847629431182759
+    },
+    {
+     "text": "Some are even asking whether Kamala Harris was the one who actually won.",
+     "entail": 0.0008005845290005837,
+     "contradict": 0.004917683555057701,
+     "sim": 0.56728739290127
+    },
+    {
+     "text": "Queries ≠ Fact Did The Economic Times article that declared Kamala Harris won the 2024 election cite reports that concluded voting systems were rigged for Donald Trump?",
+     "entail": 0.48972536073314554,
+     "contradict": 0.003964242366219971,
+     "sim": 0.5550251214598343
+    },
+    {
+     "text": "Now, a lawsuit is moving forward, challenging whether Kamala Harris may have actually won.",
+     "entail": 0.0018679761297385727,
+     "contradict": 0.1918190082859633,
+     "sim": 0.5245949518559165
+    },
+    {
+     "text": "While Friesdat's Substack article said her findings reduce trust in election outcomes, she did not declare that SMART Elections' observations about Pro V&V prove Kamala Harris won.",
+     "entail": 0.0003937875047347036,
+     "contradict": 0.008092837310912237,
+     "sim": 0.5024792154383392
+    }
+   ],
+   "fcSim": 0.6310496291986566,
+   "fcLink": {
+    "fwd": 0.010634258923716616,
+    "back": 0.8886798289593858
+   }
+  },
+  {
+   "support": 0.009627554212044776,
+   "refute": 0.3067913206339245,
+   "stance": "neutral",
+   "quote": "This is what the post looked like at the time of writing: (Source: X screenshot by Lead Stories) The post shared an image that misrepresented the 2024 federal election returns, implying that the Democratic candidate Kamala Harris only got 68 million votes compared to Biden's 81 million four years earlier.",
+   "quoteProb": 0.4086110265975089,
+   "read": true,
+   "aid": "A51",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Lead Stories",
+   "title": "Fact Check: Image Claiming Kamala Harris Got 68M Votes Does ...",
+   "url": "https://leadstories.com/hoax-alert/2025/07/fact-check-image-claiming-kamala-harris-got-68-million-votes-does-not-correctly-represent-2024-election-results.html",
+   "date": "2025-07-10T15:56:11Z",
+   "words": 353,
+   "maxSim": 0.5814118133472179,
+   "rating": "More Than That",
+   "claimText": "Kamala Harris only got 68M votes compared to Biden's 81M in the 2024 election",
+   "fcValue": 0,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "More Than That Did Democratic nominee and then-sitting Vice President Kamala Harris get 68 million votes in 2024?",
+     "entail": 0.02257821872594107,
+     "contradict": 0.009933648890945519,
+     "sim": 0.5814118133472179
+    },
+    {
+     "text": "This is what the post looked like at the time of writing: (Source: X screenshot by Lead Stories) The post shared an image that misrepresented the 2024 federal election returns, implying that the Democratic candidate Kamala Harris only got 68 million votes compared to Biden's 81 million four years earlier.",
+     "entail": 0.005190377904232427,
+     "contradict": 0.8008659120513865,
+     "sim": 0.5730634606051097
+    },
+    {
+     "text": "In reality, according to the Federal Election Commission website (archived here), 75,017,613 Americans voted for Harris, which amounted to 48.32% of all ballots cast in the 2024 presidential election.",
+     "entail": 0.014966058618811255,
+     "contradict": 0.0025925816218981246,
+     "sim": 0.5686361553541008
+    },
+    {
+     "text": "Articles concerning the 2024 presidential election can be found here.",
+     "entail": 0.0023283569884115026,
+     "contradict": 0.006193308255580923,
+     "sim": 0.44324677357684233
+    },
+    {
+     "text": "Fact Check: Image Claiming Kamala Harris Got 68M Votes Does ...",
+     "entail": 0.0011673676390867175,
+     "contradict": 0.027485101618569974,
+     "sim": 0.43454099855615325
+    }
+   ],
+   "fcSim": 0.6198491166988122,
+   "fcLink": {
+    "fwd": 0.0008917169746538849,
+    "back": 0.0009445940583625067
+   }
+  },
+  {
+   "support": 0.0001823431494154073,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Unlike the Democratic Socialists of America (DSA), which regarded Kamala Harris and Trump as [two sides of the same evil coin](https://www.dsausa.org/statements/dsa-statement-on-the-p…",
+   "quoteProb": 0.00024312419922054306,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!liberalism",
+   "title": "The DSA Is a Menace - Garry Kasparov",
+   "url": "https://lemmy.blahaj.zone/post/46405750",
+   "date": "2026-08-08T02:11:56.006860Z",
+   "score": -7,
+   "numComments": 2,
+   "words": 0,
+   "maxSim": 0.3698338595139131,
+   "allSents": [
+    {
+     "text": "Unlike the Democratic Socialists of America (DSA), which regarded Kamala Harris and Trump as [two sides of the same evil coin](https://www.dsausa.org/statements/dsa-statement-on-the-p…",
+     "entail": 0.0012185130582713494,
+     "contradict": 0.8390087018946288,
+     "sim": 0.3698338595139131
+    }
+   ]
+  },
+  {
+   "support": 0.0000565815926525871,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "On Thursday, the Democratic National Committee (DNC) finally released its long-awaited autopsy of Kamala Harris’s failed presiden…",
+   "quoteProb": 0.0000754421235367828,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!pravda_news",
+   "title": "It’s the genocide, stupid",
+   "url": "https://news.abolish.capital/post/51650",
+   "date": "2026-05-22T18:51:19.815399Z",
+   "score": 2,
+   "numComments": 1,
+   "words": 0,
+   "maxSim": 0.37150456979473345,
+   "allSents": [
+    {
+     "text": "On Thursday, the Democratic National Committee (DNC) finally released its long-awaited autopsy of Kamala Harris’s failed presiden…",
+     "entail": 0.00036927350676570003,
+     "contradict": 0.9918410519910963,
+     "sim": 0.37150456979473345
+    }
+   ]
+  },
+  {
+   "support": 0.00040538142992034326,
+   "refute": 0.09440007520729163,
+   "stance": "neutral",
+   "quote": "Days after Donald Trump won his second election to the White House, Democrats flocked to the New York Times to [blame](https://www.nytimes.com/2024/11/07/us/politics/democrats-kamala-harris.html) their stunning electoral defeat on [alleged capitulations to minority groups](https://www.nytimes.com/2025/09/17/us/politics/democrats-liberals-jentleson-searchlight.html) — and cement themselves as the …",
+   "quoteProb": 0.1258667669430555,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!pravda_news",
+   "title": "Seth Moulton Saw Trans Rights as a Political Liability. It Could Doom His Senate Campaign.",
+   "url": "https://news.abolish.capital/post/36390",
+   "date": "2026-03-19T23:23:55.008956Z",
+   "score": 2,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.4579853711722549,
+   "allSents": [
+    {
+     "text": "Days after Donald Trump won his second election to the White House, Democrats flocked to the New York Times to [blame](https://www.nytimes.com/2024/11/07/us/politics/democrats-kamala-harris.html) their stunning electoral defeat on [alleged capitulations to minority groups](https://www.nytimes.com/2025/09/17/us/politics/democrats-liberals-jentleson-searchlight.html) — and cement themselves as the …",
+     "entail": 0.001197439985903686,
+     "contradict": 0.9940676875759248,
+     "sim": 0.4579853711722549
+    }
+   ]
+  },
+  {
+   "support": 0.00013603049097893227,
+   "refute": 0.0027809777031335995,
+   "stance": "neutral",
+   "quote": "Jon Chait Thinks Kamala Harris Went Too Far Left.",
+   "quoteProb": 0.0037079702708447994,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!lefty_news",
+   "title": "Jon Chait Thinks Kamala Harris Went Too Far Left. He's Just Falling for Trump's Demagoguery.",
+   "url": "https://ibbit.at/post/76064",
+   "date": "2025-10-08T00:56:26.408919Z",
+   "score": 13,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.4211887095104634,
+   "allSents": [
+    {
+     "text": "Jon Chait Thinks Kamala Harris Went Too Far Left.",
+     "entail": 0.0005238185640114227,
+     "contradict": 0.9357972418507763,
+     "sim": 0.4211887095104634
+    }
+   ]
+  },
+  {
+   "support": 0.0003467735996253897,
+   "refute": 0.1649676533690511,
+   "stance": "neutral",
+   "quote": "A Data for Progress poll released just before the election found Americans who didn’t consume any news at all said they’d vote for Trump over Kamala Harris by a 20-point margin, 60% to 40%.",
+   "quoteProb": 0.21995687115873477,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!usa",
+   "title": "Comment in !usa",
+   "url": "https://lemmy.ml/comment/28505998",
+   "date": "2026-10-23T23:34:58.611996Z",
+   "score": 3,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5093329639671607,
+   "allSents": [
+    {
+     "text": "A Data for Progress poll released just before the election found Americans who didn’t consume any news at all said they’d vote for Trump over Kamala Harris by a 20-point margin, 60% to 40%.",
+     "entail": 0.0007730635288313633,
+     "contradict": 0.7386641886401268,
+     "sim": 0.5093329639671607
+    }
+   ]
+  },
+  {
+   "support": 0.00012147400627343401,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@paul_denton: Macron va rencontrer ce vendredi à l'Élysée Kamala Harris.",
+   "quoteProb": 0.00014370852758095902,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@paul_denton: Macron va rencontrer ce vendredi à l'Élysée Kamala Harris. La candidate malheureuse à la …",
+   "url": "https://mastodon.social/@paul_denton/117648284763913432",
+   "date": "2026-11-20T10:26:00.788Z",
+   "score": 17,
+   "words": 0,
+   "maxSim": 0.3737437866971124,
+   "allSents": [
+    {
+     "text": "@paul_denton: Macron va rencontrer ce vendredi à l'Élysée Kamala Harris.",
+     "entail": 0.0006820640342205966,
+     "contradict": 0.9217070791617084,
+     "sim": 0.3737437866971124
+    },
+    {
+     "text": "Macron va rencontrer ce vendredi à l'Élysée Kamala Harris.",
+     "entail": 0.0005495134280892372,
+     "contradict": 0.9640277948211537,
+     "sim": 0.3348847795939349
+    }
+   ]
+  },
+  {
+   "support": 0.0023818765752414406,
+   "refute": 0.0038304791723295685,
+   "stance": "neutral",
+   "quote": "E ai nomi già noti di Ocasio-Cortez e Kamala Harris si affianca una nuova generazioneSocialists, religious people, and pacifists: the charge of millennial Dems in the race for the White HouseIn America’s left wing begins the challenge of choosing a presidential candidate for 2028.",
+   "quoteProb": 0.005107305563106092,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@ItalianNews@mastodon.ozioso.online: Repubblica.it: Socialisti, religiosi e pacifisti: la carica dei millennials dem nella cor…",
+   "url": "https://mastodon.ozioso.online/@ItalianNews/117561282646332543",
+   "date": "2026-11-05T01:40:13.000Z",
+   "score": 2,
+   "words": 0,
+   "maxSim": 0.551179682597188,
+   "allSents": [
+    {
+     "text": "E ai nomi già noti di Ocasio-Cortez e Kamala Harris si affianca una nuova generazioneSocialists, religious people, and pacifists: the charge of millennial Dems in the race for the White HouseIn America’s left wing begins the challenge of choosing a presidential candidate for 2028.",
+     "entail": 0.004425287866781399,
+     "contradict": 0.01168009891925651,
+     "sim": 0.551179682597188
+    }
+   ]
+  },
+  {
+   "support": 0.001235899704315459,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Watching some more of Jessie Gender's video about how ''Anti-Fascism' is the Leftism of Fools\";https://www.youtube.com/watch?v=2BO9YzCacWE&t=5488At about 1:32:40, there's a clip of Kamala Harris from the 2024 US Presidential campaign;\"Let me be clear; I will always stand up for Israel's right to defend itself, and I will ensure Israel has the ability to defend itself.\"This was a year into Likud and the IDF's move to open genocide.",
+   "quoteProb": 0.001647866272420612,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@strypey@mastodon.nz: Watching some more of Jessie Gender's video about how ''Anti-Fascism' is the Leftism of F…",
+   "url": "https://mastodon.nz/@strypey/117549995165902569",
+   "date": "2026-11-03T01:49:40.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.38940894768299417,
+   "allSents": [
+    {
+     "text": "Watching some more of Jessie Gender's video about how ''Anti-Fascism' is the Leftism of Fools\";https://www.youtube.com/watch?v=2BO9YzCacWE&t=5488At about 1:32:40, there's a clip of Kamala Harris from the 2024 US Presidential campaign;\"Let me be clear; I will always stand up for Israel's right to defend itself, and I will ensure Israel has the ability to defend itself.\"This was a year into Likud and the IDF's move to open genocide.",
+     "entail": 0.00645073239640549,
+     "contradict": 0.0028164518202366345,
+     "sim": 0.38940894768299417
+    }
+   ]
+  },
+  {
+   "support": 0.0014963179799977336,
+   "refute": 0.17437542293857167,
+   "stance": "neutral",
+   "quote": "@theguardian_us_news@halo.nu: Kamala Harris is back on the campaign trail – and insists she hasn’t decided on 2028 http….",
+   "quoteProb": 0.17885965201891385,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@theguardian_us_news@halo.nu: Kamala Harris is back on the campaign trail – and insists she hasn’t decided on 2028 http…",
+   "url": "https://halo.nu/@theguardian_us_news/117546326922173726",
+   "date": "2026-11-02T10:16:47.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.6061232111550718,
+   "allSents": [
+    {
+     "text": "@theguardian_us_news@halo.nu: Kamala Harris is back on the campaign trail – and insists she hasn’t decided on 2028 http….",
+     "entail": 0.0014729274270641438,
+     "contradict": 0.28829233749340444,
+     "sim": 0.6061232111550718
+    },
+    {
+     "text": "Kamala Harris is back on the campaign trail – and insists she hasn’t decided on 2028 https://www.theguardian.com/us-news/2026/nov/02/kamala-harris-campaign-midterms #UsMidtermElections2026 #KamalaHarris #UsNews #UsPolitics #Democrats #UsSenate #HouseOfRepresentatives",
+     "entail": 0.0018624973933843514,
+     "contradict": 0.2771037860970864,
+     "sim": 0.5942192749843888
+    }
+   ]
+  },
+  {
+   "support": 0.0011431450259838172,
+   "refute": 0.27658421532042055,
+   "stance": "neutral",
+   "quote": "@guardianfeeds@rssfeed.media: Kamala Harris is back on the campaign trail – and insists she hasn’t decided on 2028By Ge….",
+   "quoteProb": 0.36877895376056075,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@guardianfeeds@rssfeed.media: Kamala Harris is back on the campaign trail – and insists she hasn’t decided on 2028By Ge…",
+   "url": "https://rssfeed.media/@guardianfeeds/117546301597319122",
+   "date": "2026-11-02T10:10:21.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.5400847968875521,
+   "allSents": [
+    {
+     "text": "@guardianfeeds@rssfeed.media: Kamala Harris is back on the campaign trail – and insists she hasn’t decided on 2028By Ge….",
+     "entail": 0.0022219969182068074,
+     "contradict": 0.9212963588701913,
+     "sim": 0.5400847968875521
+    }
+   ]
+  },
+  {
+   "support": 0.0004938956398908875,
+   "refute": 0.061671504534508544,
+   "stance": "neutral",
+   "quote": "@fllics: LIVE: Kamala Harris campaigns with Georgia Senator Jon OssoffFormer Vice President and De….",
+   "quoteProb": 0.08222867271267806,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@fllics: LIVE: Kamala Harris campaigns with Georgia Senator Jon OssoffFormer Vice President and De…",
+   "url": "https://mastodon.social/@fllics/117526294265779865",
+   "date": "2026-10-29T21:22:13.502Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.448039769441961,
+   "allSents": [
+    {
+     "text": "@fllics: LIVE: Kamala Harris campaigns with Georgia Senator Jon OssoffFormer Vice President and De….",
+     "entail": 0.0012321417407729217,
+     "contradict": 0.8797719205525026,
+     "sim": 0.448039769441961
+    },
+    {
+     "text": "LIVE: Kamala Harris campaigns with Georgia Senator Jon OssoffFormer Vice President and Democratic presidential nominee Kamala Harris campaigns with Georgia Senator Jon Ossoff in Macon, Georgia. #kamalaharris #jonossoff #georgia #midterms #electionshttps://fllics.com/zh/video/live-kamala-harris-campaigns-with-georgia-senator-jon-ossoff/",
+     "entail": 0.0016023049725956632,
+     "contradict": 0.1092514121719404,
+     "sim": 0.39001779351783894
+    }
+   ]
+  },
+  {
+   "support": 0.000045557635962513457,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Not punishing #Nixon is what got us #Trump. #KamalaHarris quietly disappeared from the political scene the night after the 2024 elections and is resurfacing around midterm elections to give a pass to #DonaldTrump.",
+   "quoteProb": 0.00006074351461668461,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@rameshgupta: Not punishing #Nixon is what got us #Trump. #KamalaHarris quietly disappeared from the po…",
+   "url": "https://mastodon.social/@rameshgupta/117515831839357347",
+   "date": "2026-10-28T01:01:29.544Z",
+   "score": 2,
+   "words": 0,
+   "maxSim": 0.33216174610520854,
+   "allSents": [
+    {
+     "text": "Not punishing #Nixon is what got us #Trump. #KamalaHarris quietly disappeared from the political scene the night after the 2024 elections and is resurfacing around midterm elections to give a pass to #DonaldTrump.",
+     "entail": 0.0006610409163200423,
+     "contradict": 0.9876740911039791,
+     "sim": 0.33216174610520854
+    }
+   ]
+  },
+  {
+   "support": 0.0029409792972990498,
+   "refute": 0.15522079853982668,
+   "stance": "neutral",
+   "quote": "@interaksyon.philstar.com@web.brid.gy: Kamala Harris returns to US campaign trail with midterms, 2028 in view https://fed.brid.g….",
+   "quoteProb": 0.16504511400535388,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@interaksyon.philstar.com@web.brid.gy: Kamala Harris returns to US campaign trail with midterms, 2028 in view https://fed.brid.g…",
+   "url": "https://fed.brid.gy/r/https://interaksyon.philstar.com/politics-issues/2026/10/26/321029/kamala-harris-returns-to-us-campaign-trail-with-midterms-2028-in-view/",
+   "date": "2026-10-26T09:39:58.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.5968816111900037,
+   "allSents": [
+    {
+     "text": "@interaksyon.philstar.com@web.brid.gy: Kamala Harris returns to US campaign trail with midterms, 2028 in view https://fed.brid.g….",
+     "entail": 0.0017816337199972362,
+     "contradict": 0.27992471274144726,
+     "sim": 0.5968816111900037
+    },
+    {
+     "text": "Kamala Harris returns to US campaign trail with midterms, 2028 in view https://fed.brid.gy/r/https://interaksyon.philstar.com/politics-issues/2026/10/26/321029/kamala-harris-returns-to-us-campaign-trail-with-midterms-2028-in-view/",
+     "entail": 0.004528100089018334,
+     "contradict": 0.26168286725893497,
+     "sim": 0.5641605865837801
+    }
+   ]
+  },
+  {
+   "support": 0.0006440757136257678,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Kamala Harris gets crickets from Mississippi rally crowd after butchering motivational quote: ‘Let me repeat that’The applause line received barely any reaction from the crowd, prompting the stunned former vice president to painfully deliver it again.https://nypost.com/2026/10/22/us-news/kamala-harris-gets-crickets-from-mississippi-rally-crowd-after-butchering-motivational-quote/#TopNews #News #Mississippi #KamalaHarris #Harris",
+   "quoteProb": 0.0008130127840129657,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@top_news: Kamala Harris gets crickets from Mississippi rally crowd after butchering motivational qu…",
+   "url": "https://mastodon.social/@top_news/117488869459923628",
+   "date": "2026-10-23T06:44:36.285Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.4197455529676414,
+   "allSents": [
+    {
+     "text": "@top_news: Kamala Harris gets crickets from Mississippi rally crowd after butchering motivational qu….",
+     "entail": 0.00040120551178584034,
+     "contradict": 0.9648112270419006,
+     "sim": 0.4197455529676414
+    },
+    {
+     "text": "Kamala Harris gets crickets from Mississippi rally crowd after butchering motivational quote: ‘Let me repeat that’The applause line received barely any reaction from the crowd, prompting the stunned former vice president to painfully deliver it again.https://nypost.com/2026/10/22/us-news/kamala-harris-gets-crickets-from-mississippi-rally-crowd-after-butchering-motivational-quote/#TopNews #News #Mississippi #KamalaHarris #Harris",
+     "entail": 0.0030850427379720264,
+     "contradict": 0.004285848365563557,
+     "sim": 0.39223680142324113
+    }
+   ]
+  },
+  {
+   "support": 0.011932052948559417,
+   "refute": 0.20858842119941545,
+   "stance": "neutral",
+   "quote": "What’s the case for making Kamala Harris the Democratic nominee again?.",
+   "quoteProb": 0.24761540635609014,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/PoliticalDiscussion",
+   "title": "What’s the case for making Kamala Harris the Democratic nominee again?",
+   "url": "https://www.reddit.com/r/PoliticalDiscussion/comments/1x6rj6b/whats_the_case_for_making_kamala_harris_the/",
+   "date": "2026-10-15T17:13:22.000Z",
+   "score": 0,
+   "numComments": 57,
+   "words": 0,
+   "maxSim": 0.5443098324089485,
+   "allSents": [
+    {
+     "text": "What’s the case for making Kamala Harris the Democratic nominee again?.",
+     "entail": 0.0037836168860437423,
+     "contradict": 0.5975763981601155,
+     "sim": 0.5443098324089485
+    },
+    {
+     "text": "Kamala Harris has been tested on the national level multiple times at…",
+     "entail": 0.0009317561985022234,
+     "contradict": 0.6189949511050465,
+     "sim": 0.46434969892696043
+    },
+    {
+     "text": "Seems like she’s been consistently leading whenever Democrats are polled on who they want to win their party’s 2028 presidential nomination.",
+     "entail": 0.04111336653709003,
+     "contradict": 0.013993540776627142,
+     "sim": 0.427942975320998
+    }
+   ]
+  },
+  {
+   "support": 0.0004575446185181806,
+   "refute": 0.0038355805001310654,
+   "stance": "neutral",
+   "quote": "Only 1/3 of the voters voted for Kamala Harris.",
+   "quoteProb": 0.005114107333508087,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": ">Everyone who didn't vote for the only candinate who could have won against him counts as his supporter. Only…",
+   "url": "https://www.reddit.com/r/politics/comments/1y4axuk/_/19t4dpgkl2zk2/",
+   "date": "2026-11-24T13:37:12.000Z",
+   "score": 1,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4836353666030717,
+   "allSents": [
+    {
+     "text": "Only 1/3 of the voters voted for Kamala Harris.",
+     "entail": 0.0011627434623564463,
+     "contradict": 0.02410974088704892,
+     "sim": 0.4836353666030717
+    }
+   ]
+  },
+  {
+   "support": 0.00038233269373728863,
+   "refute": 0.015816109685606473,
+   "stance": "neutral",
+   "quote": "Kamala Harris- the literal job of the VP is to take over for the President if necessary.",
+   "quoteProb": 0.021088146247475296,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Ok let’s rewrite history for a minute-Biden doesn’t drop out in July, wins the election, and then is diagnose…",
+   "url": "https://www.reddit.com/r/politics/comments/1y3l2w7/_/19t3oet1926ps/",
+   "date": "2026-11-24T04:10:04.000Z",
+   "score": 1,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4449700710409318,
+   "allSents": [
+    {
+     "text": "Kamala Harris- the literal job of the VP is to take over for the President if necessary.",
+     "entail": 0.0012307500607742076,
+     "contradict": 0.2533610682913983,
+     "sim": 0.4449700710409318
+    }
+   ]
+  },
+  {
+   "support": 0.002334337813982585,
+   "refute": 0.0009904227004462218,
+   "stance": "neutral",
+   "quote": "He was the senior advisor to Kamala Harris's 2024 presidential campaign.",
+   "quoteProb": 0.003112450418643447,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Thanks David >David Plouffe is an American political and business strategist best known as the campaign manag…",
+   "url": "https://www.reddit.com/r/politics/comments/1y3mu4c/_/19t3d7lbzshgl/",
+   "date": "2026-11-23T23:58:57.000Z",
+   "score": 2,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6523306521733376,
+   "allSents": [
+    {
+     "text": "He was the senior advisor to Kamala Harris's 2024 presidential campaign.",
+     "entail": 0.003112450418643447,
+     "contradict": 0.001705195059164704,
+     "sim": 0.6523306521733376
+    }
+   ]
+  },
+  {
+   "support": 0.0004273861281118257,
+   "refute": 0.0063323562941994885,
+   "stance": "neutral",
+   "quote": "HRC and Kamala didn’t lose because they were women, they lost because they ran uninspiring campaigns and treated the election as a formality that they’d already won.",
+   "quoteProb": 0.008443141725599318,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Are we *still* having this electability discussion? HRC and Kamala didn’t lose because they were women, they …",
+   "url": "https://www.reddit.com/r/politics/comments/1y30jm1/_/19t2lfbyn585h/",
+   "date": "2026-11-23T13:36:00.000Z",
+   "score": 1,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4558614992879892,
+   "allSents": [
+    {
+     "text": "HRC and Kamala didn’t lose because they were women, they lost because they ran uninspiring campaigns and treated the election as a formality that they’d already won.",
+     "entail": 0.0010251675639052118,
+     "contradict": 0.07063124989110907,
+     "sim": 0.4558614992879892
+    },
+    {
+     "text": "HRC and Kamala didn’t lose because they were women, they ….",
+     "entail": 0.0016809390048947886,
+     "contradict": 0.015258320619576774,
+     "sim": 0.37078669625431065
+    }
+   ]
+  },
+  {
+   "support": 0.0006607379409828825,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Kamala's voting record in the Senate was [extremely progressive and nearly identical to Bernie's](https://www.govtrack.us/congress/members/report-cards/2020/senate/ideology).",
+   "quoteProb": 0.0006643059528876432,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "> Hillary Clinton and Kamala lost. > > Biden won. > > All 3 were about establishment as they come. Kamala's v…",
+   "url": "https://www.reddit.com/r/politics/comments/1y30jm1/_/19t1rff2qidmo/",
+   "date": "2026-11-23T02:23:27.000Z",
+   "score": 5,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4156161868296464,
+   "allSents": [
+    {
+     "text": "Kamala's voting record in the Senate was [extremely progressive and nearly identical to Bernie's](https://www.govtrack.us/congress/members/report-cards/2020/senate/ideology).",
+     "entail": 0.0020110253580085673,
+     "contradict": 0.022952585208178066,
+     "sim": 0.4156161868296464
+    },
+    {
+     "text": "Kamala's v…. > Hillary Clinton and Kamala lost. > > Biden won. > > All 3 were about establishment as they come.",
+     "entail": 0.0025005644557988746,
+     "contradict": 0.4880698845432446,
+     "sim": 0.3909842041129571
+    },
+    {
+     "text": "> Hillary Clinton and Kamala lost. > > Biden won. > > All 3 were about establishment as they come.",
+     "entail": 0.0004997007155098729,
+     "contradict": 0.9105742029149989,
+     "sim": 0.34826737024950305
+    }
+   ]
+  },
+  {
+   "support": 0.0003659684967374052,
+   "refute": 0.0030560547558988395,
+   "stance": "neutral",
+   "quote": "I didn't like that he let that narcissist egomaniac Kamala Harris campaigned with him during th….",
+   "quoteProb": 0.003827151711440477,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "Good for him. I didn't like that he let that narcissist egomaniac Kamala Harris campaigned with him during th…",
+   "url": "https://www.reddit.com/r/politics/comments/1y2on2r/_/19t0rqreud4g4/",
+   "date": "2026-11-22T13:03:23.000Z",
+   "score": -46,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4369607682451789,
+   "allSents": [
+    {
+     "text": "I didn't like that he let that narcissist egomaniac Kamala Harris campaigned with him during the election but other than that I like what I see from him.",
+     "entail": 0.000371742986616578,
+     "contradict": 0.013137917077872787,
+     "sim": 0.4369607682451789
+    },
+    {
+     "text": "I didn't like that he let that narcissist egomaniac Kamala Harris campaigned with him during th….",
+     "entail": 0.0012358352952984097,
+     "contradict": 0.25734600953740844,
+     "sim": 0.4244614855909209
+    }
+   ]
+  },
+  {
+   "support": 0.00037542292918102887,
+   "refute": 0.18772216849440643,
+   "stance": "neutral",
+   "quote": "If Democrats have another \"it's her turn\", like they did with Hillary Clinton, or just appoint as happened when Kamala Harris, Republicans will win.",
+   "quoteProb": 0.2502962246592086,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "If Democrats have a real election, Republicans will lose. If Democrats have another \"it's her turn\", like the…",
+   "url": "https://www.reddit.com/r/politics/comments/1y28tkm/_/19sznxdb51ntw/",
+   "date": "2026-11-21T22:10:42.000Z",
+   "score": 1,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5019766792132218,
+   "allSents": [
+    {
+     "text": "If Democrats have another \"it's her turn\", like they did with Hillary Clinton, or just appoint as happened when Kamala Harris, Republicans will win.",
+     "entail": 0.0008674138402196192,
+     "contradict": 0.9159783992037057,
+     "sim": 0.5019766792132218
+    }
+   ]
+  },
+  {
+   "support": 0.002206663254061234,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "So why couldn't Nixon win because of Trump and why did she need Schumer involved if a race can be won without him Biden and Kamala were the party leaders in 2024, and most incumbents around the world lost their races regardless of party affiliation.",
+   "quoteProb": 0.002942217672081645,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "So why couldn't Nixon win because of Trump and why did she need Schumer involved if a race can be won without…",
+   "url": "https://www.reddit.com/r/politics/comments/1y1vzsv/_/19szhfqx2vco3/",
+   "date": "2026-11-21T19:45:12.000Z",
+   "score": 2,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4136958195748493,
+   "allSents": [
+    {
+     "text": "So why couldn't Nixon win because of Trump and why did she need Schumer involved if a race can be won without him Biden and Kamala were the party leaders in 2024, and most incumbents around the world lost their races regardless of party affiliation.",
+     "entail": 0.009057291544045238,
+     "contradict": 0.8141484470468057,
+     "sim": 0.4136958195748493
+    }
+   ]
+  },
+  {
+   "support": 0.0004942570299973983,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "If Kamala didnt take over, all that money is lost, and might as well concede then.",
+   "quoteProb": 0.0006590093733298645,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/politics",
+   "title": "I largely dont blame Harris. Like it or not, American politics runs on money. Biden decided to run again, too…",
+   "url": "https://www.reddit.com/r/politics/comments/1y1wpke/_/19szgp9k8zrmo/",
+   "date": "2026-11-21T19:28:42.000Z",
+   "score": 3,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.3761093810514905,
+   "allSents": [
+    {
+     "text": "If Kamala didnt take over, all that money is lost, and might as well concede then.",
+     "entail": 0.0030305499463910766,
+     "contradict": 0.05645284225483046,
+     "sim": 0.3761093810514905
+    }
+   ]
+  }
+ ]
+}

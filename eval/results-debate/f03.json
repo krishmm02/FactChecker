@@ -1,0 +1,2682 @@
+{
+ "id": "f03",
+ "claim": "Do COVID-19 vaccines contain microchips?",
+ "label": false,
+ "ms": 31585,
+ "verdict": "MOSTLY_FALSE",
+ "truth_score": 34,
+ "confidence": 33,
+ "counts": {
+  "read": 32,
+  "words": 22691,
+  "sentences": 226,
+  "supports": 3,
+  "refutes": 9,
+  "neutral": 41
+ },
+ "statement": "COVID-19 vaccines contain microchips",
+ "units": [
+  {
+   "support": 0.0004910613045690314,
+   "refute": 0.00212241237983182,
+   "stance": "neutral",
+   "quote": "Many countries face the massive challenge of producing or securing enough vaccines to immunise all their citizens.Generally, wealthier countries that could afford to make advanced purchase agreements with vaccine producers — or who could manufacture a vaccine domestically — have been the first to start COVID-19 vaccinations.Unfortunately, partial vaccination of the world’s population won’t achieve herd immunity.",
+   "quoteProb": 0.002260311684532549,
+   "supQuote": "Many countries face the massive challenge of producing or securing enough vaccines to immunise all their citizens.Generally, wealthier countries that could afford to make advanced purchase agreements with vaccine producers — or who could manufacture a vaccine domestically — have been the first to start COVID-19 vaccinations.Unfortunately, partial vaccination of the world’s population won’t achieve herd immunity.",
+   "refQuote": "Many countries face the massive challenge of producing or securing enough vaccines to immunise all their citizens.Generally, wealthier countries that could afford to make advanced purchase agreements with vaccine producers — or who could manufacture a vaccine domestically — have been the first to start COVID-19 vaccinations.Unfortunately, partial vaccination of the world’s population won’t achieve herd immunity.",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "downtoearth.org.in",
+   "title": "Are vaccines already helping contain COVID-19? Early signs say yes, but mutations will be challenging",
+   "url": "https://www.downtoearth.org.in/health/are-vaccines-already-helping-contain-covid-19-early-signs-say-yes-but-mutations-will-be-challenging-75490",
+   "date": "Wed, 10 Feb 2021 14:43:00 GMT",
+   "words": 1076,
+   "maxSim": 0.6730845777307274,
+   "allSents": [
+    {
+     "text": "Are vaccines already helping contain COVID-19? Early signs say yes, but mutations will be challenging",
+     "entail": 0.0003701741581220751,
+     "contradict": 0.002025466523149002,
+     "sim": 0.6730845777307274
+    },
+    {
+     "text": "Many countries face the massive challenge of producing or securing enough vaccines to immunise all their citizens.Generally, wealthier countries that could afford to make advanced purchase agreements with vaccine producers — or who could manufacture a vaccine domestically — have been the first to start COVID-19 vaccinations.Unfortunately, partial vaccination of the world’s population won’t achieve herd immunity.",
+     "entail": 0.0006061241894647532,
+     "contradict": 0.0036295362000908046,
+     "sim": 0.6068264891097656
+    },
+    {
+     "text": "A team of Israeli researchers found larger falls in infections and hospitalisations after the vaccinations than occurred during previous lockdowns.Only 0.07 per cent of the 750,000 over-60s vaccinated tested positive for COVID-19, according to Israeli Ministry of Health data released last week.",
+     "entail": 0.0003472905907669599,
+     "contradict": 0.0038718692741710418,
+     "sim": 0.5192624763806493
+    },
+    {
+     "text": "The chance of testing positive for COVID-19 two weeks after receiving the first dose was 33 per cent lower than in those not vaccinated.The UK is also showing positive signsThe UK has administered 19.4 doses per 100 people.",
+     "entail": 0.0005910511720148429,
+     "contradict": 0.013417275644411463,
+     "sim": 0.4437183258238323
+    },
+    {
+     "text": "One modelling study suggests if high-income countries exclusively acquire the first two billion doses without regard for vaccine equity, the number of COVID-19 deaths could double worldwide.2.",
+     "entail": 0.0006391133068313399,
+     "contradict": 0.012479707779723436,
+     "sim": 0.4387744124084546
+    },
+    {
+     "text": "Vaccine effectiveness and virus mutationThe effectiveness of vaccines can be hindered by mutations of the virus.",
+     "entail": 0.0010416975662876377,
+     "contradict": 0.012899095898842366,
+     "sim": 0.4108455506117463
+    },
+    {
+     "text": "We also need to allow a range of health professions such as medical students, public health officials and pharmacists to administer doses to help speed up the process.And once vaccines have been administered, it’s crucial we monitor efficacy and report on any adverse effects, which will require additional resources.3.",
+     "entail": 0.00029325238047128683,
+     "contradict": 0.0030352939099291057,
+     "sim": 0.360677654010498
+    }
+   ]
+  },
+  {
+   "support": 0.002626633262133799,
+   "refute": 0.3407491507646251,
+   "stance": "neutral",
+   "quote": "Depending on the vaccine type, most COVID-19 vaccines contain an inactive/ dead or a similar prototype of the actual spike protein, which then trains the body to recognize and fight future infections and builds a strong immune response.",
+   "quoteProb": 0.41081702659021185,
+   "supQuote": "Depending on the vaccine type, most COVID-19 vaccines contain an inactive/ dead or a similar prototype of the actual spike protein, which then trains the body to recognize and fight future infections and builds a strong immune response.",
+   "refQuote": "Depending on the vaccine type, most COVID-19 vaccines contain an inactive/ dead or a similar prototype of the actual spike protein, which then trains the body to recognize and fight future infections and builds a strong immune response.",
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Coronavirus vaccine: Can COVID-19 vaccines lead to 'vaccine shedding'? Could your side-effects be contagious?",
+   "url": "https://timesofindia.indiatimes.com/life-style/health-fitness/health-news/coronavirus-vaccine-side-effects-can-covid-19-vaccines-lead-to-vaccine-shedding-could-your-side-effects-be-contagious/photostory/84606727.cms",
+   "date": "Wed, 21 Jul 2021 00:31:00 GMT",
+   "words": 854,
+   "maxSim": 0.688442035147407,
+   "allSents": [
+    {
+     "text": "Depending on the vaccine type, most COVID-19 vaccines contain an inactive/ dead or a similar prototype of the actual spike protein, which then trains the body to recognize and fight future infections and builds a strong immune response.",
+     "entail": 0.0028064557375543837,
+     "contradict": 0.4591125525828589,
+     "sim": 0.688442035147407
+    },
+    {
+     "text": "Thus, with no chances of a live virus, or even fragments of the spike protein present in the virus, there is no way viral shedding could be expected with COVID-19 vaccines right now.",
+     "entail": 0.0017506854564011002,
+     "contradict": 0.018687082158739696,
+     "sim": 0.6326294241062358
+    },
+    {
+     "text": "3/6Can the shedding happen with COVID-19 vaccines?Coming to the pivotal question, there's no actual link to prove that getting a COVID-19 vaccine can make it possible for you to spread the infection, and neither does it support the way COVID-19 vaccines are made.None of the COVID-19 vaccines approved for use anywhere in the world contains a weak or live version of the SARS-COV-2 virus.",
+     "entail": 0.0025936181331775257,
+     "contradict": 0.2422654475257165,
+     "sim": 0.5816559744129512
+    },
+    {
+     "text": "Newslifestylehealth-fitnesshealth-newsCoronavirus vaccine: Can COVID-19 vaccines lead to 'vaccine shedding'?",
+     "entail": 0.0010834795623103884,
+     "contradict": 0.009559711279628326,
+     "sim": 0.5674660120529624
+    },
+    {
+     "text": "Coronavirus vaccine: Can COVID-19 vaccines lead to 'vaccine shedding'? Could your side-effects be contagious?",
+     "entail": 0.0010869641402335341,
+     "contradict": 0.0100425756096882,
+     "sim": 0.5566966462762255
+    },
+    {
+     "text": "Thus, there is no way that the COVID-19 vaccine actually gives you the disease, or could possibly make you test positive (unless you are truly infected)More so, since the vaccine is administered at the site of injection, there is zero possibility of viral fragments present via oral or respiratory secretions, the most common routes for transmissions to take place.",
+     "entail": 0.0011619420627806062,
+     "contradict": 0.021428724750464048,
+     "sim": 0.5407114472067192
+    },
+    {
+     "text": "Some, for example, believe that the side-effects from the COVID-19 vaccines could be contagious, and getting the jab could actually make you 'shed' the viral particles and spread infection.But is there any truth to the matter?",
+     "entail": 0.0008129155963113334,
+     "contradict": 0.005120189867580301,
+     "sim": 0.5002986775456543
+    }
+   ]
+  },
+  {
+   "support": 0.0011652160361974996,
+   "refute": 0.05107228826812516,
+   "stance": "neutral",
+   "quote": "The only COVID-19 vaccines that have received authorized emergency use approvals currently are mRNA vaccines and viral vector vaccines.The mRNA vaccine instructs the cells to make a protein or a piece of coronavirus spike protein so that it can produce an immune response in the body.",
+   "quoteProb": 0.0549613883947304,
+   "supQuote": "The only COVID-19 vaccines that have received authorized emergency use approvals currently are mRNA vaccines and viral vector vaccines.The mRNA vaccine instructs the cells to make a protein or a piece of coronavirus spike protein so that it can produce an immune response in the body.",
+   "refQuote": "The only COVID-19 vaccines that have received authorized emergency use approvals currently are mRNA vaccines and viral vector vaccines.The mRNA vaccine instructs the cells to make a protein or a piece of coronavirus spike protein so that it can produce an immune response in the body.",
+   "read": true,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Coronavirus: What is \"Vaccine Shedding\" and do COVID vaccines pose any risks? All you need to know",
+   "url": "https://timesofindia.indiatimes.com/life-style/health-fitness/health-news/coronavirus-what-is-vaccine-shedding-and-do-covid-vaccines-pose-any-risks-all-you-need-to-know/photostory/85395429.cms",
+   "date": "Wed, 18 Aug 2021 01:35:00 GMT",
+   "words": 700,
+   "maxSim": 0.641212856711342,
+   "allSents": [
+    {
+     "text": "The only COVID-19 vaccines that have received authorized emergency use approvals currently are mRNA vaccines and viral vector vaccines.The mRNA vaccine instructs the cells to make a protein or a piece of coronavirus spike protein so that it can produce an immune response in the body.",
+     "entail": 0.001196310476994184,
+     "contradict": 0.07453642958887628,
+     "sim": 0.641212856711342
+    },
+    {
+     "text": "1/5Is 'vaccine shedding' possible in COVID-19 vaccines?Myths and misconceptions around coronavirus vaccines have been circulating in and around the world, leading to vaccine hesitancy and an increase in the number of COVID-19 cases.",
+     "entail": 0.0006779423698225308,
+     "contradict": 0.009486563977000996,
+     "sim": 0.5805356569943164
+    },
+    {
+     "text": "While these vaccines can shed, due to their weakened state, they cannot cause any disease.Read more: Coronavirus: Which COVID-19 vaccine guarantees the most protection against breakthrough cases?3/5Types of vaccinesApart from the live-attenuated vaccines, there are many other types of vaccines that are still in use.",
+     "entail": 0.0005463789133406879,
+     "contradict": 0.0060849544839657295,
+     "sim": 0.5510400840755023
+    },
+    {
+     "text": "Coronavirus: What is \"Vaccine Shedding\" and do COVID vaccines pose any risks? All you need to know",
+     "entail": 0.0014411066822097873,
+     "contradict": 0.020516332101562618,
+     "sim": 0.44569613036705436
+    },
+    {
+     "text": "Only after getting a certain type of vaccine called a live-attenuated vaccine can a person shed viral components.Live-attenuated vaccines contain a weakened version of a pathogen that causes an illness, which needs to duplicate and multiply in order to trigger an immune response in the body.",
+     "entail": 0.0028955690462102754,
+     "contradict": 0.03474994337297211,
+     "sim": 0.44046044079042923
+    },
+    {
+     "text": "This in turn causes some side-effects and in some cases even triggers adverse reactions.After receiving a certain type of vaccine, you may have heard of something called 'vaccine shedding', where vaccinated individuals shed vaccine components.While possible, it does not occur in anyone who has received any of the COVID vaccines manufactured so far.",
+     "entail": 0.0015136266745917576,
+     "contradict": 0.06672666634340012,
+     "sim": 0.43647723924728987
+    },
+    {
+     "text": "This will in turn create antibodies needed to battle the deadly SARs-COV-2 virus.Viral vector vaccines use a modified version of a different virus i.e. adenovirus that tells the cells to make coronavirus spike protein.Both these vaccines in their own way instruct the cells to create spike proteins, which in no way can lead to viral shedding.",
+     "entail": 0.0005568698677109299,
+     "contradict": 0.9684020261942374,
+     "sim": 0.43220721977725574
+    }
+   ]
+  },
+  {
+   "support": 0.0001803589654631015,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Containing coronavirus could take 4-5 years, vaccine not a guaranty: WHO scientist's reality check",
+   "quoteProb": 0.00024047862061746868,
+   "supQuote": "Containing coronavirus could take 4-5 years, vaccine not a guaranty: WHO scientist's reality check",
+   "refQuote": "Containing coronavirus could take 4-5 years, vaccine not a guaranty: WHO scientist's reality check",
+   "read": true,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "Containing coronavirus could take 4-5 years, vaccine not a guaranty: WHO scientist's reality check",
+   "url": "https://www.indiatvnews.com/news/world/containing-coronavirus-could-take-4-5-years-vaccine-now-a-guaranty-who-soumya-swaminathan-617302",
+   "date": "Thu, 14 May 2020 22:55:00 GMT",
+   "words": 295,
+   "maxSim": 0.37655396649892164,
+   "allSents": [
+    {
+     "text": "Containing coronavirus could take 4-5 years, vaccine not a guaranty: WHO scientist's reality check",
+     "entail": 0.0010994533799538607,
+     "contradict": 0.024862199514623866,
+     "sim": 0.37655396649892164
+    }
+   ]
+  },
+  {
+   "support": 0.005050391976987218,
+   "refute": 0.3262520702086049,
+   "stance": "neutral",
+   "quote": "The Novavax Covid-19 vaccine contains purified protein antigen and can neither replicate, nor can it cause Covid-19.",
+   "quoteProb": 0.427903175534619,
+   "supQuote": "Novavax expands agreement with SK bioscience to manufacture Covid-19 vaccine containing Omicron variant and manufacture the vaccine in prefilled syringes",
+   "refQuote": "The Novavax Covid-19 vaccine contains purified protein antigen and can neither replicate, nor can it cause Covid-19.",
+   "read": true,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Pharmabiz",
+   "title": "Novavax expands agreement with SK bioscience to manufacture Covid-19 vaccine containing Omicron variant and manufacture the vaccine in prefilled syringes",
+   "url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=152105&sid=2",
+   "date": "Thu, 21 Jul 2022 09:00:00 GMT",
+   "words": 1073,
+   "maxSim": 0.5568415268742185,
+   "allSents": [
+    {
+     "text": "The Novavax Covid-19 vaccine contains purified protein antigen and can neither replicate, nor can it cause Covid-19.",
+     "entail": 0.002205840053723887,
+     "contradict": 0.9380993883412395,
+     "sim": 0.5568415268742185
+    },
+    {
+     "text": "Novavax expands agreement with SK bioscience to manufacture Covid-19 vaccine containing Omicron variant and manufacture the vaccine in prefilled syringes",
+     "entail": 0.009131000420172418,
+     "contradict": 0.05441090882640296,
+     "sim": 0.5374328164514727
+    },
+    {
+     "text": "\"We are accelerating our clinical program evaluating an Omicron BA.5 component to our vaccine and look forward to continuing to work with SK bioscience as an important manufacturing partner.\"In addition, the companies have signed an agreement to manufacture and supply the Novavax Covid-19 vaccine in a prefilled syringe.",
+     "entail": 0.0009452118563426709,
+     "contradict": 0.010236021309086971,
+     "sim": 0.5141999701430233
+    },
+    {
+     "text": "PREVENT-19 (the?PRE-fusion protein subunit?Vaccine?Efficacy?Novavax?Trial | Covid-19) is a 2:1 randomized, placebo-controlled, observer-blinded trial to evaluate the efficacy, safety, and immunogenicity of the Novavax Covid-19 vaccine with Matrix-M adjuvant in 29,960 participants 18 years of age and over in 119 locations in?the US?and?Mexico.",
+     "entail": 0.0013225451225108258,
+     "contradict": 0.01547075649485156,
+     "sim": 0.5107849379583292
+    },
+    {
+     "text": "The Novavax Covid-19 vaccine is packaged as a ready-to-use liquid formulation in a vial containing ten doses.",
+     "entail": 0.0016914318217257102,
+     "contradict": 0.05047185306748997,
+     "sim": 0.5086255845517377
+    },
+    {
+     "text": "In the trial, the Novavax Covid-19 vaccine achieved 90.4% efficacy overall.",
+     "entail": 0.00033049901717339703,
+     "contradict": 0.0028004979214963435,
+     "sim": 0.5027423252722631
+    },
+    {
+     "text": "Novavax has established partnerships for the manufacture, commercialization, and distribution of its Covid-19 vaccine worldwide.",
+     "entail": 0.0005112890728106089,
+     "contradict": 0.0024386506888670646,
+     "sim": 0.4691045528389346
+    }
+   ]
+  },
+  {
+   "support": 0.0011464153627692316,
+   "refute": 0.015321600970660827,
+   "stance": "neutral",
+   "quote": "Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?The Drugs Controller General of India (DCGI) on Sunday approved Oxford Covid-19 vaccine Covishield, manufactured by the Serum Institute, and Covaxin developed by Bharat Biotech for restricted emergency use in the country.With India gearing up to roll out the COVID-19 vaccine, the Union Health Ministry has released a set of frequently asked questions (FAQs) on the vaccines.",
+   "quoteProb": 0.019198869855975062,
+   "supQuote": "Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?The Drugs Controller General of India (DCGI) on Sunday approved Oxford Covid-19 vaccine Covishield, manufactured by the Serum Institute, and Covaxin developed by Bharat Biotech for restricted emergency use in the country.With India gearing up to roll out the COVID-19 vaccine, the Union Health Ministry has released a set of frequently asked questions (FAQs) on the vaccines.",
+   "refQuote": "Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?The Drugs Controller General of India (DCGI) on Sunday approved Oxford Covid-19 vaccine Covishield, manufactured by the Serum Institute, and Covaxin developed by Bharat Biotech for restricted emergency use in the country.With India gearing up to roll out the COVID-19 vaccine, the Union Health Ministry has released a set of frequently asked questions (FAQs) on the vaccines.",
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Is it Mandatory to Take Covid-19 Vaccine? Health Ministry Releases FAQs On Approved Vaccines",
+   "url": "https://www.news18.com/news/india/is-it-mandatory-to-take-covid-19-vaccine-health-ministry-releases-faqs-on-approved-vaccines-3244217.html",
+   "date": "Mon, 04 Jan 2021 00:14:00 GMT",
+   "words": 814,
+   "maxSim": 0.6233606477168009,
+   "allSents": [
+    {
+     "text": "Is it Mandatory to Take Covid-19 Vaccine? Health Ministry Releases FAQs On Approved Vaccines",
+     "entail": 0.0005937776141246759,
+     "contradict": 0.005150877765459166,
+     "sim": 0.6233606477168009
+    },
+    {
+     "text": "Can Those taking medicines for Cancer, Diabetes take the COVID-19 vaccine?",
+     "entail": 0.001293625894116494,
+     "contradict": 0.012523431086572733,
+     "sim": 0.5794186055097358
+    },
+    {
+     "text": "Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?The Drugs Controller General of India (DCGI) on Sunday approved Oxford Covid-19 vaccine Covishield, manufactured by the Serum Institute, and Covaxin developed by Bharat Biotech for restricted emergency use in the country.With India gearing up to roll out the COVID-19 vaccine, the Union Health Ministry has released a set of frequently asked questions (FAQs) on the vaccines.",
+     "entail": 0.001883074620013095,
+     "contradict": 0.044264627125957155,
+     "sim": 0.5501188179085553
+    },
+    {
+     "text": "News india Is it Mandatory to Take Covid-19 Vaccine?",
+     "entail": 0.0006196778014370021,
+     "contradict": 0.010745110473165363,
+     "sim": 0.5336443568295054
+    },
+    {
+     "text": "States have been asked to start making arrangements to deal with any Covid-19 vaccine-related side-effects.Q.",
+     "entail": 0.0005935324422786325,
+     "contradict": 0.010142935885319474,
+     "sim": 0.529133914177411
+    },
+    {
+     "text": "They need to get COVID-19 vaccination.Q.Will the family of healthcare providers/frontline workers be given the vaccine?",
+     "entail": 0.0003624055442297162,
+     "contradict": 0.004790116732260345,
+     "sim": 0.5246433686623146
+    },
+    {
+     "text": "However, it is advisable to receive the complete schedule of Covid-19 vaccine for protecting self against this disease and also to limit the spread of this disease to the close contacts including family members, friends, relatives and co-workers.Q.Is it necessary for a COVID-19 recovered person to take the vaccine?",
+     "entail": 0.0006016924122458484,
+     "contradict": 0.014440859699030384,
+     "sim": 0.5200387030767885
+    }
+   ]
+  },
+  {
+   "support": 0.0009752727626787753,
+   "refute": 0.020513807756568043,
+   "stance": "neutral",
+   "quote": "When it comes to Covid-19 vaccines, misinformation is on the rise resulting in vaccine hesitancy.Clarifying the use of calf serum, the Union Health Ministry said, \"Newborn Calf Serum is used only for the preparation/ growth of Vero cells.",
+   "quoteProb": 0.027351743675424058,
+   "supQuote": "When it comes to Covid-19 vaccines, misinformation is on the rise resulting in vaccine hesitancy.Clarifying the use of calf serum, the Union Health Ministry said, \"Newborn Calf Serum is used only for the preparation/ growth of Vero cells.",
+   "refQuote": "When it comes to Covid-19 vaccines, misinformation is on the rise resulting in vaccine hesitancy.Clarifying the use of calf serum, the Union Health Ministry said, \"Newborn Calf Serum is used only for the preparation/ growth of Vero cells.",
+   "read": true,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Covaxin vaccine does not contain newborn calf serum: Govt busts myth",
+   "url": "https://www.livemint.com/news/india/covaxin-vaccine-does-not-contain-newborn-calf-serum-govt-busts-myth-11623829203180.html",
+   "date": "Wed, 16 Jun 2021 01:08:00 GMT",
+   "words": 294,
+   "maxSim": 0.5329507666050286,
+   "allSents": [
+    {
+     "text": "When it comes to Covid-19 vaccines, misinformation is on the rise resulting in vaccine hesitancy.Clarifying the use of calf serum, the Union Health Ministry said, \"Newborn Calf Serum is used only for the preparation/ growth of Vero cells.",
+     "entail": 0.0025609288211395527,
+     "contradict": 0.07264690049710476,
+     "sim": 0.5329507666050286
+    },
+    {
+     "text": "Covaxin vaccine does not contain newborn calf serum: Govt busts myth",
+     "entail": 0.006855000060841931,
+     "contradict": 0.046194789141722786,
+     "sim": 0.37088627944879715
+    },
+    {
+     "text": "The government has said that the facts have been twisted and misrepresented in these posts.\"The final vaccine (COVAXIN) does not contain newborn calf serum at all and the calf serum is not an ingredient of the final vaccine product,\" Union Health Ministry said.The reports of \"newborn calf serum\" in the vaccine making process come amid several conspiracy theories.",
+     "entail": 0.002217504184421258,
+     "contradict": 0.04009648637619709,
+     "sim": 0.3515064210073824
+    },
+    {
+     "text": "'The final vaccine (COVAXIN) does not contain newborn calf serum at all and the calf serum is not an ingredient of the final vaccine product,' Union Health Ministry saidPeople register their names to receive COVAXIN, coronavirus vaccine at a free camp.(AP)There have been some social media posts regarding the composition of the COVAXIN vaccine where it has been suggested that the COVAXIN vaccine contains the newborn calf serum.",
+     "entail": 0.0034895907422095676,
+     "contradict": 0.014328103038411238,
+     "sim": 0.34438528144969366
+    }
+   ]
+  },
+  {
+   "support": 0.0012215260800638016,
+   "refute": 0.043701071608706406,
+   "stance": "neutral",
+   "quote": "Researchers aren’t checking whether would-be volunteers already had a mild case of COVID-19 before deciding if they’re eligible.",
+   "quoteProb": 0.05587135280883369,
+   "supQuote": "There’s no chance participants could get infected from the shots because they don’t contain the coronavirus itself.",
+   "refQuote": "Researchers aren’t checking whether would-be volunteers already had a mild case of COVID-19 before deciding if they’re eligible.",
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Coronavirus Vaccine Test Opens as US Volunteer Gets First Shot. And the Wait Begins",
+   "url": "https://www.news18.com/news/world/coronavirus-vaccine-test-opens-as-us-volunteer-gets-first-shot-and-the-wait-begins-2538889.html",
+   "date": "Mon, 16 Mar 2020 10:39:00 GMT",
+   "words": 1146,
+   "maxSim": 0.5456438879326049,
+   "allSents": [
+    {
+     "text": "Dozens of research groups around the world are racing to create a vaccine against COVID-19.",
+     "entail": 0.0005333512763715894,
+     "contradict": 0.017168112496283226,
+     "sim": 0.5456438879326049
+    },
+    {
+     "text": "And the Wait BeginsAgency:Associated PressLast Updated:March 18, 2020, 10:41 ISTWith a careful jab in a healthy volunteer’s arm, scientists at the Kaiser Permanente Washington Research Institute in Seattle begin an anxiously awaited first-stage study of a potential COVID-19 vaccine developed in record time after the new virus exploded from China and fanned across the globe.",
+     "entail": 0.0004386154513272858,
+     "contradict": 0.013894077669414235,
+     "sim": 0.5257791259172747
+    },
+    {
+     "text": "The Seattle research institute is part of a government network of centers that test all kinds of vaccines, and was chosen for the coronavirus vaccine study before COVID-19 began spreading widely in Washington state.",
+     "entail": 0.0005145488647761716,
+     "contradict": 0.014745757573309495,
+     "sim": 0.48969919200718415
+    },
+    {
+     "text": "Researchers aren’t checking whether would-be volunteers already had a mild case of COVID-19 before deciding if they’re eligible.",
+     "entail": 0.0011410801291487785,
+     "contradict": 0.9414233376811669,
+     "sim": 0.43780432369983024
+    },
+    {
+     "text": "COVID-19 has upended the world’s social and economic fabric since China first identified the virus in January, with regions shuttering schools and businesses, restricting travel, cancelling entertainment and sporting events, and encouraging people to stay away from each other.",
+     "entail": 0.00034683901248196955,
+     "contradict": 0.03978072657608032,
+     "sim": 0.43688086447852803
+    },
+    {
+     "text": "There’s no chance participants could get infected from the shots because they don’t contain the coronavirus itself.",
+     "entail": 0.0038600584910408464,
+     "contradict": 0.15200483489665204,
+     "sim": 0.4340990678603189
+    },
+    {
+     "text": "But because vaccines are given to millions of healthy people, it takes time to test them in large enough numbers to spot an uncommon side effect, cautioned Dr.",
+     "entail": 0.00029317358848461817,
+     "contradict": 0.008429091453023427,
+     "sim": 0.35656189800139343
+    }
+   ]
+  },
+  {
+   "support": 0.0002643328948332954,
+   "refute": 0.0018225680129184104,
+   "stance": "neutral",
+   "quote": "In India, the foundation has entered into a partnership with the Serum Institute to accelerate the manufacturing and delivery of COVID-19 vaccines.",
+   "quoteProb": 0.0018606659360645016,
+   "supQuote": "India’s Role in Production of COVID-19 Vaccine Critical in Containing Pandemic: Bill Gates",
+   "refQuote": "In India, the foundation has entered into a partnership with the Serum Institute to accelerate the manufacturing and delivery of COVID-19 vaccines.",
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "India’s Role in Production of COVID-19 Vaccine Critical in Containing Pandemic: Bill Gates",
+   "url": "https://www.india.com/news/india/indias-role-in-production-of-covid-19-vaccine-critical-in-containing-pandemic-bill-gates-4141962/",
+   "date": "Tue, 15 Sep 2020 02:46:00 GMT",
+   "words": 929,
+   "maxSim": 0.5315931791524892,
+   "allSents": [
+    {
+     "text": "India’s Role in Production of COVID-19 Vaccine Critical in Containing Pandemic: Bill Gates",
+     "entail": 0.0004084110597211901,
+     "contradict": 0.0045924157456231915,
+     "sim": 0.5315931791524892
+    },
+    {
+     "text": "In India, the foundation has entered into a partnership with the Serum Institute to accelerate the manufacturing and delivery of COVID-19 vaccines.",
+     "entail": 0.0003755903271208898,
+     "contradict": 0.005083817722892255,
+     "sim": 0.5297993301974215
+    },
+    {
+     "text": "Gates also said that the foundation has been having “great discussions” with India’s NITI-Aayog, adding the ICMR is looking at the regulatory aspects of the COVID-19 vaccines.",
+     "entail": 0.0004065858609751486,
+     "contradict": 0.0028767731826032446,
+     "sim": 0.4622274750815333
+    },
+    {
+     "text": "The Microsoft co-founder said the world is looking to India for large scale production of COVID-19 vaccine once it is rolled out.",
+     "entail": 0.0004440803020024876,
+     "contradict": 0.004489781321819065,
+     "sim": 0.4447566906552539
+    },
+    {
+     "text": "New Delhi: Billionaire philanthropist Bill Gates has said India’s willingness to play a “big role” in manufacturing COVID-19 vaccine and allow it to supply to other developing countries will be a critical part in containing the pandemic globally.",
+     "entail": 0.0004591161985023331,
+     "contradict": 0.0018148830503089384,
+     "sim": 0.44266469597618097
+    },
+    {
+     "text": "“We have to remember that even once a vaccine is approved, the bar for that vaccine in terms of the effectiveness was set as 50 per cent, and so we still may want to continue with other vaccines to get higher effectiveness,” he said.",
+     "entail": 0.0004798133818107749,
+     "contradict": 0.00703524053243619,
+     "sim": 0.36597959549703113
+    },
+    {
+     "text": "He said the focus should be to keep the cost of the vaccines low and it should be ensured that they can be made in very high volume.",
+     "entail": 0.0003592788869062388,
+     "contradict": 0.006897121861911955,
+     "sim": 0.3647622973130153
+    }
+   ]
+  },
+  {
+   "support": 0.0004280481874951389,
+   "refute": 0.003304645729368028,
+   "stance": "neutral",
+   "quote": "India needs to vaccinate 70% population to contain COVID-19: Vaccine expert Gagandeep Kang",
+   "quoteProb": 0.004096867674866714,
+   "supQuote": "India needs to vaccinate 70% population to contain COVID-19: Vaccine expert Gagandeep Kang",
+   "refQuote": "India needs to vaccinate 70% population to contain COVID-19: Vaccine expert Gagandeep Kang",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "India needs to vaccinate 70% population to contain COVID-19: Vaccine expert Gagandeep Kang",
+   "url": "https://www.moneycontrol.com/news/trends/health-trends/india-needs-to-vaccinate-70-population-to-contain-covid-19-vaccine-expert-gagandeep-kang-6283991.html",
+   "date": "Tue, 29 Dec 2020 19:50:00 GMT",
+   "words": 439,
+   "maxSim": 0.5547974164353292,
+   "allSents": [
+    {
+     "text": "India needs to vaccinate 70% population to contain COVID-19: Vaccine expert Gagandeep Kang",
+     "entail": 0.0006582440574823531,
+     "contradict": 0.009117832781681478,
+     "sim": 0.5547974164353292
+    },
+    {
+     "text": "Speaking about building the public's trust in COVID-19 vaccines, the expert said that it is important to communicate the value of vaccination.",
+     "entail": 0.00043080145515543214,
+     "contradict": 0.002700293136871783,
+     "sim": 0.5230976837515141
+    },
+    {
+     "text": "December 30, 2020 / 09:20 IST Gagandeep Kang To slow the spread of COVID-19 and decrease transmission, India needs to vaccinate at least 70 percent of the population, said Gagandeep Kang, professor of Microbiology at the Christian Medical College.",
+     "entail": 0.00033585029697067326,
+     "contradict": 0.00657995430752342,
+     "sim": 0.4293985668015986
+    },
+    {
+     "text": "Given the size of our population, I think in a reasonably optimistic scenario, it will take until the end of 2021, the beginning of 2022, for people who are not prioritised to get the vaccines,\" Kang said.",
+     "entail": 0.00042697140241839445,
+     "contradict": 0.006997033986430503,
+     "sim": 0.34403305788808514
+    },
+    {
+     "text": "\"Information about the vaccines and the vaccination process should be shared early and often.",
+     "entail": 0.0006508561091320967,
+     "contradict": 0.0031524086403567795,
+     "sim": 0.33728523338887334
+    }
+   ]
+  },
+  {
+   "support": 0.00009104448844407512,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Study ties COVID vaccine conspiracy theories to distrust of government, mainstream media.",
+   "quoteProb": 0.00012139265125876684,
+   "supQuote": "Study ties COVID vaccine conspiracy theories to distrust of government, mainstream media.",
+   "refQuote": "Study ties COVID vaccine conspiracy theories to distrust of government, mainstream media.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CIDRAP",
+   "title": "Study ties COVID vaccine conspiracy theories to distrust of government, mainstream media",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ2RCTmN6ck5BS1Z6VXZkZUZCcVBqdWJuN081STI4aE1GYjdjRFBhQXY1Y0JHSXVBTVBfdmNaN1V0UU5maFNydVZ6Wmg4QU82bUpBNFB0OExiU1VVZXBNNWpzaUIwS1lwT3dTbWRDM0ZOeHpWU09RbElaZllWUTNkaHUyQkt0c1JQdFRLR0psNk95YlFUMzJVUEZmeWlfeHdfbEN3MkVoOVdfQUx5TTBJb0Y3blJ4LUdV?oc=5",
+   "date": "Tue, 11 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3883808820650903,
+   "allSents": [
+    {
+     "text": "Study ties COVID vaccine conspiracy theories to distrust of government, mainstream media.",
+     "entail": 0.0008012182979662476,
+     "contradict": 0.03190884480473215,
+     "sim": 0.3883808820650903
+    }
+   ]
+  },
+  {
+   "support": 0.0013150457294927485,
+   "refute": 0.3113874057294296,
+   "stance": "neutral",
+   "quote": "Fact Check: Does the mRNA Dengue Vaccine Contain AI or Microchips?.",
+   "quoteProb": 0.41518320763923944,
+   "supQuote": "Fact Check: Does the mRNA Dengue Vaccine Contain AI or Microchips?.",
+   "refQuote": "Fact Check: Does the mRNA Dengue Vaccine Contain AI or Microchips?.",
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Tempo.co English",
+   "title": "Fact Check: Does the mRNA Dengue Vaccine Contain AI or Microchips?",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaGJnQTY1MFFtMzVyWEt4RFRZblYtSHE2cE5ZZEpfejQ2dXhvc0ZuS0p4ZjNkZmxreEw1RXlWc0NSZ3FaM0d6WnBWNFdQY1Y1d09jaENLVjdBcEVqeDBYLVdFUWI1MkJ5T0VzekhOcnEyQUQ4NjhGSjNiUVJqekF5amJ6cFJMU2xGcmktUG1xTDBvc2g5NmNwRlhoaTI4QQ?oc=5",
+   "date": "Wed, 26 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5539703981190793,
+   "allSents": [
+    {
+     "text": "Fact Check: Does the mRNA Dengue Vaccine Contain AI or Microchips?.",
+     "entail": 0.002416376127460632,
+     "contradict": 0.9297200280099293,
+     "sim": 0.5539703981190793
+    }
+   ]
+  },
+  {
+   "support": 0.006893786893737113,
+   "refute": 0.12561278049885063,
+   "stance": "neutral",
+   "quote": "Fact Check: COVID-19 Vaccines Don't Contain Fetal Tissue",
+   "quoteProb": 0.1495233772530775,
+   "supQuote": "Fact Check: COVID-19 Vaccines Don't Contain Fetal Tissue",
+   "refQuote": "Fact Check: COVID-19 Vaccines Don't Contain Fetal Tissue",
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NBC 10 Philadelphia",
+   "title": "Fact Check: COVID-19 Vaccines Don't Contain Fetal Tissue",
+   "url": "https://www.nbcphiladelphia.com/news/national-international/fact-check-covid-19-vaccines-dont-contain-fetal-tissue/3288438/?os=qtfT_1",
+   "date": "Thu, 30 Jun 2022 16:59:00 GMT",
+   "words": 1601,
+   "maxSim": 0.7211731903866483,
+   "allSents": [
+    {
+     "text": "Fact Check: COVID-19 Vaccines Don't Contain Fetal Tissue",
+     "entail": 0.00738122091931569,
+     "contradict": 0.1495233772530775,
+     "sim": 0.7211731903866483
+    },
+    {
+     "text": "“Their use in developing COVID-19 vaccines isn’t anything different or special.”",
+     "entail": 0.0006201891070155086,
+     "contradict": 0.0044957676434150586,
+     "sim": 0.6757292455570545
+    },
+    {
+     "text": "Fetal Cell Lines and COVID-19 Vaccines Only one of the U.S.-authorized COVID-19 vaccines is manufactured by growing virus in a fetal cell line.",
+     "entail": 0.00229630971302096,
+     "contradict": 0.07291586172458914,
+     "sim": 0.6416842356181058
+    },
+    {
+     "text": "“They object on religious grounds to all available COVID–19 vaccines because they were developed using cell lines derived from aborted children.”",
+     "entail": 0.005224872163817745,
+     "contradict": 0.03669724821760336,
+     "sim": 0.6390707927384713
+    },
+    {
+     "text": "Despite persistent claims to the contrary, none of the three authorized or approved COVID-19 vaccines contains fetal tissue.",
+     "entail": 0.005919628138067274,
+     "contradict": 0.06719815565112845,
+     "sim": 0.6211383623450298
+    },
+    {
+     "text": "A Centers for Disease Control and Prevention advisory committee on Saturday endorsed Pfizer-BioNTech and Moderna’s Covid-19 vaccines for young children, the last step before Director Dr.",
+     "entail": 0.0002690077744029986,
+     "contradict": 0.003051800733497526,
+     "sim": 0.5671259974551766
+    },
+    {
+     "text": "Numerous religious groups and anti-abortion organizations have said it is not morally objectionable to receive at least some of the available COVID-19 vaccines.",
+     "entail": 0.00047808178631690606,
+     "contradict": 0.008966484267637766,
+     "sim": 0.5637727925258549
+    }
+   ]
+  },
+  {
+   "support": 0.00032452841537695883,
+   "refute": 0.005330035465666912,
+   "stance": "neutral",
+   "quote": "Debunking Myths About COVID-19 Vaccines.",
+   "quoteProb": 0.0058901750902725925,
+   "supQuote": "Millions of doses of lifesaving COVID-19 vaccines have been administered in the United States since December.",
+   "refQuote": "Debunking Myths About COVID-19 Vaccines.",
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "US News Health",
+   "title": "Debunking Myths About COVID-19 Vaccines",
+   "url": "https://health.usnews.com/health-care/for-better/articles/myths-about-covid-19-vaccines",
+   "date": "Wed, 03 Mar 2021 00:29:00 GMT",
+   "words": 0,
+   "maxSim": 0.6608978854276439,
+   "allSents": [
+    {
+     "text": "Debunking Myths About COVID-19 Vaccines.",
+     "entail": 0.00045198002244532017,
+     "contradict": 0.007335276206118999,
+     "sim": 0.6608978854276439
+    },
+    {
+     "text": "Millions of doses of lifesaving COVID-19 vaccines have been administered in the United States since December.",
+     "entail": 0.0003521688714894366,
+     "contradict": 0.004972220572140429,
+     "sim": 0.6402004037571561
+    }
+   ]
+  },
+  {
+   "support": 0.0029686656802905688,
+   "refute": 0.0032680504492800253,
+   "stance": "neutral",
+   "quote": "The other involves highly implausible claims, such as the belief that vaccines contain microchips.",
+   "quoteProb": 0.0036659942738326914,
+   "supQuote": "The other involves highly implausible claims, such as the belief that vaccines contain microchips.",
+   "refQuote": "The other involves highly implausible claims, such as the belief that vaccines contain microchips.",
+   "read": true,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News Medical",
+   "title": "Persistent media skepticism shapes common vaccine conspiracy beliefs",
+   "url": "https://www.news-medical.net/news/20260805/Persistent-media-skepticism-shapes-common-vaccine-conspiracy-beliefs.aspx",
+   "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+   "words": 460,
+   "maxSim": 0.5526445296475924,
+   "allSents": [
+    {
+     "text": "The other involves highly implausible claims, such as the belief that vaccines contain microchips.",
+     "entail": 0.004772008410741414,
+     "contradict": 0.008291320306021905,
+     "sim": 0.5526445296475924
+    },
+    {
+     "text": "By contrast, only a relatively small minority of respondents endorsed highly implausible conspiracy beliefs, such as claims that vaccines contain microchips.",
+     "entail": 0.003818731372600172,
+     "contradict": 0.005394109436039071,
+     "sim": 0.5353602276826518
+    },
+    {
+     "text": "A research team led by Professor Hitoshi Yamamoto of Rissho University analyzed five years of longitudinal panel survey data collected between 2020 and 2024 and examined how vaccine-related conspiracy beliefs were associated with media skepticism during the COVID-19 pandemic.",
+     "entail": 0.001018961985067609,
+     "contradict": 0.01928581500908915,
+     "sim": 0.4294610380146655
+    }
+   ]
+  },
+  {
+   "support": 0.00023313631647857528,
+   "refute": 0.0022297373789504247,
+   "stance": "neutral",
+   "quote": "Describing vaccines in terms of freedom can lead some hesitant older adults to accept COVID shots, study finds.",
+   "quoteProb": 0.0029729831719338996,
+   "supQuote": "Describing vaccines in terms of freedom can lead some hesitant older adults to accept COVID shots, study finds.",
+   "refQuote": "Describing vaccines in terms of freedom can lead some hesitant older adults to accept COVID shots, study finds.",
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CIDRAP",
+   "title": "Describing vaccines in terms of freedom can lead some hesitant older adults to accept COVID shots, study finds",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGpNZ3FVUVMwbGxsQlEza3RFX0ZNYmQ1QUlkWDRreW4tdlBrLW5wTzFQdFpqa2ZpU3hrdHRVUzJaWGVLTUlabzZnRnpHRW85Z3JmUi03SllkdmRnOTNoTndYaFVFMTNDLUlHYWlPdE5JanNFYXZ3eU1rQmhxUmpqaHc1R19HQWhaeDJadlFMZ2QtTWpYTllHdHJ0dGgzSVlVRVhlRVd5QkhWc2RQNEdlNjBKWlZXV3lRd3QtZ0cxUTBzSms0?oc=5",
+   "date": "Thu, 02 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.492977611684304,
+   "allSents": [
+    {
+     "text": "Describing vaccines in terms of freedom can lead some hesitant older adults to accept COVID shots, study finds.",
+     "entail": 0.0005637801542905657,
+     "contradict": 0.012221487261578859,
+     "sim": 0.492977611684304
+    }
+   ]
+  },
+  {
+   "support": 0.00036822678146599904,
+   "refute": 0.00045427700646548884,
+   "stance": "neutral",
+   "quote": "Laredo Animal Care Services offering low-cost vaccines, microchips.",
+   "quoteProb": 0.0006057026752873184,
+   "supQuote": "Laredo Animal Care Services offering low-cost vaccines, microchips.",
+   "refQuote": "Laredo Animal Care Services offering low-cost vaccines, microchips.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Laredo Morning Times",
+   "title": "Laredo Animal Care Services offering low-cost vaccines, microchips",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOelpmODJycWFBa3RDR3diU3JwS29VZnZnNU5hTzBOdVQzUkVlalZBR3hSb0pNb19WNjlnbHF2S2FjYXc0QThqaDdQN3E1TmhIcUczWkdqUWJUNGFjaVNfLXdvb3RDellYWXIyY1g0SU45TjBsVWJMUjdiSDVZUW8wOUVaZ056bHd1dlI2eXNRUEdGeWs?oc=5",
+   "date": "Wed, 13 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4700977093008851,
+   "allSents": [
+    {
+     "text": "Laredo Animal Care Services offering low-cost vaccines, microchips.",
+     "entail": 0.0010102379708133947,
+     "contradict": 0.003627127968962545,
+     "sim": 0.4700977093008851
+    }
+   ]
+  },
+  {
+   "support": 0.4125400803864138,
+   "refute": 0.002936308774424223,
+   "stance": "neutral",
+   "quote": "Hoax posts about microchips in Pfizer-BioNTech Covid-19 vaccine misuse unrelated video.",
+   "quoteProb": 0.5500534405152184,
+   "supQuote": "Hoax posts about microchips in Pfizer-BioNTech Covid-19 vaccine misuse unrelated video.",
+   "refQuote": "Hoax posts about microchips in Pfizer-BioNTech Covid-19 vaccine misuse unrelated video.",
+   "read": false,
+   "aid": "A8",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Hoax posts about microchips in Pfizer-BioNTech Covid-19 vaccine misuse unrelated video",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fOE1XQ0VCM3NGQlJOZmhfMjNFeUJEV3hjMEFGQl95Sno5SGV2bkRkMVYwMGRPZlJkTGE2MWZ1NEtQbXdkUUNOTFdoelRzSWlVZGE2TGhzWQ?oc=5",
+   "date": "Wed, 14 Jul 2021 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7084267403691954,
+   "allSents": [
+    {
+     "text": "Hoax posts about microchips in Pfizer-BioNTech Covid-19 vaccine misuse unrelated video.",
+     "entail": 0.9167557341920307,
+     "contradict": 0.0040721727405242025,
+     "sim": 0.7084267403691954
+    }
+   ]
+  },
+  {
+   "support": 0.0007690705661476209,
+   "refute": 0.5719455734591883,
+   "stance": "refutes",
+   "quote": "COVID-19 Vaccines Don’t Have Patient-Tracking Devices.",
+   "quoteProb": 0.7625940979455843,
+   "supQuote": "COVID-19 Vaccines Don’t Have Patient-Tracking Devices.",
+   "refQuote": "COVID-19 Vaccines Don’t Have Patient-Tracking Devices.",
+   "read": false,
+   "aid": "A18",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "COVID-19 Vaccines Don’t Have Patient-Tracking Devices",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMk9pRkhla0pqSEZ4VkRuTTdMeDA5VS1fOElXVzA2UHprc1lrbDBaRndBQnIzdWtRUGl5UEtibU80T0FXT0FiQkl5R3drVDRvbF84emJiSFRGSVg2dFhPQll2bDJtS3hnNlAzUFRSeVpLcDBFdTduMXVVZWtRTEx3NTZYQ2UxTHZMTkRBRkRNOTY?oc=5",
+   "date": "Tue, 15 Dec 2020 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6519053430037703,
+   "allSents": [
+    {
+     "text": "COVID-19 Vaccines Don’t Have Patient-Tracking Devices.",
+     "entail": 0.0010254274215301612,
+     "contradict": 0.9865155602730368,
+     "sim": 0.6519053430037703
+    }
+   ]
+  },
+  {
+   "support": 0.011135144860393704,
+   "refute": 0.010696933762134136,
+   "stance": "neutral",
+   "quote": "Magnet Videos Refuel Bogus Claim of Vaccine Microchips.",
+   "quoteProb": 0.014846859813858273,
+   "supQuote": "Magnet Videos Refuel Bogus Claim of Vaccine Microchips.",
+   "refQuote": "Magnet Videos Refuel Bogus Claim of Vaccine Microchips.",
+   "read": false,
+   "aid": "A37",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Magnet Videos Refuel Bogus Claim of Vaccine Microchips",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbTJaVWR3QXIwVTNuVHNOcVVLSTFNb0RpQmFxa3pHc0l2cDRucUVXX2JXak1Ebi15X0dETEN0QW5ScWFoaHYtb21mQnpnZ2NaT1Zlbm1sdU1yckxvUUhqaUpyNjRtTy1va05QNGFTU0Q2WXhib3d2ejRMVUVNeWhRLUQtSExtOU1Yd1lYcHdhOGMyN194c1Ita1o5d1VEazg?oc=5",
+   "date": "Fri, 14 May 2021 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5174013384369855,
+   "allSents": [
+    {
+     "text": "Magnet Videos Refuel Bogus Claim of Vaccine Microchips.",
+     "entail": 0.023902341044494478,
+     "contradict": 0.04392930911952339,
+     "sim": 0.5174013384369855
+    }
+   ]
+  },
+  {
+   "support": 0.008370068552503487,
+   "refute": 0.04538626817172367,
+   "stance": "neutral",
+   "quote": "Video of ‘QR code’ detected in arm is not evidence of vaccine microchips.",
+   "quoteProb": 0.060515024228964896,
+   "supQuote": "Video of ‘QR code’ detected in arm is not evidence of vaccine microchips.",
+   "refQuote": "Video of ‘QR code’ detected in arm is not evidence of vaccine microchips.",
+   "read": false,
+   "aid": "A38",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Video of ‘QR code’ detected in arm is not evidence of vaccine microchips",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVGwwemRlQU5zRjJhNUU2UmNOdWlnUWlQU3VXV2Z0bmp6bkFNMDJwZ2lRcTZFUEtBM09naEYzUDhoeU10bkZyN0w0OW9iRUd4WHVwb2ZSdmJIa19LLUttNko5Q0g?oc=5",
+   "date": "Thu, 26 Aug 2021 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5067435442084941,
+   "allSents": [
+    {
+     "text": "Video of ‘QR code’ detected in arm is not evidence of vaccine microchips.",
+     "entail": 0.018893126777536465,
+     "contradict": 0.20928943397855465,
+     "sim": 0.5067435442084941
+    }
+   ]
+  },
+  {
+   "support": 0.0024679281390081733,
+   "refute": 0.00942683323140154,
+   "stance": "neutral",
+   "quote": "Covid-19 vaccines do not make you magnetic.",
+   "quoteProb": 0.012569110975202052,
+   "supQuote": "Covid-19 vaccines do not make you magnetic.",
+   "refQuote": "Covid-19 vaccines do not make you magnetic.",
+   "read": false,
+   "aid": "A26",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Covid-19 vaccines do not make you magnetic",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EYjN2VmM5cHAza19ONnJxWWYzczJlVS0xNXdjcWNoRmhpYkNKczNsNG1XNlJwbXdnX1VKTHJuTlAxM21maWF0OXRCUDBaaDlwTTFCeVlXMFpkMF95TEE?oc=5",
+   "date": "Fri, 14 May 2021 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5897695751452617,
+   "allSents": [
+    {
+     "text": "Covid-19 vaccines do not make you magnetic.",
+     "entail": 0.003974536655984211,
+     "contradict": 0.022210889609249614,
+     "sim": 0.5897695751452617
+    }
+   ]
+  },
+  {
+   "support": 0.08067600488293332,
+   "refute": 0.11029450950447514,
+   "stance": "neutral",
+   "quote": "FDA-Approved ‘Electronic Pill’ Isn't Evidence That COVID-19 Vaccine ‘Microchip’ Conspiracy Is ‘Proven’.",
+   "quoteProb": 0.14705934600596685,
+   "supQuote": "FDA-Approved ‘Electronic Pill’ Isn't Evidence That COVID-19 Vaccine ‘Microchip’ Conspiracy Is ‘Proven’.",
+   "refQuote": "FDA-Approved ‘Electronic Pill’ Isn't Evidence That COVID-19 Vaccine ‘Microchip’ Conspiracy Is ‘Proven’.",
+   "read": false,
+   "aid": "A22",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "FDA-Approved ‘Electronic Pill’ Isn't Evidence That COVID-19 Vaccine ‘Microchip’ Conspiracy Is ‘Proven’",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX3pyY0xpODFrR0JQZlJvdmV6NzRkQ1FKSG93RU1fV1VMYy1OcFRZNVd2Y2xtZl9iSVhhSEJicjJxYU5WMHRIODBhNlNrOFFuRUluNFFnbC1RQVFuVzd0ekxIY3dwOWlMRFhJd0dRUms4N19UTlNqdFQxMk9mOFItbGplTzZWVnBUd0FGRGUwZmNxNE00SVN1Ujk0STJsVVFBUXc4MFcxOWY1ZHdXQklQWFFOZVhvZ1g5UkxiMGdUdEdrYUMyNUFHT3hUZUVleERhbk9OS19RcmtFTkk?oc=5",
+   "date": "Thu, 26 May 2022 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6197889452223968,
+   "allSents": [
+    {
+     "text": "FDA-Approved ‘Electronic Pill’ Isn't Evidence That COVID-19 Vaccine ‘Microchip’ Conspiracy Is ‘Proven’.",
+     "entail": 0.19621692599223214,
+     "contradict": 0.2208220467487825,
+     "sim": 0.6197889452223968
+    }
+   ]
+  },
+  {
+   "support": 0.0018412648455992386,
+   "refute": 0.003927061002901739,
+   "stance": "neutral",
+   "quote": "Getting a Covid-19 vaccine doesn’t mean you can connect to Bluetooth.",
+   "quoteProb": 0.005236081337202318,
+   "supQuote": "Getting a Covid-19 vaccine doesn’t mean you can connect to Bluetooth.",
+   "refQuote": "Getting a Covid-19 vaccine doesn’t mean you can connect to Bluetooth.",
+   "read": false,
+   "aid": "A39",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Getting a Covid-19 vaccine doesn’t mean you can connect to Bluetooth",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5aktEQ2hwSGZwaE1uMFZhNkxfWThRTE1CQzdaLVpjV2xZeTEzTnZONS1UTjVQQ0lJeEdhd1JfRHgwX2FBaXo1SnRxNXAwbmNYY2RfZnB0MDJjbFgxYzI2bUI4NA?oc=5",
+   "date": "Mon, 24 May 2021 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4998323327096731,
+   "allSents": [
+    {
+     "text": "Getting a Covid-19 vaccine doesn’t mean you can connect to Bluetooth.",
+     "entail": 0.004299889393748332,
+     "contradict": 0.019676543924544022,
+     "sim": 0.4998323327096731
+    }
+   ]
+  },
+  {
+   "support": 0.008623324939151428,
+   "refute": 0.0325897970624745,
+   "stance": "neutral",
+   "quote": "Posts falsely claim Covid-19 vaccines contain electronic devices that can activate light bulbs.",
+   "quoteProb": 0.04345306274996601,
+   "supQuote": "Posts falsely claim Covid-19 vaccines contain electronic devices that can activate light bulbs.",
+   "refQuote": "Posts falsely claim Covid-19 vaccines contain electronic devices that can activate light bulbs.",
+   "read": false,
+   "aid": "A19",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Posts falsely claim Covid-19 vaccines contain electronic devices that can activate light bulbs",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSDY3SHh5Zkw0NVJ5NThuSUF4ZkZka293cGJNb204ckVqbVprYVhjMExhQ0lEYVZFNTktSzRpUlhkSE9GRFBtTjh3VEpFbmRTa0dMTjdtSWpLaW8ySnRnMGVHbm54LWJ1ZEx6VTNkMFlONmRpb1ZNOHNwdlBsZXdycTg2ajJaM1czMFdxZ05EWl82RDVFYmhvTWJkWkRRajVpbVBlZnlTbm80bmlyWnFscW1MUmk4Zw?oc=5",
+   "date": "Thu, 17 Jun 2021 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6378973906585841,
+   "allSents": [
+    {
+     "text": "Posts falsely claim Covid-19 vaccines contain electronic devices that can activate light bulbs.",
+     "entail": 0.019849311340216173,
+     "contradict": 0.0598259519565121,
+     "sim": 0.6378973906585841
+    }
+   ]
+  },
+  {
+   "support": 0.0006266144085705752,
+   "refute": 0.6295044531131299,
+   "stance": "refutes",
+   "quote": "Covid-19 vaccines do not contain tracking devices.",
+   "quoteProb": 0.8393392708175065,
+   "supQuote": "Covid-19 vaccines do not contain tracking devices.",
+   "refQuote": "Covid-19 vaccines do not contain tracking devices.",
+   "read": false,
+   "aid": "A11",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Covid-19 vaccines do not contain tracking devices",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS0dJSnJhaE1xVmhPdkZtQ2c3eFduTVhMODJkTG5TNHRPQ1JpX1VHMXpXR1NLSXoybDJneVBGcW5KX09ldENlVVNucHBuRkNiRFRaclM4T05mWWxlVGpBRW9MOXllNXJYWUhYMDFVVDRGc1c4UmNqU3NfRDZfUEQ2VA?oc=5",
+   "date": "Fri, 02 Jul 2021 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6785133950003872,
+   "allSents": [
+    {
+     "text": "Covid-19 vaccines do not contain tracking devices.",
+     "entail": 0.0008354858780941003,
+     "contradict": 0.9740376557465225,
+     "sim": 0.6785133950003872
+    }
+   ]
+  },
+  {
+   "support": 0.0011969123003973672,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Health Sensors Misconstrued as Government Tracking ‘Microchips’.",
+   "quoteProb": 0.0015958830671964895,
+   "supQuote": "Health Sensors Misconstrued as Government Tracking ‘Microchips’.",
+   "refQuote": "Health Sensors Misconstrued as Government Tracking ‘Microchips’.",
+   "read": false,
+   "aid": "A50",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Health Sensors Misconstrued as Government Tracking ‘Microchips’",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEVkQ1VUNXdWVXE0WThkbm4yU2NibjZiODFJSUdWZDVKcmViWmgyZ1k0Q1dQMzlHVWtIQVZvQkRjc2hiZ3V1d2c1bXdRYmZDdDdyM1hZcTc2N0IwVmtTOHM2Qm1WaFB2S3lZUHg3NnNILWRxWXVFSnNQZUhidUJLTERyU3NqR0pCcnVxVlhUOTIyMkd2RGFrNHE1ZEZRVWZZMmg0OUhLNHc?oc=5",
+   "date": "Fri, 27 Aug 2021 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37873801622229264,
+   "allSents": [
+    {
+     "text": "Health Sensors Misconstrued as Government Tracking ‘Microchips’.",
+     "entail": 0.007093893144854589,
+     "contradict": 0.04355586343549486,
+     "sim": 0.37873801622229264
+    }
+   ]
+  },
+  {
+   "support": 0.0006133063329852896,
+   "refute": 0.011324860300372361,
+   "stance": "neutral",
+   "quote": "Flawed experiments fail to prove Covid-19 vaccines contain dangerous substances.",
+   "quoteProb": 0.015099813733829815,
+   "supQuote": "Flawed experiments fail to prove Covid-19 vaccines contain dangerous substances.",
+   "refQuote": "Flawed experiments fail to prove Covid-19 vaccines contain dangerous substances.",
+   "read": false,
+   "aid": "A10",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Flawed experiments fail to prove Covid-19 vaccines contain dangerous substances",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4ta3RsbHRZQ2hNOUgwLXJJZWNSN2hnQlJSM2cxMW5SaGZfU1ZoNXRuMlZkSmJmMi02OFh6Mkk4eG4yYl9uVkZxRGlYbkdqMERnOHYzTEJ0UQ?oc=5",
+   "date": "Fri, 22 Oct 2021 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6811898963923336,
+   "allSents": [
+    {
+     "text": "Flawed experiments fail to prove Covid-19 vaccines contain dangerous substances.",
+     "entail": 0.0008177417773137194,
+     "contradict": 0.017343489096318297,
+     "sim": 0.6811898963923336
+    }
+   ]
+  },
+  {
+   "support": 0.4087891939512527,
+   "refute": 0.04672008608303601,
+   "stance": "neutral",
+   "quote": "This is not the first time Microsoft has been the subject of misinformation linking skin implanted microchips and Covid-19 vaccines.",
+   "quoteProb": 0.5443535585248206,
+   "supQuote": "This is not the first time Microsoft has been the subject of misinformation linking skin implanted microchips and Covid-19 vaccines.",
+   "refQuote": "While Basilashvili suffered some breathing problems at a January 5 ATP Cup match in Sydney, and Kyrgios received a positive Covid-19 test a week prior to the Open, there is no basis for the suggestion that vaccines contributed to their respiratory difficulties.",
+   "read": true,
+   "aid": "A23",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "WRAL",
+   "title": "Fact check: Vaccine-related misinformation about Trudeau, tennis players and microchips swirls on social media",
+   "url": "https://www.wral.com/archive/20122266/",
+   "date": "Mon, 07 Feb 2022 00:17:00 GMT",
+   "words": 969,
+   "maxSim": 0.666539865157078,
+   "allSents": [
+    {
+     "text": "This is not the first time Microsoft has been the subject of misinformation linking skin implanted microchips and Covid-19 vaccines.",
+     "entail": 0.907255930874701,
+     "contradict": 0.006679813504387053,
+     "sim": 0.666539865157078
+    },
+    {
+     "text": "A false claim about Microsoft and microchips A January 16 tweet, which has gained more than 1,200 \"likes,\" falsely claims that Microsoft is testing a chip to hold vaccine information that would be implanted in a person's skin.",
+     "entail": 0.0023089955554550976,
+     "contradict": 0.0009702227658032458,
+     "sim": 0.46764499053364267
+    },
+    {
+     "text": "While Basilashvili suffered some breathing problems at a January 5 ATP Cup match in Sydney, and Kyrgios received a positive Covid-19 test a week prior to the Open, there is no basis for the suggestion that vaccines contributed to their respiratory difficulties.",
+     "entail": 0.0005499863403089737,
+     "contradict": 0.620965951147597,
+     "sim": 0.4492110825499259
+    },
+    {
+     "text": "At the time, vaccines were still in development, and none had been authorized for emergency use.",
+     "entail": 0.00029362710938032367,
+     "contradict": 0.006005259698459401,
+     "sim": 0.4130419692885496
+    },
+    {
+     "text": "Posted 2/7/2022, 4:17:14 PM Updated 2/7/2022, 5:04:19 PM By Tara Subramaniam and Clara Grudberg, CNN Covid-19 is spreading less quickly in the US communities that were hit first with the Omicron variant.",
+     "entail": 0.0013799936706198586,
+     "contradict": 0.1699977077326274,
+     "sim": 0.4125610443467256
+    },
+    {
+     "text": "The Free West Media article used a quote about Jakupovic falling to her knees at a match in Australia in January 2020 -- before Covid-19 had even been declared a pandemic and well before vaccines were even available.",
+     "entail": 0.0004621676265866552,
+     "contradict": 0.044810570189796936,
+     "sim": 0.40900078902574344
+    },
+    {
+     "text": "Covid-19 is spreading less quickly in the US communities that were hit first with the Omicron variant.",
+     "entail": 0.007329612953149328,
+     "contradict": 0.21323937234815157,
+     "sim": 0.40009192646072067
+    }
+   ]
+  },
+  {
+   "support": 0.011684973801304862,
+   "refute": 0.40553781990349735,
+   "stance": "neutral",
+   "quote": "Covid-19 vaccines still don’t contain graphene oxide",
+   "quoteProb": 0.538644218330167,
+   "supQuote": "As we have written before, the Covid-19 vaccines currently in use do not contain graphene oxide.",
+   "refQuote": "Covid-19 vaccines still don’t contain graphene oxide",
+   "read": true,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Covid-19 vaccines still don’t contain graphene oxide",
+   "url": "https://fullfact.org/health/graphene-oxide-vaccines-oct-2021/",
+   "date": "Thu, 14 Oct 2021 08:23:00 GMT",
+   "words": 361,
+   "maxSim": 0.608730426589662,
+   "allSents": [
+    {
+     "text": "Covid-19 vaccines still don’t contain graphene oxide",
+     "entail": 0.006665420013852439,
+     "contradict": 0.8562120502720336,
+     "sim": 0.608730426589662
+    },
+    {
+     "text": "The suggestion is that this refers to the Covid-19 vaccines.",
+     "entail": 0.0004512450637540044,
+     "contradict": 0.008467279950047353,
+     "sim": 0.6022040339559821
+    },
+    {
+     "text": "As we have written before, the Covid-19 vaccines currently in use do not contain graphene oxide.",
+     "entail": 0.02070081764779594,
+     "contradict": 0.01763151510506989,
+     "sim": 0.5258098170196475
+    },
+    {
+     "text": "The myth about graphene oxide in vaccines seems to have originated with a Spanish study claiming that, using transmission electron microscopy (a microscopy technique which allows particularly fine details and structures to be seen), a solution created from a vial of the Pfizer Covid-19 vaccine takes a similar form to graphene oxide.",
+     "entail": 0.026124909724231767,
+     "contradict": 0.024077665180442104,
+     "sim": 0.4490033720603167
+    }
+   ]
+  },
+  {
+   "support": 0.005676755141730836,
+   "refute": 0.045091473148818825,
+   "stance": "neutral",
+   "quote": "Newsmax Star Claims Vaccines Contain ‘Bioluminescent’ Tracker Linked to Devil.",
+   "quoteProb": 0.0601219641984251,
+   "supQuote": "Newsmax Star Claims Vaccines Contain ‘Bioluminescent’ Tracker Linked to Devil.",
+   "refQuote": "Newsmax Star Claims Vaccines Contain ‘Bioluminescent’ Tracker Linked to Devil.",
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Newsmax Star Claims Vaccines Contain ‘Bioluminescent’ Tracker Linked to Devil",
+   "url": "https://uk.news.yahoo.com/newsmax-star-claims-vaccines-contain-154034591.html",
+   "date": "Tue, 02 Nov 2021 01:40:00 GMT",
+   "words": 0,
+   "maxSim": 0.46006694074678334,
+   "allSents": [
+    {
+     "text": "Newsmax Star Claims Vaccines Contain ‘Bioluminescent’ Tracker Linked to Devil.",
+     "entail": 0.01655027819682764,
+     "contradict": 0.45016137801774997,
+     "sim": 0.46006694074678334
+    }
+   ]
+  },
+  {
+   "support": 0.030569105306402132,
+   "refute": 0.371540771480314,
+   "stance": "neutral",
+   "quote": "Dr Stephen Griffin, a virologist at Leeds University, told Full Fact that lipid nanoparticles used in the mRNA Covid-19 vaccines are different, and behave differently, to metal or carbon nanoparticles.",
+   "quoteProb": 0.37911767051269246,
+   "supQuote": "There is no graphene oxide in the Covid-19 vaccines",
+   "refQuote": "Dr Stephen Griffin, a virologist at Leeds University, told Full Fact that lipid nanoparticles used in the mRNA Covid-19 vaccines are different, and behave differently, to metal or carbon nanoparticles.",
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "There is no graphene oxide in the Covid-19 vaccines",
+   "url": "https://fullfact.org/health/graphene-oxide-covid-vaccines/",
+   "date": "Wed, 04 Aug 2021 09:04:00 GMT",
+   "words": 393,
+   "maxSim": 0.5416737505969784,
+   "allSents": [
+    {
+     "text": "Graphene oxide is another type of nanoparticle but as we have written previously, the Covid-19 vaccines currently in use do not contain graphene oxide.",
+     "entail": 0.01478668802966398,
+     "contradict": 0.03451026614130581,
+     "sim": 0.5416737505969784
+    },
+    {
+     "text": "Dr Stephen Griffin, a virologist at Leeds University, told Full Fact that lipid nanoparticles used in the mRNA Covid-19 vaccines are different, and behave differently, to metal or carbon nanoparticles.",
+     "entail": 0.001515356027684423,
+     "contradict": 0.9562186593082618,
+     "sim": 0.5389427753230469
+    },
+    {
+     "text": "There is no graphene oxide in the Covid-19 vaccines",
+     "entail": 0.05551003705139988,
+     "contradict": 0.6551256186436848,
+     "sim": 0.5355321377141679
+    },
+    {
+     "text": "They are used in medicine, and a particular type called a lipid nanoparticle is used in both the Pfizer and Moderna Covid-19 vaccines (which have been approved for use in the UK).",
+     "entail": 0.0010390245417776665,
+     "contradict": 0.9768718562966454,
+     "sim": 0.5271205211210187
+    },
+    {
+     "text": "A widely shared Facebook post claims that vaccines contain “Graphene Oxide Nano Particles” and that these can reassemble on command and travel to any part of the body.",
+     "entail": 0.015409038529861977,
+     "contradict": 0.025528043215441533,
+     "sim": 0.43166585861611895
+    },
+    {
+     "text": "She also said that the lipid nanoparticles used in the vaccines have been shown in animal studies to mostly stay at the injection site and in the lymphatic system where immune responses to the vaccine occur.",
+     "entail": 0.003272256002836318,
+     "contradict": 0.8155627925279049,
+     "sim": 0.3806736033633579
+    },
+    {
+     "text": "She explained that the Pfizer and Moderna vaccines use lipid nanoparticles in the envelope which transports the mRNA.",
+     "entail": 0.0021947940261642686,
+     "contradict": 0.959995000605727,
+     "sim": 0.35353789432934024
+    }
+   ]
+  },
+  {
+   "support": 0.0022284896794297977,
+   "refute": 0.3594801283740561,
+   "stance": "neutral",
+   "quote": "Anti-Vax Priest Who Claimed Vaccines Contain ‘Aborted Embryos’ Dies of COVID.",
+   "quoteProb": 0.4624767881729883,
+   "supQuote": "Anti-Vax Priest Who Claimed Vaccines Contain ‘Aborted Embryos’ Dies of COVID.",
+   "refQuote": "Anti-Vax Priest Who Claimed Vaccines Contain ‘Aborted Embryos’ Dies of COVID.",
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Anti-Vax Priest Who Claimed Vaccines Contain ‘Aborted Embryos’ Dies of COVID",
+   "url": "https://uk.news.yahoo.com/anti-vax-priest-claimed-vaccines-121311490.html",
+   "date": "Wed, 02 Feb 2022 20:13:00 GMT",
+   "words": 0,
+   "maxSim": 0.5757570434648334,
+   "allSents": [
+    {
+     "text": "Add Yahoo as a preferred source to see more of our stories on Google. via Facebook An Italian priest who shunned COVID-19 vaccines over the false belief that they contain \"aborted embryos\" has died at ...",
+     "entail": 0.0021738745024652245,
+     "contradict": 0.09724789554443286,
+     "sim": 0.5757570434648334
+    },
+    {
+     "text": "Anti-Vax Priest Who Claimed Vaccines Contain ‘Aborted Embryos’ Dies of COVID.",
+     "entail": 0.003160910986640006,
+     "contradict": 0.9516575767627748,
+     "sim": 0.5657909229534582
+    }
+   ]
+  },
+  {
+   "support": 0.8266382301779307,
+   "refute": 0.2963996886468664,
+   "stance": "supports",
+   "quote": "These theories lack a scientific basis but claim that COVID-19 vaccines contain a microchip that control people remotely; that vaccines contain a radioactive material; that vaccines are a biological weapon to reduce the population; and that the pandemic was staged by a “deep state.”",
+   "quoteProb": 0.9479321316139344,
+   "supQuote": "These theories lack a scientific basis but claim that COVID-19 vaccines contain a microchip that control people remotely; that vaccines contain a radioactive material; that vaccines are a biological weapon to reduce the population; and that the pandemic was staged by a “deep state.”",
+   "refQuote": "“(The vaccines) do not have a microchip, so I want people to feel at ease,” concluded Yo Ishigaki, a special-appointment associate professor at the University of Electro-Communications.",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Asahi Shimbun",
+   "title": "Researcher takes aim at vaccine conspiracists in YouTube video",
+   "url": "https://www.asahi.com/ajw/articles/14625871",
+   "date": "Fri, 20 May 2022 11:20:00 GMT",
+   "words": 254,
+   "maxSim": 0.7998757151447786,
+   "allSents": [
+    {
+     "text": "For those conspiracy theorists who believe that COVID-19 vaccines contain a microchip, take note: a Japanese researcher said he has squashed that rumor through rigorous scientific testing.",
+     "entail": 0.277313211556968,
+     "contradict": 0.13247273975974438,
+     "sim": 0.7998757151447786
+    },
+    {
+     "text": "These theories lack a scientific basis but claim that COVID-19 vaccines contain a microchip that control people remotely; that vaccines contain a radioactive material; that vaccines are a biological weapon to reduce the population; and that the pandemic was staged by a “deep state.”",
+     "entail": 0.9479321316139344,
+     "contradict": 0.001340901203261176,
+     "sim": 0.704234220055103
+    },
+    {
+     "text": "He posted a 14-minute video on YouTube to discredit the “COVID-19 vaccines contain microchip” conspiracy.",
+     "entail": 0.7712608764498664,
+     "contradict": 0.01961902987174834,
+     "sim": 0.6737753138747129
+    },
+    {
+     "text": "“(The vaccines) do not have a microchip, so I want people to feel at ease,” concluded Yo Ishigaki, a special-appointment associate professor at the University of Electro-Communications.",
+     "entail": 0.0003525364690124712,
+     "contradict": 0.9942769893095303,
+     "sim": 0.5259187757688185
+    },
+    {
+     "text": "Ishigaki obtained about 500 used containers of Pfizer and Moderna COVID-19 vaccines, with the assistance of nine hospitals in Miyagi Prefecture and Tokyo.",
+     "entail": 0.001186724966621031,
+     "contradict": 0.013694562834567985,
+     "sim": 0.49519386204387184
+    },
+    {
+     "text": "He said he did not find any evidence that would support COVID-19 vaccine conspiracy theories that have been spread on social media.",
+     "entail": 0.0008870293416257842,
+     "contradict": 0.027577981524974537,
+     "sim": 0.38878543145538147
+    },
+    {
+     "text": "After Ishigaki received a COVID-19 vaccine, he measured his own arm with radio waves.",
+     "entail": 0.002422808062821064,
+     "contradict": 0.02915883059527918,
+     "sim": 0.3821961384762368
+    }
+   ]
+  },
+  {
+   "support": 0.000014475714888124812,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "As Covid-19 cases have climbed as part of a late-summer uptick, right-wing influencers and conspiracy theorists have responded by stoking fears about mass lockdowns and spreading unsubstantiated new ideas about Covid-19’s links to world events.",
+   "quoteProb": 0.000019300953184166415,
+   "supQuote": "As Covid-19 cases have climbed as part of a late-summer uptick, right-wing influencers and conspiracy theorists have responded by stoking fears about mass lockdowns and spreading unsubstantiated new ideas about Covid-19’s links to world events.",
+   "refQuote": "As Covid-19 cases have climbed as part of a late-summer uptick, right-wing influencers and conspiracy theorists have responded by stoking fears about mass lockdowns and spreading unsubstantiated new ideas about Covid-19’s links to world events.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!politics",
+   "title": "As Covid-19 Cases Tick Higher, Conspiracy Theorists Stoke New Fears",
+   "url": "https://lemmy.world/post/4894661",
+   "date": "2023-09-12T01:41:04.587736Z",
+   "score": 106,
+   "numComments": 16,
+   "words": 0,
+   "maxSim": 0.3318514990334304,
+   "allSents": [
+    {
+     "text": "As Covid-19 cases have climbed as part of a late-summer uptick, right-wing influencers and conspiracy theorists have responded by stoking fears about mass lockdowns and spreading unsubstantiated new ideas about Covid-19’s links to world events.",
+     "entail": 0.00035348067435110033,
+     "contradict": 0.9565239917875137,
+     "sim": 0.3318514990334304
+    }
+   ]
+  },
+  {
+   "support": 0.3742380419246668,
+   "refute": 0.9984814550150315,
+   "stance": "refutes",
+   "quote": "SciCheck Digest COVID-19 vaccines don’t contain microchips and have readily available ingredient lists.",
+   "quoteProb": 0.998679658110319,
+   "supQuote": "Years later, COVID-19 vaccine skeptics attempt to validate the claim that microchips are in the vaccines, using a 2018 video clip of Albert Bourla, the CEO of Pfizer, speaking about an “electronic pill” with a digital sensor that he said was approved by the FDA.",
+   "refQuote": "SciCheck Digest COVID-19 vaccines don’t contain microchips and have readily available ingredient lists.",
+   "read": true,
+   "aid": "A12",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "FDA-Approved ‘Electronic Pill’ Isn't Evidence That COVID-19 ...",
+   "url": "https://www.factcheck.org/2022/05/scicheck-pfizer-ceo-not-referencing-covid-19-vaccines-contrary-to-false-impression-in-posts-about-microchips/",
+   "date": "2022-05-21T00:00:00Z",
+   "words": 1278,
+   "maxSim": 0.8758632727049326,
+   "rating": "False",
+   "claimText": "“Another Conspiracy Proven True!” referring to 2018 remarks by Pfizer CEO and claims about microchips in COVID-19 vaccines.",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "But the bogus claim that COVID-19 vaccines contain microchips has been circulating for most of the pandemic.",
+     "entail": 0.006846533056473828,
+     "contradict": 0.9371630024024624,
+     "sim": 0.8758632727049326
+    },
+    {
+     "text": "COVID-19 vaccines don’t contain microchips or any of the same materials as the Abilify MyCite tablets, FDA spokesperson Abby Capobianco told us in an email.",
+     "entail": 0.00027253875916268515,
+     "contradict": 0.9978868457291693,
+     "sim": 0.8523489613605073
+    },
+    {
+     "text": "SciCheck Digest COVID-19 vaccines don’t contain microchips and have readily available ingredient lists.",
+     "entail": 0.00024357499809473916,
+     "contradict": 0.998679658110319,
+     "sim": 0.8343743513258977
+    },
+    {
+     "text": "As research for COVID-19 vaccines began in 2020, conspiracy theories falsely claimed that the vaccines would contain microchips to track people, planted by Bill Gates or others.",
+     "entail": 0.03906518217104399,
+     "contradict": 0.6124225811152434,
+     "sim": 0.7967796443508319
+    },
+    {
+     "text": "Years later, COVID-19 vaccine skeptics attempt to validate the claim that microchips are in the vaccines, using a 2018 video clip of Albert Bourla, the CEO of Pfizer, speaking about an “electronic pill” with a digital sensor that he said was approved by the FDA.",
+     "entail": 0.4911710194653469,
+     "contradict": 0.09704731103918286,
+     "sim": 0.7406818453248567
+    },
+    {
+     "text": "“COVID-19 Vaccines Don’t Have Patient-Tracking Devices.”",
+     "entail": 0.0007246269507048056,
+     "contradict": 0.9917811456537462,
+     "sim": 0.6790170016223819
+    },
+    {
+     "text": "Full Story The ingredient lists for the COVID-19 vaccines approved and authorized in the U.S. by the Food and Drug Administration are available online.",
+     "entail": 0.0004750999083906398,
+     "contradict": 0.021968132903361477,
+     "sim": 0.6299044530608827
+    }
+   ],
+   "fcSim": 0.6549793912196111,
+   "fcLink": {
+    "fwd": 0.9244454161563248,
+    "back": 0.0019275529512148388
+   }
+  },
+  {
+   "support": 0.568337766360435,
+   "refute": 0.7000246200064955,
+   "stance": "mixed",
+   "quote": "COVID-19 Vaccines Don't Have Patient-Tracking Devices",
+   "quoteProb": 0.9194353753320439,
+   "supQuote": "At the beginning of the pandemic we wrote about a similar claim that anticipated Bill Gates would use a COVID-19 vaccine to track people with microchips.",
+   "refQuote": "COVID-19 Vaccines Don't Have Patient-Tracking Devices",
+   "read": true,
+   "aid": "A13",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "COVID-19 Vaccines Don't Have Patient-Tracking Devices",
+   "url": "https://www.factcheck.org/2020/12/covid-19-vaccines-dont-have-patient-tracking-devices/",
+   "date": "2020-12-09T00:00:00Z",
+   "words": 735,
+   "maxSim": 0.7090150063158734,
+   "rating": "False",
+   "claimText": "COVID-19 vaccines have a microchip that \"tracks the location of the patient.\"",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "Quick Take A video circulating on social media falsely claims that vaccines for COVID-19 have a microchip that “tracks the location of the patient.”",
+     "entail": 0.6006490685656979,
+     "contradict": 0.04338081391957958,
+     "sim": 0.7090150063158734
+    },
+    {
+     "text": "COVID-19 Vaccines Don't Have Patient-Tracking Devices",
+     "entail": 0.0006902080083684332,
+     "contradict": 0.9937325651548237,
+     "sim": 0.6975702661577149
+    },
+    {
+     "text": "At the beginning of the pandemic we wrote about a similar claim that anticipated Bill Gates would use a COVID-19 vaccine to track people with microchips.",
+     "entail": 0.6376538747674404,
+     "contradict": 0.02574226352476131,
+     "sim": 0.6513953509642042
+    },
+    {
+     "text": "“A Guide to Pfizer/BioNTech’s COVID-19 Vaccine.”",
+     "entail": 0.0005501055924907171,
+     "contradict": 0.00530364415043811,
+     "sim": 0.6171040005691786
+    },
+    {
+     "text": "Full Story COVID-19 vaccines have begun rolling out, but so has misinformation about them.",
+     "entail": 0.0004582115848342502,
+     "contradict": 0.008267063988366598,
+     "sim": 0.6119652742010403
+    },
+    {
+     "text": "“When COVID-19 vaccine and injectable therapeutics become available, the RAPID Consortium can ease a U.S. supply chain problem by filling and finishing 300+ million prefilled syringes per month.”",
+     "entail": 0.0003411060203232966,
+     "contradict": 0.004055496460429662,
+     "sim": 0.534882567409018
+    },
+    {
+     "text": "In the interview, Walker explained that his company had received a federal contract to ramp up production of its prefilled syringes so that they would be available for use in administering either vaccines or therapeutics for COVID-19.",
+     "entail": 0.001846671823759715,
+     "contradict": 0.053905811965662256,
+     "sim": 0.5123317277748339
+    }
+   ],
+   "fcSim": 0.7418127517309887,
+   "fcLink": {
+    "fwd": 0.9873852833314063,
+    "back": 0.0006803247463326397
+   }
+  },
+  {
+   "support": 0.574923353576656,
+   "refute": 0.8314361768952492,
+   "stance": "refutes",
+   "quote": "Covid-19 vaccines do not contain tracking devices",
+   "quoteProb": 0.9873740739025034,
+   "supQuote": "Fallon) Social media posts claim Covid-19 vaccines could contain trackers, citing a video showing a positive reading when a device designed to detect pet chips is held over the arm of a vaccinated woman.",
+   "refQuote": "Covid-19 vaccines do not contain tracking devices",
+   "read": true,
+   "aid": "A15",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Covid-19 vaccines do not contain tracking devices",
+   "url": "https://factcheck.afp.com/covid-19-vaccines-do-not-contain-tracking-devices",
+   "date": "2021-07-02T23:09:00Z",
+   "words": 429,
+   "maxSim": 0.7596344766454264,
+   "rating": "False",
+   "claimText": "Covid-19 vaccines contain tracking devices",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Covid-19 vaccines do not contain tracking devices",
+     "entail": 0.0008539958587540554,
+     "contradict": 0.9873740739025034,
+     "sim": 0.7596344766454264
+    },
+    {
+     "text": "Fallon) Social media posts claim Covid-19 vaccines could contain trackers, citing a video showing a positive reading when a device designed to detect pet chips is held over the arm of a vaccinated woman.",
+     "entail": 0.5816919764455488,
+     "contradict": 0.03525511748824126,
+     "sim": 0.6984217779362145
+    },
+    {
+     "text": "AFP Fact Check has debunked a series of false claims about Covid-19 vaccines containing microchips, part of a flood of inaccurate information circulating online about the deadly disease.",
+     "entail": 0.9536653059639252,
+     "contradict": 0.0018498477197972766,
+     "sim": 0.6392457125254017
+    },
+    {
+     "text": "According to fact sheets provided by health authorities in the US and Canada, none of the available Covid-19 vaccinations (Pfizer, Moderna, Johnson & Johnson or AstraZeneca) contain any metal-based ingredients.",
+     "entail": 0.002210274188935689,
+     "contradict": 0.07399333279519771,
+     "sim": 0.5993833632596424
+    },
+    {
+     "text": "Screenshot of a Tik Tok comment taken July 2, 2021 The US Centers for Disease Control and Prevention says that Covid-19 shots do not contain trackers.",
+     "entail": 0.0016544253636054996,
+     "contradict": 0.9174364155768592,
+     "sim": 0.5389038759633878
+    },
+    {
+     "text": "This is false; the person who posted the video subsequently described it as a joke, and US health authorities say the vaccines do not contain trackers.",
+     "entail": 0.003265395246734729,
+     "contradict": 0.4069773611160007,
+     "sim": 0.4688570365145873
+    },
+    {
+     "text": "“There are no trackers in the vaccines themselves.",
+     "entail": 0.0007626630546589571,
+     "contradict": 0.9648841162650295,
+     "sim": 0.4535554205587509
+    }
+   ],
+   "fcSim": 0.7786154181303824,
+   "fcLink": {
+    "fwd": 0.029637580260875897,
+    "back": 0.11981352357962986
+   }
+  },
+  {
+   "support": 0.8063696225397275,
+   "refute": 0.8564634810694448,
+   "stance": "mixed",
+   "quote": "SciCheck Digest A list of the ingredients used in COVID-19 vaccines is publicly available, and the ingredients don’t include microchips.",
+   "quoteProb": 0.9951618965269852,
+   "supQuote": "So, as with the other microchip claims we’ve addressed, this video doesn’t prove anything nefarious about the COVID-19 vaccines.",
+   "refQuote": "SciCheck Digest A list of the ingredients used in COVID-19 vaccines is publicly available, and the ingredients don’t include microchips.",
+   "read": true,
+   "aid": "A32",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Spoof Video Furthers Microchip Conspiracy Theory",
+   "url": "https://www.factcheck.org/2021/07/scicheck-spoof-video-furthers-microchip-conspiracy-theory/",
+   "date": "2021-06-15T00:00:00Z",
+   "words": 583,
+   "maxSim": 0.7799335867376944,
+   "rating": "False",
+   "claimText": "A microchip reader for pets detected a chip in the arm of a woman vaccinated against COVID-19.",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "SciCheck Digest A list of the ingredients used in COVID-19 vaccines is publicly available, and the ingredients don’t include microchips.",
+     "entail": 0.0007635291076918754,
+     "contradict": 0.9951618965269852,
+     "sim": 0.7799335867376944
+    },
+    {
+     "text": "Full Story Conspiracy theories about microchips in COVID-19 vaccines started circulating before any vaccines were even available.",
+     "entail": 0.62728145962824,
+     "contradict": 0.019829885798014913,
+     "sim": 0.7566407861932027
+    },
+    {
+     "text": "So, as with the other microchip claims we’ve addressed, this video doesn’t prove anything nefarious about the COVID-19 vaccines.",
+     "entail": 0.9497032047939886,
+     "contradict": 0.001173152718930953,
+     "sim": 0.676766782466769
+    },
+    {
+     "text": "Product Information Guide for COVID-19 Vaccines and Associated Products.",
+     "entail": 0.0002504735622178891,
+     "contradict": 0.004044694632205242,
+     "sim": 0.6406065146568192
+    },
+    {
+     "text": "The needles used to administer the COVID-19 vaccines are much smaller than that.",
+     "entail": 0.038743991973339116,
+     "contradict": 0.3227459732629102,
+     "sim": 0.5990013768679754
+    },
+    {
+     "text": "But, as we’ve explained before, a list of the ingredients for each vaccine authorized for emergency use in the U.S. is publicly available, and the ingredients don’t include microchips.",
+     "entail": 0.0005800861484747359,
+     "contradict": 0.9831838008472882,
+     "sim": 0.5543700641682633
+    },
+    {
+     "text": "Editor’s note: SciCheck’s COVID-19/Vaccination Project is made possible by a grant from the Robert Wood Johnson Foundation.",
+     "entail": 0.001213746445572781,
+     "contradict": 0.0292692926684818,
+     "sim": 0.5417762067380302
+    }
+   ],
+   "fcSim": 0.6201694645766664,
+   "fcLink": {
+    "fwd": 0.9523404367683918,
+    "back": 0.0003484711464156812
+   }
+  },
+  {
+   "support": 0.7173240621995297,
+   "refute": 0.06934113687599786,
+   "stance": "supports",
+   "quote": "Dark mode Choose language A video has been viewed tens of thousands of times in multiple social media posts that claim it shows microchips purportedly found in the Pfizer-BioNTech Covid-19 vaccine.",
+   "quoteProb": 0.768773877589206,
+   "supQuote": "Dark mode Choose language A video has been viewed tens of thousands of times in multiple social media posts that claim it shows microchips purportedly found in the Pfizer-BioNTech Covid-19 vaccine.",
+   "refQuote": "Outside of a lab, they'd be useless,\" he told AFP on July 14, 2021.\"I don't think anybody has ever tried to add microrobots to vaccines, nor will they anytime soon: it'd be hard, illegal, and pointless.\"The misleading video was also debunked by the Chinese state media fjsen.com here.AFP has previously debunked multiple false and misleading claims that Covid-19 vaccine contain microchips.",
+   "read": true,
+   "aid": "A7",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Hoax posts about microchips in Pfizer-BioNTech Covid-19 vaccine ...",
+   "url": "https://factcheck.afp.com/doc.afp.com.9EG2NX",
+   "date": "2021-07-14T12:07:00Z",
+   "words": 430,
+   "maxSim": 0.774266436483838,
+   "rating": "Missing context",
+   "claimText": "Video of microchip found in Pfizer vaccine",
+   "fcValue": -0.6,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Hoax posts about microchips in Pfizer-BioNTech Covid-19 vaccine ...",
+     "entail": 0.9382910267175018,
+     "contradict": 0.005515521688105277,
+     "sim": 0.774266436483838
+    },
+    {
+     "text": "Outside of a lab, they'd be useless,\" he told AFP on July 14, 2021.\"I don't think anybody has ever tried to add microrobots to vaccines, nor will they anytime soon: it'd be hard, illegal, and pointless.\"The misleading video was also debunked by the Chinese state media fjsen.com here.AFP has previously debunked multiple false and misleading claims that Covid-19 vaccine contain microchips.",
+     "entail": 0.02471964199660445,
+     "contradict": 0.08742232023074956,
+     "sim": 0.7656052669606507
+    },
+    {
+     "text": "\"Foreign vaccine contains microchip?\" reads the simplified Chinese caption of this video posted on the social media site Bilibili.The video has been viewed more than 34,000 times since it was uploaded on May 21, 2021.It purportedly shows a Pfizer-BioNTech Covid-19 vaccine under a microscope.",
+     "entail": 0.009819670066771837,
+     "contradict": 0.0030016822604966987,
+     "sim": 0.6275994763478812
+    },
+    {
+     "text": "Dark mode Choose language A video has been viewed tens of thousands of times in multiple social media posts that claim it shows microchips purportedly found in the Pfizer-BioNTech Covid-19 vaccine.",
+     "entail": 0.9346462801336539,
+     "contradict": 0.001217146315136264,
+     "sim": 0.5878852276796577
+    },
+    {
+     "text": "But this claim is false: the video shows research-level microrobots that are impossible to add onto vaccines.",
+     "entail": 0.009678467115615203,
+     "contradict": 0.09061483241017168,
+     "sim": 0.46998382630142577
+    }
+   ],
+   "fcSim": 0.5007266382797043,
+   "fcLink": {
+    "fwd": 0.05336984270666835,
+    "back": 0.0016300474532538625
+   }
+  },
+  {
+   "support": 0.4964367953847686,
+   "refute": 0.8721792331020797,
+   "stance": "refutes",
+   "quote": "We’ve debunked several false claims regarding the COVID-19 vaccines and supposed microchips.",
+   "quoteProb": 0.8808836092115288,
+   "supQuote": "“According to the FDA fact sheets about the three FDA-authorized [COVID-19] vaccines (Pfizer, Moderna, J&J), none of the ingredients in any of the three vaccines contain any materials with these properties (significant magnetic remanence or relative magnetic permeability significantly exceeding unity.)” He noted that “magnets wouldn’t stick to the silicon in silicon microchips either.”",
+   "refQuote": "We’ve debunked several false claims regarding the COVID-19 vaccines and supposed microchips.",
+   "read": true,
+   "aid": "A5",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Magnet Videos Refuel Bogus Claim of Vaccine Microchips",
+   "url": "https://www.factcheck.org/2021/05/scicheck-magnet-videos-refuel-bogus-claim-of-vaccine-microchips/",
+   "date": "2021-05-12T00:00:00Z",
+   "words": 1361,
+   "maxSim": 0.7446318856309514,
+   "rating": "False",
+   "claimText": "Videos of magnets sticking to arms prove that the COVID-19 vaccines contain microchips.",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "“According to the FDA fact sheets about the three FDA-authorized [COVID-19] vaccines (Pfizer, Moderna, J&J), none of the ingredients in any of the three vaccines contain any materials with these properties (significant magnetic remanence or relative magnetic permeability significantly exceeding unity.)” He noted that “magnets wouldn’t stick to the silicon in silicon microchips either.”",
+     "entail": 0.6588713501471894,
+     "contradict": 0.1264491264270248,
+     "sim": 0.7446318856309514
+    },
+    {
+     "text": "We’ve debunked several false claims regarding the COVID-19 vaccines and supposed microchips.",
+     "entail": 0.015221885162510012,
+     "contradict": 0.8808836092115288,
+     "sim": 0.7340804133168461
+    },
+    {
+     "text": "“COVID-19 Vaccines Don’t Have Patient-Tracking Devices.”",
+     "entail": 0.0009656060693782047,
+     "contradict": 0.9799350229610059,
+     "sim": 0.6790170016223819
+    },
+    {
+     "text": "But there is no support for the false claim that the vaccines contain “microchips” or ingredients that would result in such a magnetic effect.",
+     "entail": 0.006218343388572666,
+     "contradict": 0.0549745178471089,
+     "sim": 0.60890872908879
+    },
+    {
+     "text": "SciCheck Digest The ingredients in the COVID-19 vaccines authorized for use in the U.S. are publicly available.",
+     "entail": 0.0007247331727329427,
+     "contradict": 0.04581565328820813,
+     "sim": 0.6045753415786779
+    },
+    {
+     "text": "Yet a false claim that the vaccines contain microchips is receiving renewed attention through a spate of videos of people claiming that magnets stick to their arms after vaccination.",
+     "entail": 0.009882892626778801,
+     "contradict": 0.1052963973661089,
+     "sim": 0.602685274818273
+    },
+    {
+     "text": "Full Story Despite misconceptions about what is used to make COVID-19 vaccines, the ingredients for each vaccine authorized for emergency use in the U.S. are publicly available.",
+     "entail": 0.0005780686998242676,
+     "contradict": 0.028254818176549328,
+     "sim": 0.5955074164599937
+    }
+   ],
+   "fcSim": 0.8571971107408968,
+   "fcLink": {
+    "fwd": 0.9732175051180839,
+    "back": 0.0015181780043283875
+   }
+  },
+  {
+   "support": 0.0033587184271526224,
+   "refute": 0.545748003657186,
+   "stance": "refutes",
+   "quote": "No, COVID vaccines don't contain nanotechnology that can be ....",
+   "quoteProb": 0.6652740748642149,
+   "supQuote": "Claim checked: \"A patent held by Moderna proves its COVID mRNA vaccine contains “programmable” nanotechnology that can interact with 5G communications technology.\" — social media users.",
+   "refQuote": "No, COVID vaccines don't contain nanotechnology that can be ....",
+   "read": false,
+   "aid": "A29",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AP News",
+   "title": "No, COVID vaccines don't contain nanotechnology that can be ...",
+   "url": "https://apnews.com/article/fact-check-COVID-mRNA-vaccine-nanotech-390958734912",
+   "date": "2023-07-27T20:26:40Z",
+   "words": 0,
+   "maxSim": 0.6338094561275841,
+   "rating": "False",
+   "claimText": "A patent held by Moderna proves its COVID mRNA vaccine contains “programmable” nanotechnology that can interact with 5G communications technology.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "No, COVID vaccines don't contain nanotechnology that can be ....",
+     "entail": 0.003503738372564115,
+     "contradict": 0.9334583515341341,
+     "sim": 0.6338094561275841
+    },
+    {
+     "text": "Claim checked: \"A patent held by Moderna proves its COVID mRNA vaccine contains “programmable” nanotechnology that can interact with 5G communications technology.\" — social media users.",
+     "entail": 0.006582565774616808,
+     "contradict": 0.9535219210059749,
+     "sim": 0.47888793511069994
+    }
+   ],
+   "fcSim": 0.4579487770115114,
+   "fcLink": {
+    "fwd": 0.012036029027163114,
+    "back": 0.0007739307553284765
+   }
+  },
+  {
+   "support": 0.2205956800117629,
+   "refute": 0.20564945762077544,
+   "stance": "neutral",
+   "quote": "“For almost a year, we have heard from so many so-called conspiracy theorists how the COVID vaccine is going to contain a microchip because the government wants to track you,” Swann said in a video shared on his private platform and on YouTube.",
+   "quoteProb": 0.27746358128475607,
+   "supQuote": "“For almost a year, we have heard from so many so-called conspiracy theorists how the COVID vaccine is going to contain a microchip because the government wants to track you,” Swann said in a video shared on his private platform and on YouTube.",
+   "refQuote": "He posted the same clip on Telegram with a message that referenced the biblical “mark of the beast,” which has become a common means of discrediting COVID-19 vaccines to religious audiences who incorrectly believe the vaccines contain a microchip.",
+   "read": true,
+   "aid": "A35",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Health Sensors Misconstrued as Government Tracking 'Microchips'",
+   "url": "https://www.factcheck.org/2021/08/scicheck-health-sensors-misconstrued-as-government-tracking-microchips/",
+   "date": "2021-04-13T00:00:00Z",
+   "words": 1155,
+   "maxSim": 0.6535949072678705,
+   "rating": "False",
+   "claimText": "\"A new report from '60 Minutes' includes an interview with a scientist from the Pentagon who says that there is now a COVID microchip.\"",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "“For almost a year, we have heard from so many so-called conspiracy theorists how the COVID vaccine is going to contain a microchip because the government wants to track you,” Swann said in a video shared on his private platform and on YouTube.",
+     "entail": 0.4624393021412601,
+     "contradict": 0.037202691065753524,
+     "sim": 0.6535949072678705
+    },
+    {
+     "text": "He posted the same clip on Telegram with a message that referenced the biblical “mark of the beast,” which has become a common means of discrediting COVID-19 vaccines to religious audiences who incorrectly believe the vaccines contain a microchip.",
+     "entail": 0.10078601243562059,
+     "contradict": 0.38927362592979764,
+     "sim": 0.5893455689705449
+    },
+    {
+     "text": "But conspiracy theorists are falsely claiming that the sensors are actually COVID-19-detecting microchips that will be used to track people’s movements.",
+     "entail": 0.08196340921586572,
+     "contradict": 0.36613343812064275,
+     "sim": 0.5538693848657826
+    },
+    {
+     "text": "Editor’s note: SciCheck’s COVID-19/Vaccination Project is made possible by a grant from the Robert Wood Johnson Foundation.",
+     "entail": 0.0008382182575208807,
+     "contradict": 0.018049090028757285,
+     "sim": 0.5417762067380302
+    },
+    {
+     "text": "The goal of the project is to increase exposure to accurate information about COVID-19 and vaccines, while decreasing the impact of misinformation.",
+     "entail": 0.0004420210300668459,
+     "contradict": 0.014379492679487025,
+     "sim": 0.5328894769709859
+    },
+    {
+     "text": "It’s also important to note that the sensor can’t detect pathogens, Hepburn said, so it couldn’t detect COVID-19.",
+     "entail": 0.0016359081237430227,
+     "contradict": 0.03946926976344863,
+     "sim": 0.4961084980599765
+    },
+    {
+     "text": "And yet, on Sunday, a new report from ’60 Minutes’ includes an interview with a scientist from the Pentagon who says that there is now a COVID microchip.”",
+     "entail": 0.041405950471866,
+     "contradict": 0.07561380095906346,
+     "sim": 0.4756784974962804
+    }
+   ],
+   "fcSim": 0.45357073459469094,
+   "fcLink": {
+    "fwd": 0.04156195129435448,
+    "back": 0.0014571537103806444
+   }
+  },
+  {
+   "support": 0.07754543375093162,
+   "refute": 0.9976731837891014,
+   "stance": "refutes",
+   "quote": "The Covid-19 vaccines currently in use in the UK do not contain microchips, or any device that could track a person’s movements.",
+   "quoteProb": 0.9977869793279757,
+   "supQuote": "Claims that the vaccines contain a microchip have persisted throughout the pandemic, with baseless claims that vaccines will be used to harvest personal data shared repeatedly.",
+   "refQuote": "The Covid-19 vaccines currently in use in the UK do not contain microchips, or any device that could track a person’s movements.",
+   "read": true,
+   "aid": "A20",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Covid-19 vaccines do not make you magnetic – Full Fact",
+   "url": "https://fullfact.org/online/covid-vaccine-magnet/",
+   "date": "2021-05-14T00:00:00Z",
+   "words": 455,
+   "maxSim": 0.837372223965617,
+   "rating": "This is false. The vaccines do not contain a microchip and there is nothing in a vaccine that could cause a magnet to stick to your skin after getting it.",
+   "claimText": "Magnets can stick to your arm after a Covid-19 jab because they contain a microchip or other metals.",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "There are no microchips in the Covid-19 vaccines One of the most widely-shared clips ends with someone who claims to have had a dose of the Pfizer/BioNTech vaccine telling viewers: “We’re chipped.”",
+     "entail": 0.0006499259113110148,
+     "contradict": 0.9973317971724786,
+     "sim": 0.837372223965617
+    },
+    {
+     "text": "The Covid-19 vaccines currently in use in the UK do not contain microchips, or any device that could track a person’s movements.",
+     "entail": 0.0003812615779404436,
+     "contradict": 0.9977869793279757,
+     "sim": 0.7941228668838713
+    },
+    {
+     "text": "Covid-19 vaccines do not make you magnetic – Full Fact",
+     "entail": 0.0037039940228005266,
+     "contradict": 0.017906297339839884,
+     "sim": 0.644607988773699
+    },
+    {
+     "text": "Claims that the vaccines contain a microchip have persisted throughout the pandemic, with baseless claims that vaccines will be used to harvest personal data shared repeatedly.",
+     "entail": 0.17559869998074865,
+     "contradict": 0.037363868354125446,
+     "sim": 0.6359047338375433
+    },
+    {
+     "text": "These videos don’t prove that the contents of the vaccine are magnetic, or contain microchips as claimed in the video.",
+     "entail": 0.0057273444088213575,
+     "contradict": 0.016285115142925292,
+     "sim": 0.552501436232375
+    },
+    {
+     "text": "Multiple videos seen thousands of times across social media claim to show magnets sticking to peoples’ arms after they’ve been vaccinated against Covid-19.",
+     "entail": 0.01741966444717164,
+     "contradict": 0.339705463616367,
+     "sim": 0.4372945509888384
+    },
+    {
+     "text": "All of the the ingredients for the Pfizer/BioNTech, Oxford/AstraZeneca and Moderna vaccines have been made publicly available.",
+     "entail": 0.001376843762464604,
+     "contradict": 0.05711930406579236,
+     "sim": 0.41067577765988644
+    }
+   ],
+   "fcSim": 0.519690669883708,
+   "fcLink": {
+    "fwd": 0.6352967640523365,
+    "back": 0.01258442397883688
+   }
+  },
+  {
+   "support": 0.44794143321256136,
+   "refute": 0.06996558283846628,
+   "stance": "neutral",
+   "quote": "Although we also cannot tell whether the man being “scanned” has been vaccinated or not, the reference to a chip suggests the people in this video are referring to the misleading idea that Covid-19 vaccinations contain microchips.",
+   "quoteProb": 0.5968222960279141,
+   "supQuote": "Although we also cannot tell whether the man being “scanned” has been vaccinated or not, the reference to a chip suggests the people in this video are referring to the misleading idea that Covid-19 vaccinations contain microchips.",
+   "refQuote": "Although we also cannot tell whether the man being “scanned” has been vaccinated or not, the reference to a chip suggests the people in this video are referring to the misleading idea that Covid-19 vaccinations contain microchips.",
+   "read": true,
+   "aid": "A27",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Video of 'QR code' detected in arm is not evidence of vaccine ...",
+   "url": "https://fullfact.org/health/phone-scan-microchip-fake/",
+   "date": "2021-08-26T00:00:00Z",
+   "words": 337,
+   "maxSim": 0.7091199399083963,
+   "rating": "Vaccines do not contain microchips. This is not evidence of microchips being contained in vaccines.",
+   "claimText": "A video appears to show a phone detecting a new “product” when placed near a man’s arm, suggesting he was implanted with an electronic device when vaccinated.",
+   "fcValue": 0,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Although we also cannot tell whether the man being “scanned” has been vaccinated or not, the reference to a chip suggests the people in this video are referring to the misleading idea that Covid-19 vaccinations contain microchips.",
+     "entail": 0.5968222960279141,
+     "contradict": 0.0967980041233184,
+     "sim": 0.7091199399083963
+    },
+    {
+     "text": "All of the ingredients for the Pfizer/BioNTech, Oxford/AstraZeneca and Moderna vaccines used in the UK have been made publicly available.",
+     "entail": 0.000881039761712432,
+     "contradict": 0.14192929600452195,
+     "sim": 0.3935566672080966
+    },
+    {
+     "text": "Video of 'QR code' detected in arm is not evidence of vaccine ...",
+     "entail": 0.006474436012142148,
+     "contradict": 0.6838605759205402,
+     "sim": 0.3702139410171797
+    }
+   ],
+   "fcSim": 0.2736986011016038,
+   "fcLink": {
+    "fwd": 0.010018251443762081,
+    "back": 0.7020169363225519
+   }
+  },
+  {
+   "support": 0.7104350349648144,
+   "refute": 0.6950198948244178,
+   "stance": "mixed",
+   "quote": "Claim checked: \"COVID-19 vaccines contain microchips or other tracking devices, cause magnetic reaction\" — Social media users.",
+   "quoteProb": 0.9469507701740495,
+   "supQuote": "Claim checked: \"COVID-19 vaccines contain microchips or other tracking devices, cause magnetic reaction\" — Social media users.",
+   "refQuote": "Fact check: COVID-19 vaccines don't contain tracking devices.",
+   "read": false,
+   "aid": "A4",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Fact check: COVID-19 vaccines don't contain tracking devices",
+   "url": "https://www.usatoday.com/story/news/factcheck/2021/05/12/fact-check-covid-19-vaccines-dont-contain-tracking-devices/5037132001/",
+   "date": "2021-05-13T02:56:20Z",
+   "words": 0,
+   "maxSim": 0.8111070465238164,
+   "rating": "False",
+   "claimText": "COVID-19 vaccines contain microchips or other tracking devices, cause magnetic reaction",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "Claim checked: \"COVID-19 vaccines contain microchips or other tracking devices, cause magnetic reaction\" — Social media users.",
+     "entail": 0.9469507701740495,
+     "contradict": 0.0010965733779345623,
+     "sim": 0.8111070465238164
+    },
+    {
+     "text": "Fact check: COVID-19 vaccines don't contain tracking devices.",
+     "entail": 0.0008878293371093826,
+     "contradict": 0.9785382694652853,
+     "sim": 0.7039932880129758
+    }
+   ],
+   "fcSim": 0.829383719948519,
+   "fcLink": {
+    "fwd": 0.9904113989586406,
+    "back": 0.011801716068521928
+   }
+  },
+  {
+   "support": 0.7780301368835687,
+   "refute": 0.669164516445035,
+   "stance": "mixed",
+   "quote": "In fact, the government recently announced that prior registration on Co-Win will not remain mandatory to get vaccinated.To sum it up, government is not implanting microchips into human bodies through COVID-19 vaccine.",
+   "quoteProb": 0.8892818586215653,
+   "supQuote": "Let’s fact-check the claim made in the post.Claim: The government is implanting microchips into human bodies through COVID-19 vaccine in order to take them under control.Fact: There is no evidence of the government implanting microchips into human bodies in order to control them.",
+   "refQuote": "In fact, the government recently announced that prior registration on Co-Win will not remain mandatory to get vaccinated.To sum it up, government is not implanting microchips into human bodies through COVID-19 vaccine.",
+   "read": true,
+   "aid": "A17",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FACTLY",
+   "title": "No, Government is not implanting microchips into human bodies ...",
+   "url": "https://factly.in/no-government-is-not-implanting-microchips-into-human-bodies-through-covid-19-vaccine/",
+   "date": "2021-06-21T00:00:00Z",
+   "words": 242,
+   "maxSim": 0.7117275952636218,
+   "rating": "FALSE",
+   "claimText": "The government is implanting microchips into human bodies through COVID-19 vaccine in order to take them under control",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "Let’s fact-check the claim made in the post.Claim: The government is implanting microchips into human bodies through COVID-19 vaccine in order to take them under control.Fact: There is no evidence of the government implanting microchips into human bodies in order to control them.",
+     "entail": 0.7921597876315751,
+     "contradict": 0.004619365070880968,
+     "sim": 0.7117275952636218
+    },
+    {
+     "text": "In fact, the government recently announced that prior registration on Co-Win will not remain mandatory to get vaccinated.To sum it up, government is not implanting microchips into human bodies through COVID-19 vaccine.",
+     "entail": 0.01082273580683148,
+     "contradict": 0.9627365260633022,
+     "sim": 0.6971106635762232
+    },
+    {
+     "text": "A post accompanying a video claiming that the government is planting a microchip into human bodies through the COVID-19 vaccine in order to take them under their control is going viral on social media platforms.",
+     "entail": 0.842756280783249,
+     "contradict": 0.003612599385355607,
+     "sim": 0.6055146790297998
+    },
+    {
+     "text": "These articles can be read here and here.FACTLY has also debunked the same claim among many other claims related to COVID-19 vaccines.Further, the video in the post claims that getting vaccinated is mandatory to obtain passport.",
+     "entail": 0.0004018640477244593,
+     "contradict": 0.010837192135767972,
+     "sim": 0.5300070189916062
+    },
+    {
+     "text": "Earlier, when a similar claim saying that Bill & Melinda Gates are using the vaccine as a pretext to implant microchips to collect biometric details of people went viral on social media, several media outlets rubbished the claim.",
+     "entail": 0.015149932735657777,
+     "contradict": 0.03363255300662567,
+     "sim": 0.4327182092906026
+    },
+    {
+     "text": "Hence the claim made in the post is FALSE.There is no credible evidence of government implanting microchips into human bodies in order to take control of their bodies.",
+     "entail": 0.005798697706748351,
+     "contradict": 0.18364297753000658,
+     "sim": 0.42498081790079906
+    },
+    {
+     "text": "No, Government is not implanting microchips into human bodies ...",
+     "entail": 0.0014558529514449197,
+     "contradict": 0.9400603944725245,
+     "sim": 0.4228123160917941
+    }
+   ],
+   "fcSim": 0.7756810136547135,
+   "fcLink": {
+    "fwd": 0.9768721014334177,
+    "back": 0.009427233616146924
+   }
+  },
+  {
+   "support": 0.5851313631574675,
+   "refute": 0.20315646803803458,
+   "stance": "supports",
+   "quote": "“It would be impossible to inject a microchip using the needle required to provide a COVID-19 vaccine,” the UK National Health Service (NHS) said in this advisory on June 8, 2021.",
+   "quoteProb": 0.6952802452701223,
+   "supQuote": "“It would be impossible to inject a microchip using the needle required to provide a COVID-19 vaccine,” the UK National Health Service (NHS) said in this advisory on June 8, 2021.",
+   "refQuote": "These claims, however, are false. 'Impossible' “There are no ingredients in Covid-19 vaccines that could react to or power light bulbs,” a spokesman at Korea Disease Control and Prevention Agency (KDCA) told AFP on June 9, 2021.",
+   "read": true,
+   "aid": "A21",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Posts falsely claim Covid-19 vaccines contain electronic devices that ...",
+   "url": "https://factcheck.afp.com/posts-falsely-claim-covid-19-vaccines-contain-electronic-devices-can-activate-light-bulbs",
+   "date": "2021-06-17T11:40:00Z",
+   "words": 554,
+   "maxSim": 0.788855594790473,
+   "rating": "False",
+   "claimText": "Covid-19 vaccines contain electronic devices that can turn on light bulbs.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "AFP has previously debunked false claims that Covid-19 vaccines contain microchips that turn recipients magnetic.",
+     "entail": 0.42447452803250535,
+     "contradict": 0.0943557797354463,
+     "sim": 0.788855594790473
+    },
+    {
+     "text": "Posts falsely claim Covid-19 vaccines contain electronic devices that ...",
+     "entail": 0.018189195000133242,
+     "contradict": 0.08923998698556275,
+     "sim": 0.7376731237044978
+    },
+    {
+     "text": "“It would be impossible to inject a microchip using the needle required to provide a COVID-19 vaccine,” the UK National Health Service (NHS) said in this advisory on June 8, 2021.",
+     "entail": 0.7200154502275895,
+     "contradict": 0.05811032055284576,
+     "sim": 0.6379762000490725
+    },
+    {
+     "text": "(AFP / Chung Sung-jun) Multiple Facebook posts claim Covid-19 vaccines contain electronic devices that can turn on light bulbs.",
+     "entail": 0.013260734953883042,
+     "contradict": 0.09099634668439975,
+     "sim": 0.5961569490546748
+    },
+    {
+     "text": "These claims, however, are false. 'Impossible' “There are no ingredients in Covid-19 vaccines that could react to or power light bulbs,” a spokesman at Korea Disease Control and Prevention Agency (KDCA) told AFP on June 9, 2021.",
+     "entail": 0.0006491788626619832,
+     "contradict": 0.5773386912281538,
+     "sim": 0.5444105242433587
+    },
+    {
+     "text": "The lengthy post goes on to claim that people have been vaccinated against Covid-19 are “magnetic” and can be recognised by electronic devices.",
+     "entail": 0.008099906754383468,
+     "contradict": 0.019879363858364255,
+     "sim": 0.543140361754063
+    },
+    {
+     "text": "Ingredients of the three Covid-19 vaccine brands currently administered in South Korea -- AstraZeneca, Pfizer/BioNTech and Janssen -- are available to check on websites of either their respective manufacturers or reputable health authorities.",
+     "entail": 0.0008409964122105797,
+     "contradict": 0.02055758220522876,
+     "sim": 0.5385301345199551
+    }
+   ],
+   "fcSim": 0.6379714984389864,
+   "fcLink": {
+    "fwd": 0.023142841044315517,
+    "back": 0.012660436800898806
+   }
+  },
+  {
+   "support": 0.177807320230318,
+   "refute": 0.06024206559524711,
+   "stance": "neutral",
+   "quote": "Gates’ use of the term “digital certificates” has since given rise to conspiracy theories that he plans to identify and track people through microchips inserted into the human body via COVID-19 testing and vaccines.",
+   "quoteProb": 0.21902137960649207,
+   "supQuote": "Gates’ use of the term “digital certificates” has since given rise to conspiracy theories that he plans to identify and track people through microchips inserted into the human body via COVID-19 testing and vaccines.",
+   "refQuote": "“I’ve never been involved with any microchip thing,” Gates told reporters in June 2020 following the announcement of a five-year, USD1.6 billion initiative to deliver vaccines to “the world’s poorest countries”, US tech magazine WIRED reported here.",
+   "read": true,
+   "aid": "A28",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Hoax about Bill Gates' plan to 'microchip the vaccine' circulates online",
+   "url": "https://factcheck.afp.com/hoax-about-bill-gates-plan-microchip-vaccine-circulates-online",
+   "date": "2020-06-25T10:25:00Z",
+   "words": 644,
+   "maxSim": 0.5266734411990648,
+   "rating": "1",
+   "claimText": "Bill Gates’ “ultimate goal” is to microchip COVID-19 vaccine in order to create virtual IDs",
+   "fcValue": 0,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Gates’ use of the term “digital certificates” has since given rise to conspiracy theories that he plans to identify and track people through microchips inserted into the human body via COVID-19 testing and vaccines.",
+     "entail": 0.5636411163181629,
+     "contradict": 0.012087205243964531,
+     "sim": 0.5266734411990648
+    },
+    {
+     "text": "(AFP / Getty Images / Michael Cohen) Multiple Facebook posts shared hundreds of times claim that Bill Gates’ “ultimate goal” is to “microchip the [COVID-19] vaccine” to create “virtual IDs”.",
+     "entail": 0.08401281292782961,
+     "contradict": 0.059784004498575245,
+     "sim": 0.5256536720406452
+    },
+    {
+     "text": "Virtual IDs claimIn a March 2020 Reddit Ask Me Anything (AMA) session on COVID-19, Bill Gates said: “Eventually we will have some digital certificates to show who has recovered or been tested recently or when we have a vaccine who has received it.”",
+     "entail": 0.0032126207090461436,
+     "contradict": 0.017181357485085157,
+     "sim": 0.46621905181695655
+    },
+    {
+     "text": "“I’ve never been involved with any microchip thing,” Gates told reporters in June 2020 following the announcement of a five-year, USD1.6 billion initiative to deliver vaccines to “the world’s poorest countries”, US tech magazine WIRED reported here.",
+     "entail": 0.01626430212403538,
+     "contradict": 0.6961067719122817,
+     "sim": 0.4515919347298258
+    },
+    {
+     "text": "The posts also claim the billionaire philanthropist was in New Zealand in May and June 2020 “to test and trial the COVID-19 vaccine”.",
+     "entail": 0.0007387952019360786,
+     "contradict": 0.014960325308766818,
+     "sim": 0.4306686829057389
+    },
+    {
+     "text": "Hoax about Bill Gates' plan to 'microchip the vaccine' circulates online",
+     "entail": 0.02084217721437769,
+     "contradict": 0.39049027949456966,
+     "sim": 0.4089813702772567
+    },
+    {
+     "text": "It has been viewed more than 1,000 times.A screenshot taken on June 24, 2020, of the misleading Facebook post The Facebook post's lengthy caption states in part: “Yesterday morning on tv it was mentioned that New Zealand is a perfect country to test and trial the COVID-19 vaccine.",
+     "entail": 0.0004863834170510857,
+     "contradict": 0.01583131412294696,
+     "sim": 0.40454842432310834
+    }
+   ],
+   "fcSim": 0.6185729563644442,
+   "fcLink": {
+    "fwd": 0.898840407009,
+    "back": 0.0019085795051275584
+   }
+  },
+  {
+   "support": 0.6477215283334208,
+   "refute": 0.8124967286002694,
+   "stance": "mixed",
+   "quote": "Covid-19 vaccines do not contain magnetic microchips",
+   "quoteProb": 0.9934539852909868,
+   "supQuote": "Social media posts claim Covid-19 inoculations are an elaborate cover for the implantation of microchips, with videos suggesting people’s arms exhibit magnetic properties afterwards.",
+   "refQuote": "Covid-19 vaccines do not contain magnetic microchips",
+   "read": true,
+   "aid": "A2",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Covid-19 vaccines do not contain magnetic microchips",
+   "url": "https://factcheck.afp.com/covid-19-vaccines-do-not-contain-magnetic-microchips",
+   "date": "2021-05-13T20:04:00Z",
+   "words": 619,
+   "maxSim": 0.9196205621453225,
+   "rating": "False",
+   "claimText": "Covid-19 vaccines contain magnetic microchips",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "Covid-19 vaccines do not contain magnetic microchips",
+     "entail": 0.001350504608701601,
+     "contradict": 0.9934539852909868,
+     "sim": 0.9196205621453225
+    },
+    {
+     "text": "Social media posts claim Covid-19 inoculations are an elaborate cover for the implantation of microchips, with videos suggesting people’s arms exhibit magnetic properties afterwards.",
+     "entail": 0.9679327256509194,
+     "contradict": 0.002303896601984866,
+     "sim": 0.6058707864520367
+    },
+    {
+     "text": "“You could not put enough metal or iron, that is going to respond to that, in a needle and inject it into the skin.”AFP has previously debunked false claims about microchip implants being administered through the Covid-19 vaccine.",
+     "entail": 0.12076304212623537,
+     "contradict": 0.5903335957982364,
+     "sim": 0.5570199631770251
+    },
+    {
+     "text": "Compilation videos of people sticking magnets to their arms have further spread the claim, along with posts on Facebook, Twitter, YouTube and TikTok, some in other languages.In the United States, more than 264 million Covid-19 vaccines have been administered and just over 17 million doses have been put into arms in Canada.",
+     "entail": 0.0011433642691930546,
+     "contradict": 0.0326096078216183,
+     "sim": 0.5487065228558453
+    },
+    {
+     "text": "Getting a Covid-19 vaccine cannot cause your arm to be magnetized.",
+     "entail": 0.009267556734602013,
+     "contradict": 0.02434676628825992,
+     "sim": 0.4879911731732144
+    },
+    {
+     "text": "No words left to describe this,” says a May 10, 2021 Instagram post.In the video post, a woman claims her arm has a magnetic reaction after receiving the Covid-19 vaccine, demonstrating this by putting a magnet on the spot where she supposedly received the shot and showing it stick to her arm.",
+     "entail": 0.009988016849155752,
+     "contradict": 0.16933384963847173,
+     "sim": 0.4067380867063427
+    },
+    {
+     "text": "Although the rate of new infections is declining in many regions, misinformation about vaccines continues to spread.Medical experts, however, say these videos are nothing more than a conspiracy theory typical of the disinformation about the novel coronavirus.",
+     "entail": 0.0006006976268615432,
+     "contradict": 0.028786588541897376,
+     "sim": 0.375824806830191
+    }
+   ],
+   "fcSim": 0.9249531914190576,
+   "fcLink": {
+    "fwd": 0.9907765695716523,
+    "back": 0.0013774010468388278
+   }
+  },
+  {
+   "support": 0.21245846354706896,
+   "refute": 0.9971649222783626,
+   "stance": "refutes",
+   "quote": "Experts at Meedan’s Health Desk emphasized.“None of the COVID-19 vaccines contain software or microchips.",
+   "quoteProb": 0.997292021158375,
+   "supQuote": "It is impossible for a microchip to be placed in a vaccine.”Other credible fact-checkers including the Reuters Fact Check, US TODAY Fact Check and Australia Associated Press FactCheck have flagged similar claims as FALSE.VerdictThe claim that the COVID-19 vaccines contain microchips is FALSE.",
+   "refQuote": "Experts at Meedan’s Health Desk emphasized.“None of the COVID-19 vaccines contain software or microchips.",
+   "read": true,
+   "aid": "A1",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Ghana Fact",
+   "title": "FALSE: COVID-19 vaccines do NOT contain microchips!",
+   "url": "https://ghanafact.com/false-covid-19-vaccines-do-not-contain-microchips/",
+   "date": "2021-05-31T00:00:00Z",
+   "words": 381,
+   "maxSim": 0.9320316617052754,
+   "rating": "False",
+   "claimText": "COVID-19 vaccines contain microchips",
+   "fcValue": -1,
+   "fcDirection": 1,
+   "allSents": [
+    {
+     "text": "FALSE: COVID-19 vaccines do NOT contain microchips!",
+     "entail": 0.0006980088910175436,
+     "contradict": 0.9967836256383252,
+     "sim": 0.9320316617052754
+    },
+    {
+     "text": "Experts at Meedan’s Health Desk emphasized.“None of the COVID-19 vaccines contain software or microchips.",
+     "entail": 0.00044408748496784905,
+     "contradict": 0.997292021158375,
+     "sim": 0.8426410478033961
+    },
+    {
+     "text": "It is impossible for a microchip to be placed in a vaccine.”Other credible fact-checkers including the Reuters Fact Check, US TODAY Fact Check and Australia Associated Press FactCheck have flagged similar claims as FALSE.VerdictThe claim that the COVID-19 vaccines contain microchips is FALSE.",
+     "entail": 0.2828887378783956,
+     "contradict": 0.5598617658717793,
+     "sim": 0.8034805431433717
+    },
+    {
+     "text": "They cannot track people”, the Department of health-Australia has stated.According to the State of Indiana, USA: “the vaccines do not contain microchips or any other sort of device.",
+     "entail": 0.00029265414205660784,
+     "contradict": 0.9881926303474506,
+     "sim": 0.5607785976676756
+    },
+    {
+     "text": "That means it can’t cause a magnetic response when it’s injected.”The Pfizer-BioNTech COVID-19 vaccine’s list of ingredients includes mRNA, lipids, potassium chloride, monobasic potassium phosphate, sodium chloride, dibasic sodium phosphate dihydrate, and sucrose.“The amount of metal that would need to be in a vaccine for it to attract a magnet is much more substantial than the amounts that could be present in a vaccine’s small dose.”",
+     "entail": 0.002031463865738722,
+     "contradict": 0.04099618286000355,
+     "sim": 0.5011722681725118
+    },
+    {
+     "text": "Only certain metals can trigger magnetic reactions, and the vaccine does not contain any metals at all.",
+     "entail": 0.00023185836038312917,
+     "contradict": 0.9882157366566957,
+     "sim": 0.3729458980133622
+    },
+    {
+     "text": "The person partly said.The video showed multiple persons sticking some objects to where they claimed to have received their jabs and according to one of them who received the Pfizer vaccine, the magnetic reaction is true.Fact-checkExperts at Meedan’s Health Desk, a group of public health scientists working to tackle medical misinformation online, said “the vaccine is not known to contain any metals or cause any response to magnetic fields.",
+     "entail": 0.00046197000578164846,
+     "contradict": 0.9852165595304205,
+     "sim": 0.34461753097503073
+    }
+   ],
+   "fcSim": 0.9999999154276754,
+   "fcLink": {
+    "fwd": 0.992790559804523,
+    "back": 0.9929539029234549
+   }
+  },
+  {
+   "support": 0.0059991647615590254,
+   "refute": 0.000593166856524543,
+   "stance": "neutral",
+   "quote": "Claim checked: \"New microchip technology could fit inside a vaccine needle\" — Social media users.",
+   "quoteProb": 0.007998886348745368,
+   "supQuote": "Claim checked: \"New microchip technology could fit inside a vaccine needle\" — Social media users.",
+   "refQuote": "Claim checked: \"New microchip technology could fit inside a vaccine needle\" — Social media users.",
+   "read": false,
+   "aid": "A47",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Fact check: Missing context posts on a new microchip development",
+   "url": "https://www.usatoday.com/story/news/factcheck/2021/05/26/fact-check-missing-context-posts-new-microchip-development/5232378001/",
+   "date": "2021-05-26T23:50:28Z",
+   "words": 0,
+   "maxSim": 0.49520007920025927,
+   "rating": "Missing Context",
+   "claimText": "New microchip technology could fit inside a vaccine needle",
+   "fcValue": -0.6,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Claim checked: \"New microchip technology could fit inside a vaccine needle\" — Social media users.",
+     "entail": 0.014342259662654684,
+     "contradict": 0.0031551395308769712,
+     "sim": 0.49520007920025927
+    }
+   ],
+   "fcSim": 0.49350265302682084,
+   "fcLink": {
+    "fwd": 0.010565936482223122,
+    "back": 0.021890697010389374
+   }
+  },
+  {
+   "support": 0.02364468141030669,
+   "refute": 0.7756650719012703,
+   "stance": "refutes",
+   "quote": "Nigel McMillan, a professor of infectious diseases at Australia's Griffith University, also rejected the idea that microchips could be implanted through COVID-19 vaccines.",
+   "quoteProb": 0.8344778591642283,
+   "supQuote": "Nigel McMillan, a professor of infectious diseases at Australia's Griffith University, also rejected the idea that microchips could be implanted through COVID-19 vaccines.",
+   "refQuote": "Nigel McMillan, a professor of infectious diseases at Australia's Griffith University, also rejected the idea that microchips could be implanted through COVID-19 vaccines.",
+   "read": true,
+   "aid": "A42",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "BOOM Fact Check",
+   "title": "No, Bill Gates Is Not Implanting Microchips In Humans Through ...",
+   "url": "https://www.boomlive.in/world/fake-news-bill-gates-microchips-implant-covid-19-vaccine-11940",
+   "date": "2021-02-12T16:30:03Z",
+   "words": 867,
+   "maxSim": 0.6978237109027982,
+   "rating": "False",
+   "claimText": "Bill Gates is using vaccines to implant a microchip in humans.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Nigel McMillan, a professor of infectious diseases at Australia's Griffith University, also rejected the idea that microchips could be implanted through COVID-19 vaccines.",
+     "entail": 0.027199945050401835,
+     "contradict": 0.901087084812771,
+     "sim": 0.6978237109027982
+    },
+    {
+     "text": "The Bill & Melinda Gates Foundation has invested more than $1.75 billion to fight the pandemic.Also Read: Posts Share Misleading Claims About Ingredient Used In VaccinesMicrochip implantsHealth experts have dismissed claims that COVID-19 vaccines contain a microchip.",
+     "entail": 0.011000456426486352,
+     "contradict": 0.934625365709715,
+     "sim": 0.6123423219925244
+    },
+    {
+     "text": "\"People should not pay heed to such social media posts and make sure to get only government-approved vaccines for COVID-19\".",
+     "entail": 0.0005175515421144565,
+     "contradict": 0.00285248362765204,
+     "sim": 0.5245289269310157
+    },
+    {
+     "text": "\"This kind of vaccine which has a mind-control chip is not in our knowledge,\" he said told AFP by phone on January 19, 2021.",
+     "entail": 0.025718152000099748,
+     "contradict": 0.022312988497689146,
+     "sim": 0.4766305631714836
+    },
+    {
+     "text": "As countries around the world scramble to roll out vaccination campaigns, a video showing computer-generated images of people being implanted with microchips is circulating online alongside warnings that Microsoft co-founder Bill Gates plans to \"obtain total control\" of the world through vaccination.",
+     "entail": 0.016747663800240762,
+     "contradict": 0.0023925360758855177,
+     "sim": 0.4612804238951203
+    },
+    {
+     "text": "\"I've never been involved with any microchip thing,\" Gates told reporters in June 2020 following the announcement of a five-year, USD1.6 billion initiative to deliver vaccines to \"the world's poorest countries\".",
+     "entail": 0.012482688887862957,
+     "contradict": 0.7544104085337991,
+     "sim": 0.45453077102748535
+    },
+    {
+     "text": "Claim Lacks Scientific Proof Below is a screenshot comparison of the misleading Facebook post (left) and the original video on Galileo's website (right): Screenshot comparison of the misleading Facebook post (left) and the original video on Galileo's website (right) Bill Gates rejects conspiraciesBill Gates has repeatedly spoken out to reject conspiracy theories accusing him of meddling with COVID-19 vaccines.",
+     "entail": 0.0007344312825236755,
+     "contradict": 0.004904333083845907,
+     "sim": 0.4380137360179953
+    }
+   ],
+   "fcSim": 0.4708108733636733,
+   "fcLink": {
+    "fwd": 0.013402500380807446,
+    "back": 0.0022629814417156335
+   }
+  },
+  {
+   "support": 0.9403583346903726,
+   "refute": 0.798075045611991,
+   "stance": "mixed",
+   "quote": "The FDA has also issued releases regarding the COVID-19 vaccine, and none of those make any mention of microchips.",
+   "quoteProb": 0.9940349544592958,
+   "supQuote": "Claim: A video shows Pfizer CEO Albert Bourla saying that the COVID-19 vaccines contain microchips.",
+   "refQuote": "The FDA has also issued releases regarding the COVID-19 vaccine, and none of those make any mention of microchips.",
+   "read": true,
+   "aid": "A3",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes.com",
+   "title": "Did Pfizer CEO Say COVID-19 Vaccines Contain Microchips?",
+   "url": "https://www.snopes.com/fact-check/pfizer-bourla-vaccine-microchip/",
+   "date": "2021-12-17T02:23:00Z",
+   "words": 963,
+   "maxSim": 0.8879263233918209,
+   "rating": "False",
+   "claimText": "A video shows Pfizer CEO Albert Bourla saying that the COVID-19 vaccines contain microchips.",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "Did Pfizer CEO Say COVID-19 Vaccines Contain Microchips?",
+     "entail": 0.9802932017806733,
+     "contradict": 0.000831329855286269,
+     "sim": 0.8879263233918209
+    },
+    {
+     "text": "Claim: A video shows Pfizer CEO Albert Bourla saying that the COVID-19 vaccines contain microchips.",
+     "entail": 0.9475839947130313,
+     "contradict": 0.001393563323558088,
+     "sim": 0.8370542332063561
+    },
+    {
+     "text": "If Bourla was talking about microchips in medicine in 2018, the flawed argument holds, then of course they're being added to the COVID-19 vaccines.",
+     "entail": 0.8747171475276979,
+     "contradict": 0.025482595501726348,
+     "sim": 0.7515077634994294
+    },
+    {
+     "text": "The FDA has also issued releases regarding the COVID-19 vaccine, and none of those make any mention of microchips.",
+     "entail": 0.001145031190600614,
+     "contradict": 0.9940349544592958,
+     "sim": 0.7444499959518233
+    },
+    {
+     "text": "Furthermore, the fact that microchips and biosensors exist is not proof that they exist in COVID-19 vaccine.",
+     "entail": 0.9186813546223964,
+     "contradict": 0.01141576153136069,
+     "sim": 0.728292951913544
+    },
+    {
+     "text": "Bourla was not talking about vaccines, he was not talking about COVID-19, and he was not talking about microchips.",
+     "entail": 0.1392716917190371,
+     "contradict": 0.27784998530834365,
+     "sim": 0.6469519490923991
+    },
+    {
+     "text": "You can read more about the ingredients in the COVID-19 vaccines in a previous article.",
+     "entail": 0.0010568257184674628,
+     "contradict": 0.07442355742535903,
+     "sim": 0.6426129167096466
+    }
+   ],
+   "fcSim": 0.8408485749651966,
+   "fcLink": {
+    "fwd": 0.9699029722454543,
+    "back": 0.0004174027041681478
+   }
+  }
+ ]
+}

@@ -1,0 +1,4243 @@
+{
+ "id": "t08",
+ "claim": "Did Queen Elizabeth II die in 2022?",
+ "label": true,
+ "ms": 53049,
+ "verdict": "FALSE",
+ "truth_score": 18,
+ "confidence": 83,
+ "counts": {
+  "read": 41,
+  "words": 34170,
+  "sentences": 337,
+  "supports": 11,
+  "refutes": 28,
+  "neutral": 61
+ },
+ "statement": "Queen Elizabeth II died in 2022",
+ "units": [
+  {
+   "support": 0.0010273091189049548,
+   "refute": 0.13270338816731214,
+   "stance": "neutral",
+   "quote": "And we were also surprised by how hard it was to convince GPT-4 that Queen Elizabeth II had died a lot of the time.",
+   "quoteProb": 0.17676818275958997,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Exploring LLM Weirdness: A Quiz Game”",
+   "url": "https://news.ycombinator.com/item?id=39979536",
+   "date": "2024-04-09T14:01:02Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6717357601919756,
+   "allSents": [
+    {
+     "text": "And we were also surprised by how hard it was to convince GPT-4 that Queen Elizabeth II had died a lot of the time.",
+     "entail": 0.0009547027644301112,
+     "contradict": 0.21065920387089845,
+     "sim": 0.6717357601919756
+    },
+    {
+     "text": "(We found that specifying she died in 2022 helped a lot.)",
+     "entail": 0.0015967761724912793,
+     "contradict": 0.001382131506375177,
+     "sim": 0.5304824804580697
+    }
+   ]
+  },
+  {
+   "support": 0.6171428527859595,
+   "refute": 0.1641170175816062,
+   "stance": "supports",
+   "quote": "Proper write-up by the Depths-of-Wiki lady here:https://www.inputmag.com/culture/queen-elizabeth-ii-death-wi...Copied by Gizmodo and Metro:https://gizmodo.com/queen-elizabeth-ii-died-wikipedia-deadit... https://metro.co.uk/2022/09/09/how-wikipedia-responded-when-...",
+   "quoteProb": 0.8219855344328487,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “What went down on Wikipedia after Queen Elizabeth II's death was announced”",
+   "url": "https://news.ycombinator.com/item?id=32794579",
+   "date": "2022-09-10T21:06:30Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6304678656328191,
+   "allSents": [
+    {
+     "text": "Proper write-up by the Depths-of-Wiki lady here:https://www.inputmag.com/culture/queen-elizabeth-ii-death-wi...Copied by Gizmodo and Metro:https://gizmodo.com/queen-elizabeth-ii-died-wikipedia-deadit... https://metro.co.uk/2022/09/09/how-wikipedia-responded-when-...",
+     "entail": 0.8705685695054938,
+     "contradict": 0.007091076171521619,
+     "sim": 0.6304678656328191
+    },
+    {
+     "text": "Comment on “What went down on Wikipedia after Queen Elizabeth II's death was announced”.",
+     "entail": 0.003544448028703677,
+     "contradict": 0.4714073270191389,
+     "sim": 0.558201767508189
+    }
+   ]
+  },
+  {
+   "support": 0.7273380674896208,
+   "refute": 0.0009711576740118637,
+   "stance": "supports",
+   "quote": "Related:Queen Elizabeth II has died - https://news.ycombinator.com/item?id=32768834 - Sept 2022 (1082 comments)",
+   "quoteProb": 0.9697840899861612,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Queen under medical supervision at Balmoral”",
+   "url": "https://news.ycombinator.com/item?id=32773592",
+   "date": "2022-09-08T23:50:09Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7986997330247599,
+   "allSents": [
+    {
+     "text": "Related:Queen Elizabeth II has died - https://news.ycombinator.com/item?id=32768834 - Sept 2022 (1082 comments)",
+     "entail": 0.9697840899861612,
+     "contradict": 0.001294876898682485,
+     "sim": 0.7986997330247599
+    }
+   ]
+  },
+  {
+   "support": 0.0036997123753168925,
+   "refute": 0.5076370068997933,
+   "stance": "refutes",
+   "quote": "I appreciated the questions which could confuse us but not GPT4 and viceversa.I had to convince GPT4 that Queen Elizabeth II died and we're in 2024.",
+   "quoteProb": 0.6768493425330577,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Exploring LLM Weirdness: A Quiz Game”",
+   "url": "https://news.ycombinator.com/item?id=39979458",
+   "date": "2024-04-09T13:54:12Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6497982183697715,
+   "allSents": [
+    {
+     "text": "I appreciated the questions which could confuse us but not GPT4 and viceversa.I had to convince GPT4 that Queen Elizabeth II died and we're in 2024.",
+     "entail": 0.004935795413312921,
+     "contradict": 0.8836221803651194,
+     "sim": 0.6497982183697715
+    }
+   ]
+  },
+  {
+   "support": 0.0005735257119902146,
+   "refute": 0.136141148672273,
+   "stance": "neutral",
+   "quote": "Queen Elizabeth II Carries On with Official Duties, Contrary to Unsubstantiated Report of Her Death.",
+   "quoteProb": 0.18152153156303066,
+   "read": false,
+   "aid": "A50",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Queen Elizabeth II Carries On with Official Duties, Contrary to Unsubstantiated Report of Her Death",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV0tyd3VfNnF0eDFMejYybEwydEk0V1cybFNaWFFQR3M5azRDNUw1QzBVX1k2ZzRjZTZPaWM2QU16WUE3WUhYWFdYRlQ2RS1XTHdwTnI2QjBtSkNMZ3VYWURHSE1ZZU9hd0pDZ3VGSGpCaEVFZHJUTXYyLXl6TXFMdE0zREdvX0Vod3h6ZXJ5Tjhjc0hmR3FiSVlHTHUzVS1fQ19DNWcyUHZ2bTZnT2VUZDFjcVg3eFhzdk1JdjloQnB1a1ktVjBsdjBONXdHdw?oc=5",
+   "date": "Wed, 23 Feb 2022 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6286885108511154,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II Carries On with Official Duties, Contrary to Unsubstantiated Report of Her Death.",
+     "entail": 0.0008142825910435738,
+     "contradict": 0.26094613089534213,
+     "sim": 0.6286885108511154
+    }
+   ]
+  },
+  {
+   "support": 0.0006218398597031505,
+   "refute": 0.23707066231416823,
+   "stance": "neutral",
+   "quote": "Queen Elizabeth II Archives.",
+   "quoteProb": 0.31609421641889096,
+   "read": false,
+   "aid": "A57",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Queen Elizabeth II Archives",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIQjBUNnhraVdBY2wyaWZ5ZUpKcTRlSmktcFZpZzNFejBNYTlhUUIyRFNxeDdqa0Z6Zi1FOEJha0hKdWpLSmN3OU1ORF9fYU1ZMVpyeGFCandfMlRxS183TXd3?oc=5",
+   "date": "Wed, 23 Feb 2022 23:00:27 GMT",
+   "words": 0,
+   "maxSim": 0.5988628624483567,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II Archives.",
+     "entail": 0.0009709869341102286,
+     "contradict": 0.5301730254543318,
+     "sim": 0.5988628624483567
+    }
+   ]
+  },
+  {
+   "support": 0.3176822779757602,
+   "refute": 0.0003604038518696214,
+   "stance": "neutral",
+   "quote": "Video shows student choir reciting Hindu verses in 2009, not after Queen Elizabeth II's death in 2022.",
+   "quoteProb": 0.42357637063434694,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Video shows student choir reciting Hindu verses in 2009, not after Queen Elizabeth II's death in 2022",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94X1NuNE9jV2dqWl84cHpGWV94ZWFOQzNIZDJvMF9Wdy14dUhvRTc1ZXg3NXhxR0o4b2FSRTFaTTVDU0s5T1VwS2p6dzdTZXpTY25SREhHVzU?oc=5",
+   "date": "Tue, 20 Sep 2022 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4524842861670915,
+   "allSents": [
+    {
+     "text": "Video shows student choir reciting Hindu verses in 2009, not after Queen Elizabeth II's death in 2022.",
+     "entail": 0.9722426713502,
+     "contradict": 0.00443788544425189,
+     "sim": 0.4524842861670915
+    }
+   ]
+  },
+  {
+   "support": 0.0014937071262085936,
+   "refute": 0.15132019531995294,
+   "stance": "neutral",
+   "quote": "Video of Irish dancers predates Queen Elizabeth II's death.",
+   "quoteProb": 0.20176026042660394,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Video of Irish dancers predates Queen Elizabeth II's death",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96V2ZtSFVkYjVfVlk5LW01Mk1VOHBjcXhDMnBqS213ajc0cXFrN0FaTS1oa3ZCdEJQMVM0anhLTTFqbUFaQlA5LXNCZnZwLThlSE1OSlFrMXQ?oc=5",
+   "date": "Fri, 09 Sep 2022 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5426592484084551,
+   "allSents": [
+    {
+     "text": "Video of Irish dancers predates Queen Elizabeth II's death.",
+     "entail": 0.0028726015189442992,
+     "contradict": 0.49346526179927946,
+     "sim": 0.5426592484084551
+    }
+   ]
+  },
+  {
+   "support": 0.0002964723085306436,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "BBC station didn’t resume music after queen died.",
+   "quoteProb": 0.0003952964113741915,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "BBC station didn’t resume music after queen died",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNejlrWUwtdmcxMGxCaVJ6c3BSNUNwWUFMTGxLY0xFSFBBOUU1dWhBWFhaZG9mUi0xR2NIcHVTcDU1ZFdHaWx0ZWhyb3VsRVV3anVrYmN4aHA3MHoyVF96R2J2NUtkLWRDWTRwZlFCYml2d08wRmEzd0E1UDZxbThILVJOWU1pSExSczJ1aXpDcGU2M0s4ZGo3MzVZdGFJb0Rxal9ZMUVFbUxCdU1vUlkyVmdzWQ?oc=5",
+   "date": "Fri, 09 Sep 2022 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3978879267085734,
+   "allSents": [
+    {
+     "text": "BBC station didn’t resume music after queen died.",
+     "entail": 0.0014133892568065742,
+     "contradict": 0.02270414319804133,
+     "sim": 0.3978879267085734
+    }
+   ]
+  },
+  {
+   "support": 0.00015205346551891078,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Chinese posts falsely suggest 'China was not invited to Queen Elizabeth II's funeral'.",
+   "quoteProb": 0.00020273795402521436,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Chinese posts falsely suggest 'China was not invited to Queen Elizabeth II's funeral'",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yT1h1aEhrMzNLQnR5QlNRT3lsY1RFR1hISlJ5aWtJMUhxRy1vZjBOS1Jvd1Z2VXNNZ0FKQnMyeHRoRXduU1lPWUZsYVRYZHFGU0QwVEcteFc?oc=5",
+   "date": "Tue, 20 Sep 2022 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3880034519385275,
+   "allSents": [
+    {
+     "text": "Chinese posts falsely suggest 'China was not invited to Queen Elizabeth II's funeral'.",
+     "entail": 0.0008063125064502138,
+     "contradict": 0.0180252937471991,
+     "sim": 0.3880034519385275
+    }
+   ]
+  },
+  {
+   "support": 0.00010219595375080573,
+   "refute": 0.02793126015391406,
+   "stance": "neutral",
+   "quote": "Photo shows Queen Elizabeth II wearing brooches with former British kings, not Thai monarchs.",
+   "quoteProb": 0.03724168020521875,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Photo shows Queen Elizabeth II wearing brooches with former British kings, not Thai monarchs",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUYWxVYjQ0TV82Wlc2cUNRc01ia2xFajZKY0JiLXpfdjBUU0lKMndKRnhHVC1yRzU4NzVZbGpvYnQ3eV9MdjkzR2d6YkhoQmFteVh2YlFFbGs?oc=5",
+   "date": "Mon, 26 Sep 2022 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.43677571497175105,
+   "allSents": [
+    {
+     "text": "Photo shows Queen Elizabeth II wearing brooches with former British kings, not Thai monarchs.",
+     "entail": 0.00034868357364141195,
+     "contradict": 0.6659927210482062,
+     "sim": 0.43677571497175105
+    }
+   ]
+  },
+  {
+   "support": 0.0001357881226845366,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Video shows French movie from 1901, not 'Queen Elizabeth II throwing food to poor children'.",
+   "quoteProb": 0.0001810508302460488,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Video shows French movie from 1901, not 'Queen Elizabeth II throwing food to poor children'",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WRnRwWEZZd05Ra1ZzM3VnMjNJd0dNQ2RIRVJ2ZFRZUDlwZG9GbGxCSFdXMkJfR2g4VjBHdV9ZQnlLSk10UjBrREtQQVRUQWxFbTFDdVZzSlM?oc=5",
+   "date": "Thu, 15 Sep 2022 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3985664416471043,
+   "allSents": [
+    {
+     "text": "Video shows French movie from 1901, not 'Queen Elizabeth II throwing food to poor children'.",
+     "entail": 0.0006428941689200027,
+     "contradict": 0.9698021181060146,
+     "sim": 0.3985664416471043
+    }
+   ]
+  },
+  {
+   "support": 0.00021737483110679842,
+   "refute": 0.0037243539255416794,
+   "stance": "neutral",
+   "quote": "Prophecy on Queen Elizabeth II isn’t based in fact.",
+   "quoteProb": 0.004965805234055573,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "Prophecy on Queen Elizabeth II isn’t based in fact",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVEM4RWVWZ2toRV9BUlpxWkgyZzJ5dlFIOThjcmFxV1ZKaVJNUU02Q01VSDhkeHBKU2dtTFFVWUhfa3BlOUdkWTFtR01VbUFQVTdrWFpiVXg1UFNKWGVycVpkdXpGeVMzeWNGWTFkT1RsYUFiUC1ZdGVWVVQ2ckdsVHlEQ25ia0xnV3I3NGFTbndUMTFqdTZTM0F5T1lTbXNPaTh6ZmIzdkxtbFE4bzh5czlB?oc=5",
+   "date": "Tue, 20 Sep 2022 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5317313797479569,
+   "allSents": [
+    {
+     "text": "Prophecy on Queen Elizabeth II isn’t based in fact.",
+     "entail": 0.00043775507641723963,
+     "contradict": 0.013333242403138877,
+     "sim": 0.5317313797479569
+    }
+   ]
+  },
+  {
+   "support": 0.000728580772629563,
+   "refute": 0.2575745976479968,
+   "stance": "neutral",
+   "quote": "Charles’ mother, the late Queen Elizabeth II, learned that she had become U.K. monarch while visiting a game preserve in the East African nation in 1952.",
+   "quoteProb": 0.3434327968639957,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!globalpolitics",
+   "title": "King Charles III will travel to Kenya later this month for a state visit full of symbolism",
+   "url": "https://lemmy.world/post/6698838",
+   "date": "2023-10-12T14:03:46.523518Z",
+   "score": 10,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.5295665772626772,
+   "allSents": [
+    {
+     "text": "Charles’ mother, the late Queen Elizabeth II, learned that she had become U.K. monarch while visiting a game preserve in the East African nation in 1952.",
+     "entail": 0.0014810708275334835,
+     "contradict": 0.9403400346457186,
+     "sim": 0.5295665772626772
+    }
+   ]
+  },
+  {
+   "support": 0.12916911605894826,
+   "refute": 0.5367946644192978,
+   "stance": "refutes",
+   "quote": "King Charles marks second anniversary of Queen Elizabeth II’s death with poignant Balmoral service",
+   "quoteProb": 0.5911647169706031,
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "New York Post",
+   "title": "King Charles marks second anniversary of Queen Elizabeth II’s death with poignant Balmoral service",
+   "url": "https://nypost.com/2024/09/09/entertainment/king-charles-marks-second-anniversary-of-queen-elizabeth-iis-death-with-poignant-balmoral-service/",
+   "date": "Fri, 20 Nov 2026 14:00:00 GMT",
+   "words": 593,
+   "maxSim": 0.7015561975516191,
+   "allSents": [
+    {
+     "text": "“Remembering Queen Elizabeth II, 1926-2022″,” the post read.",
+     "entail": 0.1718683382152347,
+     "contradict": 0.008968838200141724,
+     "sim": 0.7015561975516191
+    },
+    {
+     "text": "King Charles marks second anniversary of Queen Elizabeth II’s death with poignant Balmoral service",
+     "entail": 0.0010587845413488866,
+     "contradict": 0.9720119927614683,
+     "sim": 0.6024559947941943
+    },
+    {
+     "text": "King Charles has marked the second anniversary of his late mother Queen Elizabeth II's death with a poignant church service at Balmoral.",
+     "entail": 0.0010562923098241122,
+     "contradict": 0.9556317176838908,
+     "sim": 0.5373102042922119
+    },
+    {
+     "text": "Getty Images The service was led by Rev Kenneth MacKenzie, who ministered the late Queen Elizabeth II in her final days.",
+     "entail": 0.0018332142454670027,
+     "contradict": 0.7008275961441829,
+     "sim": 0.5045627549853636
+    },
+    {
+     "text": "AP King Charles has marked the second anniversary of his beloved late mother Queen Elizabeth II’s death with a poignant church service at Balmoral.",
+     "entail": 0.000753303080716075,
+     "contradict": 0.9735002950302832,
+     "sim": 0.5039421721302987
+    },
+    {
+     "text": "8, 2022 is doubly symbolic for Charles, as it is also the second anniversary of his accession to the throne. via REUTERS The king has faced a challenging second year as monarch following news of his cancer diagnosis back in February, followed by the Princess of Wales’ cancer diagnosis the following month.",
+     "entail": 0.0010298193696084478,
+     "contradict": 0.8532377374105495,
+     "sim": 0.3846658867250148
+    },
+    {
+     "text": "The king’s mother died at Balmoral age 96 on Sept.",
+     "entail": 0.00096575563726016,
+     "contradict": 0.9821452729507358,
+     "sim": 0.3429808848089611
+    }
+   ]
+  },
+  {
+   "support": 0.00107624049399774,
+   "refute": 0.971157823264867,
+   "stance": "refutes",
+   "quote": "Queen Elizabeth II died Thursday at the age of 96.",
+   "quoteProb": 0.989634327454851,
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NBC 7 San Diego",
+   "title": "Queen Elizabeth II, Britain's Longest-Serving Monarch, Dies at Age 96",
+   "url": "https://www.nbcsandiego.com/news/national-international/queen-elizabeth-ii-britains-longest-serving-monarch-dies-at-age-96/3042519/?os&ref=app",
+   "date": "Thu, 08 Sep 2022 12:19:00 GMT",
+   "words": 1623,
+   "maxSim": 0.8238472267507675,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II died Thursday at the age of 96.",
+     "entail": 0.0012339966673980385,
+     "contradict": 0.989634327454851,
+     "sim": 0.8238472267507675
+    },
+    {
+     "text": "Queen Elizabeth II, the enduring and globe-trotting British monarch who over nearly seven decades on the throne shepherded her country through economic, political and social upheaval and became an icon of royal poise — even in the face of family turmoil — has died.",
+     "entail": 0.0005641656054897469,
+     "contradict": 0.00622038267235504,
+     "sim": 0.7327533471040071
+    },
+    {
+     "text": "Queen Elizabeth II, Britain's Longest-Serving Monarch, Dies at Age 96",
+     "entail": 0.0006029719737968449,
+     "contradict": 0.9943677285046281,
+     "sim": 0.6962745464614057
+    },
+    {
+     "text": "World Says Goodbye to Queen Elizabeth II, Britain's Longest-Serving Monarch",
+     "entail": 0.0004960455876639835,
+     "contradict": 0.006276910566571103,
+     "sim": 0.6496734802017526
+    },
+    {
+     "text": "Queen Elizabeth II: A Royal Life in Pictures When a mentally disturbed man slipped into Buckingham Palace and entered Elizabeth's bedroom in 1982, she spoke to him calmly until helped arrived.",
+     "entail": 0.00016721310783719895,
+     "contradict": 0.9942714515385507,
+     "sim": 0.542034336182089
+    },
+    {
+     "text": "Queen Elizabeth II — her full name was Elizabeth Alexandra Mary — was born on April 21, 1926, in London, the first child of King George VI, whose life was dramatized in the 2010 film \"The King's Speech,\" and Elizabeth Angela Marguerite Bowes-Lyon.",
+     "entail": 0.00043094436790323603,
+     "contradict": 0.06413721589769418,
+     "sim": 0.5404129788684692
+    },
+    {
+     "text": "Queen Elizabeth II and members of the royal family stepped out on the balcony at Buckingham Palace Thursday at the start of the Queen's Platinum Jubilee.",
+     "entail": 0.00014022699630985165,
+     "contradict": 0.989160237901696,
+     "sim": 0.5366370442810457
+    }
+   ]
+  },
+  {
+   "support": 0.22113855097106516,
+   "refute": 0.7634511904085415,
+   "stance": "refutes",
+   "quote": "Queen Elizabeth II dies at 96, King Charles III ascends to throne",
+   "quoteProb": 0.846659358036895,
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Today",
+   "title": "Queen Elizabeth II dies at 96, King Charles III ascends to throne",
+   "url": "https://www.today.com/news/news/live-blog/queen-elizabeth-ii-rcna46834/rcrd4000?canonicalCard=true",
+   "date": "Thu, 08 Sep 2022 20:31:00 GMT",
+   "words": 4350,
+   "maxSim": 0.6753234465342167,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II dies at 96, King Charles III ascends to throne",
+     "entail": 0.0007241872713441647,
+     "contradict": 0.9948080008274108,
+     "sim": 0.6753234465342167
+    },
+    {
+     "text": "The death of Her Majesty the Queen is a huge shock to the nation and to the world.Queen Elizabeth II was the rock on which modern Britain was built.",
+     "entail": 0.0015437660236811922,
+     "contradict": 0.12213868752421364,
+     "sim": 0.6651949206014024
+    },
+    {
+     "text": "“Deeply saddened to learn of the death of Her Majesty Queen Elizabeth II, I offer heartfelt condolences to Your Majesty, the Members of the Royal Family, the People of the United Kingdom and the Commonwealth,\" the statement reads.\"I assure Your Majesty of my prayers that Almighty God will sustain you with his unfailing grace as you now take up your high responsibilities as King.",
+     "entail": 0.0006555376491173892,
+     "contradict": 0.022738406254688252,
+     "sim": 0.6053150614623941
+    },
+    {
+     "text": "In the difficult days ahead, we will come together with our friends… ….across the United Kingdom, the Commonwealth and the world… …to celebrate her extraordinary lifetime of service.It is a day of great loss, but Queen Elizabeth II leaves a great legacy.",
+     "entail": 0.000638059369500408,
+     "contradict": 0.02880689117629038,
+     "sim": 0.6041397246204868
+    },
+    {
+     "text": "Her loss is immense, but her legacy is even greater.\"Charles Michel, president of the EU Council, wrote, \"Our thoughts are with the royal family and all those who mourn Queen Elizabeth II in the UK and worldwide.",
+     "entail": 0.0004912477655750643,
+     "contradict": 0.05789949205244912,
+     "sim": 0.6009368915430491
+    },
+    {
+     "text": "The website has white text on a black background that reads: \"In loving memory of Her Majesty Queen Elizabeth II, 1926 - 2022.\"Royal.uk, the royal family's website, has a blacked out screen with an illustration of Queen Elizabeth II and the years of her life.",
+     "entail": 0.3587025243526376,
+     "contradict": 0.004519262730773797,
+     "sim": 0.5871958724098398
+    },
+    {
+     "text": "Queen Elizabeth II is under medical supervision with the royal family rushing to be by her side amid serious health fears.",
+     "entail": 0.0001591429332881093,
+     "contradict": 0.9685309401115664,
+     "sim": 0.5791565120669122
+    }
+   ]
+  },
+  {
+   "support": 0.0006107377572043462,
+   "refute": 0.7382331122383177,
+   "stance": "refutes",
+   "quote": "What Queen Elizabeth II was really like the week before she died.",
+   "quoteProb": 0.9843108163177569,
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "What Queen Elizabeth II was really like the week before she died",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/queen-elizabeth-ii-really-week-090000353.html",
+   "date": "Sat, 14 Nov 2026 01:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7219387373638286,
+   "allSents": [
+    {
+     "text": "What Queen Elizabeth II was really like the week before she died.",
+     "entail": 0.0008143170096057948,
+     "contradict": 0.9843108163177569,
+     "sim": 0.7219387373638286
+    }
+   ]
+  },
+  {
+   "support": 0.0005572594381763732,
+   "refute": 0.0446522852598404,
+   "stance": "neutral",
+   "quote": "Inside Queen Elizabeth II's Final Days: Ailing Royal Snubbed Meghan and Prince Andrew on Her Deathbed, Source Claims.",
+   "quoteProb": 0.04932047457350645,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL",
+   "title": "Inside Queen Elizabeth II's Final Days: Ailing Royal Snubbed Meghan and Prince Andrew on Her Deathbed, Source Claims",
+   "url": "https://www.aol.com/articles/inside-queen-elizabeth-iis-final-232000000.html",
+   "date": "Tue, 08 Sep 2026 16:20:00 GMT",
+   "words": 0,
+   "maxSim": 0.49963067401507155,
+   "allSents": [
+    {
+     "text": "Inside Queen Elizabeth II's Final Days: Ailing Royal Snubbed Meghan and Prince Andrew on Her Deathbed, Source Claims.",
+     "entail": 0.0007451958178895953,
+     "contradict": 0.18580958349356042,
+     "sim": 0.49963067401507155
+    },
+    {
+     "text": "Shortly before her death at age 96, the queen allegedly had an amendment made to her will \"excluding Andrew and Meghan,\" a source told Radar in resurfaced comments from the year after her death.",
+     "entail": 0.0016216410207082904,
+     "contradict": 0.9395304115688135,
+     "sim": 0.42978607513119255
+    }
+   ]
+  },
+  {
+   "support": 0.00006105146125188256,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Queen Elizabeth II imposed a strict ban on vacuuming before 8 am in her private quarters, ensuring noisy household chores never disturbed the carefully organized morning routine she followed ...",
+   "quoteProb": 0.00008140194833584342,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL",
+   "title": "EXCLUSIVE: Queen Elizabeth's One Strict Daily Cleaning Rule Revealed by Royal Author",
+   "url": "https://www.aol.com/articles/exclusive-queen-elizabeths-one-strict-180000000.html",
+   "date": "Sun, 22 Nov 2026 10:13:00 GMT",
+   "words": 0,
+   "maxSim": 0.4053222713235196,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II imposed a strict ban on vacuuming before 8 am in her private quarters, ensuring noisy household chores never disturbed the carefully organized morning routine she followed ...",
+     "entail": 0.00027050956611095146,
+     "contradict": 0.01231941644224612,
+     "sim": 0.4053222713235196
+    }
+   ]
+  },
+  {
+   "support": 0.0005295146646259061,
+   "refute": 0.7372857879424957,
+   "stance": "refutes",
+   "quote": "Queen Elizabeth II has died aged 96. This is what happens next",
+   "quoteProb": 0.9830477172566608,
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "7NEWS Australia",
+   "title": "Queen Elizabeth II has died aged 96. This is what happens next",
+   "url": "https://7news.com.au/entertainment/royal-family/queen-elizabeth-ii-has-died-aged-96-this-is-what-happens-next--c-8176892",
+   "date": "Thu, 08 Sep 2022 15:42:00 GMT",
+   "words": 1297,
+   "maxSim": 0.8151656638317228,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II has died aged 96. This is what happens next",
+     "entail": 0.0007060195528345415,
+     "contradict": 0.9830477172566608,
+     "sim": 0.8151656638317228
+    }
+   ]
+  },
+  {
+   "support": 0.0275427442732456,
+   "refute": 0.27380212114932573,
+   "stance": "neutral",
+   "quote": "She rode a tram around the Hoddle grid, watched Richmond win at the MCG and caught a show at the Princess Theatre.”The United Kingdom will now enter a 12-day period of mourning.When her father King George VI died in 1952, the then-25-year-old Elizabeth became Queen regent.Accession Day on 4 February 2022 marked 70 years on the throne and the start of her Jubilee year.She celebrated her Platinum Jubilee with a series of events in June.",
+   "quoteProb": 0.3644429678036999,
+   "read": true,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "7NEWS Australia",
+   "title": "Prime Minister Anthony Albanese pays tribute to Queen Elizabeth II: ‘She stood with us’",
+   "url": "https://7news.com.au/entertainment/royal-family/prime-minister-anthony-albanese-pays-tribute-to-queen-elizabeth-ii-she-stood-with-us-c-8176562",
+   "date": "Thu, 08 Sep 2022 14:24:00 GMT",
+   "words": 453,
+   "maxSim": 0.6179098429635501,
+   "allSents": [
+    {
+     "text": "She rode a tram around the Hoddle grid, watched Richmond win at the MCG and caught a show at the Princess Theatre.”The United Kingdom will now enter a 12-day period of mourning.When her father King George VI died in 1952, the then-25-year-old Elizabeth became Queen regent.Accession Day on 4 February 2022 marked 70 years on the throne and the start of her Jubilee year.She celebrated her Platinum Jubilee with a series of events in June.",
+     "entail": 0.040368081948921185,
+     "contradict": 0.552437861118642,
+     "sim": 0.6179098429635501
+    },
+    {
+     "text": "Prime Minister Anthony Albanese pays tribute to Queen Elizabeth II: ‘She stood with us’",
+     "entail": 0.0003241208743066912,
+     "contradict": 0.008822461444366726,
+     "sim": 0.4839134961843343
+    }
+   ]
+  },
+  {
+   "support": 0.0005736348500735621,
+   "refute": 0.034031237396664804,
+   "stance": "neutral",
+   "quote": "Queen Elizabeth II Dies At Balmoral Castle",
+   "quoteProb": 0.04537498319555307,
+   "read": true,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Deadline.com",
+   "title": "Queen Elizabeth II Dies At Balmoral Castle",
+   "url": "https://deadline.com/queen-elizabeth-ii-dies-at-balmoral-castle/",
+   "date": "Thu, 08 Sep 2022 05:11:00 GMT",
+   "words": 91,
+   "maxSim": 0.6522301187884373,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II Dies At Balmoral Castle",
+     "entail": 0.0007648464667647495,
+     "contradict": 0.05861640613062324,
+     "sim": 0.6522301187884373
+    }
+   ]
+  },
+  {
+   "support": 0.0015167834642539587,
+   "refute": 0.08429133989264943,
+   "stance": "neutral",
+   "quote": "Mourners packed city streets and highway bridges or lined rural roads with cars and tractors to take part in a historic goodbye to the monarch who reigned for 70 years.The hearse drove past piles of bouquets and other tributes as it led a seven-car cortege from Balmoral, where the queen died Thursday at 96, for a six-hour trip through Scottish towns to Holyroodhouse palace in Edinburgh.",
+   "quoteProb": 0.09363120179200805,
+   "read": true,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Pittsburgh Post-Gazette",
+   "title": "Queen Elizabeth II’s coffin takes long road through Scotland",
+   "url": "https://www.post-gazette.com/news/world/2022/09/11/queen-elizabeth-ii-coffin-scotland-balmoral-edinburgh-funeral-procession-mourning-period/stories/202209110180/",
+   "date": "Sun, 11 Sep 2022 05:23:00 GMT",
+   "words": 1080,
+   "maxSim": 0.5810511632591197,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II’s coffin takes long road through Scotland",
+     "entail": 0.0006514228438636029,
+     "contradict": 0.035588944056599806,
+     "sim": 0.5810511632591197
+    },
+    {
+     "text": "Mourners packed city streets and highway bridges or lined rural roads with cars and tractors to take part in a historic goodbye to the monarch who reigned for 70 years.The hearse drove past piles of bouquets and other tributes as it led a seven-car cortege from Balmoral, where the queen died Thursday at 96, for a six-hour trip through Scottish towns to Holyroodhouse palace in Edinburgh.",
+     "entail": 0.00027430041929558415,
+     "contradict": 0.9929439030967145,
+     "sim": 0.44828897025300174
+    },
+    {
+     "text": "11.EDINBURGH, Scotland — In a somber, regal procession, Queen Elizabeth II’s flag-draped coffin was driven slowly through the Scottish countryside Sunday from her beloved Balmoral Castle to the Scottish capital of Edinburgh.",
+     "entail": 0.0018050107158356066,
+     "contradict": 0.6140049985788404,
+     "sim": 0.44749411861050903
+    },
+    {
+     "text": "“And as she goes in, she was able to be a wife, a loving wife, a loving mum, a loving gran and then later on a loving great-gran — and aunty — and be normal.”Elizabeth Taylor, of Aberdeen, had tears in her eyes after the hearse carrying the queen’s coffin passed through Ballater.“It was very emotional.",
+     "entail": 0.006706675139590487,
+     "contradict": 0.007033774656324083,
+     "sim": 0.39230944527575307
+    },
+    {
+     "text": "She was the queen I was born under, and she has always been there,” said Angus Ruthven, a 54-year-old civil servant from Edinburgh.",
+     "entail": 0.0007173443705107099,
+     "contradict": 0.23568894966025664,
+     "sim": 0.3330231845201406
+    }
+   ]
+  },
+  {
+   "support": 0.0027870599625114774,
+   "refute": 0.1816720540058365,
+   "stance": "neutral",
+   "quote": "Prince Harry may have finally found a way to live the life that his grandmother, Queen Elizabeth II, refused to endorse.On Sept.",
+   "quoteProb": 0.2074358905548544,
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Fox News",
+   "title": "Prince Harry finds way to live ‘half-in, half-out’ life Queen Elizabeth refused to endorse: experts",
+   "url": "https://www.foxnews.com/entertainment/prince-harry-finds-way-live-half-in-half-out-life-queen-elizabeth-refused-endorse-experts",
+   "date": "Tue, 08 Sep 2026 04:01:00 GMT",
+   "words": 2105,
+   "maxSim": 0.5423951518759514,
+   "allSents": [
+    {
+     "text": "8, 2022, Britain's longest-reigning monarch died after 70 years on the throne.",
+     "entail": 0.0045414708522154845,
+     "contradict": 0.0006710661744559484,
+     "sim": 0.5423951518759514
+    },
+    {
+     "text": "Prince Harry may have finally found a way to live the life that his grandmother, Queen Elizabeth II, refused to endorse.On Sept.",
+     "entail": 0.0031657865196959133,
+     "contradict": 0.8975449024759334,
+     "sim": 0.4893344332910686
+    },
+    {
+     "text": "Prince Harry finds way to live ‘half-in, half-out’ life Queen Elizabeth refused to endorse: experts",
+     "entail": 0.0012118499332081183,
+     "contradict": 0.0972621138290453,
+     "sim": 0.4687346628769382
+    },
+    {
+     "text": "Prince William, Prince of Wales and Prince Harry, Duke of Sussex attend the Committal Service for Queen Elizabeth II at St.",
+     "entail": 0.0012396467650287587,
+     "contradict": 0.60760864865456,
+     "sim": 0.4567492602535872
+    },
+    {
+     "text": "\"Queen Elizabeth spent 70 years protecting the distinction between the crown and the individual.",
+     "entail": 0.0009963124984165945,
+     "contradict": 0.021134218658417553,
+     "sim": 0.4542597497336318
+    },
+    {
+     "text": "(Getty Images)In 2020, Harry attended the Sandringham Summit at Queen Elizabeth II's Norfolk estate, where senior royals determined the terms of his and Meghan's departure from royal life.GET ENTERTAINMENT SCOOP DELIVERED RIGHT TO YOUR EMAIL BY CLICKING HERE Meghan, Duchess of Sussex sits in a car as she attends Queen Elizabeth's state funeral and burial in London on Sept.",
+     "entail": 0.0007303260880045801,
+     "contradict": 0.9747372670241464,
+     "sim": 0.45212574748807577
+    },
+    {
+     "text": "Queen Elizabeth II and Prince Harry attend the annual Chelsea Flower Show at Royal Hospital Chelsea on May 18, 2015, in London, England.",
+     "entail": 0.0002902357118253943,
+     "contradict": 0.9450452951732379,
+     "sim": 0.4325917949519351
+    }
+   ]
+  },
+  {
+   "support": 0.5919683898748934,
+   "refute": 0.2573209992040826,
+   "stance": "supports",
+   "quote": "Buckingham Palace has confirmed the death of Queen Elizabeth II, in news that expected to bring a flood of tributes from across Australia on Friday, September 9, 2022.",
+   "quoteProb": 0.7887371653414833,
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "7NEWS Australia",
+   "title": "Doctor reveals how Queen Elizabeth may have died after being photographed just two days before her death",
+   "url": "https://7news.com.au/entertainment/queen-elizabeth-ii/doctor-reveals-why-queen-elizabeth-may-have-died-after-being-photographed-just-two-days-before-her-death-c-8189134",
+   "date": "Fri, 09 Sep 2022 19:56:00 GMT",
+   "words": 557,
+   "maxSim": 0.7828481315567404,
+   "allSents": [
+    {
+     "text": "Buckingham Palace has confirmed the death of Queen Elizabeth II, in news that expected to bring a flood of tributes from across Australia on Friday, September 9, 2022.",
+     "entail": 0.7887371653414833,
+     "contradict": 0.01160067738522834,
+     "sim": 0.7828481315567404
+    },
+    {
+     "text": "Doctor reveals how Queen Elizabeth may have died after being photographed just two days before her death",
+     "entail": 0.0018457434791344669,
+     "contradict": 0.071119788147815,
+     "sim": 0.6151695903951668
+    },
+    {
+     "text": "(Jane Barlow/Pool Photo via AP) Credit: Jane Barlow/APMansberg said Prince Philip‘s death also could have contributed to Queen Elizabeth’s ill health.**FILE** A Monday, October 24, 2011, file photo of Queen Elizabeth II and Duke of Edinburgh Prince Philip departing Brisbane Airport Buckingham Palace has announced that Prince Philip will stand down from royal public events as of from Autumn 2017.",
+     "entail": 0.0007880250972443068,
+     "contradict": 0.9649636761898593,
+     "sim": 0.508211715846763
+    },
+    {
+     "text": "Doing the sorts of duties she had to perform would be taxing.”Britain's Queen Elizabeth II waits in the Drawing Room before receiving Liz Truss for an audience at Balmoral, where Truss was be invited to become Prime Minister and form a new government, in Aberdeenshire, Scotland, Tuesday, Sept.",
+     "entail": 0.0001946847620213017,
+     "contradict": 0.9385486822826105,
+     "sim": 0.47691968379887406
+    },
+    {
+     "text": "Royal expert's insights on funeral date and plansWhen will the Queen's funeral be?",
+     "entail": 0.0015459143192754145,
+     "contradict": 0.03146729520224952,
+     "sim": 0.4397493149609554
+    }
+   ]
+  },
+  {
+   "support": 0.00004575268791187503,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "EXCLUSIVE: Mystery Over Queen Elizabeth's Missing Engagement Ring Remains Unsolved.",
+   "quoteProb": 0.00006100358388250004,
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Radar Online",
+   "title": "EXCLUSIVE: Mystery Over Queen Elizabeth's Missing Engagement Ring Remains Unsolved",
+   "url": "https://radaronline.com/p/queen-elizabeth-missing-engagement-ring-mystery-unsolved/",
+   "date": "Sun, 22 Nov 2026 03:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3496179978057087,
+   "allSents": [
+    {
+     "text": "EXCLUSIVE: Mystery Over Queen Elizabeth's Missing Engagement Ring Remains Unsolved.",
+     "entail": 0.00043031269505232816,
+     "contradict": 0.4828580756656958,
+     "sim": 0.3496179978057087
+    }
+   ]
+  },
+  {
+   "support": 0.7216328432221153,
+   "refute": 0.0003255777890057332,
+   "stance": "supports",
+   "quote": "27 Emotional Images from Queen Elizabeth II’s Historic 2022 Funeral.",
+   "quoteProb": 0.9621771242961537,
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "People.com",
+   "title": "27 Emotional Images from Queen Elizabeth II’s Historic 2022 Funeral",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hVkJXUnBVODlCUktIT2ZhdzY4c0NIc2VXbnpuaFlVWUEyOFZYb3M3NGRPYjFSaHNXV3dvdFhxUVowZXhaODAxYjk1aWRLVVF1R2FQN3lvQlI4QnNTWHQ5bG5BeTZUZl9kdWNoUTdpTC1SYXN6TkRoM2I5Q0lJUQ?oc=5",
+   "date": "Tue, 08 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6415401747850036,
+   "allSents": [
+    {
+     "text": "27 Emotional Images from Queen Elizabeth II’s Historic 2022 Funeral.",
+     "entail": 0.9860098997596471,
+     "contradict": 0.00058784423966749,
+     "sim": 0.6415401747850036
+    }
+   ]
+  },
+  {
+   "support": 0.7419741840431059,
+   "refute": 0.00039859101392690044,
+   "stance": "supports",
+   "quote": "On this day in 2022, Queen Elizabeth II passed away at the age of 96.",
+   "quoteProb": 0.9891795021591199,
+   "read": false,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Facebook",
+   "title": "On this day in 2022, Queen Elizabeth II passed away at the age of 96. She was the longest-serving monarch in British history.",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdHphWHNRWTEySmVvSEpxeEJTNHA4YjhKczI0WVhLNnk5VVg4LV9EM2o2U1loYkdscUlweDhrU056NTNZa3BtRi0tUDE3NXk5Qzlka3NpUXVEOVpaN0FTcjJud091c1VkSUhRaXNSdENwRjNvN2FoVmM2NFdLNjlUVkZJUHdrb1hTVmNLQlBJTnVrZ0R4UzFRSVNHX0JpdmNkaThLVTRndmpuM2lHN0daclpRZzZRMURLb1VjNWlaOWRDTjRIZkt0U1NfVTYxMFJHYWxidVVMa1k1TUFH?oc=5",
+   "date": "Mon, 07 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.857477587533517,
+   "allSents": [
+    {
+     "text": "On this day in 2022, Queen Elizabeth II passed away at the age of 96.",
+     "entail": 0.9891795021591199,
+     "contradict": 0.0005314546852358673,
+     "sim": 0.857477587533517
+    },
+    {
+     "text": "She was the longest-serving monarch in British history..",
+     "entail": 0.0014787732824907418,
+     "contradict": 0.03609545091839356,
+     "sim": 0.3847867585632833
+    }
+   ]
+  },
+  {
+   "support": 0.00018736118501186218,
+   "refute": 0.007844495867379349,
+   "stance": "neutral",
+   "quote": "Why Queen Elizabeth Chose to Spend Her Final Days at This “Most Beloved” Place.",
+   "quoteProb": 0.010459327823172465,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "InStyle",
+   "title": "Why Queen Elizabeth Chose to Spend Her Final Days at This “Most Beloved” Place",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXVnT2pmOWdCdkZjekJ4TzNqS1lXV1laZmhiblJDZ3JZZ01QTUlKSklEWkNYeUpaZTdtVHZuSVVuQndFQjV2VWh5alkwbmd6bkZxWmEta1JoSmdFZGppS0g5bDNzQXFtSHhBM0xJQktnOVVkTWxBUjZsb202R01sSWNFRWh5WkpNeEJzR0cxSVpCUy1RZzk0QmFYNWZZZjlsODZpeA?oc=5",
+   "date": "Fri, 19 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.48845685557764895,
+   "allSents": [
+    {
+     "text": "Why Queen Elizabeth Chose to Spend Her Final Days at This “Most Beloved” Place.",
+     "entail": 0.00046395351023023325,
+     "contradict": 0.04583614483128881,
+     "sim": 0.48845685557764895
+    }
+   ]
+  },
+  {
+   "support": 0.0005705096565426905,
+   "refute": 0.6213767446708709,
+   "stance": "refutes",
+   "quote": "Late Queen Elizabeth II's legacy still looms over British monarchy 100 years after her birth.",
+   "quoteProb": 0.8285023262278278,
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "PBS",
+   "title": "Late Queen Elizabeth II's legacy still looms over British monarchy 100 years after her birth",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUWQzQzZVb3FQaDdNR1E1M2JRVTdmSDFub01jbjI2VlY5UldHdHU4ZlhrM2I5dnFGcEZBaXBjdzAwWjE0TWN0SFdIS3JqZnpvc3BvUDJMallTUmk0UnV1YXdsM29pcnVDOEVCaHhuZFFIZzh4c0dUdkYwVUp4blRlZktrclRRTU9DNDIzbXZjdTljQnI4VjN6eGhpa0twSnVtMlRyeUJDOWNEMy1TbzQya0ItaHcyTE81MjUtMDhEMVNyV2Vv0gHKAUFVX3lxTFA5Z20yeVlveXZkd3FUYkpPWmZhT2xnQUJSdFR6NV9OR1lkVW9nZS1OdmhqQmphQ05wTklVUGhtTWZCM0lhR2hRYzgyeTVKNk8zSXozN0NIYW9FUzF2T0hXcHZnd0V4RUZlR0N1Ukw4aTQwaGp5Q3Fxblh4cFo5cnRicUs2Q2Z6TUZUcWp2ZFJtMU5SaFc0RE1IdmdqdEZRZ0FQdU5FNTJ4a0FaSUJUVEZseEthYm5qU2hNSEVIMGhtVUxFMjF6cXhORVE?oc=5",
+   "date": "Tue, 21 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6816759126738319,
+   "allSents": [
+    {
+     "text": "Late Queen Elizabeth II's legacy still looms over British monarchy 100 years after her birth.",
+     "entail": 0.0007606795420569207,
+     "contradict": 0.9498417157644785,
+     "sim": 0.6816759126738319
+    }
+   ]
+  },
+  {
+   "support": 0.0005659284572509496,
+   "refute": 0.7082023798520884,
+   "stance": "refutes",
+   "quote": "Unearthed footage from Buckingham Palace on the day Queen Elizabeth II died.",
+   "quoteProb": 0.9442698398027847,
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "HELLO!",
+   "title": "Unearthed footage from Buckingham Palace on the day Queen Elizabeth II died",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMHNhZXpiQXFNMFMzNmQ3UFVhbVh5LVZ1dmdMbjNmNlVRTGxuM1VJWkZFNGhhVEN5bGdvS0NGUjBqaGQ4R2w1SUNhYzNZTl9NOHYwQUx4aFAwbWJsbWktanl0dUY0UnNYV2p2M0NLMHZ5b3FrZ21qUzhySmlwTWN4dVBMRmJsMHQxVUFyTG5ZVU5kQ0lSbFE?oc=5",
+   "date": "Thu, 28 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7077197394720467,
+   "allSents": [
+    {
+     "text": "Unearthed footage from Buckingham Palace on the day Queen Elizabeth II died.",
+     "entail": 0.0007545712763345994,
+     "contradict": 0.984572530409779,
+     "sim": 0.7077197394720467
+    }
+   ]
+  },
+  {
+   "support": 0.0001879996243978019,
+   "refute": 0.0016848824497330082,
+   "stance": "neutral",
+   "quote": "Queen Elizabeth's Death Created a \"Vast Chasm\" in Society and the \"Old Certainties Are Gone,\" Says Royal Expert.",
+   "quoteProb": 0.002246509932977344,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Marie Claire",
+   "title": "Queen Elizabeth's Death Created a \"Vast Chasm\" in Society and the \"Old Certainties Are Gone,\" Says Royal Expert",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOenBoS2k5dHFydlVsd1R2dWlEQkZYX0tfTWNjN3dyUFI0akRmMkRBRm1RLWZPNTVjWlFEZHNGRHdoUWdJVnJQZnQ1RXRnN29yNEJ1NUJZbm80N1dUNDhkeXh0R1NycDJoaG9lcnlKWGJ1R3lGQkZUME9Od1VZV29Dc0xxTjZadnNGeU00SHlDUzIwa3hxRC1lS2xuTmc0SFdnRHNNVFY5V3pYNVNzLU1KeUJaNE1kaGFpZ3NMZVhNTmVaakRY?oc=5",
+   "date": "Sun, 19 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.46009672552520675,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth's Death Created a \"Vast Chasm\" in Society and the \"Old Certainties Are Gone,\" Says Royal Expert.",
+     "entail": 0.0005480009523273742,
+     "contradict": 0.016808179996382084,
+     "sim": 0.46009672552520675
+    }
+   ]
+  },
+  {
+   "support": 0.0007717322918710527,
+   "refute": 0.2548606693316561,
+   "stance": "neutral",
+   "quote": "Revisit Queen Elizabeth’s Houses, 100 Years After Her Birth.",
+   "quoteProb": 0.33981422577554143,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Architectural Digest",
+   "title": "Revisit Queen Elizabeth’s Houses, 100 Years After Her Birth",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdUJLLXBjcDE3Y25NVlNWUmdYR2pqWmRXX05oN0U1Y2pLQzgtaG9malc3Wk53Y0lpWHpxYWZMMVZFZklmX2FNVjd5QzRCTGhpRUJOcTJLeTB4eUo0b2lGR09kVWg1emdSQWJCeUtKRTVBc2tfYlZHZjVsOFVwY1V4eGtMQ1paNVVIWnZPaVlkWG5KbE42c2U1RmZjNlhzMWR2?oc=5",
+   "date": "Tue, 21 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5389850094475092,
+   "allSents": [
+    {
+     "text": "Revisit Queen Elizabeth’s Houses, 100 Years After Her Birth.",
+     "entail": 0.0015069637088915113,
+     "contradict": 0.8567824485288262,
+     "sim": 0.5389850094475092
+    }
+   ]
+  },
+  {
+   "support": 0.00020957616642781722,
+   "refute": 0.14313999430886398,
+   "stance": "neutral",
+   "quote": "New charity to remember Queen Elizabeth 100 years since her birth.",
+   "quoteProb": 0.19085332574515196,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "New charity to remember Queen Elizabeth 100 years since her birth",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfUjRDbk1yZHNSVHBzeTl2eFpuT2QtYUhtT05BU2tyOUE2UEhGQ2F4N0VudFVOU1VQWlluVjVhU0d1S3ZTczJnOVRPLVJacExvR3NfUDBhMWljQQ?oc=5",
+   "date": "Sat, 18 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.478715624689963,
+   "allSents": [
+    {
+     "text": "New charity to remember Queen Elizabeth 100 years since her birth.",
+     "entail": 0.0005472504777873559,
+     "contradict": 0.975140740235249,
+     "sim": 0.478715624689963
+    }
+   ]
+  },
+  {
+   "support": 0.0004935093824871306,
+   "refute": 0.526970672869403,
+   "stance": "refutes",
+   "quote": "British royals lead celebrations for late Queen Elizabeth II's 100th birthday.",
+   "quoteProb": 0.7026275638258707,
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Good Morning America",
+   "title": "British royals lead celebrations for late Queen Elizabeth II's 100th birthday",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdFNySUowMEtzN2N0dUhFWXBzTVJ3MGRPWXhWdmY3RUhIdnl4VU1HWklvSzgwSTBiWTBrQ0duYXY1S3RYLTJiaWtVdWNFcHVsNTV6X2ttMGxsV3o1Y1Nzd0dOOU9SSTdoam95blloaUJlV0l1MnFzWWt2Y1ktZW9selJDdmxvbTBiQ01kbmNuMWhUSmtHZ3J4S0JQMlpxX016eGc4dzRLeWhGVW9Gc2pGOUctSFpTM2J6R2llNNIBwgFBVV95cUxNbkM2bS1YTHJEN0VwS2taTkZZbHNRNDV0eW1VQWJFRnZUcjlWYVpKTHBvMGF4U1JoQzNxUzRWT01ieGRkRGtTcHJqM09GZGNxSENxdlg4TGthT0ZyN1JaMjRpNHAydTlCaUJXSEdYdFJLV1BnZ08zcmZZNGJsUDNCamdsTnFicXJpYV8xbXNxQ2tnaTlqYTQ1aUd2TXpuUHpNNWdrbzFfekI0OVUtcFhNdmRCbEJ4Q1Y3dHZRQzBsYVlBZw?oc=5",
+   "date": "Tue, 21 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6366310256253757,
+   "allSents": [
+    {
+     "text": "British royals lead celebrations for late Queen Elizabeth II's 100th birthday.",
+     "entail": 0.000684144838005192,
+     "contradict": 0.9730289949893028,
+     "sim": 0.6366310256253757
+    }
+   ]
+  },
+  {
+   "support": 0.0004520002496293374,
+   "refute": 0.32234625808631767,
+   "stance": "neutral",
+   "quote": "Lady Pamela Hicks, Author, Lady-in-waiting to Queen Elizabeth II, Dies at 97.",
+   "quoteProb": 0.42979501078175686,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WWD",
+   "title": "Lady Pamela Hicks, Author, Lady-in-waiting to Queen Elizabeth II, Dies at 97",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS18yR25fa2NmZmZ5eWllbzlsT2xLUU9FYW55M2ZRd2RhMnhBOWJCemZ3dUhSWXRHQWF6X0VqZjJGUUY3c0VCcm45TG55WmFPa3RTTDZIMURiTWEwZHhGeHFEUXFldjEyejFvTUs0ZmozcU4xbm53R0ZWZ19fdFg0M0JYLWNOX0NQV3VKc3pXRk5YaVd5TnpXc0tpMA?oc=5",
+   "date": "Fri, 05 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5505500900116171,
+   "allSents": [
+    {
+     "text": "Lady Pamela Hicks, Author, Lady-in-waiting to Queen Elizabeth II, Dies at 97.",
+     "entail": 0.000841881357205834,
+     "contradict": 0.9876554142785601,
+     "sim": 0.5505500900116171
+    }
+   ]
+  },
+  {
+   "support": 0.00007822610896302356,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The Poignant Queen Elizabeth Connection to Prince George’s First Day at Eton.",
+   "quoteProb": 0.00010430147861736475,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "People.com",
+   "title": "The Poignant Queen Elizabeth Connection to Prince George’s First Day at Eton",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONW14R29NZ21OQ2ZNeUN1Rm5pdTUwQmhsaTYwa1dvaEpIVFY5VXJ6a2FOSHA2TXVxckpnVU41aWlhUG9PcjZyaEJiNjZVejZSanVlb09jekwxWjlhVkVYVlZweHNEdEFqTU05SEFmTzFXMlppZVNZdVctVmw5a3RQaUZQNzdpVDIxMEhIUzgwdzVBOTNKVE5Gd1BxRlM?oc=5",
+   "date": "Tue, 08 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.39362511157217095,
+   "allSents": [
+    {
+     "text": "The Poignant Queen Elizabeth Connection to Prince George’s First Day at Eton.",
+     "entail": 0.0003899116049430539,
+     "contradict": 0.8793119288886787,
+     "sim": 0.39362511157217095
+    }
+   ]
+  },
+  {
+   "support": 0.7361096619242099,
+   "refute": 0.744067455002413,
+   "stance": "mixed",
+   "quote": "ON THIS DAY: QUEEN ELIZABETH II DIES AT 96 On Sept.",
+   "quoteProb": 0.9918691058868191,
+   "read": false,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Facebook",
+   "title": "ON THIS DAY: QUEEN ELIZABETH II DIES AT 96 On Sept. 8, 2022, Queen Elizabeth II, the United Kingdom’s longest-reigning monarch, died at the age of 96. She had reigned for 70 years since ascending to the throne in 1952 and was succeeded by her son,",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTFhwQUxGOXlmTmtXY0FnQnE1Y3g1N3REa253NEMzc0x0QTc2UXJRSXB5LXR1YjQxdEJtMXhWTWlnb2dIWW9EMXJqNlk1UWk0WGVROVNxZkM4eFgxOVh6TURtZTNOSzItQUdHSVJKWnlZdkgzS3RwSjdLMm1GbWhQWmJSZFlUdkYzNnVRekhBc1NLQUprdUE2SVJQY19KUy16V0JvRGxoUXZrTUVVOV9fY0dGS0FWZnRSOU1XemFhR3pxUUlxNmVOZklqLUlDU2VaY1E?oc=5",
+   "date": "Tue, 08 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.8410974050695731,
+   "allSents": [
+    {
+     "text": "8, 2022, Queen Elizabeth II, the United Kingdom’s longest-reigning monarch, died at the age of 96.",
+     "entail": 0.9810288303780045,
+     "contradict": 0.0006625023491950616,
+     "sim": 0.8410974050695731
+    },
+    {
+     "text": "ON THIS DAY: QUEEN ELIZABETH II DIES AT 96 On Sept.",
+     "entail": 0.0013521565628260386,
+     "contradict": 0.9918691058868191,
+     "sim": 0.7738272967555215
+    }
+   ]
+  },
+  {
+   "support": 0.00030775374094809256,
+   "refute": 0.01946400273945809,
+   "stance": "neutral",
+   "quote": "King Charles Filmed Speech for Queen Elizabeth's 100th Birthday in a Sentimental Royal Residence.",
+   "quoteProb": 0.025952003652610786,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "People.com",
+   "title": "King Charles Filmed Speech for Queen Elizabeth's 100th Birthday in a Sentimental Royal Residence",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYnEwSHIzVXV1Z3lSVW5sYkQ1TjlHUkQ0VVFIbmQtTUFicDlOYmlIcnFEckkwX2x4MW50ell3NHdCclNVQWpiWng2U002OHRfVXh3T1N4S1ZqVXFhTWZMUnRBMUNVWmxWR05JNHRFenUzSFRaYjgwcC0wMTdodlVjUklEME1mbW5VZlYzZURkUFA3Q25wQVRQSlAtbm5IY05lZzBmU1RNOGNQZnY2a2c?oc=5",
+   "date": "Tue, 21 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.42810797049741933,
+   "allSents": [
+    {
+     "text": "King Charles Filmed Speech for Queen Elizabeth's 100th Birthday in a Sentimental Royal Residence.",
+     "entail": 0.0011210732000889539,
+     "contradict": 0.9602404323327622,
+     "sim": 0.42810797049741933
+    }
+   ]
+  },
+  {
+   "support": 0.00022075322487438172,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "10 Rare Photos of Queen Elizabeth as a Princess.",
+   "quoteProb": 0.0002943376331658423,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "People.com",
+   "title": "10 Rare Photos of Queen Elizabeth as a Princess",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LRmt4akFiT2I4MmxnTWFRbVdNcEJnYWp5OTkxM2QtODRwSHNOSUd2d2lWaU05T2RBZ1UtekE2Zjd2VGZpZHVXWWV1V3FjMWhCYmlhNW1faEdldkxOczA0cGdqeTlVQUdJT2kxYUFQeXZHdw?oc=5",
+   "date": "Tue, 08 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4067663588019874,
+   "allSents": [
+    {
+     "text": "10 Rare Photos of Queen Elizabeth as a Princess.",
+     "entail": 0.0009648935560226966,
+     "contradict": 0.6459921247297188,
+     "sim": 0.4067663588019874
+    }
+   ]
+  },
+  {
+   "support": 0.007700409862699997,
+   "refute": 0.032491810678719195,
+   "stance": "neutral",
+   "quote": "On this day in 1926, Queen Elizabeth II was born in London, England.",
+   "quoteProb": 0.041373231183635346,
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Facebook",
+   "title": "On this day in 1926, Queen Elizabeth II was born in London, England. She served as queen for February 6, 1952, to September 8, 2022, the longest reigning monarch in British history.",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUk1sZjVCU1ItaUFIdGptWlBqNkkydWp5djk1NFlDUzhsUnJWOHBMRm9LRTJuUmplTG5xZVFfbW10MFlnU09ZRldZU3pJNElRQjYybGxGRTF2M0M0ejI0ZEs1Um1oaWtuMXJrSUR1Mm1FT1ExOEZ0QW5FSXp6dTFVVDlvNWo0ZHNnMGVEempWUkgwRkVCeHdvTmYyTjM0UnlYcU5teW5kUmZXTGh6by1iRV9MeGV1dFhCYjBFLUFkZEFBSEJPejFPZ3lYNlk0LVJkZi1vblliM1pJU0U?oc=5",
+   "date": "Mon, 20 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6516889738925681,
+   "allSents": [
+    {
+     "text": "On this day in 1926, Queen Elizabeth II was born in London, England.",
+     "entail": 0.002160410345231625,
+     "contradict": 0.05357168770942856,
+     "sim": 0.6516889738925681
+    },
+    {
+     "text": "She served as queen for February 6, 1952, to September 8, 2022, the longest reigning monarch in British history..",
+     "entail": 0.012460885457935984,
+     "contradict": 0.01184055991039731,
+     "sim": 0.5681572461493805
+    }
+   ]
+  },
+  {
+   "support": 0.00014634919342191799,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "What Dolly Parton Worried About When She Met Queen Elizabeth.",
+   "quoteProb": 0.00019513225789589064,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "People.com",
+   "title": "What Dolly Parton Worried About When She Met Queen Elizabeth",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwT3RYSF9adHFyTnJYVnV5OUVMMk9kSU5uVnQxQlN4cENNT1JHX2QtZ0hlVDB4bkpJNDhGc1AtNllMNXRTMVRyWTJ3UjV1Tjhib1pvR1dpMEppZFF6WC16U2xRUUEzYzd1dkpwVlMzbGtfeURhWlgxbU1B?oc=5",
+   "date": "Wed, 26 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3768375337635912,
+   "allSents": [
+    {
+     "text": "What Dolly Parton Worried About When She Met Queen Elizabeth.",
+     "entail": 0.0008888402180331733,
+     "contradict": 0.26243727140450884,
+     "sim": 0.3768375337635912
+    }
+   ]
+  },
+  {
+   "support": 0.0012844017822401998,
+   "refute": 0.6171387189618598,
+   "stance": "refutes",
+   "quote": "Today marks four years since the loss of Queen Elizabeth II.",
+   "quoteProb": 0.8228516252824798,
+   "read": false,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Facebook",
+   "title": "Today marks four years since the loss of Queen Elizabeth II. She reigned for 70 years and 214 days, making her the longest serving British monarch in history. She was a much loved and respected figure across the globe.",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZm5jMHZBd0t6ZVlvRXJRYmFXOVpEZlR1OFc5cXFZVWVuYXQwRXFuMjNJZ2xEYW9VRVBqLVdVUlNfaUZTc2NMV1JWcGFJSFBHV1lnM0NuU2xjT2FON3JfNUZiRHVaNlVKRkZFaWU5UW5SbmlTWG1HTGY3c2pvUHJXWHZXU3ZJSi1pTWt4OHZRZHlSTkFkdXBOeUNlVkVMWUdrMkg2Q3hhZjU5VWZtZW53MUFab2JSVTVPYTdJRjl4aVFvbHpmWFpMcVhCY0dmRHZmcC1yWnpfVW1IM0NpQ0Nj?oc=5",
+   "date": "Mon, 07 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6831403838890359,
+   "allSents": [
+    {
+     "text": "Today marks four years since the loss of Queen Elizabeth II.",
+     "entail": 0.0016293053548672928,
+     "contradict": 0.9381132760254726,
+     "sim": 0.6831403838890359
+    },
+    {
+     "text": "She reigned for 70 years and 214 days, making her the longest serving British monarch in history.",
+     "entail": 0.0014261803470143445,
+     "contradict": 0.008219331073098751,
+     "sim": 0.36127687336918773
+    }
+   ]
+  },
+  {
+   "support": 0.004969608738050766,
+   "refute": 0.6474135002161325,
+   "stance": "refutes",
+   "quote": "Queen Elizabeth II would have been 100 years old today.",
+   "quoteProb": 0.8617226677591462,
+   "read": false,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Facebook",
+   "title": "Manchester Evening News. . Queen Elizabeth II would have been 100 years old today. She was the longest reigning monarch of all, for 70 years from 6 February 1952 until her death in 2022. #maanchestereveningnews #queen #elizabeth",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVlRjQ3V2bGJieWtRNS1rT2pla3FTOHVvdy1OS2p1amlDeEZrUWRBY1VFcFJxZTJSTjdzUnh0eEthdGRuVE8yWEpId0Y3Nm1ha2REVXJ3Wm96MFpsV3hTRXk3MVF3UGNNdFlTYzBZcElLZ3lBSWtrTk9VczFSYldtM3N1VmduN19GckFnZktmaWVKSjREcTROTjhlNEdUVWZIUjQzRnk3dmtJandOWWtaT2k0U3d3RXNqeEFSUVF1Q29nUlRD?oc=5",
+   "date": "Mon, 20 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6834118130474827,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II would have been 100 years old today.",
+     "entail": 0.0015315590905316738,
+     "contradict": 0.9814168823216123,
+     "sim": 0.6834118130474827
+    },
+    {
+     "text": "She was the longest reigning monarch of all, for 70 years from 6 February 1952 until her death in 2022. #maanchestereveningnews #queen #elizabeth.",
+     "entail": 0.007284855475139196,
+     "contradict": 0.007742288651152084,
+     "sim": 0.5938244770720629
+    }
+   ]
+  },
+  {
+   "support": 0.00035120770303137105,
+   "refute": 0.09376526436973842,
+   "stance": "neutral",
+   "quote": "10 Facts About Queen Elizabeth II: From Lilibet to Gan-Gan.",
+   "quoteProb": 0.12502035249298457,
+   "read": false,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TheCollector",
+   "title": "10 Facts About Queen Elizabeth II: From Lilibet to Gan-Gan",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01ai1hVFpmd0pRVnFxTHpaSVVTVkRzTGFxa050aV9hVlJxcDBwM295aUg5aEFocjNxajlKM1hTWldmZnlvTFYxeU1PYTRRcjkzblZPR0RvRWY2LUUzeGdhb0F4R1U?oc=5",
+   "date": "Sat, 12 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5984910745459175,
+   "allSents": [
+    {
+     "text": "10 Facts About Queen Elizabeth II: From Lilibet to Gan-Gan.",
+     "entail": 0.0005490848539797589,
+     "contradict": 0.21012874645587262,
+     "sim": 0.5984910745459175
+    }
+   ]
+  },
+  {
+   "support": 0.0001279822496456939,
+   "refute": 0.03981608252144092,
+   "stance": "neutral",
+   "quote": "Kate Middleton and Prince William Share a Tribute to Queen Elizabeth on the 100th Anniversary of Her Birth.",
+   "quoteProb": 0.0530881100285879,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Town & Country Magazine",
+   "title": "Kate Middleton and Prince William Share a Tribute to Queen Elizabeth on the 100th Anniversary of Her Birth",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZUlIc0dUaEZGTjk3ZkNBWFBwUmVOVjdwSFg3MTNSY1Mxbk02SUhNdzNrbjA1aXFGWm9iZjVzd0lTR1lGT25ob2NlTUU3c0xYSEJyOWxtd0pFT2ZwRTFfdlp1VExDTTEzRnBrb21hYVdES25Ndlczem1NSzBibWxVZEl1ckxSUHhxVGlBY1RkVDRCSEpBN0hnaWF3U0QwejJTUkhYQXlGdkJPVU9SWHVOOFJtZW9KMEpzOUdhXzZZS0wzcExudGFHaWZ3?oc=5",
+   "date": "Tue, 21 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.43621263333415783,
+   "allSents": [
+    {
+     "text": "Kate Middleton and Prince William Share a Tribute to Queen Elizabeth on the 100th Anniversary of Her Birth.",
+     "entail": 0.0004384692401338371,
+     "contradict": 0.9823470796086845,
+     "sim": 0.43621263333415783
+    }
+   ]
+  },
+  {
+   "support": 0.00033007127514402625,
+   "refute": 0.03378370480824304,
+   "stance": "neutral",
+   "quote": "How Prince Harry Quietly Marked Grandmother Queen Elizabeth's 100th Birthday.",
+   "quoteProb": 0.04504493974432405,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "People.com",
+   "title": "How Prince Harry Quietly Marked Grandmother Queen Elizabeth's 100th Birthday",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUUpLbEFVMlJYZkVFaTIxRWgzaERhb21KS0ZHMS1SVkwwREdxbXo1NElXQ0p1Vm1XendVZHpSRzVMajZTNUR2ZVo0ZnFybEkwbVYydTFGQm1uVkhrak9GWWl4WTlrM2VpcUxEMFNyMC1RNkhlUXozdlo4dlVLODdTU0ZOOTgxTGl3NV9hRnQxNDhFNC1RS3FHVjNsTDNUb2hrZWJmSA?oc=5",
+   "date": "Tue, 21 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4340679248340188,
+   "allSents": [
+    {
+     "text": "How Prince Harry Quietly Marked Grandmother Queen Elizabeth's 100th Birthday.",
+     "entail": 0.0011489195639044756,
+     "contradict": 0.9605881523207425,
+     "sim": 0.4340679248340188
+    }
+   ]
+  },
+  {
+   "support": 0.00016408013979603227,
+   "refute": 0.015919301899331,
+   "stance": "neutral",
+   "quote": "Where Are Queen Elizabeth’s Beloved Corgis, Muick and Sandy, Now?.",
+   "quoteProb": 0.021225735865774666,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "People.com",
+   "title": "Where Are Queen Elizabeth’s Beloved Corgis, Muick and Sandy, Now?",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45RDJGRG1lWGVIM1BaQTNOZ0tyaDhtRlVYUjNhYmw5ckExLXVRZ3Z0ajlvREotdW1uYzVSRE9lRE5temdRX1U2UmJrbjFuTUw1X1hRNm12bDM3RnI3WHR0SEVIZWt3U2hJSm9kLXFEajhRQQ?oc=5",
+   "date": "Thu, 16 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4383431598080242,
+   "allSents": [
+    {
+     "text": "Where Are Queen Elizabeth’s Beloved Corgis, Muick and Sandy, Now?.",
+     "entail": 0.0005534840465626967,
+     "contradict": 0.3471441576247319,
+     "sim": 0.4383431598080242
+    }
+   ]
+  },
+  {
+   "support": 0.001431790525512663,
+   "refute": 0.0445845325374784,
+   "stance": "neutral",
+   "quote": "All the World Records Queen Elizabeth Broke During Her Historic 70-Year Reign.",
+   "quoteProb": 0.05944604338330453,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "InStyle",
+   "title": "All the World Records Queen Elizabeth Broke During Her Historic 70-Year Reign",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kajhtZkNvLWtrWUo3dWRDTUg4LVZrdWJ0enR0WTBPOTlwemdIMmUzQTAycG1VaGFKRFhVdURiLVc3eUx0dDJ4OXBhR1BMekRiNkpMdHozV2FtUnNUckVLeTRQcTdzdmN2M2RHV0lSV05ENTlnazBycw?oc=5",
+   "date": "Thu, 07 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.48389567800392175,
+   "allSents": [
+    {
+     "text": "All the World Records Queen Elizabeth Broke During Her Historic 70-Year Reign.",
+     "entail": 0.003633412808601516,
+     "contradict": 0.27910828356648415,
+     "sim": 0.48389567800392175
+    }
+   ]
+  },
+  {
+   "support": 0.002762956350757759,
+   "refute": 0.8928052399209307,
+   "stance": "refutes",
+   "quote": "No, Queen Elizabeth Did Not Die on Feb. 22, 2022",
+   "quoteProb": 0.912330562409193,
+   "read": true,
+   "aid": "A10",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "No, Queen Elizabeth Did Not Die on Feb. 22, 2022",
+   "url": "https://www.snopes.com/fact-check/queen-elizabeth-dead-hollywood/",
+   "date": "2022-02-23T03:24:24Z",
+   "words": 467,
+   "maxSim": 0.7638017941682141,
+   "rating": "False",
+   "claimText": "Queen Elizabeth died on or around Feb. 22, 2022.",
+   "fcValue": -1,
+   "fcDirection": 1,
+   "allSents": [
+    {
+     "text": "No, Queen Elizabeth Did Not Die on Feb. 22, 2022",
+     "entail": 0.002316658977537866,
+     "contradict": 0.912330562409193,
+     "sim": 0.7638017941682141
+    },
+    {
+     "text": "Claim: Queen Elizabeth died on or around Feb.",
+     "entail": 0.0011516722052397742,
+     "contradict": 0.9379543255219402,
+     "sim": 0.6868240605400237
+    },
+    {
+     "text": "23, the BBC broadcast its flagship evening program The One Show live from the Blue Drawing Room Buckingham Palace, as part of preparations for the Platinum Jubilee — celebrating 70 years of Elizabeth II's reign — in June 2022: In addition, one pre-recorded segment was filmed at Windsor Castle, where Queen Elizabeth was convalescing at the time.",
+     "entail": 0.0037456930246510364,
+     "contradict": 0.008971026168336317,
+     "sim": 0.572073216607443
+    },
+    {
+     "text": "In February 2022, supporters of the British Royal Family watched on nervously as Queen Elizabeth tested positive for COVID-19, with a Buckingham Palace spokesperson explaining that the 95-year-old monarch was experiencing \"mild, cold-like symptoms.\"",
+     "entail": 0.0015822152415915238,
+     "contradict": 0.9609935485384705,
+     "sim": 0.5105973695601481
+    },
+    {
+     "text": "On Instagram, Facebook, and on its own website, \"Hollywood Unlocked\" wrote: Source close to the Royal kingdom [sic] notified us exclusively that Queen Elizabeth has passed away.",
+     "entail": 0.0005051243457010209,
+     "contradict": 0.014222198461411671,
+     "sim": 0.47945611378971653
+    },
+    {
+     "text": "It is simply unimaginable that such a broadcast would have gone ahead in the event of Queen Elizabeth's death, and the fact that it did is in itself satisfactory proof that she was alive at the time.",
+     "entail": 0.0009318916945088278,
+     "contradict": 0.18558550334833893,
+     "sim": 0.4761377098560714
+    },
+    {
+     "text": "22, a Hollywood gossip site, of all sources, claimed to have received exclusive intelligence that Elizabeth had in fact died.",
+     "entail": 0.0034928843635213913,
+     "contradict": 0.023729701966833466,
+     "sim": 0.45469393938984315
+    }
+   ],
+   "fcSim": 0.8640500054286502
+  },
+  {
+   "support": 0.0017914484692674324,
+   "refute": 0.627539441303552,
+   "stance": "refutes",
+   "quote": "Fact check: Queen Elizabeth II died in Scotland, contrary to false ....",
+   "quoteProb": 0.683302014054384,
+   "read": false,
+   "aid": "A44",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Fact check: Queen Elizabeth II died in Scotland, contrary to false ...",
+   "url": "https://www.usatoday.com/story/news/factcheck/2022/09/09/fact-check-queen-elizabeth-ii-died-peacefully-scotland/8034577001/",
+   "date": "2022-09-10T01:12:24Z",
+   "words": 0,
+   "maxSim": 0.6878049463093272,
+   "rating": "False",
+   "claimText": "Queen Elizabeth II was shot dead in Detroit",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Fact check: Queen Elizabeth II died in Scotland, contrary to false ....",
+     "entail": 0.002264789425549139,
+     "contradict": 0.7654474162681875,
+     "sim": 0.6878049463093272
+    },
+    {
+     "text": "Claim checked: \"Queen Elizabeth II was shot dead in Detroit\" — Social media users.",
+     "entail": 0.0004909400033789868,
+     "contradict": 0.953586394126094,
+     "sim": 0.5647960224326133
+    }
+   ],
+   "fcSim": 0.6592756722431703
+  },
+  {
+   "support": 0.0009688583973172301,
+   "refute": 0.6328658893164785,
+   "stance": "refutes",
+   "quote": "Claim checked: \"Queen Elizabeth II passed away on Feb.",
+   "quoteProb": 0.7802671369463379,
+   "read": false,
+   "aid": "A8",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Fact check: Queen Elizabeth death hoax stemmed from tabloid site",
+   "url": "https://www.usatoday.com/story/news/factcheck/2022/02/23/fact-check-queen-elizabeth-death-hoax-stemmed-tabloid-site/6903266001/",
+   "date": "2022-02-23T23:20:58Z",
+   "words": 0,
+   "maxSim": 0.6633692423285239,
+   "rating": "False",
+   "claimText": "Queen Elizabeth II passed away on Feb. 22, 2022",
+   "fcValue": -1,
+   "fcDirection": 1,
+   "allSents": [
+    {
+     "text": "Claim checked: \"Queen Elizabeth II passed away on Feb.",
+     "entail": 0.0009834170599694852,
+     "contradict": 0.9618312439331047,
+     "sim": 0.6633692423285239
+    },
+    {
+     "text": "Fact check: Queen Elizabeth death hoax stemmed from tabloid site.",
+     "entail": 0.0015002984744308678,
+     "contradict": 0.5968578120498413,
+     "sim": 0.5158329484398098
+    }
+   ],
+   "fcSim": 0.8823160497434914
+  },
+  {
+   "support": 0.002843003016839261,
+   "refute": 0.8690361863295871,
+   "stance": "refutes",
+   "quote": "20, 2022 PolitiFact, No, Queen Elizabeth II is not dead.",
+   "quoteProb": 0.9950577030673032,
+   "read": true,
+   "aid": "A41",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "Another hoax claims Queen Elizabeth II is dead, that's not true ...",
+   "url": "https://politifact.com/factchecks/2022/feb/21/facebook-posts/another-hoax-claims-queen-elizabeth-ii-dead-s-not-/",
+   "date": "2022-02-17T00:00:00Z",
+   "words": 243,
+   "maxSim": 0.7840524044260333,
+   "rating": "False",
+   "claimText": "Queen Elizabeth II is dead.",
+   "fcValue": -1,
+   "fcDirection": 1,
+   "allSents": [
+    {
+     "text": "20, 2022 PolitiFact, No, Queen Elizabeth II is not dead.",
+     "entail": 0.0008709044560246195,
+     "contradict": 0.9950577030673032,
+     "sim": 0.7840524044260333
+    },
+    {
+     "text": "Another hoax claims Queen Elizabeth II is dead, that's not true ...",
+     "entail": 0.0004882461833381304,
+     "contradict": 0.5829457190593073,
+     "sim": 0.6726675915428527
+    },
+    {
+     "text": "Skip to content If your time is short News of Queen Elizabeth II’s death is a perennial hoax that may fool more people the older she gets.",
+     "entail": 0.001532731434594621,
+     "contradict": 0.07710114070049448,
+     "sim": 0.6142420117803276
+    },
+    {
+     "text": "10, 2021 Browse the Truth-O-Meter More by Ciara O'Rourke Another hoax claims Queen Elizabeth II is dead, that’s not true",
+     "entail": 0.004003732169726482,
+     "contradict": 0.8412241770736008,
+     "sim": 0.5912745296753129
+    },
+    {
+     "text": "17 Facebook post that wrongly declared “Queen Elizabeth dead” is gaining new traction after Buckingham Palace reported that Queen Elizabeth II tested positive for COVID-19.",
+     "entail": 0.0002625107581402795,
+     "contradict": 0.9427710587377551,
+     "sim": 0.5541045583434755
+    },
+    {
+     "text": "That's a hoax, May 10, 2018 PolitiFact, No, Queen Elizabeth isn’t dead, Nov.",
+     "entail": 0.0005837391228164451,
+     "contradict": 0.9875490118066568,
+     "sim": 0.5465953148598112
+    },
+    {
+     "text": "17, 2022 The New York Times, Queen Elizabeth Tests Positive for Coronavirus, as England Is Poised to Relax Rules, Feb.",
+     "entail": 0.00162389265258397,
+     "contradict": 0.9627175700726726,
+     "sim": 0.50374355430026
+    }
+   ],
+   "fcSim": 0.7795257808779043
+  },
+  {
+   "support": 0.0008143130337335435,
+   "refute": 0.7730532417172845,
+   "stance": "refutes",
+   "quote": "There is no evidence, however, that Queen Elizabeth II is dead.",
+   "quoteProb": 0.8584630860487973,
+   "read": true,
+   "aid": "A14",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Queen Elizabeth II Carries On with Official Duties, Contrary to ...",
+   "url": "https://www.factcheck.org/2022/02/queen-elizabeth-ii-carries-on-with-official-duties-contrary-to-unsubstantiated-report-of-her-death/",
+   "date": "2022-02-22T00:00:00Z",
+   "words": 550,
+   "maxSim": 0.6837042082281287,
+   "rating": "No Evidence",
+   "claimText": "Queen Elizabeth II has died.",
+   "fcValue": -0.6,
+   "fcDirection": 1,
+   "allSents": [
+    {
+     "text": "There is no evidence, however, that Queen Elizabeth II is dead.",
+     "entail": 0.0002034857665131633,
+     "contradict": 0.9766204625443216,
+     "sim": 0.6837042082281287
+    },
+    {
+     "text": "“Britain’s plan for when Queen Elizabeth II dies.”",
+     "entail": 0.0007879518553498134,
+     "contradict": 0.02794105035992902,
+     "sim": 0.6503882425987264
+    },
+    {
+     "text": "Queen Elizabeth II Carries On with Official Duties, Contrary to ...",
+     "entail": 0.0005353608383707151,
+     "contradict": 0.6156350687184892,
+     "sim": 0.6130714371051358
+    },
+    {
+     "text": "The palace added that Elizabeth would “continue to receive medical attention and will follow all the appropriate guidelines.”Queen Elizabeth II speaks during an audience at Windsor Castle when she met the incoming and outgoing defence service secretaries on Feb.",
+     "entail": 0.00033381455209183567,
+     "contradict": 0.935983194091028,
+     "sim": 0.5856515988702089
+    },
+    {
+     "text": "20 that Queen Elizabeth II had tested positive for COVID-19.",
+     "entail": 0.0006083820337239459,
+     "contradict": 0.4180697948239511,
+     "sim": 0.5517543289034794
+    },
+    {
+     "text": "Queen Elizabeth II has tested positive for COVID-19, Buckingham Palace announced on Feb.",
+     "entail": 0.00013901354055431602,
+     "contradict": 0.9748167723222404,
+     "sim": 0.5134357306761219
+    },
+    {
+     "text": "8: Months after the queen had recovered from COVID-19, Buckingham Palace announced that she “died peacefully” at her Scotland estate, Balmoral, on Sept.",
+     "entail": 0.0017237625694702752,
+     "contradict": 0.9205499196419792,
+     "sim": 0.4671257038065898
+    }
+   ],
+   "fcSim": 0.874660877496698
+  },
+  {
+   "support": 0.007236687139192513,
+   "refute": 0.33538117606606954,
+   "stance": "neutral",
+   "quote": "Still, misinformation that Elizabeth has died abounds, including a Feb.",
+   "quoteProb": 0.34471596170241064,
+   "read": true,
+   "aid": "A40",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "CNN didn't report that Queen Elizabeth II died",
+   "url": "https://politifact.com/factchecks/2022/feb/23/facebook-posts/no-cnn-didnt-report-queen-elizabeth-ii-died/",
+   "date": "2022-02-22T00:00:00Z",
+   "words": 290,
+   "maxSim": 0.6657631210959247,
+   "rating": "False",
+   "claimText": "Says CNN reported Queen Elizabeth II died.",
+   "fcValue": -1,
+   "fcDirection": 1,
+   "allSents": [
+    {
+     "text": "CNN didn't report that Queen Elizabeth II died",
+     "entail": 0.001105056659711921,
+     "contradict": 0.3752110786024802,
+     "sim": 0.6657631210959247
+    },
+    {
+     "text": "Still, misinformation that Elizabeth has died abounds, including a Feb.",
+     "entail": 0.0010433383097515692,
+     "contradict": 0.950836927575061,
+     "sim": 0.52876185548921
+    },
+    {
+     "text": "22 that “sources close to the Royal Kingdom notified us exclusively that Queen Elizabeth has passed away.”",
+     "entail": 0.014569300955341898,
+     "contradict": 0.025859976435124797,
+     "sim": 0.5229480603047841
+    },
+    {
+     "text": "20 that Queen Elizabeth II had tested positive for COVID-19 and was experiencing cold-like symptoms that were mild enough that she planned to continue “light duties.”",
+     "entail": 0.0004535407134189161,
+     "contradict": 0.37362531184586467,
+     "sim": 0.5177628381242779
+    },
+    {
+     "text": "There was an incident in 2015, for example, in which a BBC reporter sent a tweet mistakenly claiming the queen had died.",
+     "entail": 0.0010443763536044672,
+     "contradict": 0.92530728951094,
+     "sim": 0.462446867785255
+    },
+    {
+     "text": "We didn’t find any evidence on CNN’s website that it reported that Elizabeth died, nor any other news coverage that would have certainly followed if it had.",
+     "entail": 0.001222535433214257,
+     "contradict": 0.12097120213702416,
+     "sim": 0.43757419081771853
+    },
+    {
+     "text": "Looking for instances of other news outlets reporting that the queen died this year, as the Facebook post claims, we found only the blog Hollywood Unlocked, which said on Feb.",
+     "entail": 0.0012711759132287234,
+     "contradict": 0.9444483813604281,
+     "sim": 0.4201337769449335
+    }
+   ],
+   "fcSim": 0.7586822866857175
+  },
+  {
+   "support": 0.0013456421052890537,
+   "refute": 0.07993955349824815,
+   "stance": "neutral",
+   "quote": "Claim checked: \"“Queen Elizabeth shot dead in Detroit.”\" — Instagram posts.",
+   "quoteProb": 0.09015028341662312,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "Queen Elizabeth died in the United Kingdom, not in Detroit",
+   "url": "https://politifact.com/factchecks/2022/sep/09/instagram-posts/queen-elizabeth-died-united-kingdom-not-detroit/",
+   "date": "2022-09-08T00:00:00Z",
+   "words": 0,
+   "maxSim": 0.6204149972058398,
+   "rating": "Pants on Fire",
+   "claimText": "“Queen Elizabeth shot dead in Detroit.”",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth died in the United Kingdom, not in Detroit.",
+     "entail": 0.0018864519931967166,
+     "contradict": 0.07380789526316914,
+     "sim": 0.6204149972058398
+    },
+    {
+     "text": "Claim checked: \"“Queen Elizabeth shot dead in Detroit.”\" — Instagram posts.",
+     "entail": 0.0004732727887585341,
+     "contradict": 0.9299620894489089,
+     "sim": 0.44908192208245146
+    }
+   ],
+   "fcSim": 0.46011172776500897
+  },
+  {
+   "support": 0.00021127394844275738,
+   "refute": 0.06155156587519812,
+   "stance": "neutral",
+   "quote": "Claim checked: \"A double rainbow was spotted above Buckingham Palace on the day of Queen Elizabeth II’s death.\".",
+   "quoteProb": 0.08206875450026416,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Was There a Double Rainbow Around Buckingham Palace After the ...",
+   "url": "https://www.snopes.com/fact-check/rainbow-buckingham-palace-queen-death/",
+   "date": "2022-09-08T06:24:38Z",
+   "words": 0,
+   "maxSim": 0.44541997908694575,
+   "rating": "True",
+   "claimText": "A double rainbow was spotted above Buckingham Palace on the day of Queen Elizabeth II’s death.",
+   "fcValue": 1,
+   "fcDirection": -1,
+   "allSents": [
+    {
+     "text": "Claim checked: \"A double rainbow was spotted above Buckingham Palace on the day of Queen Elizabeth II’s death.\".",
+     "entail": 0.0006779983733482569,
+     "contradict": 0.9685541544258381,
+     "sim": 0.44541997908694575
+    }
+   ],
+   "fcSim": 0.5039373885033727
+  },
+  {
+   "support": 0.6763017936374973,
+   "refute": 0.5217130616936247,
+   "stance": "mixed",
+   "quote": "8, 2022 NBC News, Queen Elizabeth II’s death live updates: Britain mourns longest-serving monarch, Sept.",
+   "quoteProb": 0.8996012480757556,
+   "read": true,
+   "aid": "A60",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "Claims Queen Elizabeth died because of the COVID-19 vaccine ...",
+   "url": "https://politifact.com/factchecks/2022/sep/08/tweets/claims-queen-elizabeth-died-because-covid-19-vacci/",
+   "date": "2022-09-08T00:00:00Z",
+   "words": 432,
+   "maxSim": 0.6957935146798477,
+   "rating": "False",
+   "claimText": "Queen Elizabeth died because of the COVID-19 vaccine.",
+   "fcValue": -1,
+   "fcDirection": -1,
+   "allSents": [
+    {
+     "text": "8, 2022 NBC News, Queen Elizabeth II’s death live updates: Britain mourns longest-serving monarch, Sept.",
+     "entail": 0.8996012480757556,
+     "contradict": 0.004974184108959401,
+     "sim": 0.6957935146798477
+    },
+    {
+     "text": "8, 2022 Associated Press, Queen Elizabeth II has tested positive for COVID-19, Feb.",
+     "entail": 0.003961689669670526,
+     "contradict": 0.9375057358450987,
+     "sim": 0.6047293668799165
+    },
+    {
+     "text": "Claims Queen Elizabeth died because of the COVID-19 vaccine ...",
+     "entail": 0.0011640172718307036,
+     "contradict": 0.6466935863062621,
+     "sim": 0.584685645877191
+    },
+    {
+     "text": "Over the years, PolitiFact has debunked several death hoaxes about Queen Elizabeth II, but on Sept.",
+     "entail": 0.0006571360692279349,
+     "contradict": 0.5982904569575205,
+     "sim": 0.5627851640192346
+    },
+    {
+     "text": "20, 2022 New York Times, Queen Elizabeth and Prince Philip receive vaccinations in Britain, Jan.",
+     "entail": 0.0010521605495766417,
+     "contradict": 0.9587642958851841,
+     "sim": 0.527118078449917
+    },
+    {
+     "text": "7, 2022 BBC, Queen under medical supervision at Balmoral, Sept.",
+     "entail": 0.013434463840137974,
+     "contradict": 0.019860583889800665,
+     "sim": 0.46682471586673424
+    },
+    {
+     "text": "Claims that the queen died because of the COVID-19 vaccine lack evidence.",
+     "entail": 0.0009192484961108692,
+     "contradict": 0.18575264740944877,
+     "sim": 0.4380549007957193
+    }
+   ],
+   "fcSim": 0.6189921674723272
+  },
+  {
+   "support": 0.7597319956381661,
+   "refute": 0.46677156413243037,
+   "stance": "supports",
+   "quote": "19, 2022 Rolling Stone, Queen Elizabeth II, Longest-Reigning Monarch, Dead at 96, Sept.",
+   "quoteProb": 0.8525071082784899,
+   "read": true,
+   "aid": "A59",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "'Simpsons' didn't predict queen's death – PolitiFact",
+   "url": "https://politifact.com/factchecks/2022/sep/19/viral-image/simpsons-didnt-predict-queens-death/",
+   "date": "2022-09-15T00:00:00Z",
+   "words": 379,
+   "maxSim": 0.7109006116928658,
+   "rating": "Pants on Fire",
+   "claimText": "“The Simpsons” predicted Queen Elizabeth II’s 2022 death.",
+   "fcValue": -1,
+   "fcDirection": 1,
+   "allSents": [
+    {
+     "text": "19, 2022 Rolling Stone, Queen Elizabeth II, Longest-Reigning Monarch, Dead at 96, Sept.",
+     "entail": 0.8525071082784899,
+     "contradict": 0.02817468650465882,
+     "sim": 0.7109006116928658
+    },
+    {
+     "text": "It’s time to add another prediction to the list: Queen Elizabeth II’s death.",
+     "entail": 0.0004975076841325058,
+     "contradict": 0.0067057354742218475,
+     "sim": 0.6599419203541493
+    },
+    {
+     "text": "2, 2020 Wikisimpsons, Queen Elizabeth II, visited Sept.",
+     "entail": 0.0010577726527651265,
+     "contradict": 0.9662488407853698,
+     "sim": 0.6104029342213221
+    },
+    {
+     "text": "The second shows her lying in a partially opened casket displaying the words “Elizabeth II 1926-2022.”",
+     "entail": 0.5565305858827329,
+     "contradict": 0.014755025448686752,
+     "sim": 0.6027548430851585
+    },
+    {
+     "text": "19, 2022 The Star, From Paddington Bear to 'The Simpsons': Queen Elizabeth in pop culture, Sept.",
+     "entail": 0.006634006778319459,
+     "contradict": 0.05241543432455216,
+     "sim": 0.4671497089704362
+    },
+    {
+     "text": "According to a Wiki page dedicated to “The Simpsons,” Elizabeth has appeared in six episodes, none of which mention her death.",
+     "entail": 0.00018348024920506506,
+     "contradict": 0.9899302128216988,
+     "sim": 0.3967723037487321
+    },
+    {
+     "text": "15 Facebook post features two animated images of the queen, who died Sept.",
+     "entail": 0.002980425397621699,
+     "contradict": 0.9049467495660295,
+     "sim": 0.3826336838387069
+    }
+   ],
+   "fcSim": 0.6739333437273621
+  },
+  {
+   "support": 0.0013691945454776383,
+   "refute": 0.11402596732366005,
+   "stance": "neutral",
+   "quote": "Video of Irish dancers predates Queen Elizabeth II's death.",
+   "quoteProb": 0.11966402113333238,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Video of Irish dancers predates Queen Elizabeth II's death",
+   "url": "https://factcheck.afp.com/doc.afp.com.32J26B3",
+   "date": "2022-09-09T22:56:00Z",
+   "words": 0,
+   "maxSim": 0.5426592484084551,
+   "rating": "False",
+   "claimText": "Clip shows Irish dancers at Buckingham Palace after Queen Elizabeth II died",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Video of Irish dancers predates Queen Elizabeth II's death.",
+     "entail": 0.0023834569255574904,
+     "contradict": 0.2926742728803897,
+     "sim": 0.5426592484084551
+    },
+    {
+     "text": "Claim checked: \"Clip shows Irish dancers at Buckingham Palace after Queen Elizabeth II died\" — Multiple people.",
+     "entail": 0.001177582622610916,
+     "contradict": 0.8479517372135303,
+     "sim": 0.45435754712187887
+    }
+   ],
+   "fcSim": 0.5044273489307902
+  },
+  {
+   "support": 0.0005507804036712688,
+   "refute": 0.892184759550383,
+   "stance": "refutes",
+   "quote": "Queen Elizabeth II, the UK's longest-serving monarch, died on Thursday at Balmoral Castle in Scotland after reigning for 70 years.",
+   "quoteProb": 0.9880748808540191,
+   "read": true,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "Queen Elizabeth II dies: PM Modi shares old photos, says 'will never forget her warmth and kindness'",
+   "url": "https://www.indiatvnews.com/news/india/queen-elizabeth-ii-dies-pm-modi-shares-old-photos-with-queen-says-will-never-forget-her-warmth-and-kindness-2022-09-08-806632",
+   "date": "Thu, 08 Sep 2022 11:20:00 GMT",
+   "words": 207,
+   "maxSim": 0.7430155460763743,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II, the UK's longest-serving monarch, died on Thursday at Balmoral Castle in Scotland after reigning for 70 years.",
+     "entail": 0.00048505383771320983,
+     "contradict": 0.9880748808540191,
+     "sim": 0.7430155460763743
+    },
+    {
+     "text": "New Delhi: Queen Elizabeth ll dies: Prime Minister Narendra Modi on Thursday paid heartfelt tributes to Britain's Queen Elizabeth II, saying she was a stalwart who provided inspiring leadership to her nation and people.",
+     "entail": 0.0005811178111062535,
+     "contradict": 0.006602786720721654,
+     "sim": 0.6449235883256523
+    },
+    {
+     "text": "\"Her Majesty Queen Elizabeth II will be remembered as a stalwart of our times.",
+     "entail": 0.00045394160077720194,
+     "contradict": 0.017321034109721113,
+     "sim": 0.6203741648138805
+    },
+    {
+     "text": "(With inputs from PTI) ALSO READ | Queen Elizabeth II, Britain's longest-reigning monarch, dies at 96 ALSO READ | Charles, Queen Elizabeth II's eldest son, succeeds as England's King Read all the Breaking News Live on indiatvnews.com and Get Latest English News & Updates from India",
+     "entail": 0.0003884569001588986,
+     "contradict": 0.994810398684102,
+     "sim": 0.6023003850097779
+    },
+    {
+     "text": "Queen Elizabeth II dies: PM Modi shares old photos, says 'will never forget her warmth and kindness'",
+     "entail": 0.00041848912252882506,
+     "contradict": 0.007779880740400207,
+     "sim": 0.6009573762583605
+    }
+   ]
+  },
+  {
+   "support": 0.3842413699894501,
+   "refute": 0.8846979736479421,
+   "stance": "refutes",
+   "quote": "Queen Elizabeth II, Britain 's longing-reigning monarch, died on September 8 at her Scottish estate of Balmoral.",
+   "quoteProb": 0.9860599700895373,
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Queen Elizabeth II dies: A look at frontpage tributes from around the world",
+   "url": "https://www.moneycontrol.com/news/trends/current-affairs-trends/queen-elizabeth-ii-dies-a-look-at-frontpage-tributes-from-around-the-world-9152071.html",
+   "date": "Thu, 08 Sep 2022 20:28:00 GMT",
+   "words": 496,
+   "maxSim": 0.8482022276513633,
+   "allSents": [
+    {
+     "text": "September 09, 2022 / 08:58 IST Queen Elizabeth II died aged 96 on September 8.",
+     "entail": 0.4712491500968234,
+     "contradict": 0.379726721139272,
+     "sim": 0.8482022276513633
+    },
+    {
+     "text": "Queen Elizabeth II, Britain 's longing-reigning monarch, died on September 8 at her Scottish estate of Balmoral.",
+     "entail": 0.0006633122313043652,
+     "contradict": 0.9860599700895373,
+     "sim": 0.7322379578355556
+    },
+    {
+     "text": "Queen Elizabeth II dies: A look at frontpage tributes from around the world",
+     "entail": 0.0007418249118647345,
+     "contradict": 0.019779489628939686,
+     "sim": 0.6627297667375027
+    },
+    {
+     "text": "(Image credit:@BeingSamWise/Twitter) The death of Britain's Queen Elizabeth II on September 8 led to an outpouring of grief across the world.",
+     "entail": 0.0008440906535382132,
+     "contradict": 0.9853867297521489,
+     "sim": 0.596766735371765
+    },
+    {
+     "text": "The Guardian front page, Friday 9 September 2022; Queen Elizabeth II 1926-2022 pic.twitter.com/5ROqSmVqE1 — The Guardian (@guardian) September 8, 2022The Financial TimesOn the frontpage of the British daily was photo of the Queen attending the state opening of the parliament in 1971.",
+     "entail": 0.15634772251597648,
+     "contradict": 0.17313476272807302,
+     "sim": 0.5758358720521732
+    }
+   ]
+  },
+  {
+   "support": 0.0013525374460213757,
+   "refute": 0.8379288619996004,
+   "stance": "refutes",
+   "quote": "New Delhi: Queen Elizabeth II dies: In a sad state of affairs, the longest-serving monarch of the UK, died on Thursday, aged 96.",
+   "quoteProb": 0.9717608497859255,
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "Queen Elizabeth II dies: Sushmita Sen, Kareena Kapoor, Anushka Sharma & other celebs pay condolences",
+   "url": "https://www.indiatvnews.com/entertainment/celebrities/queen-elizabeth-ii-dies-sushmita-sen-kareena-kapoor-anushka-sharma-other-bollywood-celebs-pay-condolences-2022-09-09-806647",
+   "date": "Thu, 08 Sep 2022 18:27:00 GMT",
+   "words": 417,
+   "maxSim": 0.7623589179402672,
+   "allSents": [
+    {
+     "text": "New Delhi: Queen Elizabeth II dies: In a sad state of affairs, the longest-serving monarch of the UK, died on Thursday, aged 96.",
+     "entail": 0.0015270544333194855,
+     "contradict": 0.9717608497859255,
+     "sim": 0.7623589179402672
+    },
+    {
+     "text": "Queen Elizabeth II dies: Sushmita Sen, Kareena Kapoor, Anushka Sharma & other celebs pay condolences",
+     "entail": 0.0006628765862015799,
+     "contradict": 0.010585552874184306,
+     "sim": 0.5974352309568705
+    },
+    {
+     "text": "She posted a old picture of herself with Queen Elizabeth II along with a caption.",
+     "entail": 0.0011277112790855246,
+     "contradict": 0.17683809114811544,
+     "sim": 0.5572868382408559
+    },
+    {
+     "text": "(Image Source : INSTAGRAM/SHILPA SHETTY)Shilpa Shetty's Instagram Story Queen Elizabeth II, the UK's longest-reigning monarch was placed under medical supervision earlier on Thursday after her condition deteriorated.",
+     "entail": 0.00037398067185250207,
+     "contradict": 0.9540280554769894,
+     "sim": 0.5572390139268241
+    },
+    {
+     "text": "(Image Source : INSTAGRAM/KAREENA KAPOOR ANUSHKA SHARMA)Kareena Kapoor and Anushka Sharma's Instagram Story Sushmita Sen took to her Instagram handle and posted a picture of Queen Elizabeth II along with a note.",
+     "entail": 0.0004011178308696329,
+     "contradict": 0.4355907213118531,
+     "sim": 0.479465647546355
+    },
+    {
+     "text": "Anushka Sharma also posted the same picture of Queen Elizabeth II but in black-white.",
+     "entail": 0.00033906862088921535,
+     "contradict": 0.018893186468127047,
+     "sim": 0.43810189523155274
+    },
+    {
+     "text": "\"The Queen died peacefully at Balmoral this afternoon.",
+     "entail": 0.0024414479789267073,
+     "contradict": 0.267954713718893,
+     "sim": 0.4175300098482746
+    }
+   ]
+  },
+  {
+   "support": 0.010268280023753318,
+   "refute": 0.9930874250970666,
+   "stance": "refutes",
+   "quote": "Queen Elizabeth II Dies at 96 After 70 Years on Throne | Read Royal Family’s Official Statement Here",
+   "quoteProb": 0.993242744139452,
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "Queen Elizabeth II Dies at 96 After 70 Years on Throne | Read Royal Family’s Official Statement Here",
+   "url": "https://www.india.com/news/world/queen-elizabeth-ii-dies-at-96-after-70-years-on-throne-read-royal-familys-official-statement-here-5620461/",
+   "date": "Thu, 08 Sep 2022 13:02:00 GMT",
+   "words": 310,
+   "maxSim": 0.7417690909843369,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II, Britain’s longest-reigning monarch and a rock of stability across much of a turbulent century, died Thursday after 70 years on the throne.",
+     "entail": 0.0004531600727835073,
+     "contradict": 0.9926214679699102,
+     "sim": 0.7417690909843369
+    },
+    {
+     "text": "Queen Elizabeth II Dies at 96 After 70 Years on Throne | Read Royal Family’s Official Statement Here",
+     "entail": 0.0006834496713781452,
+     "contradict": 0.993242744139452,
+     "sim": 0.7203357383450864
+    },
+    {
+     "text": "Operation London Bridge: Here’s what happens after Queen Elizabeth’s death London: Queen Elizabeth II, Britain’s longest-reigning monarch died Thursday after 70 years on the throne.",
+     "entail": 0.0006395363317589701,
+     "contradict": 0.9868071272244044,
+     "sim": 0.6613327521107525
+    },
+    {
+     "text": "The King and The Queen Consort will remain at Balmoral this evening and will return to London tomorrow. pic.twitter.com/VfxpXro22W — The Royal Family (@RoyalFamily) September 8, 2022 The royal family’s official website also appeared all black late Thursday after the official announcement that Queen Elizabeth, 96, had passed away after 70 years on the throne.",
+     "entail": 0.018704003494509208,
+     "contradict": 0.8595504130695698,
+     "sim": 0.5485880542744611
+    },
+    {
+     "text": "King Charles issues statement on death of Queen, his mother In his first action as monarch, King Charles issued a statement on the death of his mother, Queen Elizabeth, who passed away on Thursday at age 96.",
+     "entail": 0.003012679670955004,
+     "contradict": 0.1441620268914014,
+     "sim": 0.44167338460880834
+    },
+    {
+     "text": "The Queen died peacefully at Balmoral this afternoon.",
+     "entail": 0.0023079150321156285,
+     "contradict": 0.5194453747499473,
+     "sim": 0.44062167301005795
+    },
+    {
+     "text": "“The Queen died peacefully at Balmoral this afternoon,” the royal family tweeted at 6:30 p.m. local time (1:30 p.m.",
+     "entail": 0.0012953182723596367,
+     "contradict": 0.903860031868338,
+     "sim": 0.4111420643417394
+    }
+   ]
+  },
+  {
+   "support": 0.6643161379981253,
+   "refute": 0.9650939816748813,
+   "stance": "refutes",
+   "quote": "Queen Elizabeth II, Britain’s longest-reigning monarch, dies at 96",
+   "quoteProb": 0.9682953564425572,
+   "read": true,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Scroll",
+   "title": "Queen Elizabeth II, Britain’s longest-reigning monarch, dies at 96",
+   "url": "https://scroll.in/latest/1032415/queen-elizabeth-ii-britains-longest-reigning-monarch-dies-at-96",
+   "date": "Wed, 07 Sep 2022 17:25:00 GMT",
+   "words": 710,
+   "maxSim": 0.7259164312175814,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II, Britain’s longest-reigning sovereign and the world’s oldest monarch, died on Thursday at the Balmoral Castle in Scotland at the age of 96.“The Queen died peacefully at Balmoral this afternoon,” the Royal Family said.",
+     "entail": 0.0009841346077018507,
+     "contradict": 0.9554898573718534,
+     "sim": 0.7259164312175814
+    },
+    {
+     "text": "RIP Queen Elizabeth. https://t.co/3Y0kB0bsFN— Shashi Tharoor (@ShashiTharoor) September 8, 2022 — United Nations (@UN) September 8, 2022 It is with deep sadness that we learned of the death of Her Majesty Queen Elizabeth II.",
+     "entail": 0.8847075189139447,
+     "contradict": 0.0009935059160143904,
+     "sim": 0.7147002910455831
+    },
+    {
+     "text": "Queen Elizabeth II, Britain’s longest-reigning monarch, dies at 96",
+     "entail": 0.00039515204336719396,
+     "contradict": 0.9973811751369315,
+     "sim": 0.7112513431917197
+    },
+    {
+     "text": "Since then, she has been the queen of Britain and more than a dozen other countries including Canada, Australia and New Zealand.Her reign spanned 15 prime ministers starting with Winston Churchill.In 2021, Queen Elizabeth lost her husband Prince Philip, who was 99.",
+     "entail": 0.0009893684281252774,
+     "contradict": 0.009291523056851147,
+     "sim": 0.5282238181651993
+    },
+    {
+     "text": "She personified everything that makes British people proud, he added.Prime Minister Narendra Modi said that he will always remember Queen Elizabeth for her warmth and kindness.I had memorable meetings with Her Majesty Queen Elizabeth II during my UK visits in 2015 and 2018.",
+     "entail": 0.0004605901430759566,
+     "contradict": 0.0039038609917242065,
+     "sim": 0.5253132928053534
+    },
+    {
+     "text": "“And I hope this renewed sense of togetherness will be felt for many years to come.”Leaders across the world paid tributes to Queen Elizabeth.The new king, Charles III, said her death was a moment of great sadness for him and their entire family.",
+     "entail": 0.0008202828351711088,
+     "contradict": 0.23876668167659185,
+     "sim": 0.48253990379614575
+    },
+    {
+     "text": "Our thoughts and prayers are with you.— Володимир Зеленський (@ZelenskyyUa) September 8, 2022 The Queen over the yearsQueen Elizabeth, Prince Philip and David Webster speak with ballerina Margot Fonteyn in London on June 10, 1958.",
+     "entail": 0.006075714931418007,
+     "contradict": 0.5212289662746228,
+     "sim": 0.4809990017877218
+    }
+   ]
+  },
+  {
+   "support": 0.008852944160126242,
+   "refute": 0.9785095598508667,
+   "stance": "refutes",
+   "quote": "Queen Elizabeth II, Britain’s longest-reigning monarch and a rock of stability across much of a turbulent century, died Thursday after 70 years on the throne.",
+   "quoteProb": 0.9916912651592994,
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "Queen Elizabeth II, Britain's longest-serving monarch, dies at 96",
+   "url": "https://www.newindianexpress.com/world/2022/sep/08/queen-elizabeth-ii-britains-longest-serving-monarch-dies-at-96-2496243.html",
+   "date": "Thu, 08 Sep 2022 11:51:00 GMT",
+   "words": 2376,
+   "maxSim": 0.7417690909843369,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II, Britain’s longest-reigning monarch and a rock of stability across much of a turbulent century, died Thursday after 70 years on the throne.",
+     "entail": 0.0005027290457755082,
+     "contradict": 0.9916912651592994,
+     "sim": 0.7417690909843369
+    },
+    {
+     "text": "Queen Elizabeth II, Britain's longest-serving monarch, dies at 96",
+     "entail": 0.000689613764219126,
+     "contradict": 0.9961289304292616,
+     "sim": 0.7027840097529164
+    },
+    {
+     "text": "Elizabeth, on a visit to Kenya, was told that she was now queen.",
+     "entail": 0.0008098392909884647,
+     "contradict": 0.644866409217954,
+     "sim": 0.5107007855584339
+    },
+    {
+     "text": "She headed the 54-nation Commonwealth, built around Britain and its former colonies.A member of staff holds a board readingMarried for more than 73 years to Prince Philip, who died in 2021 at age 99, Elizabeth was matriarch to a royal family whose troubles were a subject of global fascination -- amplified by fictionalized accounts such as TV series “The Crown.”",
+     "entail": 0.017461746215780432,
+     "contradict": 0.08220054416086874,
+     "sim": 0.5060488928781489
+    },
+    {
+     "text": "When Elizabeth was 21, almost five years before she became queen, she promised the people of Britain and the Commonwealth that “my whole life, whether it be long or short, shall be devoted to your service.”It was a promise she kept across more than seven decades.Despite Britain’s complex and often fraught ties with its former colonies, Elizabeth was widely respected and remained head of state of more than a dozen countries, from Canada to Tuvalu.",
+     "entail": 0.0004135165114611679,
+     "contradict": 0.0029395958403962727,
+     "sim": 0.4871215304202594
+    },
+    {
+     "text": "But she remained firmly in control of the monarchy and at the center of national life as Britain celebrated her Platinum Jubilee with days of parties and pageants in June 2022.The same month she became the second longest-reigning monarch in history, behind 17th-century French King Louis XIV, who took the throne at age 4.",
+     "entail": 0.009323759144953283,
+     "contradict": 0.30760205617630554,
+     "sim": 0.4716262049305073
+    },
+    {
+     "text": "6, 1952, Elizabeth reigned over a Britain that rebuilt from war and lost its empire; joined the European Union and then left it; and transformed from industrial powerhouse to uncertain 21st century society.",
+     "entail": 0.0018886919149686617,
+     "contradict": 0.9024398749998878,
+     "sim": 0.4597303511478223
+    }
+   ]
+  },
+  {
+   "support": 0.0006910914180683746,
+   "refute": 0.9851813547506133,
+   "stance": "refutes",
+   "quote": "Queen Elizabeth II, Britain's longest-reigning monarch, died Thursday after 70 years on the throne.",
+   "quoteProb": 0.9919436423233091,
+   "read": true,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "Queen Elizabeth II Dies at 96: Who Is Next In Line For The British Throne?",
+   "url": "https://www.india.com/news/world/queen-elizabeth-ii-death-news-british-line-of-succession-prince-charles-next-in-line-for-the-british-throne-5620124/",
+   "date": "Thu, 08 Sep 2022 11:11:00 GMT",
+   "words": 565,
+   "maxSim": 0.7535856224230051,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II, Britain's longest-reigning monarch, died Thursday after 70 years on the throne.",
+     "entail": 0.0006496889589469071,
+     "contradict": 0.9919436423233091,
+     "sim": 0.7535856224230051
+    },
+    {
+     "text": "(Photo: AFP) London: Queen Elizabeth II, Britain’s longest-reigning monarch, died Thursday after 70 years on the throne.",
+     "entail": 0.0006035110106196686,
+     "contradict": 0.9906702859875525,
+     "sim": 0.7121944381537602
+    },
+    {
+     "text": "Queen Elizabeth II Dies at 96: Who Is Next In Line For The British Throne?",
+     "entail": 0.0004843572642529341,
+     "contradict": 0.9969106184911588,
+     "sim": 0.7050931598915126
+    },
+    {
+     "text": "Queen Elizabeth II (R) stands with Britain's Prince Charles, Prince of Wales to watch a special flypast from Buckingham Palace balcony following the Queen's Birthday Parade on June 2, 2022.",
+     "entail": 0.0006723488946834291,
+     "contradict": 0.9864360883150678,
+     "sim": 0.6884700291336969
+    },
+    {
+     "text": "Queen Elizabeth took over the reigns in 1952 after her father died.",
+     "entail": 0.0008650651304522642,
+     "contradict": 0.991105774955807,
+     "sim": 0.5821390152722644
+    },
+    {
+     "text": "Who will succeed Queen Elizabeth II Queen Elizabeth II’s eldest son Prince Charles has been first in line to the British throne.",
+     "entail": 0.0005585547905897537,
+     "contradict": 0.597012253468341,
+     "sim": 0.5595914597130267
+    },
+    {
+     "text": "That means Queen Elizabeth II’s eldest son, Prince Charles, became king immediately upon her death Thursday afternoon at Balmoral Castle in Scotland.",
+     "entail": 0.0008279151184547856,
+     "contradict": 0.9669757714646537,
+     "sim": 0.5559924306719407
+    }
+   ]
+  },
+  {
+   "support": 0.07046733156936263,
+   "refute": 0.8814709663202648,
+   "stance": "refutes",
+   "quote": "Britain's Queen Elizabeth II, whose reign lasted 70 years, died aged 96 on September 8.",
+   "quoteProb": 0.9960003162235197,
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "World leaders mourn Queen Elizabeth II: ‘She defined an era’",
+   "url": "https://www.moneycontrol.com/news/trends/current-affairs-trends/queen-elizabeth-dies-world-leaders-pay-tribute-9151991.html",
+   "date": "Sun, 07 Sep 2025 17:00:00 GMT",
+   "words": 867,
+   "maxSim": 0.7739961195505949,
+   "allSents": [
+    {
+     "text": "Britain's Queen Elizabeth II, whose reign lasted 70 years, died aged 96 on September 8.",
+     "entail": 0.000816875304045421,
+     "contradict": 0.9960003162235197,
+     "sim": 0.7739961195505949
+    },
+    {
+     "text": "World leaders mourn Queen Elizabeth II: ‘She defined an era’",
+     "entail": 0.00032634213630004783,
+     "contradict": 0.010155426632516104,
+     "sim": 0.6767918946694568
+    },
+    {
+     "text": "September 09, 2022 / 07:47 IST Queen Elizabeth was Britain's longest-serving monarch.",
+     "entail": 0.006624242244023312,
+     "contradict": 0.010271783415943737,
+     "sim": 0.6475979670876215
+    },
+    {
+     "text": "There will never be another like Queen Elizabeth II. https://t.co/mrLLroJQ4G — Rishi Sunak (@RishiSunak) September 8, 2022United States President Joe Biden and First Lady Jill Biden said people around the world felt a personal connection with the Queen.",
+     "entail": 0.035436216160805264,
+     "contradict": 0.747203290902149,
+     "sim": 0.6359584639788234
+    },
+    {
+     "text": "Queen Elizabeth II lived an incredible life of service and had a profound impact on countless lives and historic events.",
+     "entail": 0.00017866316301807971,
+     "contradict": 0.00440330118787655,
+     "sim": 0.6130557862242688
+    },
+    {
+     "text": "Our statement on the death of Queen Elizabeth II. pic.twitter.com/0n7pmVVg2w — President Biden (@POTUS) September 8, 2022Vice President Kamala Harris said the Queen lived \"an incredible life of service\" and had a deep impact on countless lives and historic events.",
+     "entail": 0.09283915263066297,
+     "contradict": 0.20928945771372914,
+     "sim": 0.6114676117722715
+    },
+    {
+     "text": "She will be missed.\"Sending our deepest condolences to the people of the UK and around the world mourning the passing of Queen Elizabeth II.",
+     "entail": 0.0012048218644029132,
+     "contradict": 0.06059117339127862,
+     "sim": 0.6080494156791475
+    }
+   ]
+  },
+  {
+   "support": 0.5386019157297625,
+   "refute": 0.7753275265951018,
+   "stance": "refutes",
+   "quote": "Queen Elizabeth II dies aged 96",
+   "quoteProb": 0.9694947693677459,
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Express Tribune",
+   "title": "Queen Elizabeth II dies aged 96",
+   "url": "https://tribune.com.pk/story/2375599/queen-elizabeth-ii-dies-aged-96",
+   "date": "Thu, 08 Sep 2022 11:29:00 GMT",
+   "words": 1240,
+   "maxSim": 0.8044643760511112,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II dies aged 96",
+     "entail": 0.002413354044527628,
+     "contradict": 0.9694947693677459,
+     "sim": 0.8044643760511112
+    },
+    {
+     "text": "Charles, Prince of Wales, who at 73 is the oldest heir apparent in British history, becomes king immediately Newsdesk September 08, 2022 6 min read Queen Elizabeth II dies aged 96 ISLAMABAD: Queen Elizabeth II, the longest-serving monarch in British history and an icon instantly recognisable to billions of people around the world, died on Thursday.",
+     "entail": 0.6811023114090331,
+     "contradict": 0.05981724555951151,
+     "sim": 0.674333759821876
+    },
+    {
+     "text": "LIVE: Aerial view of Buckingham Palace after Queen Elizabeth, Britain's longest-reigning monarch and the nation's figurehead for seven decades, has died aged 96, Buckingham Palace said on Thursday https://t.co/pwNOgUKpCR — Reuters (@Reuters) September 8, 2022 \"The Queen died peacefully at Balmoral this afternoon,\" said the statement issued at 6:30pm (1730 GMT).",
+     "entail": 0.11174873605525389,
+     "contradict": 0.09147849554295746,
+     "sim": 0.6479704237814009
+    },
+    {
+     "text": "She tweeted, “I extend my heartfelt condolences to the Royal family and the people of the United Kingdom on the sad demise of Queen Elizabeth II.",
+     "entail": 0.0005427777812561685,
+     "contradict": 0.02379138422855136,
+     "sim": 0.5987177124088513
+    },
+    {
+     "text": "Queen Elizabeth II took to the throne on February 6, 1952, and ruled the realm for 70 years and 214 days.",
+     "entail": 0.000768342805683611,
+     "contradict": 0.32519760420158395,
+     "sim": 0.5978848882517972
+    },
+    {
+     "text": "“Deeply grieved at the passing of Her Majesty Queen Elizabeth II.",
+     "entail": 0.001115178910790184,
+     "contradict": 0.04971491316602658,
+     "sim": 0.591519920242122
+    },
+    {
+     "text": "Condolences President Arif Alvi, who is the head of state of the second most populous country in the commonwealth of former British colonies, hailed Queen Elizabeth II as a \"great and beneficent ruler\" following her death.",
+     "entail": 0.0012756346450199737,
+     "contradict": 0.02045183671169106,
+     "sim": 0.5528245817737516
+    }
+   ]
+  },
+  {
+   "support": 0.5764275677015411,
+   "refute": 0.7468948650969581,
+   "stance": "mixed",
+   "quote": "Queen Elizabeth II, the UK's longest-serving monarch, has died at Balmoral aged 96, after reigning for 70 years.",
+   "quoteProb": 0.9895446146263797,
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Britain starts a period of national mourning; heralds reign of King Charles III",
+   "url": "https://www.livemint.com/news/india/queen-elizabeth-ii-dies-live-updates-queen-died-peacefully-at-balmoral-11662659601776.html",
+   "date": "Mon, 12 Sep 2022 04:10:00 GMT",
+   "words": 1370,
+   "maxSim": 0.7390897998126986,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II, the UK's longest-serving monarch, has died at Balmoral aged 96, after reigning for 70 years.",
+     "entail": 0.0006193632463755047,
+     "contradict": 0.9895446146263797,
+     "sim": 0.7390897998126986
+    },
+    {
+     "text": "It will also be read out in other locations across Britain.9 Sep 2022, 11:49:57 PM ISTPresident Joe Biden to attend Queen Elizabeth II's funeralPresident Joe Biden told reporters on Friday that he planned to attend the funeral for Queen Elizabeth II.Biden was the 13th and final U.S. president to meet the woman whose reign spanned seven decades.",
+     "entail": 0.0026458563045981035,
+     "contradict": 0.0012641247177632388,
+     "sim": 0.6142387809223502
+    },
+    {
+     "text": "The period of national mourning will end the day after the Queen's funeral.9 Sep 2022, 06:47:40 PM ISTCricket in England will resume tomorrowFollowing a suspension of games on September 9 due to the passing of Queen Elizabeth II, cricket in England will resume on September 10.9 Sep 2022, 06:41:35 PM ISTKing Charles, Queen Consort Camilla arrive in LondonKing Charles and Queen Consort Camilla have arrived in London.",
+     "entail": 0.9265950587742118,
+     "contradict": 0.00660454253910256,
+     "sim": 0.5714686647764922
+    },
+    {
+     "text": "The prime minister will later attend a memorial service for Queen Elizabeth II at St.",
+     "entail": 0.0014824774004321404,
+     "contradict": 0.037678072572509276,
+     "sim": 0.5708486120586478
+    },
+    {
+     "text": "Every year of Queen Elizabeth's nearly century-long reign was indicated with each shot.9 Sep 2022, 07:02:14 PM ISTQueen’s body will be moved to LondonThe Queen's body will be moved from Balmoral Castle to Edinburgh, and then to London.",
+     "entail": 0.008788051815223423,
+     "contradict": 0.0034182411505393434,
+     "sim": 0.533362657998128
+    },
+    {
+     "text": "“In recognition of her own loyal public service since our marriage 17 years ago, she becomes my Queen Consort.“I know she will bring to the demands of her new role the steadfast devotion to duty on which I have come to rely so much.View full ImageBritain's King Charles and Queen Camilla walk outside Buckingham Palace, following the passing of Britain's Queen Elizabeth, in London, Britain, September 9, 2022.",
+     "entail": 0.011017234526584409,
+     "contradict": 0.0057208909916672745,
+     "sim": 0.5175693973604909
+    },
+    {
+     "text": "It is also never flown at half-mast.9 Sep 2022, 08:22:21 PM ISTIndian sand artist pays tribute to QueenView full Image‘Heartfelt Tribute to Her Majesty #QueenElizabeth II , the world has lost a great personality.",
+     "entail": 0.3426241510598886,
+     "contradict": 0.03317883537033773,
+     "sim": 0.4528614501877637
+    }
+   ]
+  },
+  {
+   "support": 0.0009687713337421367,
+   "refute": 0.7776784648425736,
+   "stance": "refutes",
+   "quote": "Queen Elizabeth II, Britain’s longest-reigning monarch and a symbol of stability across much of a turbulent century, died on Thursday.",
+   "quoteProb": 0.9953569027197045,
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "President Murmu, PM Modi condole death of world’s oldest monarch Queen Elizabeth II",
+   "url": "https://www.financialexpress.com/india-news/queen-elizabeth-ii-dies-president-droupadi-murmu-pm-narenra-modi-rahul-gandhi-condole-death/2660491/",
+   "date": "Thu, 08 Sep 2022 20:39:00 GMT",
+   "words": 576,
+   "maxSim": 0.7730412301608041,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II, Britain’s longest-reigning monarch and a symbol of stability across much of a turbulent century, died on Thursday.",
+     "entail": 0.00033355351416366905,
+     "contradict": 0.9953569027197045,
+     "sim": 0.7730412301608041
+    },
+    {
+     "text": "Deeply pained by the demise of HM Queen Elizabeth II, the longest-reigning monarch of the United Kingdom.",
+     "entail": 0.0006723268528003272,
+     "contradict": 0.01751983012962554,
+     "sim": 0.6564583657513055
+    },
+    {
+     "text": "Queen Elizabeth II, Britain's longest-reigning sovereign, passed away peacefully at the Balmoral Castle in Scotland.",
+     "entail": 0.0004529322957125052,
+     "contradict": 0.03602693921926316,
+     "sim": 0.6133778120373451
+    },
+    {
+     "text": "(AP Photo/Alastair Grant Pool, File) Queen Elizabeth II, Britain’s longest-reigning sovereign, passed away peacefully at the Balmoral Castle in Scotland.",
+     "entail": 0.00047227296953333315,
+     "contradict": 0.039428337352450764,
+     "sim": 0.6059312328877822
+    },
+    {
+     "text": "In the passing away of Queen Elizabeth II, the world has lost an exemplary leader.",
+     "entail": 0.0006351162464932438,
+     "contradict": 0.006116245611256799,
+     "sim": 0.6031782385808454
+    },
+    {
+     "text": "President Murmu, PM Modi condole death of world’s oldest monarch Queen Elizabeth II",
+     "entail": 0.0007331165347082898,
+     "contradict": 0.029286226944254288,
+     "sim": 0.6008417685383777
+    },
+    {
+     "text": "“My condolences to the people of UK and the Royal Family on the passing away of Her Majesty Queen Elizabeth II.",
+     "entail": 0.0013097343757378455,
+     "contradict": 0.22622521861495168,
+     "sim": 0.5852907911518
+    }
+   ]
+  },
+  {
+   "support": 0.12357114003586536,
+   "refute": 0.27525422520992554,
+   "stance": "neutral",
+   "quote": "Queen Elizabeth II Britain’s longest-serving monarch 8 September 2022, 2.",
+   "quoteProb": 0.36653441724142793,
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "jagranjosh.com",
+   "title": "List Of Notable World Personalities Who Died This Year (2022)",
+   "url": "https://www.jagranjosh.com/general-knowledge/list-of-notable-world-personalities-who-died-this-year-1672317438-1",
+   "date": "Thu, 29 Dec 2022 05:00:00 GMT",
+   "words": 550,
+   "maxSim": 0.7244293338041674,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II Britain’s longest-serving monarch 8 September 2022, 2.",
+     "entail": 0.16452303376653035,
+     "contradict": 0.36653441724142793,
+     "sim": 0.7244293338041674
+    },
+    {
+     "text": "A collective outpouring of grief and respect was displayed throughout the world.“Queen Elizabeth was a life well lived, a promise with destiny kept, and she is mourned most deeply in her passing.",
+     "entail": 0.0005646356772027602,
+     "contradict": 0.008165384006819995,
+     "sim": 0.4719381249272925
+    },
+    {
+     "text": "List Of Notable World Personalities Who Died This Year (2022)",
+     "entail": 0.0015254658059270611,
+     "contradict": 0.0013535338321593756,
+     "sim": 0.46415352896255546
+    },
+    {
+     "text": "Madeleine Albright former US Secretary 23 March 2022 5.",
+     "entail": 0.0009564863578995747,
+     "contradict": 0.9939212457447462,
+     "sim": 0.3806569845958888
+    },
+    {
+     "text": "This eventful year of 2022 saw significant ups and downs, wars and revolutions, trends and tragedies, and as we bid adieu to it let's remember some of the significant world personalities we lost this year.",
+     "entail": 0.00041292790135112525,
+     "contradict": 0.008672718959374383,
+     "sim": 0.3451248062980045
+    }
+   ]
+  },
+  {
+   "support": 0.01240259589613337,
+   "refute": 0.4248932047641174,
+   "stance": "neutral",
+   "quote": "MANDATORY CREDIT TPX IMAGES OF THE DAYQueen Elizabeth II died of \"old age\" at 3:10 pm on September 8, according to her death certificate released nearly three-and-a-half hours before the news was announced to the world.",
+   "quoteProb": 0.5377416861182672,
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Queen Elizabeth II died of 'old age': Death certificate",
+   "url": "https://timesofindia.indiatimes.com/life-style/spotlight/queen-elizabeth-ii-died-of-old-age-death-certificate/articleshow/94552156.cms",
+   "date": "Fri, 30 Sep 2022 04:52:00 GMT",
+   "words": 703,
+   "maxSim": 0.7864652151169662,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II died of 'old age': Death certificate",
+     "entail": 0.0014393889435448852,
+     "contradict": 0.08634776070166778,
+     "sim": 0.7864652151169662
+    },
+    {
+     "text": "MANDATORY CREDIT TPX IMAGES OF THE DAYQueen Elizabeth II died of \"old age\" at 3:10 pm on September 8, according to her death certificate released nearly three-and-a-half hours before the news was announced to the world.",
+     "entail": 0.0017081754939005022,
+     "contradict": 0.9789634765869578,
+     "sim": 0.5847890955012053
+    },
+    {
+     "text": "An extract from the entry of Britain's late Queen Elizabeth in the Register of Deaths, which can also be referred to as a death certificate, published by the National Records of Scotland, is seen in this image obtained by Reuters on September 29, 2022.",
+     "entail": 0.021611582771193582,
+     "contradict": 0.035685638164559226,
+     "sim": 0.5600433959086477
+    },
+    {
+     "text": "Had the queen died in England, there would have been no requirement to register her death, as the law only applies to the sovereign's subjects.",
+     "entail": 0.0018097885003954476,
+     "contradict": 0.3814313890998955,
+     "sim": 0.48379419318252004
+    },
+    {
+     "text": "Elizabeth was the longest-serving monarch in British history and ruled as head of state for 70 years from 1952.",
+     "entail": 0.0023592171515514986,
+     "contradict": 0.014610567501183645,
+     "sim": 0.4482474444098791
+    },
+    {
+     "text": "The cause of death given only as \"old age\", with no other cause listed, could end speculation that the queen was suffering from a particular condition in the last year of her life.",
+     "entail": 0.0014519694222834027,
+     "contradict": 0.04522846705085925,
+     "sim": 0.42958000317138906
+    },
+    {
+     "text": "The certificate lists the queen's place of death as \"Balmoral Castle\"; her \"usual residence\" as Windsor Castle; the name of her late husband Prince Philip, Duke of Edinburgh; and the full names of her father king George VI, and mother queen Elizabeth.",
+     "entail": 0.0006529669172871632,
+     "contradict": 0.02700046615739833,
+     "sim": 0.40710606212065703
+    }
+   ]
+  },
+  {
+   "support": 0.0018296805546707858,
+   "refute": 0.7760277841911832,
+   "stance": "refutes",
+   "quote": "London: Queen Elizabeth II died of 'old age' on September 8, stated her death certificate released by the National Records of Scotland on Thursday.",
+   "quoteProb": 0.926882878382674,
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "Queen Elizabeth II's death certificate reveals why she died",
+   "url": "https://www.indiatvnews.com/news/world/queen-elizabeth-ii-death-certificate-reveals-why-she-died-balmoral-castle-latest-updates-2022-09-29-812461",
+   "date": "Thu, 29 Sep 2022 00:16:00 GMT",
+   "words": 330,
+   "maxSim": 0.7969585995036215,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II's death certificate reveals why she died",
+     "entail": 0.0004959983336197997,
+     "contradict": 0.012086593371187147,
+     "sim": 0.7969585995036215
+    },
+    {
+     "text": "London: Queen Elizabeth II died of 'old age' on September 8, stated her death certificate released by the National Records of Scotland on Thursday.",
+     "entail": 0.0010770358505483284,
+     "contradict": 0.9875622049052214,
+     "sim": 0.7015669353623033
+    },
+    {
+     "text": "Queen Elizabeth II's coffin was laid to rest alongside her husband, late Prince Philip, at a private burial at St.George's Chapel on Monday evening (September 19).",
+     "entail": 0.002972732269650872,
+     "contradict": 0.7765663499998822,
+     "sim": 0.5449587372476646
+    },
+    {
+     "text": "(With inputs from ANI) ALSO READ | Britain bids teary farewell to Queen Elizabeth II as coffin laid to rest at Windsor Castle ALSO READ | Queen's coffin was built decades ago; will require 8 pallbearers from armed forces | Details Read all the Breaking News Live on indiatvnews.com and Get Latest English News & Updates from World",
+     "entail": 0.00063824667123615,
+     "contradict": 0.06898500644864394,
+     "sim": 0.5269856128469337
+    },
+    {
+     "text": "Earlier in the day, hundreds of people queued at Windsor Castle in Berkshire the final resting place of Queen Elizabeth II in south-east England, as it reopened to the public for visits on Thursday for the first time since the death of the late monarch earlier this month.",
+     "entail": 0.001105685285194187,
+     "contradict": 0.8779643797750458,
+     "sim": 0.4525098620170971
+    },
+    {
+     "text": "The document, released by the National Records of Scotland, notes Britain’s longest-serving monarch died at 3.10 pm local time on September 8 due to \"old age\".",
+     "entail": 0.002171985664170828,
+     "contradict": 0.26843666756660717,
+     "sim": 0.40443085040415067
+    },
+    {
+     "text": "The Queen’s daughter, Princess Anne, is named as the \"informant\" on the document as it would have been her who notified the local registrar of her mother's death.",
+     "entail": 0.0006203452118438889,
+     "contradict": 0.09921727572871158,
+     "sim": 0.3508488862713482
+    }
+   ]
+  },
+  {
+   "support": 0.0020919837784148625,
+   "refute": 0.0585500055939629,
+   "stance": "neutral",
+   "quote": "Queen Elizabeth II Died Of Old Age Says Her Death Certificate",
+   "quoteProb": 0.07806667412528387,
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Queen Elizabeth II Died Of Old Age Says Her Death Certificate",
+   "url": "https://www.ndtv.com/world-news/queen-elizabeth-death-queen-elizabeth-ii-died-of-old-age-says-death-certificate-3389363",
+   "date": "Thu, 29 Sep 2022 11:05:00 GMT",
+   "words": 638,
+   "maxSim": 0.7738980644848483,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II Died Of Old Age Says Her Death Certificate",
+     "entail": 0.0027893117045531502,
+     "contradict": 0.07806667412528387,
+     "sim": 0.7738980644848483
+    }
+   ]
+  },
+  {
+   "support": 0.620444817854188,
+   "refute": 0.24435778121577073,
+   "stance": "supports",
+   "quote": "September 29, 2022 / 20:45 IST Queen Elizabeth II, who passed away peacefully in her Scotland summer residence of Balmoral Castle three weeks ago, succumbed to old age, according to an extract of the late monarch's death certificate released on Thursday.The document, released by the National Records of Scotland, notes Britain's longest-serving monarch died at 3.10 pm local time on September 8 due to \"old age\".",
+   "quoteProb": 0.8061136864464459,
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Queen Elizabeth II died of old age, reads her death certificate",
+   "url": "https://www.moneycontrol.com/news/world/queen-elizabeth-ii-died-of-old-age-reads-her-death-certificate-9252481.html",
+   "date": "Thu, 29 Sep 2022 08:15:00 GMT",
+   "words": 530,
+   "maxSim": 0.7884014205333033,
+   "allSents": [
+    {
+     "text": "September 29, 2022 / 20:45 IST Queen Elizabeth II, who passed away peacefully in her Scotland summer residence of Balmoral Castle three weeks ago, succumbed to old age, according to an extract of the late monarch's death certificate released on Thursday.The document, released by the National Records of Scotland, notes Britain's longest-serving monarch died at 3.10 pm local time on September 8 due to \"old age\".",
+     "entail": 0.8061136864464459,
+     "contradict": 0.001416380280212987,
+     "sim": 0.7884014205333033
+    },
+    {
+     "text": "Queen Elizabeth II died of old age, reads her death certificate",
+     "entail": 0.00042215571399379005,
+     "contradict": 0.010136306917811845,
+     "sim": 0.7811154915468665
+    },
+    {
+     "text": "The stone set into the floor now reads: \"George VI 1895-1952\" and \"Elizabeth 1900-2002\", followed by a metal star of the Order of the Garter and then \"Elizabeth II 1926-2022\" and \"Philip 1921-2021\".Princess Margaret, the Queen's sister who died in 2002, was cremated as per her wishes and her ashes were also moved to the George VI memorial chapel with her parents' coffins after the death of the Queen Mother later the same year.",
+     "entail": 0.06343821207741444,
+     "contradict": 0.13155429328658874,
+     "sim": 0.6549286742113716
+    },
+    {
+     "text": "George's Chapel, where she was buried beside her husband Prince Philip last week.On September 19, Queen Elizabeth II was laid to rest in the George VI Memorial Chapel, an enclave commissioned by her within the castle's St.",
+     "entail": 0.00096083057394713,
+     "contradict": 0.9559061992639709,
+     "sim": 0.5114746174719781
+    },
+    {
+     "text": "The document, released by the National Records of Scotland, notes Britain's longest-serving monarch died at 3.10 pm local time on September 8 due to \"old age\".",
+     "entail": 0.002007354430394967,
+     "contradict": 0.711105891272618,
+     "sim": 0.4046860408836457
+    },
+    {
+     "text": "The Queen's daughter, Princess Anne, is named as the \"informant\" on the document as it would have been her who notified the local registrar of her mother's death.When paying tribute to her mother, the Princess Royal revealed that she was with the head of state in her last moments.",
+     "entail": 0.0015891938677030284,
+     "contradict": 0.0762299970837724,
+     "sim": 0.3484534238253117
+    }
+   ]
+  },
+  {
+   "support": 0.7085769057141104,
+   "refute": 0.09821261647905441,
+   "stance": "supports",
+   "quote": "IMAGE: An announcement of the death of Queen Elizabeth II is seen on a fence outside the Palace of Holyroodhouse, in Holyrood, Edinburgh, Scotland, on September 8, 2022.",
+   "quoteProb": 0.9443561995729469,
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "rediff.com",
+   "title": "Queen Elizabeth II dies: What happens next?",
+   "url": "https://www.rediff.com/news/report/queen-elizabeth-ii-dies-what-happens-next/20220909.htm",
+   "date": "Fri, 09 Sep 2022 02:44:00 GMT",
+   "words": 545,
+   "maxSim": 0.7598564810213292,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II dies: What happens next?",
+     "entail": 0.001239024137600727,
+     "contradict": 0.01637810827526149,
+     "sim": 0.7598564810213292
+    },
+    {
+     "text": "IMAGE: An announcement of the death of Queen Elizabeth II is seen on a fence outside the Palace of Holyroodhouse, in Holyrood, Edinburgh, Scotland, on September 8, 2022.",
+     "entail": 0.9443561995729469,
+     "contradict": 0.0022458769719564697,
+     "sim": 0.6959313785303712
+    },
+    {
+     "text": "Photograph: Lee Smith/Reuters It set in motion a series of planned events, accompanied simultaneously by Operation Spring Tide -- the codename for Queen Elizabeth II's son and heir Charles succeeding her on the throne as King Charles III. 'London Bridge is down' is reportedly the way in which the death of the Queen would have been communicated to the Prime Minister, Liz Truss, by the Queen's private secretary.",
+     "entail": 0.0008263075343345879,
+     "contradict": 0.042868428759895695,
+     "sim": 0.4698619217489576
+    },
+    {
+     "text": "The death of the Queen is known in official circles in the United Kingdom as Operation London Bridge, the protocol for which has been triggered when Buckingham Palace announced the death of the 96-year-old monarch on Thursday evening.",
+     "entail": 0.002041661628066181,
+     "contradict": 0.8831589970099006,
+     "sim": 0.4545911336756862
+    },
+    {
+     "text": "As the Queen died at Balmoral Castle in Scotland, her body will be carried to London by royal train dubbed Operation Unicorn or Operation Overstudy will kick in for her body will be flown back to London.",
+     "entail": 0.0009578950354497799,
+     "contradict": 0.9382817195758573,
+     "sim": 0.4479305526908789
+    },
+    {
+     "text": "No official details have been released about what will happen over the coming days, but it is anticipated that the Queen will be given a full state funeral, as is traditional to mark the death of a monarch.",
+     "entail": 0.0009209972032767444,
+     "contradict": 0.01225832965127371,
+     "sim": 0.3678343248741464
+    }
+   ]
+  },
+  {
+   "support": 0.00028711762929120577,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Operation London Bridge: How They Planned the Queen's Death for 60 Years.",
+   "quoteProb": 0.00038282350572160773,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Everything-PR",
+   "title": "Operation London Bridge: How They Planned the Queen's Death for 60 Years",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORGVhY3dKQlY0b1A1bmhmYzhaNm00VjY3R2M5b3BPVkNRNFVqbEthX1JrMVBMd1I3c084MkRFdWcyMHVPYkpCeUwtWHhLTU9ENTNYbVh2aUVxV01UTEFZeWMwV3VvdS1BSHN5bk5iQ1FmMlVONG0yLTlvblo1QnhmOEZ0dUJHM3FqYjJIUW13MXlBWk40dlg0akg5N2g?oc=5",
+   "date": "Mon, 15 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3943917690581663,
+   "allSents": [
+    {
+     "text": "Operation London Bridge: How They Planned the Queen's Death for 60 Years.",
+     "entail": 0.001419490579946607,
+     "contradict": 0.0792469069186279,
+     "sim": 0.3943917690581663
+    }
+   ]
+  },
+  {
+   "support": 0.0002336042342363443,
+   "refute": 0.0000357018006503427,
+   "stance": "neutral",
+   "quote": "In 2021, Queen Elizabeth began a tree-planting initiative.",
+   "quoteProb": 0.0003114723123151257,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Times of India",
+   "title": "In 2021, Queen Elizabeth began a tree-planting initiative. By 2023, it became a nationwide memorial with",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPTzM5cFZiaVUwT010TUhlbG5fVk9SZ3h6RENkamFpMjBJM3VVRzBxSFR3SDdaZE51WHlQeF9zYmpSdTRKWnRjMmloRkxPSDlCRmR4TUxRaXYxQ3BoOHlOTFRTWF9kZ2lobm9Cc0YzeHZEd2dvX3JHWlZwNlkxLUFNRFhBYVNGVEhBZ2xEc1M1aTBDc1FwRnVKSnRyY1M2bU9QRTV0TGZ6c2doTXRKdk9SUHBlUDdLMEI2a2N1SElGSVdCRDFoN1lMV1pFQ3dDRC1ELWRJNk1VRzZSUVR4YTBvQm9vOFlSLVUteGh4WmRUMVRlX3FqaURDSVRrMENjb3lJb3VnU3F6LU9nVTdFZUs3T2Z2THRrem5iVktWatIBogJBVV95cUxPaWJRRC1TY0J6bFk0X0NWRm5KY0F5MHhSOGtQeWM4dFpMTUxER1VaZUxoaDRad014bGNKeUFYaTdzTllNWlJGNnRnc2lqNGxETl9LX0JET2hZbUFlY0Njb3ptc2JiVU9BcEJQdERrTVd2bkp2THFJdk04NjlrQ2podllzT2VUN0VlU1NXelc5MWZKVVhJdm42Ul9EM0tDdXBrYXRGcEtWckFMVFhGa0ZZSnhsWVlwLUdycXE1c19mcDdlb0xsajlnQXpmbDRzY3RHVklHNXhkNURyd2hoblFrYjhpUkE4ejQ4b291aW1WdmJucjZlU1VIYUZQY1pGbk1hQVFZQkd1T2tTTWRLOExVQVNfYm1aRUlWLUtIblcwcVNFUQ?oc=5",
+   "date": "Tue, 22 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4214274076510971,
+   "allSents": [
+    {
+     "text": "In 2021, Queen Elizabeth began a tree-planting initiative.",
+     "entail": 0.0008977817398814331,
+     "contradict": 0.010004654416109406,
+     "sim": 0.4214274076510971
+    }
+   ]
+  },
+  {
+   "support": 0.00021863822059859045,
+   "refute": 0.0013818812789649657,
+   "stance": "neutral",
+   "quote": "Princess Anne Gave Her Mother, Queen Elizabeth, This Reassurance Before Her Death.",
+   "quoteProb": 0.0018425083719532875,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "InStyle",
+   "title": "Princess Anne Gave Her Mother, Queen Elizabeth, This Reassurance Before Her Death",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS1RFUHVSckJ6eDU5dDhrTTV1T2trWElybVJMVzcwWnJ2bDNOTS1ERFJHbVdScVduc1IwRW9BZFQ5WG4tbTJtaXZjczU5Tk15SjJUaDN4TzZLdEpQNVk5MW5DVmc5bDF3eXNLNHRmTlQyQnphb2pqTVBUb3E3MFZpWVRKQmw3X2J1Z2xMN0M3WndhcURTa250SGZWMXdEMGFSMlE?oc=5",
+   "date": "Thu, 09 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44448069124731493,
+   "allSents": [
+    {
+     "text": "Princess Anne Gave Her Mother, Queen Elizabeth, This Reassurance Before Her Death.",
+     "entail": 0.0007061924242736602,
+     "contradict": 0.022579121888423488,
+     "sim": 0.44448069124731493
+    }
+   ]
+  },
+  {
+   "support": 0.0008119431776844794,
+   "refute": 0.0459358474267241,
+   "stance": "neutral",
+   "quote": "Elizabeth II statue in Wales will commemorate 'extraordinary reign'.",
+   "quoteProb": 0.061247796568965465,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Elizabeth II statue in Wales will commemorate 'extraordinary reign'",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsQk1ZRkFyTXRBa0ZVQzFxVS11UENBWlJBajVxR013WGtUTkpuNk02Q0RreWRkQjFOdnFlbFhfbUZsZU1sNzQyTkNoS0VtbHk0cGN5ZlFZUy1xQQ?oc=5",
+   "date": "Fri, 24 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.551928207553339,
+   "allSents": [
+    {
+     "text": "Elizabeth II statue in Wales will commemorate 'extraordinary reign'.",
+     "entail": 0.0015040269604289294,
+     "contradict": 0.139275287002295,
+     "sim": 0.551928207553339
+    }
+   ]
+  },
+  {
+   "support": 0.00028783098711381857,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Kate Middleton Wears Queen Elizabeth’s Jewelry on the Late Monarch’s 100th Birthday.",
+   "quoteProb": 0.00038377464948509144,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Vogue",
+   "title": "Kate Middleton Wears Queen Elizabeth’s Jewelry on the Late Monarch’s 100th Birthday",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVTlVSTJfWXJ3VkpJUERVaWxnR3ZxMzBKWDh3QUl1QjRyUzhmVzRiV3FPMk1vVklwZVhmcDdDRE5yMU9YT0tOSm1RUVZENXNsUlVvMEllakU0S0I4OVg1VVYzTkZzWF8teko3d0JPc2FKNV9jZU9pajY0a1RULV9MMWZhNjNyV01ocllZbQ?oc=5",
+   "date": "Tue, 21 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40433959142601994,
+   "allSents": [
+    {
+     "text": "Kate Middleton Wears Queen Elizabeth’s Jewelry on the Late Monarch’s 100th Birthday.",
+     "entail": 0.0012873457283472296,
+     "contradict": 0.9577383738432872,
+     "sim": 0.40433959142601994
+    }
+   ]
+  },
+  {
+   "support": 0.7314891684360537,
+   "refute": 0.47038315211402715,
+   "stance": "supports",
+   "quote": "Elizabeth II (Elizabeth Alexandra Mary; 21 April 1926 – 8 September 2022) was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022.",
+   "quoteProb": 0.9749593174904715,
+   "read": true,
+   "aid": "A21",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Elizabeth II",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_II",
+   "date": "",
+   "words": 247,
+   "maxSim": 0.8428573479466983,
+   "allSents": [
+    {
+     "text": "Elizabeth II (Elizabeth Alexandra Mary; 21 April 1926 – 8 September 2022) was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022.",
+     "entail": 0.9749593174904715,
+     "contradict": 0.0007101890186402529,
+     "sim": 0.8428573479466983
+    },
+    {
+     "text": "Elizabeth II",
+     "entail": 0.0011514946880490694,
+     "contradict": 0.010741916867886196,
+     "sim": 0.6278803188573161
+    },
+    {
+     "text": "When her father died in February 1952, Elizabeth, then 25 years old, became queen of seven independent Commonwealth countries and head of the Commonwealth.",
+     "entail": 0.0007911018650395438,
+     "contradict": 0.9718126080053853,
+     "sim": 0.612745236015598
+    },
+    {
+     "text": "Her reign of 70 years and 214 days is the longest of any British monarch, the second-longest of any sovereign state, and the longest of any queen regnant in history.",
+     "entail": 0.0016866075155823408,
+     "contradict": 0.14556456990001648,
+     "sim": 0.4373327277356697
+    },
+    {
+     "text": "Her father acceded to the throne in 1936 upon the abdication of his brother Edward VIII, making the ten-year-old Princess Elizabeth the heir presumptive.",
+     "entail": 0.0006371619549581508,
+     "contradict": 0.9777523303345564,
+     "sim": 0.4138954337502707
+    },
+    {
+     "text": "She was queen regnant of 32 sovereign states during her lifetime and was the monarch of 15 realms at her death.",
+     "entail": 0.0018020017892477484,
+     "contradict": 0.017973768028659232,
+     "sim": 0.38456550144905544
+    },
+    {
+     "text": "Elizabeth was born in Mayfair, London, during the reign of her paternal grandfather, King George V.",
+     "entail": 0.0008975632465050429,
+     "contradict": 0.038917315419898714,
+     "sim": 0.3638228835094324
+    }
+   ]
+  },
+  {
+   "support": 0.0010569347926283686,
+   "refute": 0.3779626000307288,
+   "stance": "neutral",
+   "quote": "The coronation of Elizabeth II as queen of the United Kingdom and the other Commonwealth realms took place on 2 June 1953 at Westminster Abbey in London.",
+   "quoteProb": 0.3906623171766515,
+   "read": false,
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Coronation of Elizabeth II",
+   "url": "https://en.wikipedia.org/wiki/Coronation_of_Elizabeth_II",
+   "date": "",
+   "words": 0,
+   "maxSim": 0.5483510385359457,
+   "allSents": [
+    {
+     "text": "The coronation of Elizabeth II as queen of the United Kingdom and the other Commonwealth realms took place on 2 June 1953 at Westminster Abbey in London.",
+     "entail": 0.0005013242195241372,
+     "contradict": 0.913110610477632,
+     "sim": 0.5483510385359457
+    },
+    {
+     "text": "Elizabeth acceded to the throne at the age of 25 upon the death of her father, George VI, on 6 February 1952, being proclaimed queen by her privy and executive councils shortly afterwards.",
+     "entail": 0.0019646967606236224,
+     "contradict": 0.9275246904029847,
+     "sim": 0.5299259519804154
+    }
+   ]
+  },
+  {
+   "support": 0.0005245914069931955,
+   "refute": 0.006160130644745127,
+   "stance": "neutral",
+   "quote": "Queen Elizabeth Wasn't with Prince Philip When He Died, New Book Claims: 'Left Without Saying Goodbye'.",
+   "quoteProb": 0.008213507526326836,
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Queen Elizabeth Wasn't with Prince Philip When He Died, New Book Claims: 'Left Without Saying Goodbye'",
+   "url": "https://uk.news.yahoo.com/queen-elizabeth-wasnt-prince-philip-170342332.html",
+   "date": "Mon, 30 Mar 2026 03:03:00 GMT",
+   "words": 0,
+   "maxSim": 0.5239704325652065,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth Wasn't with Prince Philip When He Died, New Book Claims: 'Left Without Saying Goodbye'.",
+     "entail": 0.0008560158018548393,
+     "contradict": 0.02369954800709987,
+     "sim": 0.5239704325652065
+    },
+    {
+     "text": "Royal biographer Hugo Vickers writes that the Queen didn't see Philip before he died, and that she was upset that her husband \"left without saying goodbye\" A new biography about the late Queen ...",
+     "entail": 0.0022367461036068635,
+     "contradict": 0.0655651660891162,
+     "sim": 0.3712022170336703
+    }
+   ]
+  },
+  {
+   "support": 0.7400912253714899,
+   "refute": 0.0005342306922190504,
+   "stance": "supports",
+   "quote": "On September 8, 2022, the UK and the world were rocked by the passing of Queen Elizabeth II at the age of 96.",
+   "quoteProb": 0.9865100259266724,
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "Secret notes, scrambled jets and code words: Frantic final hours the day the Queen died",
+   "url": "https://www.express.co.uk/news/royal/2246375/what-happened-day-queen-elizabeth-died",
+   "date": "Mon, 07 Sep 2026 23:44:00 GMT",
+   "words": 0,
+   "maxSim": 0.7581719332520351,
+   "allSents": [
+    {
+     "text": "On September 8, 2022, the UK and the world were rocked by the passing of Queen Elizabeth II at the age of 96.",
+     "entail": 0.9865100259266724,
+     "contradict": 0.0007123075896254006,
+     "sim": 0.7581719332520351
+    },
+    {
+     "text": "Secret notes, scrambled jets and code words: Frantic final hours the day the Queen died.",
+     "entail": 0.004535715185948361,
+     "contradict": 0.8990215977351057,
+     "sim": 0.364419454286945
+    }
+   ]
+  },
+  {
+   "support": 0.5956623968349146,
+   "refute": 0.778984503587125,
+   "stance": "mixed",
+   "quote": "The National Records of Scotland released the death certificate of Queen Elizabeth II on Thursday, exactly three weeks after the Queen died on September 8.The entry from the Register of Deaths lists the Queen’s cause of death as “old age.”",
+   "quoteProb": 0.9138340316625534,
+   "read": true,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Huffington Post UK",
+   "title": "Queen Elizabeth's Death Certificate Confirms Monarch Died Of Old Age",
+   "url": "https://www.huffingtonpost.co.uk/entry/queen-elizabeth-death-certificate-cause-of-death_uk_6335a224e4b03e8038bbd5b0?yptr=yahoo",
+   "date": "Thu, 29 Sep 2022 07:50:00 GMT",
+   "words": 618,
+   "maxSim": 0.7005281233485539,
+   "allSents": [
+    {
+     "text": "The National Records of Scotland released the death certificate of Queen Elizabeth II on Thursday, exactly three weeks after the Queen died on September 8.The entry from the Register of Deaths lists the Queen’s cause of death as “old age.”",
+     "entail": 0.0008071039299554171,
+     "contradict": 0.9772646186996968,
+     "sim": 0.7005281233485539
+    },
+    {
+     "text": "Queen Elizabeth's Death Certificate Confirms Monarch Died Of Old Age",
+     "entail": 0.0008654187660276207,
+     "contradict": 0.0059738950185178686,
+     "sim": 0.6168233335179926
+    },
+    {
+     "text": "19, 2022.MARKO DJURICA via Getty ImagesThe Duchess of Sussex sits in a car as she attends Queen Elizabeth II's state funeral and burial.",
+     "entail": 0.9530066054993614,
+     "contradict": 0.0030187626413342265,
+     "sim": 0.5915084832856227
+    },
+    {
+     "text": "British Summer Time, which was more than three hours before the public was informed at 6:30 pm BST.Elizabeth’s occupation reads as “Her Majesty The Queen.”The queen’s only daughter, Princess Anne, is listed as the informant of her death.In a statement from the National Records of Scotland, the department confirmed that the queen’s death was registered in Aberdeenshire on September 16.Crown copyright.",
+     "entail": 0.0020482256242125648,
+     "contradict": 0.9092653264411323,
+     "sim": 0.5435401510886982
+    },
+    {
+     "text": "WPA Pool via Getty ImagesFlowers on the hearse carrying the coffin of Queen Elizabeth II as it arrives at Windsor Castle. via Associated PressEmma, the monarch's fell pony, stands as the ceremonial procession of the queen's coffin arrives at Windsor Castle for the committal service.WPA Pool via Getty ImagesPrince Harry and Prince William follow the hearse carrying the queen's coffin toward St.",
+     "entail": 0.0012177278311000057,
+     "contradict": 0.30548319060575513,
+     "sim": 0.36689349376503555
+    },
+    {
+     "text": "The 96-year-old sovereign “died peacefully” at Balmoral in Scotland.Her time of death is documented as 3:10 p.m.",
+     "entail": 0.0008242893565924402,
+     "contradict": 0.9509489102787819,
+     "sim": 0.330688247540041
+    }
+   ]
+  },
+  {
+   "support": 0.9734808406308927,
+   "refute": 0.1515278515502397,
+   "stance": "supports",
+   "quote": "Queen Elizabeth II died at Balmoral in 2022.",
+   "quoteProb": 0.9815335749239448,
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "I knew Queen Elizabeth was dying before the rest of the world – here’s how",
+   "url": "https://www.express.co.uk/news/royal/2262297/i-knew-queen-elizabeth-was",
+   "date": "Sun, 01 Nov 2026 07:03:00 GMT",
+   "words": 602,
+   "maxSim": 0.8836106107858563,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II died at Balmoral in 2022.",
+     "entail": 0.9815335749239448,
+     "contradict": 0.0008693815084849666,
+     "sim": 0.8836106107858563
+    },
+    {
+     "text": "15:04, Sun, Nov 1, 2026 Updated: 15:06, Sun, Nov 1, 2026 Queen Elizabeth II died in September 2022 (Image: Dominic Lipinski - WPA Pool/Getty Images)Queen Elizabeth II's death in 2022 came as a shock to many around the world, but it seems there was one royal photographer who had a hint of what was to come just hours before.",
+     "entail": 0.9493226377517363,
+     "contradict": 0.0015437001525527483,
+     "sim": 0.8210205342692396
+    },
+    {
+     "text": "I knew Queen Elizabeth was dying before the rest of the world – here’s how",
+     "entail": 0.0007035380887108454,
+     "contradict": 0.01331790591459805,
+     "sim": 0.6042555762016817
+    },
+    {
+     "text": "I went to Dumfries House by mistake, and I’ve just seen Prince Charles getting into a helicopter’.“Six hours later, Queen Elizabeth died peacefully at Balmoral, the one place on Earth where she felt most at home.",
+     "entail": 0.003722361422938495,
+     "contradict": 0.6616510909003939,
+     "sim": 0.5103696454214707
+    },
+    {
+     "text": "This confirmed what was happening to Edwards.Edwards wrote: “I knew that Queen Elizabeth was fading.",
+     "entail": 0.0004520567573772943,
+     "contradict": 0.013914778521039712,
+     "sim": 0.40368443405623333
+    }
+   ]
+  },
+  {
+   "support": 0.0025163205360368857,
+   "refute": 0.3021457094107677,
+   "stance": "neutral",
+   "quote": "Queen Elizabeth deeply missed as royal family marks three years since she died",
+   "quoteProb": 0.39619683833606006,
+   "read": true,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Cambridge News",
+   "title": "Queen Elizabeth deeply missed as royal family marks three years since she died",
+   "url": "https://www.cambridge-news.co.uk/news/royals/queen-elizabeth-deeply-missed-royal-32433597",
+   "date": "Mon, 08 Sep 2025 02:49:00 GMT",
+   "words": 1062,
+   "maxSim": 0.6161832161573242,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth deeply missed as royal family marks three years since she died",
+     "entail": 0.0035826746252072433,
+     "contradict": 0.6058573910089331,
+     "sim": 0.6161832161573242
+    },
+    {
+     "text": "\"And a reminder of the potential fragility of the monarchy.\"‌Despite periods of ill health during her final years, Queen Elizabeth never publicly battled serious illness.",
+     "entail": 0.0005647313501161356,
+     "contradict": 0.05969884287742665,
+     "sim": 0.5204658800972344
+    },
+    {
+     "text": "But she always tried to see the positive side and tried to resolve issues.\"‌Despite her fragility in her final years, there was no questioning that the Queen's mere presence delivered a feeling of safety and security that is now deeply missed.",
+     "entail": 0.000498244196850452,
+     "contradict": 0.008046264617933195,
+     "sim": 0.36280034281742934
+    },
+    {
+     "text": "\"That promise of lifelong service I renew to you all today,\" he pledged.\"While we miss the late Queen – and we certainly do – I think we feel very reassured in King Charles III, despite it obviously being a difficult time for him regarding his health,\" says Katie.",
+     "entail": 0.0014341583638830026,
+     "contradict": 0.10890928969916962,
+     "sim": 0.3515066013405308
+    }
+   ]
+  },
+  {
+   "support": 0.001031204065067602,
+   "refute": 0.050505344103317334,
+   "stance": "neutral",
+   "quote": "Queen Elizabeth was ‘furious’ Prince Philip died without saying goodbye to her credit:Bang Showbiz Queen Elizabeth was \"furious\" ...",
+   "quoteProb": 0.06376100600103955,
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Queen Elizabeth died ‘furious’ Prince Philip passed away without saying goodbye to her",
+   "url": "https://uk.news.yahoo.com/queen-elizabeth-died-furious-prince-220000862.html",
+   "date": "Mon, 30 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5873669710068568,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth died ‘furious’ Prince Philip passed away without saying goodbye to her.",
+     "entail": 0.0007838322624482098,
+     "contradict": 0.0192481676860438,
+     "sim": 0.5873669710068568
+    },
+    {
+     "text": "Queen Elizabeth was ‘furious’ Prince Philip died without saying goodbye to her credit:Bang Showbiz Queen Elizabeth was \"furious\" ...",
+     "entail": 0.0015933784427486022,
+     "contradict": 0.14180018436702288,
+     "sim": 0.5548961701685936
+    }
+   ]
+  },
+  {
+   "support": 0.7367470635466166,
+   "refute": 0.0342614395612305,
+   "stance": "supports",
+   "quote": "Queen Elizabeth II died aged 96 on 8 September 2022.",
+   "quoteProb": 0.9821660621996093,
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sky",
+   "title": "King Charles to be royal patron of new charity in honour of Queen Elizabeth II",
+   "url": "https://news.sky.com/story/king-charles-to-be-royal-patron-of-new-charity-in-honour-of-queen-elizabeth-ii-13533579",
+   "date": "Sat, 18 Apr 2026 15:01:00 GMT",
+   "words": 0,
+   "maxSim": 0.920754074099541,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II died aged 96 on 8 September 2022.",
+     "entail": 0.9821660621996093,
+     "contradict": 0.0005085447045236085,
+     "sim": 0.920754074099541
+    },
+    {
+     "text": "King Charles to be royal patron of new charity in honour of Queen Elizabeth II.",
+     "entail": 0.0008626545029800489,
+     "contradict": 0.1731993858667444,
+     "sim": 0.4988323889586115
+    },
+    {
+     "text": "The King will be named as the royal patron of the Queen Elizabeth Trust - a new charity commemorating the late Queen.",
+     "entail": 0.0018917107026077578,
+     "contradict": 0.27398718058778204,
+     "sim": 0.36239924685500735
+    }
+   ]
+  },
+  {
+   "support": 0.09256702779573686,
+   "refute": 0.3112863894583055,
+   "stance": "neutral",
+   "quote": "The Queen Elizabeth II memorial has officially been approved",
+   "quoteProb": 0.4025228218307701,
+   "read": true,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Time Out",
+   "title": "The Queen Elizabeth II memorial has officially been approved",
+   "url": "https://www.timeout.com/london/news/the-queen-elizabeth-ii-memorial-has-officially-been-approved-041026",
+   "date": "Fri, 10 Apr 2026 07:03:00 GMT",
+   "words": 580,
+   "maxSim": 0.6398930567032732,
+   "allSents": [
+    {
+     "text": "NewsA couple of existing Grade II-listed monuments in St James’s Park will be moved to make way for the projectShareImage: Foster + Partners Back in June 2025 the government revealed which architects had been chosen to design the incoming Queen Elizabeth II memorial, commemorating the late monarch who died in 2022.",
+     "entail": 0.12635246933967767,
+     "contradict": 0.023654477231060397,
+     "sim": 0.6398930567032732
+    },
+    {
+     "text": "The Queen Elizabeth II memorial has officially been approved",
+     "entail": 0.0011571566393822387,
+     "contradict": 0.7418172899903613,
+     "sim": 0.5827851604143657
+    },
+    {
+     "text": "Plus, at the Birdcage Entrance to the park a bust of Queen Elizabeth II designed by Karen Newman will be installed.",
+     "entail": 0.0006265121244281235,
+     "contradict": 0.31455967855168643,
+     "sim": 0.4558378027157769
+    },
+    {
+     "text": "A statue of the late Queen will be placed at the Marlborough Gate, the entrance to the park, alongside a separate statue of Prince Phillip, who died in 2021.",
+     "entail": 0.0057644999925568026,
+     "contradict": 0.22017717457078012,
+     "sim": 0.430949403659867
+    }
+   ]
+  },
+  {
+   "support": 0.0006774374998501359,
+   "refute": 0.2438034360827302,
+   "stance": "neutral",
+   "quote": "BBC to mark Elizabeth II’s centenary with documentary.",
+   "quoteProb": 0.3250712481103069,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Daily Telegraph",
+   "title": "BBC to mark Elizabeth II’s centenary with documentary",
+   "url": "https://www.telegraph.co.uk/royal-family/2026/03/30/bbc-mark-queen-elizabeth-centenary-documentary-100-birthday/",
+   "date": "Sun, 29 Mar 2026 23:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5441874254030177,
+   "allSents": [
+    {
+     "text": "BBC to mark Elizabeth II’s centenary with documentary.",
+     "entail": 0.001294651022296894,
+     "contradict": 0.7852757565157023,
+     "sim": 0.5441874254030177
+    }
+   ]
+  },
+  {
+   "support": 0.010942244119853011,
+   "refute": 0.03908211697545074,
+   "stance": "neutral",
+   "quote": "Queen Elizabeth II's pageant master will sell her jubilee treasures to raise money for Cancer Research following his own diagnosis",
+   "quoteProb": 0.044709719689695324,
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Tatler",
+   "title": "Queen Elizabeth II's pageant master will sell her jubilee treasures to raise money for Cancer Research following his own diagnosis",
+   "url": "https://www.tatler.com/article/queen-elizabeth-jubilee-jewels-auction",
+   "date": "Tue, 10 Nov 2026 04:02:58 GMT",
+   "words": 520,
+   "maxSim": 0.5734088514624275,
+   "allSents": [
+    {
+     "text": "TOBY MELVILLE/Getty ImagesThe last time Peek ever saw Queen Elizabeth was during the celebrations for her Platinum Jubilee in 2022.",
+     "entail": 0.0185521311076635,
+     "contradict": 0.04341204947646845,
+     "sim": 0.5734088514624275
+    },
+    {
+     "text": "Queen Elizabeth II's pageant master will sell her jubilee treasures to raise money for Cancer Research following his own diagnosis",
+     "entail": 0.0005012304272154151,
+     "contradict": 0.15990473976799882,
+     "sim": 0.5038806649907251
+    }
+   ]
+  },
+  {
+   "support": 0.000934803298264443,
+   "refute": 0.08322303483145939,
+   "stance": "neutral",
+   "quote": "The Queen died peacefully at her residence in Balmoral this afternoon, a statement ...",
+   "quoteProb": 0.10567572791490666,
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Milton Keynes Citizen",
+   "title": "Queen Elizabeth II dies: ‘God save the king’ - what did PM Liz Truss say following death of monarch?",
+   "url": "https://www.miltonkeynes.co.uk/read-this/queen-elizabeth-ii-dies-what-prime-minister-liz-truss-said-following-the-death-of-longest-serving-monarch-in-british-history-3837083",
+   "date": "Fri, 09 Sep 2022 02:36:00 GMT",
+   "words": 0,
+   "maxSim": 0.5458815347537994,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II dies: ‘God save the king’ - what did PM Liz Truss say following death of monarch?.",
+     "entail": 0.001250653788670276,
+     "contradict": 0.03780925203719453,
+     "sim": 0.5458815347537994
+    },
+    {
+     "text": "Prime Minister Liz Truss has delivered a speech to the nation following the news of the death of Queen Elizabeth II.",
+     "entail": 0.0011235786882617285,
+     "contradict": 0.07626125645873744,
+     "sim": 0.46523968072720545
+    },
+    {
+     "text": "The Queen died peacefully at her residence in Balmoral this afternoon, a statement ...",
+     "entail": 0.0020226534515205667,
+     "contradict": 0.7045087588247702,
+     "sim": 0.46499975050325426
+    }
+   ]
+  },
+  {
+   "support": 0.0008193937889879135,
+   "refute": 0.8463486106551981,
+   "stance": "refutes",
+   "quote": "Queen Elizabeth II has died aged 96",
+   "quoteProb": 0.9910900374388828,
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "Queen Elizabeth II has died aged 96",
+   "url": "https://www.skysports.com/news/12040/12693132/queen-elizabeth-ii-has-died-aged-96-buckingham-palace-announces",
+   "date": "Thu, 08 Sep 2022 17:00:00 GMT",
+   "words": 1073,
+   "maxSim": 0.861480247686063,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II has died aged 96",
+     "entail": 0.0009070804256504093,
+     "contradict": 0.9910900374388828,
+     "sim": 0.861480247686063
+    },
+    {
+     "text": "The Queen has died aged 96, Buckingham Palace has announced.\"The Queen died peacefully at Balmoral this afternoon.",
+     "entail": 0.0007916760841134156,
+     "contradict": 0.9815973386887836,
+     "sim": 0.5459552101642795
+    },
+    {
+     "text": "Please use Chrome browser for a more accessible video player Sky Sports looks back at Queen Elizabeth II's passion for sport, most notably horse racing.",
+     "entail": 0.0008607150911505662,
+     "contradict": 0.053987028182157996,
+     "sim": 0.3433580368563136
+    }
+   ]
+  },
+  {
+   "support": 0.000594062118225594,
+   "refute": 0.11833806372919928,
+   "stance": "neutral",
+   "quote": "Queen Elizabeth II's godson dies after suffering head injury - details.",
+   "quoteProb": 0.14128604402550218,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Hello!",
+   "title": "Queen Elizabeth II's godson dies after suffering head injury - details",
+   "url": "https://www.hellomagazine.com/royalty/823928/queen-elizabeth-ii-godson-dies-suffering-head-injury/",
+   "date": "Wed, 02 Apr 2025 07:40:00 GMT",
+   "words": 0,
+   "maxSim": 0.620786068173516,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II's godson dies after suffering head injury - details.",
+     "entail": 0.0006893594967407525,
+     "contradict": 0.2110993735432955,
+     "sim": 0.620786068173516
+    },
+    {
+     "text": "Lord Charles O'Hagan, the godson of the late Queen Elizabeth II, has passed away at the age of 79 after suffering a severe head injury.",
+     "entail": 0.0012321890125274147,
+     "contradict": 0.8962607858604955,
+     "sim": 0.4365668710338938
+    }
+   ]
+  },
+  {
+   "support": 0.0016290603169459125,
+   "refute": 0.4751074667949234,
+   "stance": "refutes",
+   "quote": "EXCLUSIVE: Queen Elizabeth II's winning horse racing legacy - four years after she died",
+   "quoteProb": 0.6320654768428553,
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "EXCLUSIVE: Queen Elizabeth II's winning horse racing legacy - four years after she died",
+   "url": "https://www.mirror.co.uk/news/royals/queen-elizabeth-horse-racing-legacy-37037925",
+   "date": "Tue, 21 Apr 2026 02:37:00 GMT",
+   "words": 510,
+   "maxSim": 0.6892965765693613,
+   "allSents": [
+    {
+     "text": "EXCLUSIVE: Queen Elizabeth II's winning horse racing legacy - four years after she died",
+     "entail": 0.0018411117650307478,
+     "contradict": 0.7041294229153234,
+     "sim": 0.6892965765693613
+    },
+    {
+     "text": "Portcullis is part of her racing legacy.“Every time the horse runs we will think of Queen Elizabeth II.”",
+     "entail": 0.0004616671365128454,
+     "contradict": 0.031662880457492125,
+     "sim": 0.4601110378142417
+    },
+    {
+     "text": "He said: \"I was with Queen Elizabeth II the weekend before she died when I proposed these matings to her, so the skeleton was in place.“After she died, I took the mating plan to the King and Queen in November to see if they liked the idea of the list, so I’d call it a joint effort by all, which is nice.\"If I’m being really honest, I’m excited.",
+     "entail": 0.002962416292392721,
+     "contradict": 0.029131343991920407,
+     "sim": 0.41730866162679164
+    }
+   ]
+  },
+  {
+   "support": 0.002209520442299313,
+   "refute": 0.1107957177482295,
+   "stance": "neutral",
+   "quote": "Between them, they gave their parents eight grandchildren and 12 great-grandchildren.Princess Elizabeth was in Kenya in 1952, representing the ailing King, when Philip broke the news that her father had died.",
+   "quoteProb": 0.11566126142116735,
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Queen Elizabeth II has died",
+   "url": "https://www.bbc.com/news/uk-61585886?authuser=0",
+   "date": "Thu, 08 Sep 2022 10:30:00 GMT",
+   "words": 1615,
+   "maxSim": 0.8854959551908734,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth II has died",
+     "entail": 0.0025252287023099754,
+     "contradict": 0.0961990867294159,
+     "sim": 0.8854959551908734
+    },
+    {
+     "text": "The King and Queen Consort will remain at Balmoral this evening and will return to London tomorrow.\"The Queen was born Elizabeth Alexandra Mary Windsor, in Mayfair, London, on 21 April 1926.Few could have foreseen she would become monarch but in December 1936 her uncle, Edward VIII, abdicated from the throne to marry the twice-divorced American, Wallis Simpson.",
+     "entail": 0.0015109973923178289,
+     "contradict": 0.11863814113346137,
+     "sim": 0.5308206276533686
+    },
+    {
+     "text": "She immediately returned to London as the new Queen.\"It was all a very sudden kind of taking on and making the best job you can,\" she later recalled.Elizabeth was crowned at Westminster Abbey on 2 June 1953, aged 27, in front of a then-record TV audience estimated at more than 20 million people.",
+     "entail": 0.0007386706636886053,
+     "contradict": 0.061357825010841624,
+     "sim": 0.48395993694890616
+    },
+    {
+     "text": "Between them, they gave their parents eight grandchildren and 12 great-grandchildren.Princess Elizabeth was in Kenya in 1952, representing the ailing King, when Philip broke the news that her father had died.",
+     "entail": 0.00044707894284127907,
+     "contradict": 0.9883737774575958,
+     "sim": 0.4551065348127762
+    },
+    {
+     "text": "In 1992, the Queen's \"annus horribilis\", fire devastated Windsor Castle - a private residence as well as working palace - and three of her children's marriages broke down.After the death of Diana, Princess of Wales, in a car accident in Paris in 1997, the Queen drew criticism for appearing reluctant to respond publicly.There were questions about the monarchy's relevance in modern society.",
+     "entail": 0.00369479144851308,
+     "contradict": 0.5118829600940372,
+     "sim": 0.4195841464804125
+    },
+    {
+     "text": "Elizabeth and her younger sister, Princess Margaret, spent much of wartime at Windsor Castle after their parents rejected suggestions they be evacuated to Canada.After turning 18, Elizabeth spent five months with the Auxiliary Territorial Service and learned basic motor mechanic and driving skills.",
+     "entail": 0.0007000097153494816,
+     "contradict": 0.34526054425709835,
+     "sim": 0.4077782705096283
+    },
+    {
+     "text": "The union flag on top of the palace was lowered to half-mast at 18:30 BST and an official notice announcing the death was posted outside.On the Queen's death, Prince William and his wife, Catherine, became the Duke and Duchess of Cambridge and Cornwall.ReutersThe official notice read: \"The Queen died peacefully at Balmoral this afternoon.",
+     "entail": 0.0012673466712397625,
+     "contradict": 0.7778823713663511,
+     "sim": 0.39847047665569446
+    }
+   ]
+  },
+  {
+   "support": 0.0002689430370374165,
+   "refute": 0.13263788173917487,
+   "stance": "neutral",
+   "quote": "People asked to share memories of Queen Elizabeth II in Shropshire.",
+   "quoteProb": 0.1768505089855665,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "People asked to share memories of Queen Elizabeth II in Shropshire",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JaWRWV1MtWGVWWDlCWVJKbHMyQmlWM3drcWFqcXJ2MkxZd0hZM19ieWxuNGM1OC0wUVplZTBCXzlkUTRHdFFleUN6NVRLZWYtM1JsNUJsWGdQb2Vl?oc=5",
+   "date": "Sun, 05 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.48759227446784914,
+   "allSents": [
+    {
+     "text": "People asked to share memories of Queen Elizabeth II in Shropshire.",
+     "entail": 0.0006690400815997955,
+     "contradict": 0.7849292410023291,
+     "sim": 0.48759227446784914
+    }
+   ]
+  },
+  {
+   "support": 0.7439503192192113,
+   "refute": 0.025154726902400476,
+   "stance": "supports",
+   "quote": "When the late Queen Elizabeth II passed away in 2022 after 70 years on the throne, the nation was plunged into mourning for its beloved matriarch.",
+   "quoteProb": 0.9915809589507122,
+   "read": true,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "HELLO!",
+   "title": "Queen Elizabeth II's 'tongue-in-cheek' joke she made the week before she died",
+   "url": "https://www.hellomagazine.com/royalty/934736/queen-elizabeth-joke-before-she-died-exclusive/",
+   "date": "Sat, 14 Nov 2026 08:00:00 GMT",
+   "words": 650,
+   "maxSim": 0.7213372142267647,
+   "allSents": [
+    {
+     "text": "When the late Queen Elizabeth II passed away in 2022 after 70 years on the throne, the nation was plunged into mourning for its beloved matriarch.",
+     "entail": 0.9915809589507122,
+     "contradict": 0.0004480190147342314,
+     "sim": 0.7213372142267647
+    },
+    {
+     "text": "Queen Elizabeth II's 'tongue-in-cheek' joke she made the week before she died",
+     "entail": 0.0010584000247085145,
+     "contradict": 0.042131008660309055,
+     "sim": 0.6577604804160244
+    },
+    {
+     "text": "She was in really good spirits at the time,\" Scott remembered.© WPA PoolQueen Elizabeth's last official photo was with Liz Truss\"She was definitely a champion for the soldiers.",
+     "entail": 0.0007541619436940095,
+     "contradict": 0.006795977154217776,
+     "sim": 0.3703819423472311
+    }
+   ]
+  },
+  {
+   "support": 0.00006693590578388166,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Queen's former pageant master Bruno Peek dies aged 75.",
+   "quoteProb": 0.00008924787437850888,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Queen's former pageant master Bruno Peek dies aged 75",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55YzBFRzYtVlV5SjhRNDF5cmRXbU9lV1NfdzFkeldLLTZqZU5tTVdqem1NUXhrVUlnd3pQWXlBY2hvdEdHV21ubzBqamVUWmJGZloyelpxMzNiS0tfR3c?oc=5",
+   "date": "Tue, 10 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3387183642488593,
+   "allSents": [
+    {
+     "text": "Queen's former pageant master Bruno Peek dies aged 75.",
+     "entail": 0.0008067684841153476,
+     "contradict": 0.9787456070062318,
+     "sim": 0.3387183642488593
+    }
+   ]
+  },
+  {
+   "support": 0.00009528503265012923,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Queen Elizabeth's surprising afternoon TV ritual she quietly gave up.",
+   "quoteProb": 0.00012704671020017232,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "HELLO!",
+   "title": "Queen Elizabeth's surprising afternoon TV ritual she quietly gave up",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVExuUDUwRDNURnNOanRmZ3pBNHVCYmQwcUI4UG9IRV9wOWx4aUM3NXdDT0pNRllxWE9FbXNQdlVNVjRFdDRfNkNzbDNYT0ZPdlFmY0VsMzV4ME40YzFhMTFPd1ZhbGFxTndBNWptdnhYZ2VhTHcwRFBVWWpDbklMamFFb0NwTkMxTEJsTndqb0MzcEtpVEV5MkNQQS10U3JtOXJN?oc=5",
+   "date": "Mon, 20 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.38345601029450294,
+   "allSents": [
+    {
+     "text": "Queen Elizabeth's surprising afternoon TV ritual she quietly gave up.",
+     "entail": 0.0005328118180241981,
+     "contradict": 0.03044901796483633,
+     "sim": 0.38345601029450294
+    }
+   ]
+  },
+  {
+   "support": 0.000291330497530431,
+   "refute": 0.13171357554642743,
+   "stance": "neutral",
+   "quote": "Yorkshire centenarian joins King Charles to celebrate life of Queen Elizabeth II.",
+   "quoteProb": 0.1756181007285699,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Yorkshire Post",
+   "title": "Yorkshire centenarian joins King Charles to celebrate life of Queen Elizabeth II",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVzJUUF9SN0NjdkpkUUFDS3FLWWs0RlpWNnFjX1VNaUwyY1dYeFp3ODF5TWdkX002QXZlclZMVTNneHllTzNpOHdKVnFGT05CVVBxWWMxT2JvQlVPZ2F0MEEtWENDRGlVd1FFQlRfaTBOSE9hRUpyVzR5ZlpFSENsbTl1anFEX0xOVEJzaU5sNVdEajMwVThvY0luSTlrZ3dRVDgzMTYzMm5ZbEtma1RNOUZnWFlWQVpucGJ0OW9mWERuZDk5MVhtYTRRbUM?oc=5",
+   "date": "Wed, 22 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5138098829170403,
+   "allSents": [
+    {
+     "text": "Yorkshire centenarian joins King Charles to celebrate life of Queen Elizabeth II.",
+     "entail": 0.0006358650513532105,
+     "contradict": 0.5616191874491806,
+     "sim": 0.5138098829170403
+    }
+   ]
+  },
+  {
+   "support": 0.0003354878597470579,
+   "refute": 0.2831069487733288,
+   "stance": "neutral",
+   "quote": "LIVE: Aerial view of Buckingham Palace after Queen Elizabeth, Britain's longest-reigning monarch and the nation's figurehead for seven decades, has died aged 96, Buckingham Palace said on Thursday https://t.co/pwNOgUKpCR",
+   "quoteProb": 0.37747593169777177,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@Reuters: LIVE: Aerial view of Buckingham Palace after Queen Elizabeth, Britain's longest-reigning …",
+   "url": "https://x.com/Reuters/status/1567932100728295426",
+   "date": "",
+   "foundIn": "The Express Tribune",
+   "words": 0,
+   "maxSim": 0.5342492383437896,
+   "allSents": [
+    {
+     "text": "LIVE: Aerial view of Buckingham Palace after Queen Elizabeth, Britain's longest-reigning monarch and the nation's figurehead for seven decades, has died aged 96, Buckingham Palace said on Thursday https://t.co/pwNOgUKpCR",
+     "entail": 0.0005807580446910062,
+     "contradict": 0.9911906735742999,
+     "sim": 0.5342492383437896
+    },
+    {
+     "text": "@Reuters: LIVE: Aerial view of Buckingham Palace after Queen Elizabeth, Britain's longest-reigning ….",
+     "entail": 0.0006692840296605122,
+     "contradict": 0.023822466328620992,
+     "sim": 0.3919738287859863
+    }
+   ]
+  },
+  {
+   "support": 0.0007158928850540585,
+   "refute": 0.08256417475052899,
+   "stance": "neutral",
+   "quote": "@RoyalFamily: The Queen died peacefully at Balmoral this afternoon.",
+   "quoteProb": 0.0925030161305204,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@RoyalFamily: The Queen died peacefully at Balmoral this afternoon. The King and The Queen Consort will…",
+   "url": "https://x.com/RoyalFamily/status/1567928275913121792",
+   "date": "",
+   "foundIn": "The Express Tribune",
+   "words": 0,
+   "maxSim": 0.4540601429211423,
+   "allSents": [
+    {
+     "text": "@RoyalFamily: The Queen died peacefully at Balmoral this afternoon.",
+     "entail": 0.0012221222735162018,
+     "contradict": 0.8147618435837563,
+     "sim": 0.4540601429211423
+    },
+    {
+     "text": "The Queen died peacefully at Balmoral this afternoon.",
+     "entail": 0.0019294553239372647,
+     "contradict": 0.7673623364820262,
+     "sim": 0.44062167301005795
+    }
+   ]
+  },
+  {
+   "support": 0.0013380658423864694,
+   "refute": 0.636933916542318,
+   "stance": "refutes",
+   "quote": "She was just 25 when she became Queen Elizabeth II on Feb.",
+   "quoteProb": 0.7134466626353617,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@Reuters: She was just 25 when she became Queen Elizabeth II on Feb. 6, 1952, on the death of her f…",
+   "url": "https://x.com/Reuters/status/1567930426374914049",
+   "date": "",
+   "foundIn": "The Express Tribune",
+   "words": 0,
+   "maxSim": 0.697367509306344,
+   "allSents": [
+    {
+     "text": "She was just 25 when she became Queen Elizabeth II on Feb.",
+     "entail": 0.0008899555682103369,
+     "contradict": 0.7716621147367858,
+     "sim": 0.697367509306344
+    },
+    {
+     "text": "@Reuters: She was just 25 when she became Queen Elizabeth II on Feb.",
+     "entail": 0.0014874359337785136,
+     "contradict": 0.5176746937954564,
+     "sim": 0.6560917096079786
+    }
+   ]
+  },
+  {
+   "support": 0.0006116206259896891,
+   "refute": 0.08909880989212235,
+   "stance": "neutral",
+   "quote": "Here are some of the key moments defining the reign of Queen Elizabeth II #AFP pic.twitter.com/8oAGgodgUB",
+   "quoteProb": 0.10258318833517262,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@AFPphoto: Here are some of the key moments defining the reign of Queen Elizabeth II #AFP pic.twitte…",
+   "url": "https://x.com/AFPphoto/status/1567935883625611264",
+   "date": "",
+   "foundIn": "The Express Tribune",
+   "words": 0,
+   "maxSim": 0.5949070697574356,
+   "allSents": [
+    {
+     "text": "Here are some of the key moments defining the reign of Queen Elizabeth II #AFP pic.twitter.com/8oAGgodgUB",
+     "entail": 0.00044023156659202977,
+     "contradict": 0.17595032918469833,
+     "sim": 0.5949070697574356
+    },
+    {
+     "text": "@AFPphoto: Here are some of the key moments defining the reign of Queen Elizabeth II #AFP pic.twitte….",
+     "entail": 0.0008589099692874367,
+     "contradict": 0.09012697820333396,
+     "sim": 0.5819237952920916
+    }
+   ]
+  },
+  {
+   "support": 0.00039210786472712166,
+   "refute": 0.013387368078907873,
+   "stance": "neutral",
+   "quote": "@narendramodi: I had memorable meetings with Her Majesty Queen Elizabeth II during my UK visits in 2015 ….",
+   "quoteProb": 0.0167729974909253,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@narendramodi: I had memorable meetings with Her Majesty Queen Elizabeth II during my UK visits in 2015 …",
+   "url": "https://x.com/narendramodi/status/1567931985661927424",
+   "date": "",
+   "foundIn": "Scroll",
+   "words": 0,
+   "maxSim": 0.5110771970482663,
+   "allSents": [
+    {
+     "text": "@narendramodi: I had memorable meetings with Her Majesty Queen Elizabeth II during my UK visits in 2015 ….",
+     "entail": 0.0007220412599933801,
+     "contradict": 0.05524872756691162,
+     "sim": 0.5110771970482663
+    },
+    {
+     "text": "I had memorable meetings with Her Majesty Queen Elizabeth II during my UK visits in 2015 and 2018.",
+     "entail": 0.0004421898633564656,
+     "contradict": 0.011082439142843716,
+     "sim": 0.507448614909154
+    }
+   ]
+  },
+  {
+   "support": 0.00046969694470324464,
+   "refute": 0.00514798695664518,
+   "stance": "neutral",
+   "quote": "RIP Queen Elizabeth. https://t.co/3Y0kB0bsFN",
+   "quoteProb": 0.00686398260886024,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@ShashiTharoor: An era in history has ended today. It had to happen one day but it is still hard to escap…",
+   "url": "https://x.com/ShashiTharoor/status/1567934352709029890",
+   "date": "",
+   "foundIn": "Scroll",
+   "words": 0,
+   "maxSim": 0.5673466819710378,
+   "allSents": [
+    {
+     "text": "RIP Queen Elizabeth. https://t.co/3Y0kB0bsFN",
+     "entail": 0.00081987891494358,
+     "contradict": 0.013975169003553292,
+     "sim": 0.5673466819710378
+    }
+   ]
+  },
+  {
+   "support": 0.0005498641685735891,
+   "refute": 0.014522621899920908,
+   "stance": "neutral",
+   "quote": "@UN: \"I am deeply saddened at the passing of Her Majesty Queen Elizabeth II, admired worldwide….",
+   "quoteProb": 0.017010779578354347,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@UN: \"I am deeply saddened at the passing of Her Majesty Queen Elizabeth II, admired worldwide…",
+   "url": "https://x.com/UN/status/1567933425411133442",
+   "date": "",
+   "foundIn": "Scroll",
+   "words": 0,
+   "maxSim": 0.6163131903547907,
+   "allSents": [
+    {
+     "text": "\"I am deeply saddened at the passing of Her Majesty Queen Elizabeth II, admired worldwide for her leadership & devotion.",
+     "entail": 0.0003403228872094625,
+     "contradict": 0.010786053935343749,
+     "sim": 0.6163131903547907
+    },
+    {
+     "text": "@UN: \"I am deeply saddened at the passing of Her Majesty Queen Elizabeth II, admired worldwide….",
+     "entail": 0.0007325274693098678,
+     "contradict": 0.028145914374049775,
+     "sim": 0.6013134867706209
+    }
+   ]
+  },
+  {
+   "support": 0.0007721145368344516,
+   "refute": 0.009287922884787227,
+   "stance": "neutral",
+   "quote": "It is with deep sadness that we learned of the death of Her Majesty Queen Elizabeth II.",
+   "quoteProb": 0.010819913390156422,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@ZelenskyyUa: It is with deep sadness that we learned of the death of Her Majesty Queen Elizabeth II. O…",
+   "url": "https://x.com/ZelenskyyUa/status/1567935139447205888",
+   "date": "",
+   "foundIn": "Scroll",
+   "words": 0,
+   "maxSim": 0.6493149397235182,
+   "allSents": [
+    {
+     "text": "@ZelenskyyUa: It is with deep sadness that we learned of the death of Her Majesty Queen Elizabeth II.",
+     "entail": 0.0007882267923755306,
+     "contradict": 0.00613821939512968,
+     "sim": 0.6493149397235182
+    },
+    {
+     "text": "It is with deep sadness that we learned of the death of Her Majesty Queen Elizabeth II.",
+     "entail": 0.0007348204147109852,
+     "contradict": 0.014302919101408698,
+     "sim": 0.6469448630753445
+    }
+   ]
+  },
+  {
+   "support": 0.0005790671920416474,
+   "refute": 0.007047649995819874,
+   "stance": "neutral",
+   "quote": "Deeply pained by the demise of HM Queen Elizabeth II, the longest-reigning monarch of the United Kingdom.",
+   "quoteProb": 0.007396069609065122,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@mkstalin: Deeply pained by the demise of HM Queen Elizabeth II, the longest-reigning monarch of the…",
+   "url": "https://x.com/mkstalin/status/1567943288895995912",
+   "date": "",
+   "foundIn": "The Financial Express",
+   "words": 0,
+   "maxSim": 0.6564583657513055,
+   "allSents": [
+    {
+     "text": "Deeply pained by the demise of HM Queen Elizabeth II, the longest-reigning monarch of the United Kingdom.",
+     "entail": 0.000549117910105445,
+     "contradict": 0.009383558393756203,
+     "sim": 0.6564583657513055
+    },
+    {
+     "text": "@mkstalin: Deeply pained by the demise of HM Queen Elizabeth II, the longest-reigning monarch of the….",
+     "entail": 0.0005617418621851588,
+     "contradict": 0.008234806116071157,
+     "sim": 0.6386714928613723
+    },
+    {
+     "text": "After a reign spanning seven decades, 15 Prime Ministers and several major turning points in modern history, the second Elizabethan era has come to an end.",
+     "entail": 0.0027177953655814287,
+     "contradict": 0.012404569752833532,
+     "sim": 0.3758583971104194
+    }
+   ]
+  },
+  {
+   "support": 0.0006990003737903166,
+   "refute": 0.007130916634318686,
+   "stance": "neutral",
+   "quote": "@ArvindKejriwal: In the passing away of Queen Elizabeth II, the world has lost an exemplary leader.",
+   "quoteProb": 0.00825959046418242,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@ArvindKejriwal: In the passing away of Queen Elizabeth II, the world has lost an exemplary leader. Her li…",
+   "url": "https://x.com/ArvindKejriwal/status/1568075002041499648",
+   "date": "",
+   "foundIn": "The Financial Express",
+   "words": 0,
+   "maxSim": 0.6031782385808454,
+   "allSents": [
+    {
+     "text": "In the passing away of Queen Elizabeth II, the world has lost an exemplary leader.",
+     "entail": 0.0008576011315770519,
+     "contradict": 0.0061331987474178215,
+     "sim": 0.6031782385808454
+    },
+    {
+     "text": "@ArvindKejriwal: In the passing away of Queen Elizabeth II, the world has lost an exemplary leader.",
+     "entail": 0.0007899458205249376,
+     "contradict": 0.018859303474897005,
+     "sim": 0.5513875214189615
+    }
+   ]
+  }
+ ]
+}

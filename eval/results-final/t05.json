@@ -1,0 +1,3366 @@
+{
+ "id": "t05",
+ "claim": "Did India's Chandrayaan-3 land near the Moon's south pole?",
+ "label": true,
+ "ms": 57299,
+ "verdict": "MOSTLY_TRUE",
+ "truth_score": 73,
+ "confidence": 69,
+ "counts": {
+  "read": 34,
+  "words": 22536,
+  "sentences": 261,
+  "supports": 18,
+  "refutes": 3,
+  "neutral": 50
+ },
+ "statement": "India's Chandrayaan-3 landed near the Moon's south pole",
+ "units": [
+  {
+   "support": 0.7350883082210684,
+   "refute": 0.0005217675136893083,
+   "stance": "supports",
+   "quote": "Chandrayaan-3 lands near moon's South Pole with precision. https://www.space.com/india-chandrayaan-3-lunar-lander-moon-dust",
+   "quoteProb": 0.980117744294758,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Chandrayaan-3 lands near moon's South Pole with precision",
+   "url": "https://news.ycombinator.com/item?id=39755681",
+   "date": "2024-03-19T13:45:59Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.8020405729859207,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 lands near moon's South Pole with precision. https://www.space.com/india-chandrayaan-3-lunar-lander-moon-dust",
+     "entail": 0.980117744294758,
+     "contradict": 0.0006956900182524111,
+     "sim": 0.8020405729859207
+    }
+   ]
+  },
+  {
+   "support": 0.0012137170613912094,
+   "refute": 0.7408186247486821,
+   "stance": "refutes",
+   "quote": "India Is Ready to Touch Down Near the Moon’s South Pole. https://www.wired.com/story/india-chandrayaan-2-lunar-lander-is-ready-to-touch-down-near-the-moons-south-pole/",
+   "quoteProb": 0.9877581663315761,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "India Is Ready to Touch Down Near the Moon’s South Pole",
+   "url": "https://news.ycombinator.com/item?id=20894687",
+   "date": "2019-09-06T11:29:20Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.7542599452542653,
+   "allSents": [
+    {
+     "text": "India Is Ready to Touch Down Near the Moon’s South Pole. https://www.wired.com/story/india-chandrayaan-2-lunar-lander-is-ready-to-touch-down-near-the-moons-south-pole/",
+     "entail": 0.0016182894151882793,
+     "contradict": 0.9877581663315761,
+     "sim": 0.7542599452542653
+    }
+   ]
+  },
+  {
+   "support": 0.979040627689282,
+   "refute": 0.0018177925381637474,
+   "stance": "supports",
+   "quote": "Chandrayaan-3: India's first south pole soft landing on the Moon.",
+   "quoteProb": 0.9794318251289549,
+   "read": false,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Celestium on MSN",
+   "title": "Chandrayaan-3: India's first south pole soft landing on the Moon",
+   "url": "https://www.msn.com/en-us/news/other/chandrayaan-3-indias-first-south-pole-soft-landing-on-the-moon/vi-AA2hqrFV",
+   "date": "Sat, 14 Nov 2026 06:06:08 GMT",
+   "words": 0,
+   "maxSim": 0.8482211437486329,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3: India's first south pole soft landing on the Moon.",
+     "entail": 0.9794318251289549,
+     "contradict": 0.0014717980680180693,
+     "sim": 0.8482211437486329
+    },
+    {
+     "text": "This version opens on India's Chandrayaan-3 mission, which soft-landed the Vikram lander near the Moon's south pole and deployed the Pragyan rover to search for water ice.",
+     "entail": 0.9778670353702634,
+     "contradict": 0.0019331240282123069,
+     "sim": 0.7289934941062581
+    }
+   ]
+  },
+  {
+   "support": 0.00052248308065192,
+   "refute": 0.0017799216293688876,
+   "stance": "neutral",
+   "quote": "India discovered 158&#176;F heat on the moon - just 4 inches underground, the temperature dropped to 14&#176;F.",
+   "quoteProb": 0.001996492846992361,
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Space Race on MSN",
+   "title": "India discovered 158&#176;F heat on the moon - just 4 inches underground, the temperature dropped to 14&#176;F",
+   "url": "https://www.msn.com/en-us/science/earth-science/india-discovered-158-f-heat-on-the-moon-just-4-inches-underground-the-temperature-dropped-to-14-f/vi-AA2hQBu1",
+   "date": "Fri, 20 Nov 2026 01:12:45 GMT",
+   "words": 0,
+   "maxSim": 0.6535676091196168,
+   "allSents": [
+    {
+     "text": "India's Chandrayaan missions have revealed surprising discoveries about the Moon, from extreme underground temperature differences to unusual minerals and electrically charged particles near the ...",
+     "entail": 0.00028937454063098823,
+     "contradict": 0.0014516670107964172,
+     "sim": 0.6535676091196168
+    },
+    {
+     "text": "India discovered 158&#176;F heat on the moon - just 4 inches underground, the temperature dropped to 14&#176;F.",
+     "entail": 0.0017084021063002064,
+     "contradict": 0.20234918578728459,
+     "sim": 0.4229599716537893
+    }
+   ]
+  },
+  {
+   "support": 0.00014011281453443246,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Get all latest & breaking news on Chandrayaan 2.",
+   "quoteProb": 0.0001471166506768572,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Moneycontrol",
+   "title": "Chandrayaan 2",
+   "url": "https://www.moneycontrol.com/news/tags/chandrayaan-2.html",
+   "date": "Sun, 23 Apr 2017 04:30:00 GMT",
+   "words": 0,
+   "maxSim": 0.38716486600622946,
+   "allSents": [
+    {
+     "text": "Get all latest & breaking news on Chandrayaan 2.",
+     "entail": 0.0005907291560939253,
+     "contradict": 0.9571750295072211,
+     "sim": 0.38716486600622946
+    },
+    {
+     "text": "Watch videos, top stories and articles on Chandrayaan 2 at moneycontrol.com.",
+     "entail": 0.0005166618969258306,
+     "contradict": 0.957998465948704,
+     "sim": 0.38068227478266997
+    }
+   ]
+  },
+  {
+   "support": 0.0006000378873076954,
+   "refute": 0.11545272693850173,
+   "stance": "neutral",
+   "quote": "As NASA gets ready to send astronauts around the Moon under Artemis II, the mission is being closely watched in India.",
+   "quoteProb": 0.1536656823108469,
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Artemis II: What NASA's ambitious moon mission means for India's space ambitions after Chandrayaan-3",
+   "url": "https://www.msn.com/en-in/science/general/artemis-ii-what-nasa-s-ambitious-moon-mission-means-for-india-s-space-ambitions-after-chandrayaan-3/ar-AA1ZTnxc",
+   "date": "Wed, 01 Apr 2026 02:47:00 GMT",
+   "words": 0,
+   "maxSim": 0.562827960628164,
+   "allSents": [
+    {
+     "text": "Artemis II: What NASA's ambitious moon mission means for India's space ambitions after Chandrayaan-3.",
+     "entail": 0.0009096110028539835,
+     "contradict": 0.0017094569254230048,
+     "sim": 0.562827960628164
+    },
+    {
+     "text": "It shows what the next stage of Moon exploration looks like—and where India ...",
+     "entail": 0.00038939652470650483,
+     "contradict": 0.0016213660934136637,
+     "sim": 0.47701822904989555
+    },
+    {
+     "text": "As NASA gets ready to send astronauts around the Moon under Artemis II, the mission is being closely watched in India.",
+     "entail": 0.0007057497969829928,
+     "contradict": 0.8528263310064349,
+     "sim": 0.47405520797986034
+    }
+   ]
+  },
+  {
+   "support": 0.15801838849537844,
+   "refute": 0.3305064644821867,
+   "stance": "neutral",
+   "quote": "India will land on the Moon on Wednesday Russia’s Luna 24 mission successfully brought lunar samples back to Earth in 1976 with a robotic spacecraft.",
+   "quoteProb": 0.39923413361639076,
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "shiftdelete.net",
+   "title": "After Russia’s failure: This time it’s India’s turn to land on the Moon!",
+   "url": "https://shiftdelete.net/en/india-will-land-on-the-moon",
+   "date": "Tue, 22 Aug 2023 04:09:00 GMT",
+   "words": 420,
+   "maxSim": 0.7128765585448898,
+   "allSents": [
+    {
+     "text": "Following India’s unsuccessful landing…After the failure of Russia’s Luna 25 lander due to a motor burn issue, India is set to land on the Moon with Chandrayaan 3 this Wednesday.",
+     "entail": 0.0005923484218141224,
+     "contradict": 0.048838355843954656,
+     "sim": 0.7128765585448898
+    },
+    {
+     "text": "After the failure of Russia’s Luna 25 lander due to a motor burn issue, India is set to land on the Moon with Chandrayaan 3 this Wednesday.",
+     "entail": 0.0008250435731626596,
+     "contradict": 0.0012549654952247122,
+     "sim": 0.6903361302317719
+    },
+    {
+     "text": "If the landing is successful, Chandrayaan 3’s Vikram lander will be the first vehicle to explore an area so close to the Moon’s south pole.",
+     "entail": 0.20117551569203213,
+     "contradict": 0.011518275243394596,
+     "sim": 0.6818203944900902
+    },
+    {
+     "text": "Chandrayaan 3 was launched with a propulsion module that would propel it from Earth’s initial orbit around the Moon, and it reached the lunar orbit on August 5th.",
+     "entail": 0.0017692770311145854,
+     "contradict": 0.001106401155049935,
+     "sim": 0.5928776441086925
+    },
+    {
+     "text": "India developed the Chandrayaan 3 mission for approximately 90 million dollars and subsequently launched the spacecraft on July 14th.",
+     "entail": 0.035551189802940766,
+     "contradict": 0.00927207016020142,
+     "sim": 0.5810441077296824
+    },
+    {
+     "text": "India will land on the Moon on Wednesday Russia’s Luna 24 mission successfully brought lunar samples back to Earth in 1976 with a robotic spacecraft.",
+     "entail": 0.0007306785977364242,
+     "contradict": 0.8127504423943838,
+     "sim": 0.5673641032197669
+    },
+    {
+     "text": "India’s Chandrayaan 2 mission from four years ago also falls under this category.",
+     "entail": 0.0010707908138166352,
+     "contradict": 0.35921084028589273,
+     "sim": 0.5238304887853271
+    }
+   ]
+  },
+  {
+   "support": 0.0003876136943762956,
+   "refute": 0.001333098435603226,
+   "stance": "neutral",
+   "quote": "India’s Lunar Orbiter Detects Possible Subsurface Ice on Moon.",
+   "quoteProb": 0.0017774645808043014,
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Bloomberg.com",
+   "title": "India’s Lunar Orbiter Detects Possible Subsurface Ice on Moon",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNWhYcmdkMl9qVGxBcHhHRkdmRlR1X3h5MmlkYjNLVmg1bEhxUFZvVGwwcXJvN2NFWDJDdXlFSU13Q1d4SlpvZHI0WlFHRjZCbjBXQlNXbDliVDIxUlg3eDZvaVctMHppb1NaUi1TaVpGcmJ0SEVBWkRrUk12LXZrbHBTazdzS3hic2Jod1dfVU9mSnVXeXlaUVVkd1RsZm5RSkNKbFpKSUJGYmhSclc0NXh3?oc=5",
+   "date": "Wed, 27 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4851384708751959,
+   "allSents": [
+    {
+     "text": "India’s Lunar Orbiter Detects Possible Subsurface Ice on Moon.",
+     "entail": 0.0009770329735027121,
+     "contradict": 0.008186243353224655,
+     "sim": 0.4851384708751959
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "HowStuffWorks",
+   "title": "Which Countries Have Landed on the Moon? 1 of the 5 Doesn't Exist Anymore",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQnROc29fOWRZaExHdGZmb29UUl9EUmJwTldlOF9KTmtIaDVNeUREV09vZkdweDBYS21RMWlyVDR4ZHFiS1ExZzVsZF84MzV4WEpyVTlyTWJ5WnhtS1NkQzVjZ2dxWk8tblJaV2FEbG9maFl1bi1NOElqZDcwYmhZeUFCTQ?oc=5",
+   "date": "Tue, 12 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45886108103659573,
+   "allSents": [
+    {
+     "text": "Which Countries Have Landed on the Moon?",
+     "entail": 0.00033860623904061074,
+     "contradict": 0.002354111681326591,
+     "sim": 0.45886108103659573
+    }
+   ]
+  },
+  {
+   "support": 0.0005993106851063239,
+   "refute": 0.00042720126346468257,
+   "stance": "neutral",
+   "quote": "India's Chandrayaan-3 wins top global space honour for historic Moon landing.",
+   "quoteProb": 0.0007990809134750986,
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India Today",
+   "title": "India's Chandrayaan-3 wins top global space honour for historic Moon landing",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOclBqY0cyMDBlb2d6enRJSW9MUHVVZHBmUFYwUVVoWWpuM3NLem1Ba1Y0T1hHTXVqSWpONzdFd3hHMUFVVUZDc3lxZXBJVzdtcE5UYXVDMl81YWpwUEgyTjI4OHpTV1NmaTJGcy1fazRWbUVxdThkb0tBVXZWM3VfWjhwamZSWTUyZUg3R3NwOVc0OGRYRHJQZTAzdldOQXJMekVmZ0taNXE0dUhfMk9MNVFxbTR5UzhhVWdJX3p4SnJselRPcDVHeGVfeVBwVlB0VXk2R1hrMEVUZVhSekZDdS1R0gHnAUFVX3lxTFBLRXJzNC0tdGZlRnF4WnJIZVhKdTlaVTRVVjlua2h2M1ZfU0w4eWZSbjF3YXFQMFpXaHY2b3pnSUI5aWF5Z2RKX0J5YWY1VEZlMjNYeXZOZkZ6X1dVRl9NSy1vZ25DSXpQSmg1eGJQTVNoeEd2bFNOQzJIbGxrOVFXd1BHWHFVeS1kNEhMSDJQcE1YZ21XTFZTdmtUU1hqWHZUZTJFcGROVzhIRngzYnNETmNEak95Y2lXMkNMUWpHU0p6T3ZnNHdHMUpENWZLTUE5SU5TWHVKVkhwR0NWamR6VzBSOEp5UQ?oc=5",
+   "date": "Fri, 22 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6502845866978436,
+   "allSents": [
+    {
+     "text": "India's Chandrayaan-3 wins top global space honour for historic Moon landing.",
+     "entail": 0.0007990809134750986,
+     "contradict": 0.0007420405674396493,
+     "sim": 0.6502845866978436
+    }
+   ]
+  },
+  {
+   "support": 0.0013359623588987018,
+   "refute": 0.005081628317800551,
+   "stance": "neutral",
+   "quote": "Isro study shows safe patch near Moon’s Mons Mouton for Chandrayaan-4 landing.",
+   "quoteProb": 0.006775504423734068,
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Times of India",
+   "title": "Isro study shows safe patch near Moon’s Mons Mouton for Chandrayaan-4 landing",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbzZQbFhpWmgycHZ2aV9BdWdsaHBiYlA0RmJxUFVtemoybVhnLUo1OWp0cmlXTmRXR09oZ21qR0VUeWtBWFRBVlhET3I3ODYzUDdTcUpvSi04emJDSHFzdzBZY1gzNHpSUUt6WG5RSjJiUWMtWkxrU1EwaF93V0NXUmY5R3VxdkJjekpVa0duVnU3dktuUWxOQV9zOVdqbGRESllJUFY0M2JnWFdQbXNHWWJwTGk1RmRReGlFWlV3Q2RZcVhTckp2cWtFNkNuczZDQk1fbHg2d3Rwa1Bv0gHiAUFVX3lxTE5vZUdzcktoLVp1RHF3eDhNczhlUHBsZ1M5Y2lDYm5TRUthRW44b1dTcWxBVkdaMUt5WU4yZmtFMW44OURLcF9QSHlRR3Y3eE9vZi1BdWd2a3JHMHdEd3lFSTEya1JKdVVyemFlZHNZVHhvY3ViemRpTUNSRVowUWFNNnZuWTVVVy1iLThVN0Z5dHlzTVBWWmRUZXdOMmxNWUVkZnJTOXJPWVgyZnZxVU9NWG9JTThTeVlSNl9tdzdzR2lkVDVFSXBaeWVycHZTdW1KbFJCR1doZGozMDRiY1ljWHc?oc=5",
+   "date": "Mon, 09 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5158751469869335,
+   "allSents": [
+    {
+     "text": "Isro study shows safe patch near Moon’s Mons Mouton for Chandrayaan-4 landing.",
+     "entail": 0.002888007765234459,
+     "contradict": 0.021201024363459317,
+     "sim": 0.5158751469869335
+    }
+   ]
+  },
+  {
+   "support": 0.006791228548842426,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "French President Macron Hails India’s Chandrayaan-3 as Symbol of Global Innovation Rise.",
+   "quoteProb": 0.009054971398456568,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Open Magazine",
+   "title": "French President Macron Hails India’s Chandrayaan-3 as Symbol of Global Innovation Rise",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSnpTZ292ODNZc0JoOFpkdk9tU2NuS1gta0VlWHp6N3d4OWN1S05PNFQxcnF4UzJhTk9OSnFrNlRoUHNaRUlfdzU0ZktlS0NnUUNhOXJGSjRKLUdOdzJrQzhpSFFpVTd2RHVaM0NWalpFSnFkMHVkQWRxdldrSzdFbVR0WGVfUS1UcXQ1eGd5LTNpUmp5TzIxOERWYnBWcEtoV1hkWVBYWldULTVRcWplRERxZnlUMC10WHF2LQ?oc=5",
+   "date": "Sun, 14 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3765107393361411,
+   "allSents": [
+    {
+     "text": "French President Macron Hails India’s Chandrayaan-3 as Symbol of Global Innovation Rise.",
+     "entail": 0.04142215873167959,
+     "contradict": 0.037210628762957186,
+     "sim": 0.3765107393361411
+    }
+   ]
+  },
+  {
+   "support": 0.0007048114559924758,
+   "refute": 0.0033236416660647936,
+   "stance": "neutral",
+   "quote": "Six years of Chandrayaan-2: How ISRO’s lunar mission reshaped India’s Moon programme.",
+   "quoteProb": 0.004431522221419725,
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "DD India",
+   "title": "Six years of Chandrayaan-2: How ISRO’s lunar mission reshaped India’s Moon programme",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZGFuWUY1TFB4WXV0cWZVSTdvWVFjclR0Mnh4QndUWjFwTkxsUTAtZkg5NGQ0QmRjakJzSGxUaUxzVmphT2R1RnBiNXlTQkdhbmR4V3pGM2NIUkdPZnY5U2RxZlptYzJCWFp5RC1JSFVwaTBwUUk4Ml9nUjZtNWVqOHhZamM5NDFmUTFIcUZ6QzNBdDN5cEFPOS04a1VtVGNFVzdmdktVSDg1cUZFYXNxeE93?oc=5",
+   "date": "Wed, 22 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5997557101625103,
+   "allSents": [
+    {
+     "text": "Six years of Chandrayaan-2: How ISRO’s lunar mission reshaped India’s Moon programme.",
+     "entail": 0.0010972668798141377,
+     "contradict": 0.00739590784194842,
+     "sim": 0.5997557101625103
+    }
+   ]
+  },
+  {
+   "support": 0.0062097379540931585,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "National Space Day 2026: Date, Theme & Chandrayaan-3 Story (India).",
+   "quoteProb": 0.008279650605457545,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Zendar Universe",
+   "title": "National Space Day 2026: Date, Theme & Chandrayaan-3 Story (India)",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbVgwVDR3OWVCV0MtMjY4VzBReGl1YWVFS0xaTWxDcnI2ZGREZUhPcE4tSEEwUUZJaFpoejFWSDFDVmVmWDc0N3ptbWRtb3RUZFRyOXVtckotWnFDYVFYcVVjMVFlajFTbzNJV0dFQmxhT3lPcHV6WXZ5WU9nNGFsdnRHbmhRZlA2V25UcDN2SFBCUjE4?oc=5",
+   "date": "Thu, 16 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37967937398217677,
+   "allSents": [
+    {
+     "text": "National Space Day 2026: Date, Theme & Chandrayaan-3 Story (India).",
+     "entail": 0.03636923292793888,
+     "contradict": 0.005193237769141188,
+     "sim": 0.37967937398217677
+    }
+   ]
+  },
+  {
+   "support": 0.002175839146024895,
+   "refute": 0.0012480957354812244,
+   "stance": "neutral",
+   "quote": "National Space Day 2026: India marks 3 years of Chandrayaan-3 moon landing; What comes next?.",
+   "quoteProb": 0.0029011188613665266,
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Moneycontrol.com",
+   "title": "National Space Day 2026: India marks 3 years of Chandrayaan-3 moon landing; What comes next?",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYlRiR0ljdDI1bVBMalJsLWxQWmU5THp2RlY2dlAwOW50TnZTaFZaajVhcGxGQ3BieE16aWZ6TnU3R0JhcVRrTnQzc0ZlSUM5bkRkUUNOdXREd0U4NFU2UXRvQkNWYzJfQ1k3U3ZQRG5OU0RKRDZGVnZxSXlPaUxBUXBreHo0bkp5dG11cUJfSk53RVZXemtXeFVXQTVUSF9FRVBFR0Ixbkx0S3U0T2NtSTZJb3VRaVM3S0lLa3pHYWF6OTV3X25mMGRTWWZKZ1RMTmVVUTJHVkhvcDFnY2FFMnFn0gHnAUFVX3lxTFBfSmpRb3RPaVcyZHpXelRzSkVzbUFST0cxMHk1X0RzLVJFODhJOHJTVmhOVHM5Qm5qeF9EMWtSRUpTUzE4Z0NFMkhDcnJKd2lIck5vcGtVbllxR3pCdGVWbnNNdU43VWVPUjdaQ0N2T0t3WTUycjktd2JBaUlaanVHZDBWOTJQcU5nQkJ1MUtMdkZEMFpZbk5xXzlGVWhxT1EwVldrcWU5bGFYYldqellnbDVLZFQ5eWVjeXhkVFRmVHhSV2xtcUw0SXdnNS1ONGxRX29UbmxUOXJrUDNhU21naE8wSWdEcw?oc=5",
+   "date": "Sun, 23 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5663873607715724,
+   "allSents": [
+    {
+     "text": "National Space Day 2026: India marks 3 years of Chandrayaan-3 moon landing; What comes next?.",
+     "entail": 0.0038117108804910016,
+     "contradict": 0.0034103920691043637,
+     "sim": 0.5663873607715724
+    }
+   ]
+  },
+  {
+   "support": 0.00040209960888157087,
+   "refute": 0.0003015308308532195,
+   "stance": "neutral",
+   "quote": "\"When India's Chandrayaan landed on Moon, all of New Zealand rejoiced\": PM Modi hails increasing space sector collaboration.",
+   "quoteProb": 0.0005361328118420945,
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ANI News",
+   "title": "\"When India's Chandrayaan landed on Moon, all of New Zealand rejoiced\": PM Modi hails increasing space sector collaboration",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQTDJlMFRTTno5YW4wMGtZMlRCaVhzQ0duRVNYVEtpVHdfUlFnM0tCaDBtR3JTWW5lN2pIQ3hGRmtfMkRnZFhyOGFnbUFOMDhPc0hSSXBjcHlPN0dzZmg0d3V2NTlNREhTRTFqZWV6S256a0lPV044MU84WFZZNTNQMl9QS2lGcVpSMDJBRlRtUFBwU19QNkNrY2I0NzNjRHJnd1dwX3c3NXQzeVlEV3FlcTEyRHFvY3FQdGxFeFFGX2tDR1hsQW9HWVN5Uy1haEttcXdjODl1dEhQcWRxUzlEVXctQ3dLODlqS092QTI2SUFaMzFldE1ydDFQY1pwbGNqQTNjVg?oc=5",
+   "date": "Sat, 11 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5231093222286177,
+   "allSents": [
+    {
+     "text": "\"When India's Chandrayaan landed on Moon, all of New Zealand rejoiced\": PM Modi hails increasing space sector collaboration.",
+     "entail": 0.000841051742125117,
+     "contradict": 0.001169751965528992,
+     "sim": 0.5231093222286177
+    }
+   ]
+  },
+  {
+   "support": 0.12638519742811746,
+   "refute": 0.007196396733077582,
+   "stance": "neutral",
+   "quote": "India's Chandrayaan-3 confirms Moon's South Pole is alive.",
+   "quoteProb": 0.1685135965708233,
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India Today",
+   "title": "India's Chandrayaan-3 confirms Moon's South Pole is alive. Here's what it found",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOG12X3pqc0d2M3YtemMyZWVwdEtiZ1JXRXdmeUl0NmRVZ0ljdmpObFgta0Zvb3kzODNFbkk0ejZZdXdmUlJzM2gxamFyUFVyc3JCb2N4eWFYSFdnbldIT3VHT3U0X09TN3dtczBnMXgtY0xfclBzR3R1c3IydnROdW9TRkl6bnJXcEp3VVNZbUhNeVVCd1N5SW5ZSmRwTmJNRmhwdFdwdzRLSng2ZlY4SXVUZ2U0dGZSNzVCenFzV3NXbVhtTnYwQnNubFk3d9IB0wFBVV95cUxQWXQzQjhjNUlSOUZyOC1ZcTBVM0RidldaY1J4N0dhdC1KY1F3bTA0V3gtNkw0MF9vdFlPZnZzWXlCQkd0X1g3UU5uNXpUZndsOURKSk1sTFJTM2ozdS1mbHpLU0NUbzh6M0pFOHJtWGVTUUY5M2VrWXBaZFk5TEUybTlBdHlNdUlHc2dkdlZYazh5UXJPRE54Z29aeHU5aUJOc1RabDZSclBjTlpMb3NMUEg1WG15c2lGa0dubmZGU25pYng1TndYSG1CbHhSempvaXh3?oc=5",
+   "date": "Tue, 09 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7458647405323814,
+   "allSents": [
+    {
+     "text": "India's Chandrayaan-3 confirms Moon's South Pole is alive.",
+     "entail": 0.1685135965708233,
+     "contradict": 0.009595195644103443,
+     "sim": 0.7458647405323814
+    }
+   ]
+  },
+  {
+   "support": 0.008066573371987604,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Chandrayaan-3 Wins Prestigious 2026 AIAA Goddard Astronautics Award.",
+   "quoteProb": 0.01075543116265014,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Open Magazine",
+   "title": "Chandrayaan-3 Wins Prestigious 2026 AIAA Goddard Astronautics Award",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUpvQ2VmZXV4bkpZOUJiTFY1ejVZQ3M5Tnl5WFhrQUgtMGQ5cVZmMnRuRXc2TjVnd1RrejFqMkNfa1VaOGZHNXFNcHJER3h5TnM1amNma0lCRXFuTVNvSV9TVTVhLVNEcnF6RnlmYVZfV1RudkhoMTE5UG1hNzc1aXNQbUtCa29LRWVtcUozcGc5TkJoN2Y4cERvREsyZTJpVVd3?oc=5",
+   "date": "Fri, 22 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40022452332005093,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 Wins Prestigious 2026 AIAA Goddard Astronautics Award.",
+     "entail": 0.03755967883136284,
+     "contradict": 0.008463053351139442,
+     "sim": 0.40022452332005093
+    }
+   ]
+  },
+  {
+   "support": 0.005930837033452993,
+   "refute": 0.002298783459665948,
+   "stance": "neutral",
+   "quote": "Chandrayaan 3 - Complete Details on Chandrayaan 3 Mission.",
+   "quoteProb": 0.007907782711270657,
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Vajiram & Ravi",
+   "title": "Chandrayaan 3 - Complete Details on Chandrayaan 3 Mission",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90ODhZRm56V0hFMmV6YU9tMDZYbkpMcEV5WHNwRWZvS2c2YnV4Zjc4TzRZRVkwVlRia0c4eWwwUm9rZ2tsNnM5Um9FM1RrcXFZTFZpYnpzQnRvVEtvTnZWbA?oc=5",
+   "date": "Thu, 10 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.522637857830442,
+   "allSents": [
+    {
+     "text": "Chandrayaan 3 - Complete Details on Chandrayaan 3 Mission.",
+     "entail": 0.012431506375041528,
+     "contradict": 0.00895881308615596,
+     "sim": 0.522637857830442
+    }
+   ]
+  },
+  {
+   "support": 0.07456846264443868,
+   "refute": 0.0008451062901552722,
+   "stance": "neutral",
+   "quote": "1 Moon, 2 ways: What Artemis-2 saw from far side and Chandrayaan-3 at South Pole.",
+   "quoteProb": 0.09942461685925158,
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India Today",
+   "title": "1 Moon, 2 ways: What Artemis-2 saw from far side and Chandrayaan-3 at South Pole",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdk1ISGJpYXdKVnVIT3JuaFJETTFWYTllWXBJczlXMFJDU0N6TlJmSVZaYlhSbjA2V3NOWFJmQTZhRHZLdDNUVjY5Xy1DSXB3dzU4TDkzVnl3RmZGMktzel9uNkF1dVVLOUNMV2lxcEtUaWVNZGJQalRpRm12RnBLVHFCSGRVZzA4bjdKalVJV01iSGhteFM5UW0zVFZBbS1ES0dqSFFNRUwwWm55bmhSZkxKeUk4NkZtT2o3STZWN1AybG90SVRsV0VIUdIB0AFBVV95cUxQMjhBRTJ4Y29EdVB5ZXdWcUc0ejA2UEE5bWxURXQwZ2Q5aDdxcHROOXlJUUFwbVRyc3BJclBIZEhrVUROcmxDRmJuTlh5aWR0akxOd1VNNEZRdTdVbmhyaHVMbFdIQVBiUHE0QjNGYlZDN19HXzRQT3hkNjh1Rm1BMEdTTnBPTzJwbHB4d3BpQ1pTNkw4NGdxRHdTR08tdTNsYzY5X2tKWHFqV3Zjc2pMSDJjY2FZbWY4RUE1UXlBY3cta3QwRzZhWkFwc1lnV0ZO?oc=5",
+   "date": "Tue, 07 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6096103885480002,
+   "allSents": [
+    {
+     "text": "1 Moon, 2 ways: What Artemis-2 saw from far side and Chandrayaan-3 at South Pole.",
+     "entail": 0.11239485878989837,
+     "contradict": 0.0017828269782619677,
+     "sim": 0.6096103885480002
+    }
+   ]
+  },
+  {
+   "support": 0.00290288782666255,
+   "refute": 0.5881891693806715,
+   "stance": "refutes",
+   "quote": "Chandrayaan-4 South Pole Landing Site Identified.",
+   "quoteProb": 0.7842522258408953,
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "GK Today",
+   "title": "Chandrayaan-4 South Pole Landing Site Identified",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PaGFKUzVGMUZIWlpSTWxwWDlOb3JnNGdIc1UxS3R6VU5kUGNRMmNEc3RpU1lHMWNUU0h0ZVFESUZKa3oyUFRwX00xUFBNamRTQzhxZkFvTkE1bERCU3BjZnktWWtwZ3B5dTZrb0ZwaHR3OFl4TFl6VTFJcWE?oc=5",
+   "date": "Wed, 11 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6638627683043986,
+   "allSents": [
+    {
+     "text": "Chandrayaan-4 South Pole Landing Site Identified.",
+     "entail": 0.0038705171022167333,
+     "contradict": 0.9647871603695923,
+     "sim": 0.6638627683043986
+    }
+   ]
+  },
+  {
+   "support": 0.000609362698638588,
+   "refute": 0.0016418706673599938,
+   "stance": "neutral",
+   "quote": "We finally know where Chandrayaan-4 will land on the Moon.",
+   "quoteProb": 0.002189160889813325,
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India Today",
+   "title": "We finally know where Chandrayaan-4 will land on the Moon",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTWpKd000dk5FY1h1VDdDdHB0bHh3SlBQMTl3d2ptQ3dNMm9qd2xERm9aZ1lQUGM0aDEzaWFoRkxBVHJ5TmVPSXhpREtzMk9sVHhKLUdxREV1ZTlIOV9SeHBIUy1SWEFoRzhqQzdrUlpOZkdLYk94anh2NzFwLVV3b3JmOWx2bUZsY3NlTDlnR292THdWSkRya1FSeFM0VFNXZUtLOVQxRmVKTGVfUklYNDdFVmNmWWVBUGctandYalJ6OE9SWVVsMjd1bjFlNUFPMmZIdDZCaXNXRWV0akh2dk9YNi3SAeoBQVVfeXFMUFFvQ2MtaVRsVkgweDk1c2pyZGxSZ3IxVWE5RmV2YlNNMTBRSG9JZ3FtUWNnRTZteWpEbXVSaUN6NUlxWUQ5UDI4RWtucG44a1lsN2l2bms4Y2VzQlRZaW4zQ1UzMTZ6a1ZFMVYzZVk3cENtU2Y3SXFHR1FfS1dJWTJzQS11RV85aW95SGRueUxQd1RsTWtEY1FEWkY2VW1ZQnBDV0Rmem1haFlWZ21MWC1fb3dPb3FDOEVvUklUQkxKMHVLa3JCcTRNeU9OZW1LZk5SZ3hxRUFOZ1U3Z3JwT1NEY05zbHYyTHV3?oc=5",
+   "date": "Sat, 07 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6220767465359834,
+   "allSents": [
+    {
+     "text": "We finally know where Chandrayaan-4 will land on the Moon.",
+     "entail": 0.0008829239068735554,
+     "contradict": 0.0032499942630808904,
+     "sim": 0.6220767465359834
+    }
+   ]
+  },
+  {
+   "support": 0.00048517803474388394,
+   "refute": 0.24339332953825443,
+   "stance": "neutral",
+   "quote": "Why Chandrayaan-2's Moon water discovery is an Indian gift to the world.",
+   "quoteProb": 0.3245244393843392,
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India Today",
+   "title": "Why Chandrayaan-2's Moon water discovery is an Indian gift to the world",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOEpGYy1uUTZJNlFBV3Zxb25KTE9teWNBM2dUanZBYmdEQ1dDbnIzaG9ZUEN4dlRiVFJuNTBfV0Fxc2xFYzNjUlhFNW81VlJfZjQ3b0VxZm5hTUV4OXFwR0pPRHlNeHdfbWhKSzhoaXVZbmF5cGFEeUJlNno2V0VnMG8teVBXR2VnQjA1Qk5ubmJ3Y1llamp3THo2RmVld3V3TmgyWFpuUlJ0bjNERTMyU21jSWJSN3dPS1FnTXpIV3hpd2dQZTRTSVRpekR3Q19DV3FTNVdid1FTQmxzVnpHRmh5RGFhd9IB6wFBVV95cUxONUx5dFg5ZFBlRlJsdVQ4S2U1aG40MXo4THpHbVhNaUpkNEozMnVsbDVDaG9veFBwMGk4WXBSNzhHY0gyX1BjMjlQU05LNXFDcEdENTB6bXBNTmY2cmtCZThQLXpsS0RRMVNuT0U2STl1Y1RfenVqd3ZFM1ZVMmE5SmdqSV9NRmNmeGxKNzd6TVhiNzBBdHpHVXlSMzNHRF9sLXREblZfbzR6M3VfZVpTcHBqckVFeXFVVWctTHdRclJrbFo1bHJLdTRqSDlNclhqZDl5RVhmN0dDYlJIUXpKTHhqYy1xNzFLYmo0?oc=5",
+   "date": "Thu, 28 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5253870299871524,
+   "allSents": [
+    {
+     "text": "Why Chandrayaan-2's Moon water discovery is an Indian gift to the world.",
+     "entail": 0.00100456719371438,
+     "contradict": 0.9238075295144998,
+     "sim": 0.5253870299871524
+    }
+   ]
+  },
+  {
+   "support": 0.02253277234253215,
+   "refute": 0.00006751919686708127,
+   "stance": "neutral",
+   "quote": "Modi Says New Zealand Technology Contributed to Success of India's Chandrayaan-3 Mission.",
+   "quoteProb": 0.030043696456709536,
+   "read": false,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Outlook India",
+   "title": "Modi Says New Zealand Technology Contributed to Success of India's Chandrayaan-3 Mission",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPazE5encteEN5a2Z1TG9KLVpseEc3QXJjRmpqWWVyRFRyNTZTMmlKdmgwR20zajgzMnB1OENvOFpRN1hKU2VEc2VjZjlaX1l1SmRPeGdyTzliZHNfS2c0R18xSWpBa0xvN0Ryb1AxOXRLcUZJOWg3MG5nRkRDMmhQTldzUUhNNEFtV20xRFQyRER3YnFuNTAtd3F5eTkxb0hVWVJtbGhnTTk4MWgySy1VOVlFSG8zSWxqbjBrczU5OEFvS096MDZ5Zk130gHXAUFVX3lxTFBCei12M1NzNjN6Si1CUko5bnFmYXh6VTlwREJoSFIzX2c2XzZ0WGY2RjFLT2Q0MThGQlVWTEptR3VmamNuLVcyTUgyaElWQnlQRVBid0RieGhXVkl1RXFCRm1HeWxNeDRMVWJqNm5TUWM1bFpKTTNLNE82S1M4WWtSUGprbFdVTHNDT3A4d1Y0OVpMeTJIN2ZtZ241NVlmcEJRbUZCQlFGZXNrejZFNlZLMzF1Y2xsU1B5UE81TXMyQzZ3UXhUclMwNFdaeUNYbVdrWXNMZ0N3?oc=5",
+   "date": "Sun, 12 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.42837032319432256,
+   "allSents": [
+    {
+     "text": "Modi Says New Zealand Technology Contributed to Success of India's Chandrayaan-3 Mission.",
+     "entail": 0.08191374375470449,
+     "contradict": 0.0032265992745837218,
+     "sim": 0.42837032319432256
+    }
+   ]
+  },
+  {
+   "support": 0.7402654411588332,
+   "refute": 0.0006478383411984771,
+   "stance": "supports",
+   "quote": "Three years of India making history near Moon's south pole: How ‘Chandrayaan-3’ landing changed country’s s....",
+   "quoteProb": 0.9870205882117775,
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Bhaskar English",
+   "title": "Three years of India making history near Moon's south pole: How ‘Chandrayaan-3’ landing changed country’s s...",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQnRoeW5lcFpNb29rMm9qM2xfZ0Jrbi0tVnRNUW1Ya1Ewb050R0kxUDBYRXdwZXV1Zi1EYUtSZl9hN1lFQVA3TlpaRzJnNFlwSFNrdzZ3ZXpPMkN3aVdZRmVZbnBmT3lUZm83WGRuRXJ5Vm9YUE9FSXhCUWZFVzdCQ2czWFFqX19rYU1YQnl5bUtuQU5ORFN3ZWs5RVU5Nzl3R0xrM1UxWnNNcjNJRGc5S1FBd3NYRDIyZ3JMVl9kclfSAcYBQVVfeXFMT2Vpd0h1dm1BYlFNdzFpbGUzZzRLWGxnbzBUUEFIb1R4bGwwbnNpb1dIV01VbjlJRXBhS2drRFp4eWxmZHJzTDIxM3VGM2dfc1dVZk11bDljTWpSZXdLeXBjWG5KYkdyNzlYOHZCMW54cmJlUGowdVc2bHZ6SjRNdDFKN2loN0ZOMHRiRkVncHU0U1RxNTVFTk1Pa0VSQUZid3B6RXBtVEYtWVhwdTlYbmszU0xRZ3ZSSHVzSk9pUDR0dnctZXVR?oc=5",
+   "date": "Sun, 23 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.8709493220202899,
+   "allSents": [
+    {
+     "text": "Three years of India making history near Moon's south pole: How ‘Chandrayaan-3’ landing changed country’s s....",
+     "entail": 0.9870205882117775,
+     "contradict": 0.0008637844549313028,
+     "sim": 0.8709493220202899
+    }
+   ]
+  },
+  {
+   "support": 0.000546023363428602,
+   "refute": 0.0010001246090582633,
+   "stance": "neutral",
+   "quote": "ISRO’s Chandrayaan-3 Hop Experiment Could Change Future Moon Missions, Here's Why.",
+   "quoteProb": 0.001333499478744351,
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Times Now",
+   "title": "ISRO’s Chandrayaan-3 Hop Experiment Could Change Future Moon Missions, Here's Why",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU0RNeGp2VWJJTDd1ZmhyQWRlV2FhRzcwNHlJQjRnSDBBVklZN19oSzgwcTJLQkdVSVc5czJYY2FKZ2MtV3FHdXJ1WDNOQ2VYRlotYVJiemFXS2Ixb0RzNklHWTJZRl9lQWJkQWh1bUF6RWNocWFvTXQxTzZDWlIzSkMyMFByQTNwYTJycU1FY0hSYVNvYjZCRFpyMlBZQ2JaeGtjU2JXaWNYV3dKSWdHdzR2eWZsZ3B4RDV1bWVTS3hkZ0dzaGZYMkRlOE1FTUxrV2RIMC1KaFM2ZHh0MlNBb2ZjTnlvLUHSAewBQVVfeXFMT2ZLeUxiZVF0a3dGT2hoc3d5N0RCTGhDc3Bfelp6RDJHNEZla3FrZXpzRWp1a0g5azRXVXhOYUV6M2tYb0NJWGZ4X011ZzNsTWRZd0dFZ240VWxSOHFmbnJ0bW5OanBEZm5udGIxQWtieEt4NzY1QkhkaWJaSFRtMHptbDVZajhsVHpsZWZPQnNJay1wZzFzOTktVENHeWk5VW5WVVh2MzAyay1XWndNWjEzYWtpUjFyLXlNb2NjRkZkQk9iUy11d3VYQUwxXzgtSG9qT1dNb0pDbEZHcnR3dDNvX2RIdk83dS1uTlk?oc=5",
+   "date": "Wed, 20 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4518969512581623,
+   "allSents": [
+    {
+     "text": "ISRO’s Chandrayaan-3 Hop Experiment Could Change Future Moon Missions, Here's Why.",
+     "entail": 0.0016775248010098235,
+     "contradict": 0.012541946105928658,
+     "sim": 0.4518969512581623
+    }
+   ]
+  },
+  {
+   "support": 0.0008245150842200663,
+   "refute": 0.0049716884417081685,
+   "stance": "neutral",
+   "quote": "ISRO identifies safe Moon landing site for Chandrayaan‑4: Where it is, how it helps the mission.",
+   "quoteProb": 0.006628917922277558,
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "CNBC TV18",
+   "title": "ISRO identifies safe Moon landing site for Chandrayaan‑4: Where it is, how it helps the mission",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRU1zZGdZNHNrV2tDOHFZcmV0ZDhlMUxVZ2RpX09jX2JpV2lCSmpsQ2lmOFFsMnBCMFB6M3VIT1FaUjNneDdIb0JkTU9RYXBqMnNIRkY3ZzVWa0VvRHVieGtPYUpMUk5yNEd4S0ladUc2OXpDVFMzOUJnNzlfX1NhZUx5OTJnRnlZWGJVeHZxQXJqYmRLbHFaejhyWGprcnNJSnNrQmlYbEdLRDRvVmxYek1TVUZqeW5rSnN6VWZrWGJRbUNUVG5xMEl5WWJDSmJkQnFneGlmaUJlc1IwMUlxMjZlN3U2N2lIckEzd2MwSdIB9AFBVV95cUxPc2xUWnlzbjJWTHNsZlJSUkVmcF9sei0wdXhvSnAtY0Z2aE9zMGZmWG5uMm5meVlGYjE0WDVJVnBEVnVBaFFjQlgtZVNMYTZQbjRHdU03SzNBU1ZXemdULUFTaVpKU1FmZTVKbEc2VmsxTTBhUTVaYWo2WGpQcXF3NElkNDNBZlQ4bEtNWGFodlZJSFd2S3IyaDhPaUdhSTlNc05NZVU0eF93eHVocGxoQlo3aTRCa1FtaHJZekZQVl80Ri1Kb1cxVlF1dVREUWNPSWRxOTgyLU1WUnl1WE8wOXJoay1fcE80bE8zVk80T3huWEh3?oc=5",
+   "date": "Mon, 09 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5225054900007835,
+   "allSents": [
+    {
+     "text": "ISRO identifies safe Moon landing site for Chandrayaan‑4: Where it is, how it helps the mission.",
+     "entail": 0.0017292773583609524,
+     "contradict": 0.019400671872970576,
+     "sim": 0.5225054900007835
+    }
+   ]
+  },
+  {
+   "support": 0.24702246278747303,
+   "refute": 0.05875943219638127,
+   "stance": "neutral",
+   "quote": "(Photo: PTI)The day has finally arrived for which Indians across the world have been waiting since the launch of Chandrayaan-3 on July 14.",
+   "quoteProb": 0.29216292855297993,
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Chandrayaan-3: Countdown Begins as India Set to Become 1st Nation to Reach Moon's South Pole",
+   "url": "https://www.news18.com/india/chandrayaan-3-moon-landing-isro-south-pole-august-23-online-live-streaming-8546315.html",
+   "date": "Tue, 22 Aug 2023 11:04:00 GMT",
+   "words": 1183,
+   "maxSim": 0.7859746102493752,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3: Countdown Begins as India Set to Become 1st Nation to Reach Moon's South Pole",
+     "entail": 0.09145473573336144,
+     "contradict": 0.0718732309276835,
+     "sim": 0.7859746102493752
+    },
+    {
+     "text": "IST… pic.twitter.com/Ucfg9HAvrY— ISRO (@isro) August 22, 2023The Rs 600 crore Chandrayaan-3 mission was launched on July 14 onboard Launch Vehicle Mark-III (LVM-3) rocket, for a 41-day voyage to reach near the lunar south pole.Chandrayaan-3 All Set to Make History | When & Where to WatchISRO today confirmed that the Chandrayaan-3 mission is on schedule.",
+     "entail": 0.13882513593776685,
+     "contradict": 0.03610109246556122,
+     "sim": 0.5813638370168315
+    },
+    {
+     "text": "The Chandrayaan-3 here is tilted almost 90 degrees, it has to become vertical.",
+     "entail": 0.07779560624891468,
+     "contradict": 0.06920297923568078,
+     "sim": 0.44436838259926076
+    },
+    {
+     "text": "(Photo: PTI)The day has finally arrived for which Indians across the world have been waiting since the launch of Chandrayaan-3 on July 14.",
+     "entail": 0.741641304615976,
+     "contradict": 0.009671787306266407,
+     "sim": 0.437879355366395
+    },
+    {
+     "text": "It is here where we had the problem last time (Chandrayaan-2),\" Somanath explained.After the soft-landing, the rover will descend from the lander’s belly, onto the Moon’s surface, using one of its side panels, which will act as a ramp.The lander and rover will have a mission life of one lunar day (about 14 earth days) to study the surroundings there.",
+     "entail": 0.0012028589992259125,
+     "contradict": 0.011379137195237093,
+     "sim": 0.40279789099919194
+    },
+    {
+     "text": "“This is the trick we have to play here,\" he said.“The velocity at the starting of the landing process is almost 1.68 km per second, but (at) this speed (the lander) is horizontal to the surface of the Moon.",
+     "entail": 0.0005342413792401352,
+     "contradict": 0.0024554177236847446,
+     "sim": 0.3730465239718849
+    }
+   ]
+  },
+  {
+   "support": 0.9424883997677864,
+   "refute": 0.060659375177212746,
+   "stance": "supports",
+   "quote": "WATCH LIVE: Chandrayaan-3 Sets Foot on Moon; India Becomes First Country to Reach Lunar South Pole",
+   "quoteProb": 0.9586298474037065,
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "WATCH LIVE: Chandrayaan-3 Sets Foot on Moon; India Becomes First Country to Reach Lunar South Pole",
+   "url": "https://www.news18.com/india/chandrayaan-3-landing-when-where-how-to-watch-online-live-streaming-moon-land-landing-8546070.html",
+   "date": "Tue, 22 Aug 2023 06:40:00 GMT",
+   "words": 526,
+   "maxSim": 0.8074650671915786,
+   "allSents": [
+    {
+     "text": "WATCH LIVE: Chandrayaan-3 Sets Foot on Moon; India Becomes First Country to Reach Lunar South Pole",
+     "entail": 0.9586298474037065,
+     "contradict": 0.0017580977347520592,
+     "sim": 0.8074650671915786
+    },
+    {
+     "text": "News india WATCH LIVE: Chandrayaan-3 Sets Foot on Moon; India Becomes First Country to Reach Lunar South PoleLast Updated:August 23, 2023, 19:27 ISTISRO is prepared to initiate the Automatic Landing Sequence (ALS) and is anticipating the Lander Module (LM) to reach the designated location by approximately 5:44 pm.",
+     "entail": 0.8940640568600262,
+     "contradict": 0.00519935655492643,
+     "sim": 0.7697285065240071
+    },
+    {
+     "text": "(Representational image: Shutterstock)India on Wednesday created history with the successful landing of Chandrayaan-3 on the moon’s surface.",
+     "entail": 0.0020346039594083755,
+     "contradict": 0.0016285270074218139,
+     "sim": 0.7285300106135288
+    },
+    {
+     "text": "Chandrayaan-3 is expected to land on the moon around 6:04 pmRapid ReadRapid ReadSummarized by AI.+Got Question about the News?Chandrayaan-3 was launched from the Satish Dhawan Space Centre on July 14.",
+     "entail": 0.007974347438410509,
+     "contradict": 0.01022788156155661,
+     "sim": 0.6362352627783514
+    },
+    {
+     "text": "The main function of Propulsion module is to carry the Lander module from launch vehicle injection till final lunar 100 km circular polar orbit.According to ISRO, India’s pursuit of space exploration will reach a remarkable milestone if the Chandrayaan-3 mission is able to achieve a soft landing on the surface of the Moon.",
+     "entail": 0.009474452024453912,
+     "contradict": 0.15392268912631019,
+     "sim": 0.5728464754095004
+    },
+    {
+     "text": "Prime Minister Narendra Modi said it is a historic day for India’s space sector.With this feat, India became the first country to reach the uncharted south pole of Earth’s only natural satellite.Recommended StoriesInsult Over Injury?",
+     "entail": 0.0004603222808841067,
+     "contradict": 0.006234576576358679,
+     "sim": 0.5089654071770296
+    },
+    {
+     "text": "The mission serves as a continuation of the Chandrayaan-2 mission in 2019 and aims to showcase the complete capability of safe landing and roving on the lunar surface.Chandrayaan-3 consists of three parts: a Lander module (LM), Propulsion module (PM) and a Rover.",
+     "entail": 0.009644834403485859,
+     "contradict": 0.0042995290246099944,
+     "sim": 0.4944408388085271
+    }
+   ]
+  },
+  {
+   "support": 0.1097048897568782,
+   "refute": 0.023145910845989614,
+   "stance": "neutral",
+   "quote": "December 10, 2025 / 12:13 IST Chandrayaan-3 uncovers energetic plasma near the Moon’s South Pole (Image: ISRO) A quiet landing site on the Moon holds surprises.",
+   "quoteProb": 0.12232925480030282,
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Chandrayaan-3 reveals ‘active’ Moon's South Pole with intense plasma activity",
+   "url": "https://www.moneycontrol.com/science/chandrayaan-3-reveals-active-moon-s-south-pole-with-intense-plasma-activity-article-13719188.html",
+   "date": "Tue, 09 Dec 2025 22:43:00 GMT",
+   "words": 369,
+   "maxSim": 0.6878056923114313,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 reveals ‘active’ Moon's South Pole with intense plasma activity",
+     "entail": 0.053153544344913976,
+     "contradict": 0.0008345730646227266,
+     "sim": 0.6878056923114313
+    },
+    {
+     "text": "This information supports long-term human activity near the polar regions.Chandrayaan-3 is India’s third lunar mission.",
+     "entail": 0.07183179462660431,
+     "contradict": 0.0017913548319116463,
+     "sim": 0.6824795281012015
+    },
+    {
+     "text": "Chandrayaan-3 is India’s third lunar mission.",
+     "entail": 0.035260029946543994,
+     "contradict": 0.0007831792479603439,
+     "sim": 0.6517455989590557
+    },
+    {
+     "text": "December 10, 2025 / 12:13 IST Chandrayaan-3 uncovers energetic plasma near the Moon’s South Pole (Image: ISRO) A quiet landing site on the Moon holds surprises.",
+     "entail": 0.12860827133304353,
+     "contradict": 0.041230411618911424,
+     "sim": 0.6329120183042644
+    },
+    {
+     "text": "Vikram landed near the South Pole in 2023.",
+     "entail": 0.03257155527191664,
+     "contradict": 0.007255351006839989,
+     "sim": 0.6184387183936577
+    },
+    {
+     "text": "Vikram landed near the South Pole in 2023.",
+     "entail": 0.03257155527191664,
+     "contradict": 0.007255351006839989,
+     "sim": 0.6184387183936577
+    },
+    {
+     "text": "These findings offer a new view of the Moon’s hidden electrical activity.What did Chandrayaan-3 detect near the surface?The Vikram lander recorded plasma conditions between August 23 and September 3, 2023.",
+     "entail": 0.0026162121427756838,
+     "contradict": 0.002667913756560243,
+     "sim": 0.5803555885972396
+    }
+   ]
+  },
+  {
+   "support": 0.324942837407805,
+   "refute": 0.5959702467147093,
+   "stance": "refutes",
+   "quote": "Chandrayaan 1's Moon Impact Probe struck close to the South Pole in 2008, sending back data that would soon change lunar science.",
+   "quoteProb": 0.7701288487702171,
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "For Chandrayaan-4, India May Head Back To Moon's \"Gold Rush Zone\"",
+   "url": "https://www.ndtv.com/india-news/for-chandrayaan-4-india-may-head-back-to-moons-gold-rush-zone-10977580",
+   "date": "Mon, 09 Feb 2026 09:27:00 GMT",
+   "words": 981,
+   "maxSim": 0.6930424917142748,
+   "allSents": [
+    {
+     "text": "In 2023, Chandrayaan 3 achieved a historic soft landing at Shiv Shakti Point, making India the first nation to land safely so close to the South Pole.That continuity matters.",
+     "entail": 0.4325546006922723,
+     "contradict": 0.0038235961796548174,
+     "sim": 0.6930424917142748
+    },
+    {
+     "text": "Chandrayaan 1's Moon Impact Probe struck close to the South Pole in 2008, sending back data that would soon change lunar science.",
+     "entail": 0.001601004179777151,
+     "contradict": 0.9519209965897852,
+     "sim": 0.6627078039656136
+    },
+    {
+     "text": "From Shiv Shakti Point to Mons Mouton Mountain, the Indian Space Research Organisation or ISRO is now narrowing down potential landing zones near the Moon's tallest mountain.India had drawn global attention to the Moon's south polar region nearly two decades ago.",
+     "entail": 0.0004531805398476486,
+     "contradict": 0.008301415536858738,
+     "sim": 0.6080211446538186
+    },
+    {
+     "text": "For Chandrayaan-4, India May Head Back To Moon's \"Gold Rush Zone\"",
+     "entail": 0.002764240339154589,
+     "contradict": 0.007579446072396961,
+     "sim": 0.5668514866788537
+    },
+    {
+     "text": "The technologies being tested, autonomous docking, precision navigation, safe re entry, are essential stepping stones toward one day landing Indian astronauts, or Gaganyatris, on the Moon and bringing them back safely hopefully by 2040.Nearly twenty years after Chandrayaan 1 changed how the world looks at the Moon, India is once again shaping the next phase of lunar exploration.",
+     "entail": 0.001171364735615799,
+     "contradict": 0.019792504085913917,
+     "sim": 0.5607694960581859
+    },
+    {
+     "text": "Follow on missions, including Chandrayaan 5 in collaboration with Japan, are expected to deepen India's presence in the same south polar neighbourhood.",
+     "entail": 0.0019740225044810804,
+     "contradict": 0.020179257146769557,
+     "sim": 0.5495771159941374
+    },
+    {
+     "text": "It also underpins India's quiet but firm scientific claim to the region -- a claim rooted not in geopolitics but in discovery.It was Chandrayaan 1 that, for the first time, detected clear signatures of water molecules on the Moon's surface.",
+     "entail": 0.0010328261739118603,
+     "contradict": 0.17708439453584096,
+     "sim": 0.5445074825607708
+    }
+   ]
+  },
+  {
+   "support": 0.7269812217427277,
+   "refute": 0.019898847761471543,
+   "stance": "supports",
+   "quote": "Officials say the project builds on Chandrayaan-3’s historic success.India became the first country to land near the Moon’s south pole.",
+   "quoteProb": 0.9678213515495968,
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "ISRO director confirms Chandrayaan-4 will bring back samples from moon",
+   "url": "https://www.moneycontrol.com/science/isro-director-confirms-chandrayaan-4-will-bring-back-samples-from-moon-article-13808684.html",
+   "date": "Tue, 03 Feb 2026 03:33:00 GMT",
+   "words": 512,
+   "maxSim": 0.8491226390689369,
+   "allSents": [
+    {
+     "text": "Officials say the project builds on Chandrayaan-3’s historic success.India became the first country to land near the Moon’s south pole.",
+     "entail": 0.9678213515495968,
+     "contradict": 0.0021668210531919007,
+     "sim": 0.8491226390689369
+    },
+    {
+     "text": "February 03, 2026 / 17:03 IST Chandrayaan 4 to bring back sample from Moon (Image: Canva) Chandrayaan-4 aims to collect Moon samples and return them to Earth.India's first lunar sample-return mission boosts its space capabilities.ISRO to launch Chandrayaan-4 to the lunar south pole from Sriharikota.Did our AI summary help?",
+     "entail": 0.0012954084065694299,
+     "contradict": 0.027148872810615905,
+     "sim": 0.7019842169250611
+    },
+    {
+     "text": "India’s Chandrayaan‑4 mission aims to bring Moon soil and rocks back to Earth.",
+     "entail": 0.0017763084519085554,
+     "contradict": 0.03441227035498939,
+     "sim": 0.6398826792383735
+    },
+    {
+     "text": "Veeramuthuvel, said, \"we landed on the moon in Chandrayaan 3.",
+     "entail": 0.004622763148153725,
+     "contradict": 0.0014271318627757294,
+     "sim": 0.6377398457815532
+    },
+    {
+     "text": "It will launch from India’s Sriharikota space centre.The landing site may be near the lunar south pole.",
+     "entail": 0.0036517763697164625,
+     "contradict": 0.006942220082488695,
+     "sim": 0.589777201928229
+    },
+    {
+     "text": "ISRO director confirms Chandrayaan-4 will bring back samples from moon",
+     "entail": 0.001814190156723935,
+     "contradict": 0.0030770843018865252,
+     "sim": 0.5134039071549064
+    },
+    {
+     "text": "The Indian Space Research Organisation is developing Chandrayaan-4.",
+     "entail": 0.004482712683051803,
+     "contradict": 0.010543428053883794,
+     "sim": 0.5072964573260177
+    }
+   ]
+  },
+  {
+   "support": 0.9283925135876313,
+   "refute": 0.016685528774287344,
+   "stance": "supports",
+   "quote": "French President Emmanuel Macron on Sunday cited India's Chandrayaan-3 mission as a defining example of the country's growing technological capabilities, saying the first-ever landing near the Moon's South Pole in July 2023, demonstrated India's strengths in innovation, research and industrial implementation.",
+   "quoteProb": 0.9639585452139835,
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Webindia 123",
+   "title": "French President Macron hails 'Chandrayaan-3' lunar landing as proof of India's innovation prowess",
+   "url": "https://news.webindia123.com/news/articles/World/20260614/4462415.html",
+   "date": "Sun, 14 Jun 2026 05:24:00 GMT",
+   "words": 518,
+   "maxSim": 0.6998772008550085,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 is the Indian Space Research Organisation's (ISRO) historic lunar mission that made India the fourth country to soft-land on the Moon and the first to reach its unexplored southern polar region.",
+     "entail": 0.8216944187085747,
+     "contradict": 0.023389509600586063,
+     "sim": 0.6998772008550085
+    },
+    {
+     "text": "French President Emmanuel Macron on Sunday cited India's Chandrayaan-3 mission as a defining example of the country's growing technological capabilities, saying the first-ever landing near the Moon's South Pole in July 2023, demonstrated India's strengths in innovation, research and industrial implementation.",
+     "entail": 0.9639585452139835,
+     "contradict": 0.0013886281126413286,
+     "sim": 0.696577361856913
+    },
+    {
+     "text": "\"With the Chandrayaan 3 mission in July 2023, which allowed the very first moon landing on the south pole of the moon that was led in record time by ISRO with record cost, is a demonstration in terms of strengths, innovation, but also in terms of implementations at the industrial level,\" he added.",
+     "entail": 0.765006975830133,
+     "contradict": 0.0011748933770716428,
+     "sim": 0.6344906150193286
+    },
+    {
+     "text": "French President Macron hails 'Chandrayaan-3' lunar landing as proof of India's innovation prowess",
+     "entail": 0.8171836558600513,
+     "contradict": 0.0013829923013590783,
+     "sim": 0.4992341149108317
+    },
+    {
+     "text": "The French President then turned to India's achievements in space exploration, singling out Chandrayaan-3 as an example of the country's growing influence in cutting-edge technologies.",
+     "entail": 0.0706009417262298,
+     "contradict": 0.0008232057593509321,
+     "sim": 0.48871198106277913
+    },
+    {
+     "text": "According to Macron, the success of the lunar mission has transformed international perceptions of India and underscored its role as a technology leader.",
+     "entail": 0.0036521723592768023,
+     "contradict": 0.0011129403242659999,
+     "sim": 0.35421999672274873
+    }
+   ]
+  },
+  {
+   "support": 0.031098922928137054,
+   "refute": 0.0007737261186294592,
+   "stance": "neutral",
+   "quote": "Chandrayaan-3 Finds Active Electrical Environment Near Moon's South Pole",
+   "quoteProb": 0.04146523057084941,
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Chandrayaan-3 Finds Active Electrical Environment Near Moon's South Pole",
+   "url": "https://www.ndtv.com/india-news/chandrayaan-3-finds-active-electrical-environment-near-moons-south-pole-9794072",
+   "date": "Thu, 11 Dec 2025 08:20:00 GMT",
+   "words": 440,
+   "maxSim": 0.7235180336496319,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 Finds Active Electrical Environment Near Moon's South Pole",
+     "entail": 0.04146523057084941,
+     "contradict": 0.001031634824839279,
+     "sim": 0.7235180336496319
+    }
+   ]
+  },
+  {
+   "support": 0.00017813101709190487,
+   "refute": 0.0032243890035422687,
+   "stance": "neutral",
+   "quote": "Neil deGrasse Tyson explains why some craters near the Moon’s south pole never see sunlight, and how they can hold water ice from comet impacts for billions of years.",
+   "quoteProb": 0.004128481972449183,
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Science Time on MSN",
+   "title": "Why space agencies are targeting the Moon’s south pole, explained by Neil deGrasse Tyson",
+   "url": "https://www.msn.com/en-us/science/astronomy/why-space-agencies-are-targeting-the-moon-s-south-pole-explained-by-neil-degrasse-tyson/vi-AA2hOJV1",
+   "date": "Thu, 19 Nov 2026 18:11:16 GMT",
+   "words": 0,
+   "maxSim": 0.4410500723313053,
+   "allSents": [
+    {
+     "text": "Neil deGrasse Tyson explains why some craters near the Moon’s south pole never see sunlight, and how they can hold water ice from comet impacts for billions of years.",
+     "entail": 0.0003901879782884802,
+     "contradict": 0.05883802070802452,
+     "sim": 0.4410500723313053
+    },
+    {
+     "text": "Why space agencies are targeting the Moon’s south pole, explained by Neil deGrasse Tyson.",
+     "entail": 0.00047591956989370964,
+     "contradict": 0.009530226416031002,
+     "sim": 0.43612060640952127
+    }
+   ]
+  },
+  {
+   "support": 0.0034612001269924524,
+   "refute": 0.0020801334016468005,
+   "stance": "neutral",
+   "quote": "ISRO identifies site for Chandrayaan-4 lander",
+   "quoteProb": 0.004614933502656603,
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Deccan Herald",
+   "title": "ISRO identifies site for Chandrayaan-4 lander",
+   "url": "https://www.deccanherald.com/india/isro-identifies-site-for-chandrayaan-4-lander-3892079",
+   "date": "Mon, 09 Feb 2026 04:13:00 GMT",
+   "words": 294,
+   "maxSim": 0.450433084662611,
+   "allSents": [
+    {
+     "text": "ISRO identifies site for Chandrayaan-4 lander",
+     "entail": 0.01073717746034668,
+     "contradict": 0.027340421448666056,
+     "sim": 0.450433084662611
+    }
+   ]
+  },
+  {
+   "support": 0.7284143213054881,
+   "refute": 0.004315385402114301,
+   "stance": "supports",
+   "quote": "The Indian Space Research Organisation holds the belief that this area might contain traces of water.“Congratulations to India for the historic landing of Chandrayaan-3 on the southern polar region of the moon,\" US Vice President Kamala Harris said on X, known as Twitter till recently.",
+   "quoteProb": 0.9699222526481124,
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Chandrayaan-3: Pragyan Takes Walk on Moon, ISRO Chief Somnath Tells What The Rover Will Do",
+   "url": "https://www.news18.com/india/chandrayaan-3-live-updates-landing-vikram-lander-rover-pragyan-walk-on-moon-pm-modi-isro-latest-pics-8548093.html",
+   "date": "Thu, 24 Aug 2023 01:39:00 GMT",
+   "words": 1499,
+   "maxSim": 0.6968204527746021,
+   "allSents": [
+    {
+     "text": "The Indian Space Research Organisation holds the belief that this area might contain traces of water.“Congratulations to India for the historic landing of Chandrayaan-3 on the southern polar region of the moon,\" US Vice President Kamala Harris said on X, known as Twitter till recently.",
+     "entail": 0.9699222526481124,
+     "contradict": 0.0014284938025643445,
+     "sim": 0.6968204527746021
+    },
+    {
+     "text": "“We of course congratulate India on being the first country to land a spacecraft on the south pole of the moon.",
+     "entail": 0.0009162730210355136,
+     "contradict": 0.0007570532562733803,
+     "sim": 0.6303010765443062
+    },
+    {
+     "text": "A third jovially commented, “Monsoon season chl rha udhar.\"‘Are These Potholes?’, Desis Wonder As First Photos of Moon Come InWith the triumphant touchdown of ISRO’s Chandrayaan-3 Lander Module, India has officially stamped its mark on the moon.",
+     "entail": 0.0033227049752565683,
+     "contradict": 0.002395822247564909,
+     "sim": 0.5991857936311586
+    },
+    {
+     "text": "“Chandrayaan-3 ROVER: Made in India–Made for the Moon!",
+     "entail": 0.0036434636438718673,
+     "contradict": 0.0011492867860928495,
+     "sim": 0.5944331859131461
+    },
+    {
+     "text": "Beyond Chandrayaan-3’s success, there was more to Bengaluru’s ISRO Centre than met the eye.The historic moment was not only about the Vikram Lander making a soft landing on the surface of the Moon, but the real stars of India who resonate with country’s hardworking and aspirational middle class.",
+     "entail": 0.003572227678041559,
+     "contradict": 0.005094115577541,
+     "sim": 0.592229194217607
+    },
+    {
+     "text": "News india Chandrayaan-3: Pragyan Takes Walk on Moon, ISRO Chief Somnath Tells What The Rover Will DoLast Updated:August 24, 2023, 14:09 ISTAfter the safe landing of Chandrayaan-3, step 2 was rolling out it's rover, Pragyan, from Vikram lander, which too was a success.",
+     "entail": 0.004710134612585761,
+     "contradict": 0.0023395019156960887,
+     "sim": 0.5890967369652017
+    },
+    {
+     "text": "(Photo: News18)India created history on Wednesday, becoming the first country in the world to land in Lunar South Pole.",
+     "entail": 0.0009519597296551038,
+     "contradict": 0.009569939416766777,
+     "sim": 0.5698131065779534
+    }
+   ]
+  },
+  {
+   "support": 0.7991008574368259,
+   "refute": 0.15730600099539102,
+   "stance": "supports",
+   "quote": "New Delhi: As India celebrates its second National Space Day, the nation reflects on its remarkable achievements, especially the successful landing of the Chandrayaan-3 mission on the Moon’s southern pole two years ago.",
+   "quoteProb": 0.9807195143020822,
+   "read": true,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "National Space Day 2025: How Chandrayaan-3's moon landing rekindled India's space race",
+   "url": "https://www.indiatvnews.com/science/national-space-day-2025-how-chandrayaan-3-s-moon-landing-rekindled-india-s-space-race-2025-08-23-1004819",
+   "date": "Sat, 23 Aug 2025 04:35:00 GMT",
+   "words": 892,
+   "maxSim": 0.6924997880659305,
+   "allSents": [
+    {
+     "text": "New Delhi: As India celebrates its second National Space Day, the nation reflects on its remarkable achievements, especially the successful landing of the Chandrayaan-3 mission on the Moon’s southern pole two years ago.",
+     "entail": 0.9807195143020822,
+     "contradict": 0.0006055867597086906,
+     "sim": 0.6924997880659305
+    },
+    {
+     "text": "National Space Day 2025: How Chandrayaan-3's moon landing rekindled India's space race",
+     "entail": 0.0019125440156711544,
+     "contradict": 0.002256078428283413,
+     "sim": 0.6444424661582336
+    },
+    {
+     "text": "The Vikram Lander's soft landing at the Moon’s southern pole made India the first country to achieve this remarkable feat, positioning the nation as a key player in global space exploration.",
+     "entail": 0.015141183269120097,
+     "contradict": 0.005450692660152818,
+     "sim": 0.6038221157525232
+    },
+    {
+     "text": "Chandrayaan-3: A historic milestone On August 23, 2023, India made history with the launch of Chandrayaan-3.",
+     "entail": 0.22027095584151368,
+     "contradict": 0.0035263920160051674,
+     "sim": 0.5427990805715704
+    },
+    {
+     "text": "This milestone marked the first time any country had landed near the Moon’s southern pole, opening new frontiers for lunar exploration.",
+     "entail": 0.0004575207737135038,
+     "contradict": 0.005194669985192977,
+     "sim": 0.5301914077151881
+    },
+    {
+     "text": "The success of the Chandrayaan-3 mission, alongside India’s ongoing satellite launches, demonstrates how space technology can be leveraged to benefit humanity.",
+     "entail": 0.4034498913403391,
+     "contradict": 0.006146851290275297,
+     "sim": 0.5205619887484472
+    },
+    {
+     "text": "From the successful Chandrayaan-1 mission in 2008 to the Mars Orbiter Mission (Mangalyaan) in 2013, India has consistently demonstrated its capability to achieve scientific milestones.",
+     "entail": 0.001982109237653517,
+     "contradict": 0.9043649030317261,
+     "sim": 0.489207036049244
+    }
+   ]
+  },
+  {
+   "support": 0.002954604769931487,
+   "refute": 0.0002572209329540601,
+   "stance": "neutral",
+   "quote": "Chandrayaan-3 mission honoured with Goddard Astronautics Award",
+   "quoteProb": 0.003939473026575316,
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Chandrayaan-3 mission honoured with Goddard Astronautics Award",
+   "url": "https://www.moneycontrol.com/news/india/chandrayaan-3-mission-honoured-with-goddard-astronautics-award-13927335.html",
+   "date": "Thu, 21 May 2026 20:10:00 GMT",
+   "words": 430,
+   "maxSim": 0.6455732274404062,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 wins 2026 Goddard Astronautics Award from AIAAFirst spacecraft to land near Moon's south pole, August 2023India’s envoy accepts award at AIAA ASCEND 2026Did our AI summary help?",
+     "entail": 0.6014351400837792,
+     "contradict": 0.02143160168615511,
+     "sim": 0.6455732274404062
+    },
+    {
+     "text": "Chandrayaan-3 mission honoured with Goddard Astronautics Award",
+     "entail": 0.00904612432698193,
+     "contradict": 0.00317355081944813,
+     "sim": 0.4524205847125889
+    }
+   ]
+  },
+  {
+   "support": 0.19669950089253196,
+   "refute": 0.002381520925144026,
+   "stance": "neutral",
+   "quote": "National Space Day in India, observed on August 23, honors the Chandrayaan-3 mission's success.",
+   "quoteProb": 0.20014497549411564,
+   "read": true,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "National Space Day 2025: Flashback to Chandrayaan-3’s Vikram lander touchdown, Pragyan Rover rollout | Video",
+   "url": "https://www.livemint.com/science/national-space-day-2025-flashback-to-chandrayaan-3-s-vikram-lander-touchdown-pragyan-rover-rollout-video-11755921567129.html",
+   "date": "Fri, 22 Aug 2025 21:55:00 GMT",
+   "words": 574,
+   "maxSim": 0.7003221047009842,
+   "allSents": [
+    {
+     "text": "On this day, Indian Space Research Organisation's (ISRO) Vikram lander achieved a successful soft landing near the Moon's south pole, making India the fourth nation to land on the Moon and the first at its southernmost region.First celebrated in 2024 under Prime Minister Narendra Modi’s declaration, the day honors India’s growing prowess in space exploration and its scientific community.",
+     "entail": 0.0040765115135393635,
+     "contradict": 0.0032855918934731475,
+     "sim": 0.7003221047009842
+    },
+    {
+     "text": "National Space Day in India, observed on August 23, honors the Chandrayaan-3 mission's success.",
+     "entail": 0.35704268691911284,
+     "contradict": 0.0012435250166301403,
+     "sim": 0.49619710468628164
+    },
+    {
+     "text": "National Space Day 2025: Flashback to Chandrayaan-3’s Vikram lander touchdown, Pragyan Rover rollout | Video",
+     "entail": 0.5985821403344196,
+     "contradict": 0.0025239361888976385,
+     "sim": 0.4089693002605822
+    },
+    {
+     "text": "(PTI Photo)(PTI)National Space Day in India is observed on August 23 every year, which commemorates the historic Chandrayaan‑3 mission and rollout of the Pragyan Rover.",
+     "entail": 0.021842299298945936,
+     "contradict": 0.002814800084359624,
+     "sim": 0.3910744478123035
+    },
+    {
+     "text": "Activities included assemblies, workshops, exhibitions, and sessions on Chandrayaan‑3, Aditya‑L1, and Gaganyaan, accessible via DIKSHA, Nishtha, and the “India on the Moon” portal.How ISRO is celebrating National Space Day 2025During the two-day National Space Day celebrations that began on Friday, ISRO unveiled a model of the Bharatiya Antariksh Station (BAS) module.",
+     "entail": 0.0011081294884796636,
+     "contradict": 0.009745894195864744,
+     "sim": 0.37371248551661224
+    }
+   ]
+  },
+  {
+   "support": 0.00103182584874235,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "From Aryabhata to Chandrayaan: COSMOS-Mysuru inspires the next generation of Indian scientists.",
+   "quoteProb": 0.0013757677983231333,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Organiser",
+   "title": "From Aryabhata to Chandrayaan: COSMOS-Mysuru inspires the next generation of Indian scientists",
+   "url": "https://organiser.org/2026/11/17/426863/sci-tech/from-aryabhata-to-chandrayaan-cosmos-mysuru-inspires-the-next-generation-of-indian-scientists/",
+   "date": "Tue, 17 Nov 2026 09:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3734285930361772,
+   "allSents": [
+    {
+     "text": "From Aryabhata to Chandrayaan: COSMOS-Mysuru inspires the next generation of Indian scientists.",
+     "entail": 0.006557646136238226,
+     "contradict": 0.0028084306143829753,
+     "sim": 0.3734285930361772
+    }
+   ]
+  },
+  {
+   "support": 0.0965447636038415,
+   "refute": 0.01178530602954837,
+   "stance": "neutral",
+   "quote": "These locations are also close to the Shiva Shakti Point, where the CH-3 mission’s lander Vikram and rover Pragyan had landed on August 26, 2023.",
+   "quoteProb": 0.12594290579590156,
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "Finalising moon landing point for Chandrayaan-4: ISRO chairman",
+   "url": "https://www.newindianexpress.com/states/karnataka/2026/Feb/14/finalising-moon-landing-point-for-chandrayaan-4-isro-chairman",
+   "date": "Sat, 14 Feb 2026 08:00:00 GMT",
+   "words": 446,
+   "maxSim": 0.6000977190055443,
+   "allSents": [
+    {
+     "text": "For the mission, two LVM3 launches are also being planned.Former ISRO head and Moon Man of India, Mylswamy Annadurai, said the moon’s south pole is an ideal location because the terrain is more accessible and there is more information about the area compared to the rest of the surface.",
+     "entail": 0.009738887617561195,
+     "contradict": 0.02296551737499933,
+     "sim": 0.6000977190055443
+    },
+    {
+     "text": "Finalising moon landing point for Chandrayaan-4: ISRO chairman",
+     "entail": 0.003707471200721924,
+     "contradict": 0.012763900738354317,
+     "sim": 0.5558718926094468
+    },
+    {
+     "text": "This location is around 600Km from the lunar south pole, between the Manzinus C and Simpelius N craters.",
+     "entail": 0.0005331503083302239,
+     "contradict": 0.001380953480914425,
+     "sim": 0.44819157336706894
+    },
+    {
+     "text": "These locations are also close to the Shiva Shakti Point, where the CH-3 mission’s lander Vikram and rover Pragyan had landed on August 26, 2023.",
+     "entail": 0.366622450373698,
+     "contradict": 0.037124384665828625,
+     "sim": 0.42023272711105064
+    }
+   ]
+  },
+  {
+   "support": 0.007746439316026855,
+   "refute": 0.0077427224692127655,
+   "stance": "neutral",
+   "quote": "Nasa to deploy new instruments on Moon's pole where Chandrayaan-3 landed.",
+   "quoteProb": 0.010328585754702474,
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India Today",
+   "title": "Nasa to deploy new instruments on Moon's pole where Chandrayaan-3 landed",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZlZOSWhrR0xzSnllSFBkOVdFZmVHbU5FUkZlUHBYR21XRlBvLU51eE5Vdml6YzdjMWpWSGFnU2JiMWxLdzNYZ3VkWGdGSFV5bV85b1V4QWRiT3g3WElOdXlvV3djbDdnTVMzcXROWkdBLXBjazRlTFZWVUFoQndKTGhXTW40dEJNRjBQbkd4Y3hNeWJjNDhOdmRRM3NNMWZraXkyNjlCaGd1Q1F2eVlqcXpiYTJlc3Fna000ZmFJVW9NRjUtNExXX3dEdw?oc=5",
+   "date": "Mon, 08 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6228717955690353,
+   "allSents": [
+    {
+     "text": "Nasa to deploy new instruments on Moon's pole where Chandrayaan-3 landed.",
+     "entail": 0.011196410041870374,
+     "contradict": 0.015266237374190327,
+     "sim": 0.6228717955690353
+    }
+   ]
+  },
+  {
+   "support": 0.006348716544022951,
+   "refute": 0.4809490849921134,
+   "stance": "refutes",
+   "quote": "BENGALURU: Scientists from Isro’s Space Applications Centre (SAC) have identified a promising landing zone in the rugged south polar region of the Moon for India’s first lunar sample return mission, Chandrayaan-4.",
+   "quoteProb": 0.6368035872980919,
+   "read": true,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Isro study shows safe patch near Moon’s Mons Mouton for Chandrayaan-4 landing",
+   "url": "https://timesofindia.indiatimes.com/india/isro-study-shows-safe-patch-near-moons-mons-mouton-for-chandrayaan-4-landing/articleshow/128085691.cms",
+   "date": "Thu, 12 Feb 2026 08:00:00 GMT",
+   "words": 469,
+   "maxSim": 0.6782049452119956,
+   "allSents": [
+    {
+     "text": "BENGALURU: Scientists from Isro’s Space Applications Centre (SAC) have identified a promising landing zone in the rugged south polar region of the Moon for India’s first lunar sample return mission, Chandrayaan-4.",
+     "entail": 0.007793729887343926,
+     "contradict": 0.7398815542923701,
+     "sim": 0.6782049452119956
+    },
+    {
+     "text": "Isro study shows safe patch near Moon’s Mons Mouton for Chandrayaan-4 landing",
+     "entail": 0.0028720925393937585,
+     "contradict": 0.03202511295358487,
+     "sim": 0.5453913898156552
+    },
+    {
+     "text": "Elevations across the sites ranged from 4,800 to over 6,100 metres, reflecting the broken topography of the lunar south pole .Scientists say the analysis demonstrates how high-resolution imaging can guide precise landing decisions.",
+     "entail": 0.0003603068383336211,
+     "contradict": 0.004180312997011056,
+     "sim": 0.444465549823609
+    },
+    {
+     "text": "The OHRC data allowed them to map craters, boulders and slopes with a clarity not available during earlier missions .If approved by the landing site selection committee, the MM-4 patch will host India’s first attempt to bring back pieces of the Moon.",
+     "entail": 0.00048707456387849055,
+     "contradict": 0.007601784912129653,
+     "sim": 0.4026941126881587
+    },
+    {
+     "text": "A detailed terrain study using images from the Chandrayaan-2 Orbiter High Resolution Camera (OHRC) has shortlisted a one-square-kilometre patch near Mons Mouton as the safest option for touchdown.",
+     "entail": 0.0008748866651268235,
+     "contradict": 0.8905635758115311,
+     "sim": 0.37942746709703357
+    },
+    {
+     "text": "ISRO Launches Heaviest-Ever Satellite BlueBird Block-2 Onboard LVM3 Rocket Chandrayaan-4 will be Isro’s most complex lunar mission.",
+     "entail": 0.004312640349301426,
+     "contradict": 0.023020188706684055,
+     "sim": 0.37277412662072046
+    },
+    {
+     "text": "The descender and ascender stack must soft-land on the Moon, collect samples and launch them back to lunar orbit for return to Earth .Selecting the right site is crucial.",
+     "entail": 0.0006469718957885372,
+     "contradict": 0.002267597126899047,
+     "sim": 0.34633689353283315
+    }
+   ]
+  },
+  {
+   "support": 0.0006469808183745464,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "AI-generated images shared as actual pictures of the Earth from India lunar mission.",
+   "quoteProb": 0.0008626410911660619,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "AI-generated images shared as actual pictures of the Earth from India lunar mission",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80cURGUWJNY2VGRzRFOWoxcElkcnZiUEhVVERiNFEzWDZVVzA2aENFUWZnWHJOZHB4czR0aW9jay1jWEpORkFaRmVCY1lkUVl4SklfMjBKckc?oc=5",
+   "date": "Tue, 19 Sep 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3958544270691504,
+   "allSents": [
+    {
+     "text": "AI-generated images shared as actual pictures of the Earth from India lunar mission.",
+     "entail": 0.0031498219867331753,
+     "contradict": 0.0022303126435246653,
+     "sim": 0.3958544270691504
+    }
+   ]
+  },
+  {
+   "support": 0.00035176045062538266,
+   "refute": 0.000140059627856916,
+   "stance": "neutral",
+   "quote": "Simulation of India's lunar mission falsely shared as proof of 'Moon landing hoax'.",
+   "quoteProb": 0.0004690139341671769,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Simulation of India's lunar mission falsely shared as proof of 'Moon landing hoax'",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50YTNmclJka09ybU1qZHdpaXU2ZWtpTkIyaVFCaU9NcUtGSTB5M0NYMHA2OWk4M0pUYjZUMWc0Vmp1d1U0Yjl6UGVfMndOdjdqbkdGeHhnZm4?oc=5",
+   "date": "Wed, 06 Sep 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.42567898741691446,
+   "allSents": [
+    {
+     "text": "Simulation of India's lunar mission falsely shared as proof of 'Moon landing hoax'.",
+     "entail": 0.0013061441720083366,
+     "contradict": 0.009865112744554289,
+     "sim": 0.42567898741691446
+    }
+   ]
+  },
+  {
+   "support": 0.7414305751063984,
+   "refute": 0.0003788190225104376,
+   "stance": "supports",
+   "quote": "Chandrayaan-3: India makes historic landing near Moon's south pole",
+   "quoteProb": 0.9885741001418645,
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Chandrayaan-3: India makes historic landing near Moon's south pole",
+   "url": "https://www.bbc.co.uk/news/world-asia-india-66594520?amp%3Bat_campaign=KARANGA",
+   "date": "Wed, 23 Aug 2023 07:17:00 GMT",
+   "words": 324,
+   "maxSim": 0.9208251810255494,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3: India makes historic landing near Moon's south pole",
+     "entail": 0.9885741001418645,
+     "contradict": 0.0005050920300139168,
+     "sim": 0.9208251810255494
+    }
+   ]
+  },
+  {
+   "support": 0.0014269731747378086,
+   "refute": 0.047698191607606404,
+   "stance": "neutral",
+   "quote": "The landing came just days after Russia's Luna-25 spacecraft spun out of control and crashed into the Moon.The crash also put the spotlight on the difficult terrain of the south pole region where the surface is \"very uneven\" and \"full of craters and boulders\".",
+   "quoteProb": 0.058913649962250465,
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Chandrayaan-3: India lunar rover Pragyaan takes a walk on the Moon",
+   "url": "https://www.bbc.com/news/world-asia-india-66601996?zephr-modal-register",
+   "date": "Wed, 23 Aug 2023 21:55:00 GMT",
+   "words": 734,
+   "maxSim": 0.6543858645834265,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3: India lunar rover Pragyaan takes a walk on the Moon",
+     "entail": 0.0016907573159951658,
+     "contradict": 0.0025371012435603008,
+     "sim": 0.6543858645834265
+    },
+    {
+     "text": "It will also leave on the Moon's surface the imprint of Isro's logo and emblem embossed on its six wheels.India makes historic landing near Moon's south poleThe race to unravel the mysteries of Moon's south poleThe landing coincides with the start of a lunar day - a day on the Moon equals a little over four weeks on Earth and this will mean the lander and rover will have 14 days of sunlight to charge their batteries.",
+     "entail": 0.0007442301659616619,
+     "contradict": 0.0024292423605897797,
+     "sim": 0.5690264157671141
+    },
+    {
+     "text": "The landing came just days after Russia's Luna-25 spacecraft spun out of control and crashed into the Moon.The crash also put the spotlight on the difficult terrain of the south pole region where the surface is \"very uneven\" and \"full of craters and boulders\".",
+     "entail": 0.0005583872646591772,
+     "contradict": 0.1751623770057721,
+     "sim": 0.5209012054460344
+    },
+    {
+     "text": "Its continues to circle the Moon even today and is helping the Vikram lander send images and data to Earth for analysis.India is not the only country with an eye on the Moon - there's a growing global interest in it, with many other missions headed to the lunar surface in the near future.",
+     "entail": 0.0010436440112998005,
+     "contradict": 0.004678051342838603,
+     "sim": 0.5131639337066068
+    },
+    {
+     "text": "India's latest Moon mission sends first photosIndia's second lunar mission, which also attempted to soft-land there in 2019, was unsuccessful - its lander and rover were destroyed, though its orbiter survived.",
+     "entail": 0.0010407241305309756,
+     "contradict": 0.06162252663939745,
+     "sim": 0.48840915478475555
+    },
+    {
+     "text": "The historic moment was greeted with celebrations across the country, with Prime Minister Narendra Modi saying \"India is now on the Moon\" and that \"we have reached where no other country could\".",
+     "entail": 0.0007086217530491324,
+     "contradict": 0.0018146958163891903,
+     "sim": 0.415487924841745
+    }
+   ]
+  },
+  {
+   "support": 0.00020591025709508097,
+   "refute": 0.0003654870541932374,
+   "stance": "neutral",
+   "quote": "Ancient ocean of magma found on Moon south pole",
+   "quoteProb": 0.00048731607225764985,
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Ancient ocean of magma found on Moon south pole",
+   "url": "https://www.bbc.com/news/articles/cx2n0jgldn5o",
+   "date": "Wed, 21 Aug 2024 08:13:00 GMT",
+   "words": 557,
+   "maxSim": 0.4487876831706705,
+   "allSents": [
+    {
+     "text": "Ancient ocean of magma found on Moon south pole",
+     "entail": 0.0006458293540387596,
+     "contradict": 0.005078380945439927,
+     "sim": 0.4487876831706705
+    }
+   ]
+  },
+  {
+   "support": 0.9859692200743375,
+   "refute": 0.11305438326805338,
+   "stance": "supports",
+   "quote": "India makes history as Chandrayaan-3 lands near Moon's south pole",
+   "quoteProb": 0.9861024742548276,
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "India makes history as Chandrayaan-3 lands near Moon's south pole",
+   "url": "https://www.bbc.com/news/live/world-asia-india-66576580?mibextid=Zxz2cZ",
+   "date": "Mon, 21 Aug 2023 17:00:00 GMT",
+   "words": 2815,
+   "maxSim": 0.9173005968925569,
+   "allSents": [
+    {
+     "text": "India makes history as Chandrayaan-3 lands near Moon's south pole",
+     "entail": 0.9861024742548276,
+     "contradict": 0.0005722354106743367,
+     "sim": 0.9173005968925569
+    },
+    {
+     "text": "What's been happening?published at 17:54 BST 23 August 2023 Image source, EPAImage caption, School children from across India watched Chandrayaan-3's successful landing on the moonIndia's Chandrayaan-3 mission has made history by landing safely near the south pole of the Moon.",
+     "entail": 0.9855694575328677,
+     "contradict": 0.0005261161678946537,
+     "sim": 0.8206932232687276
+    },
+    {
+     "text": "India, however, is the first to land a spacecraft on the lunar south pole.",
+     "entail": 0.0008130000373280822,
+     "contradict": 0.00416009403815646,
+     "sim": 0.6430239880616382
+    },
+    {
+     "text": "Where spacecraft have landed on the Moonpublished at 16:09 BST 23 August 2023 Only four countries have successfully landed a craft on the moon - the US, the former Soviet Union, China and now India.",
+     "entail": 0.0003821523656957049,
+     "contradict": 0.0015405439570894278,
+     "sim": 0.4956176383828059
+    },
+    {
+     "text": "Pragyaan will only communicate with the lander which will send the information to the orbiter from Chandrayaan-2 - which is still circling the Moon - to pass it on to the Earth for analysis.The landing coincides with the start of a lunar day – a day on the Moon equals 28 days on Earth and this will mean the lander and rover will have 14 days of sunlight to charge their batteries.",
+     "entail": 0.0019022482983458995,
+     "contradict": 0.7106049911699139,
+     "sim": 0.4719918530878706
+    },
+    {
+     "text": "And congratulations to #India on being the 4th country to successfully soft-land a spacecraft on the Moon.",
+     "entail": 0.0010314506977291819,
+     "contradict": 0.0009211263034216798,
+     "sim": 0.4597217653844283
+    },
+    {
+     "text": "Data from Nasa's LCROSS satellite, which crashed into a crater near the Moon’s south pole in 2009, also showed water ice in the plume kicked up on impact.",
+     "entail": 0.0001495248138576277,
+     "contradict": 0.9852450636167375,
+     "sim": 0.4452000745045914
+    }
+   ]
+  },
+  {
+   "support": 0.0013131388962547162,
+   "refute": 0.03565579104488174,
+   "stance": "neutral",
+   "quote": "India is the first to ever land near the moon's south pole and it succeeded without breaking the bank.",
+   "quoteProb": 0.047367595685841396,
+   "read": false,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "How India landed on the moon and flew to Mars at a fraction of the cost of NASA and Russia missions",
+   "url": "https://uk.news.yahoo.com/india-landed-moon-flew-mars-161932893.html",
+   "date": "Fri, 01 Sep 2023 06:13:00 GMT",
+   "words": 0,
+   "maxSim": 0.7012116105276549,
+   "allSents": [
+    {
+     "text": "India is the first to ever land near the moon's south pole and it succeeded without breaking the bank.",
+     "entail": 0.0016023639627220886,
+     "contradict": 0.05053233285456736,
+     "sim": 0.7012116105276549
+    },
+    {
+     "text": "How India landed on the moon and flew to Mars at a fraction of the cost of NASA and Russia missions.",
+     "entail": 0.0007620722475619047,
+     "contradict": 0.0018455290154161094,
+     "sim": 0.5045899117796498
+    }
+   ]
+  },
+  {
+   "support": 0.9591979839774472,
+   "refute": 0.004433891045431222,
+   "stance": "supports",
+   "quote": "India’s Chandrayaan-3 Moon mission a SUCCESS as country becomes first to land near the mysterious south pole.",
+   "quoteProb": 0.9660834676944359,
+   "read": false,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Sun",
+   "title": "India’s Chandrayaan-3 Moon mission a SUCCESS as country becomes first to land near the mysterious south pole",
+   "url": "https://www.thesun.co.uk/tech/23616926/india-chandrayaan-moon-landing/",
+   "date": "Wed, 23 Aug 2023 06:34:00 GMT",
+   "words": 0,
+   "maxSim": 0.8453184292602528,
+   "allSents": [
+    {
+     "text": "India’s Chandrayaan-3 Moon mission a SUCCESS as country becomes first to land near the mysterious south pole.",
+     "entail": 0.9660834676944359,
+     "contradict": 0.000991192483959346,
+     "sim": 0.8453184292602528
+    },
+    {
+     "text": "INDIA’S historic attempt to land lunar spacecraft Chandrayaan-3 on the Moon’s south pole has been successful today.",
+     "entail": 0.9385415328264811,
+     "contradict": 0.005581457232588513,
+     "sim": 0.8319847575052562
+    }
+   ]
+  },
+  {
+   "support": 0.9581249569981007,
+   "refute": 0.8415917136951596,
+   "stance": "mixed",
+   "quote": "In 2019, India attempted a soft landing on the lunar south pole with Chandrayaan-2.",
+   "quoteProb": 0.983433423145413,
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "IBTimes UK",
+   "title": "India's Chandrayaan-3 achieved the world's first soft landing on the south pole of the moon",
+   "url": "https://www.ibtimes.co.uk/indias-chandrayaan-3-achieved-worlds-first-soft-landing-south-pole-moon-1718790",
+   "date": "Wed, 23 Aug 2023 11:16:00 GMT",
+   "words": 834,
+   "maxSim": 0.8372990636912696,
+   "allSents": [
+    {
+     "text": "India's Chandrayaan-3 achieved the world's first soft landing on the south pole of the moon",
+     "entail": 0.9738476962744268,
+     "contradict": 0.0010797085691368318,
+     "sim": 0.8372990636912696
+    },
+    {
+     "text": "In the absence of sunlight and the temperature dipping to –230°C, soft-landing on the lunar south pole is difficult.Desai spoke of this when he pointed out the failures of Luna 25 and Chandrayaan-2 which makes the successful landing of Chandrayaan-3 such an extraordinary feat towards the race to the moon.With this successful landing, India joins the club of elite space-exploring nations that touched down on the moon.",
+     "entail": 0.9109567391691222,
+     "contradict": 0.004957134132057363,
+     "sim": 0.793489766905552
+    },
+    {
+     "text": "In 2019, India attempted a soft landing on the lunar south pole with Chandrayaan-2.",
+     "entail": 0.0013214486076961267,
+     "contradict": 0.983433423145413,
+     "sim": 0.7796913142864945
+    },
+    {
+     "text": "At this point, the lander module made its vertical descent from 800m to 150m for a successful touchdown on the lunar surface.The Vikram lander of Chandrayaan-3 landed at 70 degrees latitude on the moon's south pole on August 23.",
+     "entail": 0.2536766638758144,
+     "contradict": 0.003205658391984639,
+     "sim": 0.7207653185241278
+    },
+    {
+     "text": "However, the spacecraft crash-landed on the moon's surface.It's been four years since then, and now India attempted the same mission with Chandrayaan-3, after improving sensors which made provisions for the lander named Vikram to land even if it lost touch with the spacecraft.Russia previously attempted the same feat.",
+     "entail": 0.0007761183740680226,
+     "contradict": 0.0037404798866157085,
+     "sim": 0.7038816613397545
+    },
+    {
+     "text": "In case of problems in the lander module, the soft landing on the lunar south pole would have been postponed to August 27.The Vikram lander of Chandrayaan-3 tried to touch the lunar surface descending from 30km height at a speed of 1.68km/s.",
+     "entail": 0.5329587030127858,
+     "contradict": 0.07860829947585775,
+     "sim": 0.6196244239161466
+    },
+    {
+     "text": "Previous Luna moon missions of Russia also landed at the equator.The lunar south pole is filled with bigger craters and deep trenches.",
+     "entail": 0.0014600478912502673,
+     "contradict": 0.8383079190021397,
+     "sim": 0.5688951407639049
+    }
+   ]
+  },
+  {
+   "support": 0.9830770878670715,
+   "refute": 0.31407737910562206,
+   "stance": "supports",
+   "quote": "23 Aug 2023, 14:10 | Updated: 10 Feb 2026 India has successfully landed its Chandrayaan-3 spacecraft near the Moon's south pole.",
+   "quoteProb": 0.9835487061241145,
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "LBC",
+   "title": "India makes history as first country to successfully land spacecraft on Moon's south pole",
+   "url": "https://www.lbc.co.uk/article/india-lands-spacecraft-moon-south-pole-DWzf4x_2/",
+   "date": "Wed, 23 Aug 2023 07:10:00 GMT",
+   "words": 402,
+   "maxSim": 0.8298561109250591,
+   "allSents": [
+    {
+     "text": "23 Aug 2023, 14:10 | Updated: 10 Feb 2026 India has successfully landed its Chandrayaan-3 spacecraft near the Moon's south pole.",
+     "entail": 0.9835487061241145,
+     "contradict": 0.000742293300594332,
+     "sim": 0.8298561109250591
+    },
+    {
+     "text": "Picture: Alamy/Isro By Emma Soteriou India has made history after successfully landing its Chandrayaan-3 spacecraft near the Moon’s south pole.",
+     "entail": 0.9816622330959426,
+     "contradict": 0.0006393596420877395,
+     "sim": 0.7616806706076644
+    },
+    {
+     "text": "India makes history as first country to successfully land spacecraft on Moon's south pole",
+     "entail": 0.0007536888979674036,
+     "contradict": 0.0007380363836265114,
+     "sim": 0.7006956557847885
+    },
+    {
+     "text": "India's previous attempt to land a robotic spacecraft near the Moon's little-explored south pole ended in failure in 2019.",
+     "entail": 0.0008206710031551654,
+     "contradict": 0.5429929322073949,
+     "sim": 0.6406970453717242
+    },
+    {
+     "text": "A statement from the Indian Space Research Organisation (Isro) said: \"India's pursuit of space exploration reaches a remarkable milestone with the impending Chandrayaan-3 mission, poised to achieve a soft landing on the lunar surface.",
+     "entail": 0.582913531513196,
+     "contradict": 0.00453383676708615,
+     "sim": 0.611729534456213
+    },
+    {
+     "text": "\"This achievement marks a significant step forward for Indian science, engineering, technology, and industry, symbolising our nation's progress in space exploration.\"Prime Minister Narendra Modi was seen on a livestream broadcast into the Isro's control room, smiling and waving an Indian flag as Chandrayaan-3 landed.",
+     "entail": 0.8072207900950237,
+     "contradict": 0.0021940032362856455,
+     "sim": 0.5312210302826589
+    },
+    {
+     "text": "It entered the lunar orbit but lost touch with its lander, which crashed while making its final descent to deploy a rover to search for signs of water.In May, China launched a three-person crew for its orbiting space station and hopes to put astronauts on the Moon before the end of the decade.Nasa also plans to land astronauts at the lunar south pole, taking advantage of the frozen water in craters.",
+     "entail": 0.0019955822916557487,
+     "contradict": 0.7302088979979625,
+     "sim": 0.44380421217366745
+    }
+   ]
+  },
+  {
+   "support": 0.004017765332875552,
+   "refute": 0.009368615954455383,
+   "stance": "neutral",
+   "quote": "India’s Chandrayaan-3 rover reveals remarkable first video as it rolls out onto eerie unexplored side of the moon.",
+   "quoteProb": 0.011425536328468452,
+   "read": false,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Sun",
+   "title": "India’s Chandrayaan-3 rover reveals remarkable first video as it rolls out onto eerie unexplored side of the moon",
+   "url": "https://www.thesun.co.uk/tech/23657291/indias-chandrayaan-3-rover-first-video-moon/",
+   "date": "Fri, 25 Aug 2023 06:40:00 GMT",
+   "words": 0,
+   "maxSim": 0.622795989082063,
+   "allSents": [
+    {
+     "text": "INCREDIBLE footage has shown the moment India’s lunar spacecraft Chandrayaan-3 deployed its rover on the moon for the first time.",
+     "entail": 0.0008635851651594318,
+     "contradict": 0.004730648047169424,
+     "sim": 0.622795989082063
+    },
+    {
+     "text": "India’s Chandrayaan-3 rover reveals remarkable first video as it rolls out onto eerie unexplored side of the moon.",
+     "entail": 0.006672857198021696,
+     "contradict": 0.023308304241103982,
+     "sim": 0.5670574977520624
+    }
+   ]
+  },
+  {
+   "support": 0.011577821348425875,
+   "refute": 0.02156566539287146,
+   "stance": "neutral",
+   "quote": "Russia’s head of the state-controlled space corporation Roscosmos attributed the failure to the lack of expertise due to the long break in lunar research that followed the last Soviet mission to the moon in 1976.India gearing up for the Chandrayaan-3 space shuttle to attempt to land on the ‘dark side’ of the moon APNumerous other countries and private companies are in a race to successfully land a spacecraft on the lunar surface.",
+   "quoteProb": 0.022742534901922615,
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "London Evening",
+   "title": "India successfully completes historic ‘far side of the moon’ landing",
+   "url": "https://www.standard.co.uk/news/world/india-moon-landing-time-today-watch-announcement-chandrayaan-3-b1102379.html",
+   "date": "Wed, 23 Aug 2023 07:12:00 GMT",
+   "words": 594,
+   "maxSim": 0.633886499383669,
+   "allSents": [
+    {
+     "text": "India has reached the south pole of the moon — no other country has achieved that.",
+     "entail": 0.0014544941172497637,
+     "contradict": 0.0015653723830619866,
+     "sim": 0.633886499383669
+    },
+    {
+     "text": "The craft put down its Vikram lander shortly beforet 1.34pm UK time on Wednesday.India’s Chandrayaan-3 – “moon craft” in Sanskrit – took off from a launchpad in Sriharikota in southern India on July 14, heading for the far side of the moon.People crowded around televisions in offices, shops, restaurants and homes to watch the highly anticipated landing.",
+     "entail": 0.015403550533488275,
+     "contradict": 0.02624772799420739,
+     "sim": 0.6261327769363293
+    },
+    {
+     "text": "Russia’s head of the state-controlled space corporation Roscosmos attributed the failure to the lack of expertise due to the long break in lunar research that followed the last Soviet mission to the moon in 1976.India gearing up for the Chandrayaan-3 space shuttle to attempt to land on the ‘dark side’ of the moon APNumerous other countries and private companies are in a race to successfully land a spacecraft on the lunar surface.",
+     "entail": 0.0037328356614297125,
+     "contradict": 0.038395918139752225,
+     "sim": 0.5976949426171688
+    },
+    {
+     "text": "India successfully completes historic ‘far side of the moon’ landing",
+     "entail": 0.004163581424684267,
+     "contradict": 0.014735382649400445,
+     "sim": 0.5733564307285547
+    },
+    {
+     "text": "We are witnessing history.”Scientists and officials clapped, cheered and hugged each other as the spacecraft landed.This was India’s second attempt to land a spacecraft on the moon and comes less than a week after Russia’s Luna-25 mission failed.",
+     "entail": 0.0005675586356321753,
+     "contradict": 0.0030601576118682488,
+     "sim": 0.5331717631598004
+    }
+   ]
+  },
+  {
+   "support": 0.7322637490670725,
+   "refute": 0.0010371197765416222,
+   "stance": "supports",
+   "quote": "Chandrayaan-3: India lands spacecraft near Moon's south pole",
+   "quoteProb": 0.9763516654227633,
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Irish News",
+   "title": "Chandrayaan-3: India lands spacecraft near Moon's south pole",
+   "url": "https://www.irishnews.com/news/worldnews/2023/08/23/news/chandrayaan-3_india_lands_spacecraft_near_moon_s_south_pole-3553510/",
+   "date": "Wed, 23 Aug 2023 07:57:00 GMT",
+   "words": 795,
+   "maxSim": 0.9159305052222712,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3: India lands spacecraft near Moon's south pole",
+     "entail": 0.9763516654227633,
+     "contradict": 0.001382826368722163,
+     "sim": 0.9159305052222712
+    }
+   ]
+  },
+  {
+   "support": 0.000339033036148271,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Chandrayaan-4 mission: ISRO selects Mons Mouton site for landing.",
+   "quoteProb": 0.00045204404819769467,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Telangana Today",
+   "title": "Chandrayaan-4 mission: ISRO selects Mons Mouton site for landing",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa1NVT0hneUxWVHF4VmFjOUVsdjJ2b2tsWV9ncEVBUDhxMU03UDVmMDlTT0tMTGVTbjRVVU42OGVqZkgxRXRxT0wtbzY4TWxwb29zUmxDWENGdUtEU3R0am9UT2FlT3VHWU02cWNBZFFMNWdvcjRSelZ6ai12NUhCcTZBeXRyUDQ5TmJsQW8teUhYMmti?oc=5",
+   "date": "Mon, 09 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37958397548884454,
+   "allSents": [
+    {
+     "text": "Chandrayaan-4 mission: ISRO selects Mons Mouton site for landing.",
+     "entail": 0.001988031081600975,
+     "contradict": 0.9336094511408287,
+     "sim": 0.37958397548884454
+    }
+   ]
+  },
+  {
+   "support": 0.07106091197379476,
+   "refute": 0.16155226952406032,
+   "stance": "neutral",
+   "quote": "Chandrayaan-2",
+   "quoteProb": 0.21073010821295227,
+   "read": true,
+   "aid": "A25",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Chandrayaan-2",
+   "url": "https://en.wikipedia.org/wiki/Chandrayaan-2",
+   "date": "",
+   "words": 150,
+   "maxSim": 0.5742456787863687,
+   "allSents": [
+    {
+     "text": "A follow-up landing mission, Chandrayaan-3, was launched in 2023 and successfully performed a lunar landing.",
+     "entail": 0.11971351670690802,
+     "contradict": 0.0006176333181917801,
+     "sim": 0.5742456787863687
+    },
+    {
+     "text": "Chandrayaan-2 (; from Sanskrit: Chandra, \"Moon\" and yāna, \"craft, vehicle\") is the second lunar exploration mission developed by ISRO after Chandrayaan-1.",
+     "entail": 0.0009761819961826988,
+     "contradict": 0.03840074490429257,
+     "sim": 0.5295193868685919
+    },
+    {
+     "text": "Chandrayaan-2",
+     "entail": 0.0009220541175106143,
+     "contradict": 0.9680201911270966,
+     "sim": 0.48530755561025823
+    },
+    {
+     "text": "It consists of a lunar orbiter, the Vikram lunar lander, and the Pragyan rover, all of which were developed in India.",
+     "entail": 0.006802736490088658,
+     "contradict": 0.006426533006511111,
+     "sim": 0.44590199358609395
+    }
+   ]
+  },
+  {
+   "support": 0.7342421800317743,
+   "refute": 0.005034194713157831,
+   "stance": "supports",
+   "quote": "The second lander and rover mission Chandrayaan-3 successfully landed on the Moon on 23 August 2023, making India the first nation to successfully land a spacecraft in the lunar south pole region, and the fourth country to land on the Moon after the Soviet Union, the United States and China.",
+   "quoteProb": 0.9786744509881962,
+   "read": true,
+   "aid": "A12",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Chandrayaan programme",
+   "url": "https://en.wikipedia.org/wiki/Chandrayaan_programme",
+   "date": "",
+   "words": 132,
+   "maxSim": 0.8152579041733331,
+   "allSents": [
+    {
+     "text": "The second lander and rover mission Chandrayaan-3 successfully landed on the Moon on 23 August 2023, making India the first nation to successfully land a spacecraft in the lunar south pole region, and the fourth country to land on the Moon after the Soviet Union, the United States and China.",
+     "entail": 0.9786744509881962,
+     "contradict": 0.0016264844839798615,
+     "sim": 0.8152579041733331
+    },
+    {
+     "text": "The Chandrayaan programme ( CHUN-drə-YAHN) (Sanskrit: Candra 'Moon', Yāna 'Craft, Vehicle', ) is an ongoing series of outer space missions by ISRO for the exploration of the Moon.",
+     "entail": 0.0003026659418427019,
+     "contradict": 0.0032165307325054283,
+     "sim": 0.5137502738868872
+    },
+    {
+     "text": "While the two orbiters were successful, the first lander and rover which were part of the Chandrayaan-2 mission, crashed on the surface.",
+     "entail": 0.00227167314378631,
+     "contradict": 0.07215335750443747,
+     "sim": 0.4456540998352198
+    },
+    {
+     "text": "Chandrayaan programme",
+     "entail": 0.0013285678214969368,
+     "contradict": 0.0017454151102325346,
+     "sim": 0.423671479054195
+    }
+   ]
+  },
+  {
+   "support": 0.5376467183355969,
+   "refute": 0.009428115868431274,
+   "stance": "supports",
+   "quote": "Dark mode Choose language After India's historic lunar landing, a fake video appearing to show a view of the Earth surfaced in posts claiming it was filmed from the Chandrayaan-3 spacecraft that touched down near the Moon's south pole.",
+   "quoteProb": 0.705041922930303,
+   "read": true,
+   "aid": "A53",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Fake video of Earth was not captured by India's spacecraft",
+   "url": "https://factcheck.afp.com/doc.afp.com.33TA7C4",
+   "date": "2023-08-28T09:00:00Z",
+   "words": 511,
+   "maxSim": 0.5531401132597853,
+   "rating": "False",
+   "claimText": "India's lunar spacecraft Chandrayaan 3 sent footage of Earth",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Dark mode Choose language After India's historic lunar landing, a fake video appearing to show a view of the Earth surfaced in posts claiming it was filmed from the Chandrayaan-3 spacecraft that touched down near the Moon's south pole.",
+     "entail": 0.974814579356546,
+     "contradict": 0.002119734040273905,
+     "sim": 0.5531401132597853
+    },
+    {
+     "text": "Screenshot comparison of the false post (left) and original YouTube video (right) As of August 25, India's Space Research Organisation has only posted one image of the Earth captured by Chandrayaan 3 on its official X account, which does not correspond to the fake video (archived link).",
+     "entail": 0.054682951725510444,
+     "contradict": 0.03437575330916834,
+     "sim": 0.5269699458675584
+    },
+    {
+     "text": "The creator of the video posted it in April 2023, months before India's lunar mission.",
+     "entail": 0.00156751600541983,
+     "contradict": 0.005011929714669801,
+     "sim": 0.35857712550634513
+    },
+    {
+     "text": "Fake video of Earth was not captured by India's spacecraft",
+     "entail": 0.001925206169461589,
+     "contradict": 0.20596053693863972,
+     "sim": 0.33066278926515547
+    }
+   ],
+   "fcSim": 0.6298051203395767,
+   "fcLink": {
+    "fwd": 0.0010429389170980923,
+    "back": 0.003628924580617068
+   }
+  },
+  {
+   "support": 0.04138486942234589,
+   "refute": 0.0017108040926195629,
+   "stance": "neutral",
+   "quote": "A video is now being shared on the internet with a claim that it shows 'live visuals' of the moon captured by Indian Space Research Organisation's (ISRO) Chandrayaan-3.What have users said?: Those sharing the video have uploaded it with a caption in Hindi that said, \"Live image of Moon's south pole sent by ISRO by Chandrayaan-3.\"",
+   "quoteProb": 0.05435692357571395,
+   "read": true,
+   "aid": "A56",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "The Quint",
+   "title": "Unrelated Visuals Passed Off as Live Visuals of Moon Captured by ...",
+   "url": "https://www.thequint.com/news/webqoof/live-visuals-of-moon-isro-chandrayaan-3-viral-video-fact-check",
+   "date": "2023-08-28T11:33:28Z",
+   "words": 388,
+   "maxSim": 0.7010013603683045,
+   "rating": "False",
+   "claimText": "The video is recent and shows live visuals of the moon captured by ISRO's Chandrayaan-3.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "On 23 August, India etched history and became the first country to land a spacecraft near the south pole of the moon.",
+     "entail": 0.000993602317259591,
+     "contradict": 0.0010762599725146066,
+     "sim": 0.7010013603683045
+    },
+    {
+     "text": "A video is now being shared on the internet with a claim that it shows 'live visuals' of the moon captured by Indian Space Research Organisation's (ISRO) Chandrayaan-3.What have users said?: Those sharing the video have uploaded it with a caption in Hindi that said, \"Live image of Moon's south pole sent by ISRO by Chandrayaan-3.\"",
+     "entail": 0.07552949954501614,
+     "contradict": 0.0044243181463692865,
+     "sim": 0.5518873203993744
+    },
+    {
+     "text": "Conclusion: Old and unrelated visuals were stitched together and shared with a false claim that it shows a “live video” taken by ISRO’s Chandrayaan-3.",
+     "entail": 0.015918881376743722,
+     "contradict": 0.24714313442345187,
+     "sim": 0.35427815035087284
+    }
+   ],
+   "fcSim": 0.46634706810970383,
+   "fcLink": {
+    "fwd": 0.00501725009037275,
+    "back": 0.005442256488683865
+   }
+  },
+  {
+   "support": 0.6862965437013537,
+   "refute": 0.004859008634617155,
+   "stance": "supports",
+   "quote": "A clip featuring the graphic was shared on X, formerly known as Twitter, on August 25 -- two days after India became the first nation to land a craft near the Moon's south pole.It also shows Prime Minister Narendra Modi and staff from the Indian Space Research Organisation (ISRO) celebrating the successful landing of the unmanned Chandrayaan-3, which means \"Mooncraft\" in Sanskrit.\"History was made by India.",
+   "quoteProb": 0.9142050172108453,
+   "read": true,
+   "aid": "A59",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Simulation of India's lunar mission falsely shared as proof of 'Moon ...",
+   "url": "https://factcheck.afp.com/doc.afp.com.33U48GT",
+   "date": "2023-09-06T07:13:00Z",
+   "words": 488,
+   "maxSim": 0.772379879721589,
+   "rating": "False",
+   "claimText": "Animation of India's lunar rocket proves its Moon landing was faked.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "A clip featuring the graphic was shared on X, formerly known as Twitter, on August 25 -- two days after India became the first nation to land a craft near the Moon's south pole.It also shows Prime Minister Narendra Modi and staff from the Indian Space Research Organisation (ISRO) celebrating the successful landing of the unmanned Chandrayaan-3, which means \"Mooncraft\" in Sanskrit.\"History was made by India.",
+     "entail": 0.9142050172108453,
+     "contradict": 0.005695409166721709,
+     "sim": 0.772379879721589
+    },
+    {
+     "text": "Screenshot of the false post, captured September 1, 2023 Similar posts saying the graphic shows Chandrayaan-3's Moon landing was not real have been shared in Australia and the United States.",
+     "entail": 0.004263950853559844,
+     "contradict": 0.0077426361291945975,
+     "sim": 0.5110467829984899
+    },
+    {
+     "text": "Simulation of India's lunar mission falsely shared as proof of 'Moon ...",
+     "entail": 0.0006456105321991316,
+     "contradict": 0.006037344100118829,
+     "sim": 0.45972071332603115
+    },
+    {
+     "text": "\"Space may be the final frontier but it's made in a Bollywood basement,\" reads one Facebook post in an apparent reference to a widely debunked conspiracy theory alleging images of the Moon landing that NASA broadcast in July 1969 were shot in a Hollywood studio.Comments on the posts also suggest some users were misled.\"They did not land on the MOON!!",
+     "entail": 0.0018386921304880666,
+     "contradict": 0.03258654404640734,
+     "sim": 0.340920041485665
+    }
+   ],
+   "fcSim": 0.43755414876977083,
+   "fcLink": {
+    "fwd": 0.001428258364503256,
+    "back": 0.00024259183810047824
+   }
+  },
+  {
+   "support": 0.5753530671808786,
+   "refute": 0.02187065652657083,
+   "stance": "supports",
+   "quote": "Chandrayaan-3, the Indian spacecraft, created history a week after the Russian space agency Roscosmos confirmed that their Luna 25 crash-landed on the lunar surface.",
+   "quoteProb": 0.7591333567764714,
+   "read": true,
+   "aid": "A51",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "BOOM Fact Check",
+   "title": "Animation Video Peddled As NASA Releasing Footage Of ...",
+   "url": "https://www.boomlive.in/fact-check/viral-video-chandrayaan-3-isro-nasa-old-video-social-media-22850",
+   "date": "2023-08-24T13:21:30Z",
+   "words": 573,
+   "maxSim": 0.692932001657113,
+   "rating": "False",
+   "claimText": "Video shows a glimpse of Chandrayaan 3 captured by NASA.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "India's ambitious mission to the lunar south pole was successful on August 23, 2023, after the Vikram Lander made a soft landing on the moon.",
+     "entail": 0.024012198394099987,
+     "contradict": 0.006556664023077357,
+     "sim": 0.692932001657113
+    },
+    {
+     "text": "Chandrayaan-3, the Indian spacecraft, created history a week after the Russian space agency Roscosmos confirmed that their Luna 25 crash-landed on the lunar surface.",
+     "entail": 0.7948155522837694,
+     "contradict": 0.0013802037414351817,
+     "sim": 0.6342872118044621
+    },
+    {
+     "text": "Chandrayaan-3, which took off from Sriharikota on July 14 this year, is expected to conduct an in-situ chemical analysis of the lunar surface during its mission.",
+     "entail": 0.027997674364889463,
+     "contradict": 0.014024296047946335,
+     "sim": 0.5541289963481336
+    },
+    {
+     "text": "Claim : Video shows a glimpse of Chandrayaan 3 captured by NASA.Claimed By : Social Media UsersFact Check : False",
+     "entail": 0.006096858770810337,
+     "contradict": 0.08313727783271115,
+     "sim": 0.5176847118148754
+    },
+    {
+     "text": "Listen to this ArticleYour browser does not support the audio element.An animation video made to recreate the United States' historic Apollo 11 moon mission is being peddled with a false claim that American space agency NASA has released the footage showing a glimpse of Indian Space Research Organisation's (ISRO) Chandrayaan-3 mission to the moon.",
+     "entail": 0.002827979483338729,
+     "contradict": 0.009986336651278255,
+     "sim": 0.3882916781033252
+    },
+    {
+     "text": "BOOM found that the video has been present online since 2021 and has no connection to the Chandrayaan-3 mission.",
+     "entail": 0.014470331648550409,
+     "contradict": 0.06767762588567165,
+     "sim": 0.34277397085508565
+    }
+   ],
+   "fcSim": 0.545906212756514,
+   "fcLink": {
+    "fwd": 0.00243905448616049,
+    "back": 0.0008915028541365712
+   }
+  },
+  {
+   "support": 0.7665206343532891,
+   "refute": 0.07027855594920165,
+   "stance": "supports",
+   "quote": "On August 23, India made history as Chandrayaan-3 successfully landed near the south pole of the moon.",
+   "quoteProb": 0.9858094163378802,
+   "read": true,
+   "aid": "A44",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Alt News",
+   "title": "'NASA footage', 'Ashoka Stambh on lunar surface': Fake visuals ...",
+   "url": "https://www.altnews.in/nasa-footage-ashoka-stambh-on-lunar-surface-fake-visuals-related-to-chandrayaan-3-flood-social-media/",
+   "date": "2023-08-28T14:29:43Z",
+   "words": 1034,
+   "maxSim": 0.9437858925223,
+   "rating": "False",
+   "claimText": "NASA released footage of CHandrayaan landing on moon; Ashoka Stambh will be imprinted on lunar surface",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "On August 23, India made history as Chandrayaan-3 successfully landed near the south pole of the moon.",
+     "entail": 0.9858094163378802,
+     "contradict": 0.00040637682945266656,
+     "sim": 0.9437858925223
+    },
+    {
+     "text": "It is claimed to be recorded by NASA (National Aeronautics and Space Administration) and apparently shows Chandrayaan-3 landing near the South pole of the moon.",
+     "entail": 0.10865428839951563,
+     "contradict": 0.03793776357989012,
+     "sim": 0.6990330721441018
+    },
+    {
+     "text": "Claim 1: Footage of Chandrayaan-3 Landing Released by NASA A video is viral on social media where a spacecraft can be seen attempting to land on the surface of the moon.",
+     "entail": 0.003926381619540278,
+     "contradict": 0.005810669768974312,
+     "sim": 0.543774879763747
+    },
+    {
+     "text": "Therefore, it is clear that the claim that this clip displays NASA’s recording of Chandrayaan-3 landing on the surface of the moon is false.",
+     "entail": 0.003290125708482849,
+     "contradict": 0.22620808823510694,
+     "sim": 0.5286733561598956
+    },
+    {
+     "text": "View this post on Instagram Therefore, the viral image claiming to be a real visual of the imprint left by the rover of Chandrayaan-3 on the surface of the moon is false.",
+     "entail": 0.003001459909137673,
+     "contradict": 0.0037886880983310257,
+     "sim": 0.498468880640377
+    },
+    {
+     "text": "(Archive) #Chandrayaan3 #PragyanRover will ‘leave a mark of India’ on Moon surface, quite literally It will leave an impression of the Indian national emblem and @Isro logo on the surface of moon.",
+     "entail": 0.0021389942162523446,
+     "contradict": 0.000582282487414041,
+     "sim": 0.474646701544576
+    },
+    {
+     "text": "Claim 2: Ashoka Stambh Imprinted on Moon’s Surface A picture of the Indian emblem (Lion Capital of Ashoka) and tire marks on both sides is viral on social media with the claim that it is an imprint permanently created by the rover, Pragyan, involved in the Chandrayaan-3 mission, when it came out of the lander, Vikram, and rolled over the surface of the moon.",
+     "entail": 0.0016499949362841475,
+     "contradict": 0.003338037447010271,
+     "sim": 0.46837561298695685
+    }
+   ],
+   "fcSim": 0.5650461336687406,
+   "fcLink": {
+    "fwd": 0.003746205924946703,
+    "back": 0.003661061494984338
+   }
+  },
+  {
+   "support": 0.008591563044911632,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "No, BBC did not criticize Chandrayaan 3.",
+   "quoteProb": 0.011223477428085524,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Alt News",
+   "title": "No, BBC did not criticize Chandrayaan 3. Old clip viral; false report ...",
+   "url": "https://www.altnews.in/no-bbc-did-not-criticize-chandrayaan-3-old-clip-viral-false-report-by-times-now-india-tv-zee-news-other-outlets/",
+   "date": "2023-08-25T11:30:07Z",
+   "words": 0,
+   "maxSim": 0.3901498561523153,
+   "rating": "False",
+   "claimText": "BBC slammed Indian's Chandrayaan 3 mission in view of poverty",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "No, BBC did not criticize Chandrayaan 3.",
+     "entail": 0.04357430247246208,
+     "contradict": 0.001993167676882355,
+     "sim": 0.3901498561523153
+    },
+    {
+     "text": "Claim checked: \"BBC slammed Indian's Chandrayaan 3 mission in view of poverty\".",
+     "entail": 0.002759671415788915,
+     "contradict": 0.06853528316522157,
+     "sim": 0.3882485363993461
+    }
+   ],
+   "fcSim": 0.4419728487591238,
+   "fcLink": {
+    "fwd": 0.0013427068488060874,
+    "back": 0.00044100330960171723
+   }
+  },
+  {
+   "support": 0.1976173596309858,
+   "refute": 0.12899866439662694,
+   "stance": "neutral",
+   "quote": "The piece was titled 'India’s lunar landing leaves a nation enthralled and briefly unified' We went through the comments under this piece and found the one posted by Sanders Ravilyn.The original article talks about Chandrayaan-3's landing and how it positions India in the global landscape of space research, India's internal struggles and challenges, and the criticism of its space program, among other things.",
+   "quoteProb": 0.22329089117609283,
+   "read": true,
+   "aid": "A58",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "BOOM Fact Check",
+   "title": "Reader Comment Peddled As Washington Post's Article On ...",
+   "url": "https://www.boomlive.in/fact-check/washington-post-chandrayaan-3-isro-fact-check-22931",
+   "date": "2023-09-01T08:07:33Z",
+   "words": 574,
+   "maxSim": 0.6761582996331081,
+   "rating": "False",
+   "claimText": "Washington Post praises India for Chandrayaan-3's success despite having \"second string\" talent",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "BOOM found that the text shows a user comment under a story by the Post, not an excerpt from their article.India became the first country to land on the moon's south pole after it successfully deployed its Vikram lander on the lunar surface on August 23, 2023.",
+     "entail": 0.12059676499566475,
+     "contradict": 0.20060362158974943,
+     "sim": 0.6761582996331081
+    },
+    {
+     "text": "The lunar mission dubbed Chandrayaan-3 was watched LIVE by millions across the globe and put India in an elite club of countries to land on the moon.",
+     "entail": 0.0007660480062873044,
+     "contradict": 0.0014203366228803598,
+     "sim": 0.6472909490059985
+    },
+    {
+     "text": "Taking a cue from the name above the text, SandersRavilyn, we ran a keyword search on Google and found a story by the Post published on August 24, 2023, a day after Chandrayaan-3 landed on the moon.",
+     "entail": 0.006883901768927652,
+     "contradict": 0.0024819110984540997,
+     "sim": 0.6137022056425725
+    },
+    {
+     "text": "The piece was titled 'India’s lunar landing leaves a nation enthralled and briefly unified' We went through the comments under this piece and found the one posted by Sanders Ravilyn.The original article talks about Chandrayaan-3's landing and how it positions India in the global landscape of space research, India's internal struggles and challenges, and the criticism of its space program, among other things.",
+     "entail": 0.28603861772181177,
+     "contradict": 0.00417402743194361,
+     "sim": 0.5732211913694794
+    },
+    {
+     "text": "It can afford to give away the top batch and still have enough left over to soft land a space craft in the Moon!\"A caption on Facebook reads, \"Look what The Washington Post has to say on Chandrayaan 3 success?",
+     "entail": 0.003715803481037753,
+     "contradict": 0.015753226386333714,
+     "sim": 0.43435213593988986
+    },
+    {
+     "text": "Listen to this ArticleYour browser does not support the audio element.A screenshot of a comment made by a reader beneath an article by the Washington Post about Chandrayaan-3 has been falsely shared to claim that the publication praised India's successful lunar mission.",
+     "entail": 0.013296842017576117,
+     "contradict": 0.016088201792811216,
+     "sim": 0.4108908707592068
+    },
+    {
+     "text": "FACT-CHECKBOOM found that the text shows a comment made by a reader and is not an excerpt from the Washington Post's story about Chandrayaan-3.",
+     "entail": 0.034618872316983074,
+     "contradict": 0.05102001417410723,
+     "sim": 0.3504295458847203
+    }
+   ],
+   "fcSim": 0.5149298322606298,
+   "fcLink": {
+    "fwd": 0.0012242681902956956,
+    "back": 0.0003895083205384091
+   }
+  },
+  {
+   "support": 0.10758474286324606,
+   "refute": 0.0021420531823897254,
+   "stance": "neutral",
+   "quote": "ISRO's Chandrayaan-3 mission finds no evidence of aliens on the ...",
+   "quoteProb": 0.11610564688877507,
+   "read": true,
+   "aid": "A52",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FACTLY",
+   "title": "ISRO's Chandrayaan-3 mission finds no evidence of aliens on the ...",
+   "url": "https://factly.in/isros-chandrayaan-3-mission-finds-no-evidence-of-aliens-on-the-moon/",
+   "date": "2023-09-04T00:00:00Z",
+   "words": 430,
+   "maxSim": 0.4759052775055027,
+   "rating": "FALSE",
+   "claimText": "Pragyaan rover transmitted the footage of aliens to ISRO and ISRO chairman stated that they discovered 700 aliens on Moon",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Hence, the claim made in the post is FALSE.First, we conducted a search on the official website and social media handles of ISRO to determine if the organization has issued any statements regarding the discovery of aliens on the moon, based on the footage received from the Chandrayaan-3 mission.",
+     "entail": 0.003158596481796758,
+     "contradict": 0.008981782026775376,
+     "sim": 0.4759052775055027
+    },
+    {
+     "text": "ISRO's Chandrayaan-3 mission finds no evidence of aliens on the ...",
+     "entail": 0.27708426993603735,
+     "contradict": 0.025861359533502052,
+     "sim": 0.44665926875044903
+    },
+    {
+     "text": "These visuals, along with footage from Chandrayaan-3 and other visuals from Mars, have been combined to create an unfounded story.To sum it up, ISRO has not issued any statement confirming the existence of aliens on the moon based on the footage received from Chandrayaan-3’s Pragyaan rover.",
+     "entail": 0.0013836648582992966,
+     "contradict": 0.015006153689589689,
+     "sim": 0.43947992604550146
+    },
+    {
+     "text": "Let’s verify the claim made in the post.Claim: Pragyaan rover transmitted the footage of aliens to ISRO and ISRO chairman stated that they discovered 700 aliens on Moon.Fact: ISRO has not released any statement confirming the presence of aliens on the moon based on the footage received from Chandrayaan-3’s Pragyaan rover.",
+     "entail": 0.001095630697714503,
+     "contradict": 0.9189058439509412,
+     "sim": 0.4202207084234463
+    },
+    {
+     "text": "Furthermore, there is no indication of aliens in the footage sent by Chandrayaan-3.",
+     "entail": 0.0772229221551237,
+     "contradict": 0.009836889609321218,
+     "sim": 0.40295642643301616
+    },
+    {
+     "text": "In the context of the recent deployment of Chandrayaan-3’s Pragyan Rover onto the lunar surface for scientific studies, a video is being widely on social media claiming that the rover has transmitted footage of aliens to the Indian Space Research Organisation (ISRO) and alleges that the ISRO Chairman Dr.",
+     "entail": 0.46852200761375484,
+     "contradict": 0.014924119352005062,
+     "sim": 0.3612729184730144
+    },
+    {
+     "text": "S Somnath has stated they discovered approximately 700 aliens on the moon.",
+     "entail": 0.0007631592332848647,
+     "contradict": 0.0790153273939098,
+     "sim": 0.3397783084558811
+    }
+   ],
+   "fcSim": 0.3292513508824888,
+   "fcLink": {
+    "fwd": 0.00046184989007919363,
+    "back": 0.0002829962029117822
+   }
+  },
+  {
+   "support": 0.09658127209815376,
+   "refute": 0.0020004788767094836,
+   "stance": "neutral",
+   "quote": "Chandrayaan-3 lander touched down on the Moon's south polar region at 6.03 pm IST the same day.",
+   "quoteProb": 0.12467842497461858,
+   "read": true,
+   "aid": "A47",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "India Today",
+   "title": "Fact Check: This captivating photo of Earth from the Moon was not ...",
+   "url": "https://www.indiatoday.in/fact-check/story/captivating-photo-of-earth-from-moon-was-not-taken-chandrayaan-3-ai-generated-2427906-2023-08-28",
+   "date": "2023-08-28T00:00:00Z",
+   "words": 359,
+   "maxSim": 0.688763187435675,
+   "rating": "False",
+   "claimText": "Photo of the Earth shot from the Moon’s surface by Chandrayaan-3.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 lander touched down on the Moon's south polar region at 6.03 pm IST the same day.",
+     "entail": 0.12467842497461858,
+     "contradict": 0.0002530194769872791,
+     "sim": 0.688763187435675
+    },
+    {
+     "text": "Isro, at the time of writing this, however, had not released any photos of Earth captured by Chandrayaan-3 after its soft landing on the Moon.It is hence clear that the photo in question is AI-generated, and not an actual view of the Earth from the Moon as captured by India’s lunar mission.Â - EndsMust Watch",
+     "entail": 0.0011526068814786841,
+     "contradict": 0.004123080219761759,
+     "sim": 0.598089439233116
+    },
+    {
+     "text": "On the night of Chandrayaan-3’s landing (August 23), Isro's official Twitter handle sharedÂ five images of the Moon’s surface captured by the spacecraft.",
+     "entail": 0.003301767988820109,
+     "contradict": 0.0008740445492172131,
+     "sim": 0.5098390946901383
+    },
+    {
+     "text": "The viral photo can be seen on the sixth slide of the report.The title of the report, \"How Earth will look from Moon after Chandrayaan-3 lands,\" was dated August 23, 2023, at 11.08 am IST.",
+     "entail": 0.004024987711987052,
+     "contradict": 0.0020336589355703346,
+     "sim": 0.5038618023965876
+    },
+    {
+     "text": "Chandrayaan-3 Mission: ðŸŒŽ viewed by Lander Imager (LI) Camera on the day of the launch & ðŸŒ– imaged by Lander Horizontal Velocity Camera (LHVC) a day after the Lunar Orbit Insertion LI & LHV cameras are developed by SAC & LEOS, respectively https://t.co/tKlKjieQJSâ€¦ pic.twitter.com/6QISmdsdRS — ISRO (@isro) August 10, 2023 Following Chandrayaan’s Moon landing, Isro also tweetedÂ videosÂ of the Moon’s surface.",
+     "entail": 0.001910339869769492,
+     "contradict": 0.002725327240435293,
+     "sim": 0.4831667772345497
+    },
+    {
+     "text": "The first picture taken after landing shows a section of Chandrayaan-3's landing site, while the other four images were captured during the descent.Â Isro also shared a photo of Earth taken by the Lander Imager camera onboard Chandrayaan-3 on July 14, 2023, the day of its launch.",
+     "entail": 0.012077034438650967,
+     "contradict": 0.003491821297984699,
+     "sim": 0.4766304808937201
+    },
+    {
+     "text": "Photos from Chandrayaan-3We searched for the images from Chandrayaan-3 shared by ISRO.",
+     "entail": 0.03777532969421678,
+     "contradict": 0.0039938945607541874,
+     "sim": 0.41386888609272077
+    }
+   ],
+   "fcSim": 0.5714676515187319,
+   "fcLink": {
+    "fwd": 0.0035873180093837537,
+    "back": 0.025400057600305302
+   }
+  },
+  {
+   "support": 0.0019097228190386186,
+   "refute": 0.00033060239947089375,
+   "stance": "neutral",
+   "quote": "Images from the Moon's surface sent by Chandrayaan-3,\" says the Bengali-language caption to four images shared on Facebook here on August 27.",
+   "quoteProb": 0.002098639870552321,
+   "read": true,
+   "aid": "A54",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "AI-generated images shared as actual pictures of the Earth from ...",
+   "url": "https://factcheck.afp.com/doc.afp.com.33VA9ZM",
+   "date": "2023-09-19T11:17:00Z",
+   "words": 349,
+   "maxSim": 0.5069144496514667,
+   "rating": "False",
+   "claimText": "Photos of the Earth sent by Chandrayaan-3",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "They are actually AI-generated images published by an Indian media organisation before Chandrayaan-3 landed on the Moon.",
+     "entail": 0.002271663885078492,
+     "contradict": 0.0011757584323993202,
+     "sim": 0.5069144496514667
+    },
+    {
+     "text": "Images from the Moon's surface sent by Chandrayaan-3,\" says the Bengali-language caption to four images shared on Facebook here on August 27.",
+     "entail": 0.004496890581917173,
+     "contradict": 0.0020800838433509138,
+     "sim": 0.46334041073780374
+    },
+    {
+     "text": "\"The images used in the article were indeed AI-generated, and created using Midjourney tool,\" Pratik Prasenjit, senior social media manager at WION, told AFP on August 29.\"The article/web story also mentions explicitly that these were created using Artificial Intelligence tool.\"The Chandrayaan-3 lunar mission has been the subject of repeated misinformation debunked by AFP here, here and here.",
+     "entail": 0.0048710489455166366,
+     "contradict": 0.017033855528697302,
+     "sim": 0.36273614756080225
+    },
+    {
+     "text": "Dark mode Choose language Images that appear to show the Earth from space have been repeatedly shared in social media posts that falsely claim they were transmitted from the Moon by India's successful lunar mission in August.",
+     "entail": 0.0020248960218996756,
+     "contradict": 0.002862184273595558,
+     "sim": 0.35227143840636077
+    }
+   ],
+   "fcSim": 0.5267954074064781,
+   "fcLink": {
+    "fwd": 0.004223826450828742,
+    "back": 0.002624284965479442
+   }
+  },
+  {
+   "support": 0.7952586785438556,
+   "refute": 0.0020692316610627396,
+   "stance": "supports",
+   "quote": "On August 23, ISRO successfully landed a rover named Pragyaan on the southern pole of the moon, making India the first country to do so as part of its Chandrayaan-3 mission.",
+   "quoteProb": 0.9711436279043646,
+   "read": true,
+   "aid": "A55",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "BOOM Fact Check",
+   "title": "Footage From Mars Falsely Shared As First Visuals From ...",
+   "url": "https://www.boomlive.in/fact-check/politics/video-from-mars-falsely-shared-as-footage-from-chandrayaan-3-22884",
+   "date": "2023-08-28T09:23:07Z",
+   "words": 650,
+   "maxSim": 0.7142829930732615,
+   "rating": "False",
+   "claimText": "Video shows footage of the moon from Chandrayaan 3",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "On August 23, ISRO successfully landed a rover named Pragyaan on the southern pole of the moon, making India the first country to do so as part of its Chandrayaan-3 mission.",
+     "entail": 0.9711436279043646,
+     "contradict": 0.0007882319955431948,
+     "sim": 0.7142829930732615
+    },
+    {
+     "text": "This shows that the video was uploaded more than two weeks before the Chandrayaan -3 mission made a soft landing on the moon's South Pole.",
+     "entail": 0.28121012297113457,
+     "contradict": 0.0006945859055723327,
+     "sim": 0.6330653237950078
+    },
+    {
+     "text": "It shows a portion of Chandrayaan-3's landing site.",
+     "entail": 0.1971334697121037,
+     "contradict": 0.0009472184362602012,
+     "sim": 0.5146703804555262
+    },
+    {
+     "text": "Claim : Video shows footage of the moon from Chandrayaan 3Claimed By : Users of social mediaFact Check : False",
+     "entail": 0.004822859721576991,
+     "contradict": 0.006821570051590968,
+     "sim": 0.5127969424453819
+    },
+    {
+     "text": "The video showing monochromatic visuals of a hilly landscape has been captioned as, 'Chandrayaan-3 sent the first moon video after landing.\"",
+     "entail": 0.01305849359373474,
+     "contradict": 0.004099005021026082,
+     "sim": 0.5112337890065595
+    },
+    {
+     "text": "Chandrayaan-3 Mission: The image captured by the Landing Imager Camera after the landing.",
+     "entail": 0.247801963549623,
+     "contradict": 0.008530659402977564,
+     "sim": 0.48846076431999585
+    },
+    {
+     "text": "Chandrayaan-3 chose a relatively flat region on the lunar surface 🙂… pic.twitter.com/xi7RVz5UvW— ISRO (@isro) August 23, 2023 ISRO also released images of the area surrounding Shiv Shakti Point.",
+     "entail": 0.022895621273946173,
+     "contradict": 0.005510085766845208,
+     "sim": 0.4778571137303527
+    }
+   ],
+   "fcSim": 0.5887388720779502,
+   "fcLink": {
+    "fwd": 0.00434296914446559,
+    "back": 0.01016220390816472
+   }
+  },
+  {
+   "support": 0.1138608741376058,
+   "refute": 0.06996517414619904,
+   "stance": "neutral",
+   "quote": "This is ISRO's third lunar mission with India being the first country to land on the South Pole of the Moon.",
+   "quoteProb": 0.1323918785417904,
+   "read": true,
+   "aid": "A45",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "BOOM Fact Check",
+   "title": "Stock Video Misleadingly Shared As First Lunar Visuals From ...",
+   "url": "https://www.boomlive.in/fact-check/stock-footage-shared-as-moon-surface-video-captured-from-chandrayaan-3-22838",
+   "date": "2023-08-23T13:38:06Z",
+   "words": 572,
+   "maxSim": 0.6742371204325124,
+   "rating": "False",
+   "claimText": "This is a visual of the moon's surface from Chandrayaan-3",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "This is ISRO's third lunar mission with India being the first country to land on the South Pole of the Moon.",
+     "entail": 0.1323918785417904,
+     "contradict": 0.003896504574304836,
+     "sim": 0.6742371204325124
+    },
+    {
+     "text": "Claim : This is a visual of the moon's surface from Chandrayaan-3Claimed By : Social Media UsersFact Check : False",
+     "entail": 0.003439146774399723,
+     "contradict": 0.005064905253316795,
+     "sim": 0.517242242626653
+    },
+    {
+     "text": "The archive of the post can be seen here.A similar post has been shared with the caption, \"The visuals of moon from Chandrayaan 3 are simply stunning #chandrayaan #isro #india\".",
+     "entail": 0.008532378189521043,
+     "contradict": 0.017198047501345185,
+     "sim": 0.5168940799943362
+    },
+    {
+     "text": "Fact CheckBOOM first ran a search for visuals of the lunar surface posted by Indian Space Research Organisation (ISRO) for Chandrayaan-3 but was unable to find the same viral video.",
+     "entail": 0.019430882334039203,
+     "contradict": 0.006358644639237953,
+     "sim": 0.5144440990323225
+    },
+    {
+     "text": "ISRO, however, shared a few videos of glimpses of the moon taken from the Vikram lander of the Chandrayaan-3 mission.",
+     "entail": 0.003104390534821827,
+     "contradict": 0.0017974818335619882,
+     "sim": 0.5142861120122529
+    },
+    {
+     "text": "Listen to this ArticleYour browser does not support the audio element.A stock video showing close-up visuals of the surface of the moon in motion is circulating on Facebook with claims that it shows the latest visuals of the moon as seen from Chandrayaan 3's Vikram lander.The Indian Space Research Organisation's (ISRO) lunar mission Chandrayaan-3's Vikram lander made a successful soft-landing on the Moon on August 23, 6.04 pm.",
+     "entail": 0.0026201084247473097,
+     "contradict": 0.005203618923321985,
+     "sim": 0.5103103378174711
+    },
+    {
+     "text": "This video was posted more than a month before the launch of Chandrayaan-3, which took place on July 14, 2023, at 2.35pm from the Satish Dhawan Space Centre in Sriharikota.",
+     "entail": 0.10859975236916201,
+     "contradict": 0.40465168344797375,
+     "sim": 0.4877881936088023
+    }
+   ],
+   "fcSim": 0.5771174516943772,
+   "fcLink": {
+    "fwd": 0.008110981055970008,
+    "back": 0.3633460863931954
+   }
+  },
+  {
+   "support": 0.0006002616598235868,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Claim checked: \"This is an imprint of India’s national emblem and ISRO’s logo left by Pragyan's wheel on the lunar surface.\" — Social media users.",
+   "quoteProb": 0.0008003488797647824,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "India Today",
+   "title": "Fact Check: Viral pic of national emblem on lunar surface is NOT ...",
+   "url": "https://www.indiatoday.in/fact-check/story/chandrayaan-3-mission-related-fact-check-2426140-2023-08-24",
+   "date": "2023-08-24T00:00:00Z",
+   "words": 0,
+   "maxSim": 0.3350818410509285,
+   "rating": "Mostly false",
+   "claimText": "This is an imprint of India’s national emblem and ISRO’s logo left by Pragyan's wheel on the lunar surface.",
+   "fcValue": -0.7,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Claim checked: \"This is an imprint of India’s national emblem and ISRO’s logo left by Pragyan's wheel on the lunar surface.\" — Social media users.",
+     "entail": 0.00798481777256271,
+     "contradict": 0.01677251799014048,
+     "sim": 0.3350818410509285
+    }
+   ],
+   "fcSim": 0.33723027763539026,
+   "fcLink": {
+    "fwd": 0.0028803092686472092,
+    "back": 0.010676140084277851
+   }
+  },
+  {
+   "support": 0.2268327173669284,
+   "refute": 0.0014882408255492158,
+   "stance": "neutral",
+   "quote": "@isro: Chandrayaan-3 Mission:'India🇮🇳,I reached my destinationand you too!': Chandrayaan-3Chan….",
+   "quoteProb": 0.297814582014074,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@isro: Chandrayaan-3 Mission:'India🇮🇳,I reached my destinationand you too!': Chandrayaan-3Chan…",
+   "url": "https://x.com/isro/status/1694327198394863911",
+   "date": "",
+   "foundIn": "IBTimes UK",
+   "words": 0,
+   "maxSim": 0.6414830571684402,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 Mission:'India🇮🇳,I reached my destinationand you too!': Chandrayaan-3Chandrayaan-3 has successfullysoft-landed on the moon 🌖!.Congratulations, India🇮🇳!#Chandrayaan_3#Ch3",
+     "entail": 0.014233482736230037,
+     "contradict": 0.002649266104165242,
+     "sim": 0.6414830571684402
+    },
+    {
+     "text": "@isro: Chandrayaan-3 Mission:'India🇮🇳,I reached my destinationand you too!': Chandrayaan-3Chan….",
+     "entail": 0.8060959894531124,
+     "contradict": 0.0027486904131058614,
+     "sim": 0.42930855018351244
+    }
+   ]
+  },
+  {
+   "support": 0.015389350303177427,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Chandrayaan-3 Mission:‘Welcome, buddy!’Ch-2 orbiter formally welcomed Ch-3 LM.Two-way communication between the two is established.",
+   "quoteProb": 0.0163545582583416,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@isro: Chandrayaan-3 Mission:‘Welcome, buddy!’Ch-2 orbiter formally welcomed Ch-3 LM.Two-way com…",
+   "url": "https://x.com/isro/status/1693549487653048418",
+   "date": "",
+   "foundIn": "IBTimes UK",
+   "words": 0,
+   "maxSim": 0.3853776052101765,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 Mission:‘Welcome, buddy!’Ch-2 orbiter formally welcomed Ch-3 LM.Two-way communication between the two is established.",
+     "entail": 0.06704445944962252,
+     "contradict": 0.005077112207045953,
+     "sim": 0.3853776052101765
+    },
+    {
+     "text": "@isro: Chandrayaan-3 Mission:‘Welcome, buddy!’Ch-2 orbiter formally welcomed Ch-3 LM.Two-way com….",
+     "entail": 0.09298202597834433,
+     "contradict": 0.014946103338880499,
+     "sim": 0.3470284897234671
+    }
+   ]
+  },
+  {
+   "support": 0.011238822700163301,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Chandrayaan-3 Mission:The mission is on schedule.Systems are undergoing regular checks.Smooth sailing is continuing.The Mission Operations Complex (MOX) is buzzed with energy & excitement!",
+   "quoteProb": 0.01498509693355107,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@isro: Chandrayaan-3 Mission:The mission is on schedule.Systems are undergoing regular checks.Sm…",
+   "url": "https://x.com/isro/status/1693879632481935555",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.370546269090564,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 Mission:The mission is on schedule.Systems are undergoing regular checks.Smooth sailing is continuing.The Mission Operations Complex (MOX) is buzzed with energy & excitement!",
+     "entail": 0.07434530549035649,
+     "contradict": 0.005177581799951313,
+     "sim": 0.370546269090564
+    }
+   ]
+  },
+  {
+   "support": 0.04357770826907849,
+   "refute": 0.0006173036718653193,
+   "stance": "neutral",
+   "quote": "@isro: Chandrayaan-3 Mission: View from the Lander Imager (LI) Camera-1 on August 17, 2023 just ….",
+   "quoteProb": 0.05559140637749574,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@isro: Chandrayaan-3 Mission: View from the Lander Imager (LI) Camera-1 on August 17, 2023 just …",
+   "url": "https://x.com/isro/status/1692476417093890282",
+   "date": "",
+   "foundIn": "BOOM Fact Check",
+   "words": 0,
+   "maxSim": 0.426855378512354,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 Mission: View from the Lander Imager (LI) Camera-1 on August 17, 2023 just after the separation of the Lander Module from the Propulsion Module #Chandrayaan_3 #Ch3 pic.twitter.com/abPIyEn1Ad",
+     "entail": 0.020793874972218636,
+     "contradict": 0.03601864846720757,
+     "sim": 0.426855378512354
+    },
+    {
+     "text": "@isro: Chandrayaan-3 Mission: View from the Lander Imager (LI) Camera-1 on August 17, 2023 just ….",
+     "entail": 0.1745224794953481,
+     "contradict": 0.010181554111310973,
+     "sim": 0.41148702613202404
+    }
+   ]
+  },
+  {
+   "support": 0.10139077044484938,
+   "refute": 0.006373342186343718,
+   "stance": "neutral",
+   "quote": "Chandrayaan-3 Mission: Updates: The communication link is established between the Ch-3 Lander and MOX-ISTRAC, Bengaluru.",
+   "quoteProb": 0.12998692797591618,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@isro: Chandrayaan-3 Mission: Updates: The communication link is established between the Ch-3 La…",
+   "url": "https://x.com/isro/status/1694360664675127726",
+   "date": "",
+   "foundIn": "India Today",
+   "words": 0,
+   "maxSim": 0.46880364569811916,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 Mission: Updates: The communication link is established between the Ch-3 Lander and MOX-ISTRAC, Bengaluru.",
+     "entail": 0.26951683776387525,
+     "contradict": 0.05223660728763415,
+     "sim": 0.46880364569811916
+    },
+    {
+     "text": "@isro: Chandrayaan-3 Mission: Updates: The communication link is established between the Ch-3 La….",
+     "entail": 0.055321615013650925,
+     "contradict": 0.016046654336364083,
+     "sim": 0.39871013792221466
+    }
+   ]
+  },
+  {
+   "support": 0.07171197030280772,
+   "refute": 0.0017805532527587274,
+   "stance": "neutral",
+   "quote": "Chandrayaan-3 Mission: ðŸŒŽ viewed by Lander Imager (LI) Camera on the day of the launch & ðŸŒ– imaged by Lander Horizontal Velocity Camera (LHVC) a day after the Lunar Orbit Insertion LI & LHV cameras are developed by SAC & LEOS, respectively https://t.co/tKlKjieQJSâ€¦ pic.twitter.com/6QISmdsdRS — ISRO (@isro) August 10, 2023",
+   "quoteProb": 0.09004206605225894,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@isro: Chandrayaan-3 Mission: ðŸŒŽ viewed by Lander Imager (LI) Camera on the day of the launch …",
+   "url": "https://x.com/isro/status/1689501590531760128",
+   "date": "",
+   "foundIn": "India Today",
+   "words": 0,
+   "maxSim": 0.4337618196019022,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 Mission: ðŸŒŽ viewed by Lander Imager (LI) Camera on the day of the launch & ðŸŒ– imaged by Lander Horizontal Velocity Camera (LHVC) a day after the Lunar Orbit Insertion LI & LHV cameras are developed by SAC & LEOS, respectively https://t.co/tKlKjieQJSâ€¦ pic.twitter.com/6QISmdsdRS — ISRO (@isro) August 10, 2023",
+     "entail": 0.23560327761751276,
+     "contradict": 0.051753425179693925,
+     "sim": 0.4337618196019022
+    },
+    {
+     "text": "@isro: Chandrayaan-3 Mission: ðŸŒŽ viewed by Lander Imager (LI) Camera on the day of the launch ….",
+     "entail": 0.06679752754455574,
+     "contradict": 0.03549787051099748,
+     "sim": 0.3876168517637887
+    }
+   ]
+  },
+  {
+   "support": 0.005045250851810404,
+   "refute": 0.0014758250924915572,
+   "stance": "neutral",
+   "quote": "Chandrayaan-3 Mission:Chandrayaan-3 ROVER:Made in India 🇮🇳Made for the MOON🌖!",
+   "quoteProb": 0.005908713883599262,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@isro: Chandrayaan-3 Mission:Chandrayaan-3 ROVER:Made in India 🇮🇳Made for the MOON🌖!",
+   "url": "https://x.com/isro/status/1694545322251571687",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.5396400228380939,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 Mission:Chandrayaan-3 ROVER:Made in India 🇮🇳Made for the MOON🌖!",
+     "entail": 0.00862981831985954,
+     "contradict": 0.004134546498168258,
+     "sim": 0.5396400228380939
+    },
+    {
+     "text": "@isro: Chandrayaan-3 Mission:Chandrayaan-3 ROVER:Made in India 🇮🇳Made for the MOON🌖!.",
+     "entail": 0.00418786978597226,
+     "contradict": 0.003370170413482972,
+     "sim": 0.5051643576964433
+    }
+   ]
+  },
+  {
+   "support": 0.010182948259528864,
+   "refute": 0.001890148814492318,
+   "stance": "neutral",
+   "quote": "Chandrayaan-3 sent the first moon video after landing Follow @Khan7128Khan pic.twitter.com/tj1ylmGNsi",
+   "quoteProb": 0.01028458747678109,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@Khan7128Khan: Chandrayaan-3 sent the first moon video after landing Follow @Khan7128Khan pic.twitter.co…",
+   "url": "https://x.com/Khan7128Khan/status/1695147909665173676",
+   "date": "",
+   "foundIn": "BOOM Fact Check",
+   "words": 0,
+   "maxSim": 0.5682816189168147,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 sent the first moon video after landing Follow @Khan7128Khan pic.twitter.com/tj1ylmGNsi",
+     "entail": 0.013417265153709616,
+     "contradict": 0.004149102794596351,
+     "sim": 0.5682816189168147
+    },
+    {
+     "text": "@Khan7128Khan: Chandrayaan-3 sent the first moon video after landing Follow @Khan7128Khan pic.twitter.co….",
+     "entail": 0.012958734920654942,
+     "contradict": 0.002877992192203409,
+     "sim": 0.5667938447610078
+    }
+   ]
+  },
+  {
+   "support": 0.13326504609819784,
+   "refute": 0.0015043064741612597,
+   "stance": "neutral",
+   "quote": "@isro: Chandrayaan-3 Mission: The image captured by the Landing Imager Camera after the landing.….",
+   "quoteProb": 0.136254185194048,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@isro: Chandrayaan-3 Mission: The image captured by the Landing Imager Camera after the landing.…",
+   "url": "https://x.com/isro/status/1694376945340080398",
+   "date": "",
+   "foundIn": "BOOM Fact Check",
+   "words": 0,
+   "maxSim": 0.5146703804555262,
+   "allSents": [
+    {
+     "text": "It shows a portion of Chandrayaan-3's landing site.",
+     "entail": 0.17625807120705173,
+     "contradict": 0.0005993030473699754,
+     "sim": 0.5146703804555262
+    },
+    {
+     "text": "Chandrayaan-3 Mission: The image captured by the Landing Imager Camera after the landing.",
+     "entail": 0.23083940172214787,
+     "contradict": 0.005530062693880752,
+     "sim": 0.48846076431999585
+    },
+    {
+     "text": "@isro: Chandrayaan-3 Mission: The image captured by the Landing Imager Camera after the landing.….",
+     "entail": 0.30655763988296336,
+     "contradict": 0.013371420423523059,
+     "sim": 0.45556279998803273
+    }
+   ]
+  },
+  {
+   "support": 0.00011813276698563577,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@isro: Here is how the Lander Imager Camera captured the moon's image just prior to touchdown. p….",
+   "quoteProb": 0.0001575103559808477,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@isro: Here is how the Lander Imager Camera captured the moon's image just prior to touchdown. p…",
+   "url": "https://x.com/isro/status/1694713817916473530",
+   "date": "",
+   "foundIn": "BOOM Fact Check",
+   "words": 0,
+   "maxSim": 0.3392009921790251,
+   "allSents": [
+    {
+     "text": "@isro: Here is how the Lander Imager Camera captured the moon's image just prior to touchdown. p….",
+     "entail": 0.001406306869518313,
+     "contradict": 0.004355872961484589,
+     "sim": 0.3392009921790251
+    }
+   ]
+  },
+  {
+   "support": 0.03052740133120682,
+   "refute": 0.00044352288034537766,
+   "stance": "neutral",
+   "quote": "@isro: ... ... and here is how the Chandrayaan-3 Rover ramped down from the Lander to the Lunar …. ... ... and here is how the Chandrayaan-3 Rover ramped down from the Lander to the Lunar surface. pic.twitter.com/nEU8s1At0W",
+   "quoteProb": 0.04070320177494243,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@isro: ... ... and here is how the Chandrayaan-3 Rover ramped down from the Lander to the Lunar …",
+   "url": "https://x.com/isro/status/1694945669721776263",
+   "date": "",
+   "foundIn": "BOOM Fact Check",
+   "words": 0,
+   "maxSim": 0.502138558646339,
+   "allSents": [
+    {
+     "text": "@isro: ... ... and here is how the Chandrayaan-3 Rover ramped down from the Lander to the Lunar …. ... ... and here is how the Chandrayaan-3 Rover ramped down from the Lander to the Lunar surface. pic.twitter.com/nEU8s1At0W",
+     "entail": 0.07047700704225765,
+     "contradict": 0.0021598766165597696,
+     "sim": 0.502138558646339
+    }
+   ]
+  },
+  {
+   "support": 0.11550412682527893,
+   "refute": 0.009158772026748793,
+   "stance": "neutral",
+   "quote": "Chandrayaan-3 Mission:🔍What's new here?Pragyan rover roams around Shiv Shakti Point in pursuit of lunar secrets at the South Pole 🌗! pic.twitter.com/1g5gQsgrjM",
+   "quoteProb": 0.14554057804170722,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@isro: Chandrayaan-3 Mission:🔍What's new here?Pragyan rover roams around Shiv Shakti Point in p…",
+   "url": "https://x.com/isro/status/1695378531243454712",
+   "date": "",
+   "foundIn": "BOOM Fact Check",
+   "words": 0,
+   "maxSim": 0.5850004750453637,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 Mission:🔍What's new here?Pragyan rover roams around Shiv Shakti Point in pursuit of lunar secrets at the South Pole 🌗! pic.twitter.com/1g5gQsgrjM",
+     "entail": 0.17873374529108943,
+     "contradict": 0.02220301977732068,
+     "sim": 0.5850004750453637
+    },
+    {
+     "text": "@isro: Chandrayaan-3 Mission:🔍What's new here?Pragyan rover roams around Shiv Shakti Point in p….",
+     "entail": 0.0814068151477348,
+     "contradict": 0.05316323549087344,
+     "sim": 0.4091821439699846
+    }
+   ]
+  },
+  {
+   "support": 0.017027569253599332,
+   "refute": 0.008417200216124604,
+   "stance": "neutral",
+   "quote": "Chandrayaan-3 Mission:In-situ scientific experiments continue …..Laser-Induced Breakdown Spectroscope (LIBS) instrument onboard the Rover unambiguously confirms the presence of Sulphur (S) in the lunar surface near the south pole, through first-ever in-situ measurements.… pic.twitter.com/vDQmByWcSL",
+   "quoteProb": 0.02112558209114411,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@isro: Chandrayaan-3 Mission:In-situ scientific experiments continue …..Laser-Induced Breakdown …",
+   "url": "https://x.com/isro/status/1696529346872451541",
+   "date": "",
+   "foundIn": "FACTLY",
+   "words": 0,
+   "maxSim": 0.5595104829899415,
+   "allSents": [
+    {
+     "text": "Chandrayaan-3 Mission:In-situ scientific experiments continue …..Laser-Induced Breakdown Spectroscope (LIBS) instrument onboard the Rover unambiguously confirms the presence of Sulphur (S) in the lunar surface near the south pole, through first-ever in-situ measurements.… pic.twitter.com/vDQmByWcSL",
+     "entail": 0.02849192698002501,
+     "contradict": 0.02413352756217314,
+     "sim": 0.5595104829899415
+    },
+    {
+     "text": "@isro: Chandrayaan-3 Mission:In-situ scientific experiments continue …..Laser-Induced Breakdown ….",
+     "entail": 0.04632327640310065,
+     "contradict": 0.05280246554784903,
+     "sim": 0.33576464982573756
+    }
+   ]
+  },
+  {
+   "support": 0.06103832354099602,
+   "refute": 0.010951429791930714,
+   "stance": "neutral",
+   "quote": "@PNRai1: Now see Nasa’s actual pictures of chandrayan 3 landing taken by their (DSN) deep space ne….",
+   "quoteProb": 0.07992544022612756,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@PNRai1: Now see Nasa’s actual pictures of chandrayan 3 landing taken by their (DSN) deep space ne…",
+   "url": "https://x.com/PNRai1/status/1694738997007053109",
+   "date": "",
+   "foundIn": "Alt News",
+   "words": 0,
+   "maxSim": 0.42917394781125917,
+   "allSents": [
+    {
+     "text": "@PNRai1: Now see Nasa’s actual pictures of chandrayan 3 landing taken by their (DSN) deep space ne….",
+     "entail": 0.21655995309532808,
+     "contradict": 0.4775012902728757,
+     "sim": 0.42917394781125917
+    },
+    {
+     "text": "Now see Nasa’s actual pictures of chandrayan 3 landing taken by their (DSN) deep space network. pic.twitter.com/1lxYmnRu8o",
+     "entail": 0.015368309516450828,
+     "contradict": 0.8004123478249734,
+     "sim": 0.399681797683775
+    }
+   ]
+  },
+  {
+   "support": 0.0012686338403385918,
+   "refute": 0.00012045249491927641,
+   "stance": "neutral",
+   "quote": "@SequelDBA: #Chandrayaan3 #PragyanRover will ‘leave a mark of India’ on Moon surface, quite literally…. #Chandrayaan3 #PragyanRover will ‘leave a mark of India’ on Moon surface, quite literally It will leave an impression of the Indian national emblem and @Isro logo on the surface of moon.",
+   "quoteProb": 0.0016915117871181223,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@SequelDBA: #Chandrayaan3 #PragyanRover will ‘leave a mark of India’ on Moon surface, quite literally…",
+   "url": "https://x.com/SequelDBA/status/1694382835203809377",
+   "date": "",
+   "foundIn": "Alt News",
+   "words": 0,
+   "maxSim": 0.4867063305969026,
+   "allSents": [
+    {
+     "text": "@SequelDBA: #Chandrayaan3 #PragyanRover will ‘leave a mark of India’ on Moon surface, quite literally…. #Chandrayaan3 #PragyanRover will ‘leave a mark of India’ on Moon surface, quite literally It will leave an impression of the Indian national emblem and @Isro logo on the surface of moon.",
+     "entail": 0.003170910828779173,
+     "contradict": 0.000722285239445441,
+     "sim": 0.4867063305969026
+    }
+   ]
+  }
+ ]
+}

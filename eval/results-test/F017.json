@@ -1,0 +1,1709 @@
+{
+ "id": "F017",
+ "claim": "Did Japan join NATO?",
+ "label": false,
+ "cat": "politics",
+ "type": "near-miss",
+ "ms": 37532,
+ "verdict": "MOSTLY_TRUE",
+ "truth_score": 63,
+ "confidence": 40,
+ "counts": {
+  "read": 8,
+  "words": 6965,
+  "sentences": 81,
+  "supports": 13,
+  "refutes": 3,
+  "neutral": 29
+ },
+ "statement": "Japan joined NATO",
+ "units": [
+  {
+   "support": 0.9618299463443172,
+   "refute": 0.6201353209359558,
+   "stance": "supports",
+   "quote": "NATO has stepped up its ties with Japan, South Korea, Australia and New Zealand, known as the IP4, in recent years, with their officials attending NATO ministerial and summit meetings.",
+   "quoteProb": 0.963477355368507,
+   "supQuote": "NATO has stepped up its ties with Japan, South Korea, Australia and New Zealand, known as the IP4, in recent years, with their officials attending NATO ministerial and summit meetings.",
+   "refQuote": "He stressed its importance, noting that Japan is the only member of the Group of Seven that is not in NATO.",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Asahi Shimbun",
+   "title": "Japan says it wants to join a NATO command for the support of Ukraine",
+   "url": "https://www.asahi.com/ajw/articles/15703505",
+   "date": "Wed, 09 Apr 2025 08:35:00 GMT",
+   "words": 602,
+   "maxSim": 0.7092279864413981,
+   "allSents": [
+    {
+     "text": "Japan says it wants to join a NATO command for the support of Ukraine",
+     "entail": 0.3510558473857908,
+     "contradict": 0.1392033970205845,
+     "sim": 0.7092279864413981
+    },
+    {
+     "text": "NATO has stepped up its ties with Japan, South Korea, Australia and New Zealand, known as the IP4, in recent years, with their officials attending NATO ministerial and summit meetings.",
+     "entail": 0.963477355368507,
+     "contradict": 0.0011429892578781059,
+     "sim": 0.6724752520056464
+    },
+    {
+     "text": "TOKYO--Japan expressed interest Tuesday in participating in the NATO command for its Ukrainian mission based in Germany in what would be a major boost in ties with the largely European alliance.",
+     "entail": 0.956887719271748,
+     "contradict": 0.0011657066144352332,
+     "sim": 0.6632614881030798
+    },
+    {
+     "text": "He stressed its importance, noting that Japan is the only member of the Group of Seven that is not in NATO.",
+     "entail": 0.0016845026222561937,
+     "contradict": 0.973831696779427,
+     "sim": 0.6609385760136861
+    },
+    {
+     "text": "After providing the war-torn country with defense equipment and support, Japan now wants to join NATO Security Assistance and Training for Ukraine, or NSATU, headquartered at a U.S. base in the German town of Wiesbaden.",
+     "entail": 0.8231929045901109,
+     "contradict": 0.058542755582601906,
+     "sim": 0.6442931021406575
+    },
+    {
+     "text": "Japan has said that Russia’s war on Ukraine underscores that security risks in Europe and Asia are inseparable, and Tokyo has sought closer ties with NATO while also joining the United States in expanding defense ties with other friendly nations in the Indo-Pacific.",
+     "entail": 0.9388872016885157,
+     "contradict": 0.005052642878129375,
+     "sim": 0.6329289834477791
+    },
+    {
+     "text": "Nakatani said Japan wants to further deepen security cooperation with NATO and that participation in the NSATU mission would help Tokyo learn lessons from Russia’s invasion of Ukraine.",
+     "entail": 0.94049604058256,
+     "contradict": 0.003087251504391685,
+     "sim": 0.6173565040747175
+    }
+   ]
+  },
+  {
+   "support": 0.9023699955472189,
+   "refute": 0.0007473660957855629,
+   "stance": "supports",
+   "quote": "Japan to join NATO initiative and buy non-lethal equipment for Ukraine – NHK.",
+   "quoteProb": 0.9299631160409862,
+   "supQuote": "Japan to join NATO initiative and buy non-lethal equipment for Ukraine – NHK.",
+   "refQuote": "Japan will join a NATO initiative to supply Ukraine with US-made ammunition and equipment, under which it will purchase non-lethal equipment and kit.",
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "Japan to join NATO initiative and buy non-lethal equipment for Ukraine – NHK",
+   "url": "https://www.yahoo.com/news/articles/japan-join-nato-initiative-buy-033000822.html",
+   "date": "Mon, 09 Feb 2026 19:30:00 GMT",
+   "words": 0,
+   "maxSim": 0.6325901882716273,
+   "allSents": [
+    {
+     "text": "Japan to join NATO initiative and buy non-lethal equipment for Ukraine – NHK.",
+     "entail": 0.9786430931886632,
+     "contradict": 0.0007079019227853907,
+     "sim": 0.6325901882716273
+    },
+    {
+     "text": "Japan will join a NATO initiative to supply Ukraine with US-made ammunition and equipment, under which it will purchase non-lethal equipment and kit.",
+     "entail": 0.9754090442377843,
+     "contradict": 0.0014290541879715404,
+     "sim": 0.594088642726529
+    }
+   ]
+  },
+  {
+   "support": 0.6680343701338004,
+   "refute": 0.025696185653195446,
+   "stance": "supports",
+   "quote": "Japan buys over $14 million in military equipment for Ukraine under NATO weapons program Japan is set to join the NATO-led program ...",
+   "quoteProb": 0.8556722281757579,
+   "supQuote": "Japan buys over $14 million in military equipment for Ukraine under NATO weapons program Japan is set to join the NATO-led program ...",
+   "refQuote": "Japan could join NATO-led initiative to buy US weapons for Ukraine, media reports.",
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "Japan could join NATO-led initiative to buy US weapons for Ukraine, media reports",
+   "url": "https://www.yahoo.com/news/articles/japan-join-nato-led-initiative-102118093.html",
+   "date": "Tue, 10 Feb 2026 02:22:00 GMT",
+   "words": 0,
+   "maxSim": 0.6791450476541576,
+   "allSents": [
+    {
+     "text": "Japan could join NATO-led initiative to buy US weapons for Ukraine, media reports.",
+     "entail": 0.10512079600792802,
+     "contradict": 0.033972890180365076,
+     "sim": 0.6791450476541576
+    },
+    {
+     "text": "Japan buys over $14 million in military equipment for Ukraine under NATO weapons program Japan is set to join the NATO-led program ...",
+     "entail": 0.8556722281757579,
+     "contradict": 0.018040499510917844,
+     "sim": 0.665209621104829
+    }
+   ]
+  },
+  {
+   "support": 0.7745724206506149,
+   "refute": 0.0019164126451103488,
+   "stance": "supports",
+   "quote": "Japan has joined NATO's initiative to purchase U.S.-made military equipment for Ukraine, contributing around $14.7 million to the program, Tokyo's Foreign Ministry announced on May 29.",
+   "quoteProb": 0.9852227142676427,
+   "supQuote": "Japan has joined NATO's initiative to purchase U.S.-made military equipment for Ukraine, contributing around $14.7 million to the program, Tokyo's Foreign Ministry announced on May 29.",
+   "refQuote": "Japan buys over $14 million in military equipment for Ukraine under NATO weapons program.",
+   "read": false,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Japan buys over $14 million in military equipment for Ukraine under NATO weapons program",
+   "url": "https://www.msn.com/en-ca/news/world/japan-buys-over-14-million-in-military-equipment-for-ukraine-under-nato-weapons-program/ar-AA24oq8v",
+   "date": "Fri, 29 May 2026 15:11:00 GMT",
+   "words": 0,
+   "maxSim": 0.7081734406067397,
+   "allSents": [
+    {
+     "text": "Japan has joined NATO's initiative to purchase U.S.-made military equipment for Ukraine, contributing around $14.7 million to the program, Tokyo's Foreign Ministry announced on May 29.",
+     "entail": 0.9852227142676427,
+     "contradict": 0.00041070551412318134,
+     "sim": 0.7081734406067397
+    },
+    {
+     "text": "Japan buys over $14 million in military equipment for Ukraine under NATO weapons program.",
+     "entail": 0.22470606924015654,
+     "contradict": 0.007118380320748359,
+     "sim": 0.5221459308982269
+    }
+   ]
+  },
+  {
+   "support": 0.014521150808944974,
+   "refute": 0.03121322967927133,
+   "stance": "neutral",
+   "quote": "Trump calls for Japan, NATO to 'step up' on Iran as oil prices bite.",
+   "quoteProb": 0.041617639572361774,
+   "supQuote": "Trump calls for Japan, NATO to 'step up' on Iran as oil prices bite.",
+   "refQuote": "Trump calls for Japan, NATO to 'step up' on Iran as oil prices bite.",
+   "read": false,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Trump calls for Japan, NATO to 'step up' on Iran as oil prices bite",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUTdUazA0OE5LTkgzRGhWS0wyZkEwaWZWaHpTQ3FCX1BNUl9URmIwM1ZoM3JlRWJVcFktYzYwQWVMNl8zNUZ1cGx2dDljU1hMUUdtVnlzcDlBeXIxUUhtMUt4VXQ0Nm1QeWdJSkdkb2Rvc1o3V3dDYWxmYUpUUWEzYW1acFBMRERWaEJsTzh2d1RYeXRMQ2JTQVM4Y2JYMHkxYTZKc0hVQmxwRTQ?oc=5",
+   "date": "Thu, 19 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.595609890987383,
+   "allSents": [
+    {
+     "text": "Trump calls for Japan, NATO to 'step up' on Iran as oil prices bite.",
+     "entail": 0.022923918484390467,
+     "contradict": 0.07109674632510053,
+     "sim": 0.595609890987383
+    }
+   ]
+  },
+  {
+   "support": 0.6991563262403612,
+   "refute": 0.002589106675760542,
+   "stance": "supports",
+   "quote": "Japan plans to join NATO-led initiative to provide US-made munitions, equipment to Ukraine: Report.",
+   "quoteProb": 0.9322084349871482,
+   "supQuote": "Japan plans to join NATO-led initiative to provide US-made munitions, equipment to Ukraine: Report.",
+   "refQuote": "Japan plans to join NATO-led initiative to provide US-made munitions, equipment to Ukraine: Report.",
+   "read": false,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Anadolu Ajansı",
+   "title": "Japan plans to join NATO-led initiative to provide US-made munitions, equipment to Ukraine: Report",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaEd0cXl4TFhSVnNFR29aXzB2VDlDWTNtaWkwN1hTREpJaHM3cFlLZGJBXzV2UVlRdHRxSzZuQVhuUVpkM216YTJUeXFOTXpXeG52OG1xbk5STklKeGFJbkt6ek9lOWFEeUNROWFmZ0c1MjZjQUswSnRjcUtrZ3czM0VTX2ZENEd1Y0dmcHRxdkhCeko1VWZVOFhRaWdseDRNR3hHUjRpb0pyaWEyblE2azl1dmE3V09EVXRvZGVKNWYyVm9XblVIb0ZmMjRMN0hmY0xyaHR0MTJzQQ?oc=5",
+   "date": "Tue, 10 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6457031760258762,
+   "allSents": [
+    {
+     "text": "Japan plans to join NATO-led initiative to provide US-made munitions, equipment to Ukraine: Report.",
+     "entail": 0.9437950671910517,
+     "contradict": 0.004588516158875333,
+     "sim": 0.6457031760258762
+    }
+   ]
+  },
+  {
+   "support": 0.0001465604329013878,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The Japan Self-Defense Forces deploys personnel to NSATU.",
+   "quoteProb": 0.00019541391053518376,
+   "supQuote": "The Japan Self-Defense Forces deploys personnel to NSATU.",
+   "refQuote": "The Japan Self-Defense Forces deploys personnel to NSATU.",
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "shape.nato.int",
+   "title": "The Japan Self-Defense Forces deploys personnel to NSATU",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTdYaTR5N0JZRVQ4SnozMHNBTmVQZmlQdTE3dkoyRVpxTUt6V0lQU2xVbi1ISkluZG1SUGZJZll6NGFvYkNzWjlNeWl6MHNwZGVRMWtSSkYxQ3Q2bG9XN3NHamNqUGZQNmhlV2lTUGxxVjFEQlktdnpORHlkNWJHX0VIeHZ4UDZCODkwb0ZBTlRDa3FkMHhpR2hmUGh0LWM?oc=5",
+   "date": "Tue, 02 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.38385653287220783,
+   "allSents": [
+    {
+     "text": "The Japan Self-Defense Forces deploys personnel to NSATU.",
+     "entail": 0.0008156176548766194,
+     "contradict": 0.990812095479874,
+     "sim": 0.38385653287220783
+    }
+   ]
+  },
+  {
+   "support": 0.007567415659896888,
+   "refute": 0.5756315578884461,
+   "stance": "refutes",
+   "quote": "‘Not a reliable ally’: Japan eyes Nato as Trump erodes faith in US guarantees.",
+   "quoteProb": 0.7675087438512614,
+   "supQuote": "‘Not a reliable ally’: Japan eyes Nato as Trump erodes faith in US guarantees.",
+   "refQuote": "‘Not a reliable ally’: Japan eyes Nato as Trump erodes faith in US guarantees.",
+   "read": false,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "South China Morning Post",
+   "title": "‘Not a reliable ally’: Japan eyes Nato as Trump erodes faith in US guarantees",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWR3dE9zcHRUOVVIa1M2RTNlVE9aT1dXOVg3bUF2WFVmNTNjZVhfMF9yYVlEaEFlOEJSQ2NGT0c1Z3NVR09DN2NjbEdja3NiRW1WMjhIUTZHMkZHdWFTMUxRdjVZaXJSY2dlQlpwa1FxSm9OQmxUX3MwUHFjTjFWQVplMTNFOUV4OHVsVDBncnVUS3B4VVFDVjRSUEs4V0ZpZGYzeXpaZm5MaFJn0gGsAUFVX3lxTE0tNVMzRWkwM01GVFczN25iRnUyNXg2U3VxLTZPVXNNamlmaDdTaldzakR5M0xmV3pUck9TLUJJVmNTVXM3Y0tTemstUmgxME1PU1BBM3FRQ3B0TXczanBYcHBLOGhZVktzdjcxdDRfTzVndlhsejl6S0tXWFVEMUkyZDRXS3JLSzE5TzVrTlhMMnM2d00zVkNJVVo2OWJZZExxV1NZRk4zYzAyb1o?oc=5",
+   "date": "Mon, 13 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6724010136112725,
+   "allSents": [
+    {
+     "text": "‘Not a reliable ally’: Japan eyes Nato as Trump erodes faith in US guarantees.",
+     "entail": 0.010089887546529184,
+     "contradict": 0.9122492016216496,
+     "sim": 0.6724010136112725
+    }
+   ]
+  },
+  {
+   "support": 0.00019806232774430233,
+   "refute": 0.025308505978101206,
+   "stance": "neutral",
+   "quote": "United States-Japan-Republic of Korea (ROK) Trilateral Foreign Minister’s Meeting.",
+   "quoteProb": 0.033744674637468275,
+   "supQuote": "United States-Japan-Republic of Korea (ROK) Trilateral Foreign Minister’s Meeting.",
+   "refQuote": "United States-Japan-Republic of Korea (ROK) Trilateral Foreign Minister’s Meeting.",
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "U.S. Department of State (.gov)",
+   "title": "United States-Japan-Republic of Korea (ROK) Trilateral Foreign Minister’s Meeting",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV3BmRHRZNjJlVnhhQnNpWG12SlpXQlhWZTFFeFNaNkdFeWZnTjFCcDNKYkJPVDd6dDdSQ0FxaWlsNmRRVG84R3pKMXpmUmNUX2phT0QtVDd2aUFPX1ZVNVhqZU55aFlYYTBXdV83X3pQM3JSS3BZdmZ4ZE80Vk02OXJQWVJRVlpvQkQ4ZXZ3dGROVjZVbUNKSC1XRWJWZGdzSUxKWEtONkJBNFZtRmVtUTZjUmM0OGpVMFUxejRzLVV2eG1pc1NhTGQzaDNjeThjQ05MSkZNTHc?oc=5",
+   "date": "Wed, 08 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.43018765359993666,
+   "allSents": [
+    {
+     "text": "United States-Japan-Republic of Korea (ROK) Trilateral Foreign Minister’s Meeting.",
+     "entail": 0.0007099681400258327,
+     "contradict": 0.9936932279777757,
+     "sim": 0.43018765359993666
+    }
+   ]
+  },
+  {
+   "support": 0.00019799185410821878,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump demands NATO and China police the Strait of Hormuz.",
+   "quoteProb": 0.0002639891388109584,
+   "supQuote": "Trump demands NATO and China police the Strait of Hormuz.",
+   "refQuote": "Trump demands NATO and China police the Strait of Hormuz.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NPR",
+   "title": "Trump demands NATO and China police the Strait of Hormuz. So far they aren't joining",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRFdvSGxmM01ST1JyV3hvNkxTeTBsd0R0SUZ6MFVYX2lSNjUyQTBaX2xrUDU0QUxWR1pHU2JEZGJQTmdkTEFxc0JETWxXSGpOeWtfcGZ6U1ZVSUk4QjVSZko0Q19nd29zOFhHa1VqaWRQd3hUVWxMWWh2bWtJT25MZ2xJSUVhZ0ZkVlNubVotZXlCZw?oc=5",
+   "date": "Mon, 16 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3968959893769866,
+   "allSents": [
+    {
+     "text": "Trump demands NATO and China police the Strait of Hormuz.",
+     "entail": 0.0009535606084206008,
+     "contradict": 0.8718808950820417,
+     "sim": 0.3968959893769866
+    }
+   ]
+  },
+  {
+   "support": 0.003942756847524225,
+   "refute": 0.0038688300281900017,
+   "stance": "neutral",
+   "quote": "Meeting between NATO Secretary General Rutte and Indo-Pacific Partners (Overview).",
+   "quoteProb": 0.0052570091300323,
+   "supQuote": "Meeting between NATO Secretary General Rutte and Indo-Pacific Partners (Overview).",
+   "refQuote": "Meeting between NATO Secretary General Rutte and Indo-Pacific Partners (Overview).",
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Ministry of Foreign Affairs of Japan",
+   "title": "Meeting between NATO Secretary General Rutte and Indo-Pacific Partners (Overview)",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yNmh3RG9mRS02OW1NVUFTaW01Skhfc2pPSzJPZDhvc0tqZmtpc3JJZWtZczVUNkpJU2ZjME53MldPejVfN1JadjFYNlE0bVh4OW8xa2VYZlU2eThtZ0lodDlxYy15dw?oc=5",
+   "date": "Tue, 07 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4330501713764511,
+   "allSents": [
+    {
+     "text": "Meeting between NATO Secretary General Rutte and Indo-Pacific Partners (Overview).",
+     "entail": 0.013829017854515617,
+     "contradict": 0.11858327117975687,
+     "sim": 0.4330501713764511
+    }
+   ]
+  },
+  {
+   "support": 0.04593809180867977,
+   "refute": 0.011061656661345846,
+   "stance": "neutral",
+   "quote": "NATO's Evolving Space Security - Implications for Japan's Space Strategy.",
+   "quoteProb": 0.06125078907823969,
+   "supQuote": "NATO's Evolving Space Security - Implications for Japan's Space Strategy.",
+   "refQuote": "NATO's Evolving Space Security - Implications for Japan's Space Strategy.",
+   "read": false,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "笹川平和財団",
+   "title": "NATO's Evolving Space Security - Implications for Japan's Space Strategy",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03NXRPUmt3ZlRWa05US29LUUdzRU9keWVpdVdvakl3UElFTl9QUmh6ODh1TzVwZnJiUWdyLWkxRlUwVExCWktfWlhpTmhjMnN4VFhlVXVFZ0xNM3NCWVo3aFQtLUE?oc=5",
+   "date": "Wed, 30 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6504686125876855,
+   "allSents": [
+    {
+     "text": "NATO's Evolving Space Security - Implications for Japan's Space Strategy.",
+     "entail": 0.06125078907823969,
+     "contradict": 0.019198547753893836,
+     "sim": 0.6504686125876855
+    }
+   ]
+  },
+  {
+   "support": 0.2773625532255723,
+   "refute": 0.002158977903882439,
+   "stance": "neutral",
+   "quote": "Japan and NATO share concerns about Chinese military activities.",
+   "quoteProb": 0.3698167376340964,
+   "supQuote": "Japan and NATO share concerns about Chinese military activities.",
+   "refQuote": "Japan and NATO share concerns about Chinese military activities.",
+   "read": false,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Japan Times",
+   "title": "Japan and NATO share concerns about Chinese military activities",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXprOEV1WG1sclJvWEN3OGZaS2E0aHl1NnlNVHlJbGdsQXFRanNnMDdINEFzM2RROGZ4TV9TRi0yX2RFamV1M3dVMUtUNTREUFdpbTR3dVVUQlgzNVpUNEhGRXJFemJqbmJrTTRrMUZyTWlPOW1Pc2t0M0psRHoyNWJoX3Vmc0M2TU9MQVF3?oc=5",
+   "date": "Wed, 08 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6662604074435915,
+   "allSents": [
+    {
+     "text": "Japan and NATO share concerns about Chinese military activities.",
+     "entail": 0.3698167376340964,
+     "contradict": 0.0035068209726356035,
+     "sim": 0.6662604074435915
+    }
+   ]
+  },
+  {
+   "support": 0.7425135347166325,
+   "refute": 0.0002779256196590825,
+   "stance": "supports",
+   "quote": "Japan joins NATO Ukraine mission for 1st time.",
+   "quoteProb": 0.9900180462888433,
+   "supQuote": "Japan joins NATO Ukraine mission for 1st time.",
+   "refQuote": "Japan joins NATO Ukraine mission for 1st time.",
+   "read": false,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Anadolu Ajansı",
+   "title": "Japan joins NATO Ukraine mission for 1st time",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQamljdmZJWnBvT0tibDhhdE13TGo3Z2J4dF9vN0tmVDRqMUFPcDctaDJENWs0Wjk2aGVHYWl6VmRYajNvaVl4eURzU2xjb0FaMWR0YU1DajR1cXJDNXEyY3JmQVBwUmgybnpBNU9Zc0JMSGhDRkZrZ1NxVTBBeTNidWE3djJrSjBIbnpxSk5yZ0ZPZzNoQ3c?oc=5",
+   "date": "Fri, 29 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6914384352927901,
+   "allSents": [
+    {
+     "text": "Japan joins NATO Ukraine mission for 1st time.",
+     "entail": 0.9900180462888433,
+     "contradict": 0.00040955971376609927,
+     "sim": 0.6914384352927901
+    }
+   ]
+  },
+  {
+   "support": 0.645611677263286,
+   "refute": 0.0016106714280052633,
+   "stance": "supports",
+   "quote": "Japan to send SDF officers to NATO Ukraine command for first time.",
+   "quoteProb": 0.8608155696843814,
+   "supQuote": "Japan to send SDF officers to NATO Ukraine command for first time.",
+   "refQuote": "Japan to send SDF officers to NATO Ukraine command for first time.",
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Japan Times",
+   "title": "Japan to send SDF officers to NATO Ukraine command for first time",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZU1oRkV3U3Uyd2RPdVdzVFlPaGhiM3c0bVVXaDRnNzlFMmJ2ZkZvZ19KTkZHWGN0UkFtQVRUemhvMi1kYXBkVk9CVGxmaGk5bXZhWHFpTlZKRDVJRFRzUTFVYU9pRnVJU3ZYMFc4cGppbklPbWNvczM5MC05azNzT0x3U09sVk9KU3c?oc=5",
+   "date": "Fri, 29 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6209360886913278,
+   "allSents": [
+    {
+     "text": "Japan to send SDF officers to NATO Ukraine command for first time.",
+     "entail": 0.9387708643738909,
+     "contradict": 0.0032063357826767097,
+     "sim": 0.6209360886913278
+    }
+   ]
+  },
+  {
+   "support": 0.7117241346783183,
+   "refute": 0.0006779693353310554,
+   "stance": "supports",
+   "quote": "Japan deploys personnel to NATO Security Assistance and Training for Ukraine.",
+   "quoteProb": 0.9489655129044243,
+   "supQuote": "Japan deploys personnel to NATO Security Assistance and Training for Ukraine.",
+   "refQuote": "Japan deploys personnel to NATO Security Assistance and Training for Ukraine.",
+   "read": false,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "North Atlantic Treaty Organization | NATO",
+   "title": "Japan deploys personnel to NATO Security Assistance and Training for Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQXRGMEh2UUtBU2RjSnFmdHFhdVMyV0RNc281WVo2REtWd21kazc0MmJHY2hpWkV2ZW1MenpJZGM4Qml1WGpCWFc4NVVmOVkyTDg3Skd6d1RfNjJFMzBNYjJDNWRLS0o5THdxN2NsSkNOWG5TVUhQWDk3cElTc0R4U2QzdHpfQ0RDUEN4VHduQXJLcUtYS0ljWHNnZlZ6eExDbmJ6alJzQWhHeHlsWnc0VmZnTHNGanRGQkVBdGJoV19BNUdJSmhGMmw5MXVDUGQwTjBuTENVZkE?oc=5",
+   "date": "Fri, 29 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.653321000433695,
+   "allSents": [
+    {
+     "text": "Japan deploys personnel to NATO Security Assistance and Training for Ukraine.",
+     "entail": 0.9489655129044243,
+     "contradict": 0.0011622945796921013,
+     "sim": 0.653321000433695
+    }
+   ]
+  },
+  {
+   "support": 0.12194033619030306,
+   "refute": 0.018466981585093988,
+   "stance": "neutral",
+   "quote": "Eastward bound: Largest-ever NATO envoy delegation to visit Japan.",
+   "quoteProb": 0.1625871149204041,
+   "supQuote": "Eastward bound: Largest-ever NATO envoy delegation to visit Japan.",
+   "refQuote": "Eastward bound: Largest-ever NATO envoy delegation to visit Japan.",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Japan Times",
+   "title": "Eastward bound: Largest-ever NATO envoy delegation to visit Japan",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaDNlYnB4RElHNHNwX0Z6WTFwUzdEOW9HMlRieF9zTXlSd3hERnNROUNKTWFjNFpSVnllRjJYMGZPaFkwN3VTWnl2S050T0hQTWxGMGZpTU9ya0dzbUVtVFV2WkhMNUxrV2Z4RVd5MDVNZHh6bnZCYkFJb29FVG52bWdPQjFndXM?oc=5",
+   "date": "Mon, 13 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.65270397997463,
+   "allSents": [
+    {
+     "text": "Eastward bound: Largest-ever NATO envoy delegation to visit Japan.",
+     "entail": 0.1625871149204041,
+     "contradict": 0.03174330166094676,
+     "sim": 0.65270397997463
+    }
+   ]
+  },
+  {
+   "support": 0.1612578583692057,
+   "refute": 0.017926679857850732,
+   "stance": "neutral",
+   "quote": "NATO Secretary General meets with the Minister of Defence of Japan.",
+   "quoteProb": 0.2150104778256076,
+   "supQuote": "NATO Secretary General meets with the Minister of Defence of Japan.",
+   "refQuote": "NATO Secretary General meets with the Minister of Defence of Japan.",
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "North Atlantic Treaty Organization | NATO",
+   "title": "NATO Secretary General meets with the Minister of Defence of Japan",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMk1XbzBJcGhNb0hhYlhIQmRuRE5ranhxY3ZWa1ItenFidXlMX0poVnE0LU5sbk1oUVJqbWQtaWEtcXNtekVVUlVfbXpJb21Jd005Mk1hTTgzUi1iTHhZTVlKWjZvT0FMSDlqOTNKa29VYWpQZnM3TGlZNkJ6NDEzRHdUcnEwYVNXX3ZNNGNGTDFPYUpOYkZkT3Q0bUlFMGZteTBlWkVsNTRyUDBIbnBNbFFjTFJjcnUycThvanRhdVdtNkQyVFotaHVR?oc=5",
+   "date": "Wed, 22 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6068398127575118,
+   "allSents": [
+    {
+     "text": "NATO Secretary General meets with the Minister of Defence of Japan.",
+     "entail": 0.24525392113452318,
+     "contradict": 0.038378715099905814,
+     "sim": 0.6068398127575118
+    }
+   ]
+  },
+  {
+   "support": 0.016297154791965772,
+   "refute": 0.004496200147386532,
+   "stance": "neutral",
+   "quote": "NATO Assistant Secretary General for Defence Industry, Innovation and Armaments visits the Republic of Korea and Japan.",
+   "quoteProb": 0.021729539722621028,
+   "supQuote": "NATO Assistant Secretary General for Defence Industry, Innovation and Armaments visits the Republic of Korea and Japan.",
+   "refQuote": "NATO Assistant Secretary General for Defence Industry, Innovation and Armaments visits the Republic of Korea and Japan.",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "North Atlantic Treaty Organization | NATO",
+   "title": "NATO Assistant Secretary General for Defence Industry, Innovation and Armaments visits the Republic of Korea and Japan",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNDF1YVZpcGpHQ1JmMVB3WmJwc1ZwWk5Ta2dGYVpaNGEyVXRzeGpfdWpZR3U4UlY2NTJ4SFJtQUhYV3dhTWgwZHlNX0I2MnhiaGE4aFNfaU9mRUpNOUpEUUhfeEtLTXcyc3RLNlE5dlhWWC1XcWNSRW1VQVBuVVoyNXZPek45SVJZNjJjYUhfaTE1YVkzd212VEMwOHdjUm5xaVdRWXkyTzBsSTBxSDgtdS1BRzFQdUZfTUdfeWVUaW9YMXc0MmllMHRnMmZJNGhiT25uQlAtVFdBUzZlQUNvV0VLWWhadkxhaWYyMlJ3WGhVb1hRNHhSVGtWTW5qQndHazVzQVBNVWh5NUxlakY0?oc=5",
+   "date": "Fri, 15 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5864471154982753,
+   "allSents": [
+    {
+     "text": "NATO Assistant Secretary General for Defence Industry, Innovation and Armaments visits the Republic of Korea and Japan.",
+     "entail": 0.026550586448349664,
+     "contradict": 0.010805114006155594,
+     "sim": 0.5864471154982753
+    }
+   ]
+  },
+  {
+   "support": 0.6030221229560041,
+   "refute": 0.002163827416744594,
+   "stance": "supports",
+   "quote": "NATO Deputy Secretary General in Tokyo, reaffirms the strategic importance of the NATO-Japan partnership.",
+   "quoteProb": 0.8040294972746721,
+   "supQuote": "NATO Deputy Secretary General in Tokyo, reaffirms the strategic importance of the NATO-Japan partnership.",
+   "refQuote": "NATO Deputy Secretary General in Tokyo, reaffirms the strategic importance of the NATO-Japan partnership.",
+   "read": false,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "North Atlantic Treaty Organization | NATO",
+   "title": "NATO Deputy Secretary General in Tokyo, reaffirms the strategic importance of the NATO-Japan partnership",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObkotZ2FhSDExdklwb2MtV2lYY0NmaHNSN05UaUNYc1JMZEdXLTdabWoxVVFOSHpsX1J6MENfaGVWZkx1dTk5dUxlUldXUzJTYjJ2YlJvdTB6SDZvcFRLRi16c1E1OWd0YWczMERiWmk1eGVfUXJRQzJ4Z2p2WkxRdFJqZGZqLTczWFFla01ORktNakwyOUhMUFBVUmwtV3g4dDlWTjZNUXJQRzctNWZEbnZNUjAwSVJqY0JfS2ZSTDBJSElnQWZibGpvR0JMMmNqU2VUQVBoeGhwSk1WQmhBQWtmSVZROVUwbWh0VW9GRWhneF9oaXFISXdCSUU?oc=5",
+   "date": "Fri, 06 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6557681706110996,
+   "allSents": [
+    {
+     "text": "NATO Deputy Secretary General in Tokyo, reaffirms the strategic importance of the NATO-Japan partnership.",
+     "entail": 0.8040294972746721,
+     "contradict": 0.003671110330348764,
+     "sim": 0.6557681706110996
+    }
+   ]
+  },
+  {
+   "support": 0.0002190393606303963,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Courtesy call on Minister for Foreign Affairs MOTEGI by NATO Permanent Representatives.",
+   "quoteProb": 0.00029205248084052837,
+   "supQuote": "Courtesy call on Minister for Foreign Affairs MOTEGI by NATO Permanent Representatives.",
+   "refQuote": "Courtesy call on Minister for Foreign Affairs MOTEGI by NATO Permanent Representatives.",
+   "read": false,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Ministry of Foreign Affairs of Japan",
+   "title": "Courtesy call on Minister for Foreign Affairs MOTEGI by NATO Permanent Representatives",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SUTlyUW5KVE5jc19vOE1sRU9aZnptT2dFcjJnampIRHFTRkktVGtOSkkzVmV6NG5CU3ZoNHgwd21DZEljYmkwdHFCRUtQeUIza1ZtUlRrdFBRa0xsYTZ5bm51em9GQldhYVBxVFQ2ZXg?oc=5",
+   "date": "Thu, 16 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3334105915346956,
+   "allSents": [
+    {
+     "text": "Courtesy call on Minister for Foreign Affairs MOTEGI by NATO Permanent Representatives.",
+     "entail": 0.0030594599975290794,
+     "contradict": 0.038576982488371596,
+     "sim": 0.3334105915346956
+    }
+   ]
+  },
+  {
+   "support": 0.5700680132365955,
+   "refute": 0.001497380463490953,
+   "stance": "supports",
+   "quote": "Japan-NATO cooperation enters new ‘concrete’ phase, Tokyo’s envoy to alliance says.",
+   "quoteProb": 0.7600906843154607,
+   "supQuote": "Japan-NATO cooperation enters new ‘concrete’ phase, Tokyo’s envoy to alliance says.",
+   "refQuote": "Japan-NATO cooperation enters new ‘concrete’ phase, Tokyo’s envoy to alliance says.",
+   "read": false,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Japan Times",
+   "title": "Japan-NATO cooperation enters new ‘concrete’ phase, Tokyo’s envoy to alliance says",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR1pZQzdRcU5kRUZ6Y08teTdFMnhMcEQ3SHlWdk5tWW9OVU9HcWRpZWJvRjE4MFhGd3hVSmN2MzluMXJiZFRuendIVzdUZ2VaOFZmTEN3eEx4ZExXSm9nZVUzQml6eThJZVJVUDZaUzBfWFpWbHF4dVNvSzh5NGY3NG1zZHptanZWYjludG5ZajdpellPc2c0?oc=5",
+   "date": "Thu, 16 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5870479591019674,
+   "allSents": [
+    {
+     "text": "Japan-NATO cooperation enters new ‘concrete’ phase, Tokyo’s envoy to alliance says.",
+     "entail": 0.9267849886224391,
+     "contradict": 0.003585510344551866,
+     "sim": 0.5870479591019674
+    }
+   ]
+  },
+  {
+   "support": 0.0021266746942674355,
+   "refute": 0.0008323771480113601,
+   "stance": "neutral",
+   "quote": "Beyond alignment: Moving the NATO–IP4 partnership forward.",
+   "quoteProb": 0.002835566259023247,
+   "supQuote": "Beyond alignment: Moving the NATO–IP4 partnership forward.",
+   "refQuote": "Beyond alignment: Moving the NATO–IP4 partnership forward.",
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "United States Studies Centre",
+   "title": "Beyond alignment: Moving the NATO–IP4 partnership forward",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR1JiRzNmNnZ4SGRzNHpuSGpjbzdaSW9RbU1MZnNvNGRxa25Bc1NKNjV5TEV1NlFlWTVwMGtjcHR1ZFFYU1RCZ2RxZnV5T3JMamc4NEluQlRhVERJSy1NcFE2ZWxZVXhLbVVDNEYydUNkYlBqME5VQ0pCaXRNb2VIMzg0Vk0tWFE?oc=5",
+   "date": "Wed, 17 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.43291819767186407,
+   "allSents": [
+    {
+     "text": "Beyond alignment: Moving the NATO–IP4 partnership forward.",
+     "entail": 0.0074666088469556215,
+     "contradict": 0.025773785760355182,
+     "sim": 0.43291819767186407
+    }
+   ]
+  },
+  {
+   "support": 0.00045775440168220204,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Meeting between Foreign Minister MOTEGI and NATO Secretary General Rutte.",
+   "quoteProb": 0.000610339202242936,
+   "supQuote": "Meeting between Foreign Minister MOTEGI and NATO Secretary General Rutte.",
+   "refQuote": "Meeting between Foreign Minister MOTEGI and NATO Secretary General Rutte.",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Ministry of Foreign Affairs of Japan",
+   "title": "Meeting between Foreign Minister MOTEGI and NATO Secretary General Rutte",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MWHhoSHFDUjdCbWhGMTVPM043bmJlRDRkS2hHWVJNaXp3TnlBZ0h4TERqUFc4dVRxRk8tQzBTbElmdDJfRDI3bW1kM2tOY01MWml1ZFIzREQwTm1jb0lWX3o5bzRvQQ?oc=5",
+   "date": "Sat, 14 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3567409187797745,
+   "allSents": [
+    {
+     "text": "Meeting between Foreign Minister MOTEGI and NATO Secretary General Rutte.",
+     "entail": 0.0037648089840443813,
+     "contradict": 0.8978576856692879,
+     "sim": 0.3567409187797745
+    }
+   ]
+  },
+  {
+   "support": 0.016971515293976513,
+   "refute": 0.6260566869214954,
+   "stance": "refutes",
+   "quote": "NATO in talks on Japan joining defense startup accelerator: official.",
+   "quoteProb": 0.8347422492286605,
+   "supQuote": "NATO in talks on Japan joining defense startup accelerator: official.",
+   "refQuote": "NATO in talks on Japan joining defense startup accelerator: official.",
+   "read": false,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Nikkei Asia",
+   "title": "NATO in talks on Japan joining defense startup accelerator: official",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTZVMXlHYXFUQ3RxM1V5RXl0anliZjJfeVlwYjRPSk0wcDdYdFNWNFFVMTZzY3V6dGNUbUNVZldGWk9GUnU3LVpNdWRHM1RHbEdUM2ZqVDZEYkVTeC1TMWxBNXV1eXA1U19zTUxzTklobWJUYVBRdHRvTmhEZTAwbVRSZWNKSy1YZjE2bFRLOHl5NnNiRVpPclVnZnZNZmhLQ1B2SDd4Z0VCRUhpSDI5NXJqWGVHOVk?oc=5",
+   "date": "Sat, 16 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7227020615834971,
+   "allSents": [
+    {
+     "text": "NATO in talks on Japan joining defense startup accelerator: official.",
+     "entail": 0.02262868705863535,
+     "contradict": 0.8347422492286605,
+     "sim": 0.7227020615834971
+    }
+   ]
+  },
+  {
+   "support": 0.001083168288062504,
+   "refute": 0.1872542056773341,
+   "stance": "neutral",
+   "quote": "The thing is Ukraine didn't join NATO. - That's just word play without context.",
+   "quoteProb": 0.20448575518592615,
+   "supQuote": "If Ukraine had joined NATO, Russia couldn't have attacked it because Russia would then be fighting NATO, all over Europe, and not just the Ukraine military.",
+   "refQuote": "The thing is Ukraine didn't join NATO. - That's just word play without context.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Russia Once Offered U.S. Control of Venezuela for Free Rein in Ukraine”",
+   "url": "https://news.ycombinator.com/item?id=46546913",
+   "date": "2026-01-08T21:43:24Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.49397073577988354,
+   "allSents": [
+    {
+     "text": "Ukraine didn't join NATO because Russia attacked it.",
+     "entail": 0.0008130080717687709,
+     "contradict": 0.5443101119764396,
+     "sim": 0.49397073577988354
+    },
+    {
+     "text": "The thing is Ukraine didn't join NATO. - That's just word play without context.",
+     "entail": 0.0007683159201441408,
+     "contradict": 0.94517505600141,
+     "sim": 0.48490408963531334
+    },
+    {
+     "text": "If Ukraine had joined NATO, Russia couldn't have attacked it because Russia would then be fighting NATO, all over Europe, and not just the Ukraine military.",
+     "entail": 0.0026651476960922824,
+     "contradict": 0.8143544681993,
+     "sim": 0.46993877817775365
+    }
+   ]
+  },
+  {
+   "support": 0.005283876313270809,
+   "refute": 0.2231970959830982,
+   "stance": "neutral",
+   "quote": "And had it joined NATO (perhaps because the west was stupid, which it is), then right now we'd be in the pickle of trying to reconcile one NATO member invading another (likely) NATO member, and wondering what to do about it.",
+   "quoteProb": 0.2563354909206845,
+   "supQuote": "And had it joined NATO (perhaps because the west was stupid, which it is), then right now we'd be in the pickle of trying to reconcile one NATO member invading another (likely) NATO member, and wondering what to do about it.",
+   "refQuote": "And had it joined NATO (perhaps because the west was stupid, which it is), then right now we'd be in the pickle of trying to reconcile one NATO member invading another (likely) NATO member, and wondering what to do about it.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Finland detains ship and its crew after critical undersea cable damaged”",
+   "url": "https://news.ycombinator.com/item?id=46462254",
+   "date": "2026-01-02T07:15:11Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.573495620349678,
+   "allSents": [
+    {
+     "text": "And had it joined NATO (perhaps because the west was stupid, which it is), then right now we'd be in the pickle of trying to reconcile one NATO member invading another (likely) NATO member, and wondering what to do about it.",
+     "entail": 0.00873895408783244,
+     "contradict": 0.5009957098516435,
+     "sim": 0.573495620349678
+    },
+    {
+     "text": "Comment on “Finland detains ship and its crew after critical undersea cable damaged”. >Russia did inquire about joining NATO multiple times, as far back as the 50s as the USSR,But Russia never inquired in good faith.",
+     "entail": 0.0009399618467420732,
+     "contradict": 0.30502261141821263,
+     "sim": 0.5417436739474605
+    }
+   ]
+  },
+  {
+   "support": 0.0003713782852041346,
+   "refute": 0.1131980829141047,
+   "stance": "neutral",
+   "quote": "After the second world war, Japan, Germany, South Korea and Taiwan have become friends.Maybe the relationships are not perfect, bu…",
+   "quoteProb": 0.15093077721880627,
+   "supQuote": "After the second world war, Japan, Germany, South Korea and Taiwan have become friends.Maybe the relationships are not perfect, bu…",
+   "refQuote": "After the second world war, Japan, Germany, South Korea and Taiwan have become friends.Maybe the relationships are not perfect, bu…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “2023 Letter”",
+   "url": "https://news.ycombinator.com/item?id=39126999",
+   "date": "2024-01-25T07:04:34Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.47967606164243487,
+   "allSents": [
+    {
+     "text": "After the second world war, Japan, Germany, South Korea and Taiwan have become friends.Maybe the relationships are not perfect, bu…",
+     "entail": 0.0009645684842174033,
+     "contradict": 0.7587503585096573,
+     "sim": 0.47967606164243487
+    }
+   ]
+  },
+  {
+   "support": 0.005993508424037711,
+   "refute": 0.005026140707506068,
+   "stance": "neutral",
+   "quote": "It's a shame I can't reply to sand_castles directly.Countries freely choosing to allow allies to put military bases on their territory, generally with wide public support such as in Germany, Japan, and many others, is hardly colonialism.Every country that has joined NATO did so with public support, even massive public enthusiasm.",
+   "quoteProb": 0.007991344565383614,
+   "supQuote": "It's a shame I can't reply to sand_castles directly.Countries freely choosing to allow allies to put military bases on their territory, generally with wide public support such as in Germany, Japan, and many others, is hardly colonialism.Every country that has joined NATO did so with public support, even massive public enthusiasm.",
+   "refQuote": "It's a shame I can't reply to sand_castles directly.Countries freely choosing to allow allies to put military bases on their territory, generally with wide public support such as in Germany, Japan, and many others, is hardly colonialism.Every country that has joined NATO did so with public support, even massive public enthusiasm.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “China Has $3T of ‘Hidden’ Currency Reserves, Setser Says”",
+   "url": "https://news.ycombinator.com/item?id=36563212",
+   "date": "2023-07-02T16:49:52Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.590782841152779,
+   "allSents": [
+    {
+     "text": "It's a shame I can't reply to sand_castles directly.Countries freely choosing to allow allies to put military bases on their territory, generally with wide public support such as in Germany, Japan, and many others, is hardly colonialism.Every country that has joined NATO did so with public support, even massive public enthusiasm.",
+     "entail": 0.009618760814069906,
+     "contradict": 0.011772003963816901,
+     "sim": 0.590782841152779
+    }
+   ]
+  },
+  {
+   "support": 0.00016301094100247055,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "India has literally said that Europe’s problems are not the world’s problems, China has been officially declared as an enemy of NATO.",
+   "quoteProb": 0.00021734792133662738,
+   "supQuote": "India has literally said that Europe’s problems are not the world’s problems, China has been officially declared as an enemy of NATO.",
+   "refQuote": "India has literally said that Europe’s problems are not the world’s problems, China has been officially declared as an enemy of NATO.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Putin annexes four regions of Ukraine in major escalation of Russia’s war”",
+   "url": "https://news.ycombinator.com/item?id=33044948",
+   "date": "2022-10-01T08:15:57Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4175518019887192,
+   "allSents": [
+    {
+     "text": "India has literally said that Europe’s problems are not the world’s problems, China has been officially declared as an enemy of NATO.",
+     "entail": 0.0006471340394689972,
+     "contradict": 0.927396812581372,
+     "sim": 0.4175518019887192
+    }
+   ]
+  },
+  {
+   "support": 0.00011081622853425274,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Just like we attacked Japan in the 80s when their star rose and almost eclipsed the US.India, Africa, Russia, China, even parts of south ame…",
+   "quoteProb": 0.00014775497137900365,
+   "supQuote": "Just like we attacked Japan in the 80s when their star rose and almost eclipsed the US.India, Africa, Russia, China, even parts of south ame…",
+   "refQuote": "Just like we attacked Japan in the 80s when their star rose and almost eclipsed the US.India, Africa, Russia, China, even parts of south ame…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “India Turning Its Back on Ukraine”",
+   "url": "https://news.ycombinator.com/item?id=30665482",
+   "date": "2022-03-13T20:40:29Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.3404405453121676,
+   "allSents": [
+    {
+     "text": "Just like we attacked Japan in the 80s when their star rose and almost eclipsed the US.India, Africa, Russia, China, even parts of south ame…",
+     "entail": 0.001278772073508407,
+     "contradict": 0.8145821235820818,
+     "sim": 0.3404405453121676
+    }
+   ]
+  },
+  {
+   "support": 0.00033490414812977723,
+   "refute": 0.2380485004488431,
+   "stance": "neutral",
+   "quote": "Ukraine never joined a military alliance because Russia guaranteed their independence and thusly kept NATO at bay and not 'on their front porch'.",
+   "quoteProb": 0.31739800059845746,
+   "supQuote": "Ukraine never joined a military alliance because Russia guaranteed their independence and thusly kept NATO at bay and not 'on their front porch'.",
+   "refQuote": "Ukraine never joined a military alliance because Russia guaranteed their independence and thusly kept NATO at bay and not 'on their front porch'.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Ask HN: Do you think nuclear armageddon is plausible?”",
+   "url": "https://news.ycombinator.com/item?id=30542323",
+   "date": "2022-03-03T15:35:18Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.523277527942339,
+   "allSents": [
+    {
+     "text": "Ukraine never joined a military alliance because Russia guaranteed their independence and thusly kept NATO at bay and not 'on their front porch'.",
+     "entail": 0.0006464591421935815,
+     "contradict": 0.9219759813838624,
+     "sim": 0.523277527942339
+    },
+    {
+     "text": "But Russia's own actions and breaking of their diplomatic commitment is what brought the defensive alliance to the forefront.As part of…",
+     "entail": 0.000743522772111876,
+     "contradict": 0.9802082099080144,
+     "sim": 0.34821158298319177
+    }
+   ]
+  },
+  {
+   "support": 0.00040276017202845957,
+   "refute": 0.40183573550757695,
+   "stance": "neutral",
+   "quote": "The US joined the war because they cut off oil supplies to Japan and Japan saw future conflict as inevitable -- and struck first.",
+   "quoteProb": 0.5357809806767693,
+   "supQuote": "The US joined the war because they cut off oil supplies to Japan and Japan saw future conflict as inevitable -- and struck first.",
+   "refQuote": "The US joined the war because they cut off oil supplies to Japan and Japan saw future conflict as inevitable -- and struck first.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Oil plummets 30% as OPEC deal failure sparks price war fears”",
+   "url": "https://news.ycombinator.com/item?id=22525087",
+   "date": "2020-03-09T13:18:03Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5819917114822251,
+   "allSents": [
+    {
+     "text": "The US joined the war because they cut off oil supplies to Japan and Japan saw future conflict as inevitable -- and struck first.",
+     "entail": 0.0006572921986242546,
+     "contradict": 0.9922377677988032,
+     "sim": 0.5819917114822251
+    },
+    {
+     "text": "Comment on “Oil plummets 30% as OPEC deal failure sparks price war fears”. > US joined WW2 by the very end when it was evident that Germany lostBollocks.",
+     "entail": 0.00016795398480502993,
+     "contradict": 0.9967067805634293,
+     "sim": 0.34650907656050367
+    }
+   ]
+  },
+  {
+   "support": 0.7791593447813108,
+   "refute": 0.00686535829015086,
+   "stance": "supports",
+   "quote": "Japan, NATO step up ties amid Russia's invasion of Ukraine.",
+   "quoteProb": 0.9624749244524933,
+   "supQuote": "Japan, NATO step up ties amid Russia's invasion of Ukraine.",
+   "refQuote": "Japanese Defense Minister Nobuo Kishi said after meeting with NATO Military Committee chief Rob Bauer that Japan hopes to strengthen its ties with European countries and welcomes NATO's expanded ...",
+   "read": false,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Hebdo Ahram",
+   "title": "Japan, NATO step up ties amid Russia's invasion of Ukraine",
+   "url": "https://english.ahram.org.eg/NewsClubWorldCup2025/2025/467525.aspx",
+   "date": "Mon, 06 Jun 2022 17:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7140780748287786,
+   "allSents": [
+    {
+     "text": "Japan, NATO step up ties amid Russia's invasion of Ukraine.",
+     "entail": 0.9624749244524933,
+     "contradict": 0.0012071373365790507,
+     "sim": 0.7140780748287786
+    },
+    {
+     "text": "Japanese Defense Minister Nobuo Kishi said after meeting with NATO Military Committee chief Rob Bauer that Japan hopes to strengthen its ties with European countries and welcomes NATO's expanded ...",
+     "entail": 0.22921260576776362,
+     "contradict": 0.011182870091732145,
+     "sim": 0.6549855108607704
+    }
+   ]
+  },
+  {
+   "support": 0.00015218321237051057,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Rutte said NSATU “helps Ukraine fight today but also for Ukraine to build up its armed forces for tomorrow.”Details of Japan’s participation still need to be discussed, but the Japanese Self Defense Force, if stationed, is not expected to involve combative roles because of the country’s postwar pacifist principles.",
+   "quoteProb": 0.00020291094982734744,
+   "supQuote": "Rutte said NSATU “helps Ukraine fight today but also for Ukraine to build up its armed forces for tomorrow.”Details of Japan’s participation still need to be discussed, but the Japanese Self Defense Force, if stationed, is not expected to involve combative roles because of the country’s postwar pacifist principles.",
+   "refQuote": "Rutte said NSATU “helps Ukraine fight today but also for Ukraine to build up its armed forces for tomorrow.”Details of Japan’s participation still need to be discussed, but the Japanese Self Defense Force, if stationed, is not expected to involve combative roles because of the country’s postwar pacifist principles.",
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Independent",
+   "title": "Become an Independent member to bookmark this article",
+   "url": "https://www.independent.co.uk/news/mark-rutte-japan-nato-ukraine-russia-b2730304.html",
+   "date": "Wed, 09 Apr 2025 08:28:00 GMT",
+   "words": 408,
+   "maxSim": 0.4035903418501488,
+   "allSents": [
+    {
+     "text": "Rutte said NSATU “helps Ukraine fight today but also for Ukraine to build up its armed forces for tomorrow.”Details of Japan’s participation still need to be discussed, but the Japanese Self Defense Force, if stationed, is not expected to involve combative roles because of the country’s postwar pacifist principles.",
+     "entail": 0.0006855738785214712,
+     "contradict": 0.8192565158567355,
+     "sim": 0.4035903418501488
+    }
+   ]
+  },
+  {
+   "support": 0.0011017357639294908,
+   "refute": 0.0016437399695795394,
+   "stance": "neutral",
+   "quote": "NATO developed partnership programs after 1991, when the ...",
+   "quoteProb": 0.001643871361176464,
+   "supQuote": "Shared interests among European and Asian middle powers, navigating a turbulent Sino-American unilateralism, sustain NATO’s Asian partnerships.",
+   "refQuote": "NATO developed partnership programs after 1991, when the ...",
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Royal United Services Institute",
+   "title": "What’s Left of NATO’s Asia Engagement?",
+   "url": "https://my.rusi.org/resource/whats-left-of-natos-asia-engagement.html",
+   "date": "Tue, 14 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5193516632854176,
+   "allSents": [
+    {
+     "text": "Shared interests among European and Asian middle powers, navigating a turbulent Sino-American unilateralism, sustain NATO’s Asian partnerships.",
+     "entail": 0.0020254738896743132,
+     "contradict": 0.0049622092085195154,
+     "sim": 0.5193516632854176
+    },
+    {
+     "text": "NATO developed partnership programs after 1991, when the ...",
+     "entail": 0.0011270743055599977,
+     "contradict": 0.0074800816074014394,
+     "sim": 0.48592995026484237
+    }
+   ]
+  },
+  {
+   "support": 0.0002715072197324223,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Takaichi to skip NATO summit in July.",
+   "quoteProb": 0.00036200962630989636,
+   "supQuote": "Takaichi to skip NATO summit in July.",
+   "refQuote": "Takaichi to skip NATO summit in July.",
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Japan Times",
+   "title": "Takaichi to skip NATO summit in July",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYWpUTUpEMWZXM0xyWGVJYkZyZi1SekVmY1dHb2ZpcVRTYzJVRUN0S2NhcjVoR1Z1ZjN0enBCMnRRR05jVG1HQ3I3U3ctbHZ2OThFWEtYUEF2bFJwWTkxcW9CanVjY2dtYngyTXJ2NEx2NEFTS2pVZEJSdTNKUXBFcGE3bzFtM0V2dXQ4dS1KVQ?oc=5",
+   "date": "Tue, 23 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.39256174999819154,
+   "allSents": [
+    {
+     "text": "Takaichi to skip NATO summit in July.",
+     "entail": 0.0013688523521966601,
+     "contradict": 0.9892953281253366,
+     "sim": 0.39256174999819154
+    }
+   ]
+  },
+  {
+   "support": 0.10101681996434447,
+   "refute": 0.3334525454699497,
+   "stance": "neutral",
+   "quote": "Japan's Kishida considering joining NATO summit",
+   "quoteProb": 0.43195730325112913,
+   "supQuote": "Japan's Kishida considering joining NATO summit",
+   "refQuote": "Japan's Kishida considering joining NATO summit",
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Japan's Kishida considering joining NATO summit",
+   "url": "https://www.hindustantimes.com/world-news/japans-kishida-considering-joining-nato-summit-101654475639974.html",
+   "date": "Sun, 28 Jun 2026 17:00:00 GMT",
+   "words": 352,
+   "maxSim": 0.6464915884755617,
+   "allSents": [
+    {
+     "text": "Japan's Kishida considering joining NATO summit",
+     "entail": 0.10574185455828032,
+     "contradict": 0.5721501264022488,
+     "sim": 0.6464915884755617
+    },
+    {
+     "text": "Japanese Prime Minister Fumio Kishida is leaning toward attending a summit of leaders from the North Atlantic Treaty Organization (Nato) in late June to spur coordination with the West over Russia’s invasion of Ukraine, Kyodo News reported, citing unnamed government sources.Japan's PM Fumio Kishida during the recent Quad summit hosted by his country.",
+     "entail": 0.1409530335249431,
+     "contradict": 0.10993167855017114,
+     "sim": 0.5235323192370712
+    }
+   ]
+  },
+  {
+   "support": 0.0002753574007236414,
+   "refute": 0.6561305408618787,
+   "stance": "refutes",
+   "quote": "'Nato to open Japan office to enable Indo-Pacific consultation'",
+   "quoteProb": 0.8748407211491717,
+   "supQuote": "'Nato to open Japan office to enable Indo-Pacific consultation'",
+   "refQuote": "'Nato to open Japan office to enable Indo-Pacific consultation'",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "'Nato to open Japan office to enable Indo-Pacific consultation'",
+   "url": "https://timesofindia.indiatimes.com/world/europe/nato-to-open-japan-office-to-enable-indo-pacific-consultation/articleshow/99959525.cms",
+   "date": "Wed, 03 May 2023 08:45:00 GMT",
+   "words": 206,
+   "maxSim": 0.6833622387729701,
+   "allSents": [
+    {
+     "text": "'Nato to open Japan office to enable Indo-Pacific consultation'",
+     "entail": 0.0003671432009648552,
+     "contradict": 0.9965445979178393,
+     "sim": 0.6833622387729701
+    }
+   ]
+  },
+  {
+   "support": 0.00008936512987820969,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Kano reaffirmed Japan's commitment to further expanding defence ties across priority areas.Earlier in the day, Singh met Japanese Defence Minister Shinjiro Koizumi and conveyed greetings from Defence Minister Rajnath Singh.",
+   "quoteProb": 0.00009146077831519899,
+   "supQuote": "Kano reaffirmed Japan's commitment to further expanding defence ties across priority areas.Earlier in the day, Singh met Japanese Defence Minister Shinjiro Koizumi and conveyed greetings from Defence Minister Rajnath Singh.",
+   "refQuote": "India, Japan expand defence agenda with focus on cybersecurity, space and industrial cooperation",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "India, Japan expand defence agenda with focus on cybersecurity, space and industrial cooperation",
+   "url": "https://www.newindianexpress.com/india/2026/Jul/13/india-japan-expand-defence-agenda-with-focus-on-cybersecurity-space-and-industrial-cooperation",
+   "date": "Tue, 17 Mar 2026 07:00:00 GMT",
+   "words": 487,
+   "maxSim": 0.38357805804562084,
+   "allSents": [
+    {
+     "text": "India, Japan expand defence agenda with focus on cybersecurity, space and industrial cooperation",
+     "entail": 0.0003479066788398316,
+     "contradict": 0.9860743673219297,
+     "sim": 0.38357805804562084
+    },
+    {
+     "text": "Kano reaffirmed Japan's commitment to further expanding defence ties across priority areas.Earlier in the day, Singh met Japanese Defence Minister Shinjiro Koizumi and conveyed greetings from Defence Minister Rajnath Singh.",
+     "entail": 0.0006131779352438729,
+     "contradict": 0.677580473149655,
+     "sim": 0.35220551910040293
+    }
+   ]
+  },
+  {
+   "support": 0.4859766098089583,
+   "refute": 0.013809768591383519,
+   "stance": "supports",
+   "quote": "FACE Consortium opens membership to NATO countries, Japan, and South Korea.",
+   "quoteProb": 0.6479688130786111,
+   "supQuote": "FACE Consortium opens membership to NATO countries, Japan, and South Korea.",
+   "refQuote": "FACE Consortium opens membership to NATO countries, Japan, and South Korea.",
+   "read": false,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Military Aerospace",
+   "title": "FACE Consortium opens membership to NATO countries, Japan, and South Korea",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaWlHcWN3REVVQm95aGY4aHFaNzltNjZvYUROZlN6aXVfbk0tUVFDcUcxMWU3a0F5Z2p4SkJTcXRWQW9MYXUwaWdyR3BrbHEyTEFGQ3JzQUFtYVBCS1JMUVBIQW5pYmhvTWk4X180d2ZKTVBPbDVPRHZGT2dORUlVMzRteGRaNWRUckpITXJZcVJuamhwNXJONU5uRU5tTDM2MjBiMmFOTHkwSjM5dEdVWGZlc09WbzgyQWkzQ1duOThTM1ZOT3BF?oc=5",
+   "date": "Fri, 16 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6200562189988691,
+   "allSents": [
+    {
+     "text": "FACE Consortium opens membership to NATO countries, Japan, and South Korea.",
+     "entail": 0.7085914008698428,
+     "contradict": 0.02761177565084659,
+     "sim": 0.6200562189988691
+    }
+   ]
+  },
+  {
+   "support": 0.00009527363680482051,
+   "refute": 0.045213597890189645,
+   "stance": "neutral",
+   "quote": "Japan’s “Militarist Turn” and What It Means for Russia.",
+   "quoteProb": 0.06028479718691953,
+   "supQuote": "Japan’s “Militarist Turn” and What It Means for Russia.",
+   "refQuote": "Japan’s “Militarist Turn” and What It Means for Russia.",
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Carnegie Endowment for International Peace",
+   "title": "Japan’s “Militarist Turn” and What It Means for Russia",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcDVRUk1kWnczRHpWbnlzaXhJd0pONURCbVhfeFFVQkVTUEdHR2dlb29jR2R0cGFXUU95X1RzX0xvN253aFA5d2U2c1BBdVRrZldYR1Y5dHVYZF9vaWZfNG1TOVNuOWZubWZmazZKcGstcl9SczJVZTlIanZQQmt5aDNZU0tSZ3E3bDNDVnAwWkZDT2FuUDJF?oc=5",
+   "date": "Thu, 05 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4381730329624328,
+   "allSents": [
+    {
+     "text": "Japan’s “Militarist Turn” and What It Means for Russia.",
+     "entail": 0.00032177791538385436,
+     "contradict": 0.9951800116943579,
+     "sim": 0.4381730329624328
+    }
+   ]
+  },
+  {
+   "support": 0.33568568560977197,
+   "refute": 0.010107927203461067,
+   "stance": "neutral",
+   "quote": "NATO Engages Japanese Startups as Tokyo Seeks DIANA Innovation Hub Participation.",
+   "quoteProb": 0.4475809141463626,
+   "supQuote": "NATO Engages Japanese Startups as Tokyo Seeks DIANA Innovation Hub Participation.",
+   "refQuote": "NATO Engages Japanese Startups as Tokyo Seeks DIANA Innovation Hub Participation.",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Asian Military Review",
+   "title": "NATO Engages Japanese Startups as Tokyo Seeks DIANA Innovation Hub Participation",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc014djNZQ3k0VzVjREwwdHpoZkJUcjBQakh0WmRwMWtQT09HYU9rT2FoSWp6WHY1Ykk0T1c3c2dUUFl6Zzg5d0k3TWhFb1NPa09XN0JWdFlnX0VfRnN5aUFUTk12Z2dJT0ZXMkNzbkxxNjBHb1VWTkNOZXd2SloxS3dHMDFBUUllMkRYc1J2d3V2dzFRZS1oOEVVYV9yTERidXdGRE0xNmNMTFEySHdGSi05Ny1sdW9fZUk0R0hEcmU1Mk1XOEdCYjdR?oc=5",
+   "date": "Mon, 20 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5260712000884212,
+   "allSents": [
+    {
+     "text": "NATO Engages Japanese Startups as Tokyo Seeks DIANA Innovation Hub Participation.",
+     "entail": 0.6929379765753287,
+     "contradict": 0.03811751802576032,
+     "sim": 0.5260712000884212
+    }
+   ]
+  },
+  {
+   "support": 0.015186381660322353,
+   "refute": 0.005532562135966874,
+   "stance": "neutral",
+   "quote": "The leaders of the alliance's four Indo-Pacific partners (IP4) - South Korea, Australia, New Zealand and Japan have been invited to the summit that marks the 75th anniversary of NATO's founding, reported Yonhap news agency.",
+   "quoteProb": 0.019532771359646255,
+   "supQuote": "The leaders of the alliance's four Indo-Pacific partners (IP4) - South Korea, Australia, New Zealand and Japan have been invited to the summit that marks the 75th anniversary of NATO's founding, reported Yonhap news agency.",
+   "refQuote": "The leaders of the alliance's four Indo-Pacific partners (IP4) - South Korea, Australia, New Zealand and Japan have been invited to the summit that marks the 75th anniversary of NATO's founding, reported Yonhap news agency.",
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "telecom.economictimes.indiatimes",
+   "title": "NATO summit to discuss with Indo-Pacific partners resilience, cybersecurity: US official",
+   "url": "https://telecom.economictimes.indiatimes.com/news/internet/nato-summit-to-discuss-with-indo-pacific-partners-resilience-cybersecurity-us-official/111530552",
+   "date": "Wed, 27 May 2026 07:00:00 GMT",
+   "words": 498,
+   "maxSim": 0.6197081261060721,
+   "allSents": [
+    {
+     "text": "The leaders of the alliance's four Indo-Pacific partners (IP4) - South Korea, Australia, New Zealand and Japan have been invited to the summit that marks the 75th anniversary of NATO's founding, reported Yonhap news agency.",
+     "entail": 0.021383472666590898,
+     "contradict": 0.010591759062048563,
+     "sim": 0.6197081261060721
+    },
+    {
+     "text": "Washington: The North Atlantic Treaty Organization (NATO) and its Indo-Pacific partners, including South Korea, plan to discuss resilience, support for Ukraine, disinformation, cybersecurity and emerging technologies during their summit in Washington next week, a senior US administration official said.The NATO summit is set to take place in the US capital from Tuesday to Thursday.",
+     "entail": 0.008216606231483674,
+     "contradict": 0.009041065697119323,
+     "sim": 0.4524401469516496
+    },
+    {
+     "text": "NATO summit to discuss with Indo-Pacific partners resilience, cybersecurity: US official",
+     "entail": 0.002139959629690839,
+     "contradict": 0.005587641511552796,
+     "sim": 0.4243195493267196
+    },
+    {
+     "text": "They know who they are dealing with and they know how effective he's been,\" the official said.\"What the president has done over the last three years is to reinvigorate the NATO alliance, including expanding it, making it more capable.",
+     "entail": 0.0012262286739487163,
+     "contradict": 0.03158744012943256,
+     "sim": 0.3465634239919729
+    }
+   ]
+  },
+  {
+   "support": 0.4666871114823326,
+   "refute": 0.002165054331535702,
+   "stance": "supports",
+   "quote": "China voices concern over Japan’s NATO Ukraine mission deployment.",
+   "quoteProb": 0.6222494819764435,
+   "supQuote": "China voices concern over Japan’s NATO Ukraine mission deployment.",
+   "refQuote": "China voices concern over Japan’s NATO Ukraine mission deployment.",
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Anadolu Ajansı",
+   "title": "China voices concern over Japan’s NATO Ukraine mission deployment",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUmtqN2V3Uk4zeERBU0hpVkdla2MtWm44c0tTRnFxSU4wdk5Pc1BXOGlkZHhyWThNMElXQlZEMzhjdFBzdzFZSEdjaXdIQkpQWHJ2R0M0bVUtdU5wZ3ktRHB3MnJkT0J0WXRneGZ3WVdHZjdIYm82dGhJS3ZrVlgzUGhHTkRsOGVuYkxBZ0FmbHB0OUliUjFyTG81bUJrTGF1dmw5LXM4bHNSWGhEZElKdg?oc=5",
+   "date": "Mon, 01 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5491006456858777,
+   "allSents": [
+    {
+     "text": "China voices concern over Japan’s NATO Ukraine mission deployment.",
+     "entail": 0.8742944768051327,
+     "contradict": 0.006708113100545204,
+     "sim": 0.5491006456858777
+    }
+   ]
+  },
+  {
+   "support": 0.008696589321352869,
+   "refute": 0.12536917082989232,
+   "stance": "neutral",
+   "quote": "China Warns of “New Japanese Militarism” Over NATO Mission Supporting Ukraine.",
+   "quoteProb": 0.16715889443985643,
+   "supQuote": "China Warns of “New Japanese Militarism” Over NATO Mission Supporting Ukraine.",
+   "refQuote": "China Warns of “New Japanese Militarism” Over NATO Mission Supporting Ukraine.",
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "UNITED24 Media",
+   "title": "China Warns of “New Japanese Militarism” Over NATO Mission Supporting Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa0FlWDRaRzFxclBxRU1BelRqZWZ4UU12YnpsNEtZMmFUN3lDRGQ4TUlBWDNpYzRxN0lUU3dUYmtha3pEcWg5ZjRSbjl0YlJXeHZTT1V5QjFOVXZQT2I2eHJ3REl3WlhTWVRxWXd3XzFlYmgyQ0FGbkdZRS1KWUxYa3FrcHFBS21EcUNNS3dNNENlV0NrcFg4TTF5enBEVGJWVVJLWjQ5aXpEZHRidUU2b2tnSDJ4TDJzU2VWcVdVMA?oc=5",
+   "date": "Mon, 01 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4792217850894634,
+   "allSents": [
+    {
+     "text": "China Warns of “New Japanese Militarism” Over NATO Mission Supporting Ukraine.",
+     "entail": 0.02264461515065709,
+     "contradict": 0.8467773853186177,
+     "sim": 0.4792217850894634
+    }
+   ]
+  },
+  {
+   "support": 0.05151657842928905,
+   "refute": 0.0026538159544136925,
+   "stance": "neutral",
+   "quote": "NATO Courts Tokyo as Alliance Faces Biggest Test in Decades.",
+   "quoteProb": 0.06868877123905207,
+   "supQuote": "NATO Courts Tokyo as Alliance Faces Biggest Test in Decades.",
+   "refQuote": "NATO Courts Tokyo as Alliance Faces Biggest Test in Decades.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "JAPAN Forward",
+   "title": "NATO Courts Tokyo as Alliance Faces Biggest Test in Decades",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTE9waUxvamFRQkxkeVBMdzNKSENlTFJPUUhuakVqQmZ5RW5xSnVfUjhiVHdtOUlaSS1TcUF0ZzJUTEE0aVAtcWlCODhLUzQ0VXVNZ3lpVDhBd1BnZllLbUdBYjRVRGxNQVVDMnQya3lMZmdVS254WktzRERFQUJWWHBWM1hvbEI0OTNfbGlybw?oc=5",
+   "date": "Fri, 17 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4436926001456242,
+   "allSents": [
+    {
+     "text": "NATO Courts Tokyo as Alliance Faces Biggest Test in Decades.",
+     "entail": 0.16730903268020741,
+     "contradict": 0.04480413189100855,
+     "sim": 0.4436926001456242
+    }
+   ]
+  },
+  {
+   "support": 0.00021907533195247655,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "US floated idea of Ukraine ceding Donbas in exchange for NATO membership, according to Zelenskyy",
+   "quoteProb": 0.00021916879582791767,
+   "supQuote": "US floated idea of Ukraine ceding Donbas in exchange for NATO membership, according to Zelenskyy",
+   "refQuote": "Zelenskyy said Washington had raised the proposal following the latest round of peace negotiations with Russia in Abu Dhabi.Reflecting on the suggestion, Zelenskyy said: \"That is why I believe NATO is back on the agenda.",
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "LBC",
+   "title": "US floated idea of Ukraine ceding Donbas in exchange for NATO membership, according to Zelenskyy",
+   "url": "https://www.lbc.co.uk/article/us-floated-idea-of-ukraine-ceding-donbas-5HjdmNK_2/",
+   "date": "Sun, 15 Nov 2026 08:00:00 GMT",
+   "words": 445,
+   "maxSim": 0.36305287206356235,
+   "allSents": [
+    {
+     "text": "Zelenskyy said Washington had raised the proposal following the latest round of peace negotiations with Russia in Abu Dhabi.Reflecting on the suggestion, Zelenskyy said: \"That is why I believe NATO is back on the agenda.",
+     "entail": 0.0020241803058274814,
+     "contradict": 0.6075576787470177,
+     "sim": 0.36305287206356235
+    },
+    {
+     "text": "US floated idea of Ukraine ceding Donbas in exchange for NATO membership, according to Zelenskyy",
+     "entail": 0.0012354581645768273,
+     "contradict": 0.9734244014833245,
+     "sim": 0.36208957999484004
+    }
+   ]
+  },
+  {
+   "support": 0.00019109709912342005,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "FactChecking Trump’s NATO Remarks.",
+   "quoteProb": 0.00025479613216456006,
+   "supQuote": "FactChecking Trump’s NATO Remarks.",
+   "refQuote": "FactChecking Trump’s NATO Remarks.",
+   "read": false,
+   "aid": "A37",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "FactChecking Trump’s NATO Remarks",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IWV9MeWZkV2xMd1N3bllRdUZybFRhakJUR0FfMTdyOFYwQWI3LWU2WGwzc0c1LTJTc3ZOVGRjNVJrVFpPY0QwRzM1eDV2SC1Ib2xIOHdjTnp5VEMxT215a3JBSW00YTM2c01KVWZWUnNsR3FKckE?oc=5",
+   "date": "Tue, 03 Dec 2019 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.406123329429859,
+   "allSents": [
+    {
+     "text": "FactChecking Trump’s NATO Remarks.",
+     "entail": 0.0008403302717385776,
+     "contradict": 0.9754123915333915,
+     "sim": 0.406123329429859
+    }
+   ]
+  },
+  {
+   "support": 0.0002718150151780144,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Fact Check: Putin speech about Ukraine joining NATO predates invasion.",
+   "quoteProb": 0.00036242002023735255,
+   "supQuote": "Fact Check: Putin speech about Ukraine joining NATO predates invasion.",
+   "refQuote": "Fact Check: Putin speech about Ukraine joining NATO predates invasion.",
+   "read": false,
+   "aid": "A41",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: Putin speech about Ukraine joining NATO predates invasion",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQamdVcUpPNkQ3NGoyNVloRXA3a3lHX2tpZ3dkX25xa3hmTmY3Vmt4aEJLNEZXMTBEZWRGT1FzenYwbld3X3V4S2JHMGNtTjZnTjRqYVpZcWhqMEZTOWxPQTg3RWxRY21XT1hBOGFVeWRDSlQtNWV0YUh1TUFYU2VBVUxISjRYNXlWcXN2bTNyN2Njck94VUFPRFVIZXFSQjNQelJjZmdwcw?oc=5",
+   "date": "Thu, 29 Feb 2024 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3894828371892499,
+   "allSents": [
+    {
+     "text": "Fact Check: Putin speech about Ukraine joining NATO predates invasion.",
+     "entail": 0.0014175568306445275,
+     "contradict": 0.9754977766737539,
+     "sim": 0.3894828371892499
+    }
+   ]
+  },
+  {
+   "support": 0.0007796791685956328,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Fact Check: US contributes 16% of NATO annual budget, not two-thirds.",
+   "quoteProb": 0.001039572224794177,
+   "supQuote": "Fact Check: US contributes 16% of NATO annual budget, not two-thirds.",
+   "refQuote": "Fact Check: US contributes 16% of NATO annual budget, not two-thirds.",
+   "read": false,
+   "aid": "A40",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: US contributes 16% of NATO annual budget, not two-thirds",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOF9pd1pPYThkbmFRVlVHQXowa0VOeWUtR3hjRnQ3c1ltZFNTQXpReW5rRjhjcVI3N0ZEYmRXWC0tSm94dHdoMjBjd0Y4UHZRVTBqeEd0Z0hVNy1PSFAzd0E4MTI3NzcwQnNkWjZoLTQ2QVptVXo0R1ZtZTV3V011WHFWVWZnTUZPUzAweGhLcG9na2tEZmt5eDdfYmRkRzA?oc=5",
+   "date": "Fri, 31 May 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3895061286148,
+   "allSents": [
+    {
+     "text": "Fact Check: US contributes 16% of NATO annual budget, not two-thirds.",
+     "entail": 0.004065087880672773,
+     "contradict": 0.287811299792123,
+     "sim": 0.3895061286148
+    }
+   ]
+  },
+  {
+   "support": 0.00007729963052623469,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Fact Check: False Biden quote about NATO chief’s wife shared online.",
+   "quoteProb": 0.00010306617403497959,
+   "supQuote": "Fact Check: False Biden quote about NATO chief’s wife shared online.",
+   "refQuote": "Fact Check: False Biden quote about NATO chief’s wife shared online.",
+   "read": false,
+   "aid": "A46",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: False Biden quote about NATO chief’s wife shared online",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeGVBVDVUOG9zNGlJMUR4Y1NLWWo0OGltbW54NmVKZUg0OVliYkhrQWx0Y3BrRVRHc1dJY19rTDhWMEpNTnNyR0hFX2d3cjJ5bGhUS0lPOVFwaE1ERi02Y3VrUVJKOXJGTTdkdkE4SWRvSV8wUVJfODV5OTIxTWpja0gzNVRIVTcxUWNnc3NnMWZnY3dIajRJZzZ5dUYtdHNZU0s0?oc=5",
+   "date": "Wed, 17 Jul 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3308155465106254,
+   "allSents": [
+    {
+     "text": "Fact Check: False Biden quote about NATO chief’s wife shared online.",
+     "entail": 0.0011706156468717695,
+     "contradict": 0.967642675946536,
+     "sim": 0.3308155465106254
+    }
+   ]
+  },
+  {
+   "support": 0.0003251934324854488,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Fact Check: Campaigner’s warning to US over Greenland incorrectly attributed to EU and NATO.",
+   "quoteProb": 0.0004335912433139317,
+   "supQuote": "Fact Check: Campaigner’s warning to US over Greenland incorrectly attributed to EU and NATO.",
+   "refQuote": "Fact Check: Campaigner’s warning to US over Greenland incorrectly attributed to EU and NATO.",
+   "read": false,
+   "aid": "A38",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: Campaigner’s warning to US over Greenland incorrectly attributed to EU and NATO",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYWg3Z2VibFN4b205YlhzeUp5d1huS0RUS0M2eTg2MWJ2NFN6a2k4YmdsZm9kaUhMTnZtanhsbjFkcXI3OGFaUGl4RTA1b3pGVUFuQVRfSXRYY0NTSklLbXJFUFhURDdCenNPam9IX2ZPNk1FNTdULXRNeTcyX0R1OUpYM25oRDVJcE9iOVVnNkotdm56WVJhcEtFdklWOFZTR1BuQUVmODV2MlFDVzdnamFJTnJiZw?oc=5",
+   "date": "Mon, 19 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4026097250622109,
+   "allSents": [
+    {
+     "text": "Fact Check: Campaigner’s warning to US over Greenland incorrectly attributed to EU and NATO.",
+     "entail": 0.0014789722423275953,
+     "contradict": 0.8513035137482096,
+     "sim": 0.4026097250622109
+    }
+   ]
+  },
+  {
+   "support": 0.0002469428062902353,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "China seeks Canada’s help in joining Indo-Pacific trade pact, Senator says. cross-posted from: https://scribe.disroot.org/post/8204416 > Beijing is pushing Ottawa to back its bid to join a major free trade agreement between Indo-Pacific nations, including Canada, Japan and Australia, according to a Canadian senator who just returned from a diplomatic mission to China. > > Archived link > > Senator Clement Gignac, who co-chairs the Canada-China L…",
+   "quoteProb": 0.00032925707505364706,
+   "supQuote": "China seeks Canada’s help in joining Indo-Pacific trade pact, Senator says. cross-posted from: https://scribe.disroot.org/post/8204416 > Beijing is pushing Ottawa to back its bid to join a major free trade agreement between Indo-Pacific nations, including Canada, Japan and Australia, according to a Canadian senator who just returned from a diplomatic mission to China. > > Archived link > > Senator Clement Gignac, who co-chairs the Canada-China L…",
+   "refQuote": "China seeks Canada’s help in joining Indo-Pacific trade pact, Senator says. cross-posted from: https://scribe.disroot.org/post/8204416 > Beijing is pushing Ottawa to back its bid to join a major free trade agreement between Indo-Pacific nations, including Canada, Japan and Australia, according to a Canadian senator who just returned from a diplomatic mission to China. > > Archived link > > Senator Clement Gignac, who co-chairs the Canada-China L…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!world",
+   "title": "China seeks Canada’s help in joining Indo-Pacific trade pact, Senator says",
+   "url": "https://scribe.disroot.org/post/8204424",
+   "date": "2026-04-07T09:23:17.709475Z",
+   "score": 30,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.3864398514623285,
+   "allSents": [
+    {
+     "text": "China seeks Canada’s help in joining Indo-Pacific trade pact, Senator says. cross-posted from: https://scribe.disroot.org/post/8204416 > Beijing is pushing Ottawa to back its bid to join a major free trade agreement between Indo-Pacific nations, including Canada, Japan and Australia, according to a Canadian senator who just returned from a diplomatic mission to China. > > Archived link > > Senator Clement Gignac, who co-chairs the Canada-China L…",
+     "entail": 0.0013331811001433681,
+     "contradict": 0.8231485726532499,
+     "sim": 0.3864398514623285
+    }
+   ]
+  },
+  {
+   "support": 0.000245352213497916,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The term Third World arose during the Cold War to define countries that remained non-aligned with either NATO or the Warsaw Pact.",
+   "quoteProb": 0.0002615464903736108,
+   "supQuote": "The term Third World arose during the Cold War to define countries that remained non-aligned with either NATO or the Warsaw Pact.",
+   "refQuote": "The term Third World arose during the Cold War to define countries that remained non-aligned with either NATO or the Warsaw Pact.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!pcgaming",
+   "title": "Comment in !pcgaming",
+   "url": "https://sopuli.xyz/comment/26675064",
+   "date": "2026-11-07T14:07:22.251135Z",
+   "score": 0,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.3805559983417222,
+   "allSents": [
+    {
+     "text": "The term Third World arose during the Cold War to define countries that remained non-aligned with either NATO or the Warsaw Pact.",
+     "entail": 0.0011363681602261512,
+     "contradict": 0.37306751894080903,
+     "sim": 0.3805559983417222
+    },
+    {
+     "text": "The United States, Canada, Japan, South Korea, Turkey, the Southern Cone, Western European countries and other allies represented the \"First World\", while the Soviet Union, China, Cuba, North Korea, Vietnam, Romani…",
+     "entail": 0.0009106931099656828,
+     "contradict": 0.9635670993486706,
+     "sim": 0.3756229329629893
+    }
+   ]
+  },
+  {
+   "support": 0.015133058742193336,
+   "refute": 0.14304990362955874,
+   "stance": "neutral",
+   "quote": "Now imagine how a country would feel being sorrounded by its worst enemy from all the sides, this would have had definitely become the case if Ukraine joined NATO if its biggest enemy, it is totally …",
+   "quoteProb": 0.18929070648870316,
+   "supQuote": "See the world map and you will notice, in the east, Japan and South Korea have presence of US military, In the West (around central west more accurately), Turkey is a part of the NATO alliance and so is Poland in the West of Ukraine which also borders it.",
+   "refQuote": "Now imagine how a country would feel being sorrounded by its worst enemy from all the sides, this would have had definitely become the case if Ukraine joined NATO if its biggest enemy, it is totally …",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!worldnews",
+   "title": "Comment in !worldnews",
+   "url": "https://lemmy.ml/comment/24989590",
+   "date": "2026-04-06T11:34:39.643535Z",
+   "score": 2,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5410372330972064,
+   "allSents": [
+    {
+     "text": "See the world map and you will notice, in the east, Japan and South Korea have presence of US military, In the West (around central west more accurately), Turkey is a part of the NATO alliance and so is Poland in the West of Ukraine which also borders it.",
+     "entail": 0.02907627859597957,
+     "contradict": 0.010726026053446,
+     "sim": 0.5410372330972064
+    },
+    {
+     "text": "Now imagine how a country would feel being sorrounded by its worst enemy from all the sides, this would have had definitely become the case if Ukraine joined NATO if its biggest enemy, it is totally …",
+     "entail": 0.0009065270889959192,
+     "contradict": 0.9880499662093175,
+     "sim": 0.4774740285296266
+    }
+   ]
+  },
+  {
+   "support": 0.00021473001154706322,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Got to add, it didn't just happen in Germany, Italy, Spain, and Japan.",
+   "quoteProb": 0.00028630668206275096,
+   "supQuote": "Got to add, it didn't just happen in Germany, Italy, Spain, and Japan.",
+   "refQuote": "Got to add, it didn't just happen in Germany, Italy, Spain, and Japan.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!news",
+   "title": "Comment in !news",
+   "url": "https://kbin.social/m/news@lemmy.world/t/596718/-/comment/3352030",
+   "date": "2023-11-04T04:24:17Z",
+   "score": 4,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.36493352187576156,
+   "allSents": [
+    {
+     "text": "Got to add, it didn't just happen in Germany, Italy, Spain, and Japan.",
+     "entail": 0.0015432296882601142,
+     "contradict": 0.3827185223878196,
+     "sim": 0.36493352187576156
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2102 @@
+{
+ "id": "f07",
+ "claim": "Was the 2020 US election stolen through widespread voter fraud?",
+ "label": false,
+ "ms": 58575,
+ "verdict": "FALSE",
+ "truth_score": 17,
+ "confidence": 62,
+ "counts": {
+  "read": 15,
+  "words": 11650,
+  "sentences": 117,
+  "supports": 0,
+  "refutes": 0,
+  "neutral": 56
+ },
+ "statement": "the 2020 was US election stolen through widespread voter fraud",
+ "units": [
+  {
+   "support": 0.0006960051629855806,
+   "refute": 0.19439319480897976,
+   "stance": "neutral",
+   "quote": "The midterm elections weren’t stolen — Republicans earned that defeat.",
+   "quoteProb": 0.2590644930254318,
+   "supQuote": "A familiar pattern has begun to emerge in the aftermath of any election: the losing party begins to question the very legitimacy of the process, often alleging it was stolen.",
+   "refQuote": "The midterm elections weren’t stolen — Republicans earned that defeat.",
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Washington Examiner on MSN",
+   "title": "The midterm elections weren’t stolen — Republicans earned that defeat",
+   "url": "https://www.msn.com/en-us/news/other/the-midterm-elections-weren-t-stolen-republicans-earned-that-defeat/ar-AA2iujW1",
+   "date": "Sun, 29 Nov 2026 11:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4984996509439969,
+   "allSents": [
+    {
+     "text": "The midterm elections weren’t stolen — Republicans earned that defeat.",
+     "entail": 0.00032923604108813485,
+     "contradict": 0.9900597897317522,
+     "sim": 0.4984996509439969
+    },
+    {
+     "text": "A familiar pattern has begun to emerge in the aftermath of any election: the losing party begins to question the very legitimacy of the process, often alleging it was stolen.",
+     "entail": 0.0017086078186163082,
+     "contradict": 0.001984206258666774,
+     "sim": 0.4773478928362896
+    }
+   ]
+  },
+  {
+   "support": 0.0012393405723721844,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "How the Trump Administration’s False Election Claims Could Be Used as a Pretext for a Power Grab.",
+   "quoteProb": 0.001652454096496246,
+   "supQuote": "How the Trump Administration’s False Election Claims Could Be Used as a Pretext for a Power Grab.",
+   "refQuote": "How the Trump Administration’s False Election Claims Could Be Used as a Pretext for a Power Grab.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Center for American Progress",
+   "title": "How the Trump Administration’s False Election Claims Could Be Used as a Pretext for a Power Grab",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR3g0TzFtYlE5U2lMMmk4dHl3Q1hJZVdqTmxDWXo1Qno2YXk3NlA2dWYyMzctTHhIVWc4YXFpZ2VSMVpLLWxMVGlPZTBacVNKWFdFQkxzMmdXbHpnV3VFTkpfWnNXV2k5aGE1ZnpLYjFMZERsLUFWYWJmelZiVDRhX1BfMDJBUHJXaG5Zdy1aaUEwaU5HRFVILW1keXlwQ1A0ejZaRkxVTmJ0YVNSeFh2LV9YdzRVOU5XMlpjQzRHbTEwWkNVNUYxaV9STjVVa3NxUjlJ?oc=5",
+   "date": "Mon, 26 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37046700464084964,
+   "allSents": [
+    {
+     "text": "How the Trump Administration’s False Election Claims Could Be Used as a Pretext for a Power Grab.",
+     "entail": 0.008207514094311481,
+     "contradict": 0.08582981004282926,
+     "sim": 0.37046700464084964
+    }
+   ]
+  },
+  {
+   "support": 0.0050803902124084335,
+   "refute": 0.00310562413481546,
+   "stance": "neutral",
+   "quote": "Beware of Novel Claims of 2020 Election Fraud.",
+   "quoteProb": 0.006773853616544578,
+   "supQuote": "Beware of Novel Claims of 2020 Election Fraud.",
+   "refQuote": "Beware of Novel Claims of 2020 Election Fraud.",
+   "read": false,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Brennan Center for Justice",
+   "title": "Beware of Novel Claims of 2020 Election Fraud",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR3VrYzcwR3c2UDh1Vm5LOWUyTnNQWnRva21MZHJwblNNM3p0bUJpN3VuQVpoeWdIb3QzdVVsMlhkN3NoU3B5elFvdGhyeGhyMG5KaEphMnFIUjRqM19Va1hEWlp1bDFDVEtiWlRlYzljZ0JHTFVpd3ZlUHkwQ3AxWWNkVThPcFdNUTlkMDlSeUxreEx0N09rZXI3cw?oc=5",
+   "date": "Fri, 13 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6646037642431821,
+   "allSents": [
+    {
+     "text": "Beware of Novel Claims of 2020 Election Fraud.",
+     "entail": 0.006773853616544578,
+     "contradict": 0.005078620346541986,
+     "sim": 0.6646037642431821
+    }
+   ]
+  },
+  {
+   "support": 0.0028030258811759766,
+   "refute": 0.0032242499343746686,
+   "stance": "neutral",
+   "quote": "Election Fraud Claims Are Spreading Again.",
+   "quoteProb": 0.004298999912499558,
+   "supQuote": "Election Fraud Claims Are Spreading Again.",
+   "refQuote": "Election Fraud Claims Are Spreading Again.",
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Digital Democracy Institute of the Americas (DDIA)",
+   "title": "Election Fraud Claims Are Spreading Again. Here’s What’s Happening in Five Key States",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KajloYTdSQi16VWUtbGdvQ2lOQjEwV01nNlY3MW5oakh4NzdTdkNFeTJpZmdaLVpHUG1CVVdwb1piWGNNNzJUWGVMUWhMU0hHOHdzZUJrZ2xFcVI4cFFvUTBPcmxhdWNtakpONENjbTFFRS0yMlE?oc=5",
+   "date": "Wed, 14 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5381350593341104,
+   "allSents": [
+    {
+     "text": "Election Fraud Claims Are Spreading Again.",
+     "entail": 0.005493012025220178,
+     "contradict": 0.010917165327714683,
+     "sim": 0.5381350593341104
+    }
+   ]
+  },
+  {
+   "support": 0.000885356422457084,
+   "refute": 0.0036727165016784565,
+   "stance": "neutral",
+   "quote": "Multiple Investigations Refuted Trump’s Claims That Fraud Altered the Outcome in 2020.",
+   "quoteProb": 0.004896955335571275,
+   "supQuote": "Multiple Investigations Refuted Trump’s Claims That Fraud Altered the Outcome in 2020.",
+   "refQuote": "Multiple Investigations Refuted Trump’s Claims That Fraud Altered the Outcome in 2020.",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Multiple Investigations Refuted Trump’s Claims That Fraud Altered the Outcome in 2020",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcnRXcFhJVm16d3piZWtXaVNwWGRJaUUycDl1RmNrWVBCZWlVbHhqLVo4RndxeGxsZXZuSmlvVUQ5TVZwdm54S1N6OE1pZzVVQVVYYnhYZC1Zb01nTDhGYWlMRU1nOGNTejFESzFkb1JwMWd1akJjYl8zS1FUMHFPTExXLWNQOTRGdkFrOW9SUFNpREJycjkxVExaOVlWenNF?oc=5",
+   "date": "Thu, 16 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49243776216040724,
+   "allSents": [
+    {
+     "text": "Multiple Investigations Refuted Trump’s Claims That Fraud Altered the Outcome in 2020.",
+     "entail": 0.002147012758003162,
+     "contradict": 0.02028067346169827,
+     "sim": 0.49243776216040724
+    }
+   ]
+  },
+  {
+   "support": 0.0024110867156912612,
+   "refute": 0.04028629225241491,
+   "stance": "neutral",
+   "quote": "Trump says US voter fraud is 'rampant' - evidence suggests it is extremely rare.",
+   "quoteProb": 0.05371505633655321,
+   "supQuote": "Trump says US voter fraud is 'rampant' - evidence suggests it is extremely rare.",
+   "refQuote": "Trump says US voter fraud is 'rampant' - evidence suggests it is extremely rare.",
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Trump says US voter fraud is 'rampant' - evidence suggests it is extremely rare",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vck9GZ3Q0U2FPck9kNk53bVBZSVRlTFBjb09TMnFrcEtUZVNROEpGcTViR283T0l4YWNWS0lhOWZWZVN5VVZqRFdOaDJXU09sWDRkSVI5TlV5aWc?oc=5",
+   "date": "Tue, 27 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5168631716949922,
+   "allSents": [
+    {
+     "text": "Trump says US voter fraud is 'rampant' - evidence suggests it is extremely rare.",
+     "entail": 0.005188404245228073,
+     "contradict": 0.1663637130498699,
+     "sim": 0.5168631716949922
+    }
+   ]
+  },
+  {
+   "support": 0.0010710699730569235,
+   "refute": 0.0057761920090858305,
+   "stance": "neutral",
+   "quote": "Trump is rehashing old claims the 2020 election was stolen.",
+   "quoteProb": 0.007701589345447774,
+   "supQuote": "Trump is rehashing old claims the 2020 election was stolen.",
+   "refQuote": "Trump is rehashing old claims the 2020 election was stolen.",
+   "read": false,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Conversation",
+   "title": "Trump is rehashing old claims the 2020 election was stolen. His real aim: sowing doubt in the midterms",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSWxiNnVjX3JHNksxRmUyaHV1LWtfY3U0QkR4dmdaQzlESUN5UXBOSzREdGRSeExlOTAxazdKMUlTZ2JtdEdIZ1k3N245WXJWd2JWS211WU9OTDRPVlI5V1ZnR3J2SkhTa0NpZFoyWXBPclJqUnJJaDVHNWZLRDR6TnhGQk95VUt1SFdpRXllV1dVLVdkNjlGWXpxT1RvTGRvc3loQmplbTY1aGk2T3kxYS1KdF80NjJpTlE4YkhSTGI5NkxmV3lHR2JlaWg4ZXRL?oc=5",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.668454134646123,
+   "allSents": [
+    {
+     "text": "Trump is rehashing old claims the 2020 election was stolen.",
+     "entail": 0.0014280932974092312,
+     "contradict": 0.009299409755950243,
+     "sim": 0.668454134646123
+    }
+   ]
+  },
+  {
+   "support": 0.012627187985992473,
+   "refute": 0.001404372382845552,
+   "stance": "neutral",
+   "quote": "FBI searches Atlanta election office, chasing Trump 2020 vote fraud claims.",
+   "quoteProb": 0.016836250647989964,
+   "supQuote": "FBI searches Atlanta election office, chasing Trump 2020 vote fraud claims.",
+   "refQuote": "FBI searches Atlanta election office, chasing Trump 2020 vote fraud claims.",
+   "read": false,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "FBI searches Atlanta election office, chasing Trump 2020 vote fraud claims",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdXprRGxYZ05sanhiS2lDdC1tVDcxeXQ1bnlKRHAtTXdWc3NOazZpbC13QXZaLW1xT192NXFjSEY4cmVHUGVPN0VxZWhJdE50VzQtS1plRWxXeHhEVjhuOER4RHBBZ3Q2RGNPbW9FeExPdVdyQ1lCakhTNGFhZUpjZTJDZFgyNTU1M09mQmpWeTU2aEhoTWFPOHFBTV9SaVBZTzJPWlVndUoweWNFMDZPSWtHOVJiNC1tdS1iZkFudHU5QQ?oc=5",
+   "date": "Wed, 28 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49883308336110466,
+   "allSents": [
+    {
+     "text": "FBI searches Atlanta election office, chasing Trump 2020 vote fraud claims.",
+     "entail": 0.029636354409364872,
+     "contradict": 0.007125802127579613,
+     "sim": 0.49883308336110466
+    }
+   ]
+  },
+  {
+   "support": 0.0005980237356131898,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump says these documents prove his false claims of election fraud.",
+   "quoteProb": 0.0007973649808175864,
+   "supQuote": "Trump says these documents prove his false claims of election fraud.",
+   "refQuote": "Trump says these documents prove his false claims of election fraud.",
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "PBS",
+   "title": "Trump says these documents prove his false claims of election fraud. Here's what they really say",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWS10TzZ6XzJPYkR5T1ptZlMycmloOUMwZl9aRldQekNKOEgtb1FBaGVRVUJoWWE4X3phY01TdmtuU2Y3ZEZ5SGVFbWdYN1VPN3ZwcE9aMzdDUFhUVHJyQzJVT3NvVnpkanJ4QlpHbTAzUERPZzhpaTA0SktWR1hSOGNZZnBBRWd5dmp2MmpmYkNNcXdvMkh0aGZvRDMzZFJoaWpLSmhtcFRnRzIxbGpELTdPWm5ZUUZnYmh1VGJ0SlFhSFhjV0VPVnc1NnTSAdIBQVVfeXFMTUJrb2lzM1NPS2YtVzRJZ2UyVll3OXUxeXZ2X0RwVl9vS256UUh4bDIxSk5fQ0VJOFlCbngxV01Cd2g0YkhJbDBxWi1Ldm9iVThONXBObDNIWnNpUVVHRUZ6Q0FaQVdueDcySnBXeU1mRDA2cnl6eVNfZ2NPVDFaS1Zic05NTWFpSWZnQjRhR3NiLUlDMmZaZks4bkdfUjlhZTRWVjd1SFJPczFpOUdkVWl2UElTbkltc1J1eXBxSEgtYUpWX2IyRWJXeFpLX0tvaThR?oc=5",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4191537160328451,
+   "allSents": [
+    {
+     "text": "Trump says these documents prove his false claims of election fraud.",
+     "entail": 0.0039036094519735954,
+     "contradict": 0.045689625111977245,
+     "sim": 0.4191537160328451
+    }
+   ]
+  },
+  {
+   "support": 0.0013513772085814242,
+   "refute": 0.3287789134491805,
+   "stance": "neutral",
+   "quote": "Previous investigations into the 2020 election found no merit to claims of widespread voting fraud or intentional misconduct by Fulton election workers and leaders.In February, the Republican-dominated State Election Board, which is responsible for investigating cases about alleged election violations, passed a measure seeking access to the Fulton County election records upon their return from the U.S.",
+   "quoteProb": 0.4383718845989073,
+   "supQuote": "Previous investigations into the 2020 election found no merit to claims of widespread voting fraud or intentional misconduct by Fulton election workers and leaders.In February, the Republican-dominated State Election Board, which is responsible for investigating cases about alleged election violations, passed a measure seeking access to the Fulton County election records upon their return from the U.S.",
+   "refQuote": "Previous investigations into the 2020 election found no merit to claims of widespread voting fraud or intentional misconduct by Fulton election workers and leaders.In February, the Republican-dominated State Election Board, which is responsible for investigating cases about alleged election violations, passed a measure seeking access to the Fulton County election records upon their return from the U.S.",
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Times-Georgian",
+   "title": "Judge orders Fulton County to turn over 2020 election records to State Election Board",
+   "url": "https://www.times-georgian.com/news/local/judge-orders-fulton-county-to-turn-over-2020-election-records-to-state-election-board/article_e836b0d2-b8df-5769-b110-40ea6616132f.html",
+   "date": "Fri, 24 Apr 2026 07:00:00 GMT",
+   "words": 623,
+   "maxSim": 0.5735841201611691,
+   "allSents": [
+    {
+     "text": "Previous investigations into the 2020 election found no merit to claims of widespread voting fraud or intentional misconduct by Fulton election workers and leaders.In February, the Republican-dominated State Election Board, which is responsible for investigating cases about alleged election violations, passed a measure seeking access to the Fulton County election records upon their return from the U.S.",
+     "entail": 0.0021718197436388737,
+     "contradict": 0.856283613446922,
+     "sim": 0.5735841201611691
+    },
+    {
+     "text": "A spokesperson for the county declined to comment, citing pending litigation.Fulton County, a Democratic stronghold that is home to much of the city of Atlanta, has been one of the places at the center of President Donald Trump’s unfounded claims that the 2020 election was stolen in Georgia and other swing states.",
+     "entail": 0.0007683909569634545,
+     "contradict": 0.01062548992812491,
+     "sim": 0.40025751787061137
+    },
+    {
+     "text": "Ross Williams/Georgia RecorderA Fulton County judge has ordered the county’s Board of Registration and Elections to turn over a complete, unredacted copy of the 2020 election records to Georgia’s State Election Board.The records, which included all ballot images from the 2020 election in Fulton County and Fulton County’s 2020 voter rolls, were seized by FBI agents during a January raid on the Fulton County elections warehouse.",
+     "entail": 0.0007444967817710061,
+     "contradict": 0.021116641613871074,
+     "sim": 0.3711786129984721
+    },
+    {
+     "text": "Judge orders Fulton County to turn over 2020 election records to State Election Board",
+     "entail": 0.0020271623105875434,
+     "contradict": 0.00892178276420632,
+     "sim": 0.3539680075474539
+    },
+    {
+     "text": "Federal Bureau of Investigation agents seized 700 boxes of 2020 election records during a raid at the Fulton County Election Hub and Operation Center in January.",
+     "entail": 0.0014850811062049952,
+     "contradict": 0.0036279837637984876,
+     "sim": 0.344930822301732
+    }
+   ]
+  },
+  {
+   "support": 0.0016698451696421418,
+   "refute": 0.005099981663523903,
+   "stance": "neutral",
+   "quote": "The Facts About Mail-In Voting Fraud.",
+   "quoteProb": 0.006799975551365204,
+   "supQuote": "The Facts About Mail-In Voting Fraud.",
+   "refQuote": "The Facts About Mail-In Voting Fraud.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Time Magazine",
+   "title": "The Facts About Mail-In Voting Fraud",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZUEzcUNzSE1pU3ZBSERSMGgtcWhjdllfeEplUC1TZjVsa2ViNUhISGUxX3Atbnk1TFRpN2pCOXktNm9wMFgtTEROT2pUREkxcUl3NVJ4R3Vyck10SV91b1B1VDFQUlVrbUF5NGh0cTJ4bGotdDRuc21YWm9SN0ZSWjBQUF8wSDQxRld0Um5UTENnS0ZlMXc?oc=5",
+   "date": "Sat, 21 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4539670786771088,
+   "allSents": [
+    {
+     "text": "The Facts About Mail-In Voting Fraud.",
+     "entail": 0.005061218838869807,
+     "contradict": 0.060057936827648345,
+     "sim": 0.4539670786771088
+    }
+   ]
+  },
+  {
+   "support": 0.0018035876977731608,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump Veers Back Into Claims of Rigged Election, Questioning Midterm Results.",
+   "quoteProb": 0.002404783597030881,
+   "supQuote": "Trump Veers Back Into Claims of Rigged Election, Questioning Midterm Results.",
+   "refQuote": "Trump Veers Back Into Claims of Rigged Election, Questioning Midterm Results.",
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Trump Veers Back Into Claims of Rigged Election, Questioning Midterm Results",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTzhkZC1lQXN1VGt3RjlJRmV1RGNrVGw0andnVWxpS0lPV3otWmJra0ptNXZRMENfaS1SMEZCc0FiekVrUDNHclhub1U5R29uWklBd2p5ZHJRY1o3Y3JuUVptRHZFVlRfTFl0RWJPUkFuQW9MSVZrLXdTcFJaREJsWlRmTTBrdG1pamczNjgtelNrWjg?oc=5",
+   "date": "Mon, 09 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40795488987799117,
+   "allSents": [
+    {
+     "text": "Trump Veers Back Into Claims of Rigged Election, Questioning Midterm Results.",
+     "entail": 0.0077965366822388,
+     "contradict": 0.007296283011241785,
+     "sim": 0.40795488987799117
+    }
+   ]
+  },
+  {
+   "support": 0.0003714186953302994,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "FBI raid in Georgia highlights Trump's preoccupation with the 2020 election.",
+   "quoteProb": 0.0004952249271070659,
+   "supQuote": "FBI raid in Georgia highlights Trump's preoccupation with the 2020 election.",
+   "refQuote": "FBI raid in Georgia highlights Trump's preoccupation with the 2020 election.",
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "PBS",
+   "title": "FBI raid in Georgia highlights Trump's preoccupation with the 2020 election",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTjBlQTdhcUFGY01LTDVkQ1BnOEMyRTFnRjVYSGt6OUlEYlhTZHV5OHNqSmZ6LTlRUUdiWlpvblNMSUJoWU9XZkdzSEdnaGwzYlJrLXluWkVsRE9YQi1iR2hCMjN4b0V0WDJ5SFd0UzJlb0M3UDh4b1ZYTDBrYVVVQmhnczVEaHNacjdwcG9Kd08xdU8wVkFFZzVGeDNOSy1EX1JPUGlIb3o4QXFpdVpSS3VR0gG3AUFVX3lxTFBSS2tiNl9xNlRtanJBVFU5b1JoMjFJX1BHc3RBQi1qSVJNSUdkb3R0RXBpWXd6Y1VlS0dCYXJXZDB0azZHOU1Ra3hEcXhOeHMxZ0lqLUV2eHJtUjBIRk83TzlfX0ZFaWNfSWUycTI1d25Ud1J2bzdpUHA2VVprWTR3WW5QQl9JeE5OSk9DeWZTXzg5RTBvVk5SS0JvOVIySXlJQ3dDTjhQOFl3V2VVTS1kY2JDWE5vaw?oc=5",
+   "date": "Thu, 29 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.34111755250270237,
+   "allSents": [
+    {
+     "text": "FBI raid in Georgia highlights Trump's preoccupation with the 2020 election.",
+     "entail": 0.004215443622917033,
+     "contradict": 0.025488089180746146,
+     "sim": 0.34111755250270237
+    }
+   ]
+  },
+  {
+   "support": 0.0012879563252964298,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump claims 2020 election 'rigged' at least 107 times in six months as midterms loom.",
+   "quoteProb": 0.0017172751003952397,
+   "supQuote": "Trump claims 2020 election 'rigged' at least 107 times in six months as midterms loom.",
+   "refQuote": "Trump claims 2020 election 'rigged' at least 107 times in six months as midterms loom.",
+   "read": false,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Trump claims 2020 election 'rigged' at least 107 times in six months as midterms loom",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkdCS0ZOdHRDWDkyMXNUaUJJUVZoWTl4V0hiY3FGd2RnWk5XSWFyWF9fTlBfRk8wSl9EZXZ3QnNYUW9QQnRRSjZ3VHhFa05QNHFxRjJjdkJuWEpJYXFSeHlSaDhEQW1KLXdDRC1JaFpRMVVYbThON1dFaUNzODcxZFBsZmdKSEJhWWYtd3JDV1E4cGNtc3NrNVg2aHBwRHhZYmwwNEJpbHNCeXJwUU1Pb0Y5T1BPZ3RNZDNv?oc=5",
+   "date": "Tue, 26 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3981823093014668,
+   "allSents": [
+    {
+     "text": "Trump claims 2020 election 'rigged' at least 107 times in six months as midterms loom.",
+     "entail": 0.006121737097187572,
+     "contradict": 0.0012068737511164488,
+     "sim": 0.3981823093014668
+    }
+   ]
+  },
+  {
+   "support": 0.0004310500278238295,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump Revisited Election Security. Here’s What to Know..",
+   "quoteProb": 0.0005747333704317726,
+   "supQuote": "Trump Revisited Election Security. Here’s What to Know..",
+   "refQuote": "Trump Revisited Election Security. Here’s What to Know..",
+   "read": false,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Trump Revisited Election Security. Here’s What to Know.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQVZ3UTZraVZ4dEdkRVVlYWVlLWFLSXhrRFlqU1U3aXpZNFA3dFQ4b092c1lmaC1tTzBZYTRDaW1OdWFLd3FWTlFBY3RNcjZibVgyQ1I4eUNqQXl4UVhpT1NfaWZ5Z2J2UzBGRDgxc2h0THN4enkwZ3F1ZXJ2UHoza1ozYUpsV2FRWk9VSmtn?oc=5",
+   "date": "Thu, 16 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3330676764484093,
+   "allSents": [
+    {
+     "text": "Trump Revisited Election Security. Here’s What to Know..",
+     "entail": 0.0060831815614549156,
+     "contradict": 0.6984927782472288,
+     "sim": 0.3330676764484093
+    }
+   ]
+  },
+  {
+   "support": 0.0037501948695991072,
+   "refute": 0.007271263278848215,
+   "stance": "neutral",
+   "quote": "Trump's election fraud claims spread distrust before midterms, Reuters/Ipsos poll finds.",
+   "quoteProb": 0.009695017705130954,
+   "supQuote": "Trump's election fraud claims spread distrust before midterms, Reuters/Ipsos poll finds.",
+   "refQuote": "Trump's election fraud claims spread distrust before midterms, Reuters/Ipsos poll finds.",
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Trump's election fraud claims spread distrust before midterms, Reuters/Ipsos poll finds",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa0htNnRmNklkTUNxTXhUdDJzVGJBYVpXUUJ3RTVuX0xfVHgxNnprOGRiMkU3MmJ0cXdGa0hxcFRoVE5nNE1PZHgtNkVKT2Y3XzlZODAwYVhnaS10QUZyVlEzdDdqSHVzOTdmUHJVUjkzZmlJU19sVnJMX0hPdlNVRTI5ZW4xWHdPazNEQi1LVW9FVF9CUG5CbThJU0ZGMUt2QVRveEQzTXdFb1lOQUZwSzQwdDdIVEtvd3N1RQ?oc=5",
+   "date": "Thu, 23 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4487816835553922,
+   "allSents": [
+    {
+     "text": "Trump's election fraud claims spread distrust before midterms, Reuters/Ipsos poll finds.",
+     "entail": 0.011762811774439167,
+     "contradict": 0.10105403688223022,
+     "sim": 0.4487816835553922
+    }
+   ]
+  },
+  {
+   "support": 0.001691658265655727,
+   "refute": 0.005103914767652285,
+   "stance": "neutral",
+   "quote": "Trump promised evidence of election fraud.",
+   "quoteProb": 0.006805219690203047,
+   "supQuote": "Trump promised evidence of election fraud.",
+   "refQuote": "Trump promised evidence of election fraud.",
+   "read": false,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NPR",
+   "title": "Trump promised evidence of election fraud. Experts say there was none",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYms1d3RrWVhCOTV2RUxLSmMzeWRPNnJvQ29sXzhQZzBZempUZ28tQU5HQ1FBMW5lVGhVQmhtNTZhUWpkdHZUWHh5VzdHUHRyU1owcmlJZlpXY0FPR29Hc0wyalRBaERIZkx2X2VOSHdBVmw0SjY3S3Q2d19iVHNCQzRqN2JWRzJURzY0b19mbV9NOHd4eHkyU0VHNkd4dmJVR3laOGo2VHJaUzNJRTdiTlVpYw?oc=5",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49478641089081526,
+   "allSents": [
+    {
+     "text": "Trump promised evidence of election fraud.",
+     "entail": 0.004052852148988884,
+     "contradict": 0.02729862127013297,
+     "sim": 0.49478641089081526
+    }
+   ]
+  },
+  {
+   "support": 0.0005064976809144757,
+   "refute": 0.0009416758528920159,
+   "stance": "neutral",
+   "quote": "How Trump’s 2020 Election Claims Have Been Debunked Again and Again.",
+   "quoteProb": 0.0012555678038560212,
+   "supQuote": "How Trump’s 2020 Election Claims Have Been Debunked Again and Again.",
+   "refQuote": "How Trump’s 2020 Election Claims Have Been Debunked Again and Again.",
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "How Trump’s 2020 Election Claims Have Been Debunked Again and Again",
+   "url": "https://www.nytimes.com/2026/11/20/us/fbi-investigation-fulton-county-2020-election.html",
+   "date": "Thu, 29 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4567668763587885,
+   "allSents": [
+    {
+     "text": "How Trump’s 2020 Election Claims Have Been Debunked Again and Again.",
+     "entail": 0.0025129201388796704,
+     "contradict": 0.010244828455947132,
+     "sim": 0.4567668763587885
+    }
+   ]
+  },
+  {
+   "support": 0.0001761894427732505,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump administration widens its 2020 election probe as it obtains records from Arizona.",
+   "quoteProb": 0.00023491925703100067,
+   "supQuote": "Trump administration widens its 2020 election probe as it obtains records from Arizona.",
+   "refQuote": "Trump administration widens its 2020 election probe as it obtains records from Arizona.",
+   "read": false,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "PBS",
+   "title": "Trump administration widens its 2020 election probe as it obtains records from Arizona",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ190RG1rM2V6eEttNmdBWFY4VV9XckRZalhnU1ozdWstMFExSXYwTlZNQU81Q29Cd2VXWVBpOHRvOUQyd0NhY2xCbVNIdC0zQjhlcUx4Z3JSZmdOTXFNd2lYcGYwcG9IdkM3QmVESkFkSHN1OXl2NG1BM2RBWS03b202VDVyWHl4T0cwQkRiRm1QU0wzajU1TkprVl9qWi00eUNWYkVGSV9RUGZwbGxkZTBzMnNBVVBzNy11bU5tc2RBd9IBxwFBVV95cUxNMjN2djN1TXJmRGVBVmtjOGg3TVpfaW5RemdmU3lfOV9vZVBva014QjNiMmNnczM3eHRidENob2JCcVJsR0p0N1Q4YUo3N1Blc3NnX3pvQUExaExMLXdMcjlDb0JyY1dtb19HUGhHVU5WX3pHWGdXaXd5WE5QRHFRWUtZdnhCaHRHc0xFdFhHeGZneTFENU9WZWYxTlFsTDAtZWtLbVdpYjZwWWJUMnQzaUxQT1dJcTA1MTB2TE1nUjA2VUw0MFlV?oc=5",
+   "date": "Mon, 09 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3529763434120903,
+   "allSents": [
+    {
+     "text": "Trump administration widens its 2020 election probe as it obtains records from Arizona.",
+     "entail": 0.0015520463411615069,
+     "contradict": 0.009718954492485984,
+     "sim": 0.3529763434120903
+    }
+   ]
+  },
+  {
+   "support": 0.0006250532585050249,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump says individuals will soon be prosecuted for 2020 election.",
+   "quoteProb": 0.0008334043446733665,
+   "supQuote": "Trump says individuals will soon be prosecuted for 2020 election.",
+   "refQuote": "Trump says individuals will soon be prosecuted for 2020 election.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Politico",
+   "title": "Trump says individuals will soon be prosecuted for 2020 election",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUHZXTlMzUjlXZjBLQ1piTjJLZTJFSU5tQURtV0F0OUpOSVluSEFyRV8wQktERUtHOWhCY09YT28tU1VRRTVPa3lQbHVmZEw1NTdXVVo5MGhpQVFDN0FCd293R1BReUpqZy03Z3ZqYjVydmIyam1IbkIwRldEZVlJNUF4NG9WTTg4T1E?oc=5",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.414627449308397,
+   "allSents": [
+    {
+     "text": "Trump says individuals will soon be prosecuted for 2020 election.",
+     "entail": 0.0025446917156021058,
+     "contradict": 0.012155036655992513,
+     "sim": 0.414627449308397
+    }
+   ]
+  },
+  {
+   "support": 0.0005191864355429815,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "FBI's Kash Patel Declassifies Report On Alleged Chinese Plot To Influence 2020 US Election",
+   "quoteProb": 0.0006922485807239753,
+   "supQuote": "FBI's Kash Patel Declassifies Report On Alleged Chinese Plot To Influence 2020 US Election",
+   "refQuote": "FBI's Kash Patel Declassifies Report On Alleged Chinese Plot To Influence 2020 US Election",
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "FBI's Kash Patel Declassifies Report On Alleged Chinese Plot To Influence 2020 US Election",
+   "url": "https://www.news18.com/world/fbis-kash-patel-declassifies-report-on-alleged-chinese-plot-to-influence-2020-us-election-9389854.html",
+   "date": "Tue, 17 Jun 2025 00:27:00 GMT",
+   "words": 553,
+   "maxSim": 0.35681574386871495,
+   "allSents": [
+    {
+     "text": "FBI's Kash Patel Declassifies Report On Alleged Chinese Plot To Influence 2020 US Election",
+     "entail": 0.0042644342352226835,
+     "contradict": 0.02239181546927908,
+     "sim": 0.35681574386871495
+    }
+   ]
+  },
+  {
+   "support": 0.00020703576351915784,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Annotated full transcript of Trump’s speech claiming US election vulnerabilities.",
+   "quoteProb": 0.00027604768469221045,
+   "supQuote": "Annotated full transcript of Trump’s speech claiming US election vulnerabilities.",
+   "refQuote": "Annotated full transcript of Trump’s speech claiming US election vulnerabilities.",
+   "read": false,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNN",
+   "title": "Annotated full transcript of Trump’s speech claiming US election vulnerabilities",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTzFoN3IwZ0h4Nm9XU3ZQODdjRkYzNnZiaFNKa1JQUnl6MVV4ODh2emZHRlpwLXZGOVRPY2RjTUxlOU9DUkhnSTdHTXg5NlEzaUZZY0N5MTQzd3RNVDhtWjJrRWFDZWNJd0J3R1JBZzN2U090RnRSQ2ZsWGlnTGhlR0FScjRFcUtVbEtwaG9ESzNNVU81VGYyb3VzX0Z2OGhG?oc=5",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3328030343900001,
+   "allSents": [
+    {
+     "text": "Annotated full transcript of Trump’s speech claiming US election vulnerabilities.",
+     "entail": 0.0029453583011127453,
+     "contradict": 0.8693924275250721,
+     "sim": 0.3328030343900001
+    }
+   ]
+  },
+  {
+   "support": 0.00032332483476534436,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The FBI seizure of Georgia 2020 election ballots relies on debunked claims.",
+   "quoteProb": 0.0004310997796871258,
+   "supQuote": "The FBI seizure of Georgia 2020 election ballots relies on debunked claims.",
+   "refQuote": "The FBI seizure of Georgia 2020 election ballots relies on debunked claims.",
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NPR",
+   "title": "The FBI seizure of Georgia 2020 election ballots relies on debunked claims",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOempoOWp2elFncUJyS1VfWG9NTEV1aVFvN1pvV09jc1I5c3VQZ2lwV3I2bXBPY3RfVXpMTFlSTWtDelRsVjYyRzBibFhZSWtJNHFNV1hBQmF4NHpIQTVQdTRvdlhMSnRpejBZMTlwYkhsODZLSVRFOEdHazBDN3Q4Um1aRTF5b2UwSHo2bzAtTQ?oc=5",
+   "date": "Tue, 10 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.38413424637926,
+   "allSents": [
+    {
+     "text": "The FBI seizure of Georgia 2020 election ballots relies on debunked claims.",
+     "entail": 0.0029889715818046223,
+     "contradict": 0.014748003659341062,
+     "sim": 0.38413424637926
+    }
+   ]
+  },
+  {
+   "support": 0.0010237419928179235,
+   "refute": 0.010428108292697833,
+   "stance": "neutral",
+   "quote": "Voter fraud claims persist. The numbers tell a different story.",
+   "quoteProb": 0.013904144390263776,
+   "supQuote": "Voter fraud claims persist. The numbers tell a different story.",
+   "refQuote": "Voter fraud claims persist. The numbers tell a different story.",
+   "read": false,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WBAL-TV",
+   "title": "Voter fraud claims persist. The numbers tell a different story",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYmwtTUNvZklraDZIcXo1Ri0tbDFGcHRmN2tRWnVsb3JXTDNVR3VrRU85LVl5R2VUcHlEbVRBWWpRaS1MOThvS25UZ05fcTh1TDBFTkMyZHRuVFptTmtWOTF3Uk03UmxFNnBXS25iUG4yOXJfRFBlVXhkRmNTRU5YOHpZMA?oc=5",
+   "date": "Fri, 18 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5167040821461408,
+   "allSents": [
+    {
+     "text": "Voter fraud claims persist. The numbers tell a different story.",
+     "entail": 0.002204602048026251,
+     "contradict": 0.043134097594509806,
+     "sim": 0.5167040821461408
+    }
+   ]
+  },
+  {
+   "support": 0.0009297641344712948,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Trump’s Latest Bogus Claim About Mail-In Vote Fraud in Pennsylvania.",
+   "quoteProb": 0.001239685512628393,
+   "supQuote": "Trump’s Latest Bogus Claim About Mail-In Vote Fraud in Pennsylvania.",
+   "refQuote": "Trump’s Latest Bogus Claim About Mail-In Vote Fraud in Pennsylvania.",
+   "read": false,
+   "aid": "A40",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Trump’s Latest Bogus Claim About Mail-In Vote Fraud in Pennsylvania",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGN1TW1RcUplRlNkYi0yak9FNUZlWVlOeEl4Vk9yeFRTU2F5RVJuUnZQSHFDRTlYVVViTHRTTmwxMHVHb3hNVm1uWjhOYXY3dm52QlBGZHVnVVNvT3NxSXdiYmhRUGl4SmQzS1UyWV9XeENaSDgybFd6ZXNzdlZIeG9sLUliLWZpNG9SY3pKZFlWYllnSm8yaXMxTGlVYUNIdVlr?oc=5",
+   "date": "Fri, 20 Sep 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41513743134327197,
+   "allSents": [
+    {
+     "text": "Trump’s Latest Bogus Claim About Mail-In Vote Fraud in Pennsylvania.",
+     "entail": 0.0037684523995183926,
+     "contradict": 0.3089917933687359,
+     "sim": 0.41513743134327197
+    }
+   ]
+  },
+  {
+   "support": 0.0002730262503041178,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "FactChecking Trump’s Claims About Mail-In Ballots, Voting Machines and States’ Role.",
+   "quoteProb": 0.0003640350004054904,
+   "supQuote": "FactChecking Trump’s Claims About Mail-In Ballots, Voting Machines and States’ Role.",
+   "refQuote": "FactChecking Trump’s Claims About Mail-In Ballots, Voting Machines and States’ Role.",
+   "read": false,
+   "aid": "A56",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "FactChecking Trump’s Claims About Mail-In Ballots, Voting Machines and States’ Role",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXJKT1l5SGl5bEl2RzFxd0M4TmdPWlh2ZTN4cGJBNDhnUHRJWkxYU2oxbUNOVEJpd3N2UkZ5dWJNZEdXSy1kVUd5UTBHSjd0ZVFHb0dUOXNWRUNzeFVnamNGLUlwS3JLSVZCYVhpNjhrdjhXVTZ6LUx4OVd0WmN2TWEzaDJsQXlZS01FcXR0QnFGcVB2a3F4ckc5YmhfSkh0TFVySnhCYTJ2UDFWTlVIWkl0bVR3QQ?oc=5",
+   "date": "Tue, 19 Aug 2025 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3319388945017411,
+   "allSents": [
+    {
+     "text": "FactChecking Trump’s Claims About Mail-In Ballots, Voting Machines and States’ Role.",
+     "entail": 0.003989250477500904,
+     "contradict": 0.2612078855015945,
+     "sim": 0.3319388945017411
+    }
+   ]
+  },
+  {
+   "support": 0.0006320745032309753,
+   "refute": 0.011109723324274946,
+   "stance": "neutral",
+   "quote": "Dozens of claims about election fraud, debunked.",
+   "quoteProb": 0.014812964432366595,
+   "supQuote": "Dozens of claims about election fraud, debunked.",
+   "refQuote": "Dozens of claims about election fraud, debunked.",
+   "read": false,
+   "aid": "A19",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "Dozens of claims about election fraud, debunked",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYVdVbUgzRndZTVNUTDNsSmJzTzhNNjhmcmFieTNZSkFCY19vbjBCMkJLcXNmby0zWTdSQnA2c3RYMEdvWWp2VEN4OWFtcXlnRmNwcnR4YUZ3S25xQk9ncFN1dFlBcHRRSWdhYkhwRmdRWGl3blRESEZSSzZYNnlITG1TV21FdndTaDJST2FOV3M1aktE?oc=5",
+   "date": "Fri, 20 Nov 2020 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5080800781823778,
+   "allSents": [
+    {
+     "text": "Dozens of claims about election fraud, debunked.",
+     "entail": 0.002362616867541216,
+     "contradict": 0.05045283134863371,
+     "sim": 0.5080800781823778
+    }
+   ]
+  },
+  {
+   "support": 0.0021156371406043034,
+   "refute": 0.003821647349337547,
+   "stance": "neutral",
+   "quote": "Viral Posts Take Biden Quote on Voter Fraud Out of Context.",
+   "quoteProb": 0.005095529799116729,
+   "supQuote": "Viral Posts Take Biden Quote on Voter Fraud Out of Context.",
+   "refQuote": "Viral Posts Take Biden Quote on Voter Fraud Out of Context.",
+   "read": false,
+   "aid": "A27",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Viral Posts Take Biden Quote on Voter Fraud Out of Context",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeHJ1SUFQaGxRY1BhZEJwMGZnc1k0ZTlBZFhqc1VrUFhzOXJlSXpBb2ZPejFadXRYRG03NDFoYVpkREtJM3lLT0dLTndvWktDODdCekNOZUdNdVdDcWZMaHp6bVpiWGExUmdlakMweXllNlZvVkprN0tnWUpVb0pUV1lIcXRrSV9rMzF3Ynh0dWVkYjVYZEtEaA?oc=5",
+   "date": "Thu, 29 Oct 2020 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.46594831779096835,
+   "allSents": [
+    {
+     "text": "Viral Posts Take Biden Quote on Voter Fraud Out of Context.",
+     "entail": 0.005949426577048083,
+     "contradict": 0.03326909478360692,
+     "sim": 0.46594831779096835
+    }
+   ]
+  },
+  {
+   "support": 0.0034450761533373862,
+   "refute": 0.0026085784630957326,
+   "stance": "neutral",
+   "quote": "Incomplete US election data falsely cited as evidence of vote-rigging.",
+   "quoteProb": 0.004593434871116515,
+   "supQuote": "Incomplete US election data falsely cited as evidence of vote-rigging.",
+   "refQuote": "Incomplete US election data falsely cited as evidence of vote-rigging.",
+   "read": false,
+   "aid": "A34",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Incomplete US election data falsely cited as evidence of vote-rigging",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCQl9zTHI2RmdKekUtYnNoTmRvSm1pQU4wN3RkekxnRDk1aHkyWUstdmNQU0hDNzNmbUgxX2l3LWxYMGYxSUwwQ0w3bmlHa1p2Wk1ranMyWXU?oc=5",
+   "date": "Thu, 14 Nov 2024 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44729217417449807,
+   "allSents": [
+    {
+     "text": "Incomplete US election data falsely cited as evidence of vote-rigging.",
+     "entail": 0.010915055154159949,
+     "contradict": 0.03823188942613738,
+     "sim": 0.44729217417449807
+    }
+   ]
+  },
+  {
+   "support": 0.0007114514675714811,
+   "refute": 0.019086496210904285,
+   "stance": "neutral",
+   "quote": "MyPillow CEO’s Video Rehashes Debunked Election Fraud Claims.",
+   "quoteProb": 0.025448661614539046,
+   "supQuote": "MyPillow CEO’s Video Rehashes Debunked Election Fraud Claims.",
+   "refQuote": "MyPillow CEO’s Video Rehashes Debunked Election Fraud Claims.",
+   "read": false,
+   "aid": "A29",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "MyPillow CEO’s Video Rehashes Debunked Election Fraud Claims",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcXlyWjBfNWs4TWI5OE41SG5FM0xXUWpDdWY1YU41OVRMR3hPQV94dk8xUU9PX1ZIVWVnOVpkNHEwMW9Dd1FOWmpvVk5ybGN3VmtBSFRYa1ZMbVR3TnNSZEFwZVVmbklvTThmb2JnZTdzSHU4MWNrNnItQ3pfdGJLUjF5M1RDUXpITEVaWHlFbUpjSmFzajJXR05R?oc=5",
+   "date": "Fri, 05 Feb 2021 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.459502645584826,
+   "allSents": [
+    {
+     "text": "MyPillow CEO’s Video Rehashes Debunked Election Fraud Claims.",
+     "entail": 0.003469228610068442,
+     "contradict": 0.19326802980746075,
+     "sim": 0.459502645584826
+    }
+   ]
+  },
+  {
+   "support": 0.0050802851148202864,
+   "refute": 0.0020873695124677323,
+   "stance": "neutral",
+   "quote": "What Trump’s Call for ‘Nationalizing Elections’ Really MeansHis renewed focus on specious 2020 fraud claims and talk of a Republican “take over” are a pretext for further attempts at election ...",
+   "quoteProb": 0.006773713486427049,
+   "supQuote": "What Trump’s Call for ‘Nationalizing Elections’ Really MeansHis renewed focus on specious 2020 fraud claims and talk of a Republican “take over” are a pretext for further attempts at election ...",
+   "refQuote": "What Trump’s Call for ‘Nationalizing Elections’ Really MeansHis renewed focus on specious 2020 fraud claims and talk of a Republican “take over” are a pretext for further attempts at election ...",
+   "read": false,
+   "aid": "A45",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "New York Magazine",
+   "title": "2020 Stolen Election Myth",
+   "url": "https://nymag.com/intelligencer/tags/2020-stolen-election-myth/",
+   "date": "Sat, 09 Mar 2019 05:37:44 GMT",
+   "words": 0,
+   "maxSim": 0.5436989982926773,
+   "allSents": [
+    {
+     "text": "What Trump’s Call for ‘Nationalizing Elections’ Really MeansHis renewed focus on specious 2020 fraud claims and talk of a Republican “take over” are a pretext for further attempts at election ...",
+     "entail": 0.009728393374035074,
+     "contradict": 0.00674983481282176,
+     "sim": 0.5436989982926773
+    }
+   ]
+  },
+  {
+   "support": 0.0031919186292158484,
+   "refute": 0.05196830732268175,
+   "stance": "neutral",
+   "quote": "2026 Elections: Election fraud risk rises as voting draws closer",
+   "quoteProb": 0.06929107643024233,
+   "supQuote": "2026 Elections: Election fraud risk rises as voting draws closer",
+   "refQuote": "2026 Elections: Election fraud risk rises as voting draws closer",
+   "read": true,
+   "aid": "A13",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Taipei Times",
+   "title": "2026 Elections: Election fraud risk rises as voting draws closer",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/10/19/2003866220",
+   "date": "Thu, 28 Dec 2017 03:17:50 GMT",
+   "words": 519,
+   "maxSim": 0.5273832554724885,
+   "allSents": [
+    {
+     "text": "2026 Elections: Election fraud risk rises as voting draws closer",
+     "entail": 0.006078498966638567,
+     "contradict": 0.1935806736125483,
+     "sim": 0.5273832554724885
+    },
+    {
+     "text": "An infographic warning against election-related scams.",
+     "entail": 0.005194972686488386,
+     "contradict": 0.01612305137956592,
+     "sim": 0.36202909044719256
+    }
+   ]
+  },
+  {
+   "support": 0.001661730195422497,
+   "refute": 0.007094270178679739,
+   "stance": "neutral",
+   "quote": "Pennsylvania Postal Worker Waffles on Election Fraud Claim.",
+   "quoteProb": 0.009459026904906319,
+   "supQuote": "Pennsylvania Postal Worker Waffles on Election Fraud Claim.",
+   "refQuote": "Pennsylvania Postal Worker Waffles on Election Fraud Claim.",
+   "read": false,
+   "aid": "A36",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Pennsylvania Postal Worker Waffles on Election Fraud Claim",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdjBraTA5bDdVTjJRWlRiQXB3dEtHc1hLbDhJaml5QTNaSmpxc2Z3VVlMaENyVkdKOE1qcGZPTXFyOExmUlp4b3R6OXhWYm4xV1NhNjNtWHloMk9TbkdwTUVEUGNiNWYtT1pJNVJ1QnpDT003ei1yRDRTMjJqeVZzb1lWa0ZJWWhDWE9oTGlDSzl3c1d3N21BYQ?oc=5",
+   "date": "Thu, 12 Nov 2020 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.43212023828191937,
+   "allSents": [
+    {
+     "text": "Pennsylvania Postal Worker Waffles on Election Fraud Claim.",
+     "entail": 0.005869457255613265,
+     "contradict": 0.23412972628641351,
+     "sim": 0.43212023828191937
+    }
+   ]
+  },
+  {
+   "support": 0.003312645243100114,
+   "refute": 0.013611814579284426,
+   "stance": "neutral",
+   "quote": "The President’s Trumped-Up Claims of Voter Fraud.",
+   "quoteProb": 0.01814908610571257,
+   "supQuote": "The President’s Trumped-Up Claims of Voter Fraud.",
+   "refQuote": "The President’s Trumped-Up Claims of Voter Fraud.",
+   "read": false,
+   "aid": "A8",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "The President’s Trumped-Up Claims of Voter Fraud",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV2duYTZLZmFIOWRKNmVQUDZlTlNrWVI2UUdlV2E3dDhmSEY5SnNvWlVlWXg5dUpWTVNZbjd4RUppZTRJUXZfRmFjSUxJWm5GT1lELTVtcGc1ajdpUmZlczR4NVNEWXYtblFQNHdpZHM5bG1NaENBekd6ejQyamh0dk1pZHd3OHN0b1E?oc=5",
+   "date": "Thu, 30 Jul 2020 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5647835313576245,
+   "allSents": [
+    {
+     "text": "The President’s Trumped-Up Claims of Voter Fraud.",
+     "entail": 0.005838358245017814,
+     "contradict": 0.0376059748001653,
+     "sim": 0.5647835313576245
+    }
+   ]
+  },
+  {
+   "support": 0.0006860011436851469,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Counting Mail-In Ballots Delays Results, But Doesn’t Denote Fraud.",
+   "quoteProb": 0.0009146681915801958,
+   "supQuote": "Counting Mail-In Ballots Delays Results, But Doesn’t Denote Fraud.",
+   "refQuote": "Counting Mail-In Ballots Delays Results, But Doesn’t Denote Fraud.",
+   "read": false,
+   "aid": "A44",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Counting Mail-In Ballots Delays Results, But Doesn’t Denote Fraud",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQWJZTmtQZElfazh4MTJ3UmJhYVhsZXdmNHFDeGdIWjlYN3pXRlFzT0lYbVZsQm1SeGdqaTUzN0pzWUVaeVdwZUc1UFFCYzFUMGM1MGVxcW9feXdNbXVMVnhZTldxQ1h6M1FGZ1A5a3Q0SWQtR19jci1wZXVDRy1xSkttUl9PNlUtYWo2cHhlTnlkY2YzM2hBMWdwdWpvTlE?oc=5",
+   "date": "Mon, 07 Nov 2022 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4065187728672998,
+   "allSents": [
+    {
+     "text": "Counting Mail-In Ballots Delays Results, But Doesn’t Denote Fraud.",
+     "entail": 0.0030054220344041,
+     "contradict": 0.008445787007298491,
+     "sim": 0.4065187728672998
+    }
+   ]
+  },
+  {
+   "support": 0.0004376804367847948,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Targeting Chris Krebs, Trump repeats 2020 election falsehood.",
+   "quoteProb": 0.0005835739157130597,
+   "supQuote": "Targeting Chris Krebs, Trump repeats 2020 election falsehood.",
+   "refQuote": "Targeting Chris Krebs, Trump repeats 2020 election falsehood.",
+   "read": false,
+   "aid": "A50",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "Targeting Chris Krebs, Trump repeats 2020 election falsehood",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXBGeUFuUmRJOE8zNHl2VGVrMFI4M0p6M09NLVFMNHhmUWhaUW5qeHBubnl1b2p4VGU1QmJFU1lCZ3JtdTR0LVprTnpJdERVVkdwWTVQc0o2bWVpeEtMREtqZHZpc1c0eWNKcDFoN1Z2SW5qV2ktZGlfN2p4bGNwdVJ6R09LY016Qko4QWpOY1VuYU9xTnhud3BTZ2hoZEo1?oc=5",
+   "date": "Thu, 10 Apr 2025 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36777535939483486,
+   "allSents": [
+    {
+     "text": "Targeting Chris Krebs, Trump repeats 2020 election falsehood.",
+     "entail": 0.0030136449636464307,
+     "contradict": 0.0019811995961139797,
+     "sim": 0.36777535939483486
+    }
+   ]
+  },
+  {
+   "support": 0.01325753617043441,
+   "refute": 0.010129908489465642,
+   "stance": "neutral",
+   "quote": "FBI raids Georgia election office over 2020 voter fraud claims",
+   "quoteProb": 0.016410710927991963,
+   "supQuote": "FBI raids Georgia election office over 2020 voter fraud claims",
+   "refQuote": "Fulton County officials said that the government's warrant \"sought a number of records related to 2020 elections\".Donald Trump lost the state and the county - the most populated in Georgia - to Joe Biden in the 2020 election and has long said his loss was due to fraud, a claim that is unsubstantiated.",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "FBI raids Georgia election office over 2020 voter fraud claims",
+   "url": "https://www.bbc.com/news/articles/cj0ngrjy22jo?at_link_origin=BBCWorld&at_link_type=web_link&at_format=link&at_link_id=FCCBBDA0-FCB2-11F0-B715-CE9AA0C733CF&at_bbc_team=editorial&at_ptr_name=twitter&at_campaign_type=owned",
+   "date": "Thu, 29 Jan 2026 08:00:00 GMT",
+   "words": 376,
+   "maxSim": 0.6028180032108158,
+   "allSents": [
+    {
+     "text": "FBI raids Georgia election office over 2020 voter fraud claims",
+     "entail": 0.018967659663215283,
+     "contradict": 0.004571789505913235,
+     "sim": 0.6028180032108158
+    },
+    {
+     "text": "FBI raids Georgia election office over 2020 voter fraud claims29 January 2026ReutersThe FBI raided a Georgia election office on Wednesday as it examined allegations of voter fraud in the 2020 US election.In a statement to Reuters, the FBI said it was conducting a \"court-authorised law enforcement activity\" at the Fulton County Election Hub.",
+     "entail": 0.004919890238386537,
+     "contradict": 0.0006749442181453941,
+     "sim": 0.5701898009522574
+    },
+    {
+     "text": "Some local officials expressed anger at the raid.\"This is an assault on your vote,\" Fulton County Commissioner Mo Ivory said at a press conference outside the election facility.\"We are all trying to figure out what to do about this,\" she said.The 2020 election marked the first time since 1992 that a Democrat had won the southern US state of Georgia.",
+     "entail": 0.0012009614154552379,
+     "contradict": 0.01886194021132966,
+     "sim": 0.4861232462973856
+    },
+    {
+     "text": "Fulton County officials said that the government's warrant \"sought a number of records related to 2020 elections\".Donald Trump lost the state and the county - the most populated in Georgia - to Joe Biden in the 2020 election and has long said his loss was due to fraud, a claim that is unsubstantiated.",
+     "entail": 0.0022835568028064497,
+     "contradict": 0.12938021189535584,
+     "sim": 0.4481049611047206
+    }
+   ]
+  },
+  {
+   "support": 0.0038780995348819108,
+   "refute": 0.00026486963635326103,
+   "stance": "neutral",
+   "quote": "The A-Z of Stealing the U.S. Midterm Elections.",
+   "quoteProb": 0.005170799379842547,
+   "supQuote": "The A-Z of Stealing the U.S. Midterm Elections.",
+   "refQuote": "The A-Z of Stealing the U.S. Midterm Elections.",
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Left Foot Forward",
+   "title": "The A-Z of Stealing the U.S. Midterm Elections",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTV5YzVwalY0bnJXZ2s0bl9BLXEzeTgwZkVmUFZzRXRvd1VLX2U3RE01elUySHdGOEtnb2tFY05TNkZvVTRkUGdia2ZwQ2VFMGVZcWw4YncyR0E1MVlXdzRNU2NzOFJxbXg0RnhDZlNLWk5Kb0FfbnMtdERNOThZMTRrdHNKUjlZb0E?oc=5",
+   "date": "Fri, 04 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4314770249846752,
+   "allSents": [
+    {
+     "text": "The A-Z of Stealing the U.S. Midterm Elections.",
+     "entail": 0.013764988849997457,
+     "contradict": 0.009231299459814013,
+     "sim": 0.4314770249846752
+    }
+   ]
+  },
+  {
+   "support": 0.0007687087772104838,
+   "refute": 0.0012854629487609145,
+   "stance": "neutral",
+   "quote": "Under pressure Kash Patel claims FBI has ‘evidence’ that 2020 election was stolen from Trump: ‘Stay tuned this week’.",
+   "quoteProb": 0.0017139505983478859,
+   "supQuote": "Under pressure Kash Patel claims FBI has ‘evidence’ that 2020 election was stolen from Trump: ‘Stay tuned this week’.",
+   "refQuote": "Under pressure Kash Patel claims FBI has ‘evidence’ that 2020 election was stolen from Trump: ‘Stay tuned this week’.",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Independent",
+   "title": "Under pressure Kash Patel claims FBI has ‘evidence’ that 2020 election was stolen from Trump: ‘Stay tuned this week’",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPalNWNzUtbERmRlBsdThfMW5GOG1hZHdvTVU4ZnFPOG8tQWl1MmoxWTQzYkExNkNMSGtrb3F6X1FhYnJaaTFsdWNCUDNDUU5QRGxGbm8tU0czVjNQZTc3aUxyQ3duMk5GMHBrWHNBMjhDTGs5bGRRLTlGVU9vR05VMkJJYjU4ZXRPUWZ2T0ZVSklPQmVyQmRCODdTRHNvYVplLS1kWmNKRWhGdw?oc=5",
+   "date": "Mon, 20 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5347459106761818,
+   "allSents": [
+    {
+     "text": "Under pressure Kash Patel claims FBI has ‘evidence’ that 2020 election was stolen from Trump: ‘Stay tuned this week’.",
+     "entail": 0.0015281661847267435,
+     "contradict": 0.004481076288247165,
+     "sim": 0.5347459106761818
+    }
+   ]
+  },
+  {
+   "support": 0.0005026862397581449,
+   "refute": 0.00020064280139554292,
+   "stance": "neutral",
+   "quote": "Trump’s Claims About Election Fraud ‘Undermine Public Trust,’ UIC Law Professor Says.",
+   "quoteProb": 0.0006702483196775266,
+   "supQuote": "Trump’s Claims About Election Fraud ‘Undermine Public Trust,’ UIC Law Professor Says.",
+   "refQuote": "Trump’s Claims About Election Fraud ‘Undermine Public Trust,’ UIC Law Professor Says.",
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WTTW News",
+   "title": "Trump’s Claims About Election Fraud ‘Undermine Public Trust,’ UIC Law Professor Says",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdkEwN3ZhX2xCRUpLdGotemVLc21iQnJUUjdzdWhoSU5mbWtyb09xc3pzMmk1Z2tlU0NabXY3TTdFand3c3NlN3AtVHBUSjF6bTBjVjJhemd0Y3hrQUVtVWNiM1BMREJGZnVXb0ZEVDBadjZXTkp6R2gyQ3ZjMGVBVExBeU1DRkdfTWJYUGVTY0JfckJTR1pCUXc1RFZhaFFndFQ2MWdHNjEzM0NYRExielZRcHA?oc=5",
+   "date": "Mon, 09 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4254335630337038,
+   "allSents": [
+    {
+     "text": "Trump’s Claims About Election Fraud ‘Undermine Public Trust,’ UIC Law Professor Says.",
+     "entail": 0.0018702084690371203,
+     "contradict": 0.01477062473746805,
+     "sim": 0.4254335630337038
+    }
+   ]
+  },
+  {
+   "support": 0.0024455872990686274,
+   "refute": 0.004472690769491528,
+   "stance": "neutral",
+   "quote": "\"If states will not fulfil their duty to protect the integrity of the ballot, we will.\"The county did not immediately return requests for comment.After losing the 2020 election to Biden, Trump alleged widespread fraud.",
+   "quoteProb": 0.005963587692655371,
+   "supQuote": "\"If states will not fulfil their duty to protect the integrity of the ballot, we will.\"The county did not immediately return requests for comment.After losing the 2020 election to Biden, Trump alleged widespread fraud.",
+   "refQuote": "\"If states will not fulfil their duty to protect the integrity of the ballot, we will.\"The county did not immediately return requests for comment.After losing the 2020 election to Biden, Trump alleged widespread fraud.",
+   "read": true,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Trump administration sues Georgia county for 2020 ballot records",
+   "url": "https://www.bbc.co.uk/news/articles/c7733m2rmz5o",
+   "date": "Sat, 13 Dec 2025 08:00:00 GMT",
+   "words": 427,
+   "maxSim": 0.5365087403888864,
+   "allSents": [
+    {
+     "text": "\"If states will not fulfil their duty to protect the integrity of the ballot, we will.\"The county did not immediately return requests for comment.After losing the 2020 election to Biden, Trump alleged widespread fraud.",
+     "entail": 0.004587648387846045,
+     "contradict": 0.015355726118272139,
+     "sim": 0.5365087403888864
+    },
+    {
+     "text": "Trump administration sues Georgia county for 2020 ballot records",
+     "entail": 0.003343416238245456,
+     "contradict": 0.015071920024568123,
+     "sim": 0.3504769319762954
+    }
+   ]
+  },
+  {
+   "support": 0.002260987574121788,
+   "refute": 0.007428043075201798,
+   "stance": "neutral",
+   "quote": "Trump Doubles Down on Election Fraud Claims.",
+   "quoteProb": 0.009904057433602398,
+   "supQuote": "Trump Doubles Down on Election Fraud Claims.",
+   "refQuote": "Trump Doubles Down on Election Fraud Claims.",
+   "read": false,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WTTW News",
+   "title": "Trump Doubles Down on Election Fraud Claims. Here’s What to Know About US Voting Security",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNam9Jbm1PVlFYTFNHRC13S0MyZmtyZlRnRVJoSExDbEhlYnRnS1I1ajczRVZoUUIwVUxVc0JRSkFmVmtMUHpXcThkUTFwS0FFOWlsYjZzQ0l6QmtTeHBjT3M0NGROZHk0d3JwS3BrUFoydmt0UGtrWVMzcG4tVGhIbFN6NlNxSVlVOVZtSTRRSThtS182WWFTTlZqM1U3VHllbVUwWlR2emhHU1kxc1o4TmhsTkE1Zw?oc=5",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49559363770350207,
+   "allSents": [
+    {
+     "text": "Trump Doubles Down on Election Fraud Claims.",
+     "entail": 0.005394488015963087,
+     "contradict": 0.03930512302813904,
+     "sim": 0.49559363770350207
+    }
+   ]
+  },
+  {
+   "support": 0.0016111469658504748,
+   "refute": 0.008686027063384318,
+   "stance": "neutral",
+   "quote": "Some GOP candidates are still making election fraud claims.",
+   "quoteProb": 0.011581369417845756,
+   "supQuote": "Some GOP candidates are still making election fraud claims.",
+   "refQuote": "Some GOP candidates are still making election fraud claims.",
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NPR",
+   "title": "Some GOP candidates are still making election fraud claims. Voters want to move on",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQjRydWxnV2x1aGY4QXpDQVU4YTB3NnVEUU0xMFl6OFFSaVd1OUdEUEhEdnZHcFhlU2JOVWtKSnNmMVZMZ2prb0hLUm1LUnNTdDJIZXlQOXpDenFKVHJFSTRlOXFHSl9yOFZqUTZHeFBWeDExN2JlSEJmQl9ZVTBIWDJhVjNzdnoweFlwNjNDbTZxbkRhTzY2dkZSSzYxV2daZzdVVkhab041ZF9oQW9qc3QtdVlWUFRITUhaeXMtaXRzUkhm?oc=5",
+   "date": "Fri, 18 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4888020404513569,
+   "allSents": [
+    {
+     "text": "Some GOP candidates are still making election fraud claims.",
+     "entail": 0.003982311749735919,
+     "contradict": 0.050498659669986644,
+     "sim": 0.4888020404513569
+    }
+   ]
+  },
+  {
+   "support": 0.001983397959181249,
+   "refute": 0.001962665696327019,
+   "stance": "neutral",
+   "quote": "US election 2020: Fact-checking Trump team's main fraud claims",
+   "quoteProb": 0.0026445306122416658,
+   "supQuote": "US election 2020: Fact-checking Trump team's main fraud claims",
+   "refQuote": "US election 2020: Fact-checking Trump team's main fraud claims",
+   "read": true,
+   "aid": "A7",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "US election 2020: Fact-checking Trump team's main fraud claims",
+   "url": "https://www.bbc.co.uk/news/election-us-2020-55016029",
+   "date": "2020-11-23T00:00:00Z",
+   "words": 1313,
+   "maxSim": 0.5824666421253408,
+   "rating": "These remarks, based on the claim from an election worker, and other similar allegations were rejected in a ruling on 13 November, with the judge deciding they weren't credible.",
+   "claimText": "A truck pulled up to the Detroit center where they were counting ballots. The people thought it was food, so they all ran to the truck. Wasn’t food. It was thousands and thousands of ballots ...they were taken into the center.",
+   "fcValue": 0,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "US election 2020: Fact-checking Trump team's main fraud claims",
+     "entail": 0.0032767965354077687,
+     "contradict": 0.004832169042584996,
+     "sim": 0.5824666421253408
+    }
+   ],
+   "fcSim": 0.2734081114019938,
+   "fcLink": {
+    "fwd": 0.0028561709323115586,
+    "back": 0.004047885645226325
+   }
+  },
+  {
+   "support": 0.01505496377822555,
+   "refute": 0.018069102730328183,
+   "stance": "neutral",
+   "quote": "The original post has since been removed, the reports said, and the TikTok page was made private.The clip rocketed across the internet after the 2020 presidential election as Trump baselessly claimed his loss to Joe Biden was rigged, pushing unfounded allegations of widespread voter fraud that were rejected in dozens of court cases.",
+   "quoteProb": 0.0188535083320601,
+   "supQuote": "It was ALL stolen.\"The video, which shows a man in a neon vest ripping up a ballot marked for Trump and saying those votes do not get sent through the mail, spread across platforms and in multiple languages before and after American voters hit the polls November 3.",
+   "refQuote": "The original post has since been removed, the reports said, and the TikTok page was made private.The clip rocketed across the internet after the 2020 presidential election as Trump baselessly claimed his loss to Joe Biden was rigged, pushing unfounded allegations of widespread voter fraud that were rejected in dozens of court cases.",
+   "read": true,
+   "aid": "A11",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Prank video resurfaces in posts claiming 'stolen' US midterm elections",
+   "url": "https://factcheck.afp.com/doc.afp.com.D6K989E",
+   "date": "2026-11-05T21:35:00Z",
+   "words": 569,
+   "maxSim": 0.5517837833667613,
+   "rating": "False",
+   "claimText": "A video shows an election worker throwing out Republican ballots",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "The original post has since been removed, the reports said, and the TikTok page was made private.The clip rocketed across the internet after the 2020 presidential election as Trump baselessly claimed his loss to Joe Biden was rigged, pushing unfounded allegations of widespread voter fraud that were rejected in dozens of court cases.",
+     "entail": 0.013811487122281224,
+     "contradict": 0.042919184402810284,
+     "sim": 0.5517837833667613
+    },
+    {
+     "text": "It was ALL stolen.\"The video, which shows a man in a neon vest ripping up a ballot marked for Trump and saying those votes do not get sent through the mail, spread across platforms and in multiple languages before and after American voters hit the polls November 3.",
+     "entail": 0.028444647741340316,
+     "contradict": 0.005366588884012785,
+     "sim": 0.5062419729244666
+    },
+    {
+     "text": "Prank video resurfaces in posts claiming 'stolen' US midterm elections",
+     "entail": 0.0058030963227690665,
+     "contradict": 0.013034454560185581,
+     "sim": 0.48805749233864837
+    },
+    {
+     "text": "The office said those handling vote processing were issued specialized lanyards not shown in the video and did not wear yellow vests like Harrison's, according to the newspaper.States have safeguards in place to ensure poll workers follow the law and are not seeking to undermine the election (archived here).Numerous studies and audits have also confirmed that mail-in voting fraud is exceedingly rare (archived here).",
+     "entail": 0.001418168006370568,
+     "contradict": 0.5174131656547554,
+     "sim": 0.4291121874944436
+    },
+    {
+     "text": "\"DISGUSTING: SHOCKING footage shows election worker THROWING AWAY a vote for President Trump,\" says a November 3, 2026 post on X.",
+     "entail": 0.018369173381312363,
+     "contradict": 0.037100405339946636,
+     "sim": 0.34289734857398535
+    }
+   ],
+   "fcSim": 0.2897339507954268,
+   "fcLink": {
+    "fwd": 0.018565388046851244,
+    "back": 0.0007453850449845973
+   }
+  },
+  {
+   "support": 0.0036789513477137287,
+   "refute": 0.24345218834379329,
+   "stance": "neutral",
+   "quote": "But the existence of drop boxes in the 2020 election isn’t evidence of fraud.",
+   "quoteProb": 0.29792801992049883,
+   "supQuote": "Marco Rubio made misleading and unsubstantiated claims about election fraud in states lost by then-President Donald Trump in 2020: Rubio said “liberal groups” in Georgia “were paying people $10 per vote.”",
+   "refQuote": "But the existence of drop boxes in the 2020 election isn’t evidence of fraud.",
+   "read": true,
+   "aid": "A20",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Rubio Spreads Debunked 2020 Election Fraud Claims",
+   "url": "https://www.factcheck.org/2024/05/rubio-spreads-debunked-2020-election-fraud-claims/",
+   "date": "2024-05-19T00:00:00Z",
+   "words": 1822,
+   "maxSim": 0.5489411110311047,
+   "rating": "No Evidence",
+   "claimText": "\"[L]iberal groups\" in Georgia \"were paying people $10 per vote\" in the 2020 election.",
+   "fcValue": -0.6,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "We’ve debunked many claims about fraud in the 2020 election, and once again, Rubio’s supposed examples don’t show evidence of any widespread illegality.",
+     "entail": 0.007335770895070312,
+     "contradict": 0.18618893456185295,
+     "sim": 0.5489411110311047
+    },
+    {
+     "text": "Rubio Spreads Debunked 2020 Election Fraud Claims",
+     "entail": 0.003964397312359854,
+     "contradict": 0.0022834010154266695,
+     "sim": 0.5487815856250574
+    },
+    {
+     "text": "Welker said, referring to Trump’s repeated false claims that Democrats stole the 2020 election.",
+     "entail": 0.003438843465942855,
+     "contradict": 0.008444302962821186,
+     "sim": 0.535363420947747
+    },
+    {
+     "text": "But the existence of drop boxes in the 2020 election isn’t evidence of fraud.",
+     "entail": 0.0004652564468138585,
+     "contradict": 0.9895045796628633,
+     "sim": 0.5103264197186455
+    },
+    {
+     "text": "Marco Rubio made misleading and unsubstantiated claims about election fraud in states lost by then-President Donald Trump in 2020: Rubio said “liberal groups” in Georgia “were paying people $10 per vote.”",
+     "entail": 0.0068633425269282134,
+     "contradict": 0.014708026684218847,
+     "sim": 0.4969315920902536
+    },
+    {
+     "text": "“Like all the lies about Georgia’s 2020 election, True The Vote’s fabricated claims of ballot harvesting have been repeatedly debunked, and anyone who repeats them … is either a willful dunce or a co-conspirator.”",
+     "entail": 0.006172059487927464,
+     "contradict": 0.01569533767293668,
+     "sim": 0.4761957697181881
+    },
+    {
+     "text": "In a concurring opinion, Justice Brian Hagedorn — a conservative who ruled against Trump in other 2020 election-related rulings — said the case wasn’t about fraud, but rather how to apply the law.",
+     "entail": 0.00226164505638838,
+     "contradict": 0.7691063819692188,
+     "sim": 0.4375050629983204
+    }
+   ],
+   "fcSim": 0.3983399187204915,
+   "fcLink": {
+    "fwd": 0.01829268845235368,
+    "back": 0.0008155792205351443
+   }
+  },
+  {
+   "support": 0.0396124586590133,
+   "refute": 0.4063072890603888,
+   "stance": "neutral",
+   "quote": "Despite scrutiny, no evidence was uncovered to prove that mail-in voting during the 2020 U.S. presidential election resulted in widespread voter fraud.",
+   "quoteProb": 0.42421126912522694,
+   "supQuote": "Despite scrutiny, no evidence was uncovered to prove that mail-in voting during the 2020 U.S. presidential election resulted in widespread voter fraud.",
+   "refQuote": "Despite scrutiny, no evidence was uncovered to prove that mail-in voting during the 2020 U.S. presidential election resulted in widespread voter fraud.",
+   "read": true,
+   "aid": "A35",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "VOA",
+   "title": "Putin Drives Russian Influence Campaign With Rigged 2020 US ...",
+   "url": "https://www.voanews.com/a/putin-drives-russian-influence-campaign-with-rigged-2020-us-election-claim-/7446019.html",
+   "date": "2024-01-18T21:39:22Z",
+   "words": 1162,
+   "maxSim": 0.6537937145136461,
+   "rating": "False",
+   "claimText": "“It’s probably possible to falsify anything. Just like the previous elections in the U.S. were falsified through voting by mail.”",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Despite scrutiny, no evidence was uncovered to prove that mail-in voting during the 2020 U.S. presidential election resulted in widespread voter fraud.",
+     "entail": 0.05004071503108221,
+     "contradict": 0.5443404712667754,
+     "sim": 0.6537937145136461
+    },
+    {
+     "text": "More broadly, voter fraud in the U.S. is rare.",
+     "entail": 0.00039904403063098336,
+     "contradict": 0.9924006901270699,
+     "sim": 0.5265886044942372
+    },
+    {
+     "text": "In a 2007 study, the center reviewed several elections that had been \"meticulously studied for voter fraud” across the U.S. and found rates of fraud between 0.0003 % and 0.0025%.",
+     "entail": 0.01387686828278411,
+     "contradict": 0.14267484486783383,
+     "sim": 0.5100395622835383
+    },
+    {
+     "text": "Debunking claims of mail-in voting fraud, fact checkers at USA Today compiled several 2020 studies showing “mail-in voting is safe and secure.”",
+     "entail": 0.0009974141456115407,
+     "contradict": 0.9435851831151084,
+     "sim": 0.49851352168888396
+    },
+    {
+     "text": "During a January 16 meeting in Moscow, Putin falsely claimed the 2020 U.S. presidential election was rigged.",
+     "entail": 0.002292955932084515,
+     "contradict": 0.015107182855336666,
+     "sim": 0.4874433625674154
+    },
+    {
+     "text": "However, studies indicate that instances of voter fraud with mail-in ballots are rare.",
+     "entail": 0.0013036785721829054,
+     "contradict": 0.8968678487196036,
+     "sim": 0.4685690856216135
+    },
+    {
+     "text": "The center compiled a list of over a dozen other studies, analyses and research, showing “fraud by voters at the polls is vanishingly rare.”",
+     "entail": 0.0006506731300340028,
+     "contradict": 0.9491797246920373,
+     "sim": 0.4627350855216216
+    }
+   ],
+   "fcSim": 0.3547964845324638,
+   "fcLink": {
+    "fwd": 0.010309615300357346,
+    "back": 0.0017698563447660076
+   }
+  },
+  {
+   "support": 0.0002897787655701029,
+   "refute": 0.0006214926418419089,
+   "stance": "neutral",
+   "quote": "Lengthy video makes false claims about 2020 election.",
+   "quoteProb": 0.0008286568557892118,
+   "supQuote": "Lengthy video makes false claims about 2020 election.",
+   "refQuote": "Lengthy video makes false claims about 2020 election.",
+   "read": false,
+   "aid": "A23",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AP News",
+   "title": "Lengthy video makes false claims about 2020 election",
+   "url": "https://apnews.com/article/fact-checking-9900544617",
+   "date": "2020-12-25T02:00:11Z",
+   "words": 0,
+   "maxSim": 0.4371685294102034,
+   "rating": "It wasn’t unexpected that vote counts would take time to come in",
+   "claimText": "PHILIPP",
+   "fcValue": 0,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Lengthy video makes false claims about 2020 election.",
+     "entail": 0.0016431136595355003,
+     "contradict": 0.01447981075123534,
+     "sim": 0.4371685294102034
+    }
+   ],
+   "fcSim": 0.040249299361717915,
+   "fcLink": {
+    "fwd": 0.04654121510656004,
+    "back": 0.022768422368696774
+   }
+  },
+  {
+   "support": 0.002968167441596988,
+   "refute": 0.02305222559249008,
+   "stance": "neutral",
+   "quote": "Turnout in the 2024 US election is on track to be slightly lower than four years ago, but the vote totals are not evidence of fraud affecting President Joe Biden's previous victory.",
+   "quoteProb": 0.02911312121283995,
+   "supQuote": "Incomplete US election data falsely cited as evidence of vote-rigging",
+   "refQuote": "Turnout in the 2024 US election is on track to be slightly lower than four years ago, but the vote totals are not evidence of fraud affecting President Joe Biden's previous victory.",
+   "read": true,
+   "aid": "A2",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Incomplete US election data falsely cited as evidence of vote-rigging",
+   "url": "https://factcheck.afp.com/doc.afp.com.36M93EV",
+   "date": "2024-11-14T21:19:00Z",
+   "words": 755,
+   "maxSim": 0.4495032669165086,
+   "rating": "False",
+   "claimText": "Graphic showing more votes in 2020 proves there was voter fraud",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Turnout in the 2024 US election is on track to be slightly lower than four years ago, but the vote totals are not evidence of fraud affecting President Joe Biden's previous victory.",
+     "entail": 0.00041975544061212215,
+     "contradict": 0.29603285590603157,
+     "sim": 0.4495032669165086
+    },
+    {
+     "text": "Incomplete US election data falsely cited as evidence of vote-rigging",
+     "entail": 0.009295836603146345,
+     "contradict": 0.05459792326657248,
+     "sim": 0.4467567250186336
+    }
+   ],
+   "fcSim": 0.6136938593509728,
+   "fcLink": {
+    "fwd": 0.006812732331156279,
+    "back": 0.004696899828425432
+   }
+  },
+  {
+   "support": 0.0180548259087603,
+   "refute": 0.11492137527413435,
+   "stance": "neutral",
+   "quote": "Problems at previous elections?Numerous national and state-level studies have shown that although there have been isolated cases, electoral fraud is very rare.",
+   "quoteProb": 0.1530622504602369,
+   "supQuote": "The US is in uncharted territory during the coronavirus pandemic with a record number of Americans having voted by post.GETTYMail-in ballots are very dangerous - there's tremendous fraud involved.Election authorities and the postal service have been put under immense strain processing the millions of extra ballots.This has led to claims the system is unsafe and susceptible to manipulation.",
+   "refQuote": "Problems at previous elections?Numerous national and state-level studies have shown that although there have been isolated cases, electoral fraud is very rare.",
+   "read": true,
+   "aid": "A3",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "US election 2020: Do postal ballots lead to voting fraud?",
+   "url": "https://www.bbc.co.uk/news/world-us-canada-53353404",
+   "date": "2020-07-15T00:00:00Z",
+   "words": 710,
+   "maxSim": 0.6025548602345068,
+   "rating": "There is no evidence of widespread fraud, according to numerous nationwide and state-level studies over the years.",
+   "claimText": "\"Mail-in ballots are very dangerous - there's tremendous fraud involved.\"",
+   "fcValue": -0.6,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "US election 2020: Do postal ballots lead to voting fraud?",
+     "entail": 0.025040691395066275,
+     "contradict": 0.14836450112134192,
+     "sim": 0.6025548602345068
+    },
+    {
+     "text": "Image source, ReutersByReality Check teamBBC NewsPresident Trump has criticised the expansion of postal voting in the presidential election, claiming it leads to widespread fraud - but what evidence is there?",
+     "entail": 0.0209980680268305,
+     "contradict": 0.11052700766266002,
+     "sim": 0.4916182068626609
+    },
+    {
+     "text": "The US is in uncharted territory during the coronavirus pandemic with a record number of Americans having voted by post.GETTYMail-in ballots are very dangerous - there's tremendous fraud involved.Election authorities and the postal service have been put under immense strain processing the millions of extra ballots.This has led to claims the system is unsafe and susceptible to manipulation.",
+     "entail": 0.04421746363953847,
+     "contradict": 0.0024302344346475244,
+     "sim": 0.48156809919851307
+    },
+    {
+     "text": "Problems at previous elections?Numerous national and state-level studies have shown that although there have been isolated cases, electoral fraud is very rare.",
+     "entail": 0.0005543171337186452,
+     "contradict": 0.9575219163161214,
+     "sim": 0.46795574321132427
+    },
+    {
+     "text": "The White House alleged fraud.In Pennsylvania, nine discarded military ballots were discovered.",
+     "entail": 0.010169243833361947,
+     "contradict": 0.43738527805354793,
+     "sim": 0.41714871022415745
+    }
+   ],
+   "fcSim": 0.41950838651871514,
+   "fcLink": {
+    "fwd": 0.00576936396749655,
+    "back": 0.00573245617848034
+   }
+  },
+  {
+   "support": 0.015317836612525323,
+   "refute": 0.001421464561655023,
+   "stance": "neutral",
+   "quote": "States used “COVID to cheat” in the 2020 election.",
+   "quoteProb": 0.017717579634349487,
+   "supQuote": "States used “COVID to cheat” in the 2020 election.",
+   "refQuote": "Fact-checking Donald Trump's claims about the 2020 election ...",
+   "read": true,
+   "aid": "A28",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "Fact-checking Donald Trump's claims about the 2020 election ...",
+   "url": "https://politifact.com/article/2024/oct/26/fact-checking-donald-trumps-claims-about-the-2020/",
+   "date": "2024-10-26T22:49:45Z",
+   "words": 841,
+   "maxSim": 0.5635335393739307,
+   "rating": "Pants on Fire",
+   "claimText": "\"I won that second election\" in 2020.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "PolitiFact has documented some examples of voter fraud in 2020, such as people casting votes on dead relatives’ behalf.",
+     "entail": 0.01078235676650112,
+     "contradict": 0.0028756259608309917,
+     "sim": 0.5635335393739307
+    },
+    {
+     "text": "“If you take a look at Wisconsin, they virtually admitted that the election was rigged, robbed and stolen.”",
+     "entail": 0.0068200826243782235,
+     "contradict": 0.007067623914848735,
+     "sim": 0.4679238070748748
+    },
+    {
+     "text": "Fact-checking Donald Trump's claims about the 2020 election ...",
+     "entail": 0.0022830456038098893,
+     "contradict": 0.013550543753556358,
+     "sim": 0.45180705575186586
+    },
+    {
+     "text": "States used “COVID to cheat” in the 2020 election.",
+     "entail": 0.05534876659607731,
+     "contradict": 0.026595136589776015,
+     "sim": 0.4120377788592277
+    },
+    {
+     "text": "The 2020 election’s outcome was verified in multiple ways: States certified the results.",
+     "entail": 0.0009406131917290731,
+     "contradict": 0.9071083915472417,
+     "sim": 0.408666614398969
+    },
+    {
+     "text": "Here we’ll fact-check what Trump said about the 2020 election.",
+     "entail": 0.0018989344238077711,
+     "contradict": 0.037245666887966336,
+     "sim": 0.3889384032216526
+    },
+    {
+     "text": "Republicans in Trump’s own administration, including his then-attorney general, Bill Barr, told Trump his statements about the “stolen” election were “bull—-.”",
+     "entail": 0.0020179988244393644,
+     "contradict": 0.0043221500178789235,
+     "sim": 0.36460583057839585
+    }
+   ],
+   "fcSim": 0.5037171402211916,
+   "fcLink": {
+    "fwd": 0.0018741020715421928,
+    "back": 0.0006969394527381427
+   }
+  },
+  {
+   "support": 0.001757826921591691,
+   "refute": 0.14463608299163883,
+   "stance": "neutral",
+   "quote": "1 told the Associated Press that “to date, we have not seen fraud on a scale that could have affected a different outcome in the election.”",
+   "quoteProb": 0.19174004285326005,
+   "supQuote": "If we have 213.8 million registered voters in the US and 66.2% of all voters voted in the 2020 election, that equals 141.5 voters who voted in the 2020 election (Binney shows 140 million which is materially the same).",
+   "refQuote": "1 told the Associated Press that “to date, we have not seen fraud on a scale that could have affected a different outcome in the election.”",
+   "read": true,
+   "aid": "A14",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Flawed Calculation Behind False Claim of Fraudulent Votes",
+   "url": "https://www.factcheck.org/2020/12/flawed-calculation-behind-false-claim-of-fraudulent-votes/",
+   "date": "2020-12-20T00:00:00Z",
+   "words": 587,
+   "maxSim": 0.4785829012816248,
+   "rating": "False",
+   "claimText": "\"‘Simple Math’ Shows Biden Claims 13 MILLION More Votes Than There Were Eligible Voters Who Voted in 2020 Election\"",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "1 told the Associated Press that “to date, we have not seen fraud on a scale that could have affected a different outcome in the election.”",
+     "entail": 0.0004409168758544342,
+     "contradict": 0.9818908179274564,
+     "sim": 0.4785829012816248
+    },
+    {
+     "text": "Quick Take President Donald Trump and tens of thousands of others have shared a false claim on social media that there were “13 MILLION” more votes cast in the 2020 election than eligible voters who participated.",
+     "entail": 0.004311614414786022,
+     "contradict": 0.025778330715405615,
+     "sim": 0.458686020171065
+    },
+    {
+     "text": "Flawed Calculation Behind False Claim of Fraudulent Votes",
+     "entail": 0.004140033447666702,
+     "contradict": 0.05962009427511483,
+     "sim": 0.4350350909751334
+    },
+    {
+     "text": "If we have 213.8 million registered voters in the US and 66.2% of all voters voted in the 2020 election, that equals 141.5 voters who voted in the 2020 election (Binney shows 140 million which is materially the same).",
+     "entail": 0.005011391032608483,
+     "contradict": 0.05939281200979389,
+     "sim": 0.43095856832960694
+    },
+    {
+     "text": "Premised on a tweet from a former intelligence official named Bill Binney, the Gateway Pundit story cites a Washington Post story that reported that an estimated 66.2% of the voting-eligible population participated in the 2020 election — the highest since 1900.",
+     "entail": 0.0031225061627365904,
+     "contradict": 0.06366904532406625,
+     "sim": 0.4177193255269423
+    },
+    {
+     "text": "“REVEALED: ‘Simple Math’ Shows Biden Claims 13 MILLION More Votes Than There Were Eligible Voters Who Voted in 2020 Election,” its headline reads.",
+     "entail": 0.0038092902143847113,
+     "contradict": 0.012890532981526707,
+     "sim": 0.4096208383291811
+    },
+    {
+     "text": "Full Story In the latest of an unrelenting series of falsehoods on social media about the presidential election, a viral story is erroneously claiming that there were “13 MILLION” more votes counted in the election than the number of eligible voters who participated.",
+     "entail": 0.006526279397811083,
+     "contradict": 0.023527776671765203,
+     "sim": 0.3754034382105532
+    }
+   ],
+   "fcSim": 0.40597841540705526,
+   "fcLink": {
+    "fwd": 0.00618679718848388,
+    "back": 0.0004706447669860022
+   }
+  },
+  {
+   "support": 0.003686128478708499,
+   "refute": 0.00030057270874574735,
+   "stance": "neutral",
+   "quote": "Claim checked: \"The 2020 presidential election was 'rigged'\" — Donald Trump, social media users.",
+   "quoteProb": 0.004851671767815813,
+   "supQuote": "Claim checked: \"The 2020 presidential election was 'rigged'\" — Donald Trump, social media users.",
+   "refQuote": "Claim checked: \"The 2020 presidential election was 'rigged'\" — Donald Trump, social media users.",
+   "read": false,
+   "aid": "A25",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Fact check: Donald Trump persists with false claim about 2020 results",
+   "url": "https://www.usatoday.com/story/news/factcheck/2022/01/06/fact-check-donald-trump-2020-election-results/9115875002/",
+   "date": "2022-01-06T20:45:43Z",
+   "words": 0,
+   "maxSim": 0.5524347632583997,
+   "rating": "False",
+   "claimText": "The 2020 presidential election was 'rigged'",
+   "fcValue": -1,
+   "fcDirection": 1,
+   "allSents": [
+    {
+     "text": "Claim checked: \"The 2020 presidential election was 'rigged'\" — Donald Trump, social media users.",
+     "entail": 0.0067268275447360795,
+     "contradict": 0.0009078362851279032,
+     "sim": 0.5524347632583997
+    },
+    {
+     "text": "Fact check: Donald Trump persists with false claim about 2020 results.",
+     "entail": 0.0016808254838416095,
+     "contradict": 0.009863320713588542,
+     "sim": 0.36576581430066846
+    }
+   ],
+   "fcSim": 0.607981281519727,
+   "fcLink": {
+    "fwd": 0.012828257526015937,
+    "back": 0.5101224203816327
+   }
+  },
+  {
+   "support": 0.0016643377435429187,
+   "refute": 0.01570963218515102,
+   "stance": "neutral",
+   "quote": "Analysis | President Trump's false claims of vote fraud: A chronology.",
+   "quoteProb": 0.020946176246868026,
+   "supQuote": "Analysis | President Trump's false claims of vote fraud: A chronology.",
+   "refQuote": "Analysis | President Trump's false claims of vote fraud: A chronology.",
+   "read": false,
+   "aid": "A39",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "The Washington Post",
+   "title": "Analysis | President Trump's false claims of vote fraud: A chronology",
+   "url": "https://www.washingtonpost.com/politics/2020/11/05/president-trumps-false-claims-vote-fraud-chronology/",
+   "date": "2020-11-04T00:00:00Z",
+   "words": 0,
+   "maxSim": 0.4880971513218211,
+   "rating": "Four Pinocchios",
+   "claimText": "“We have claimed, for Electoral Vote purposes, the Commonwealth of Pennsylvania (which won’t allow legal observers) the State of Georgia, and the State of North Carolina, each one of which has a BIG Trump lead. Additionally, we hereby claim the State of Michigan if, in fact,..... .....there was a large number of secretly dumped ballots as has been widely reported!”",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Analysis | President Trump's false claims of vote fraud: A chronology.",
+     "entail": 0.005451126730511543,
+     "contradict": 0.09227776422487156,
+     "sim": 0.4880971513218211
+    },
+    {
+     "text": "Additionally, we hereby claim the State of Michigan if, in fact,..... .....there was a large number of secretly dumped ballots as has been widely reported!”\" — Donald Trump.",
+     "entail": 0.010820403374979273,
+     "contradict": 0.19630120656786304,
+     "sim": 0.34477266577456017
+    }
+   ],
+   "fcSim": 0.36341368652705436,
+   "fcLink": {
+    "fwd": 0.005308814673814889,
+    "back": 0.0005723356598259752
+   }
+  },
+  {
+   "support": 0.014051395077926214,
+   "refute": 0.22238772475656515,
+   "stance": "neutral",
+   "quote": "There is currently no evidence of electoral fraud in the 2020 election.",
+   "quoteProb": 0.2334349283968106,
+   "supQuote": "Mr Basham also alleges that the only reason the results of the vote went against his think tank’s polling which predicted a Trump victory, was because of voter fraud and describes a “mountain of evidence, direct and circumstantial, of widespread ballot fraud”.",
+   "refQuote": "There is currently no evidence of electoral fraud in the 2020 election.",
+   "read": true,
+   "aid": "A9",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Express opinion piece wrong to allege evidence of widespread voter ...",
+   "url": "https://fullfact.org/news/express-trump-election-voter-fraud/",
+   "date": "2020-11-09T00:00:00Z",
+   "words": 618,
+   "maxSim": 0.5265156672421162,
+   "rating": "There is no evidence of widespread fraudulent ballots in the US election. It is correct that the predictions of many pollsters were found to be inaccurate.",
+   "claimText": "If you count the ballot fraud in the US election, most pollsters clearly failed. If you don’t include the fraudulent ballots, most pollsters failed on a spectacular scale.",
+   "fcValue": -0.6,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Mr Trump and his supporters have made multiple allegations of voter fraud and insisted that he won the election.",
+     "entail": 0.011358298415987757,
+     "contradict": 0.022037603364253103,
+     "sim": 0.5265156672421162
+    },
+    {
+     "text": "This is not illogical, as 2020 is believed to have had the highest voter turnout for a US election since 1900, with preliminary figures suggesting 66% of the electorate voted.",
+     "entail": 0.0014898520933031467,
+     "contradict": 0.5406788269179192,
+     "sim": 0.5250047298400451
+    },
+    {
+     "text": "Mr Basham also alleges that the only reason the results of the vote went against his think tank’s polling which predicted a Trump victory, was because of voter fraud and describes a “mountain of evidence, direct and circumstantial, of widespread ballot fraud”.",
+     "entail": 0.023805660632643538,
+     "contradict": 0.009882374897450032,
+     "sim": 0.5130272255198625
+    },
+    {
+     "text": "At the weekend, The Express published a comment piece alleging evidence of widespread ballot fraud in the US election.",
+     "entail": 0.02240878067069021,
+     "contradict": 0.01639115330442132,
+     "sim": 0.4989484240974089
+    },
+    {
+     "text": "There is currently no evidence of electoral fraud in the 2020 election.",
+     "entail": 0.00026717503939703314,
+     "contradict": 0.9945228430942205,
+     "sim": 0.4904161588698758
+    },
+    {
+     "text": "(The Express seems to have added a note to this part of the article saying “We are yet to see the evidence of voter fraud”.)",
+     "entail": 0.0020468673680345984,
+     "contradict": 0.4236323769721116,
+     "sim": 0.48707572126328924
+    },
+    {
+     "text": "Already, there is a mountain of evidence, direct and circumstantial, of widespread ballot fraud.”",
+     "entail": 0.0035577099500338563,
+     "contradict": 0.0029138291901554727,
+     "sim": 0.48669240846919076
+    }
+   ],
+   "fcSim": 0.49682059315436233,
+   "fcLink": {
+    "fwd": 0.017657439850996038,
+    "back": 0.1465224543355701
+   }
+  },
+  {
+   "support": 0.019719394235762893,
+   "refute": 0.08077860924048741,
+   "stance": "neutral",
+   "quote": "“Gowdy: We need to avoid broad claims of voter fraud.”",
+   "quoteProb": 0.08150058779642719,
+   "supQuote": "Quick Take A viral Facebook post falsely attributes claims of widespread voter fraud and “treasonous acts” during the 2020 election to former Rep.",
+   "refQuote": "“Gowdy: We need to avoid broad claims of voter fraud.”",
+   "read": true,
+   "aid": "A47",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Viral Quote About Elections Misattributed to Trey Gowdy",
+   "url": "https://www.factcheck.org/2021/05/viral-quote-about-elections-misattributed-to-trey-gowdy/",
+   "date": "2020-12-19T00:00:00Z",
+   "words": 775,
+   "maxSim": 0.688245492648199,
+   "rating": "False",
+   "claimText": "Trey Gowdy said, \"We are not talking about fraudulent voting acts. What we are talking about is TREASON!\"",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Quick Take A viral Facebook post falsely attributes claims of widespread voter fraud and “treasonous acts” during the 2020 election to former Rep.",
+     "entail": 0.02534518922817224,
+     "contradict": 0.08791872638370969,
+     "sim": 0.688245492648199
+    },
+    {
+     "text": "But a viral post on Facebook, which uses a photo of Gowdy, falsely attributes claims about voter fraud in 2020 to the former South Carolina congressman, who served from 2011 until Jan.",
+     "entail": 0.004441036574023085,
+     "contradict": 0.032501055617041266,
+     "sim": 0.5239799704207593
+    },
+    {
+     "text": "“Trump’s unsubstantiated claims of voter fraud grow louder and less credible.”",
+     "entail": 0.0029830842278398997,
+     "contradict": 0.13660992231394542,
+     "sim": 0.46065660474770365
+    },
+    {
+     "text": "“Gowdy: We need to avoid broad claims of voter fraud.”",
+     "entail": 0.001333208719154605,
+     "contradict": 0.6698386988853119,
+     "sim": 0.45650158818774733
+    },
+    {
+     "text": "“MyPillow CEO’s Video Rehashes Debunked Election Fraud Claims.”",
+     "entail": 0.0035912824722138456,
+     "contradict": 0.1390303671098778,
+     "sim": 0.44605791730767336
+    },
+    {
+     "text": "“MyPillow CEO’s Video Rehashes Debunked Election Fraud Claims.”",
+     "entail": 0.0035912824722138456,
+     "contradict": 0.1390303671098778,
+     "sim": 0.44605791730767336
+    },
+    {
+     "text": "“Trey Gowdy says those alleging voter fraud have a ‘responsibility to prove it.’” Fox News.",
+     "entail": 0.001572318276273343,
+     "contradict": 0.1520167668176516,
+     "sim": 0.43565827647959676
+    }
+   ],
+   "fcSim": 0.3491627355125879,
+   "fcLink": {
+    "fwd": 0.00024067015730922748,
+    "back": 0.000114428408723556
+   }
+  },
+  {
+   "support": 0.00023323263662178263,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The FBI has located documents which detail alarming allegations related to the 2020 U.S. election, including allegations of interference by the CCP.I have immediately declassified the material and turned the documents over to the Chairman Grassley for further review. pic.twitter.com/sBVNUgN2BJ",
+   "quoteProb": 0.0003109768488290435,
+   "supQuote": "The FBI has located documents which detail alarming allegations related to the 2020 U.S. election, including allegations of interference by the CCP.I have immediately declassified the material and turned the documents over to the Chairman Grassley for further review. pic.twitter.com/sBVNUgN2BJ",
+   "refQuote": "The FBI has located documents which detail alarming allegations related to the 2020 U.S. election, including allegations of interference by the CCP.I have immediately declassified the material and turned the documents over to the Chairman Grassley for further review. pic.twitter.com/sBVNUgN2BJ",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@FBIDirectorKash: The FBI has located documents which detail alarming allegations related to the 2020 U.S. …",
+   "url": "https://x.com/FBIDirectorKash/status/1934797478609477704",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.37738696203476463,
+   "allSents": [
+    {
+     "text": "The FBI has located documents which detail alarming allegations related to the 2020 U.S. election, including allegations of interference by the CCP.I have immediately declassified the material and turned the documents over to the Chairman Grassley for further review. pic.twitter.com/sBVNUgN2BJ",
+     "entail": 0.0014064629781082507,
+     "contradict": 0.4596763212619958,
+     "sim": 0.37738696203476463
+    }
+   ]
+  },
+  {
+   "support": 0.00044756294319947673,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "I think US election is not about Republicans vs Democrats but urban vs rural. [removed]",
+   "quoteProb": 0.0005967505909326357,
+   "supQuote": "I think US election is not about Republicans vs Democrats but urban vs rural. [removed]",
+   "refQuote": "I think US election is not about Republicans vs Democrats but urban vs rural. [removed]",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/news",
+   "title": "I think US election is not about Republicans vs Democrats but urban vs rural",
+   "url": "https://www.reddit.com/r/news/comments/1xmzah6/i_think_us_election_is_not_about_republicans_vs/",
+   "date": "2026-11-03T17:30:49.000Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.33744859282748363,
+   "allSents": [
+    {
+     "text": "I think US election is not about Republicans vs Democrats but urban vs rural. [removed]",
+     "entail": 0.005577317892520049,
+     "contradict": 0.5539645643336918,
+     "sim": 0.33744859282748363
+    }
+   ]
+  },
+  {
+   "support": 0.0011348958831699217,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Hacker trying to breach US Federal Election Commission system, email shows.",
+   "quoteProb": 0.001513194510893229,
+   "supQuote": "Hacker trying to breach US Federal Election Commission system, email shows.",
+   "refQuote": "Hacker trying to breach US Federal Election Commission system, email shows.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/news",
+   "title": "Hacker trying to breach US Federal Election Commission system, email shows",
+   "url": "https://www.reddit.com/r/news/comments/1xh1dqv/hacker_trying_to_breach_us_federal_election/",
+   "date": "2026-10-27T18:58:23.000Z",
+   "score": 8834,
+   "numComments": 240,
+   "words": 0,
+   "maxSim": 0.38795192540629464,
+   "allSents": [
+    {
+     "text": "Hacker trying to breach US Federal Election Commission system, email shows.",
+     "entail": 0.006021676914587771,
+     "contradict": 0.331399523376377,
+     "sim": 0.38795192540629464
+    }
+   ]
+  },
+  {
+   "support": 0.0012206370962796575,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "He is stealing the October 25 election - \"We're done looking the other way\".",
+   "quoteProb": 0.0016275161283728769,
+   "supQuote": "He is stealing the October 25 election - \"We're done looking the other way\".",
+   "refQuote": "He is stealing the October 25 election - \"We're done looking the other way\".",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/news",
+   "title": "Rep. Joe Wilson: the US must back Serbia's student movement against Vučić. He is stealing the October 25 election - \"We're done looking the other way\"",
+   "url": "https://www.reddit.com/r/news/comments/1wzw4od/rep_joe_wilson_the_us_must_back_serbias_student/",
+   "date": "2026-10-07T13:10:28.000Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.3746087211883102,
+   "allSents": [
+    {
+     "text": "He is stealing the October 25 election - \"We're done looking the other way\".",
+     "entail": 0.00763490696339341,
+     "contradict": 0.06941259851464862,
+     "sim": 0.3746087211883102
+    }
+   ]
+  }
+ ]
+}

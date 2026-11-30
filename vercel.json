@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "server.js": {
+      "maxDuration": 300,
+      "includeFiles": "{node_modules/onnxruntime-node/package.json,node_modules/onnxruntime-node/dist/**,node_modules/onnxruntime-node/lib/**,node_modules/onnxruntime-node/bin/napi-v6/linux/x64/**,node_modules/onnxruntime-common/**}",
+      "excludeFiles": "{node_modules/onnxruntime-web/**,node_modules/@huggingface/transformers/.cache/**,eval/**,public/**}"
+    }
+  }
+}

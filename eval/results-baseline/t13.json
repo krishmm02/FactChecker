@@ -1,0 +1,2141 @@
+{
+ "id": "t13",
+ "claim": "Did Liz Truss resign as UK prime minister after 45 days?",
+ "label": true,
+ "ms": 868156,
+ "verdict": "MIXED",
+ "truth_score": 43,
+ "confidence": 50,
+ "counts": {
+  "read": 31,
+  "words": 20375,
+  "sentences": 167,
+  "supports": 5,
+  "refutes": 9,
+  "neutral": 34
+ },
+ "statement": "Liz Truss resigned as UK prime minister after 45 days",
+ "units": [
+  {
+   "support": 0.0005906384122479466,
+   "refute": 0.0003445736766919912,
+   "stance": "neutral",
+   "quote": "Liz Truss does not get a special ex-PM pension of £125,000.",
+   "quoteProb": 0.0007875178829972622,
+   "read": false,
+   "aid": "A34",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Liz Truss does not get a special ex-PM pension of £125,000",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LTlJIaHBpMG1Nbk9wenVoMUtZTno4QWlab180bURLY2FsYmtLVzh2QnpOYVoyQjItSkdadG9SZmRIVG9TMFJ3WFU0cWVtSDdBYnJLblhxbzUxUE1pZVpBNUxCME1sUQ?oc=5",
+   "date": "Thu, 21 Dec 2023 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.47220662347110054,
+   "allSents": [
+    {
+     "text": "Liz Truss does not get a special ex-PM pension of £125,000.",
+     "entail": 0.0016005845390453157,
+     "contradict": 0.0026400763258151183,
+     "sim": 0.47220662347110054
+    }
+   ]
+  },
+  {
+   "support": 0.00018330802696298412,
+   "refute": 0.01756361840970354,
+   "stance": "neutral",
+   "quote": "SNP's claim that Liz Truss’s government cost UK economy £30bn is not reliable.",
+   "quoteProb": 0.02341815787960472,
+   "read": false,
+   "aid": "A33",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "SNP's claim that Liz Truss’s government cost UK economy £30bn is not reliable",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBucDh0V0ZhOWdhRWJsRzRtTTRJM0Q3aTN3R2dDQmVrOXp6dkpaT3R5ZVF5aHhwRXd1akNta0N3bjRWVW9OSDNPMVNRdjh5andGcUNvN1ZaNmhDREQyc0QwdmV3?oc=5",
+   "date": "Wed, 15 Feb 2023 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.47269968002886575,
+   "allSents": [
+    {
+     "text": "SNP's claim that Liz Truss’s government cost UK economy £30bn is not reliable.",
+     "entail": 0.0004953323937934403,
+     "contradict": 0.13331100606366664,
+     "sim": 0.47269968002886575
+    }
+   ]
+  },
+  {
+   "support": 0.00015732577931480826,
+   "refute": 0.0005226833806523327,
+   "stance": "neutral",
+   "quote": "Liz Truss Resigns but Larry the Cat Abides.",
+   "quoteProb": 0.0006969111742031102,
+   "read": false,
+   "aid": "A29",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Liz Truss Resigns but Larry the Cat Abides",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY2puNFl6ZDdfMWplU0swNU03Z1E3cDZMYzlFUUlmVzR3SFNmMHBSNS1BR1o0SXlqcFRuQnBFYk1jNTFfYWQtaVhBR3UwaDNGc2VDcm9uaU5yV1dUMTF5dXRVVjBqS3UtVEJ5TnZzUFpKUk4xdnc3aFlWWFBsaTVGWUltMVIzaHdUbjlBRFZpdXZlUFBFMWxj?oc=5",
+   "date": "Thu, 20 Oct 2022 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5036772300695673,
+   "allSents": [
+    {
+     "text": "Liz Truss Resigns but Larry the Cat Abides.",
+     "entail": 0.00036046590474792163,
+     "contradict": 0.0024985692294918725,
+     "sim": 0.5036772300695673
+    }
+   ]
+  },
+  {
+   "support": 0.0017086902897420534,
+   "refute": 0.0004523570562381281,
+   "stance": "neutral",
+   "quote": "Liz Truss is not entitled to a ‘£125k per year ex PM pension for life’.",
+   "quoteProb": 0.0022782537196560713,
+   "read": false,
+   "aid": "A32",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Liz Truss is not entitled to a ‘£125k per year ex PM pension for life’",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94UlpIM0E3YXp5RW9BQkhEY0VyOU5qeFYxWV8zSU1KWG1iY2lkQ0dJYTNTU25hdm13U3QtRVBFX1FLZllTYWswczlEb3ZoZEtfTS1oQThOcjgtMDBMa202WjRzdzlfdExPTFFaOG9R?oc=5",
+   "date": "Thu, 15 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4799840170869238,
+   "allSents": [
+    {
+     "text": "Liz Truss is not entitled to a ‘£125k per year ex PM pension for life’.",
+     "entail": 0.004430331174876065,
+     "contradict": 0.003016517253805194,
+     "sim": 0.4799840170869238
+    }
+   ]
+  },
+  {
+   "support": 0.015816359544150692,
+   "refute": 0.07678384942913302,
+   "stance": "neutral",
+   "quote": "Mary Elizabeth Truss (born 26 July 1975) is a British politician who was Prime Minister of the United Kingdom and Leader of the Conservative Party from September to October 2022.",
+   "quoteProb": 0.09329475283701186,
+   "read": true,
+   "aid": "A21",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Liz Truss",
+   "url": "https://en.wikipedia.org/wiki/Liz_Truss",
+   "date": "",
+   "words": 240,
+   "maxSim": 0.5950456546406819,
+   "allSents": [
+    {
+     "text": "Mary Elizabeth Truss (born 26 July 1975) is a British politician who was Prime Minister of the United Kingdom and Leader of the Conservative Party from September to October 2022.",
+     "entail": 0.014684864872972336,
+     "contradict": 0.15989214875716676,
+     "sim": 0.5950456546406819
+    },
+    {
+     "text": "Liz Truss",
+     "entail": 0.0007158757754463054,
+     "contradict": 0.09186690430351978,
+     "sim": 0.5089911532736355
+    },
+    {
+     "text": "On her fiftieth day in office, she stepped down amid a government crisis, making her the shortest-serving prime minister in British history.",
+     "entail": 0.05822952848162454,
+     "contradict": 0.008144082060076569,
+     "sim": 0.40195398712914326
+    },
+    {
+     "text": "Truss was Parliamentary Under-Secretary of State for Childcare and Education from 2012 to 2014 before Cameron appointed her Secretary of State for Environment, Food and Rural Affairs in a cabinet reshuffle.",
+     "entail": 0.0005723003955273419,
+     "contradict": 0.980218791291552,
+     "sim": 0.3998556060097725
+    },
+    {
+     "text": "The member of Parliament (MP) for South West Norfolk from 2010 to 2024, Truss held various Cabinet positions under three prime ministers – David Cameron, Theresa May and Boris Johnson – lastly as foreign secretary from 2021 to 2022.",
+     "entail": 0.0007324862449064835,
+     "contradict": 0.9168823543072225,
+     "sim": 0.38699731108827834
+    },
+    {
+     "text": "Truss studied philosophy, politics and economics at Merton College, Oxford, and was the president of the Oxford University Liberal Democrats.",
+     "entail": 0.00008471138947480368,
+     "contradict": 0.9771693089328077,
+     "sim": 0.34793413841555393
+    },
+    {
+     "text": "Truss co-founded the Free Enterprise Group of Conservative MPs and wrote or co-wrote a number of papers and books, including After the Coalition and Britannia Unchained.",
+     "entail": 0.00006620083408678773,
+     "contradict": 0.9929406859116013,
+     "sim": 0.33199517513187876
+    }
+   ]
+  },
+  {
+   "support": 0.7270851111695291,
+   "refute": 0.09316812373206318,
+   "stance": "supports",
+   "quote": "Truss announced her resignation as prime minister on 20 October 2022 having served just 49 days in office, the shortest tenure in British history, before the lettuce had wilted.",
+   "quoteProb": 0.9504369040693592,
+   "read": true,
+   "aid": "A15",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "Liz Truss lettuce",
+   "url": "https://en.wikipedia.org/wiki/Liz_Truss_lettuce",
+   "date": "",
+   "words": 143,
+   "maxSim": 0.6824328144880071,
+   "allSents": [
+    {
+     "text": "Truss announced her resignation as prime minister on 20 October 2022 having served just 49 days in office, the shortest tenure in British history, before the lettuce had wilted.",
+     "entail": 0.9504369040693592,
+     "contradict": 0.0037283543737106216,
+     "sim": 0.6824328144880071
+    },
+    {
+     "text": "On 14 October 2022, British tabloid newspaper the Daily Star began a livestream of an iceberg lettuce next to a framed photograph of Liz Truss, who had been appointed prime minister of the United Kingdom the previous month.",
+     "entail": 0.008138899133924073,
+     "contradict": 0.48736631242334943,
+     "sim": 0.4812238005675784
+    },
+    {
+     "text": "This act followed an opinion piece in The Economist that compared the expected brevity of Truss' premiership to the shelf life of a head of lettuce, with the October 2022 United Kingdom government crisis occurring weeks into her tenure and leading many political commentators to opine that Truss' resignation was imminent.",
+     "entail": 0.11484883182070876,
+     "contradict": 0.11246395426033255,
+     "sim": 0.4737972084528803
+    },
+    {
+     "text": "Liz Truss lettuce",
+     "entail": 0.0005825304326970054,
+     "contradict": 0.9627298697127706,
+     "sim": 0.44314927108227686
+    }
+   ]
+  },
+  {
+   "support": 0.00007261459983396262,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Liz Truss introduced ridiculous ideological economic policies that caused a bond market revolt.",
+   "quoteProb": 0.00007969056730235531,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Trump exempts phones, computers, chips from ‘reciprocal’ tariffs”",
+   "url": "https://news.ycombinator.com/item?id=43671024",
+   "date": "2025-04-13T08:12:23Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4027454716109735,
+   "allSents": [
+    {
+     "text": "Liz Truss introduced ridiculous ideological economic policies that caused a bond market revolt.",
+     "entail": 0.0002714640180097771,
+     "contradict": 0.3156513459730355,
+     "sim": 0.4027454716109735
+    },
+    {
+     "text": "The prime minister in the UK is regularly kicked out by their party, and it's the same in most parliamentary systems.",
+     "entail": 0.0003610850764393954,
+     "contradict": 0.002347125823100848,
+     "sim": 0.34980915931897627
+    }
+   ]
+  },
+  {
+   "support": 0.00038591613833467947,
+   "refute": 0.4647948294113583,
+   "stance": "refutes",
+   "quote": "Let’s face it, that’s not quite the landslide she would […] Liz Truss beats Sunak in leadership battle, to be next UK PM Truss, who succeeds Boris Johnson, will be the third woman Prime Minister of the United Kingdom after Margaret Thatcher and Theresa May, all of from her Conservative Party.",
+   "quoteProb": 0.46876888188350185,
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Telangana Today",
+   "title": "\"liz-truss\"",
+   "url": "https://telanganatoday.com/tag/liz-truss",
+   "date": "Sun, 01 Nov 2026 16:01:00 GMT",
+   "words": 423,
+   "maxSim": 0.5628453044940797,
+   "allSents": [
+    {
+     "text": "Let’s face it, that’s not quite the landslide she would […] Liz Truss beats Sunak in leadership battle, to be next UK PM Truss, who succeeds Boris Johnson, will be the third woman Prime Minister of the United Kingdom after Margaret Thatcher and Theresa May, all of from her Conservative Party.",
+     "entail": 0.00011701275300377875,
+     "contradict": 0.9844962357224637,
+     "sim": 0.5628453044940797
+    },
+    {
+     "text": "Opinion: Truss has her task cut out By Ajay Gokul Britain will now have a new Prime Minister.",
+     "entail": 0.0003605981191319228,
+     "contradict": 0.981669354338206,
+     "sim": 0.55839873985887
+    },
+    {
+     "text": "The British Foreign Secretary Liz Truss has also cut short her trip to a G20 meeting in Indonesia to return to London, CNN quoted Britain’s PA news agency as reporting on Thursday. […]",
+     "entail": 0.00022862873605176805,
+     "contradict": 0.9881614463144895,
+     "sim": 0.5228331279988703
+    },
+    {
+     "text": "\"liz-truss\"",
+     "entail": 0.0008503186659027318,
+     "contradict": 0.022770615309099285,
+     "sim": 0.47299671084230777
+    },
+    {
+     "text": "Six gruelling weeks of the Conservative party’s leadership race ended Monday afternoon with Liz Truss declared the winner.",
+     "entail": 0.00016885503956194553,
+     "contradict": 0.9961299348532753,
+     "sim": 0.3965851786013074
+    },
+    {
+     "text": "Michael Gove, who was dramatically sacked as Levelling Up Secretary by Johnson after he […] British PM Boris Johnson agrees to step down after several ministers resign London: After more than 50 government ministers or aides of British Prime Minister Boris Johnson resigned on Thursday, he agreed to step down.",
+     "entail": 0.0016277405990759008,
+     "contradict": 0.91854063223828,
+     "sim": 0.36080550956200647
+    }
+   ]
+  },
+  {
+   "support": 0.00048036704861442443,
+   "refute": 0.6208407717862361,
+   "stance": "refutes",
+   "quote": "This week, in the UK, Britain's Prime Minister, Liz Truss has ...",
+   "quoteProb": 0.8274859279584991,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TRT World",
+   "title": "Liz Truss quits, but UK's political and economic turmoil persists",
+   "url": "https://www.trtworld.com/video/12774790",
+   "date": "Sat, 22 Oct 2022 04:24:00 GMT",
+   "words": 0,
+   "maxSim": 0.6696449813094034,
+   "allSents": [
+    {
+     "text": "This week, in the UK, Britain's Prime Minister, Liz Truss has ...",
+     "entail": 0.00032047208329753,
+     "contradict": 0.9943952291189079,
+     "sim": 0.6696449813094034
+    },
+    {
+     "text": "Liz Truss quits, but UK's political and economic turmoil persists.",
+     "entail": 0.0005336653703867226,
+     "contradict": 0.0010910231351463828,
+     "sim": 0.6689323755703721
+    }
+   ]
+  },
+  {
+   "support": 0.020218025516668653,
+   "refute": 0.0300364821249656,
+   "stance": "neutral",
+   "quote": "Former UK Prime Minister Liz Truss claims Britain could have been launching several missions to Mars by 2040 if she had remained in office.",
+   "quoteProb": 0.039502356683561966,
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Former UK prime minister Liz Truss claims Britain could have been launching several missions to Mars",
+   "url": "https://www.msn.com/en-gb/news/other/former-uk-prime-minister-liz-truss-claims-britain-could-have-been-launching-several-missions-to-mars/vi-AA2gnjTM",
+   "date": "Thu, 29 Oct 2026 17:01:00 GMT",
+   "words": 0,
+   "maxSim": 0.5766177202917891,
+   "allSents": [
+    {
+     "text": "Former UK Prime Minister Liz Truss claims Britain could have been launching several missions to Mars by 2040 if she had remained in office.",
+     "entail": 0.03403147982636148,
+     "contradict": 0.07566645066081884,
+     "sim": 0.5766177202917891
+    },
+    {
+     "text": "Former UK prime minister Liz Truss claims Britain could have been launching several missions to Mars.",
+     "entail": 0.00024769299228811684,
+     "contradict": 0.0035420288174533086,
+     "sim": 0.5588067573957375
+    }
+   ]
+  },
+  {
+   "support": 0.26839255570127674,
+   "refute": 0.10167122725154853,
+   "stance": "neutral",
+   "quote": "Former Prime Minister Liz Truss has defended her fiscal plans, which saw her ousted as PM after 49 days.",
+   "quoteProb": 0.3578359871627421,
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express on MSN",
+   "title": "Liz Truss erupts at Andy Burnham as she defends her 'disaster' mini Budget",
+   "url": "https://www.msn.com/en-gb/news/other/liz-truss-erupts-at-andy-burnham-as-she-defends-her-disaster-mini-budget/ar-AA2g9AA4",
+   "date": "Tue, 27 Oct 2026 01:18:00 GMT",
+   "words": 0,
+   "maxSim": 0.7496870971789743,
+   "allSents": [
+    {
+     "text": "Former Prime Minister Liz Truss has defended her fiscal plans, which saw her ousted as PM after 49 days.",
+     "entail": 0.3578359871627421,
+     "contradict": 0.11776034098849812,
+     "sim": 0.7496870971789743
+    },
+    {
+     "text": "Liz Truss erupts at Andy Burnham as she defends her 'disaster' mini Budget.",
+     "entail": 0.0001599483745153292,
+     "contradict": 0.9864891512626838,
+     "sim": 0.43624058996665416
+    }
+   ]
+  },
+  {
+   "support": 0.0008013355181637748,
+   "refute": 0.0009889929197913197,
+   "stance": "neutral",
+   "quote": "British Prime Minister Keir Starmer has resigned as the U.K. confronts an extended period of economic and political turmoil.British Prime Minister Keir Starmer's statement outside No.",
+   "quoteProb": 0.0013186572263884262,
+   "read": true,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NBC News",
+   "title": "Britain’s revolving door of prime ministers",
+   "url": "https://www.nbcnews.com/world/united-kingdom/britains-revolving-door-prime-ministers-rcna351263",
+   "date": "Mon, 22 Jun 2026 15:00:00 GMT",
+   "words": 110,
+   "maxSim": 0.4363711042631129,
+   "allSents": [
+    {
+     "text": "British Prime Minister Keir Starmer has resigned as the U.K. confronts an extended period of economic and political turmoil.British Prime Minister Keir Starmer's statement outside No.",
+     "entail": 0.002742198042347646,
+     "contradict": 0.024164354557797363,
+     "sim": 0.4363711042631129
+    }
+   ]
+  },
+  {
+   "support": 0.0029597448613576283,
+   "refute": 0.138278948266679,
+   "stance": "neutral",
+   "quote": "Liz Truss says UK could have launched several Mars missions by 2040 if she had stayed PM.",
+   "quoteProb": 0.17536454595557877,
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Liz Truss says UK could have launched several Mars missions by 2040 if she had stayed PM",
+   "url": "https://www.msn.com/en-in/news/other/liz-truss-says-uk-could-have-launched-several-mars-missions-by-2040-if-she-had-stayed-pm/ar-AA2g5nto",
+   "date": "Mon, 26 Oct 2026 05:41:00 GMT",
+   "words": 0,
+   "maxSim": 0.4907375706677777,
+   "allSents": [
+    {
+     "text": "Former UK Prime Minister Liz Truss has claimed that Britain could have become a major space power, with multiple missions to Mars launched from the country by 2040, if she had been allowed to continue ...",
+     "entail": 0.001656924507573108,
+     "contradict": 0.11460171000312086,
+     "sim": 0.4907375706677777
+    },
+    {
+     "text": "Liz Truss says UK could have launched several Mars missions by 2040 if she had stayed PM.",
+     "entail": 0.007189056197969928,
+     "contradict": 0.9153642536840519,
+     "sim": 0.47747369265834616
+    }
+   ]
+  },
+  {
+   "support": 0.00018236951243454463,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Others leaving the Cabinet included David Lammy, who was deputy prime minister.",
+   "quoteProb": 0.0002014978794307048,
+   "read": true,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Hill",
+   "title": "Andy Burnham becomes the UK’s seventh prime minister in a decade after Starmer resigns",
+   "url": "https://thehill.com/policy/international/andy-burnham-uk-prime-minister/",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 983,
+   "maxSim": 0.38794692590999535,
+   "allSents": [
+    {
+     "text": "Andy Burnham becomes the UK’s seventh prime minister in a decade after Starmer resigns",
+     "entail": 0.0004973970784480913,
+     "contradict": 0.994852838768696,
+     "sim": 0.38794692590999535
+    },
+    {
+     "text": "Others leaving the Cabinet included David Lammy, who was deputy prime minister.",
+     "entail": 0.0008644250242103434,
+     "contradict": 0.5323646592333081,
+     "sim": 0.3815851645030417
+    }
+   ]
+  },
+  {
+   "support": 0.00009822754819135572,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Who’s to blame for the UK’s high turnover of prime ministers?.",
+   "quoteProb": 0.00013097006425514095,
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Atlantic Council",
+   "title": "Who’s to blame for the UK’s high turnover of prime ministers?",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON2U2WUpSVm1IMjNfZWxWLWJ3SnJZWmcwX21IT0x1ZTZtT1FIdW1tQTNHcWZYWElQZGJoTHFzZkltOGEtNUUyTUdnS0JPbk5BZGplUlprZHdhUnVmOFd2eHR2WXRzS2tobmZXQVJ2bU1BNjZrLTVpMHZBanE3VzlXLUFoX3FqU2xNN19sTzd0Z0pKa1I5a25iNGNscmZPa0FKQkhhbg?oc=5",
+   "date": "Mon, 22 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3577603362524382,
+   "allSents": [
+    {
+     "text": "Who’s to blame for the UK’s high turnover of prime ministers?.",
+     "entail": 0.0007936159216414591,
+     "contradict": 0.7437651330558507,
+     "sim": 0.3577603362524382
+    }
+   ]
+  },
+  {
+   "support": 0.0026983658375283742,
+   "refute": 0.9751343519349231,
+   "stance": "refutes",
+   "quote": "Liz Truss becomes UK prime minister after Boris Johnson's resignation",
+   "quoteProb": 0.9804740650626513,
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "6abc Action News",
+   "title": "Liz Truss becomes UK prime minister after Boris Johnson's resignation",
+   "url": "https://6abc.com/post/liz-truss-becomes-uk-prime-minister-after-boris-johnsons-resignation/12198995/?userab=kfsn_content_recs-582*variant_b_trending_kfsn-2513%2Ckabc_content_recs-577*variant_a_control-2480%2Cwls_content_recs-584*variant_b_trending_wls-2517%2Cwtvd_content_recs-585*variant_a_control_wtvd-2518%2Cktrk_content_recs-587*variant_a_control_ktrk-2522%2Cwpvi_content_recs-586*variant_b_trending_wpvi-2521%2Cotv_web_content_rec-539*variant_c_trending-2268%2Cotv_web_topic-580*variant_a_topic-2508%2Cfollow_abcnews_otv_on_google-654*variant_b_share_drop_down-3495%2Cotv_search_page_design_unification-546*variant_b_search_redesign-2300%2Cvertical_video_web-519*control-2163%2Cabcn_popular_reads_exp_followup-648*variant_a_control-3455%2Cotv_mobile_web_content_recs-639*variant_b_mobile_content_recs_enabled-3431%2Ckgo_content_recs-583*variant_b_trending_kgo-2515%2Cotvlink_abcnnav-576*variant_c_localnews-3316",
+   "date": "Sun, 06 Sep 2026 07:00:00 GMT",
+   "words": 747,
+   "maxSim": 0.7482976103021012,
+   "allSents": [
+    {
+     "text": "Liz Truss becomes UK prime minister after Boris Johnson's resignation",
+     "entail": 0.0004287871393927226,
+     "contradict": 0.9804740650626513,
+     "sim": 0.7482976103021012
+    },
+    {
+     "text": "LONDON -- Liz Truss became the prime minister of the United Kingdom on Tuesday, shortly after Boris Johnson formally resigned.Johnson, who had announced his intention to resign two months ago, formally stepped down during an audience with Britain's Queen Elizabeth II at Balmoral Castle in Scotland on Tuesday morning.",
+     "entail": 0.0034548920702402583,
+     "contradict": 0.9591152125517387,
+     "sim": 0.7457085801505806
+    },
+    {
+     "text": "It was the first time in the queen's 70-year reign that the ceremonial transfer of power was held at Balmoral, where she is vacationing, rather than at Buckingham Palace in London.Truss, 47, took office a day after the ruling Conservative Party selected her as its new leader, putting her in line to be confirmed as the U.K. prime minister without the need for a general election because the Conservatives wield a majority in the House of Commons.",
+     "entail": 0.00020901598539458096,
+     "contradict": 0.9943185965525679,
+     "sim": 0.5575878188049721
+    },
+    {
+     "text": "A short time later, Truss had her own audience with the 96-year-old queen and was formally asked to form a new government, according to a statement from Buckingham Palace.",
+     "entail": 0.00024991162621826617,
+     "contradict": 0.9815970809327934,
+     "sim": 0.3853777080912453
+    }
+   ]
+  },
+  {
+   "support": 0.0007526603547152531,
+   "refute": 0.005009372704404563,
+   "stance": "neutral",
+   "quote": "Keir Starmer has resigned as leader of the Labour party, and so in time as the UK’s prime minister.",
+   "quoteProb": 0.0066791636058727505,
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Conversation",
+   "title": "Keir Starmer resigns: can anyone survive as prime minister in today’s Britain?",
+   "url": "https://theconversation.com/keir-starmer-resigns-can-anyone-survive-as-prime-minister-in-todays-britain-275617",
+   "date": "Mon, 22 Jun 2026 07:00:00 GMT",
+   "words": 957,
+   "maxSim": 0.43863324060211056,
+   "allSents": [
+    {
+     "text": "Keir Starmer has resigned as leader of the Labour party, and so in time as the UK’s prime minister.",
+     "entail": 0.0019814732429919183,
+     "contradict": 0.1075362640642799,
+     "sim": 0.43863324060211056
+    },
+    {
+     "text": "Keir Starmer resigns: can anyone survive as prime minister in today’s Britain?",
+     "entail": 0.0020704917444381997,
+     "contradict": 0.08558170863237514,
+     "sim": 0.41090617805705504
+    }
+   ]
+  },
+  {
+   "support": 0.0006694876104418457,
+   "refute": 0.005009372704404563,
+   "stance": "neutral",
+   "quote": "Keir Starmer has resigned as leader of the Labour party, and so in time as the UK’s prime minister.",
+   "quoteProb": 0.0066791636058727505,
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Conversation",
+   "title": "Keir Starmer resigns: can anyone survive as prime minister in today’s Britain?",
+   "url": "https://theconversation.com/keir-starmer-resigns-can-anyone-survive-as-prime-minister-in-todays-britain-275617",
+   "date": "Mon, 22 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.43863324060211056,
+   "allSents": [
+    {
+     "text": "Keir Starmer has resigned as leader of the Labour party, and so in time as the UK’s prime minister.",
+     "entail": 0.0019814732429919183,
+     "contradict": 0.1075362640642799,
+     "sim": 0.43863324060211056
+    },
+    {
+     "text": "Keir Starmer resigns: can anyone survive as prime minister in today’s Britain?.",
+     "entail": 0.0011093820507230721,
+     "contradict": 0.03999634480892797,
+     "sim": 0.40202840763268277
+    }
+   ]
+  },
+  {
+   "support": 0.00012303431161295365,
+   "refute": 0.0027261421897831024,
+   "stance": "neutral",
+   "quote": "From Harold Wilson to Liz Truss – what the fates of former prime ministers can teach Keir Starmer.",
+   "quoteProb": 0.0036348562530441365,
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Conversation",
+   "title": "From Harold Wilson to Liz Truss – what the fates of former prime ministers can teach Keir Starmer",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTW92RGwyTmRWX0VnNlNVM2xzZW84eVNRVURGNHZmNWJEd0ZBYkVLMjBkNy1aaUtZRVlPa3dOUUJxU2c0MGFsVzdzMWRYNUhiMjdmTUFDd2syZkNoel9LQ3pRMFNXcVVXQVBnbENWUDhHaE5pNEw2WVZ2QXZ0bS1nU1U1alhFbFJLcjN6TXJNaWJraUJzbDNFUm9aUHlZdDFUcFlWbUtXR2hxUVVpQmFPREdmWFhFVUpYUnJaWHYtdV9ZUXp1QlZCTWNB?oc=5",
+   "date": "Tue, 17 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45383395244054425,
+   "allSents": [
+    {
+     "text": "From Harold Wilson to Liz Truss – what the fates of former prime ministers can teach Keir Starmer.",
+     "entail": 0.00037323367940010453,
+     "contradict": 0.03222966272797951,
+     "sim": 0.45383395244054425
+    }
+   ]
+  },
+  {
+   "support": 0.00004107826210143278,
+   "refute": 0.0523514756917411,
+   "stance": "neutral",
+   "quote": "Starmer to Truss: The UK’s six PMs over decade of political turmoil.",
+   "quoteProb": 0.06980196758898814,
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Independent",
+   "title": "Starmer to Truss: The UK’s six PMs over decade of political turmoil",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWFJzRUlrOXFQTXRMUnNvcU9odTRIajBaQzBKeGQyZVFHWkZqWkc5c1g1bUhHSHUtNFpUWk5RMmZkWUdyZUR3anlMZ0wzekhVUE9RSzE3ZjZ0aVROZEFQQU9kTVY4REVmTzlvY1JHZmtoSVFfc1FnR25DbEpDYVNBOW43NlBNRlAxWm9IY191cjdkb3ZRVlBBVEVHbW9BemlESWJTMGNaSjVWSll0YXBFamszWQ?oc=5",
+   "date": "Mon, 22 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4413819269141831,
+   "allSents": [
+    {
+     "text": "Starmer to Truss: The UK’s six PMs over decade of political turmoil.",
+     "entail": 0.00013558915248744016,
+     "contradict": 0.9793593608631258,
+     "sim": 0.4413819269141831
+    }
+   ]
+  },
+  {
+   "support": 0.7816074038595532,
+   "refute": 0.30870648481253493,
+   "stance": "supports",
+   "quote": "Liz Truss announced after just 44 days in No10 that she was quitting, becoming Britain’s shortest ever serving Prime Minister.",
+   "quoteProb": 0.9712661141923996,
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "London Evening",
+   "title": "Liz Truss resigns as Prime Minister with successor to be chosen within a week",
+   "url": "https://www.standard.co.uk/news/politics/liz-truss-prime-minister-resign-downing-street-b1034108.html?itm_source=Internal&itm_channel=section_banner&itm_campaign=breaking-news-ticker",
+   "date": "Thu, 20 Oct 2022 05:50:00 GMT",
+   "words": 595,
+   "maxSim": 0.8052882744541454,
+   "allSents": [
+    {
+     "text": "Liz Truss resigns as Prime Minister with successor to be chosen within a week",
+     "entail": 0.2126312728610139,
+     "contradict": 0.4095373551411087,
+     "sim": 0.8052882744541454
+    },
+    {
+     "text": "Liz Truss announced after just 44 days in No10 that she was quitting, becoming Britain’s shortest ever serving Prime Minister.",
+     "entail": 0.9712661141923996,
+     "contradict": 0.006213873826813534,
+     "sim": 0.7685538180102232
+    },
+    {
+     "text": "Speaking in Downing Street shortly after 1.30pm, she told the nation that she was resigning after an open revolt by Tory MPs against her chaotic and crisis-hit premiership.On an unprecedented day in British politics, Ms Truss said: “Given the situation, I cannot deliver the mandate on which I was elected by the Conservative Party.",
+     "entail": 0.004223988904611387,
+     "contradict": 0.0014628988264846555,
+     "sim": 0.5680531213888012
+    }
+   ]
+  },
+  {
+   "support": 0.00009090927072672689,
+   "refute": 0.3280302068732897,
+   "stance": "neutral",
+   "quote": "Keir Starmer to Liz Truss: The UK’s six prime ministers over decade of political turmoil.",
+   "quoteProb": 0.4373736091643863,
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Keir Starmer to Liz Truss: The UK’s six prime ministers over decade of political turmoil",
+   "url": "https://uk.news.yahoo.com/keir-starmer-liz-truss-uk-124617853.html",
+   "date": "Sun, 21 Jun 2026 22:46:00 GMT",
+   "words": 0,
+   "maxSim": 0.5560778487995196,
+   "allSents": [
+    {
+     "text": "Keir Starmer to Liz Truss: The UK’s six prime ministers over decade of political turmoil.",
+     "entail": 0.00016566964514120366,
+     "contradict": 0.9642427765199878,
+     "sim": 0.5560778487995196
+    }
+   ]
+  },
+  {
+   "support": 0.011487965414791102,
+   "refute": 0.0008259050666833793,
+   "stance": "neutral",
+   "quote": "10 Downing Street in September - could he come back now Liz Truss has resigned as Prime Minister and leader of the Conservative ...",
+   "quoteProb": 0.015047260378314954,
+   "read": false,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Star",
+   "title": "Can Boris Johnson come back as Prime Minister as Liz Truss resigns as leader of the Conservative Party?",
+   "url": "https://www.thestar.co.uk/read-this/can-boris-johnson-come-back-as-prime-minister-as-liz-truss-resigns-as-leader-of-the-conservative-party-3885161",
+   "date": "Thu, 20 Oct 2022 01:44:00 GMT",
+   "words": 0,
+   "maxSim": 0.6750928991444294,
+   "allSents": [
+    {
+     "text": "10 Downing Street in September - could he come back now Liz Truss has resigned as Prime Minister and leader of the Conservative ...",
+     "entail": 0.015047260378314954,
+     "contradict": 0.0009733471861763309,
+     "sim": 0.6750928991444294
+    },
+    {
+     "text": "Can Boris Johnson come back as Prime Minister as Liz Truss resigns as leader of the Conservative Party?.",
+     "entail": 0.001169484793901371,
+     "contradict": 0.002010839214077342,
+     "sim": 0.5424385378547758
+    }
+   ]
+  },
+  {
+   "support": 0.09243724381483162,
+   "refute": 0.7131273264710307,
+   "stance": "refutes",
+   "quote": "Liz Truss is enjoying a “well-deserved” break after becoming the shortest-serving prime minister in UK history, friends said today.Therese Coffey, a close ally of Truss who served as her deputy, said the former prime minister was with her family.",
+   "quoteProb": 0.7680337357279304,
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Huffington Post UK",
+   "title": "Liz Truss Is Enjoying A 'Well-Deserved' Break, Cabinet Minister Reveals",
+   "url": "https://www.huffingtonpost.co.uk/entry/liz-truss-is-enjoying-a-well-deserved-break-therese-coffey-reveals_uk_635b7db2e4b01c1b94e4d388?me9",
+   "date": "Fri, 28 Oct 2022 01:39:00 GMT",
+   "words": 348,
+   "maxSim": 0.677737897720557,
+   "allSents": [
+    {
+     "text": "Liz Truss is enjoying a “well-deserved” break after becoming the shortest-serving prime minister in UK history, friends said today.Therese Coffey, a close ally of Truss who served as her deputy, said the former prime minister was with her family.",
+     "entail": 0.0003846062860376597,
+     "contradict": 0.8939706684819511,
+     "sim": 0.677737897720557
+    },
+    {
+     "text": "Liz Truss Is Enjoying A 'Well-Deserved' Break, Cabinet Minister Reveals",
+     "entail": 0.00026716696881975445,
+     "contradict": 0.8870536180095286,
+     "sim": 0.6054706708476918
+    },
+    {
+     "text": "Truss announced her resignation last Thursday after just 44 days - making her the shortest-serving occupant of No.10 in British history.Coffey, who was made environment secretary by new PM Rishi Sunak, was asked on Sky News how Truss was faring.",
+     "entail": 0.1847986502853901,
+     "contradict": 0.15159976961521396,
+     "sim": 0.5329391026481373
+    },
+    {
+     "text": "I think she’s enjoying a well-deserved break.”The MP for South West Norfolk resigned last Thursday after a series of embarrassing U-turns and the sacking of her chancellor Kwasi Kwarteng.The pair had introduced a disastrous mini-budget that spooked markets, sent the pound plunging and sparked a mortgage rate shock.However, Coffey said she believed Truss did not owe the public an apology for the economic chaos.",
+     "entail": 0.0014554757162424227,
+     "contradict": 0.06755801263977186,
+     "sim": 0.4866372853464391
+    },
+    {
+     "text": "The book, by The Sun’s Harry Cole and Spectator’s James Heale, claims that Treasury chiefs warned Truss the UK risked plunging to the status of a “Third World country” unable to sell its debt on global bond markets, with the City “reduced to rubble”.According to the authors, Truss confessed privately that, despite her scepticism, “the problem is that the last time I ignored all these people they were right”.",
+     "entail": 0.00044504521052809754,
+     "contradict": 0.3251680924273473,
+     "sim": 0.3318862506680136
+    }
+   ]
+  },
+  {
+   "support": 0.0002505952518516283,
+   "refute": 0.6910776790155875,
+   "stance": "refutes",
+   "quote": "(Photo: Reuters)Liz Truss, who won the Conservative party leadership election on Monday, will become the 15th UK prime minister during the reign of head of state Queen Elizabeth II.The monarch will ask Truss to form a government on Tuesday, once Boris Johnson has formally tendered his resignation.Recommended StoriesWho Is Neil Mehta?",
+   "quoteProb": 0.8000580132027821,
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "From Winston Churchill to Liz Truss: List of Prime Ministers During Queen Elizabeth II's Reign",
+   "url": "https://www.news18.com/news/world/from-winston-churchill-to-liz-truss-list-of-prime-ministers-during-queen-elizabeth-iis-reign-5895355.html",
+   "date": "Mon, 05 Sep 2022 06:10:00 GMT",
+   "words": 336,
+   "maxSim": 0.6642752323610275,
+   "allSents": [
+    {
+     "text": "(Photo: Reuters)Liz Truss, who won the Conservative party leadership election on Monday, will become the 15th UK prime minister during the reign of head of state Queen Elizabeth II.The monarch will ask Truss to form a government on Tuesday, once Boris Johnson has formally tendered his resignation.Recommended StoriesWho Is Neil Mehta?",
+     "entail": 0.00030026406410768646,
+     "contradict": 0.9825695451845893,
+     "sim": 0.6642752323610275
+    },
+    {
+     "text": "From Winston Churchill to Liz Truss: List of Prime Ministers During Queen Elizabeth II's Reign",
+     "entail": 0.00015377651355857642,
+     "contradict": 0.9822133662683808,
+     "sim": 0.5312192184384832
+    }
+   ]
+  },
+  {
+   "support": 0.0013528365843270662,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "News buzz Pakistani Man's Take on 'Joris Bohnson' During TV Interview is Why UK PM ResignedLast Updated:July 26, 2022, 13:18 ISTIt should be noted that Indian-origin politician Rishi Sunak and Liz Truss are the final two candidates chosen to face off in the final voting.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Pakistani Citizen Bungled Up Boris Johnson’s Name in Interview.",
+   "quoteProb": 0.001597182073785156,
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Pakistani Man's Take on 'Joris Bohnson' During TV Interview is Why UK PM Resigned",
+   "url": "https://www.news18.com/news/buzz/pakistani-mans-take-on-joris-bohnson-during-tv-interview-is-why-uk-pm-resigned-5626171.html",
+   "date": "Tue, 26 Jul 2022 00:48:00 GMT",
+   "words": 539,
+   "maxSim": 0.397202538582691,
+   "allSents": [
+    {
+     "text": "All of what he said is actually eminently sensible.\"Johnson resigned as the Prime Minister of the UK earlier this month after ministers from his cabinet resigned collectively.",
+     "entail": 0.0022317322545947127,
+     "contradict": 0.9638629380223734,
+     "sim": 0.397202538582691
+    },
+    {
+     "text": "News buzz Pakistani Man's Take on 'Joris Bohnson' During TV Interview is Why UK PM ResignedLast Updated:July 26, 2022, 13:18 ISTIt should be noted that Indian-origin politician Rishi Sunak and Liz Truss are the final two candidates chosen to face off in the final voting.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Pakistani Citizen Bungled Up Boris Johnson’s Name in Interview.",
+     "entail": 0.007914207438251086,
+     "contradict": 0.0379641067802968,
+     "sim": 0.3706342018687771
+    },
+    {
+     "text": "It should be noted that Indian-origin politician Rishi Sunak and Liz Truss are the final two candidates chosen to face off in the final voting to become the next leader of the Conservative party.The video clip features a man speaking to what appears to be a Pakistani reporter, where he says that even if an Indian-origin politician becomes the Prime Minister of England how would it affect a common citizen of Pakistan.",
+     "entail": 0.00012028794514866096,
+     "contradict": 0.9948550775837243,
+     "sim": 0.3400489343335341
+    }
+   ]
+  },
+  {
+   "support": 0.00027602346193915503,
+   "refute": 0.00092914072895496,
+   "stance": "neutral",
+   "quote": "Speaking at the Conservative Political Action Conference, former prime minister Liz Truss said Labour will quickly \"tire\" of incoming Prime Minister Andy Burnham's premiership.",
+   "quoteProb": 0.0011031171227259837,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Metro",
+   "title": "Video: Former Prime Minister Liz Truss takes swipe at Andy Burnham",
+   "url": "https://metro.co.uk/video/former-prime-minister-liz-truss-takes-swipe-andy-burnham-3683041/",
+   "date": "Thu, 16 Jul 2026 17:32:00 GMT",
+   "words": 0,
+   "maxSim": 0.46096237698949716,
+   "allSents": [
+    {
+     "text": "Speaking at the Conservative Political Action Conference, former prime minister Liz Truss said Labour will quickly \"tire\" of incoming Prime Minister Andy Burnham's premiership.",
+     "entail": 0.0006816780183256988,
+     "contradict": 0.008079002273296968,
+     "sim": 0.46096237698949716
+    },
+    {
+     "text": "Video: Former Prime Minister Liz Truss takes swipe at Andy Burnham.",
+     "entail": 0.00039629377642738715,
+     "contradict": 0.004988908287533796,
+     "sim": 0.444487013440962
+    }
+   ]
+  },
+  {
+   "support": 0.0022245006982973903,
+   "refute": 0.029763567091260615,
+   "stance": "neutral",
+   "quote": "Since being booted out of office after just 49 days in 2022 and losing her seat at the 2024 general election, Truss has wasted no time in aligning herself with the MAGA right in America.",
+   "quoteProb": 0.03968475612168082,
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The London Economic",
+   "title": "Liz Truss attends Mar-a-Lago dinner on the night MAGA implodes",
+   "url": "https://www.thelondoneconomic.com/politics/liz-truss-visits-mar-a-lago-on-the-night-republicans-are-wiped-out-in-midterms-411333/",
+   "date": "Wed, 04 Nov 2026 07:04:00 GMT",
+   "words": 264,
+   "maxSim": 0.5119372687940562,
+   "allSents": [
+    {
+     "text": "Since being booted out of office after just 49 days in 2022 and losing her seat at the 2024 general election, Truss has wasted no time in aligning herself with the MAGA right in America.",
+     "entail": 0.004881089305710333,
+     "contradict": 0.12949511109768724,
+     "sim": 0.5119372687940562
+    },
+    {
+     "text": "Liz Truss attended a dinner at Mar-a-Lago on the same night that Donald Trump’s Republicans were battered in the midterm elections.",
+     "entail": 0.00011469014792840785,
+     "contradict": 0.9943067084268841,
+     "sim": 0.394574549217119
+    },
+    {
+     "text": "Liz Truss attends Mar-a-Lago dinner on the night MAGA implodes",
+     "entail": 0.00011020763729718708,
+     "contradict": 0.989521986113714,
+     "sim": 0.38711730145162365
+    },
+    {
+     "text": "This is something Truss has recently tried to argue in her much-derided new book, Bank Job.",
+     "entail": 0.0001274497054987945,
+     "contradict": 0.9916597649371518,
+     "sim": 0.34434649413372864
+    }
+   ]
+  },
+  {
+   "support": 0.29865089018001995,
+   "refute": 0.7915059650647926,
+   "stance": "refutes",
+   "quote": "Liz Truss’ premiership: leadership election and death of the Queen Truss was appointed as prime minister on 6 September 2022, succeeding Boris Johnson. her appointment followed her victory in the July-September 2022 Conservative Party leadership contest, where she defeated the former chancellor, Rishi Sunak.",
+   "quoteProb": 0.7994219782802042,
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Politics",
+   "title": "Liz Truss",
+   "url": "https://www.politics.co.uk/people/liz-truss/",
+   "date": "Thu, 01 Oct 2026 16:59:00 GMT",
+   "words": 3220,
+   "maxSim": 0.7285338829779366,
+   "allSents": [
+    {
+     "text": "After the delivery of her disastrous “mini budget”, which sparked significant financial instability, and the losses of her chancellor and home secretary in the space of a week, Truss resigned as prime minister.",
+     "entail": 0.3930423863434973,
+     "contradict": 0.004517181747396701,
+     "sim": 0.7285338829779366
+    },
+    {
+     "text": "Liz Truss’ premiership: leadership election and death of the Queen Truss was appointed as prime minister on 6 September 2022, succeeding Boris Johnson. her appointment followed her victory in the July-September 2022 Conservative Party leadership contest, where she defeated the former chancellor, Rishi Sunak.",
+     "entail": 0.0002016384399995063,
+     "contradict": 0.9910564133376787,
+     "sim": 0.6619908597093616
+    },
+    {
+     "text": "Liz Truss served as prime minister of the United Kingdom of Great Britain and Northern Ireland and leader of the Conservative Party from 6 September to 25 October 2022.",
+     "entail": 0.0023738460271838634,
+     "contradict": 0.9674564894728552,
+     "sim": 0.6580751797438119
+    },
+    {
+     "text": "In doing so, Truss became the shortest-serving prime minister in British history, lasting just 49 days in office (excluding the brief caretaker period before her successor took over).",
+     "entail": 0.01665812206255886,
+     "contradict": 0.8537467566817736,
+     "sim": 0.6251711430023976
+    },
+    {
+     "text": "In the wake of the 2016 Brexit referendum and Theresa May’s appointment as prime minister, Truss was retained in the cabinet as justice secretary.",
+     "entail": 0.00017111792400516232,
+     "contradict": 0.9878135399407796,
+     "sim": 0.5756063183006922
+    },
+    {
+     "text": "Truss subsequently announced her resignation on 20 October.",
+     "entail": 0.003549586150478978,
+     "contradict": 0.0013783089988448974,
+     "sim": 0.536732832641007
+    },
+    {
+     "text": "Truss was also the last prime minister appointed by Queen Elizabeth II and the first to serve under King Charles III.",
+     "entail": 0.0014182033575075755,
+     "contradict": 0.09277519848114776,
+     "sim": 0.5186155844978102
+    }
+   ]
+  },
+  {
+   "support": 0.007009665570357954,
+   "refute": 0.47652672417951664,
+   "stance": "refutes",
+   "quote": "Watch: Liz Truss's short and bumpy ride in 85 secondspublished at 18:52 BST 20 October 2022 Liz Truss is now the shortest-serving prime minister in UK history.",
+   "quoteProb": 0.6036877287662221,
+   "read": true,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Tory PM hopefuls need backing of 100 MPs by Monday to enter race",
+   "url": "https://www.bbc.co.uk/news/live/uk-politics-63309400?pinned_post_locator=urn%3Aasset%3Aed5e5348-0d86-4b28-986d-632785767b62&pinned_post_asset_id=6350455992171f0e39be8b4f&pinned_post_type=share&page=2",
+   "date": "Wed, 19 Oct 2022 02:08:00 GMT",
+   "words": 2483,
+   "maxSim": 0.609025659950305,
+   "allSents": [
+    {
+     "text": "But so far, there's been no official word on whether the ex-prime minister will run to replace Liz Truss.",
+     "entail": 0.0027447433214256942,
+     "contradict": 0.011401898261414588,
+     "sim": 0.609025659950305
+    },
+    {
+     "text": "Watch: Liz Truss's short and bumpy ride in 85 secondspublished at 18:52 BST 20 October 2022 Liz Truss is now the shortest-serving prime minister in UK history.",
+     "entail": 0.0003808173676368277,
+     "contradict": 0.978399232249451,
+     "sim": 0.605104722755641
+    },
+    {
+     "text": "Watch: How Liz Truss's resignation unfoldedpublished at 19:26 BST 20 October 2022 Media caption, Liz Truss resignation: How the day unfoldedThe day began with politicians and journalists alike asking whether there was still a chance that Liz Truss could salvage her premiership.Hours later came 1922 Committee chairman Sir Graham Brady's visit to Downing Street.",
+     "entail": 0.01122038782586352,
+     "contradict": 0.002023178804891818,
+     "sim": 0.566340635794479
+    },
+    {
+     "text": "Relief and disappointment among Exeter residentspublished at 19:01 BST 20 October 2022Jenny KumahSouth West England correspondent MPs in the South West were among the first to call for Liz Truss to resign.",
+     "entail": 0.001642240473095176,
+     "contradict": 0.19853744533197143,
+     "sim": 0.5636157953888433
+    },
+    {
+     "text": "Truss loses grip on power: Pressure on Liz Truss grew this morning as the number of MPs calling for her to go doubled.",
+     "entail": 0.0011954134832932839,
+     "contradict": 0.007314124308363026,
+     "sim": 0.5207047339394564
+    },
+    {
+     "text": "She tells me she had high hopes for Truss as a female prime minister but now feels disappointed.",
+     "entail": 0.0007275278304650922,
+     "contradict": 0.06916600135682226,
+     "sim": 0.5046211948193411
+    },
+    {
+     "text": "He's returning to the UK this weekend, Reuters reports, but so far there's been no official word whether he'll actually run to replace Liz Truss.",
+     "entail": 0.001451361459287686,
+     "contradict": 0.034241034854617255,
+     "sim": 0.4925490726564496
+    }
+   ]
+  },
+  {
+   "support": 0.0020987094153326643,
+   "refute": 0.0016920423202662644,
+   "stance": "neutral",
+   "quote": "Liz Truss resignation: Who were the UK’s shortest-serving prime ministers?",
+   "quoteProb": 0.0026135497764670033,
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Liz Truss resignation: Who were the UK’s shortest-serving prime ministers?",
+   "url": "https://www.livemint.com/news/world/liz-truss-resignation-who-were-the-uk-s-shortest-serving-prime-ministers-11666350644139.html",
+   "date": "Fri, 21 Oct 2022 04:19:00 GMT",
+   "words": 341,
+   "maxSim": 0.7016439449018648,
+   "allSents": [
+    {
+     "text": "Liz Truss resignation: Who were the UK’s shortest-serving prime ministers?",
+     "entail": 0.0026135497764670033,
+     "contradict": 0.0016979804936628,
+     "sim": 0.7016439449018648
+    },
+    {
+     "text": "He had been tutor to Prince George, later George III, and rose on his royal connections, but fell foul of infighting particularly in the wake of an uppopular Cider Tax, and resigned in April 1763.* Truss's immediate predecessors, her fellow Conservatives Boris Johnson and Theresa May, both ended their tenures with forced resignations.",
+     "entail": 0.0013977816841658397,
+     "contradict": 0.0275701693018707,
+     "sim": 0.43876696080127187
+    },
+    {
+     "text": "He resigned in March 1783, pressed by the opposition after falling out with colleagues over reforms.* The Earl of Bute - 317 daysJohn Stuart, third Earl of Bute, was the first prime minister from Scotland after the Acts of Union in 1707.",
+     "entail": 0.0007007567373414682,
+     "contradict": 0.9826980144929865,
+     "sim": 0.4103866854127228
+    }
+   ]
+  },
+  {
+   "support": 0.7410552671318728,
+   "refute": 0.6415737701162555,
+   "stance": "mixed",
+   "quote": "London: Liz Truss' Leadership Explained: Embattled British Prime Minister Liz Truss on Thursday resigned as the Conservative Party leader saying she can no longer deliver the mandate she was elected on last month, ending her humiliating tenure at 10 Downing Street on her 45th day in the job following an open revolt against her chaotic leadership.",
+   "quoteProb": 0.9876930525980551,
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "UK PM Liz Truss resigns: What went wrong; Expert decodes failure of her leadership | 10 points",
+   "url": "https://www.indiatvnews.com/news/world/uk-pm-liz-truss-resigns-united-kingdom-prime-minister-steps-down-british-politics-rishi-sunak-boris-johnson-conservative-party-resignation-2022-10-21-817788",
+   "date": "Thu, 20 Oct 2022 23:46:00 GMT",
+   "words": 774,
+   "maxSim": 0.7912735945048588,
+   "allSents": [
+    {
+     "text": "London: Liz Truss' Leadership Explained: Embattled British Prime Minister Liz Truss on Thursday resigned as the Conservative Party leader saying she can no longer deliver the mandate she was elected on last month, ending her humiliating tenure at 10 Downing Street on her 45th day in the job following an open revolt against her chaotic leadership.",
+     "entail": 0.9876930525980551,
+     "contradict": 0.0008843658434614053,
+     "sim": 0.7912735945048588
+    },
+    {
+     "text": "UK PM Liz Truss resigns: What went wrong; Expert decodes failure of her leadership | 10 points",
+     "entail": 0.0011419107333257672,
+     "contradict": 0.0005636197432664462,
+     "sim": 0.7122070336395565
+    },
+    {
+     "text": "I don’t know if such thoughts have ever occurred to Liz Truss, who is still, at the time of writing, Britain’s prime minister.",
+     "entail": 0.00014856405267835913,
+     "contradict": 0.9956457420000445,
+     "sim": 0.6218006302636481
+    },
+    {
+     "text": "(With PTI input) Also Read: 'Fighter and not a quitter': UK PM Liz Truss vows to stay even after minister quits Read all the Breaking News Live on indiatvnews.com and Get Latest English News & Updates from World",
+     "entail": 0.00016837196705135436,
+     "contradict": 0.9685821957341111,
+     "sim": 0.5925436520625498
+    },
+    {
+     "text": "I fear Liz Truss did not understand very much of this at all, and it will now cost her both her job and her political career.",
+     "entail": 0.00034447719460811466,
+     "contradict": 0.0053702962436844555,
+     "sim": 0.4676751438103697
+    },
+    {
+     "text": "The sort of mistakes Truss was able to get away with or laugh off as a more junior figure cannot be so easily dismissed now she is, for the time being, prime minister.",
+     "entail": 0.000240492890941832,
+     "contradict": 0.9685777862031322,
+     "sim": 0.46377089968116
+    },
+    {
+     "text": "There was a sense, during her limp and inadequate press conference that followed the firing, that perhaps Truss herself was beginning to recognise that she was falling badly short of what is needed in her role.",
+     "entail": 0.0009867970839403486,
+     "contradict": 0.00968456302583322,
+     "sim": 0.40347061610799595
+    }
+   ]
+  },
+  {
+   "support": 0.0019830591285160326,
+   "refute": 0.010609029553560004,
+   "stance": "neutral",
+   "quote": "UK Political Crisis: Why was Prime Minister Liz Truss' tenure so short and what next?",
+   "quoteProb": 0.014145372738080005,
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Zee Business",
+   "title": "UK Political Crisis: Why was Prime Minister Liz Truss' tenure so short and what next?",
+   "url": "https://www.zeebiz.com/world/news-uk-political-crisis-why-was-prime-minister-liz-truss-tenure-so-short-and-what-next-204213",
+   "date": "Fri, 21 Oct 2022 01:29:00 GMT",
+   "words": 798,
+   "maxSim": 0.7290777212018107,
+   "allSents": [
+    {
+     "text": "UK Political Crisis: Why was Prime Minister Liz Truss' tenure so short and what next?",
+     "entail": 0.002575768499248636,
+     "contradict": 0.014145372738080005,
+     "sim": 0.7290777212018107
+    },
+    {
+     "text": "31.Truss triggered the crisis that led to her downfall when she and Hunt's predecessor unveiled plans for sweeping tax cuts without saying how they would pay for them and without providing independent analysis of their impact on government finances.Since taking office last week, Hunt has reversed most of those cuts and promised to cut government debt as a percentage of economic output in the coming years.",
+     "entail": 0.0009829494560322336,
+     "contradict": 0.011901971893751404,
+     "sim": 0.3729700344928272
+    }
+   ]
+  },
+  {
+   "support": 0.7324124542109763,
+   "refute": 0.05554080371433816,
+   "stance": "supports",
+   "quote": "Liz Truss resigned on Thursday as UK's prime minister, brought down just six weeks into the job following an economic programme that rattled financial markets, increased the living costs for voters and enraged most of her own party.",
+   "quoteProb": 0.976255198275366,
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "4 finance ministers, 3 home secretaries and 2 PMs in 4 months: What's up with UK",
+   "url": "https://www.hindustantimes.com/world-news/liz-truss-uk-politics-rishi-sunak-liz-truss-resignation-britain-news-britain-prime-minister-liz-truss-resigns-4-finance-ministers-3-home-secretaries-and-2-pms-in-4-months-what-s-up-with-uk-101666336893197.html",
+   "date": "Thu, 20 Oct 2022 17:00:00 GMT",
+   "words": 282,
+   "maxSim": 0.8589532268497322,
+   "allSents": [
+    {
+     "text": "Liz Truss resigned on Thursday as UK's prime minister, brought down just six weeks into the job following an economic programme that rattled financial markets, increased the living costs for voters and enraged most of her own party.",
+     "entail": 0.976255198275366,
+     "contradict": 0.0037803951923119504,
+     "sim": 0.8589532268497322
+    },
+    {
+     "text": "Liz Truss Resigns: Liz Truss addresses a statement at 10 Downing Street.",
+     "entail": 0.0009997565087090541,
+     "contradict": 0.002696037349211894,
+     "sim": 0.6095530797115781
+    },
+    {
+     "text": "Under Liz Truss, Kwasi Kwarteng whose economic plan eventually resulted in Truss' resignation, was sacked from his position by her in September.",
+     "entail": 0.0015358789815252418,
+     "contradict": 0.00440065351835306,
+     "sim": 0.48334240011182683
+    },
+    {
+     "text": "And then, of course, two prime ministers as scandal-hit Boris Johnson, who is reported to be eyeing the PM position again was followed by Liz Truss.",
+     "entail": 0.00014566087717867826,
+     "contradict": 0.9859251244072589,
+     "sim": 0.442150041038495
+    }
+   ]
+  },
+  {
+   "support": 0.9882014488636605,
+   "refute": 0.07309673695340084,
+   "stance": "supports",
+   "quote": "Britain's Prime Minister Liz Truss laughs during her speech at the Conservative Party conference at the ICC in Birmingham, England, on October 5 | AP British Prime Minister Liz Truss announced her resignation on October 20, after a mere 45 days in office.",
+   "quoteProb": 0.9911762237289907,
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Liz Truss, UK PM who resigned after 45 days, is set to receive 1 crore pension",
+   "url": "https://www.freepressjournal.in/world/liz-truss-uk-pm-who-resigned-after-45-days-is-set-to-receive-a-huge-pension",
+   "date": "Sat, 22 Oct 2022 04:22:00 GMT",
+   "words": 379,
+   "maxSim": 0.8004812667826549,
+   "allSents": [
+    {
+     "text": "Britain's Prime Minister Liz Truss laughs during her speech at the Conservative Party conference at the ICC in Birmingham, England, on October 5 | AP British Prime Minister Liz Truss announced her resignation on October 20, after a mere 45 days in office.",
+     "entail": 0.9911762237289907,
+     "contradict": 0.000785850059926482,
+     "sim": 0.8004812667826549
+    },
+    {
+     "text": "Liz Truss, UK PM who resigned after 45 days, is set to receive 1 crore pension",
+     "entail": 0.9792771242676698,
+     "contradict": 0.0010097206135552268,
+     "sim": 0.7762121732774403
+    },
+    {
+     "text": "In order to be eligible for a pension, one only needs to have been Prime Minister, thus making Truss eligible, even though she announced her resignation within six and a half weeks of taking office.",
+     "entail": 0.14432764602047374,
+     "contradict": 0.006317154275440285,
+     "sim": 0.5886204692072112
+    },
+    {
+     "text": "She was appointed prime minister by Queen Elizabeth II two days before the queen's death, amid an ongoing cost of living crisis and an energy supply crisis.",
+     "entail": 0.0014594125524245655,
+     "contradict": 0.9814946749758167,
+     "sim": 0.4494282061279775
+    }
+   ]
+  },
+  {
+   "support": 0.004498318450801736,
+   "refute": 0.0027278915381065616,
+   "stance": "neutral",
+   "quote": "LONDON: British Prime Minister Liz Truss quit on Thursday after a tumultuous and historically brief term in which her economic policies roiled financial markets and a rebellion in her political party obliterated her authority.Liz Truss, UK prime minister, delivers her resignation statement outside 10 Downing Street in London, UK, on Thursday, Oct.",
+   "quoteProb": 0.005574302521620414,
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "UK PM resigns: Liz Truss third Tory to be toppled in a row",
+   "url": "https://www.hindustantimes.com/world-news/uk-pm-resigns-liz-truss-third-tory-to-be-toppled-in-a-row-101666305274902.html",
+   "date": "Thu, 20 Oct 2022 15:41:00 GMT",
+   "words": 700,
+   "maxSim": 0.7996124347948371,
+   "allSents": [
+    {
+     "text": "LONDON: British Prime Minister Liz Truss quit on Thursday after a tumultuous and historically brief term in which her economic policies roiled financial markets and a rebellion in her political party obliterated her authority.Liz Truss, UK prime minister, delivers her resignation statement outside 10 Downing Street in London, UK, on Thursday, Oct.",
+     "entail": 0.005574302521620414,
+     "contradict": 0.00045008509729770675,
+     "sim": 0.7996124347948371
+    },
+    {
+     "text": "UK PM resigns: Liz Truss third Tory to be toppled in a row",
+     "entail": 0.0012703662383457002,
+     "contradict": 0.0005240745126994306,
+     "sim": 0.708035322192735
+    },
+    {
+     "text": "Truss�quit as UK prime minister after a brief and chaotic tenure that saw her announce a massive package of tax cuts before unwinding most of it in the face of a market rout.",
+     "entail": 0.0015139341528377342,
+     "contradict": 0.0003207558239161783,
+     "sim": 0.5724639985120523
+    },
+    {
+     "text": "It’s all sort of hand-to-hand fighting on a day-to-day basis,” Conservative lawmaker Simon Hoare told the BBC on Thursday before Truss resigned.“It’s time for the prime minister to go,” Conservative lawmaker Miriam Cates said, echoing the sentiments of many others.",
+     "entail": 0.0017859510481235165,
+     "contradict": 0.012540831206099551,
+     "sim": 0.5029960370593505
+    }
+   ]
+  },
+  {
+   "support": 0.05270392339149931,
+   "refute": 0.22110567952200805,
+   "stance": "neutral",
+   "quote": "Truss, who in her innings as foreign and trade minister batted for stronger bilateral ties with India, took charge at 10 Downing Street last month after defeating Indian-origin ex-chancellor Rishi Sunak in the Conservative Party leadership race.",
+   "quoteProb": 0.2661220078631826,
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "Liz Truss Quits as UK PM: All Eyes on Rishi Sunak; Boris Johnson Might Contest Again | Key Points",
+   "url": "https://www.india.com/news/world/liz-truss-quits-as-uk-pm-all-eyes-on-rishi-sunak-boris-johnson-might-contest-again-key-points-5697305/",
+   "date": "Thu, 20 Oct 2022 13:19:00 GMT",
+   "words": 395,
+   "maxSim": 0.8349778889222241,
+   "allSents": [
+    {
+     "text": "Liz Truss Quits as UK PM: Here are Key Updates Embattled British Prime Minister Liz Truss on Thursday resigned as the Conservative Party leader saying she can no longer deliver the mandate The 47-year-old outgoing prime minister will stay in charge until her successor is elected by the governing Tory party, with a speeded-up leadership election to be completed by next week.",
+     "entail": 0.002664780920993187,
+     "contradict": 0.023180076532885917,
+     "sim": 0.8349778889222241
+    },
+    {
+     "text": "Truss, who until Wednesday insisted in Parliament that she was a “fighter and not a quitter”, resigned just six weeks after her position became untenable post a series of policy U-turns, Cabinet upheavals and an open revolt against her ability to lead a deeply divided Conservative Party.",
+     "entail": 0.08284556403783716,
+     "contradict": 0.01631842860824579,
+     "sim": 0.5931270180118038
+    },
+    {
+     "text": "Liz Truss Quits as UK PM: All Eyes on Rishi Sunak; Boris Johnson Might Contest Again | Key Points",
+     "entail": 0.0006934788079920747,
+     "contradict": 0.0005464761641657086,
+     "sim": 0.5844169762697188
+    },
+    {
+     "text": "Truss, who in her innings as foreign and trade minister batted for stronger bilateral ties with India, took charge at 10 Downing Street last month after defeating Indian-origin ex-chancellor Rishi Sunak in the Conservative Party leadership race.",
+     "entail": 0.0001597361087376233,
+     "contradict": 0.997794007553047,
+     "sim": 0.5000131106767649
+    },
+    {
+     "text": "Soon after Truss resignation, reports of Boris Johnson’s entry to contest as the successor of Liz Truss furnished.",
+     "entail": 0.0011311339194541468,
+     "contradict": 0.002201862725625358,
+     "sim": 0.4495929882288658
+    },
+    {
+     "text": "Liz’s resignation comes a day after Home Secretary Braverman’s explosive exit from the Cabinet after admitting a breach of the ministerial code by discussing government policy in private emails and a scathing parting attack on her boss.",
+     "entail": 0.0026508294742190793,
+     "contradict": 0.9101384552035496,
+     "sim": 0.44836602299566763
+    },
+    {
+     "text": "Former British Prime Minister Boris Johnson is likely to enter the contest to choose a Conservative Party leader to replace Liz Truss Johnson was forced to step down as PM earlier this year over allegations of Covid-19 lockdown violations, following which Liz Truss took over.",
+     "entail": 0.0002713047126379613,
+     "contradict": 0.9794428815032558,
+     "sim": 0.43329888195141464
+    }
+   ]
+  },
+  {
+   "support": 0.3979072177190902,
+   "refute": 0.02915961051111097,
+   "stance": "neutral",
+   "quote": "What is bad for the goose need not be so for the gander; Not every country holds its elected leader accountable for economic chaos Our Bureau Published 21.10.22, 01:49 AM Liz Truss File Photo British Prime Minister Liz Truss on Thursday announced her decision to resign, falling prey to a free-market fiscal agenda that promised a radical policy shift but instead plunged the country into weeks of economic and political turmoil.",
+   "quoteProb": 0.5303691219245237,
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "telegraphindia.com",
+   "title": "If Lettuce Liz is a joke, are we DeMo dolts?",
+   "url": "https://www.telegraphindia.com/world/liz-truss-resigns-as-united-kingdom-pm-becomes-shortest-serving-prime-minister-in-british-history/cid/1893300",
+   "date": "Thu, 20 Oct 2022 17:00:00 GMT",
+   "words": 332,
+   "maxSim": 0.5688755984209977,
+   "allSents": [
+    {
+     "text": "What is bad for the goose need not be so for the gander; Not every country holds its elected leader accountable for economic chaos Our Bureau Published 21.10.22, 01:49 AM Liz Truss File Photo British Prime Minister Liz Truss on Thursday announced her decision to resign, falling prey to a free-market fiscal agenda that promised a radical policy shift but instead plunged the country into weeks of economic and political turmoil.",
+     "entail": 0.6903906258645697,
+     "contradict": 0.005448417857164319,
+     "sim": 0.5688755984209977
+    },
+    {
+     "text": "Truss also became the butt of ridicule with a newspaper starting a live contest between the Prime Minister and a lettuce on their shelf-life.",
+     "entail": 0.001119875989857469,
+     "contradict": 0.0704410119263746,
+     "sim": 0.4629883912411485
+    },
+    {
+     "text": "On Wednesday, Truss lost the second of the government’s four most senior ministers in an India-related brawl, faced laughter as she tried to defend her record to Parliament and saw her lawmakers openly quarrel over policy.",
+     "entail": 0.0006071394228440169,
+     "contradict": 0.3892555435546372,
+     "sim": 0.4473713822555861
+    },
+    {
+     "text": "Truss had promised tax cuts funded by borrowing, deregulation and a sharp shift to the Right on cultural and social issues.",
+     "entail": 0.00012358070585099677,
+     "contradict": 0.9517880801431289,
+     "sim": 0.3447835635032917
+    }
+   ]
+  },
+  {
+   "support": 0.5183701586891241,
+   "refute": 0.0025545360693110322,
+   "stance": "supports",
+   "quote": "Taking over from the scandal-ridden premiership of Boris Johnson, Truss, 48, was forced to announce her resignation after just 44 days when her unfunded tax cuts sparked financial market turmoil, raising the cost of mortgages for homeowners already in the middle of a cost-of-living crisis.",
+   "quoteProb": 0.6899014336615393,
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Former UK prime minister Mary Elizabeth Truss loses her seat at election",
+   "url": "https://timesofindia.indiatimes.com/world/uk/former-uk-prime-minister-mary-elizabeth-truss-loses-her-seat-at-election/articleshow/111506088.cms",
+   "date": "Fri, 05 Jul 2024 05:05:00 GMT",
+   "words": 157,
+   "maxSim": 0.6796713440632216,
+   "allSents": [
+    {
+     "text": "Former UK prime minister Mary Elizabeth Truss loses her seat at election",
+     "entail": 0.0033077947078381637,
+     "contradict": 0.0018705331353499287,
+     "sim": 0.6796713440632216
+    },
+    {
+     "text": "Liz Truss (AP File Photo)LONDON: Former British prime minister Liz Truss, who became the country's shortest-serving leader ever when she sparked a bond market meltdown and a collapse in sterling, lost her parliamentary seat in the on Friday.",
+     "entail": 0.0037960519594777303,
+     "contradict": 0.0018275705022691988,
+     "sim": 0.6481819622772655
+    },
+    {
+     "text": "Taking over from the scandal-ridden premiership of Boris Johnson, Truss, 48, was forced to announce her resignation after just 44 days when her unfunded tax cuts sparked financial market turmoil, raising the cost of mortgages for homeowners already in the middle of a cost-of-living crisis.",
+     "entail": 0.9388221037543678,
+     "contradict": 0.006267517694805537,
+     "sim": 0.5572004864562876
+    },
+    {
+     "text": "Lampooned in the media - one tabloid newspaper asked in the dying days of her premiership whether she would last longer than a supermarket lettuce - Truss had become synonymous for many voters with the chaos and failures of Conservative government.",
+     "entail": 0.0008505727422324197,
+     "contradict": 0.00788843704311258,
+     "sim": 0.36716064952029326
+    }
+   ]
+  },
+  {
+   "support": 0.00042171406275965366,
+   "refute": 0.00026965812221714,
+   "stance": "neutral",
+   "quote": "Despite UK PM Truss' resignation, India-UK FTA deal on track",
+   "quoteProb": 0.0005622854170128715,
+   "read": true,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Asian News International",
+   "title": "Despite UK PM Truss' resignation, India-UK FTA deal on track",
+   "url": "https://www.aninews.in/news/world/asia/despite-uk-pm-truss-resignation-india-uk-fta-deal-on-track20221024193008/",
+   "date": "Mon, 24 Oct 2022 12:29:00 GMT",
+   "words": 484,
+   "maxSim": 0.5557088029585606,
+   "allSents": [
+    {
+     "text": "Despite UK PM Truss' resignation, India-UK FTA deal on track",
+     "entail": 0.0007696250331530346,
+     "contradict": 0.000794813943792523,
+     "sim": 0.5557088029585606
+    }
+   ]
+  },
+  {
+   "support": 0.36923675793332184,
+   "refute": 0.086156159507485,
+   "stance": "neutral",
+   "quote": "(AP photo)LONDON: Liz Truss said on Thursday she would resign as British prime minister just six weeks after she was appointed.A leadership election will be completed within the next week to replace Truss, who is the shortest serving prime minister in British history.",
+   "quoteProb": 0.49139765583792255,
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Who are the candidates to replace UK PM Liz Truss?",
+   "url": "https://timesofindia.indiatimes.com/world/uk/who-are-the-candidates-to-replace-uk-pm-liz-truss/articleshow/94995063.cms",
+   "date": "Thu, 20 Oct 2022 15:26:00 GMT",
+   "words": 638,
+   "maxSim": 0.7696889990414341,
+   "allSents": [
+    {
+     "text": "(AP photo)LONDON: Liz Truss said on Thursday she would resign as British prime minister just six weeks after she was appointed.A leadership election will be completed within the next week to replace Truss, who is the shortest serving prime minister in British history.",
+     "entail": 0.49139765583792255,
+     "contradict": 0.1125546257255212,
+     "sim": 0.7696889990414341
+    },
+    {
+     "text": "Liz Truss makes a statement outside 10 Downing Street where she announced her resignation as PM, in London, on Thursday.",
+     "entail": 0.00276927142609903,
+     "contradict": 0.0014388901141889833,
+     "sim": 0.6480780062753471
+    },
+    {
+     "text": "Who are the candidates to replace UK PM Liz Truss?",
+     "entail": 0.0016179386866916044,
+     "contradict": 0.013481576546278731,
+     "sim": 0.5748949597136928
+    }
+   ]
+  },
+  {
+   "support": 0.08147103346586693,
+   "refute": 0.5840990927666958,
+   "stance": "refutes",
+   "quote": "October 25, 2022 / 15:56 IST Liz Truss resigned as the UK Prime Minister after only 44 days following the disastrous market response to her tax-slashing mini-budget.",
+   "quoteProb": 0.7665763311694886,
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Liz Truss wishes Rishi Sunak every success' as she exits as UK PM",
+   "url": "https://www.moneycontrol.com/news/world/liz-truss-wishes-rishi-sunak-every-success-as-she-exits-as-uk-pm-9390031.html",
+   "date": "Mon, 24 Oct 2022 17:00:00 GMT",
+   "words": 592,
+   "maxSim": 0.8920086877737619,
+   "allSents": [
+    {
+     "text": "October 25, 2022 / 15:56 IST Liz Truss resigned as the UK Prime Minister after only 44 days following the disastrous market response to her tax-slashing mini-budget.",
+     "entail": 0.10844854724638862,
+     "contradict": 0.7665763311694886,
+     "sim": 0.8920086877737619
+    },
+    {
+     "text": "Liz Truss wishes Rishi Sunak every success' as she exits as UK PM",
+     "entail": 0.0007939979688675689,
+     "contradict": 0.0011719869960235265,
+     "sim": 0.5373711909798123
+    },
+    {
+     "text": "She highlighted that her government also stuck to its pledge to scrap the rise in national insurance tax and demonstrated its “steadfast commitment” to supporting Ukraine in its conflict with Russia.The start of the Liz Truss premiership was dominated by the death of the Queen, with her attending tribute events across the country to support the new King and giving a reading at the monarch's funeral.",
+     "entail": 0.0001499843018117638,
+     "contradict": 0.8991173463403207,
+     "sim": 0.43223445784053593
+    },
+    {
+     "text": "Accompanied by her husband Hugh O’Leary and two daughters, Britain’s shortest-serving Prime Minister ended her tenure by trying to strike an optimistic tone as she said that brighter days lie ahead.",
+     "entail": 0.0022284256916106546,
+     "contradict": 0.009446487584953988,
+     "sim": 0.3617350253273672
+    }
+   ]
+  },
+  {
+   "support": 0.0004018095163198716,
+   "refute": 0.0007493868922303935,
+   "stance": "neutral",
+   "quote": "As Liz Truss resigns, India talks to UK to keep trade deal on track",
+   "quoteProb": 0.0009368549989514494,
+   "read": true,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "As Liz Truss resigns, India talks to UK to keep trade deal on track",
+   "url": "https://www.freepressjournal.in/world/as-liz-truss-resigns-india-talks-to-uk-to-keep-trade-deal-on-track",
+   "date": "Thu, 20 Oct 2022 21:00:00 GMT",
+   "words": 664,
+   "maxSim": 0.5734776958552583,
+   "allSents": [
+    {
+     "text": "As Liz Truss resigns, India talks to UK to keep trade deal on track",
+     "entail": 0.0005702470477075858,
+     "contradict": 0.001831253056799168,
+     "sim": 0.5734776958552583
+    },
+    {
+     "text": "As Liz Truss resigns, India talks to UK to keep trade deal on track | Representational Image New Delhi: India's talks with the UK on the proposed free trade agreement is well on track, but New Delhi will have to \"wait and watch\" the ongoing political developments in Britain, commerce and industry minister Piyush Goyal said on Thursday.",
+     "entail": 0.0006952648489013727,
+     "contradict": 0.003466116282072347,
+     "sim": 0.4361837535313816
+    }
+   ]
+  },
+  {
+   "support": 0.0006402555245795977,
+   "refute": 0.07008468046407393,
+   "stance": "neutral",
+   "quote": "Liz Truss pulls a fast one on Lettuce! UK PM to get annual allowance of &#163;115,000 for life",
+   "quoteProb": 0.07606378299891182,
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Business Today",
+   "title": "Liz Truss pulls a fast one on Lettuce! UK PM to get annual allowance of &#163;115,000 for life",
+   "url": "https://www.businesstoday.in/latest/world/story/liz-truss-pulls-a-fast-one-on-lettuce-uk-pm-to-get-annual-allowance-of-ps115000-for-life-350524-2022-10-21",
+   "date": "Thu, 20 Oct 2022 17:00:00 GMT",
+   "words": 372,
+   "maxSim": 0.5049797764447804,
+   "allSents": [
+    {
+     "text": "The current limit has been capped at £115,000 since 2011 and will remain the same in 2022-23.This, however, is not the only benefit Truss is entitled to as the former Prime Minister of the UK.",
+     "entail": 0.0013763355768876726,
+     "contradict": 0.1840933515285677,
+     "sim": 0.5049797764447804
+    },
+    {
+     "text": "Liz Truss pulls a fast one on Lettuce! UK PM to get annual allowance of &#163;115,000 for life",
+     "entail": 0.00034924179439103545,
+     "contradict": 0.9855986713216892,
+     "sim": 0.4431525625628868
+    },
+    {
+     "text": "Truss is entitled to the Public Duty Costs Allowance (PDCA) given to former Prime Ministers still active in life.",
+     "entail": 0.0004019173879039977,
+     "contradict": 0.8426587721124169,
+     "sim": 0.4080370917002995
+    },
+    {
+     "text": "The PDCA was first arranged by former Cabinet Secretary Sir Robin Butler after the resignation of Margaret Thatcher in 1990 and was announced by Prime Minister John Major in March 1991.Also read: Rishi Sunak's next big rival: Who is Penny Mordaunt and can she be UK's next PM?Also read: 'Will wait and watch’: Piyush Goyal on India-UK FTA after Liz Truss’ resignation",
+     "entail": 0.0009349147686770834,
+     "contradict": 0.003956846323199783,
+     "sim": 0.3410146617156339
+    }
+   ]
+  },
+  {
+   "support": 0.016786860596937278,
+   "refute": 0.4903712015831888,
+   "stance": "refutes",
+   "quote": "Liz Truss To Get Rs 1 Crore A Year Payout Despite 45-Day Stint As UK PM",
+   "quoteProb": 0.6473408414720077,
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Liz Truss To Get Rs 1 Crore A Year Payout Despite 45-Day Stint As UK PM",
+   "url": "https://www.ndtv.com/world-news/liz-truss-to-get-rs-1-crore-a-year-payout-despite-45-day-stint-as-uk-pm-3452131",
+   "date": "Fri, 21 Oct 2022 03:57:00 GMT",
+   "words": 383,
+   "maxSim": 0.8062383228411906,
+   "allSents": [
+    {
+     "text": "Lizz Truss resigned as Prime Minister of UK on Thursday, after her tax-cutting plans caused a market meltdown during an already severe cost-of-living crisis in the country.",
+     "entail": 0.0010180459737269133,
+     "contradict": 0.0013909243980630877,
+     "sim": 0.8062383228411906
+    },
+    {
+     "text": "Though she was in the office for only 45 days, Ms Truss is entitled to up to 115,000 pounds (Rs 1.05 crore) from the taxpayers per annum, according to a report in Independent.Despite having the shortest stint as UK's Prime Minister, she is eligible for the Public Duty Costs Allowance (PDCA), an allowance introduced in 1991 to assist former Prime Ministers still active in public life.",
+     "entail": 0.022407764759418435,
+     "contradict": 0.026670723631589347,
+     "sim": 0.6389173663103835
+    },
+    {
+     "text": "Liz Truss To Get Rs 1 Crore A Year Payout Despite 45-Day Stint As UK PM",
+     "entail": 0.002256359497529102,
+     "contradict": 0.9787586529392417,
+     "sim": 0.6184168945617053
+    }
+   ]
+  },
+  {
+   "support": 0.00018688586860029452,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "FTA well on track, will wait and see: Piyush Goyal after UK PM Truss' resignation",
+   "quoteProb": 0.000249181158133726,
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "FTA well on track, will wait and see: Piyush Goyal after UK PM Truss' resignation",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/fta-well-on-track-will-wait-and-see-piyush-goyal-after-uk-pm-truss-resignation/articleshow/94999201.cms",
+   "date": "Fri, 21 Oct 2022 00:38:00 GMT",
+   "words": 433,
+   "maxSim": 0.3698789911691723,
+   "allSents": [
+    {
+     "text": "FTA well on track, will wait and see: Piyush Goyal after UK PM Truss' resignation",
+     "entail": 0.0012480633147045064,
+     "contradict": 0.0008410839723433148,
+     "sim": 0.3698789911691723
+    }
+   ]
+  },
+  {
+   "support": 0.00013808423542282047,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Goyal on FTA with UK after Truss' resignation, says will have to wait and watch",
+   "quoteProb": 0.00018411231389709395,
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Goyal on FTA with UK after Truss' resignation, says will have to wait and watch",
+   "url": "https://www.livemint.com/news/india/piyush-goyal-on-fta-with-uk-after-truss-resignation-says-have-to-will-wait-and-watch-11666313437893.html",
+   "date": "Thu, 20 Oct 2022 18:21:00 GMT",
+   "words": 601,
+   "maxSim": 0.38285687652541567,
+   "allSents": [
+    {
+     "text": "Goyal on FTA with UK after Truss' resignation, says will have to wait and watch",
+     "entail": 0.0007777183085608668,
+     "contradict": 0.001747854629746432,
+     "sim": 0.38285687652541567
+    }
+   ]
+  },
+  {
+   "support": 0.0033471137927443243,
+   "refute": 0.0005213099897752904,
+   "stance": "neutral",
+   "quote": "British Prime Minister Liz Truss resigned from her post on Thursday evening.",
+   "quoteProb": 0.004068247024846447,
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Tehelka",
+   "title": "Liz Truss resigns as UK PM, opp demands fresh elections",
+   "url": "https://tehelka.com/liz-truss-resigns-as-uk-pm-opp-demands-fresh-elections/",
+   "date": "Thu, 20 Oct 2022 00:25:00 GMT",
+   "words": 0,
+   "maxSim": 0.826918010882499,
+   "allSents": [
+    {
+     "text": "British Prime Minister Liz Truss resigned from her post on Thursday evening.",
+     "entail": 0.004068247024846447,
+     "contradict": 0.0005297933151018907,
+     "sim": 0.826918010882499
+    },
+    {
+     "text": "Liz Truss resigns as UK PM, opp demands fresh elections.",
+     "entail": 0.0011863734941529114,
+     "contradict": 0.0006489877318967052,
+     "sim": 0.6492154332469318
+    }
+   ]
+  },
+  {
+   "support": 0.008891449269830886,
+   "refute": 0.31645175361862804,
+   "stance": "neutral",
+   "quote": "At a mere 44 days in office, Truss has beaten the record of George Canning, who died in 1827 after 119 days in the job.Truss will go down in history as Britain's shortest-serving prime minister, a leader whose grasp on power was so tenuous in recent days it spawned a jokey online contest to see whether she would outlast a head of lettuce.",
+   "quoteProb": 0.42005247596918693,
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "‘10 downing street on airbnb’: Liz Truss resignation sparks memefest on UK political crisis",
+   "url": "https://timesofindia.indiatimes.com/humour/social-humour/10-downing-street-on-airbnb-liz-truss-resignation-sparks-memefest-on-uk-political-crisis/articleshow/95008276.cms",
+   "date": "Fri, 21 Oct 2022 07:41:00 GMT",
+   "words": 378,
+   "maxSim": 0.8232137771754078,
+   "allSents": [
+    {
+     "text": "Times of India neither condones nor endorses any of the views shared in this article here.Liz Truss resigned as UK prime minister on Thursday after a brief and chaotic tenure that saw her announce a massive package of unfunded tax cuts before unwinding most of it in the face of a market rout.Truss became prime minister on a promise to open a new era of growth by shaking up Britain's economy.",
+     "entail": 0.0015992943421823578,
+     "contradict": 0.005649586566951247,
+     "sim": 0.8232137771754078
+    },
+    {
+     "text": "But the tumult that resulted was not exactly what she had in mind: Markets recoiled, the pound currency dived, her party revolted — and, in the end, she announced her resignation just 45 days after taking office.In resigning just six weeks into the job, Truss has set a record and achieved something that only ever happens with the best and the worst.",
+     "entail": 0.006833176829951717,
+     "contradict": 0.00332725027839225,
+     "sim": 0.6191409360335952
+    },
+    {
+     "text": "‘10 downing street on airbnb’: Liz Truss resignation sparks memefest on UK political crisis",
+     "entail": 0.0005325207098581118,
+     "contradict": 0.001079323028209948,
+     "sim": 0.5785025030098705
+    },
+    {
+     "text": "At a mere 44 days in office, Truss has beaten the record of George Canning, who died in 1827 after 119 days in the job.Truss will go down in history as Britain's shortest-serving prime minister, a leader whose grasp on power was so tenuous in recent days it spawned a jokey online contest to see whether she would outlast a head of lettuce.",
+     "entail": 0.0131274613813631,
+     "contradict": 0.8955866003619225,
+     "sim": 0.560707490196739
+    },
+    {
+     "text": "Lettuce-1, Truss-0.People across the political spectrum in the UK celebrated Truss’ resignation with hilarious memes.Lettuce memes are here to stayOuchShortest tenure everElection of next UK PM liveSomeone’s very happyUK political situation these days in a tweetIndians too had a field day reaction to political developments in UK.Who resigns after failing to fulfill promises?",
+     "entail": 0.003928265803671388,
+     "contradict": 0.00986456842480589,
+     "sim": 0.5063984302685796
+    },
+    {
+     "text": "The lettuce won.To the strains of Britain's national anthem, a national newspaper on Thursday declared a lettuce the victor in a race to see if it could outlast Liz Truss, after the under-fire prime minister resigned.The tabloid Daily Star set up a live feed on Friday showing the unrefrigerated iceberg next to a photo of Truss, asking readers: \"Which wet lettuce will last longer?\"",
+     "entail": 0.0013307678586762922,
+     "contradict": 0.0012935344320929363,
+     "sim": 0.4335433966377586
+    }
+   ]
+  },
+  {
+   "support": 0.0003185071843571591,
+   "refute": 0.03663999645542354,
+   "stance": "neutral",
+   "quote": "@guardianfeeds@rssfeed.media: Digested week: do we really have to see Liz Truss at the Cenotaph for the next 30 years?B….",
+   "quoteProb": 0.04763865147402166,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@guardianfeeds@rssfeed.media: Digested week: do we really have to see Liz Truss at the Cenotaph for the next 30 years?B…",
+   "url": "https://rssfeed.media/@guardianfeeds/117608939913190273",
+   "date": "2026-11-13T11:40:06.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.4344852312177207,
+   "allSents": [
+    {
+     "text": "@guardianfeeds@rssfeed.media: Digested week: do we really have to see Liz Truss at the Cenotaph for the next 30 years?B….",
+     "entail": 0.00026684211312611686,
+     "contradict": 0.9866321929830617,
+     "sim": 0.4344852312177207
+    },
+    {
+     "text": "Digested week: do we really have to see Liz Truss at the Cenotaph for the next 30 years?By John CraceAt some point even Liz won’t remember why she’s there.",
+     "entail": 0.0011246746705412133,
+     "contradict": 0.7174907605968163,
+     "sim": 0.4215236564425992
+    },
+    {
+     "text": "Meanwhile, Nige wants more air time, and Boris Johnson couldn’t have made less efforthttps://www.theguardian.com/uk-news/2026/nov/13/digested-week-liz-truss-cenotaph#RemembranceDay #LizTruss #UKnews #TheGuardian #JohnCrace",
+     "entail": 0.000300226642002765,
+     "contradict": 0.9747981368629597,
+     "sim": 0.3722583541172044
+    }
+   ]
+  },
+  {
+   "support": 0.00009371702424026358,
+   "refute": 0.09150801871184432,
+   "stance": "neutral",
+   "quote": "Liz Truss has brought our divided nation together – in mockery of her | Emma Brockes https://www.theguardian.com/commentisfree/2026/oct/29/liz-truss-new-book-prime-minister-divided-nation #LizTruss #Politics #UkNews #Books #Culture #Conservatives #EconomicPolicy #PoliticsBooks",
+   "quoteProb": 0.1098737361807406,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@theguardian_us_opinion@halo.nu: Liz Truss has brought our divided nation together – in mockery of her | Emma Brockes http…",
+   "url": "https://halo.nu/@theguardian_us_opinion/117522709374522712",
+   "date": "2026-10-29T06:10:32.000Z",
+   "score": 1,
+   "words": 0,
+   "maxSim": 0.4534603582627432,
+   "allSents": [
+    {
+     "text": "Liz Truss has brought our divided nation together – in mockery of her | Emma Brockes https://www.theguardian.com/commentisfree/2026/oct/29/liz-truss-new-book-prime-minister-divided-nation #LizTruss #Politics #UkNews #Books #Culture #Conservatives #EconomicPolicy #PoliticsBooks",
+     "entail": 0.0002551716815980244,
+     "contradict": 0.9851096212237563,
+     "sim": 0.4534603582627432
+    },
+    {
+     "text": "@theguardian_us_opinion@halo.nu: Liz Truss has brought our divided nation together – in mockery of her | Emma Brockes http….",
+     "entail": 0.00010482386217173001,
+     "contradict": 0.9967450423776856,
+     "sim": 0.43095893074671304
+    }
+   ]
+  },
+  {
+   "support": 0.00003815849970368862,
+   "refute": 0.07639810971997846,
+   "stance": "neutral",
+   "quote": "@guardianfeeds@rssfeed.media: Liz Truss has brought our divided nation together – in mockery of her | Emma BrockesBy Em….",
+   "quoteProb": 0.1018641462933046,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@guardianfeeds@rssfeed.media: Liz Truss has brought our divided nation together – in mockery of her | Emma BrockesBy Em…",
+   "url": "https://rssfeed.media/@guardianfeeds/117522707417903930",
+   "date": "2026-10-29T06:10:02.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.45067419404390185,
+   "allSents": [
+    {
+     "text": "@guardianfeeds@rssfeed.media: Liz Truss has brought our divided nation together – in mockery of her | Emma BrockesBy Em….",
+     "entail": 0.00011818413879508027,
+     "contradict": 0.9962525451933318,
+     "sim": 0.45067419404390185
+    }
+   ]
+  },
+  {
+   "support": 0.00010136533409935153,
+   "refute": 0.18244608393355188,
+   "stance": "neutral",
+   "quote": "@mirror.co.uk@web.brid.gy: Liz Truss schooled on live TV as she denies blame for mini-Budget catastrophe https://fed….",
+   "quoteProb": 0.22139339062226365,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@mirror.co.uk@web.brid.gy: Liz Truss schooled on live TV as she denies blame for mini-Budget catastrophe https://fed…",
+   "url": "https://fed.brid.gy/r/https://www.mirror.co.uk/news/politics/liz-truss-mini-budget-pm-37813285",
+   "date": "2026-10-27T08:42:28.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.48891633611489793,
+   "allSents": [
+    {
+     "text": "@mirror.co.uk@web.brid.gy: Liz Truss schooled on live TV as she denies blame for mini-Budget catastrophe https://fed….",
+     "entail": 0.00020378980202773677,
+     "contradict": 0.9637485236584018,
+     "sim": 0.48891633611489793
+    },
+    {
+     "text": "Liz Truss schooled on live TV as she denies blame for mini-Budget catastrophe https://fed.brid.gy/r/https://www.mirror.co.uk/news/politics/liz-truss-mini-budget-pm-37813285",
+     "entail": 0.00018795522802545416,
+     "contradict": 0.9585459042932651,
+     "sim": 0.44053240128832005
+    }
+   ]
+  },
+  {
+   "support": 0.009943376663863255,
+   "refute": 0.008878462012747144,
+   "stance": "neutral",
+   "quote": "@bugbear@indieverse.social: \"Liz Truss claims Brits would be on Mars by 2040 if she hadn’t been ousted\"I recommend re….",
+   "quoteProb": 0.013071961600626006,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@bugbear@indieverse.social: \"Liz Truss claims Brits would be on Mars by 2040 if she hadn’t been ousted\"I recommend re…",
+   "url": "https://indieverse.social/@bugbear/117508347916673431",
+   "date": "2026-10-26T17:18:13.000Z",
+   "score": 1,
+   "words": 0,
+   "maxSim": 0.46895628701445385,
+   "allSents": [
+    {
+     "text": "\"Liz Truss claims Brits would be on Mars by 2040 if she hadn’t been ousted\"I recommend reading the rest of the article, it's just as fantastical.https://www.politico.eu/article/liz-truss-claims-brits-would-be-on-mars-by-2040-if-she-hadnt-been-ousted/(As found in the Not The Onion community https://lemmy.sdf.org/post/60972282 )#UKPol #LizTruss #politics #UKPolitics #UK",
+     "entail": 0.0011551369422231385,
+     "contradict": 0.07254195572573438,
+     "sim": 0.46895628701445385
+    },
+    {
+     "text": "@bugbear@indieverse.social: \"Liz Truss claims Brits would be on Mars by 2040 if she hadn’t been ousted\"I recommend re….",
+     "entail": 0.047380528635368194,
+     "contradict": 0.2914264499207011,
+     "sim": 0.39656258999195415
+    }
+   ]
+  },
+  {
+   "support": 0.00022251974962868095,
+   "refute": 0.21493553920052388,
+   "stance": "neutral",
+   "quote": "Why is Liz Truss trying to be Danny Dyer with her new book?By Guardian StaffBank Job, the former prime minister’s forthcoming title, is about a shady cabal that brought down the bond market.",
+   "quoteProb": 0.28658071893403186,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@guardianfeeds@rssfeed.media: Why is Liz Truss trying to be Danny Dyer with her new book?By Guardian StaffBank Job, the…",
+   "url": "https://rssfeed.media/@guardianfeeds/117479572163164144",
+   "date": "2026-10-21T15:20:10.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.5113995685909114,
+   "allSents": [
+    {
+     "text": "Why is Liz Truss trying to be Danny Dyer with her new book?By Guardian StaffBank Job, the former prime minister’s forthcoming title, is about a shady cabal that brought down the bond market.",
+     "entail": 0.00041955606157849785,
+     "contradict": 0.9406413728823514,
+     "sim": 0.5113995685909114
+    },
+    {
+     "text": "@guardianfeeds@rssfeed.media: Why is Liz Truss trying to be Danny Dyer with her new book?By Guardian StaffBank Job, the….",
+     "entail": 0.000286109821559265,
+     "contradict": 0.9907287439701922,
+     "sim": 0.4105080541647444
+    },
+    {
+     "text": "Seemingly she has forgotten that this was her doinghttps://www.theguardian.com/politics/2026/oct/21/why-is-liz-truss-trying-to-be-danny-dyer-with-her-new-book#LizTruss #Lifeandstyle #Politics #UKnews #Books #Politicsbooks #TheGuardian #GuardianStaff",
+     "entail": 0.0008022380269187136,
+     "contradict": 0.879308084692805,
+     "sim": 0.35664869615133454
+    }
+   ]
+  },
+  {
+   "support": 0.00010642321516737051,
+   "refute": 0.05129961144927657,
+   "stance": "neutral",
+   "quote": "As yet, its not entirely clear how Truss will be once again blaming everyone & anyone but herself for the Trussession that many people still think bond market traders are pricing in to the UK's public debt yields.But for now, here'e the cover for your delectation.#politics #LizTruss #delusions h/t FT",
+   "quoteProb": 0.06839948193236876,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@ChrisMayLA6@mastodon.me.uk: Yes, folks its (nearly) here... another slice of Trussplaining; the world according to Li…",
+   "url": "https://mastodon.me.uk/@ChrisMayLA6/117478771937006119",
+   "date": "2026-10-21T11:56:40.000Z",
+   "score": 44,
+   "words": 0,
+   "maxSim": 0.4426317553906123,
+   "allSents": [
+    {
+     "text": "As yet, its not entirely clear how Truss will be once again blaming everyone & anyone but herself for the Trussession that many people still think bond market traders are pricing in to the UK's public debt yields.But for now, here'e the cover for your delectation.#politics #LizTruss #delusions h/t FT",
+     "entail": 0.00028292397181972265,
+     "contradict": 0.9066837382054025,
+     "sim": 0.4426317553906123
+    },
+    {
+     "text": "Yes, folks its (nearly) here... another slice of Trussplaining; the world according to Liz Truss.",
+     "entail": 0.0002669703259093504,
+     "contradict": 0.9711248823816586,
+     "sim": 0.4046208896475223
+    }
+   ]
+  },
+  {
+   "support": 0.000024796957377728284,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Lizz Truss brutally mocked for new 'Bank Job' book release https://fed.brid.gy/r/https://www.mirror.co.uk/news/uk-news/liz-truss-book-mocked-budget-37793306",
+   "quoteProb": 0.000026234242946881186,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@mirror.co.uk@web.brid.gy: Lizz Truss brutally mocked for new 'Bank Job' book release https://fed.brid.gy/r/https://…",
+   "url": "https://fed.brid.gy/r/https://www.mirror.co.uk/news/uk-news/liz-truss-book-mocked-budget-37793306",
+   "date": "2026-10-21T01:34:21.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.40031576228393634,
+   "allSents": [
+    {
+     "text": "Lizz Truss brutally mocked for new 'Bank Job' book release https://fed.brid.gy/r/https://www.mirror.co.uk/news/uk-news/liz-truss-book-mocked-budget-37793306",
+     "entail": 0.00009153083047327581,
+     "contradict": 0.9805447267860573,
+     "sim": 0.40031576228393634
+    },
+    {
+     "text": "@mirror.co.uk@web.brid.gy: Lizz Truss brutally mocked for new 'Bank Job' book release https://fed.brid.gy/r/https://….",
+     "entail": 0.00011669958120003713,
+     "contradict": 0.9859773558068683,
+     "sim": 0.36143796885015783
+    }
+   ]
+  },
+  {
+   "support": 0.00007554419483874416,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@manchestereveningnews.co.uk@web.brid.gy: Dougie Joyce: 'I was recalled to prison after doing shots with Liz Truss' https://fed.bri….",
+   "quoteProb": 0.00010072559311832555,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@manchestereveningnews.co.uk@web.brid.gy: Dougie Joyce: 'I was recalled to prison after doing shots with Liz Truss' https://fed.bri…",
+   "url": "https://fed.brid.gy/r/https://www.manchestereveningnews.co.uk/news/greater-manchester-news/dougie-joyce-i-recalled-prison-34577442",
+   "date": "2026-09-13T06:31:57.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.3461403262998115,
+   "allSents": [
+    {
+     "text": "@manchestereveningnews.co.uk@web.brid.gy: Dougie Joyce: 'I was recalled to prison after doing shots with Liz Truss' https://fed.bri….",
+     "entail": 0.0007640595639124891,
+     "contradict": 0.012030556433314268,
+     "sim": 0.3461403262998115
+    }
+   ]
+  },
+  {
+   "support": 0.00005203319668317687,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Liz Truss posting from Mar-a-Lago on the night MAGA imploded.",
+   "quoteProb": 0.0000554818199730025,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@irgarner: Liz Truss posting from Mar-a-Lago on the night MAGA imploded. She's just too good. pic.tw…",
+   "url": "https://x.com/irgarner/status/2117928892958982458",
+   "date": "",
+   "foundIn": "The London Economic",
+   "words": 0,
+   "maxSim": 0.40040355224536694,
+   "allSents": [
+    {
+     "text": "Liz Truss posting from Mar-a-Lago on the night MAGA imploded.",
+     "entail": 0.00019340587614963527,
+     "contradict": 0.9912363586035369,
+     "sim": 0.40040355224536694
+    },
+    {
+     "text": "@irgarner: Liz Truss posting from Mar-a-Lago on the night MAGA imploded.",
+     "entail": 0.00018359035225003583,
+     "contradict": 0.9927324376813793,
+     "sim": 0.37947348107336143
+    }
+   ]
+  }
+ ]
+}

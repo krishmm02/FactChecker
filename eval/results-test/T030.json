@@ -1,0 +1,2826 @@
+{
+ "id": "T030",
+ "claim": "Did Argentina win the 2024 Copa America?",
+ "label": true,
+ "cat": "sports",
+ "type": "event",
+ "ms": 48762,
+ "verdict": "MIXED",
+ "truth_score": 59,
+ "confidence": 44,
+ "counts": {
+  "read": 32,
+  "words": 20513,
+  "sentences": 212,
+  "supports": 7,
+  "refutes": 4,
+  "neutral": 50
+ },
+ "statement": "Argentina won the 2024 Copa America",
+ "units": [
+  {
+   "support": 0.0003106120722036837,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "5 key questions as Copa Am&#233;rica returns to US., including early predictions.",
+   "quoteProb": 0.0004141494296049116,
+   "supQuote": "5 key questions as Copa Am&#233;rica returns to US., including early predictions.",
+   "refQuote": "5 key questions as Copa Am&#233;rica returns to US., including early predictions.",
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "FOX Sports on MSN",
+   "title": "5 key questions as Copa Am&#233;rica returns to US., including early predictions",
+   "url": "https://www.msn.com/en-us/sports/soccer/5-key-questions-as-copa-am%C3%A9rica-returns-to-us-including-early-predictions/ar-AA2ieXXu",
+   "date": "Wed, 25 Nov 2026 16:07:40 GMT",
+   "words": 0,
+   "maxSim": 0.3871275735502343,
+   "allSents": [
+    {
+     "text": "5 key questions as Copa Am&#233;rica returns to US., including early predictions.",
+     "entail": 0.0016636788384580144,
+     "contradict": 0.9727498672396889,
+     "sim": 0.3871275735502343
+    }
+   ]
+  },
+  {
+   "support": 0.006643049692860954,
+   "refute": 0.03931903457420018,
+   "stance": "neutral",
+   "quote": "Argentina vs. Colombia lineups, starting 11, team news: It's Messi vs. James Rodriguez in Copa America final 2024",
+   "quoteProb": 0.0509944468704564,
+   "supQuote": "Argentina vs. Colombia lineups, starting 11, team news: It's Messi vs. James Rodriguez in Copa America final 2024",
+   "refQuote": "Argentina vs. Colombia lineups, starting 11, team news: It's Messi vs. James Rodriguez in Copa America final 2024",
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sporting News",
+   "title": "Argentina vs. Colombia lineups, starting 11, team news: It's Messi vs. James Rodriguez in Copa America final 2024",
+   "url": "https://www.sportingnews.com/us/soccer/news/argentina-colombia-lineup-starting-11-team-news-copa-america-final/81cc39bedac96c74660b8e65",
+   "date": "Sun, 14 Jul 2024 16:00:00 GMT",
+   "words": 756,
+   "maxSim": 0.6800359766214341,
+   "allSents": [
+    {
+     "text": "Argentina vs. Colombia lineups, starting 11, team news: It's Messi vs. James Rodriguez in Copa America final 2024",
+     "entail": 0.008727684928714783,
+     "contradict": 0.058831605764338366,
+     "sim": 0.6800359766214341
+    },
+    {
+     "text": "India: Unfortunately, there has been no official confirmation of TV and live stream broadcasts of Copa America in India.",
+     "entail": 0.0010940686833353982,
+     "contradict": 0.28683648395588146,
+     "sim": 0.4244898029980996
+    },
+    {
+     "text": "All three channels are available to stream on Fubo, with the latter offering a FREE seven-day trial.Spanish language coverage is also available on streaming platform ViX.Radio coverage of the match can be followed on SiriusXM FC.UK: This match will be shown in the UK on Premier Sport Player's platforms.Canada: All Copa America matches can be seen in Canada on TSN's respective TV channel and live streaming services.",
+     "entail": 0.0008714348688879999,
+     "contradict": 0.028467846105344197,
+     "sim": 0.3868329780293456
+    },
+    {
+     "text": "CTV also has the rights to this match.Australia: Australia's sole broadcaster for the Copa America is Optus Sport.",
+     "entail": 0.00011162857132386996,
+     "contradict": 0.9947615726747139,
+     "sim": 0.36351921856067215
+    },
+    {
+     "text": "Angel Di Maria will probably start on the bench for what is set to be his last match for the national team.Argentina starting lineup (4-4-2, right to left): E.",
+     "entail": 0.0005874734365918245,
+     "contradict": 0.2914256108818316,
+     "sim": 0.3548052527435863
+    }
+   ]
+  },
+  {
+   "support": 0.0004107128144874164,
+   "refute": 0.017877699001109963,
+   "stance": "neutral",
+   "quote": "United States named 2028 Copa Am&#233;rica hosts.",
+   "quoteProb": 0.02383693200147995,
+   "supQuote": "United States named 2028 Copa Am&#233;rica hosts.",
+   "refQuote": "United States named 2028 Copa Am&#233;rica hosts.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "United States named 2028 Copa Am&#233;rica hosts",
+   "url": "https://www.nytimes.com/athletic/7809022/2026/11/24/copa-america-2028-united-states-hosts/",
+   "date": "Tue, 24 Nov 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.444409053207117,
+   "allSents": [
+    {
+     "text": "United States named 2028 Copa Am&#233;rica hosts.",
+     "entail": 0.0013272435199698522,
+     "contradict": 0.29296833186298793,
+     "sim": 0.444409053207117
+    }
+   ]
+  },
+  {
+   "support": 0.002696991836989994,
+   "refute": 0.003111324381696142,
+   "stance": "neutral",
+   "quote": "South America's continental tournament is making another foray into the United States, despite major issues in 2024 ...",
+   "quoteProb": 0.004146325033834232,
+   "supQuote": "Why the Copa Am&#233;rica will return to the United States again in 2028.",
+   "refQuote": "South America's continental tournament is making another foray into the United States, despite major issues in 2024 ...",
+   "read": false,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Why the Copa Am&#233;rica will return to the United States again in 2028",
+   "url": "https://www.nytimes.com/athletic/7807276/2026/11/24/copa-america-2028-conmebol-concacaf-usa/",
+   "date": "Tue, 24 Nov 2026 07:33:00 GMT",
+   "words": 0,
+   "maxSim": 0.4916259028548703,
+   "allSents": [
+    {
+     "text": "South America's continental tournament is making another foray into the United States, despite major issues in 2024 ...",
+     "entail": 0.003237510574095588,
+     "contradict": 0.017366587513328483,
+     "sim": 0.4916259028548703
+    },
+    {
+     "text": "Why the Copa Am&#233;rica will return to the United States again in 2028.",
+     "entail": 0.00871630443239994,
+     "contradict": 0.0028295933539584086,
+     "sim": 0.42067031808012584
+    }
+   ]
+  },
+  {
+   "support": 0.002453870334763381,
+   "refute": 0.0011431393398615797,
+   "stance": "neutral",
+   "quote": "Why the Copa Am&#233;rica will return to the United States again in 2028.",
+   "quoteProb": 0.0030051406524026045,
+   "supQuote": "Why the Copa Am&#233;rica will return to the United States again in 2028.",
+   "refQuote": "CONMEBOL and CONCACAF made a joint announcement today, confirming what had long been rumored, that the Copa America will return to the United States in 2028.",
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Why the Copa Am&#233;rica will return to the United States again in 2028",
+   "url": "https://www.nytimes.com/athletic/7807276/2026/11/24/copa-america-2028-conmebol-concacaf-usa/",
+   "date": "Tue, 24 Nov 2026 14:46:00 GMT",
+   "words": 0,
+   "maxSim": 0.5446498940132339,
+   "allSents": [
+    {
+     "text": "CONMEBOL and CONCACAF made a joint announcement today, confirming what had long been rumored, that the Copa America will return to the United States in 2028.",
+     "entail": 0.0019076293000618216,
+     "contradict": 0.003663248148193091,
+     "sim": 0.5446498940132339
+    },
+    {
+     "text": "Why the Copa Am&#233;rica will return to the United States again in 2028.",
+     "entail": 0.00871630443239994,
+     "contradict": 0.0028295933539584086,
+     "sim": 0.42067031808012584
+    }
+   ]
+  },
+  {
+   "support": 0.0073601848412815545,
+   "refute": 0.05044364539249464,
+   "stance": "neutral",
+   "quote": "Argentina won't pressure Lionel Messi to play at 2028 Copa Am&#233;rica.",
+   "quoteProb": 0.06659558311854218,
+   "supQuote": "Argentina won't pressure Lionel Messi to play at 2028 Copa Am&#233;rica.",
+   "refQuote": "Argentina won't pressure Lionel Messi to play at 2028 Copa Am&#233;rica.",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Argentina won't pressure Lionel Messi to play at 2028 Copa Am&#233;rica",
+   "url": "https://www.espn.co.uk/football/story/_/id/49551772/argentina-pressure-lionel-messi-play-2028-copa-america",
+   "date": "Fri, 07 Aug 2026 04:05:00 GMT",
+   "words": 0,
+   "maxSim": 0.6381083735206899,
+   "allSents": [
+    {
+     "text": "Argentina won't pressure Lionel Messi to play at 2028 Copa Am&#233;rica.",
+     "entail": 0.009729680619317343,
+     "contradict": 0.09159976122451556,
+     "sim": 0.6381083735206899
+    },
+    {
+     "text": "Argentina will not put pressure on Lionel Messi to play at the 2028 Copa América but will continue to let their superstar decide when he wants to compete with the national team, according to the ...",
+     "entail": 0.001501535346438198,
+     "contradict": 0.0035113223045814923,
+     "sim": 0.5898362077236584
+    }
+   ]
+  },
+  {
+   "support": 0.002335728371895429,
+   "refute": 0.026960601832916896,
+   "stance": "neutral",
+   "quote": "US to host Brazil, Argentina at 2028 Copa America in 16-team tournament.",
+   "quoteProb": 0.03533878569800936,
+   "supQuote": "US to host Brazil, Argentina at 2028 Copa America in 16-team tournament.",
+   "refQuote": "US to host Brazil, Argentina at 2028 Copa America in 16-team tournament.",
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "FOX Sports on MSN",
+   "title": "US to host Brazil, Argentina at 2028 Copa America in 16-team tournament",
+   "url": "https://www.msn.com/en-us/sports/soccer/us-to-host-brazil-argentina-at-2028-copa-america-in-16-team-tournament/ar-AA2i9fQE",
+   "date": "Tue, 24 Nov 2026 12:53:57 GMT",
+   "words": 0,
+   "maxSim": 0.6898204132118754,
+   "allSents": [
+    {
+     "text": "The Copa America soccer tournament is returning to the U.S. in 2028, with Argentina and Brazil joining the eight other national teams from South America with six more included from North America.",
+     "entail": 0.0020294682585101287,
+     "contradict": 0.0020302951313830985,
+     "sim": 0.6898204132118754
+    },
+    {
+     "text": "US to host Brazil, Argentina at 2028 Copa America in 16-team tournament.",
+     "entail": 0.002437815076357196,
+     "contradict": 0.04336741920391907,
+     "sim": 0.6644608395891067
+    }
+   ]
+  },
+  {
+   "support": 0.0024929049111157247,
+   "refute": 0.005098127357186899,
+   "stance": "neutral",
+   "quote": "United States to host Copa Am&#233;rica for 2nd straight edition in 2028.",
+   "quoteProb": 0.00661404800130762,
+   "supQuote": "United States to host Copa Am&#233;rica for 2nd straight edition in 2028.",
+   "refQuote": "United States to host Copa Am&#233;rica for 2nd straight edition in 2028.",
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN United Kingdom",
+   "title": "United States to host Copa Am&#233;rica for 2nd straight edition in 2028",
+   "url": "https://www.espn.co.uk/football/story/_/id/50583160/united-states-2028-copa-america",
+   "date": "Tue, 24 Nov 2026 07:17:00 GMT",
+   "words": 0,
+   "maxSim": 0.5153020134781524,
+   "allSents": [
+    {
+     "text": "The United States will host the 2028 Copa América, seeing the tournament return to American soil for the third time.",
+     "entail": 0.001102850638263747,
+     "contradict": 0.0017324883433367444,
+     "sim": 0.5153020134781524
+    },
+    {
+     "text": "United States to host Copa Am&#233;rica for 2nd straight edition in 2028.",
+     "entail": 0.006905243725372959,
+     "contradict": 0.05360985235176836,
+     "sim": 0.4570121220885406
+    }
+   ]
+  },
+  {
+   "support": 0.03737178309569774,
+   "refute": 0.5852516442958708,
+   "stance": "refutes",
+   "quote": "Won it all: Angel Di Maria set to retire from Argentina duty after 2024's Copa America",
+   "quoteProb": 0.774815952166461,
+   "supQuote": "Won it all: Angel Di Maria set to retire from Argentina duty after 2024's Copa America",
+   "refQuote": "Won it all: Angel Di Maria set to retire from Argentina duty after 2024's Copa America",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Won it all: Angel Di Maria set to retire from Argentina duty after 2024's Copa America",
+   "url": "https://www.goal.com/en-ae/news/angel-di-maria-set-to-retire-from-argentina-duty-2024-copa-america/blt60b4775b6ef9a5db",
+   "date": "Thu, 07 Sep 2023 09:59:00 GMT",
+   "words": 245,
+   "maxSim": 0.7582817809505253,
+   "allSents": [
+    {
+     "text": "Won it all: Angel Di Maria set to retire from Argentina duty after 2024's Copa America",
+     "entail": 0.042524765525697436,
+     "contradict": 0.774815952166461,
+     "sim": 0.7582817809505253
+    },
+    {
+     "text": "Di Maria might retire from Argentina dutyWon World Cup in 2022Copa America 2024 set to be his last international tournamentWHAT HAPPENED?",
+     "entail": 0.053686927436307375,
+     "contradict": 0.534964588052789,
+     "sim": 0.5578383468085697
+    },
+    {
+     "text": "Getty07 Sep 2023 12:59-04:00Angel Di Maria is reportedly set to retire from Argentina duty after 2024 Copa America.",
+     "entail": 0.030052875771680435,
+     "contradict": 0.008973287391089468,
+     "sim": 0.5551999545821065
+    },
+    {
+     "text": "He found the net in the final against France and was an influential figure on the pitch throughout the 120 minutes.THE BIGGER PICTURE: Di Maria also scored in the 2021 Copa America final triumph against Brazil and again in the 2022 Finalissima win against Italy which has sealed his legacy in Albiceleste colours.",
+     "entail": 0.002260113041662068,
+     "contradict": 0.26842900199826203,
+     "sim": 0.43850625740232885
+    },
+    {
+     "text": "According to ESPN Argentina, the winger may retire from international football after next year's continental tournament.",
+     "entail": 0.0020246448717646396,
+     "contradict": 0.4336290201299262,
+     "sim": 0.3741029093741158
+    }
+   ]
+  },
+  {
+   "support": 0.0058427729025101625,
+   "refute": 0.00356414992289659,
+   "stance": "neutral",
+   "quote": "The 2024 edition, won by Argentina, drew more than 1.5 million spectators and produced most of the $319 million Conmebol earned from its national-team competitions that year.",
+   "quoteProb": 0.00731211789563055,
+   "supQuote": "The 2024 edition, won by Argentina, drew more than 1.5 million spectators and produced most of the $319 million Conmebol earned from its national-team competitions that year.",
+   "refQuote": "The US will have hosted three of the five Copa America editions between 2016 and 2028.",
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Inside World Football",
+   "title": "Copa America confirmed to return to the USA in 2028",
+   "url": "https://www.insideworldfootball.com/2026/11/25/copa-america-confirmed-to-return-to-the-usa-in-2028/",
+   "date": "Mon, 23 Nov 2026 01:37:47 GMT",
+   "words": 360,
+   "maxSim": 0.5998810365165356,
+   "allSents": [
+    {
+     "text": "The 2024 edition, won by Argentina, drew more than 1.5 million spectators and produced most of the $319 million Conmebol earned from its national-team competitions that year.",
+     "entail": 0.008534188400837991,
+     "contradict": 0.0003512542672214584,
+     "sim": 0.5998810365165356
+    },
+    {
+     "text": "Copa America confirmed to return to the USA in 2028",
+     "entail": 0.0019434620745048432,
+     "contradict": 0.0036993383729647823,
+     "sim": 0.5583833663078249
+    },
+    {
+     "text": "“The Conmebol Copa America is much more than a tournament: it is part of our identity, our history, and the greatness of South American football,” said Alejandro Domínguez, Conmebol president and FIFA vice-president.",
+     "entail": 0.0002446666928114009,
+     "contradict": 0.005820082581225025,
+     "sim": 0.541025982703968
+    },
+    {
+     "text": "The US will have hosted three of the five Copa America editions between 2016 and 2028.",
+     "entail": 0.002063313084942255,
+     "contradict": 0.01029867076227567,
+     "sim": 0.5356330033953325
+    },
+    {
+     "text": "25th November 2026 November 24 – Conmebol and Concacaf confirmed on Tuesday that the 2028 Copa América will be played in the United States, making it the second edition in a row on American soil.",
+     "entail": 0.0008715935082621623,
+     "contradict": 0.0019611094502785813,
+     "sim": 0.5273020742601298
+    },
+    {
+     "text": "The tournament will run from June 9 to July 9 and keeps the 16-team format used in 2024: ten CONMEBOL nations and six from Concacaf.",
+     "entail": 0.0005063322686115539,
+     "contradict": 0.0063470733785762875,
+     "sim": 0.376523078259049
+    },
+    {
+     "text": "The Los Angeles Olympics open on 14 July 2028, five days after the Copa final, and the US will send a men’s team under Steve Cherundolo.",
+     "entail": 0.0016712052649021413,
+     "contradict": 0.003210365756939418,
+     "sim": 0.37469118791635253
+    }
+   ]
+  },
+  {
+   "support": 0.0008955152354556067,
+   "refute": 0.053277796719411255,
+   "stance": "neutral",
+   "quote": "2028 Copa América to be played in United States with six Concacaf teams.",
+   "quoteProb": 0.07103706229254834,
+   "supQuote": "2028 Copa América to be played in United States with six Concacaf teams.",
+   "refQuote": "2028 Copa América to be played in United States with six Concacaf teams.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "2028 Copa América to be played in United States with six Concacaf teams",
+   "url": "https://www.theguardian.com/football/2026/nov/24/2028-copa-america-united-states-concacaf-conmebol",
+   "date": "Tue, 24 Nov 2026 16:13:00 GMT",
+   "words": 0,
+   "maxSim": 0.5260860079215648,
+   "allSents": [
+    {
+     "text": "2028 Copa América to be played in United States with six Concacaf teams.",
+     "entail": 0.0017263798037881074,
+     "contradict": 0.20088529208791583,
+     "sim": 0.5260860079215648
+    },
+    {
+     "text": "The South American tournament returns to the US for the third time, with a schedule that will overlap with the Euros but not Olympics ...",
+     "entail": 0.001479310710471964,
+     "contradict": 0.24599027705388654,
+     "sim": 0.3559655081702429
+    }
+   ]
+  },
+  {
+   "support": 0.0002942806840694532,
+   "refute": 0.3169848627692434,
+   "stance": "neutral",
+   "quote": "The Inter Milan forward net the winner in. a 1-0 victory over Colombia to lift Copa America.DID YOU KNOW?Messi sustained a knock midway through the first half, and was down on the pitch for two minutes receiving medical treatment on what appeared to be a right ankle injury.",
+   "quoteProb": 0.32076819897367337,
+   "supQuote": "Argentina talisman Lionel Messi tearfully subbed off with non-contact injury in Copa America final against Colombia",
+   "refQuote": "The Inter Milan forward net the winner in. a 1-0 victory over Colombia to lift Copa America.DID YOU KNOW?Messi sustained a knock midway through the first half, and was down on the pitch for two minutes receiving medical treatment on what appeared to be a right ankle injury.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Argentina talisman Lionel Messi tearfully subbed off with non-contact injury in Copa America final against Colombia",
+   "url": "https://www.goal.com/en-om/lists/argentina-lionel-messi-tearfully-subbed-off-injury-copa-america-final-colombia/blt33ca84acd1ef319a",
+   "date": "Thu, 18 Dec 2025 08:00:00 GMT",
+   "words": 255,
+   "maxSim": 0.5302139126208746,
+   "allSents": [
+    {
+     "text": "Argentina talisman Lionel Messi tearfully subbed off with non-contact injury in Copa America final against Colombia",
+     "entail": 0.0004817241903017267,
+     "contradict": 0.8319317776349395,
+     "sim": 0.5302139126208746
+    },
+    {
+     "text": "The Inter Milan forward net the winner in. a 1-0 victory over Colombia to lift Copa America.DID YOU KNOW?Messi sustained a knock midway through the first half, and was down on the pitch for two minutes receiving medical treatment on what appeared to be a right ankle injury.",
+     "entail": 0.0003652137988823054,
+     "contradict": 0.9908713818288953,
+     "sim": 0.5171170037371401
+    },
+    {
+     "text": "In a contentious match, Messi played his role, completing 85% of his passes with one big chance created and one shot on target.Lucky for him, though, supersub Lautaro Martinez came to the rescue of Argentina.",
+     "entail": 0.00025306908300590263,
+     "contradict": 0.8471538924539512,
+     "sim": 0.38141773152920916
+    }
+   ]
+  },
+  {
+   "support": 0.00039641900986529073,
+   "refute": 0.002213111753510768,
+   "stance": "neutral",
+   "quote": "Messi sobs in Argentina’s Copa win after ‘inhuman’ fan chaos; inside Spain’s Euro glory.",
+   "quoteProb": 0.0029508156713476904,
+   "supQuote": "Messi sobs in Argentina’s Copa win after ‘inhuman’ fan chaos; inside Spain’s Euro glory.",
+   "refQuote": "Messi sobs in Argentina’s Copa win after ‘inhuman’ fan chaos; inside Spain’s Euro glory.",
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Messi sobs in Argentina’s Copa win after ‘inhuman’ fan chaos; inside Spain’s Euro glory",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRHQyXzdIbnNnVlk1LVFrV0FvalBPcFRIb3dDTGlZLUpDSkprVWJFTzAtN0drUGF0NHhkTE13UDc1NmtBVm1xQS1zczZPWGVMNjV0SHpWb3FRZzAyVkd4ZHJHa2Q1elFoN2dSRk84ZU93YWQ2MVRwNUk5dDRxZzhYXzc0Y2JXbUFGY2tIcTc3c3pYRXNEVHNCdEY3dmlIMVpFQzU0?oc=5",
+   "date": "Tue, 13 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5011993248328812,
+   "allSents": [
+    {
+     "text": "Messi sobs in Argentina’s Copa win after ‘inhuman’ fan chaos; inside Spain’s Euro glory.",
+     "entail": 0.0009194640095874842,
+     "contradict": 0.010902118992076052,
+     "sim": 0.5011993248328812
+    }
+   ]
+  },
+  {
+   "support": 0.0003515490678464398,
+   "refute": 0.13145256629239682,
+   "stance": "neutral",
+   "quote": "World Cup success could prompt Copa America revamp but fans fume over plans for USA to host.",
+   "quoteProb": 0.17527008838986244,
+   "supQuote": "World Cup success could prompt Copa America revamp but fans fume over plans for USA to host.",
+   "refQuote": "World Cup success could prompt Copa America revamp but fans fume over plans for USA to host.",
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "talkSPORT",
+   "title": "World Cup success could prompt Copa America revamp but fans fume over plans for USA to host",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHRVVC1DZV9VQ0NEcXhRMThCd0JOMGQ3QXVWR1ZVUGVtYmdoeUZSSlJKaHZ0Y1NZOFdXVHloekFFU3Rkb1cxcV9tYkkyd1lwYmdmUTR6Nmk5M0Rna2owOVU0LTZhV1hRT0VJYkRVZmJuTmRWVnBvYW80STRSSHNFX1o5ZXNQVXQ4WEkyamg4T1lkM2lNbktiNlZMOWVVdDN6aFBnNnZqUmlHZw?oc=5",
+   "date": "Mon, 22 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5123236774232592,
+   "allSents": [
+    {
+     "text": "World Cup success could prompt Copa America revamp but fans fume over plans for USA to host.",
+     "entail": 0.0007726704513252753,
+     "contradict": 0.5695291607146479,
+     "sim": 0.5123236774232592
+    }
+   ]
+  },
+  {
+   "support": 0.0006309800808033049,
+   "refute": 0.03864710087336543,
+   "stance": "neutral",
+   "quote": "A Comeback For The Ages: 4 Takeaways From Argentina's Semifinal Win Over England.",
+   "quoteProb": 0.05152946783115391,
+   "supQuote": "A Comeback For The Ages: 4 Takeaways From Argentina's Semifinal Win Over England.",
+   "refQuote": "A Comeback For The Ages: 4 Takeaways From Argentina's Semifinal Win Over England.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "FOX Sports",
+   "title": "A Comeback For The Ages: 4 Takeaways From Argentina's Semifinal Win Over England",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOF9EeDFaV3dPeHl5R3Z4OXEzQTYxVWRkckNza29jcjBWbmFoNUE2NWE1a3dOTkxXSjlNWVFOdTVScEpiZnFxeVBSUS1RMi1KSlRxR1NYeWw2NDZfckpQenFiemVtSU1JSFktSmFPOVgwcFlUVEEyT2g5a2k2SnZSNUFJSTZubGI2ckZmanNiYVJ6bzR2eDVseDNOZDVjN0c4dDBOQ1pZQ3ZRVFFTTVlXb1JsTFNpaVhZ0gG4AUFVX3lxTE05QzBMdDNUbGJsa2t1U1J2eTVsRW1LYmQ3SkNCMEpMdWk4SGJiT08zdlRvcjVucThUQnhUb01ITnFyWnlsMXdUR2hfbGc4SjhUd0hBVEl5WllVSm5GWUFBV3ZRNU02bEg4YmZCbWFHVjNkdFA0dEdVRG1JUlpOVkk2amJDVUFaM29wTWY2Sk1oUkRXVVZKMGM3dUhQbjFQUW4wTkRTMGlOWkhXb2hOZVF4SXgxSEJsQTY?oc=5",
+   "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4410707955915178,
+   "allSents": [
+    {
+     "text": "A Comeback For The Ages: 4 Takeaways From Argentina's Semifinal Win Over England.",
+     "entail": 0.002087302122362505,
+     "contradict": 0.7336619199879303,
+     "sim": 0.4410707955915178
+    }
+   ]
+  },
+  {
+   "support": 0.024820477611500913,
+   "refute": 0.08696066857354373,
+   "stance": "neutral",
+   "quote": "He returned months later and finally won his first major international title with Argentina in 2021 at the Copa America championship.A year later, Messi completed the journey in Qatar.",
+   "quoteProb": 0.09587822052595861,
+   "supQuote": "“But the weird thing is that then came Messi — in a peripheral country, two of the best players in the entire history came from Argentina.”In other words, said Muzio, “Messi gave Argentines a reason to feel proud.”Argentina's Lionel Messi holds the trophy while celebrating with teammates after defeating Colombia in the Copa America final soccer match in Miami Gardens, Fla., Monday, July 15, 2024.",
+   "refQuote": "He returned months later and finally won his first major international title with Argentina in 2021 at the Copa America championship.A year later, Messi completed the journey in Qatar.",
+   "read": true,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Courthouse News Service",
+   "title": "In bittersweet night, Lionel Messi says goodbye to Argentina’s national team",
+   "url": "https://www.courthousenews.com/in-bittersweet-night-lionel-messi-says-goodbye-to-argentinas-national-team/",
+   "date": "Wed, 07 Oct 2026 07:00:00 GMT",
+   "words": 1066,
+   "maxSim": 0.7278352490015592,
+   "allSents": [
+    {
+     "text": "“But the weird thing is that then came Messi — in a peripheral country, two of the best players in the entire history came from Argentina.”In other words, said Muzio, “Messi gave Argentines a reason to feel proud.”Argentina's Lionel Messi holds the trophy while celebrating with teammates after defeating Colombia in the Copa America final soccer match in Miami Gardens, Fla., Monday, July 15, 2024.",
+     "entail": 0.03230176721225889,
+     "contradict": 0.008054966802170181,
+     "sim": 0.7278352490015592
+    },
+    {
+     "text": "He returned months later and finally won his first major international title with Argentina in 2021 at the Copa America championship.A year later, Messi completed the journey in Qatar.",
+     "entail": 0.0023766088092269625,
+     "contradict": 0.11079502726823054,
+     "sim": 0.6796097213654935
+    },
+    {
+     "text": "He scored twice in the World Cup final against France and converted his penalty in the shootout, leading Argentina to its third title.After years of doubts, Messi had finally won over his country.Parents named their children Leo.",
+     "entail": 0.0015332041435288748,
+     "contradict": 0.029723070510697,
+     "sim": 0.45510549927417443
+    },
+    {
+     "text": "“Not being a part anymore will be a huge pain.”Three months ago, Argentina lost the World Cup final to Spain, missing its chance to win a second consecutive cup.",
+     "entail": 0.0004705791201288255,
+     "contradict": 0.9541634584966602,
+     "sim": 0.438930093847178
+    },
+    {
+     "text": "Throughout his career, he scored 126 goals with Argentina — second only to Portugal’s Cristiano Ronaldo.But statistics only tell part of the story.“Maradona put Argentina on the map,” recalled Diego Muzio, a sports sociologist and researcher at the University of San Martín, citing the player’s rise to international stardom in the ’70s.",
+     "entail": 0.0002441882313203738,
+     "contradict": 0.012493782296673781,
+     "sim": 0.430560905910821
+    },
+    {
+     "text": "“I’ll be forever grateful for what we’ve lived.”A drone display featuring Argentina's Lionel Messi's jersey is seen at the end of his final match for the national team, a soccer friendly against Benin, in Buenos Aires, Argentina, Tuesday, Oct.6, 2026.",
+     "entail": 0.0007523872716001104,
+     "contradict": 0.2200038174586978,
+     "sim": 0.42392045980726567
+    },
+    {
+     "text": "His career with Argentina became a long story of extraordinary highs, painful defeats and, eventually, redemption.But Argentina’s affair with Messi would take time.Despite his success in Spain and France, Messi struggled to win over Argentine fans, who compared him with national legend Diego Maradona and expected similar success.",
+     "entail": 0.0002380671937853051,
+     "contradict": 0.024445003455284744,
+     "sim": 0.41932357934287356
+    }
+   ]
+  },
+  {
+   "support": 0.0006842073322896081,
+   "refute": 0.10941372755527816,
+   "stance": "neutral",
+   "quote": "FIFA World Cup 2026: Spain and Argentina meet 60 years later for the first final between champions of Europe and South America.",
+   "quoteProb": 0.1458849700737042,
+   "supQuote": "FIFA World Cup 2026: Spain and Argentina meet 60 years later for the first final between champions of Europe and South America.",
+   "refQuote": "FIFA World Cup 2026: Spain and Argentina meet 60 years later for the first final between champions of Europe and South America.",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "FIFA World Cup 2026: Spain and Argentina meet 60 years later for the first final between champions of Europe and South America",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPelpxYkVIa29mcTltZ0pCSG5Fc2c5ZHEyeXlRRmhIRkhlRnB4Sk91dHVVbDdRMFc4RlllSE5xMHR6LUtjeTA3Ui1FaE5TblZJanhTYWowY1RNNks3Ymg3ZldoWHBsSmF4Q1ZKQndQaEw4cXlrLXlQaVk2Mk8walJLRjRLV214WExxOVowV0sxMG9CYjVtMW5LVzFSQWY?oc=5",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5729275680978823,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026: Spain and Argentina meet 60 years later for the first final between champions of Europe and South America.",
+     "entail": 0.0011698955781336523,
+     "contradict": 0.2861844438283284,
+     "sim": 0.5729275680978823
+    }
+   ]
+  },
+  {
+   "support": 0.001937307018901303,
+   "refute": 0.307997798140758,
+   "stance": "neutral",
+   "quote": "Copa America 2024 top goalscorers: Lautaro Martinez wins Golden Boot.",
+   "quoteProb": 0.41066373085434404,
+   "supQuote": "Copa America 2024 top goalscorers: Lautaro Martinez wins Golden Boot.",
+   "refQuote": "Copa America 2024 top goalscorers: Lautaro Martinez wins Golden Boot.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Copa America 2024 top goalscorers: Lautaro Martinez wins Golden Boot",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMlJwU1JGaUxXVDVTUFJSZERJa2pJaU9uYUo4TjVNQUtueWJMUWJOS3FudWY5WW4yc3FkSlp3dkhndDV6VlB0ZjdSaUJZTEQ4aThleS1BTm9qbTJZV2VJZ05Kdnl4WmdzTzJaNmVVNVJCNURUOENEUnJZV3p3X1VzdXFWZDVsWUUxRGc?oc=5",
+   "date": "Tue, 23 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5536775787611402,
+   "allSents": [
+    {
+     "text": "Copa America 2024 top goalscorers: Lautaro Martinez wins Golden Boot.",
+     "entail": 0.0035638806284566268,
+     "contradict": 0.9216139340497759,
+     "sim": 0.5536775787611402
+    }
+   ]
+  },
+  {
+   "support": 0.0008438458241441145,
+   "refute": 0.10603351966923895,
+   "stance": "neutral",
+   "quote": "Brazil won an epic final and are the champions of the CONMEBOL Copa América Futsal 2026.",
+   "quoteProb": 0.14137802622565193,
+   "supQuote": "Brazil won an epic final and are the champions of the CONMEBOL Copa América Futsal 2026.",
+   "refQuote": "Brazil won an epic final and are the champions of the CONMEBOL Copa América Futsal 2026.",
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "copaamerica.com",
+   "title": "Brazil won an epic final and are the champions of the CONMEBOL Copa América Futsal 2026",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWXJXWjRBMDNrempHSFNIcFN2ck9VQmpFaW44c2hfSTFMTXBpOVhwdnlmck1XTzF6cUNIeGxPaUROZ04wWnVBemJzYk94VkJLRW8tckZXMFMtSVNabkxrODBBbDRqUEEyQkZHcVZaWUg4SWRSNS1TVWE1QV9pZWJUcGxxSVlsVXl3U0E?oc=5",
+   "date": "Sun, 01 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5725313711976978,
+   "allSents": [
+    {
+     "text": "Brazil won an epic final and are the champions of the CONMEBOL Copa América Futsal 2026.",
+     "entail": 0.0014449518827990492,
+     "contradict": 0.2780635061145751,
+     "sim": 0.5725313711976978
+    }
+   ]
+  },
+  {
+   "support": 0.014048094084501686,
+   "refute": 0.3049684507045444,
+   "stance": "neutral",
+   "quote": "Their 2024 triumph over Colombia secured a record 16th Copa America title, moving them ahead of Uruguay, which has won the competition 15 times.",
+   "quoteProb": 0.4007382210838898,
+   "supQuote": "Their 2024 triumph over Colombia secured a record 16th Copa America title, moving them ahead of Uruguay, which has won the competition 15 times.",
+   "refQuote": "Their 2024 triumph over Colombia secured a record 16th Copa America title, moving them ahead of Uruguay, which has won the competition 15 times.",
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Blueprint Newspapers",
+   "title": "Copa America 2028: USA to host historic tournament for third time",
+   "url": "https://blueprint.ng/copa-america-2028-usa-to-host-historic-tournament-for-third-time/",
+   "date": "Tue, 24 Nov 2026 21:06:00 GMT",
+   "words": 663,
+   "maxSim": 0.7678070150599945,
+   "allSents": [
+    {
+     "text": "Their 2024 triumph over Colombia secured a record 16th Copa America title, moving them ahead of Uruguay, which has won the competition 15 times.",
+     "entail": 0.018020725292366844,
+     "contradict": 0.4007382210838898,
+     "sim": 0.7678070150599945
+    },
+    {
+     "text": "Argentina to defend title Argentina will enter the 2028 competition as defending champions after winning the 2021 and 2024 editions.",
+     "entail": 0.0023384440395580837,
+     "contradict": 0.0008936983927331073,
+     "sim": 0.6188317311446415
+    },
+    {
+     "text": "The 2024 Copa America ran from June 20 to July 14, with its final taking place on the same day the Paris Olympic Games opened.",
+     "entail": 0.0003567868008633486,
+     "contradict": 0.0015306743968307981,
+     "sim": 0.6021365699913626
+    },
+    {
+     "text": "Spread the word The United States is expected to host the 2028 Copa America, with the South American Football Confederation (CONMEBOL) reportedly informing its member associations that the tournament will return to American soil for a second consecutive edition.",
+     "entail": 0.0014762811531322598,
+     "contradict": 0.0011783762576363494,
+     "sim": 0.5865913174570361
+    },
+    {
+     "text": "Copa America 2028: USA to host historic tournament for third time",
+     "entail": 0.0015045818625618425,
+     "contradict": 0.02160552019644963,
+     "sim": 0.5794253913018398
+    },
+    {
+     "text": "Argentina emerged champions after defeating Colombia 1-0 in the final at the Hard Rock Stadium in Miami Gardens, Florida, through Lautaro Martinez’s extra-time goal.",
+     "entail": 0.0013768740204604083,
+     "contradict": 0.017398950348507847,
+     "sim": 0.5733555396120233
+    },
+    {
+     "text": "Brazil remain another major contender, having won the tournament nine times, while Colombia, Uruguay and other South American nations will be hoping to challenge Argentina’s dominance.",
+     "entail": 0.0005047193026919302,
+     "contradict": 0.038557097493601124,
+     "sim": 0.5573999137469241
+    }
+   ]
+  },
+  {
+   "support": 0.0005730782134431612,
+   "refute": 0.18958377947577687,
+   "stance": "neutral",
+   "quote": "Spain totally dominated throughout, with Argentina only having their first shot in extra time.",
+   "quoteProb": 0.22307280557879727,
+   "supQuote": "45' HT 0-0: Argentina and Spain cancel each other out in the first halfArgentina and Spain have cancelled each other out in the first half of the FIFA World Cup 2026 final.",
+   "refQuote": "Spain totally dominated throughout, with Argentina only having their first shot in extra time.",
+   "read": true,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Caught Offside",
+   "title": "World Cup 2026 Live: Spain beat Argentina 1-0 to lift the World Cup, Rodri & Cubarsi win awards",
+   "url": "https://www.caughtoffside.com/2026/07/15/world-cup-2026-live-news/",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 1922,
+   "maxSim": 0.5095350033187513,
+   "allSents": [
+    {
+     "text": "World Cup 2026 Live: Spain beat Argentina 1-0 to lift the World Cup, Rodri & Cubarsi win awards",
+     "entail": 0.0006845835368030081,
+     "contradict": 0.29859841803809456,
+     "sim": 0.5095350033187513
+    },
+    {
+     "text": "Spain totally dominated throughout, with Argentina only having their first shot in extra time.",
+     "entail": 0.0005285010345426156,
+     "contradict": 0.9739250597092494,
+     "sim": 0.488713543210006
+    },
+    {
+     "text": "45' HT 0-0: Argentina and Spain cancel each other out in the first halfArgentina and Spain have cancelled each other out in the first half of the FIFA World Cup 2026 final.",
+     "entail": 0.001375142111673604,
+     "contradict": 0.2847846349824879,
+     "sim": 0.45970841112137345
+    },
+    {
+     "text": "You can’t say that’s not deserved…Argentina still havent had a single shot…",
+     "entail": 0.00030529190484307423,
+     "contradict": 0.9954745178993768,
+     "sim": 0.42854728967779615
+    },
+    {
+     "text": "Ferran Torres’ goal in extra time gave the European giants a 1-0 victory over reigning world champions Argentina, and few will argue with that result.",
+     "entail": 0.00045055044917945695,
+     "contradict": 0.9669223426267516,
+     "sim": 0.3662731132009642
+    }
+   ]
+  },
+  {
+   "support": 0.008083640895041237,
+   "refute": 0.010327365431584832,
+   "stance": "neutral",
+   "quote": "Argentina Copa America 2024 squad: Enzo Fernandez in, Paulo Dybala out of preliminary selection.",
+   "quoteProb": 0.013769820575446443,
+   "supQuote": "Argentina Copa America 2024 squad: Enzo Fernandez in, Paulo Dybala out of preliminary selection.",
+   "refQuote": "Argentina Copa America 2024 squad: Enzo Fernandez in, Paulo Dybala out of preliminary selection.",
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Argentina Copa America 2024 squad: Enzo Fernandez in, Paulo Dybala out of preliminary selection",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOVBwYWVfNUU4M0VRV1A3Yjk5TFBMSUFnQzRZSU95X1NKMlp4YnFjTlBmOVRsVk1CLWtOYXZyUFJ5d25zU3BIV2NBQkoyZGJqVTRjdlRrOWJQWi1WNmhWNmY2blExNWFpVFVhdkRDLXN5bUpwak5HSXVFY1hUeFBZaHNqNDNNQUdpOEZSYXVJMA?oc=5",
+   "date": "Tue, 23 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6753964492465915,
+   "allSents": [
+    {
+     "text": "Argentina Copa America 2024 squad: Enzo Fernandez in, Paulo Dybala out of preliminary selection.",
+     "entail": 0.010778187860054982,
+     "contradict": 0.01617464214878494,
+     "sim": 0.6753964492465915
+    }
+   ]
+  },
+  {
+   "support": 0.00020500176793952028,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "5 Key Questions As Copa América Returns To U.S., Including Early Predictions.",
+   "quoteProb": 0.00027333569058602704,
+   "supQuote": "5 Key Questions As Copa América Returns To U.S., Including Early Predictions.",
+   "refQuote": "5 Key Questions As Copa América Returns To U.S., Including Early Predictions.",
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "FOX Sports",
+   "title": "5 Key Questions As Copa América Returns To U.S., Including Early Predictions",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3NSbFBQVXM5ejV6V3k1T2s0dXE4UjVxaldkUGFTX2F0UmlaOTh1Ml9vR3B3a280aWNoM1NpdHprZ0hGdGFQWUhDU1NzUXFmSU5tOWZ0MFRnWDFUTVhxTldvYm5mbTFldUJFQ01Ja1lMUnRvbnY5VTFIZWx5dS05Q1p6MTZNVVl5QUJUTDJqd1lMT0lNQTh0Q1doZU1UcHppbjlDdlJqN0pJVzZMUVJjTQ?oc=5",
+   "date": "Thu, 26 Nov 2026 00:07:40 GMT",
+   "words": 0,
+   "maxSim": 0.41650039501470126,
+   "allSents": [
+    {
+     "text": "5 Key Questions As Copa América Returns To U.S., Including Early Predictions.",
+     "entail": 0.0008211774019567667,
+     "contradict": 0.42233668980668265,
+     "sim": 0.41650039501470126
+    }
+   ]
+  },
+  {
+   "support": 0.00004470284680457924,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "\"After this time that has passed since the World Cup final, thinking about it a lot, I want to communicate to you all that I'm retiring from the Argentina team,\" reads his statement.",
+   "quoteProb": 0.00004627663420445249,
+   "supQuote": "\"After this time that has passed since the World Cup final, thinking about it a lot, I want to communicate to you all that I'm retiring from the Argentina team,\" reads his statement.",
+   "refQuote": "Lionel Messi announces retirement from Argentina's national team: 'I love, loved, and will always love this team'",
+   "read": true,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Hola (Espa&#241;a)",
+   "title": "Lionel Messi announces retirement from Argentina's national team: 'I love, loved, and will always love this team'",
+   "url": "https://www.hola.com/us/celebrities/20260831920901/lionel-messi-retirement-argentina-national-team/",
+   "date": "Tue, 01 Sep 2026 07:00:00 GMT",
+   "words": 536,
+   "maxSim": 0.38009119470544733,
+   "allSents": [
+    {
+     "text": "Lionel Messi announces retirement from Argentina's national team: 'I love, loved, and will always love this team'",
+     "entail": 0.00016729454564015897,
+     "contradict": 0.9785109563278162,
+     "sim": 0.38009119470544733
+    },
+    {
+     "text": "Lionel Messi is retiring from the Argentina national soccer team.",
+     "entail": 0.0003226281585158733,
+     "contradict": 0.9761321055337889,
+     "sim": 0.3433735222496003
+    },
+    {
+     "text": "\"After this time that has passed since the World Cup final, thinking about it a lot, I want to communicate to you all that I'm retiring from the Argentina team,\" reads his statement.",
+     "entail": 0.00044837341222346767,
+     "contradict": 0.9331969563738575,
+     "sim": 0.33612351118510553
+    }
+   ]
+  },
+  {
+   "support": 0.000042085622222900904,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Football’s silence over Argentina’s racist chanting is deafening and damning.",
+   "quoteProb": 0.000056114162963867876,
+   "supQuote": "Football’s silence over Argentina’s racist chanting is deafening and damning.",
+   "refQuote": "Football’s silence over Argentina’s racist chanting is deafening and damning.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Football’s silence over Argentina’s racist chanting is deafening and damning",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTmRYVDB4QThWUGFTa2EwR3duNDRlYk5xcm1tc0Q0T1RxY05EdXhJSVhkaHFwQ3ZSaER6MkZLUzBYdXRnS3ppLUNLV29uTE0zYWRhclpvdHp5TTRhMlJtVWljVWw0TUhWd2JaZWNQeGRxVWQ1d2JnLXBkTm1DLW9JMlJsS2NmMDhYaHZBU0NkcElzUQ?oc=5",
+   "date": "Fri, 19 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.34421079607430194,
+   "allSents": [
+    {
+     "text": "Football’s silence over Argentina’s racist chanting is deafening and damning.",
+     "entail": 0.00044423441288743757,
+     "contradict": 0.9834484856870308,
+     "sim": 0.34421079607430194
+    }
+   ]
+  },
+  {
+   "support": 0.00030281713203801885,
+   "refute": 0.000276581796012163,
+   "stance": "neutral",
+   "quote": "When Is 2028 Euro, Copa América, Gold Cup, And Other Top Tournaments?.",
+   "quoteProb": 0.0004037561760506918,
+   "supQuote": "When Is 2028 Euro, Copa América, Gold Cup, And Other Top Tournaments?.",
+   "refQuote": "When Is 2028 Euro, Copa América, Gold Cup, And Other Top Tournaments?.",
+   "read": false,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "FOX Sports",
+   "title": "When Is 2028 Euro, Copa América, Gold Cup, And Other Top Tournaments?",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVG1PVmRuN3pyWWEtdjh0c1l4VDlLbFFjX19XZE5WUVBMZ3lzTV9oWllYTmwtV0Y3bHlRM3ZSZUpnTFk1cmRPZ0VyVjU2ZVA2YWpDcXhLbktfOHNoZGlzTEpKNGFqRFpJeldlTWRPQzRISDdUSFFQVFRUQnZLWVNvSzgzcUlINFF4Qlh4Y2daUF9PWnU1UFHSAZYBQVVfeXFMTnd0MmVRWkkzQURpUjNzaEkwa3Z0b3dsQ3dWQnpuckI5R0U4clhGVHd4Uk5Kd25HQmZYRWpycDN4eUZybFBjM0tZMG1uTFdnbzdnVlFHVUIzUXVfRE0yaFM1X1BScE03VU9HaFl4VTJDSzRjOTBhTnRpcHRKclFWcEJ3SHhtYkR3Q1RNTjFZX3Z5QU9fTXdn?oc=5",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4546388055214104,
+   "allSents": [
+    {
+     "text": "When Is 2028 Euro, Copa América, Gold Cup, And Other Top Tournaments?.",
+     "entail": 0.0009138369967438509,
+     "contradict": 0.0031938953072871575,
+     "sim": 0.4546388055214104
+    }
+   ]
+  },
+  {
+   "support": 0.00020388914953959868,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The Moments that made Messi eternal and the records he built in the CONMEBOL Copa América.",
+   "quoteProb": 0.0002718521993861316,
+   "supQuote": "The Moments that made Messi eternal and the records he built in the CONMEBOL Copa América.",
+   "refQuote": "The Moments that made Messi eternal and the records he built in the CONMEBOL Copa América.",
+   "read": false,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "copaamerica.com",
+   "title": "The Moments that made Messi eternal and the records he built in the CONMEBOL Copa América",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNby1POF9HcFhlX0hfbi11RngwNTNxZWNuMWFBVy1VTU05bjFLZGEtb3FlOVJpajZEZHB0LWl3VVdSS0tGa1ZqaHA4MVJieU1KWmxkOWlGQ0k2R29SOEpYVTRQSy1LbVozMnBFNFZZQmFlWTBxU05RQ3gwMDRoaVh2RA?oc=5",
+   "date": "Thu, 25 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41803290931953474,
+   "allSents": [
+    {
+     "text": "The Moments that made Messi eternal and the records he built in the CONMEBOL Copa América.",
+     "entail": 0.0008061164495027724,
+     "contradict": 0.8795239431212657,
+     "sim": 0.41803290931953474
+    }
+   ]
+  },
+  {
+   "support": 0.0004171817966545399,
+   "refute": 0.1813974580157312,
+   "stance": "neutral",
+   "quote": "Argentina, Uruguay and Paraguay will each stage one match as part of the centennial celebrations.",
+   "quoteProb": 0.2418632773543083,
+   "supQuote": "Argentina, Uruguay and Paraguay will each stage one match as part of the centennial celebrations.",
+   "refQuote": "Argentina, Uruguay and Paraguay will each stage one match as part of the centennial celebrations.",
+   "read": true,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Lionel Messi retirement decision rests solely with him, says Argentina FA President Claudio Tapia after World Cup 2026",
+   "url": "https://www.livemint.com/sports/news/lionel-messi-retirement-decision-rests-solely-with-him-says-argentina-fa-president-claudio-tapia-after-world-cup-2026-11786192097407.html",
+   "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+   "words": 718,
+   "maxSim": 0.49518846347349604,
+   "allSents": [
+    {
+     "text": "Argentina, Uruguay and Paraguay will each stage one match as part of the centennial celebrations.",
+     "entail": 0.0008781306490791436,
+     "contradict": 0.9650281420083752,
+     "sim": 0.49518846347349604
+    },
+    {
+     "text": "Even at an age when most players have long retired, the Inter Miami forward continued to produce moments of brilliance that defined Argentina’s campaign.",
+     "entail": 0.0003117135421365722,
+     "contradict": 0.006404924159023247,
+     "sim": 0.3976434004870445
+    },
+    {
+     "text": "Lionel Messi retirement decision rests solely with him, says Argentina FA President Claudio Tapia after World Cup 2026",
+     "entail": 0.0013535279065075853,
+     "contradict": 0.23563510394520426,
+     "sim": 0.3516070622646885
+    }
+   ]
+  },
+  {
+   "support": 0.0004163347823142416,
+   "refute": 0.019966728936503565,
+   "stance": "neutral",
+   "quote": "Every Argentina record Lionel Messi broke or equalled as World Cup winner retires from international football",
+   "quoteProb": 0.026622305248671423,
+   "supQuote": "Every Argentina record Lionel Messi broke or equalled as World Cup winner retires from international football",
+   "refQuote": "Every Argentina record Lionel Messi broke or equalled as World Cup winner retires from international football",
+   "read": true,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sports Mole",
+   "title": "Every Argentina record Lionel Messi broke or equalled as World Cup winner retires from international football",
+   "url": "https://www.sportsmole.co.uk/football/argentina/feature/every-argentina-record-lionel-messi-broke-or-equalled_606377.html",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 870,
+   "maxSim": 0.43277464173510133,
+   "allSents": [
+    {
+     "text": "Every Argentina record Lionel Messi broke or equalled as World Cup winner retires from international football",
+     "entail": 0.0012466549963896397,
+     "contradict": 0.6251988697777806,
+     "sim": 0.43277464173510133
+    },
+    {
+     "text": "Most CONMEBOL qualifying hat-tricksQL 3 hat-tricks Lionel Messi: Greater than Diego Maradona for Argentina?Messi not only holds the record for most appearances for Argentina (208), but he also has scored the most goals (126) and registered the most assists (67).",
+     "entail": 0.0008734983218192568,
+     "contradict": 0.6916214202813754,
+     "sim": 0.3987937601545491
+    }
+   ]
+  },
+  {
+   "support": 0.0007704922018792706,
+   "refute": 0.006375285807555866,
+   "stance": "neutral",
+   "quote": "The United States will host the Copa América for the third time, following the 2016 and 2024 editions.",
+   "quoteProb": 0.008369760233465313,
+   "supQuote": "The United States will host the Copa América for the third time, following the 2016 and 2024 editions.",
+   "refQuote": "The United States will host the Copa América for the third time, following the 2016 and 2024 editions.",
+   "read": true,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "beIN SPORTS",
+   "title": "Copa Am&#233;rica Returns to the United States With Six Concacaf Spots",
+   "url": "https://www.beinsports.com/en-us/soccer/copa-america/articles/copa-am%C3%A9rica-returns-to-the-united-states-with-six-concacaf-spots-2026-11-24",
+   "date": "Tue, 24 Nov 2026 16:59:30 GMT",
+   "words": 406,
+   "maxSim": 0.5153442653757633,
+   "allSents": [
+    {
+     "text": "The United States will host the Copa América for the third time, following the 2016 and 2024 editions.",
+     "entail": 0.0012874246053113008,
+     "contradict": 0.026335386403615595,
+     "sim": 0.5153442653757633
+    },
+    {
+     "text": "CONMEBOL Copa AmericaCONMEBOL and Concacaf have confirmed that the United States will host the 2028 Copa América, featuring 16 national teams.",
+     "entail": 0.001186676529393049,
+     "contradict": 0.0013340828646526335,
+     "sim": 0.5081195329488525
+    },
+    {
+     "text": "Copa Am&#233;rica Returns to the United States With Six Concacaf Spots",
+     "entail": 0.0013367537971789806,
+     "contradict": 0.9444141151125367,
+     "sim": 0.4177225147190768
+    }
+   ]
+  },
+  {
+   "support": 0.00032403068867624076,
+   "refute": 0.11940684536388227,
+   "stance": "neutral",
+   "quote": "Players with the most appearances in CONMEBOL Copa América™ history.",
+   "quoteProb": 0.15920912715184302,
+   "supQuote": "Players with the most appearances in CONMEBOL Copa América™ history.",
+   "refQuote": "Players with the most appearances in CONMEBOL Copa América™ history.",
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "copaamerica.com",
+   "title": "Players with the most appearances in CONMEBOL Copa América™ history",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmx4Y1RINDBQSGtNalhrZkpOU0RRUTdCRjBoTHp5Q09lYlNOWFhXbko2OTdjV2hUOU1rYVFVQUdmbGN4bWxhTmJjUDBpSUN4WXFmOXlHUk5SZGg1ZnZwWXprVmZva2ZYTUluXzlNa1dpWkFuc09POVQycUdTcDlURWZ5WmIyNjBsT2xwbTk4cw?oc=5",
+   "date": "Thu, 20 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4786816910621247,
+   "allSents": [
+    {
+     "text": "Players with the most appearances in CONMEBOL Copa América™ history.",
+     "entail": 0.00084627764872491,
+     "contradict": 0.8139291366874172,
+     "sim": 0.4786816910621247
+    }
+   ]
+  },
+  {
+   "support": 0.0013089587458742298,
+   "refute": 0.04891246908484537,
+   "stance": "neutral",
+   "quote": "USA to host Copa America 2028 after staging FIFA World Cup 2026.",
+   "quoteProb": 0.0652166254464605,
+   "supQuote": "USA to host Copa America 2028 after staging FIFA World Cup 2026.",
+   "refQuote": "USA to host Copa America 2028 after staging FIFA World Cup 2026.",
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sportstar",
+   "title": "USA to host Copa America 2028 after staging FIFA World Cup 2026",
+   "url": "https://sportstar.thehindu.com/football/copa-america-2028-host-usa-from-june-9-to-july-9-conmebol-argentina-defending-champion/article71739914.ece",
+   "date": "Tue, 24 Nov 2026 20:03:32 GMT",
+   "words": 0,
+   "maxSim": 0.556523355777158,
+   "allSents": [
+    {
+     "text": "USA to host Copa America 2028 after staging FIFA World Cup 2026.",
+     "entail": 0.002316951056149142,
+     "contradict": 0.1433087219587054,
+     "sim": 0.556523355777158
+    },
+    {
+     "text": "CONMEBOL added that the 49th edition will feature 10 South American teams and six from the CONCACAF regions of North and Central America and the Caribbean.",
+     "entail": 0.0008805469937628875,
+     "contradict": 0.9266875636443372,
+     "sim": 0.3561992310348203
+    }
+   ]
+  },
+  {
+   "support": 0.00016116060442769264,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Fact Check: FIFA President Infantino watched Euro 2024 opening game.",
+   "quoteProb": 0.00021488080590359018,
+   "supQuote": "Fact Check: FIFA President Infantino watched Euro 2024 opening game.",
+   "refQuote": "Fact Check: FIFA President Infantino watched Euro 2024 opening game.",
+   "read": false,
+   "aid": "A57",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: FIFA President Infantino watched Euro 2024 opening game",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOGNILTVmc3BaWGYzNkRnUWJ3RGdTOU93ZEc3di0yNWwwcWdtX1A4eW9uUDhXTGk1c21XclRwSVJDTnllMVVkaWFJa0tIY1JTQlB2QUFPMUU2V2Q3SkM0b2RzWFhCVlE3ZTFwMnc3QXRma0xSUWtXekZVRWJnX0NURG5hb2VvZHFBb0dGTjZnV09JTk1OcHpVSHNJd1Z6aGJoWFA3VQ?oc=5",
+   "date": "Fri, 28 Jun 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3866125738757046,
+   "allSents": [
+    {
+     "text": "Fact Check: FIFA President Infantino watched Euro 2024 opening game.",
+     "entail": 0.0008683298359679966,
+     "contradict": 0.8196047599108148,
+     "sim": 0.3866125738757046
+    }
+   ]
+  },
+  {
+   "support": 0.8536452734155773,
+   "refute": 0.1865520646623341,
+   "stance": "supports",
+   "quote": "Copa America 2024 Final: World Champions Argentina defeat Colombia 1-0 to lift second straight title",
+   "quoteProb": 0.978114067852881,
+   "supQuote": "Copa America 2024 Final: World Champions Argentina defeat Colombia 1-0 to lift second straight title",
+   "refQuote": "This is the 16th Copa America victory for world champions Argentina.",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "Copa America 2024 Final: World Champions Argentina defeat Colombia 1-0 to lift second straight title",
+   "url": "https://www.financialexpress.com/sports/copa-america-2024-final-world-champions-argentina-defeat-colombia-1-0-to-lift-second-straight-title/3553703/",
+   "date": "Sun, 14 Jul 2024 23:00:00 GMT",
+   "words": 279,
+   "maxSim": 0.8313417171698927,
+   "allSents": [
+    {
+     "text": "Copa America 2024 Final: World Champions Argentina defeat Colombia 1-0 to lift second straight title",
+     "entail": 0.978114067852881,
+     "contradict": 0.0007210490724817719,
+     "sim": 0.8313417171698927
+    },
+    {
+     "text": "Copa America 2024 Final Highlights: The defending champs overcome Lionel Messi’s second-half leg injury as Lautaro Martínez scores match-winning goal Copa America 2024 Final: Argentina celebrates after beating Colombia in the Copa America Final at Hard Rock Stadium.",
+     "entail": 0.48023889010366605,
+     "contradict": 0.03952608408036169,
+     "sim": 0.8193748977601842
+    },
+    {
+     "text": "Photo: Nathan Ray Seebeck/ USA TODAY Sports Argentina vs Colombia Copa America Final 2024: Defending champions Argentina beat Colombia to lift the Copa America 2024 title on Monday.",
+     "entail": 0.4301559935963841,
+     "contradict": 0.015465059232381268,
+     "sim": 0.8033662232628112
+    },
+    {
+     "text": "This is the 16th Copa America victory for world champions Argentina.",
+     "entail": 0.006354924767882286,
+     "contradict": 0.2355607248563249,
+     "sim": 0.7362473434783358
+    },
+    {
+     "text": "They had won 2021 Copa America and FIFA World Cup in 2022.",
+     "entail": 0.0038883860859895776,
+     "contradict": 0.006116979400081129,
+     "sim": 0.7312402226640031
+    },
+    {
+     "text": "Had the substitute striker did not score a goal, the Copa America final would have gone in a penalty shootout.",
+     "entail": 0.000700091812726109,
+     "contradict": 0.06621411592986155,
+     "sim": 0.48290564267152536
+    },
+    {
+     "text": "For Argentina, despite Messi’s injury, the winning streak continues.",
+     "entail": 0.00029603024411772053,
+     "contradict": 0.03572910025810108,
+     "sim": 0.45991678731887925
+    }
+   ]
+  },
+  {
+   "support": 0.9752212750411802,
+   "refute": 0.6308057389576683,
+   "stance": "supports",
+   "quote": "Copa America 2024 Final Highlights: Argentina Beat Colombia 1-0, Clinch Back-To-Back Titles",
+   "quoteProb": 0.975625901758051,
+   "supQuote": "Copa America 2024 Final Highlights: Argentina Beat Colombia 1-0, Clinch Back-To-Back Titles",
+   "refQuote": "So close from Argentina but it's still goalless.Jul 15, 2024 08:16 (IST)Copa America Final Live: Colombia Miss Big OpportunityJames' threatening corner gave Colombia a big opportunity to score but Davinson Sanchez's clear header somehow missed the target.",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Copa America 2024 Final Highlights: Argentina Beat Colombia 1-0, Clinch Back-To-Back Titles",
+   "url": "https://sports.ndtv.com/football/copa-america-2024-final-argentina-vs-colombia-live-score-arg-vs-col-football-match-today-live-updates-6106336",
+   "date": "Sun, 14 Jul 2024 21:09:00 GMT",
+   "words": 2836,
+   "maxSim": 0.8234040019930593,
+   "allSents": [
+    {
+     "text": "Copa America 2024 Final Highlights: Argentina Beat Colombia 1-0, Clinch Back-To-Back Titles",
+     "entail": 0.975625901758051,
+     "contradict": 0.0008589436140889435,
+     "sim": 0.8234040019930593
+    },
+    {
+     "text": "Jul 15, 2024 09:39 (IST)Copa America Final Live: Argentina Are The Championsssssss!!!Argentina are the Copa America 2024 champions, beating Colombia 1-0 in the final.",
+     "entail": 0.9740073948905674,
+     "contradict": 0.00037828542873352607,
+     "sim": 0.8115997456789295
+    },
+    {
+     "text": "Stay tuned...Jul 15, 2024 05:04 (IST)Copa America Final Live: 30th Final For Argentina, 3rd For ColombiaIt is for the first time in Copa America history that Argentina and Colombia will clash in the final.",
+     "entail": 0.0022623417053227847,
+     "contradict": 0.05175633961961741,
+     "sim": 0.7494667835457887
+    },
+    {
+     "text": "We are underway!Jul 15, 2024 08:55 (IST)Copa America Final Live: No Goals In 90 MinsNo goal in extra-time, and it's Argentina who had the best of the chances to get that elusive lead.",
+     "entail": 0.08111236416089863,
+     "contradict": 0.010929954745773485,
+     "sim": 0.7387566483429451
+    },
+    {
+     "text": "Will that be it in the game or can Colombia find a winner?Jul 15, 2024 09:23 (IST)Copa America Final Live: Di Maria Pushing On In Final PhaseDi Maria remains Argentina's best create, even at this stage of the game.",
+     "entail": 0.043175257424061884,
+     "contradict": 0.012646288127132005,
+     "sim": 0.7226818822036853
+    },
+    {
+     "text": "That could've been the opener for Argentina.Jul 15, 2024 06:54 (IST)Copa America 2024 Final: We Are Underway!We had to wait a bit but we are finally ready for the Copa America final.",
+     "entail": 0.010324313515626952,
+     "contradict": 0.013785409632910228,
+     "sim": 0.6971047596206694
+    },
+    {
+     "text": "So close from Argentina but it's still goalless.Jul 15, 2024 08:16 (IST)Copa America Final Live: Colombia Miss Big OpportunityJames' threatening corner gave Colombia a big opportunity to score but Davinson Sanchez's clear header somehow missed the target.",
+     "entail": 0.0041577294286346015,
+     "contradict": 0.8941623772960605,
+     "sim": 0.696400201905693
+    }
+   ]
+  },
+  {
+   "support": 0.746460524661929,
+   "refute": 0.18708153131623081,
+   "stance": "supports",
+   "quote": "However, Argentina won the Copa America 2024.",
+   "quoteProb": 0.9927444500709481,
+   "supQuote": "However, Argentina won the Copa America 2024.",
+   "refQuote": "Lionel Messi had to leave the Copa America final after 65 minutes.",
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Uncanny similarity: Messi’s injury and Argentina’s Copa America win evoke memories of Cristiano Ronaldo’s Euro victory",
+   "url": "https://www.livemint.com/sports/football-news/lionel-messi-injury-argentina-s-copa-america-2024-win-memories-of-cristiano-ronaldo-euro-victory-11721025886415.html",
+   "date": "Mon, 15 Jul 2024 22:22:00 GMT",
+   "words": 379,
+   "maxSim": 0.9436530163554724,
+   "allSents": [
+    {
+     "text": "However, Argentina won the Copa America 2024.",
+     "entail": 0.9927444500709481,
+     "contradict": 0.00031800645307985815,
+     "sim": 0.9436530163554724
+    },
+    {
+     "text": "The South American team lifted the Copa America 2024 trophy after Lautaro Martínez scored the sole goal of the match at the 112th minute in Extra Time.",
+     "entail": 0.007608748434871629,
+     "contradict": 0.000379625461174435,
+     "sim": 0.7039703991031847
+    },
+    {
+     "text": "Uncanny similarity: Messi’s injury and Argentina’s Copa America win evoke memories of Cristiano Ronaldo’s Euro victory",
+     "entail": 0.0009084381828382406,
+     "contradict": 0.012964346342554193,
+     "sim": 0.5584298385549034
+    },
+    {
+     "text": "It evokes memories of Cristiano Ronaldo’s Euro 2016 victory with uncanny similarities.Uncanny similarity: Messi’s injury and Argentina’s Copa America win evoke memories of Cristiano Ronaldo’s Euro victory (Photo by JUAN MABROMATA / AFP)(JUAN MABROMATA / AFP)Lionel Messi had to leave the Copa America final between Argentina and Colombia early in the second half due to an ankle injury.",
+     "entail": 0.0019894228130983003,
+     "contradict": 0.007613759769726075,
+     "sim": 0.5353121757605099
+    },
+    {
+     "text": "The legend was seen covering his face and crying.Argentina won.",
+     "entail": 0.0009021338427784017,
+     "contradict": 0.006231289646247484,
+     "sim": 0.5234876998752241
+    },
+    {
+     "text": "The footballer involved at that time was none other than Cristiano Ronaldo, a player who is often compared with Messi.“Copa America” is still trending high on Google India in the last 4 hours.Ronaldo in Euro 2016 finalThe Portugal striker, then 31, was injured and had to leave the Euro 2016 final against France after 25 minutes.",
+     "entail": 0.00021751114499052844,
+     "contradict": 0.29389131559205034,
+     "sim": 0.5026672965859493
+    },
+    {
+     "text": "Lionel Messi had to leave the Copa America final after 65 minutes.",
+     "entail": 0.001481387674691534,
+     "contradict": 0.8931272927949935,
+     "sim": 0.4947197100362819
+    }
+   ]
+  },
+  {
+   "support": 0.4581104080794198,
+   "refute": 0.16345343499155962,
+   "stance": "supports",
+   "quote": "Argentina great Lionel Messi added another feather to his illustrious hat on Monday (Jul15) with his national side's Copa America 2024 triumph.",
+   "quoteProb": 0.6096519505603233,
+   "supQuote": "Argentina great Lionel Messi added another feather to his illustrious hat on Monday (Jul15) with his national side's Copa America 2024 triumph.",
+   "refQuote": "INSANE FEAT! Messi becomes most decorated footballer with 45 trophies after Argentina's Copa America win",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WION",
+   "title": "INSANE FEAT! Messi becomes most decorated footballer with 45 trophies after Argentina's Copa America win",
+   "url": "https://www.wionews.com/football/insane-feat-messi-becomes-most-decorated-footballer-with-45-trophies-after-argentinas-copa-america-win-741004",
+   "date": "Fri, 23 Oct 2026 19:26:00 GMT",
+   "words": 829,
+   "maxSim": 0.727786308632052,
+   "allSents": [
+    {
+     "text": "With Argentina, Messi's memorable wins include the 2005 U-17 World Cup, the 2008 Olympic Games, the 2021 Copa America, the 2022 Finalissima, the 2022 World Cup and now the 2024 Copa title as well.Add WION as a Preferred SourceIndividually, Messi has won a record eight Ballon d'Ors and six European Golden Boots.",
+     "entail": 0.003485780636709232,
+     "contradict": 0.0020091989827045924,
+     "sim": 0.727786308632052
+    },
+    {
+     "text": "INSANE FEAT! Messi becomes most decorated footballer with 45 trophies after Argentina's Copa America win",
+     "entail": 0.00231806907628823,
+     "contradict": 0.3214671237658249,
+     "sim": 0.6204808845043129
+    },
+    {
+     "text": "Thus, he is one of the most complete players, to have achieved it all in the history of the game.Talking about the Copa America final, Argentina edged past Colombia but it wasn't an easy ride for Messi & Co.",
+     "entail": 0.001974945507055339,
+     "contradict": 0.0175226418783122,
+     "sim": 0.5797979388283394
+    },
+    {
+     "text": "Argentina great Lionel Messi added another feather to his illustrious hat on Monday (Jul15) with his national side's Copa America 2024 triumph.",
+     "entail": 0.9662604162570433,
+     "contradict": 0.0004050300480932287,
+     "sim": 0.520828856389115
+    },
+    {
+     "text": "In the mega final, at theHard Rock Stadium in Miami, Argentina locked horns with Colombia and beat them 1-0 to win their second successive title.",
+     "entail": 0.0009258448499283035,
+     "contradict": 0.013224055544173474,
+     "sim": 0.5167172187336271
+    },
+    {
+     "text": "Messi, who is in the last phase of his glorious career, has been on a trophy-winning spree especially at the international level since 2021, winning the Copa twice,a Finalissimaand the FIFA World Cup in 2022.Talking about Messi's 45 titles, 39 have come at the club level.",
+     "entail": 0.0015171956704750765,
+     "contradict": 0.031499472235378675,
+     "sim": 0.4053796547553772
+    }
+   ]
+  },
+  {
+   "support": 0.867161286788536,
+   "refute": 0.9232854326711784,
+   "stance": "mixed",
+   "quote": "Follow the updates of all the action of the final match between Argentina and Colombia, right hereLionel Messi (c) celebrates his side's 1-0 victory over Colombia in the Copa America 2024 final APArgentina have defeated Colombia 1-0 in the final of the Copa America 2024 final.",
+   "quoteProb": 0.9661605307471295,
+   "supQuote": "Follow the updates of all the action of the final match between Argentina and Colombia, right hereLionel Messi (c) celebrates his side's 1-0 victory over Colombia in the Copa America 2024 final APArgentina have defeated Colombia 1-0 in the final of the Copa America 2024 final.",
+   "refQuote": "Argentina seem to have had their chances but that's few and far between.Copa America 2024 Final Live Score, ARG 0-0 COL: 27’COL's Jhon Cordoba becomes the first player in the final to get booked for his challenge on Lisandro Martinez of ARG.Copa America 2024 Final Live Score, ARG 0-0 COL: 30’Lionel Messi of Argentina in action.",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "Argentina Vs Colombia Final Highlights, Copa America 2024: Lautaro Martinez's Goal In Extra-Time Helps ARG Lift 16th Title",
+   "url": "https://www.outlookindia.com/sports/football/argentina-vs-colombia-final-live-score-copa-america-2024-updates-hard-rock-stadium-florida-united-states-lionel-messi-james-rodriguez",
+   "date": "Sun, 14 Jul 2024 20:53:00 GMT",
+   "words": 1812,
+   "maxSim": 0.7704202331687331,
+   "allSents": [
+    {
+     "text": "Argentina seem to have had their chances but that's few and far between.Copa America 2024 Final Live Score, ARG 0-0 COL: 27’COL's Jhon Cordoba becomes the first player in the final to get booked for his challenge on Lisandro Martinez of ARG.Copa America 2024 Final Live Score, ARG 0-0 COL: 30’Lionel Messi of Argentina in action.",
+     "entail": 0.0035127006658255836,
+     "contradict": 0.9386643296461474,
+     "sim": 0.7704202331687331
+    },
+    {
+     "text": "Follow the live updates of all the action of the final match between Argentina and Colombia, right hereLIVE UPDATESArgentina vs Colombia, Copa America 2024 Final HighlightsArgentina defeated Colombia 1-0 in the final of the Copa America 2024 final.",
+     "entail": 0.5701635549127553,
+     "contradict": 0.01029118491407856,
+     "sim": 0.7487179128933117
+    },
+    {
+     "text": "Lautaro Martinez, ladies and gentlemen!Copa America 2024 Final Live Score: ARG 1-0 COL FTArgentina won its second straight Copa America championship, overcoming Lionel Messi’s second-half leg injury to beat Colombia 1-0 Sunday night on Lautaro Martínez’s 112th-minute goal.Copa America 2024 Final: ARG 1-0 COL FTLautaro Martínez’s goal also made him clinch the golden boot for the tournament.",
+     "entail": 0.048342079861345075,
+     "contradict": 0.0009956442828903654,
+     "sim": 0.738899097415938
+    },
+    {
+     "text": "Follow the updates of all the action of the final match between Argentina and Colombia, right hereLionel Messi (c) celebrates his side's 1-0 victory over Colombia in the Copa America 2024 final APArgentina have defeated Colombia 1-0 in the final of the Copa America 2024 final.",
+     "entail": 0.9661605307471295,
+     "contradict": 0.00043808783332184364,
+     "sim": 0.7358782237756485
+    },
+    {
+     "text": "Argentina Vs Colombia Final Highlights, Copa America 2024: Lautaro Martinez's Goal In Extra-Time Helps ARG Lift 16th Title",
+     "entail": 0.16282546386626717,
+     "contradict": 0.19672207263040115,
+     "sim": 0.7326259964756137
+    },
+    {
+     "text": "Here's more to it.Argentina vs Colombia, Copa America 2024 Final Live Score: COL Fans Barge InArgentina vs Colombia, Copa America 2024 Final Live Score: Match DelayedPolicemen patrol the area as fans wait to enter at stadium prior to the Copa America final match between Argentina and Colombia Sunday, July 14, 2024, in Miami Gardens, Fla.",
+     "entail": 0.0025721765870833804,
+     "contradict": 0.0259040633583187,
+     "sim": 0.7291445730241686
+    },
+    {
+     "text": "AP/Rebecca BlackwellCopa America 2024 Final Live Score, ARG 0-0 COL: 32’Colombia are all over Argentina with Crystal Palace's Jefferson Lerma with a long-range effort that goes wide.Copa America 2024 Final Live Score, ARG 0-0 COL: 35’Ouch!",
+     "entail": 0.0012686741148883632,
+     "contradict": 0.981829102383974,
+     "sim": 0.6880146900157484
+    }
+   ]
+  },
+  {
+   "support": 0.08163928310417186,
+   "refute": 0.01859779622361232,
+   "stance": "neutral",
+   "quote": "Lionel Messi's Argentina beat Colombia in Copa America 2024 final© AFPWidely considered the 'GOAT', Lionel Messi bagged his third consecutive international trophy as Argentina defeated Colombia 1-0 in the Copa America 2024 final.",
+   "quoteProb": 0.10794877967167368,
+   "supQuote": "Lionel Messi's Argentina beat Colombia in Copa America 2024 final© AFPWidely considered the 'GOAT', Lionel Messi bagged his third consecutive international trophy as Argentina defeated Colombia 1-0 in the Copa America 2024 final.",
+   "refQuote": "Lionel Messi Shatters 'World Record' Of Titles As Argentina Clinch Copa America Title",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Lionel Messi Shatters 'World Record' Of Titles As Argentina Clinch Copa America Title",
+   "url": "https://sports.ndtv.com/football/lionel-messi-etches-his-name-in-history-with-copa-america-triumph-becomes-most-decorated-player-of-all-time-6108416",
+   "date": "Sun, 14 Jul 2024 23:21:00 GMT",
+   "words": 404,
+   "maxSim": 0.7403747073554825,
+   "allSents": [
+    {
+     "text": "Lionel Messi's Argentina beat Colombia in Copa America 2024 final© AFPWidely considered the 'GOAT', Lionel Messi bagged his third consecutive international trophy as Argentina defeated Colombia 1-0 in the Copa America 2024 final.",
+     "entail": 0.10794877967167368,
+     "contradict": 0.000456924892633021,
+     "sim": 0.7403747073554825
+    },
+    {
+     "text": "He won the FIFA World Cup in 2022 and has also clinched two Copa Americas, and a Finalissima from 2021 to 2024.",
+     "entail": 0.0027975713773964223,
+     "contradict": 0.005912171822192009,
+     "sim": 0.6391433363413311
+    },
+    {
+     "text": "Lionel Messi Shatters 'World Record' Of Titles As Argentina Clinch Copa America Title",
+     "entail": 0.0010898782977578363,
+     "contradict": 0.0267602760208536,
+     "sim": 0.6337026121211103
+    },
+    {
+     "text": "It was Messi's 45th career trophy, taking him past Brazil's Dani Alves as the most decorated footballer of all time, a huge 'world record'.For Argentina, Messi has now won four international titles in just three years.",
+     "entail": 0.0013131302817136644,
+     "contradict": 0.1212738200649917,
+     "sim": 0.4625576831450836
+    },
+    {
+     "text": "On the international circuit, Messi has also enjoyed wins with Argentina at the 2005 U-17 World Cup and the 2008 Olympic Games.On an individual capacity, Messi holds the most number of Ballon d'Ors (8) and six European Golden Boots.So far in his career, Messi has recorded 838 goals and 374 assists in 1068 games.As a young boy in Rosario, Messi didn't have the easiest of beginnings but his life turned around after Barcelona came calling.",
+     "entail": 0.0006213257923130571,
+     "contradict": 0.007942589098196987,
+     "sim": 0.34151343800247885
+    }
+   ]
+  },
+  {
+   "support": 0.165282933392426,
+   "refute": 0.01435594532972654,
+   "stance": "neutral",
+   "quote": "Copa America 2024: Lionel Messi's Record With Argentina",
+   "quoteProb": 0.22037724452323465,
+   "supQuote": "Copa America 2024: Lionel Messi's Record With Argentina",
+   "refQuote": "Copa America 2024: Lionel Messi's Record With Argentina",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "Copa America 2024: Lionel Messi's Record With Argentina",
+   "url": "https://www.outlookindia.com/ampstories/web-stories/copa-america-2024-lionel-messis-record-with-argentina",
+   "date": "Mon, 15 Jul 2024 00:28:00 GMT",
+   "words": 211,
+   "maxSim": 0.7818174016114208,
+   "allSents": [
+    {
+     "text": "Copa America 2024: Lionel Messi's Record With Argentina",
+     "entail": 0.22037724452323465,
+     "contradict": 0.019141260439635387,
+     "sim": 0.7818174016114208
+    }
+   ]
+  },
+  {
+   "support": 0.009759276518545417,
+   "refute": 0.21755444023427756,
+   "stance": "neutral",
+   "quote": "Lautaro Martinez of Argentina scores the team’s first goal during the CONMEBOL Copa America 2024 Final match between Argentina and Colombia at Hard Rock Stadium on July 14, 2024 in Miami Gardens, Florida | Photo Credit: Getty Images via AFP Making his 39th and possibly last Copa America appearance at age 37, Messi had one goal in the tournament.",
+   "quoteProb": 0.26135530292307574,
+   "supQuote": "Lautaro Martinez of Argentina scores the team’s first goal during the CONMEBOL Copa America 2024 Final match between Argentina and Colombia at Hard Rock Stadium on July 14, 2024 in Miami Gardens, Florida | Photo Credit: Getty Images via AFP Making his 39th and possibly last Copa America appearance at age 37, Messi had one goal in the tournament.",
+   "refQuote": "Lautaro Martinez of Argentina scores the team’s first goal during the CONMEBOL Copa America 2024 Final match between Argentina and Colombia at Hard Rock Stadium on July 14, 2024 in Miami Gardens, Florida | Photo Credit: Getty Images via AFP Making his 39th and possibly last Copa America appearance at age 37, Messi had one goal in the tournament.",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Argentina wins record 16th Copa America title, beats Colombia 1-0 after Lautaro Martinez’s extra-time goal",
+   "url": "https://www.thehindu.com/sport/football/argentina-wins-record-16th-copa-america-title-beats-colombia-1-0-after-lautaro-martinezs-extra-time-goal/article68405545.ece",
+   "date": "Sun, 14 Jul 2024 22:26:00 GMT",
+   "words": 468,
+   "maxSim": 0.7119493908779435,
+   "allSents": [
+    {
+     "text": "Lautaro Martinez of Argentina scores the team’s first goal during the CONMEBOL Copa America 2024 Final match between Argentina and Colombia at Hard Rock Stadium on July 14, 2024 in Miami Gardens, Florida | Photo Credit: Getty Images via AFP Making his 39th and possibly last Copa America appearance at age 37, Messi had one goal in the tournament.",
+     "entail": 0.0114468473843128,
+     "contradict": 0.26856226910129943,
+     "sim": 0.7119493908779435
+    },
+    {
+     "text": "Argentina wins record 16th Copa America title, beats Colombia 1-0 after Lautaro Martinez’s extra-time goal",
+     "entail": 0.00469656392124327,
+     "contradict": 0.09647092836905329,
+     "sim": 0.6879103030033228
+    }
+   ]
+  },
+  {
+   "support": 0.6583865355262264,
+   "refute": 0.057982107400456916,
+   "stance": "supports",
+   "quote": "Argentina defeated Colombia 1-0 in the final of the Copa America 2024.",
+   "quoteProb": 0.8776737367328626,
+   "supQuote": "Argentina defeated Colombia 1-0 in the final of the Copa America 2024.",
+   "refQuote": "The Argentine has won 12 league titles (10 with Barcelona FC and 2 with Paris Saint-Germain), 4 UEFA Champions League (All with Barcelona), 17 domestic cups (15 with Barcelona, 1 with PSG and 1 with Inter Miami).",
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Deccan Chronicle",
+   "title": "Lionel Messi: The Most Decorated Player in Football History With 45 Trophies",
+   "url": "https://www.deccanchronicle.com/sports/football/lionel-messi-the-most-decorated-player-in-football-history-with-45-trophies-1810375",
+   "date": "Sun, 14 Jul 2024 18:12:00 GMT",
+   "words": 259,
+   "maxSim": 0.8601521246433499,
+   "allSents": [
+    {
+     "text": "Argentina defeated Colombia 1-0 in the final of the Copa America 2024.",
+     "entail": 0.8776737367328626,
+     "contradict": 0.0013702245420589205,
+     "sim": 0.8601521246433499
+    },
+    {
+     "text": "The Argentine has won 12 league titles (10 with Barcelona FC and 2 with Paris Saint-Germain), 4 UEFA Champions League (All with Barcelona), 17 domestic cups (15 with Barcelona, 1 with PSG and 1 with Inter Miami).",
+     "entail": 0.0010804981443438212,
+     "contradict": 0.3663381236547577,
+     "sim": 0.47003839217401977
+    },
+    {
+     "text": "Additionally, he has won the 2005 U-17 World Cup and 2008 Olympics with Argentina.",
+     "entail": 0.0010674629468210356,
+     "contradict": 0.29622038915692833,
+     "sim": 0.4692390710270363
+    },
+    {
+     "text": "Lautaro Martinez's goal at the 112th minute, secured the win for Argentina.",
+     "entail": 0.0003973456963147384,
+     "contradict": 0.014001141620758415,
+     "sim": 0.42745552825837757
+    },
+    {
+     "text": "The Argentina captain was in tears after the medical team took him off the game but La Albiceleste carried on with their game, which went into extra time.",
+     "entail": 0.00030024745738863317,
+     "contradict": 0.9785946746073972,
+     "sim": 0.39526400070895024
+    },
+    {
+     "text": "He has also won 3 UEFA Super Cups and 3 FIFA Club World Cups.Individually, Messi has won record 8 Ballon d'Or and 6 European Golden Boots.Messi was subbed off in the 64th minute of the game due to an ankle injury.",
+     "entail": 0.0008729171812788532,
+     "contradict": 0.2604685716089909,
+     "sim": 0.3302314097908784
+    }
+   ]
+  },
+  {
+   "support": 0.03410650830584053,
+   "refute": 0.5519956941856938,
+   "stance": "refutes",
+   "quote": "News sports football Watch: Tempers Flare as Argentine, Colombian Players Clash During Copa America FinalLast Updated:July 15, 2024, 10:11 ISTColombian forward Miguel Borja received a yellow card for bringing Paredes down in the extra time.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Argentina won the title in extra time.",
+   "quoteProb": 0.7198752544896319,
+   "supQuote": "News sports football Watch: Tempers Flare as Argentine, Colombian Players Clash During Copa America FinalLast Updated:July 15, 2024, 10:11 ISTColombian forward Miguel Borja received a yellow card for bringing Paredes down in the extra time.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Argentina won the title in extra time.",
+   "refQuote": "News sports football Watch: Tempers Flare as Argentine, Colombian Players Clash During Copa America FinalLast Updated:July 15, 2024, 10:11 ISTColombian forward Miguel Borja received a yellow card for bringing Paredes down in the extra time.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Argentina won the title in extra time.",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Watch: Tempers Flare as Argentine, Colombian Players Clash During Copa America Final",
+   "url": "https://www.news18.com/football/watch-tempers-flare-as-argentine-colombian-players-clash-during-copa-america-final-8966189.html",
+   "date": "Sun, 14 Jul 2024 21:41:00 GMT",
+   "words": 534,
+   "maxSim": 0.748658343681996,
+   "allSents": [
+    {
+     "text": "(AFP Photo)The 2024 Copa America final between Argentina and Colombia will be remembered for some time to come.",
+     "entail": 0.011771389974852376,
+     "contradict": 0.0025104791417973477,
+     "sim": 0.748658343681996
+    },
+    {
+     "text": "News sports football Watch: Tempers Flare as Argentine, Colombian Players Clash During Copa America FinalLast Updated:July 15, 2024, 10:11 ISTColombian forward Miguel Borja received a yellow card for bringing Paredes down in the extra time.Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Argentina won the title in extra time.",
+     "entail": 0.04155154774950324,
+     "contradict": 0.7198752544896319,
+     "sim": 0.7255750186034398
+    },
+    {
+     "text": "This was after he was fairly tackled by Santiago Arias in the first half and needed treatment before resuming.However, the second time was too much for the Argentine captain as he took off this captain’s armband and left the field in frustration.This is Argentina’s third straight major title win after the 2021 Copa America and 2022 FIFA World Cup in Qatar.Stay updated with the latest from Euro 2024.",
+     "entail": 0.002435349968857746,
+     "contradict": 0.015936692133156814,
+     "sim": 0.6818356247196733
+    },
+    {
+     "text": "Watch: Tempers Flare as Argentine, Colombian Players Clash During Copa America Final",
+     "entail": 0.0005743009557826255,
+     "contradict": 0.045908055290038746,
+     "sim": 0.5526835981734182
+    },
+    {
+     "text": "And not just because of Lautaro Martinez’s extra-time strike that handed Argentina a record 16th title.The scoreline remained 0-0 at the end of the regulation time forcing the contest into extra-time.",
+     "entail": 0.0021780233809235447,
+     "contradict": 0.5575423561420888,
+     "sim": 0.44601973432573955
+    }
+   ]
+  },
+  {
+   "support": 0.6642759686903353,
+   "refute": 0.5534242142159373,
+   "stance": "mixed",
+   "quote": "Spain young football star Lamine Yamal reacted after Lionel Messi-led Argentina defeated Colombia in a thrilling Copa America 2024 Final at the Hard Rock Stadium in Florida's Miami Gardens on Monday, July 15.",
+   "quoteProb": 0.8845988067011148,
+   "supQuote": "Spain young football star Lamine Yamal reacted after Lionel Messi-led Argentina defeated Colombia in a thrilling Copa America 2024 Final at the Hard Rock Stadium in Florida's Miami Gardens on Monday, July 15.",
+   "refQuote": "'Football Won Today': Spain Star Lamine Yamal Reacts After Lionel Messi's Argentina Clinch 16th Copa America Title",
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "'Football Won Today': Spain Star Lamine Yamal Reacts After Lionel Messi's Argentina Clinch 16th Copa America Title",
+   "url": "https://www.freepressjournal.in/sports/football-won-today-spain-star-lamine-yamal-reacts-after-lionel-messis-argentina-clinch-16th-copa-america-title",
+   "date": "Mon, 15 Jul 2024 03:24:00 GMT",
+   "words": 486,
+   "maxSim": 0.6736533836274521,
+   "allSents": [
+    {
+     "text": "Argentina not just defended their Copa America triumph but also shattered Uruguay's record of 15 titles to become the most successful team in the history of the tournament.",
+     "entail": 0.0007381378090806502,
+     "contradict": 0.018815899455162648,
+     "sim": 0.6736533836274521
+    },
+    {
+     "text": "Spain young football star Lamine Yamal reacted after Lionel Messi-led Argentina defeated Colombia in a thrilling Copa America 2024 Final at the Hard Rock Stadium in Florida's Miami Gardens on Monday, July 15.",
+     "entail": 0.9360223194267779,
+     "contradict": 0.0019449838635033699,
+     "sim": 0.6307715808902887
+    },
+    {
+     "text": "'Football Won Today': Spain Star Lamine Yamal Reacts After Lionel Messi's Argentina Clinch 16th Copa America Title",
+     "entail": 0.0023954913956523768,
+     "contradict": 0.9014727051195995,
+     "sim": 0.6248758359249627
+    },
+    {
+     "text": "Argentina is defending the champion of the tournament, having won the title in 2022, defending former Euro champions Italy 3-0.",
+     "entail": 0.003756690986133426,
+     "contradict": 0.02245119269965772,
+     "sim": 0.6081459546637972
+    },
+    {
+     "text": "However, it remains to be seen whether Lionel Messi will be available to play for Argentina in the next year's Finalissima as he likely played his Copa America.",
+     "entail": 0.0007875845448911447,
+     "contradict": 0.9200101342748875,
+     "sim": 0.539606437891151
+    },
+    {
+     "text": "The Finalissima or Grand Finale is a title clash between reigning Euro Champions and Copa America winners.",
+     "entail": 0.0003903789744506583,
+     "contradict": 0.00774819357982256,
+     "sim": 0.5268989800034376
+    },
+    {
+     "text": "Just few hours before the Copa America Final, Spain clinched a record fourth Euro title with a 2-1 win over England at Olympiastadion in Berlin.",
+     "entail": 0.0003034549325980898,
+     "contradict": 0.9913394684301441,
+     "sim": 0.5254206315507448
+    }
+   ]
+  },
+  {
+   "support": 0.0013061654770070022,
+   "refute": 0.003738969717732135,
+   "stance": "neutral",
+   "quote": "Copa America 2024 Final: ARG Bag 16th Title After Lautaro Martinez Late Show - In Pics",
+   "quoteProb": 0.00498529295697618,
+   "supQuote": "Copa America 2024 Final: ARG Bag 16th Title After Lautaro Martinez Late Show - In Pics",
+   "refQuote": "Copa America 2024 Final: ARG Bag 16th Title After Lautaro Martinez Late Show - In Pics",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "Copa America 2024 Final: ARG Bag 16th Title After Lautaro Martinez Late Show - In Pics",
+   "url": "https://www.outlookindia.com/sports/football/arg-vs-col-copa-america-2024-final-lionel-messi-argentina-bag-record-16th-title-thanks-to-late-lautaro-martinez-winner-in-pics",
+   "date": "Mon, 15 Jul 2024 04:03:00 GMT",
+   "words": 423,
+   "maxSim": 0.5759441168486285,
+   "allSents": [
+    {
+     "text": "Copa America 2024 Final: ARG Bag 16th Title After Lautaro Martinez Late Show - In Pics",
+     "entail": 0.002208939607885552,
+     "contradict": 0.00959053741376206,
+     "sim": 0.5759441168486285
+    }
+   ]
+  },
+  {
+   "support": 0.5943292997431837,
+   "refute": 0.08020448834626387,
+   "stance": "supports",
+   "quote": "Lionel Messi becomes a football legend with 45th trophy win in 2024 Copa America, surpasses Dani Alves",
+   "quoteProb": 0.7915366758676049,
+   "supQuote": "Lionel Messi becomes a football legend with 45th trophy win in 2024 Copa America, surpasses Dani Alves",
+   "refQuote": "With Argentina, Messi’s victories include the 2005 U-17 World Cup, the 2008 Olympic Games, the 2021 Copa America, the 2022 Finalissima, and most memorably, the 2022 World Cup, where Argentina triumphed over France in the final.Messi’s day against Colombia was fraught with challenges.",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Business Today",
+   "title": "Lionel Messi becomes a football legend with 45th trophy win in 2024 Copa America, surpasses Dani Alves",
+   "url": "https://www.businesstoday.in/sports/story/lionel-messi-becomes-a-football-legend-with-45th-trophy-win-in-2024-copa-america-surpasses-dani-alves-437219-2024-07-15",
+   "date": "Mon, 15 Jul 2024 05:22:00 GMT",
+   "words": 284,
+   "maxSim": 0.6835829220524374,
+   "allSents": [
+    {
+     "text": "With Argentina, Messi’s victories include the 2005 U-17 World Cup, the 2008 Olympic Games, the 2021 Copa America, the 2022 Finalissima, and most memorably, the 2022 World Cup, where Argentina triumphed over France in the final.Messi’s day against Colombia was fraught with challenges.",
+     "entail": 0.0027071713699201925,
+     "contradict": 0.12011090829491107,
+     "sim": 0.6835829220524374
+    },
+    {
+     "text": "Messi first tasted silverware in 2005 after winning the U-20 FIFA World Cup as well as the 2004-05 La Liga title with Barcelona.Messi has now won four major titles with Argentina in just three years: one World Cup, two Copa Americas, and a Finalissima from 2021 to 2024.",
+     "entail": 0.0014839176022263757,
+     "contradict": 0.006523593222061246,
+     "sim": 0.6143458821120404
+    },
+    {
+     "text": "Lionel Messi becomes a football legend with 45th trophy win in 2024 Copa America, surpasses Dani Alves",
+     "entail": 0.9076771349204791,
+     "contradict": 0.003293454255259229,
+     "sim": 0.6052162777879524
+    }
+   ]
+  },
+  {
+   "support": 0.9324016669223292,
+   "refute": 0.7181056339138046,
+   "stance": "mixed",
+   "quote": "How Lionel Messi CELEBRATED Argentina’s Copa America 2024 Final Win Over Colombia | WATCH VIDEO",
+   "quoteProb": 0.9809457552084548,
+   "supQuote": "How Lionel Messi CELEBRATED Argentina’s Copa America 2024 Final Win Over Colombia | WATCH VIDEO",
+   "refQuote": "How Lionel Messi CELEBRATED Argentina’s Copa America 2024 Final Win Over Colombia | WATCH VIDEO While Messi stayed inside the dugout crying, Argentina got their first goal in the 112th-minute of the game.",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "How Lionel Messi CELEBRATED Argentina’s Copa America 2024 Final Win Over Colombia | WATCH VIDEO",
+   "url": "https://www.india.com/sports/how-lionel-messi-celebrated-argentinas-copa-america-2024-final-win-over-colombia-watch-video-7086346/",
+   "date": "Sun, 14 Jul 2024 22:04:00 GMT",
+   "words": 314,
+   "maxSim": 0.7781430532910099,
+   "allSents": [
+    {
+     "text": "How Lionel Messi CELEBRATED Argentina’s Copa America 2024 Final Win Over Colombia | WATCH VIDEO While Messi stayed inside the dugout crying, Argentina got their first goal in the 112th-minute of the game.",
+     "entail": 0.01037962710390201,
+     "contradict": 0.8748545441170666,
+     "sim": 0.7781430532910099
+    },
+    {
+     "text": "How Lionel Messi CELEBRATED Argentina’s Copa America 2024 Final Win Over Colombia | WATCH VIDEO",
+     "entail": 0.9809457552084548,
+     "contradict": 0.0005523783501551337,
+     "sim": 0.7681860132792504
+    },
+    {
+     "text": "With this victory, Argentina secured its third consecutive major title, following the 2021 Copa America and the 2022 World Cup, matching Spain’s achievement of winning the 2008 and 2012 European Championships alongside the 2010 world cup.",
+     "entail": 0.006353237361311137,
+     "contradict": 0.24785890330401808,
+     "sim": 0.7280774324579531
+    },
+    {
+     "text": "Lionel Messi Celebrates Miami: Pain turned into ecstacy for Lionel Messi as Argentina managed to beat Colombia 1-0 on Sunday in the Copa America 2024 final in the Hard Rock stadium in Miami.",
+     "entail": 0.8165355662847915,
+     "contradict": 0.0007656495345441965,
+     "sim": 0.6372410242646307
+    },
+    {
+     "text": "Additionally, Argentina ended Colombia’s 28-game unbeaten streak, which had lasted since a February 2022 loss to the Albiceleste.",
+     "entail": 0.0014297263064391287,
+     "contradict": 0.004871669456451671,
+     "sim": 0.5377242942808526
+    },
+    {
+     "text": "Lautaro Martinez’s goal, his fifth of the tournament, cemented his position as the top scorer and earned him the Copa America 2024 golden boot.",
+     "entail": 0.014368296311094125,
+     "contradict": 0.03679203076368496,
+     "sim": 0.5334862651951723
+    },
+    {
+     "text": "But, it was Messi’s celebration after the full-time whistle that shows what it meant for the legend, The clip of his celebration is already going viral: Messi celebrating after the final whistle 🐐👏🏻pic.twitter.com/EZgqXoM3EL — Semper Fi (@SemperFiMessi) July 15, 2024 Argentina won courtesy of an extra-time goal from substitute Lautaro Martinez.",
+     "entail": 0.009833893574793681,
+     "contradict": 0.0014490120123048069,
+     "sim": 0.5204903264224036
+    }
+   ]
+  },
+  {
+   "support": 0.02463194748834879,
+   "refute": 0.598585435149132,
+   "stance": "refutes",
+   "quote": "Argentina faces Colombia in the Copa America 2024 final; no live broadcast in India.",
+   "quoteProb": 0.6778309066249214,
+   "supQuote": "Copa America 2024 Final: Lionel Messi’s Argentina Eye Historic 16th Silverware Against Colombia",
+   "refQuote": "Argentina faces Colombia in the Copa America 2024 final; no live broadcast in India.",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "Copa America 2024 Final: Lionel Messi’s Argentina Eye Historic 16th Silverware Against Colombia",
+   "url": "https://www.india.com/sports/copa-america-2024-final-lionel-messis-argentina-eye-historic-16th-silverware-against-colombia-7084640/",
+   "date": "Sat, 13 Jul 2024 22:33:00 GMT",
+   "words": 479,
+   "maxSim": 0.7613369785463062,
+   "allSents": [
+    {
+     "text": "Copa America 2024 Final: Lionel Messi’s Argentina Eye Historic 16th Silverware Against Colombia",
+     "entail": 0.030416272872927714,
+     "contradict": 0.00404635898465734,
+     "sim": 0.7613369785463062
+    },
+    {
+     "text": "In the 2021 Copa America semi-final, the two sides were tied 1-1 before Argentina won the penalty shootout 3-2 to advance to the final.",
+     "entail": 0.0072789713346120164,
+     "contradict": 0.06561154185511253,
+     "sim": 0.7606370802656757
+    },
+    {
+     "text": "Lionel Messi's Argentina is all set to go against Columbia for the Copa America 2024 Finals Florida [US]: Defending champions Argentina face Colombia in the Copa America 2024 final at the Hard Rock Stadium in Miami Gardens, Florida, on Monday.",
+     "entail": 0.0028536778155245964,
+     "contradict": 0.36084902072176395,
+     "sim": 0.7555684613392901
+    },
+    {
+     "text": "Argentina is the most successful team in Copa America, with 15 titles each.",
+     "entail": 0.0002698546631146868,
+     "contradict": 0.00492507720326572,
+     "sim": 0.7097341882941703
+    },
+    {
+     "text": "Argentina defeated Brazil 1-0 in the 2021 Copa final.",
+     "entail": 0.002509679290185229,
+     "contradict": 0.2825745841538568,
+     "sim": 0.7049726440965005
+    },
+    {
+     "text": "Argentina faces Colombia in the Copa America 2024 final; no live broadcast in India.",
+     "entail": 0.0025085443152737964,
+     "contradict": 0.732889178090574,
+     "sim": 0.6974625114772066
+    },
+    {
+     "text": "The Argentina vs Colombia Copa America 2024 football final starts at 5:30 AM Indian Standard Time (IST).",
+     "entail": 0.0014933718673828377,
+     "contradict": 0.005300154625756778,
+     "sim": 0.6861804056616949
+    }
+   ]
+  },
+  {
+   "support": 0.029861291124130294,
+   "refute": 0.03168756937006799,
+   "stance": "neutral",
+   "quote": "Argentina vs Canada highlights, ARG 2-0 CAN, Copa America 2024: Messi, Alvarez on target as defending champion books ticket to final.",
+   "quoteProb": 0.042250092493423985,
+   "supQuote": "Argentina vs Canada highlights, ARG 2-0 CAN, Copa America 2024: Messi, Alvarez on target as defending champion books ticket to final.",
+   "refQuote": "Argentina vs Canada highlights, ARG 2-0 CAN, Copa America 2024: Messi, Alvarez on target as defending champion books ticket to final.",
+   "read": false,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sportstar",
+   "title": "Argentina vs Canada highlights, ARG 2-0 CAN, Copa America 2024: Messi, Alvarez on target as defending champion books ticket to final",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYktuUDRWcmoxY1lLNG9rQjBJQzVrTlFCTG81eTY2bkRvNnRfWTlLek90dW5hWk1KNHRwYy1vblBCV2tlem4xOHVDZTVlT3lOb1FzYzhtWXE1ZXdVRFE1OWtsTkRBTmgtamRRYW44Zk96MnIzUXkybFBaUDVPSU1JZjRHLU1iZG9ZdTQyeE8zVDYxakFHQm41M0ZFVzN3UnFjTVk1R0d0cVBzdUlQRGpVR1hLUzA1djlhRG5vSUp1VUJETU11TVVHWVZhU1JhNXRuNjlKbW56ZFVPeVlzeEZzcVJn0gHoAUFVX3lxTFBobGp5Y0ZkbG5RUjVYa0UweVV4ME5hTnhTM3I5WUdvWFlfM09rZFNUX3BPVXcweEJYT0hfenZHYmxpVW9CVU9vSVA1TmdESFhONXZVWEd3WWZ5TXJLR2duZ0R0WF9ZcjlLYWpxX2ZMTFh2QXNvRkk1cHlpR3lfTkwwNkNyckRGN0hBRWxFcVBCSWpGdk1lcUwta3BJczhuOGl3V1lCMWRYcWY2SWlodUxKUzgyeVIxUkxrQ2lwNW1VT0dmVkZtMkd5aWRlWmdiZlZHUHdMenpWYkZCTlZwR1dDa3ZYOHdqWEo?oc=5",
+   "date": "Tue, 20 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6697529095785029,
+   "allSents": [
+    {
+     "text": "Argentina vs Canada highlights, ARG 2-0 CAN, Copa America 2024: Messi, Alvarez on target as defending champion books ticket to final.",
+     "entail": 0.03981505483217373,
+     "contradict": 0.05075027061513833,
+     "sim": 0.6697529095785029
+    }
+   ]
+  },
+  {
+   "support": 0.0012159701578352605,
+   "refute": 0.06000490023514793,
+   "stance": "neutral",
+   "quote": "USA to host Copa America 2028 after staging FIFA World Cup 2026",
+   "quoteProb": 0.0800065336468639,
+   "supQuote": "USA to host Copa America 2028 after staging FIFA World Cup 2026",
+   "refQuote": "USA to host Copa America 2028 after staging FIFA World Cup 2026",
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sportstar",
+   "title": "USA to host Copa America 2028 after staging FIFA World Cup 2026",
+   "url": "https://sportstar.thehindu.com/football/copa-america-2028-host-usa-from-june-9-to-july-9-conmebol-argentina-defending-champion/article71739914.ece",
+   "date": "Tue, 24 Nov 2026 17:46:27 GMT",
+   "words": 145,
+   "maxSim": 0.5487511839041136,
+   "allSents": [
+    {
+     "text": "USA to host Copa America 2028 after staging FIFA World Cup 2026",
+     "entail": 0.0022812061893215277,
+     "contradict": 0.18642127680887527,
+     "sim": 0.5487511839041136
+    }
+   ]
+  },
+  {
+   "support": 0.7373107058806645,
+   "refute": 0.07431584501580428,
+   "stance": "supports",
+   "quote": "Messi later helped Argentina retain the Copa America title in 2024, further cementing his place among the country’s greatest footballers.",
+   "quoteProb": 0.9816202424131953,
+   "supQuote": "Messi later helped Argentina retain the Copa America title in 2024, further cementing his place among the country’s greatest footballers.",
+   "refQuote": "After enduring heartbreak in several major finals, the Argentina captain eventually led his country to Copa America glory in 2021 before winning the Finalissima and FIFA World Cup in 2022.",
+   "read": true,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Lionel Messi Gets Emotional Standing Ovation From Fans And Players In 10th Minute Of Final Argentina Match | Video",
+   "url": "https://www.freepressjournal.in/sports/lionel-messi-gets-emotional-standing-ovation-from-fans-and-players-in-10th-minute-of-final-argentina-match-video",
+   "date": "Thu, 03 Sep 2026 07:00:00 GMT",
+   "words": 231,
+   "maxSim": 0.7706406080102106,
+   "allSents": [
+    {
+     "text": "After enduring heartbreak in several major finals, the Argentina captain eventually led his country to Copa America glory in 2021 before winning the Finalissima and FIFA World Cup in 2022.",
+     "entail": 0.004382096283071845,
+     "contradict": 0.09892140306178757,
+     "sim": 0.7706406080102106
+    },
+    {
+     "text": "Messi later helped Argentina retain the Copa America title in 2024, further cementing his place among the country’s greatest footballers.",
+     "entail": 0.9816202424131953,
+     "contradict": 0.0004991708778544022,
+     "sim": 0.7623100378913077
+    },
+    {
+     "text": "The packed Monumental erupted in applause and chants for Messi, with Argentina’s players also joining the tribute.",
+     "entail": 0.0013942159718159778,
+     "contradict": 0.5094809454747725,
+     "sim": 0.3839151096540521
+    },
+    {
+     "text": "Lionel Messi’s final match for Argentina was briefly stopped in the 10th minute as fans at the Monumental Stadium rose to their feet to honour the legendary No.",
+     "entail": 0.000645211295263614,
+     "contradict": 0.9845358877048592,
+     "sim": 0.38194754466412606
+    },
+    {
+     "text": "As the match resumed after the 10th-minute ovation, Messi continued his final appearance in the famous Argentina shirt.",
+     "entail": 0.002280460913533154,
+     "contradict": 0.4670166214021444,
+     "sim": 0.34606312563435093
+    }
+   ]
+  },
+  {
+   "support": 0.0011472601270884548,
+   "refute": 0.03279190327181588,
+   "stance": "neutral",
+   "quote": "United States named 2028 Copa América hosts.",
+   "quoteProb": 0.04372253769575451,
+   "supQuote": "United States named 2028 Copa América hosts.",
+   "refQuote": "United States named 2028 Copa América hosts.",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "United States named 2028 Copa América hosts",
+   "url": "https://www.nytimes.com/athletic/7809022/2026/11/24/copa-america-2028-united-states-hosts/",
+   "date": "Tue, 24 Nov 2026 16:15:01 GMT",
+   "words": 0,
+   "maxSim": 0.4741893226368944,
+   "allSents": [
+    {
+     "text": "United States named 2028 Copa América hosts.",
+     "entail": 0.0030735986064081913,
+     "contradict": 0.24205435075499354,
+     "sim": 0.4741893226368944
+    }
+   ]
+  },
+  {
+   "support": 0.0001968293428168491,
+   "refute": 0.0071391596875929495,
+   "stance": "neutral",
+   "quote": "All CONMEBOL Copa América™ editions: champions, host nations and iconic players.",
+   "quoteProb": 0.009518879583457266,
+   "supQuote": "All CONMEBOL Copa América™ editions: champions, host nations and iconic players.",
+   "refQuote": "All CONMEBOL Copa América™ editions: champions, host nations and iconic players.",
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "copaamerica.com",
+   "title": "All CONMEBOL Copa América™ editions: champions, host nations and iconic players",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeURNcXZZNmxOdTdGdTNnR3B5UUtObXJzT2FlYld4OVFzMTRxVEh4LXdaU2lNU3dCSFdoeVoxLWc2ZWYxa3NaS2swaGVVZlJ1RFA2d2N0U0xZTVJCekR1dHhMS2Voa0syV19xMVk1VmdacUo0ZS15cHhpcWxBdDJ3NlA2LWxsZDRiWFFYRkNwTWNSM0pMWmJhcWJ6aVNnQThDR0Vqag?oc=5",
+   "date": "Thu, 06 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4964868185414929,
+   "allSents": [
+    {
+     "text": "All CONMEBOL Copa América™ editions: champions, host nations and iconic players.",
+     "entail": 0.00046748018007697784,
+     "contradict": 0.03733537267585559,
+     "sim": 0.4964868185414929
+    }
+   ]
+  },
+  {
+   "support": 0.003300489435637694,
+   "refute": 0.7216387108190244,
+   "stance": "refutes",
+   "quote": "Futsal Finalissima 2022 final highlights: Spain 1-1 Portugal (2-4 pens)Brazil and Argentina reprise rivalryThe two South American giants have met close to 100 times, and Brazil hold the upper hand, underlined as they beat Argentina 2-1 in the finals of both the 2024 World Cup and 2026 Copa América.",
+   "quoteProb": 0.7392350034253411,
+   "supQuote": "Copa América Futsal 2026 final highlights: Argentina 1-2 Brazil",
+   "refQuote": "Futsal Finalissima 2022 final highlights: Spain 1-1 Portugal (2-4 pens)Brazil and Argentina reprise rivalryThe two South American giants have met close to 100 times, and Brazil hold the upper hand, underlined as they beat Argentina 2-1 in the finals of both the 2024 World Cup and 2026 Copa América.",
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "UEFA",
+   "title": "Futsal Finalissima 2026 semi-final preview: Spain vs Portugal, Brazil vs Argentina",
+   "url": "https://www.uefa.com/futsalfinalissima/news/02ab-21fda47dc8b9-b91bdb9af1eb-1000--futsal-finalissima-2026-semi-final-preview-spain-vs-portugal/",
+   "date": "Fri, 06 Nov 2026 08:00:00 GMT",
+   "words": 633,
+   "maxSim": 0.6440615096232635,
+   "allSents": [
+    {
+     "text": "Futsal Finalissima 2022 final highlights: Spain 1-1 Portugal (2-4 pens)Brazil and Argentina reprise rivalryThe two South American giants have met close to 100 times, and Brazil hold the upper hand, underlined as they beat Argentina 2-1 in the finals of both the 2024 World Cup and 2026 Copa América.",
+     "entail": 0.00072586892579855,
+     "contradict": 0.9897750907797003,
+     "sim": 0.6440615096232635
+    },
+    {
+     "text": "Brazil won the most recent edition in 2024, their sixth title overall but first since 2012.Spain broke Brazil's monopoly of the title in 2000 and 2004, while Argentina were champions in 2016 and subsequently runners-up in 2021 and 2024.",
+     "entail": 0.0012675280235022737,
+     "contradict": 0.9793407046848661,
+     "sim": 0.6248877872022989
+    },
+    {
+     "text": "Copa América Futsal 2026 final highlights: Argentina 1-2 Brazil",
+     "entail": 0.004361710826462206,
+     "contradict": 0.28645059129351774,
+     "sim": 0.6049181730245679
+    },
+    {
+     "text": "Portugal joined the roll of honour in 2021 and a year later won the first Futsal Finalissima, beating Spain on penalties in Buenos Aires after the debut finalists had respectively defeated Paraguay and Argentina.",
+     "entail": 0.0037057323661284503,
+     "contradict": 0.2421442473262407,
+     "sim": 0.4702202043135635
+    },
+    {
+     "text": "Futsal Finalissima 2026 semi-final preview: Spain vs Portugal, Brazil vs Argentina",
+     "entail": 0.0011955520229370534,
+     "contradict": 0.2739235604985369,
+     "sim": 0.42231858524435434
+    },
+    {
+     "text": "The second Futsal Finalissima kicks off with two huge semi-finals at Arena Niterói in Rio de Janeiro state on Friday as holders Portugal take on Spain before hosts Brazil meet Argentina.Here is a quick guide to the knockout tournament that brings together the finalists from UEFA Futsal EURO 2026 and the 2026 CONMEBOL Copa América de Futsal.",
+     "entail": 0.000765443052751247,
+     "contradict": 0.2942742215517054,
+     "sim": 0.3891525158923159
+    },
+    {
+     "text": "Futsal EURO 2026 final highlights: Portugal 3-5 SpainPortugal look to retain titlePortugal's World Cup and Finalissima successes came in a memorable spell where they also won Futsal EURO 2018 and 2022, beating previous nemesis Spain in all four tournaments.",
+     "entail": 0.00018616389426449767,
+     "contradict": 0.2980034688214842,
+     "sim": 0.3845016372428007
+    }
+   ]
+  },
+  {
+   "support": 0.0009208179815528175,
+   "refute": 0.06879025910300735,
+   "stance": "neutral",
+   "quote": "Home » Sports » FIFA World Cup 2026: Argentina vs Spain final brings tutor and former ward face to face Spain's World Cup final against Argentina will also be a battle between mentor Luis de la Fuente and former student Lionel Scaloni, whose friendship forged at Spain's coaching academy now gives way to football's ultimate contest.",
+   "quoteProb": 0.07513948899803694,
+   "supQuote": "Argentina's Great Escapes In World Cup 2026 Scaloni's Enduring Bond with Spain and De la Fuente IMAGE: Argentina coach Lionel Scaloni attends a press conference.",
+   "refQuote": "Home » Sports » FIFA World Cup 2026: Argentina vs Spain final brings tutor and former ward face to face Spain's World Cup final against Argentina will also be a battle between mentor Luis de la Fuente and former student Lionel Scaloni, whose friendship forged at Spain's coaching academy now gives way to football's ultimate contest.",
+   "read": true,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "rediff.com",
+   "title": "FIFA World Cup 2026: Argentina vs Spain final brings tutor and former ward face to face",
+   "url": "https://www.rediff.com/sports/report/fifa-world-cup-2026-argentina-vs-spain-final-brings-tutor-and-former-ward-face-to-face/20260716.htm",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 817,
+   "maxSim": 0.5025130765526069,
+   "allSents": [
+    {
+     "text": "Home » Sports » FIFA World Cup 2026: Argentina vs Spain final brings tutor and former ward face to face Spain's World Cup final against Argentina will also be a battle between mentor Luis de la Fuente and former student Lionel Scaloni, whose friendship forged at Spain's coaching academy now gives way to football's ultimate contest.",
+     "entail": 0.0009273293570455108,
+     "contradict": 0.273191203639575,
+     "sim": 0.5025130765526069
+    },
+    {
+     "text": "Argentina's Great Escapes In World Cup 2026 Scaloni's Enduring Bond with Spain and De la Fuente IMAGE: Argentina coach Lionel Scaloni attends a press conference.",
+     "entail": 0.002083061526414952,
+     "contradict": 0.26534649028854324,
+     "sim": 0.47623880990153
+    },
+    {
+     "text": "Photograph: Issei Kato/Reuters Scaloni spoke warmly about that period and his bond with De la Fuente at the 2024 Copa America.",
+     "entail": 0.001032171996278452,
+     "contradict": 0.00978027210135241,
+     "sim": 0.45925360281356764
+    },
+    {
+     "text": "Photograph: Hannah Mckay/Reuters Key Points Spain and Argentina will clash in a blockbuster World Cup final with global supremacy at stake.",
+     "entail": 0.0004563389370977972,
+     "contradict": 0.02268434878403448,
+     "sim": 0.42613297770793546
+    },
+    {
+     "text": "I've had chats with him and I wish him all the best,\" Scaloni said before Argentina's Copa America quarter-final win over Ecuador.",
+     "entail": 0.0007386626125249812,
+     "contradict": 0.010315346959313378,
+     "sim": 0.4136203610981436
+    },
+    {
+     "text": "Luis de la Fuente's Spain will try to deliver the country's second World Cup, 16 years after their first in South Africa, while Lionel Scaloni's Argentina are seeking to become the first nation since Brazil in 1962 to win back-to-back world crowns.",
+     "entail": 0.0006197875843181925,
+     "contradict": 0.24949724782556065,
+     "sim": 0.4119855252525964
+    },
+    {
+     "text": "From Coaching Classroom to Football's Biggest Stage After Spain's 2-0 victory over France on Tuesday, and before Argentina had completed their comeback 2-1 win against England in the second semi-final the following day, De la Fuente raised eyebrows by saying he would be \"delighted\" to face Argentina.",
+     "entail": 0.0005900595773977145,
+     "contradict": 0.9486886838535241,
+     "sim": 0.39340859521304156
+    }
+   ]
+  },
+  {
+   "support": 0.000136885385807748,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Spain vs Argentina Finalissima tie at risk as Qatar halts football | Daily Sabah.",
+   "quoteProb": 0.000182513847743664,
+   "supQuote": "Spain vs Argentina Finalissima tie at risk as Qatar halts football | Daily Sabah.",
+   "refQuote": "Spain vs Argentina Finalissima tie at risk as Qatar halts football | Daily Sabah.",
+   "read": false,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Daily Sabah",
+   "title": "Spain vs Argentina Finalissima tie at risk as Qatar halts football | Daily Sabah",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMFJ3aS1KZ0h6Q1UwSFZzR0MzSk9seVBBYW1uSzk0VjhsLWFWMWxUUlNsSU1SS0J3dVhJZmZETVJ3U1F2TkV6R2hkSWxjc01LMzhvTGNvRHluU2lhV3JiVmxHNVFfMXd4WkkzQjlPZmFsdzVWZmlXNkNuNzA4czY0MlB4UEg0M0QzeVcyNUY3dHptb2VtOXNTLVZTX1o0UlhaQ0lleTJ2NDJ4NzBvTEHSAbMBQVVfeXFMTW1WM2dYQkVnMzM1NVpsMkhXVjVvbWlyTl9iRXhOZ2F2cXh4LWhyc1hMeUs0TUd6cWFiZ1pEZ1oyMzIzZzU4dnZGMmNlOTVHQzd1NF9CZGxGUHRWRVJxYVlpbGRLVm5yemo3SHZPTTV6SkRyLWZLMWs2YkE2S2FrdFNxdDJzMXFPSnFRY1FHQU8xUFQyNzdXVXlYOTdxeFJvU2Nsa1dUTi1hWjc5VWk0bk1VYXM?oc=5",
+   "date": "Mon, 02 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.397034898371386,
+   "allSents": [
+    {
+     "text": "Spain vs Argentina Finalissima tie at risk as Qatar halts football | Daily Sabah.",
+     "entail": 0.0006583182729350857,
+     "contradict": 0.8735910030252219,
+     "sim": 0.397034898371386
+    }
+   ]
+  },
+  {
+   "support": 0.0021069339739314416,
+   "refute": 0.1621476273190908,
+   "stance": "neutral",
+   "quote": "Argentina, who enter as the defending champions, host the opener on June 20 at Atlanta United's Mercedes-Benz Stadium vs.",
+   "quoteProb": 0.1632787530282163,
+   "supQuote": "2024 Copa Am&#233;rica: Groups, schedule, host cities & stadiums",
+   "refQuote": "Argentina, who enter as the defending champions, host the opener on June 20 at Atlanta United's Mercedes-Benz Stadium vs.",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "MLSsoccer.com",
+   "title": "2024 Copa Am&#233;rica: Groups, schedule, host cities & stadiums",
+   "url": "https://www.mlssoccer.com/news/2024-copa-america-host-cities-stadiums-schedule",
+   "date": "Thu, 07 Dec 2023 19:00:00 GMT",
+   "words": 531,
+   "maxSim": 0.6080999041702159,
+   "allSents": [
+    {
+     "text": "Matchday MLSsoccer staff The 2024 Copa América will be held across the United States from June 20 to July 14, bringing together 16 participating nations – 10 from South America and six (6) qualifiers from Concacaf.",
+     "entail": 0.000611372411564148,
+     "contradict": 0.018070741300794054,
+     "sim": 0.6080999041702159
+    },
+    {
+     "text": "All 10 South American nations (Conmebol) auto-qualify for Copa América.",
+     "entail": 0.0008442946689868757,
+     "contradict": 0.28733086571042216,
+     "sim": 0.5230050374213893
+    },
+    {
+     "text": "2024 Copa Am&#233;rica: Groups, schedule, host cities & stadiums",
+     "entail": 0.004264775669422762,
+     "contradict": 0.028132012960197263,
+     "sim": 0.499855177954284
+    },
+    {
+     "text": "Argentina, who enter as the defending champions, host the opener on June 20 at Atlanta United's Mercedes-Benz Stadium vs.",
+     "entail": 0.0019959778000064095,
+     "contradict": 0.6382796777071523,
+     "sim": 0.49674320148249956
+    },
+    {
+     "text": "Uruguay: GEHA Field at Arrowhead Stadium (Kansas City, Missouri) Inter Miami CF forward Lionel Messi and reigning World Cup/Copa América champions Argentina will play Group A games at: June 20 vs.",
+     "entail": 0.0009633110377081933,
+     "contradict": 0.9532650059603129,
+     "sim": 0.4699612120026748
+    },
+    {
+     "text": "USA & Argentina With the current schedule, the US men's national team will play Group C games at: June 23 vs.",
+     "entail": 0.0006672502084959163,
+     "contradict": 0.5056096563673576,
+     "sim": 0.37442588673841476
+    }
+   ]
+  },
+  {
+   "support": 0.0002882897422416797,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "5 Key Questions As Copa Am&#233;rica Returns To U.S., Including Early Predictions.",
+   "quoteProb": 0.00038438632298890625,
+   "supQuote": "5 Key Questions As Copa Am&#233;rica Returns To U.S., Including Early Predictions.",
+   "refQuote": "5 Key Questions As Copa Am&#233;rica Returns To U.S., Including Early Predictions.",
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "FOX Sports on MSN",
+   "title": "5 Key Questions As Copa Am&#233;rica Returns To U.S., Including Early Predictions",
+   "url": "https://www.msn.com/en-us/news/other/5-key-questions-as-copa-am%C3%A9rica-returns-to-us-including-early-predictions/ar-AA2ieXXu",
+   "date": "Wed, 25 Nov 2026 16:29:00 GMT",
+   "words": 0,
+   "maxSim": 0.3960862118490039,
+   "allSents": [
+    {
+     "text": "5 Key Questions As Copa Am&#233;rica Returns To U.S., Including Early Predictions.",
+     "entail": 0.0014001510774254951,
+     "contradict": 0.9577462634584335,
+     "sim": 0.3960862118490039
+    }
+   ]
+  },
+  {
+   "support": 0.029882326481555945,
+   "refute": 0.01144830831128028,
+   "stance": "neutral",
+   "quote": "He added that the arrangement also strengthens the competitive importance of the CONCACAF Gold Cup.Previous US Hosting EditionsThe 2028 tournament will mark the second straight time the United States hosts Copa America, following the 2024 edition in which Argentina defeated Colombia in the final.",
+   "quoteProb": 0.03946395743438843,
+   "supQuote": "He added that the arrangement also strengthens the competitive importance of the CONCACAF Gold Cup.Previous US Hosting EditionsThe 2028 tournament will mark the second straight time the United States hosts Copa America, following the 2024 edition in which Argentina defeated Colombia in the final.",
+   "refQuote": "The United States previously staged the competition in 2016 as well, a tournament in which the American squad finished fourth.Read More ›CONMEBOL President Alejandro Domínguez described Copa America as far more than a tournament, calling it part of South American football's identity, history, and greatness.",
+   "read": true,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Fanatik",
+   "title": "United States to Host 2028 Copa America for Second Straight Tournament",
+   "url": "https://www.fanatik.com.tr/en/united-states-to-host-2028-copa-america-for-second-straight-tournament-2645822",
+   "date": "Tue, 24 Nov 2026 15:17:00 GMT",
+   "words": 362,
+   "maxSim": 0.6992994116949904,
+   "allSents": [
+    {
+     "text": "He added that the arrangement also strengthens the competitive importance of the CONCACAF Gold Cup.Previous US Hosting EditionsThe 2028 tournament will mark the second straight time the United States hosts Copa America, following the 2024 edition in which Argentina defeated Colombia in the final.",
+     "entail": 0.03946395743438843,
+     "contradict": 0.0033444388446406243,
+     "sim": 0.6992994116949904
+    },
+    {
+     "text": "The United States previously staged the competition in 2016 as well, a tournament in which the American squad finished fourth.Read More ›CONMEBOL President Alejandro Domínguez described Copa America as far more than a tournament, calling it part of South American football's identity, history, and greatness.",
+     "entail": 0.0008357814329696798,
+     "contradict": 0.017510870874885957,
+     "sim": 0.6166095362614381
+    },
+    {
+     "text": "United States to Host 2028 Copa America for Second Straight Tournament",
+     "entail": 0.0015630216557053747,
+     "contradict": 0.02531221157671067,
+     "sim": 0.554700097479339
+    },
+    {
+     "text": "Copa America is set to return to the United States in 2028 after the CONMEBOL and CONCACAF soccer federations announced on Tuesday that the country will host the tournament for a second consecutive edition.",
+     "entail": 0.0010861355575039011,
+     "contradict": 0.0011932145232107642,
+     "sim": 0.5485718408513217
+    },
+    {
+     "text": "Scheduled to take place from June 9 to July 9, 2028, the competition will feature 10 South American teams alongside six nations from North America, Central America, and the Caribbean that will earn qualification through the 2027 Gold Cup.",
+     "entail": 0.00097702406814956,
+     "contradict": 0.0028133585658340348,
+     "sim": 0.46246949572932133
+    }
+   ]
+  },
+  {
+   "support": 0.00010550314647002194,
+   "refute": 0.024734468432908184,
+   "stance": "neutral",
+   "quote": "Lionel Messi has accepted that Argentina's 2026 World Cup extra-time defeat to Spain was a part of his football journey.",
+   "quoteProb": 0.029140222111232277,
+   "supQuote": "Lionel Messi has accepted that Argentina's 2026 World Cup extra-time defeat to Spain was a part of his football journey.",
+   "refQuote": "Lionel Messi has accepted that Argentina's 2026 World Cup extra-time defeat to Spain was a part of his football journey.",
+   "read": false,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Lionel Messi: Argentina's 2026 World Cup final heartbreak \"part of my football journey\"",
+   "url": "https://www.espn.com/soccer/story/_/id/50256249/lionel-messi-argentina-2026-world-cup-final-spain",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44941211879831694,
+   "allSents": [
+    {
+     "text": "Lionel Messi has accepted that Argentina's 2026 World Cup extra-time defeat to Spain was a part of his football journey.",
+     "entail": 0.00026715892070025695,
+     "contradict": 0.2972266871800453,
+     "sim": 0.44941211879831694
+    },
+    {
+     "text": "Lionel Messi: Argentina's 2026 World Cup final heartbreak \"part of my football journey\".",
+     "entail": 0.00021246462600709592,
+     "contradict": 0.298619833859314,
+     "sim": 0.43157043781964116
+    }
+   ]
+  },
+  {
+   "support": 0.0002707559085484009,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Argentina 'Calm,' Embracing Underdog Role vs.",
+   "quoteProb": 0.0003610078780645346,
+   "supQuote": "Argentina 'Calm,' Embracing Underdog Role vs.",
+   "refQuote": "Argentina 'Calm,' Embracing Underdog Role vs.",
+   "read": false,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "FOX Sports",
+   "title": "Argentina 'Calm,' Embracing Underdog Role vs. England With World Cup Legacy Secure",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT3libkFETUdDcngxN1hVNE1xQ0xGSGozeUF1ak1GSXJqVU52aXRHYW1YTTVfcFc4X0tVNVdpZWcxWmFZdlhuY3ByVXV1YnZ4VXdoYmNiMnBPRklHdm9LMHltTnNPQTRFZEtEU1JzaUNRSll2eDNROEU4OEhoUWFCZEpDRDBieXZHbUtVSVd5N3hpdFk50gGUAUFVX3lxTE95aFdSVHZZdk1xQ3Z1OENxeUw2cFhnUTNpYmNUMnQ5NHE0QWtJLTI4cHhndk9iVnl4U3FtVURhMVRsZHdJVl9kUTdTZ0J2SDdvQjlRNHVnc1YyN01ybWNOXzMyZ0ZWWVAtSzZOQnVIVTBoLUVTelhtZmd5Z2tBcE84eEpnNm1DN3FqLS1BODVYbmdMYnk?oc=5",
+   "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41137786330977905,
+   "allSents": [
+    {
+     "text": "Argentina 'Calm,' Embracing Underdog Role vs.",
+     "entail": 0.0011344512595932808,
+     "contradict": 0.5452971786574731,
+     "sim": 0.41137786330977905
+    }
+   ]
+  },
+  {
+   "support": 0.01674146187581896,
+   "refute": 0.005979043335061032,
+   "stance": "neutral",
+   "quote": "@lahora@mastodon.cl: 📰 Conmebol confirmó dónde se jugará la próxima Copa América 2028🔗 https://lahora.cl/dep…. 📰 Conmebol confirmó dónde se jugará la próxima Copa América 2028🔗 https://lahora.cl/deportes/2026/11/24/conmebol-confirmo-donde-se-jugara-la-proxima-copa-america-2028/#argentina #copaamerica #conmebol #estadio",
+   "quoteProb": 0.022321949167758617,
+   "supQuote": "@lahora@mastodon.cl: 📰 Conmebol confirmó dónde se jugará la próxima Copa América 2028🔗 https://lahora.cl/dep…. 📰 Conmebol confirmó dónde se jugará la próxima Copa América 2028🔗 https://lahora.cl/deportes/2026/11/24/conmebol-confirmo-donde-se-jugara-la-proxima-copa-america-2028/#argentina #copaamerica #conmebol #estadio",
+   "refQuote": "@lahora@mastodon.cl: 📰 Conmebol confirmó dónde se jugará la próxima Copa América 2028🔗 https://lahora.cl/dep…. 📰 Conmebol confirmó dónde se jugará la próxima Copa América 2028🔗 https://lahora.cl/deportes/2026/11/24/conmebol-confirmo-donde-se-jugara-la-proxima-copa-america-2028/#argentina #copaamerica #conmebol #estadio",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@lahora@mastodon.cl: 📰 Conmebol confirmó dónde se jugará la próxima Copa América 2028🔗 https://lahora.cl/dep…",
+   "url": "https://mastodon.cl/@lahora/117672742899933579",
+   "date": "2026-11-24T18:06:02.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.5315797524833565,
+   "allSents": [
+    {
+     "text": "@lahora@mastodon.cl: 📰 Conmebol confirmó dónde se jugará la próxima Copa América 2028🔗 https://lahora.cl/dep…. 📰 Conmebol confirmó dónde se jugará la próxima Copa América 2028🔗 https://lahora.cl/deportes/2026/11/24/conmebol-confirmo-donde-se-jugara-la-proxima-copa-america-2028/#argentina #copaamerica #conmebol #estadio",
+     "entail": 0.0337364649756114,
+     "contradict": 0.02143415163410719,
+     "sim": 0.5315797524833565
+    }
+   ]
+  },
+  {
+   "support": 0.0003605764403480035,
+   "refute": 0.0761406949591169,
+   "stance": "neutral",
+   "quote": "@latercera@mastodon.cl: 📰 El complejo momento de Ezequiel Lavezzi, figura de la selección argentina que perdió l…. 📰 El complejo momento de Ezequiel Lavezzi, figura de la selección argentina que perdió la Copa América de 2015 ante Chile🔗 https://www.latercera.com/el-deportivo/noticia/el-complejo-momento-de-ezequiel-lavezzi-figura-de-la-seleccion-argentina-que-perdio-la-copa-america-de-2015-ante-chile/#ezequiellavezzi #copaamerica #chile #sele…",
+   "quoteProb": 0.10152092661215588,
+   "supQuote": "@latercera@mastodon.cl: 📰 El complejo momento de Ezequiel Lavezzi, figura de la selección argentina que perdió l…. 📰 El complejo momento de Ezequiel Lavezzi, figura de la selección argentina que perdió la Copa América de 2015 ante Chile🔗 https://www.latercera.com/el-deportivo/noticia/el-complejo-momento-de-ezequiel-lavezzi-figura-de-la-seleccion-argentina-que-perdio-la-copa-america-de-2015-ante-chile/#ezequiellavezzi #copaamerica #chile #sele…",
+   "refQuote": "@latercera@mastodon.cl: 📰 El complejo momento de Ezequiel Lavezzi, figura de la selección argentina que perdió l…. 📰 El complejo momento de Ezequiel Lavezzi, figura de la selección argentina que perdió la Copa América de 2015 ante Chile🔗 https://www.latercera.com/el-deportivo/noticia/el-complejo-momento-de-ezequiel-lavezzi-figura-de-la-seleccion-argentina-que-perdio-la-copa-america-de-2015-ante-chile/#ezequiellavezzi #copaamerica #chile #sele…",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@latercera@mastodon.cl: 📰 El complejo momento de Ezequiel Lavezzi, figura de la selección argentina que perdió l…",
+   "url": "https://mastodon.cl/@latercera/117241585732285903",
+   "date": "2026-09-09T14:37:06.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.5236842279745659,
+   "allSents": [
+    {
+     "text": "@latercera@mastodon.cl: 📰 El complejo momento de Ezequiel Lavezzi, figura de la selección argentina que perdió l…. 📰 El complejo momento de Ezequiel Lavezzi, figura de la selección argentina que perdió la Copa América de 2015 ante Chile🔗 https://www.latercera.com/el-deportivo/noticia/el-complejo-momento-de-ezequiel-lavezzi-figura-de-la-seleccion-argentina-que-perdio-la-copa-america-de-2015-ante-chile/#ezequiellavezzi #copaamerica #chile #sele…",
+     "entail": 0.0007522613776545211,
+     "contradict": 0.29374070269508856,
+     "sim": 0.5236842279745659
+    }
+   ]
+  },
+  {
+   "support": 0.000264113152833812,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@thenewsink: Lionel Messi’s Argentina story went from heartbreak to historic glory.He retired from int….",
+   "quoteProb": 0.0003521508704450827,
+   "supQuote": "@thenewsink: Lionel Messi’s Argentina story went from heartbreak to historic glory.He retired from int….",
+   "refQuote": "@thenewsink: Lionel Messi’s Argentina story went from heartbreak to historic glory.He retired from int….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@thenewsink: Lionel Messi’s Argentina story went from heartbreak to historic glory.He retired from int…",
+   "url": "https://mastodon.social/@thenewsink/117229002483487517",
+   "date": "2026-09-07T09:17:00.908Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.3828437171837848,
+   "allSents": [
+    {
+     "text": "@thenewsink: Lionel Messi’s Argentina story went from heartbreak to historic glory.He retired from int….",
+     "entail": 0.0014877749193985166,
+     "contradict": 0.6710041009273349,
+     "sim": 0.3828437171837848
+    }
+   ]
+  },
+  {
+   "support": 0.0001290347138966715,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Agi: Messi annuncia l'addio alla Nazionale: \"Decisione dolorosa\"AGI - La finale mondiale persa lo scorso 19 luglio contro la Spagna resterà l'ultima partita con la maglia dell'Argentina di Lionel Messi.",
+   "quoteProb": 0.000172046285195562,
+   "supQuote": "Agi: Messi annuncia l'addio alla Nazionale: \"Decisione dolorosa\"AGI - La finale mondiale persa lo scorso 19 luglio contro la Spagna resterà l'ultima partita con la maglia dell'Argentina di Lionel Messi.",
+   "refQuote": "Agi: Messi annuncia l'addio alla Nazionale: \"Decisione dolorosa\"AGI - La finale mondiale persa lo scorso 19 luglio contro la Spagna resterà l'ultima partita con la maglia dell'Argentina di Lionel Messi.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@ItalianNews@mastodon.ozioso.online: Agi: Messi annuncia l'addio alla Nazionale: \"Decisione dolorosa\"AGI - La finale mondiale …",
+   "url": "https://mastodon.ozioso.online/@ItalianNews/117191227700502423",
+   "date": "2026-08-31T17:10:23.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.3487242959449884,
+   "allSents": [
+    {
+     "text": "Agi: Messi annuncia l'addio alla Nazionale: \"Decisione dolorosa\"AGI - La finale mondiale persa lo scorso 19 luglio contro la Spagna resterà l'ultima partita con la maglia dell'Argentina di Lionel Messi.",
+     "entail": 0.0012358557194224642,
+     "contradict": 0.9462649573526326,
+     "sim": 0.3487242959449884
+    }
+   ]
+  },
+  {
+   "support": 0.006464123506866935,
+   "refute": 0.06126193934180124,
+   "stance": "neutral",
+   "quote": "@puntersure_tips: 🏆 Copa America: Argentina vs Spain World Cup Final BettingArgentina's Copa America domin…. 🏆 Copa America: Argentina vs Spain World Cup Final BettingArgentina's Copa America dominance meets Spain in the World Cup final.",
+   "quoteProb": 0.0773601620468421,
+   "supQuote": "@puntersure_tips: 🏆 Copa America: Argentina vs Spain World Cup Final BettingArgentina's Copa America domin…. 🏆 Copa America: Argentina vs Spain World Cup Final BettingArgentina's Copa America dominance meets Spain in the World Cup final.",
+   "refQuote": "@puntersure_tips: 🏆 Copa America: Argentina vs Spain World Cup Final BettingArgentina's Copa America domin…. 🏆 Copa America: Argentina vs Spain World Cup Final BettingArgentina's Copa America dominance meets Spain in the World Cup final.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@puntersure_tips: 🏆 Copa America: Argentina vs Spain World Cup Final BettingArgentina's Copa America domin…",
+   "url": "https://mastodon.social/@puntersure_tips/116953474675144539",
+   "date": "2026-07-20T17:26:40.209Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.6846971838606263,
+   "allSents": [
+    {
+     "text": "@puntersure_tips: 🏆 Copa America: Argentina vs Spain World Cup Final BettingArgentina's Copa America domin…. 🏆 Copa America: Argentina vs Spain World Cup Final BettingArgentina's Copa America dominance meets Spain in the World Cup final.",
+     "entail": 0.008460923171529222,
+     "contradict": 0.08767773149514352,
+     "sim": 0.6846971838606263
+    },
+    {
+     "text": "We break down the betting angles.🔗 https://puntersure-tips.com/blogs/copa-america-argentina-spain-world-cup-final-prediction#CopaAmerica #Argentina #Spain #WorldCupfinal",
+     "entail": 0.0006889323858145463,
+     "contradict": 0.03223887097223894,
+     "sim": 0.5406674195058958
+    }
+   ]
+  },
+  {
+   "support": 0.00039648925474347374,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Argentina e Spagna si sfidano per la coppa più ambitaT….",
+   "quoteProb": 0.0004256751970936776,
+   "supQuote": "Argentina e Spagna si sfidano per la coppa più ambitaT….",
+   "refQuote": "Argentina e Spagna si sfidano per la coppa più ambitaT….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@ItalianNews@mastodon.ozioso.online: Il Tempo: Una finale tante storie. Argentina e Spagna si sfidano per la coppa più ambitaT…",
+   "url": "https://mastodon.ozioso.online/@ItalianNews/116947436255181342",
+   "date": "2026-07-19T15:51:01.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.41353327815774765,
+   "allSents": [
+    {
+     "text": "Argentina e Spagna si sfidano per la coppa più ambitaT….",
+     "entail": 0.0013122700357139309,
+     "contradict": 0.03261951917419414,
+     "sim": 0.41353327815774765
+    },
+    {
+     "text": "Argentina e Spagna si sfidano per la coppa più ambitaTante piccole storie all'interno di una singola partita.",
+     "entail": 0.0011101531338966616,
+     "contradict": 0.07266813873363849,
+     "sim": 0.39739737374156403
+    }
+   ]
+  },
+  {
+   "support": 0.0004138452837597795,
+   "refute": 0.00023117217850128087,
+   "stance": "neutral",
+   "quote": "@FabrizioRomano: 🇦🇷 Lionel Messi, most decorated player with 45 titles including one more Copa América f…. 🇦🇷 Lionel Messi, most decorated player with 45 titles including one more Copa América from tonight! ✨ pic.twitter.com/SXwpgGBesh",
+   "quoteProb": 0.000551793711679706,
+   "supQuote": "@FabrizioRomano: 🇦🇷 Lionel Messi, most decorated player with 45 titles including one more Copa América f…. 🇦🇷 Lionel Messi, most decorated player with 45 titles including one more Copa América from tonight! ✨ pic.twitter.com/SXwpgGBesh",
+   "refQuote": "@FabrizioRomano: 🇦🇷 Lionel Messi, most decorated player with 45 titles including one more Copa América f…. 🇦🇷 Lionel Messi, most decorated player with 45 titles including one more Copa América from tonight! ✨ pic.twitter.com/SXwpgGBesh",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@FabrizioRomano: 🇦🇷 Lionel Messi, most decorated player with 45 titles including one more Copa América f…",
+   "url": "https://x.com/FabrizioRomano/status/1812704511137366235",
+   "date": "",
+   "foundIn": "Deccan Chronicle",
+   "words": 0,
+   "maxSim": 0.42355110650333333,
+   "allSents": [
+    {
+     "text": "@FabrizioRomano: 🇦🇷 Lionel Messi, most decorated player with 45 titles including one more Copa América f…. 🇦🇷 Lionel Messi, most decorated player with 45 titles including one more Copa América from tonight! ✨ pic.twitter.com/SXwpgGBesh",
+     "entail": 0.0015631409912357736,
+     "contradict": 0.026039453143326972,
+     "sim": 0.42355110650333333
+    }
+   ]
+  },
+  {
+   "support": 0.001141556836878854,
+   "refute": 0.004597204402950401,
+   "stance": "neutral",
+   "quote": "A fight is happening between Argentina and Colombia after Martinez’s goal. pic.twitter.com/1NQu95Tmvq— GDYT (@GDYT_) July 15, 2024",
+   "quoteProb": 0.006129605870600534,
+   "supQuote": "A fight is happening between Argentina and Colombia after Martinez’s goal. pic.twitter.com/1NQu95Tmvq— GDYT (@GDYT_) July 15, 2024",
+   "refQuote": "A fight is happening between Argentina and Colombia after Martinez’s goal. pic.twitter.com/1NQu95Tmvq— GDYT (@GDYT_) July 15, 2024",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@GDYT_: A fight is happening between Argentina and Colombia after Martinez’s goal. pic.twitter.co…",
+   "url": "https://x.com/GDYT_/status/1812698666966081540",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.48409671102179275,
+   "allSents": [
+    {
+     "text": "A fight is happening between Argentina and Colombia after Martinez’s goal. pic.twitter.com/1NQu95Tmvq— GDYT (@GDYT_) July 15, 2024",
+     "entail": 0.0028186186444660653,
+     "contradict": 0.028689175027326187,
+     "sim": 0.48409671102179275
+    },
+    {
+     "text": "@GDYT_: A fight is happening between Argentina and Colombia after Martinez’s goal. pic.twitter.co….",
+     "entail": 0.00045585687026259824,
+     "contradict": 0.9821560302698235,
+     "sim": 0.39100291807333876
+    }
+   ]
+  },
+  {
+   "support": 0.0003161204837817888,
+   "refute": 0.20130380099264467,
+   "stance": "neutral",
+   "quote": "@christianmanvar: Que verguenza infinita ver como arrestan a colombianos en la final de la copa America por….",
+   "quoteProb": 0.21309693161632606,
+   "supQuote": "@christianmanvar: Que verguenza infinita ver como arrestan a colombianos en la final de la copa America por….",
+   "refQuote": "@christianmanvar: Que verguenza infinita ver como arrestan a colombianos en la final de la copa America por….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@christianmanvar: Que verguenza infinita ver como arrestan a colombianos en la final de la copa America por…",
+   "url": "https://x.com/christianmanvar/status/1812627679029657981",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.4875698604256652,
+   "allSents": [
+    {
+     "text": "@christianmanvar: Que verguenza infinita ver como arrestan a colombianos en la final de la copa America por….",
+     "entail": 0.0006488318285933777,
+     "contradict": 0.9461182705154071,
+     "sim": 0.4875698604256652
+    },
+    {
+     "text": "Que verguenza infinita ver como arrestan a colombianos en la final de la copa America por intentar colarse.",
+     "entail": 0.00045319945421840084,
+     "contradict": 0.9773924892494591,
+     "sim": 0.47092869372743407
+    }
+   ]
+  },
+  {
+   "support": 0.00017431279833517502,
+   "refute": 0.040858368833818506,
+   "stance": "neutral",
+   "quote": "These images of fans struggling to enter the Hard Rock Stadium in Miami ahead of the Copa America final between Argentina and Colombia are devastating.",
+   "quoteProb": 0.05447782511175801,
+   "supQuote": "These images of fans struggling to enter the Hard Rock Stadium in Miami ahead of the Copa America final between Argentina and Colombia are devastating.",
+   "refQuote": "These images of fans struggling to enter the Hard Rock Stadium in Miami ahead of the Copa America final between Argentina and Colombia are devastating.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@UsherKomugisha: These images of fans struggling to enter the Hard Rock Stadium in Miami ahead of the Copa…",
+   "url": "https://x.com/UsherKomugisha/status/1812636449814048802",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.44455921074262916,
+   "allSents": [
+    {
+     "text": "These images of fans struggling to enter the Hard Rock Stadium in Miami ahead of the Copa America final between Argentina and Colombia are devastating.",
+     "entail": 0.00056271732626738,
+     "contradict": 0.6654671318553037,
+     "sim": 0.44455921074262916
+    }
+   ]
+  },
+  {
+   "support": 0.0021985540775552093,
+   "refute": 0.020271458982639348,
+   "stance": "neutral",
+   "quote": "@PlanetReportHQ: | JUST IN: COPA AMERICA: Incidents reported at the entrance of Hard Rock Stadium, where A…. | JUST IN: COPA AMERICA: Incidents reported at the entrance of Hard Rock Stadium, where Argentina and Colombia will play the final tonight.The start of the Copa America final between Argentina and Colombia is delayed by 30 minutes.#CopaAmerica2024 #Hardrock pic.twitter.com/4VAJCr0RZS",
+   "quoteProb": 0.027028611976852464,
+   "supQuote": "@PlanetReportHQ: | JUST IN: COPA AMERICA: Incidents reported at the entrance of Hard Rock Stadium, where A…. | JUST IN: COPA AMERICA: Incidents reported at the entrance of Hard Rock Stadium, where Argentina and Colombia will play the final tonight.The start of the Copa America final between Argentina and Colombia is delayed by 30 minutes.#CopaAmerica2024 #Hardrock pic.twitter.com/4VAJCr0RZS",
+   "refQuote": "@PlanetReportHQ: | JUST IN: COPA AMERICA: Incidents reported at the entrance of Hard Rock Stadium, where A…. | JUST IN: COPA AMERICA: Incidents reported at the entrance of Hard Rock Stadium, where Argentina and Colombia will play the final tonight.The start of the Copa America final between Argentina and Colombia is delayed by 30 minutes.#CopaAmerica2024 #Hardrock pic.twitter.com/4VAJCr0RZS",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@PlanetReportHQ: | JUST IN: COPA AMERICA: Incidents reported at the entrance of Hard Rock Stadium, where A…",
+   "url": "https://x.com/PlanetReportHQ/status/1812633630717714942",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.5899812676082942,
+   "allSents": [
+    {
+     "text": "@PlanetReportHQ: | JUST IN: COPA AMERICA: Incidents reported at the entrance of Hard Rock Stadium, where A…. | JUST IN: COPA AMERICA: Incidents reported at the entrance of Hard Rock Stadium, where Argentina and Colombia will play the final tonight.The start of the Copa America final between Argentina and Colombia is delayed by 30 minutes.#CopaAmerica2024 #Hardrock pic.twitter.com/4VAJCr0RZS",
+     "entail": 0.0035381316569903557,
+     "contradict": 0.0477028069454171,
+     "sim": 0.5899812676082942
+    }
+   ]
+  },
+  {
+   "support": 0.00020909578090996022,
+   "refute": 0.0004564706571867845,
+   "stance": "neutral",
+   "quote": "The vent??What is happening in the Copa America Final? pic.twitter.com/QKgkwEmnCW",
+   "quoteProb": 0.0006086275429157126,
+   "supQuote": "The vent??What is happening in the Copa America Final? pic.twitter.com/QKgkwEmnCW",
+   "refQuote": "The vent??What is happening in the Copa America Final? pic.twitter.com/QKgkwEmnCW",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@ManagerTactical: More people getting into the game through… what??? The vent??What is happening in the Cop…",
+   "url": "https://x.com/ManagerTactical/status/1812652901954638262",
+   "date": "",
+   "foundIn": "outlookindia",
+   "words": 0,
+   "maxSim": 0.4260716320289457,
+   "allSents": [
+    {
+     "text": "The vent??What is happening in the Copa America Final? pic.twitter.com/QKgkwEmnCW",
+     "entail": 0.0007739887992320993,
+     "contradict": 0.030072353199971216,
+     "sim": 0.4260716320289457
+    }
+   ]
+  }
+ ]
+}

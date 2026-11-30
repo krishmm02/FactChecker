@@ -1,0 +1,2990 @@
+{
+ "id": "T029",
+ "claim": "Did Spain win Euro 2024?",
+ "label": true,
+ "cat": "sports",
+ "type": "event",
+ "ms": 44545,
+ "verdict": "MOSTLY_TRUE",
+ "truth_score": 65,
+ "confidence": 58,
+ "counts": {
+  "read": 32,
+  "words": 28004,
+  "sentences": 222,
+  "supports": 11,
+  "refutes": 6,
+  "neutral": 50
+ },
+ "statement": "Spain won Euro 2024",
+ "units": [
+  {
+   "support": 0.01082772584437335,
+   "refute": 0.051829174899870434,
+   "stance": "neutral",
+   "quote": "Woman won a million-euro Spanish literary prize,but ‘she’ was three men. https://www.washingtonpost.com/world/2021/10/17/carmen-mola-spain-gender-reveal-female-writer-three-men/",
+   "quoteProb": 0.06910556653316058,
+   "supQuote": "Woman won a million-euro Spanish literary prize,but ‘she’ was three men. https://www.washingtonpost.com/world/2021/10/17/carmen-mola-spain-gender-reveal-female-writer-three-men/",
+   "refQuote": "Woman won a million-euro Spanish literary prize,but ‘she’ was three men. https://www.washingtonpost.com/world/2021/10/17/carmen-mola-spain-gender-reveal-female-writer-three-men/",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Woman won a million-euro Spanish literary prize,but ‘she’ was three men",
+   "url": "https://news.ycombinator.com/item?id=29199099",
+   "date": "2021-11-12T13:35:59Z",
+   "score": 2,
+   "numComments": 2,
+   "words": 0,
+   "maxSim": 0.518785877752433,
+   "allSents": [
+    {
+     "text": "Woman won a million-euro Spanish literary prize,but ‘she’ was three men. https://www.washingtonpost.com/world/2021/10/17/carmen-mola-spain-gender-reveal-female-writer-three-men/",
+     "entail": 0.023095360538269653,
+     "contradict": 0.20986471377926857,
+     "sim": 0.518785877752433
+    }
+   ]
+  },
+  {
+   "support": 0.0011101145785545618,
+   "refute": 0.013229855034235918,
+   "stance": "neutral",
+   "quote": "Fact Check: Video shows boats arriving in Spain in 2023, not Britain in 2024.",
+   "quoteProb": 0.01763980671231456,
+   "supQuote": "Fact Check: Video shows boats arriving in Spain in 2023, not Britain in 2024.",
+   "refQuote": "Fact Check: Video shows boats arriving in Spain in 2023, not Britain in 2024.",
+   "read": false,
+   "aid": "A39",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: Video shows boats arriving in Spain in 2023, not Britain in 2024",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQVlJd3VpMTY0VDNSakFoc1dBUjFtUmZnUUs3OVVGMHJDNU0yWk02QVVPZzBYZ25YQ05EVXk4Q0NMMExqQUR5NDA0aEVTV3dzckZhSlF2eUw2NXZUT3FRWmVTa0VFRkJuSFFJTVYtZ1NOVXJVU1pRa1IyTUVLbS1nbnFTUkY2VkRBVFZMY2NHNk1Denkyb3lHS01GOTJ0QzRMbS1v?oc=5",
+   "date": "Thu, 08 Aug 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49478624646709846,
+   "allSents": [
+    {
+     "text": "Fact Check: Video shows boats arriving in Spain in 2023, not Britain in 2024.",
+     "entail": 0.0026595998402773975,
+     "contradict": 0.0707608987438955,
+     "sim": 0.49478624646709846
+    }
+   ]
+  },
+  {
+   "support": 0.00009848422180007936,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Video compilation likely shows flooding in Poland, not Spain.",
+   "quoteProb": 0.00013131229573343914,
+   "supQuote": "Video compilation likely shows flooding in Poland, not Spain.",
+   "refQuote": "Video compilation likely shows flooding in Poland, not Spain.",
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Video compilation likely shows flooding in Poland, not Spain",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14WGttUW82LV8xX19LMXkyOHVzRHVaS3l4QXphaEdTSVlTLWtZRFJuZU4tMlNuVElpbU4xWXB3TzloeEYzcU1yUmtSVGxyamRCU092UHRLVzJXMVZkdy12ZmlyVjlZTVlreGwzUkk2OTZrVDFvZ1M1QUV5QWQ?oc=5",
+   "date": "Tue, 19 Nov 2024 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3693245676394314,
+   "allSents": [
+    {
+     "text": "Video compilation likely shows flooding in Poland, not Spain.",
+     "entail": 0.0006629583864950398,
+     "contradict": 0.9055356316894649,
+     "sim": 0.3693245676394314
+    }
+   ]
+  },
+  {
+   "support": 0.8693942506823632,
+   "refute": 0.0016514770999488727,
+   "stance": "supports",
+   "quote": "Jose Mourinho has praised Spain for winning Euro 2024 in Germany and took time out to hail three players in particular.",
+   "quoteProb": 0.8904881517238388,
+   "supQuote": "Jose Mourinho has praised Spain for winning Euro 2024 in Germany and took time out to hail three players in particular.",
+   "refQuote": "Spain is the biggest surprise for me, in the way the team has evolved, they are practically a new team.",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "“Best team won” - Jose Mourinho lauds Spain for Euro 2024 win, reserves special praise for 3 key players",
+   "url": "https://www.sportskeeda.com/football/news-best-team-won-jose-mourinho-lauds-spain-euro-2024-win-reserves-special-praise-3-key-players",
+   "date": "Mon, 15 Jul 2024 04:53:00 GMT",
+   "words": 517,
+   "maxSim": 0.7128832081107538,
+   "allSents": [
+    {
+     "text": "“Best team won” - Jose Mourinho lauds Spain for Euro 2024 win, reserves special praise for 3 key players",
+     "entail": 0.5282413828018245,
+     "contradict": 0.000482318836205964,
+     "sim": 0.7128832081107538
+    },
+    {
+     "text": "Jose Mourinho has praised Spain for winning Euro 2024 in Germany and took time out to hail three players in particular.",
+     "entail": 0.976227053742523,
+     "contradict": 0.0004547153223873301,
+     "sim": 0.619260618632216
+    },
+    {
+     "text": "Taking to Instagram after Spain lifted the Euro 2024 trophy, Jose Mourinho wrote: \"2024/Champions League winner captain Nacho Fernandez/European Champion winner captain Alvaro Morata.",
+     "entail": 0.9882783305829433,
+     "contradict": 0.0014101826416907546,
+     "sim": 0.5854857613632546
+    },
+    {
+     "text": "Their triumph in Euro 2024 joins their previous wins in 1964, 2008 and 2012.",
+     "entail": 0.0023441531692871176,
+     "contradict": 0.0027059789826080274,
+     "sim": 0.5416065036454463
+    },
+    {
+     "text": "Spain is the biggest surprise for me, in the way the team has evolved, they are practically a new team.",
+     "entail": 0.0005950772533686469,
+     "contradict": 0.015466261221775416,
+     "sim": 0.45561963798117167
+    },
+    {
+     "text": "Jose Mourinho believes Euro 2024 strugglers can shine in 2026 World Cup Iconic Portuguese manager Jose Mourinho believes his country will improve on their Euro 2024 performance in the 2026 FIFA World Cup.",
+     "entail": 0.003788001795536416,
+     "contradict": 0.009017593884678085,
+     "sim": 0.4521920427922833
+    }
+   ]
+  },
+  {
+   "support": 0.7312643277500359,
+   "refute": 0.0061853199896774805,
+   "stance": "supports",
+   "quote": "Watch, highlights Euro 2024: Spain beat England to create European Championships history",
+   "quoteProb": 0.9733352808942635,
+   "supQuote": "Watch, highlights Euro 2024: Spain beat England to create European Championships history",
+   "refQuote": "Mikel Oyarzabal Lamine Yamal Nico Williams Euro 2024 Spain Spain vs England Football",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Scroll",
+   "title": "Watch, highlights Euro 2024: Spain beat England to create European Championships history",
+   "url": "https://scroll.in/field/1070639/watch-highlights-euro-2024-spain-beat-england-to-create-european-championships-history",
+   "date": "Mon, 15 Jul 2024 03:53:00 GMT",
+   "words": 753,
+   "maxSim": 0.7508729931722893,
+   "allSents": [
+    {
+     "text": "Watch, highlights Euro 2024: Spain beat England to create European Championships history",
+     "entail": 0.9733352808942635,
+     "contradict": 0.0006877970339613049,
+     "sim": 0.7508729931722893
+    },
+    {
+     "text": "Mikel Oyarzabal Lamine Yamal Nico Williams Euro 2024 Spain Spain vs England Football",
+     "entail": 0.005051468317353201,
+     "contradict": 0.008735641921797236,
+     "sim": 0.6953487739089922
+    }
+   ]
+  },
+  {
+   "support": 0.0060724332090967195,
+   "refute": 0.01558906681018526,
+   "stance": "neutral",
+   "quote": "Spain vs Germany Live Streaming Euro 2024 Quarter Final Live Telecast: When And Where To Watch",
+   "quoteProb": 0.015714735876602326,
+   "supQuote": "Spain vs Germany Live Streaming Euro 2024 Quarter Final Live Telecast: When And Where To Watch",
+   "refQuote": "Spain vs Germany Live Streaming Euro 2024 Quarter Final Live Telecast: When And Where To Watch",
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Spain vs Germany Live Streaming Euro 2024 Quarter Final Live Telecast: When And Where To Watch",
+   "url": "https://sports.ndtv.com/uefa-euro-2024/spain-vs-germany-live-streaming-euro-2024-quarter-final-live-telecast-when-and-where-to-watch-6040685",
+   "date": "Fri, 05 Jul 2024 08:12:00 GMT",
+   "words": 291,
+   "maxSim": 0.6456636344177366,
+   "allSents": [
+    {
+     "text": "Spain vs Germany Live Streaming Euro 2024 Quarter Final Live Telecast: When And Where To Watch",
+     "entail": 0.006484076636612084,
+     "contradict": 0.020891362381648126,
+     "sim": 0.6456636344177366
+    },
+    {
+     "text": "Spain vs Germany Live Streaming Euro 2024 Quarter Final Live Telecast: When And Where To Watch© AFPSpain vs Germany Live Streaming Euro 2024 Quarter-Final Live Telecast: The two highest-scoring nations of Euro 2024 - and two of the favourites - face off in the first quarter-final game as Spain take on Germany on Friday.",
+     "entail": 0.005226954334463196,
+     "contradict": 0.020738063374062712,
+     "sim": 0.6400599834692364
+    },
+    {
+     "text": "Spain are the only side to have won every game so far, while hosts Germany are yet to lose either.",
+     "entail": 0.0008479467393046083,
+     "contradict": 0.004148563787865491,
+     "sim": 0.5515480993661818
+    }
+   ]
+  },
+  {
+   "support": 0.007373733978343497,
+   "refute": 0.006813389011997439,
+   "stance": "neutral",
+   "quote": "ESP vs ENG Euro 2024 Final Live Streaming: How to Watch Spain vs England On TV And Online.",
+   "quoteProb": 0.00942785694545531,
+   "supQuote": "ESP vs ENG Euro 2024 Final Live Streaming: How to Watch Spain vs England On TV And Online.",
+   "refQuote": "ESP vs ENG Euro 2024 Final Live Streaming: How to Watch Spain vs England On TV And Online.",
+   "read": false,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "ESP vs ENG Euro 2024 Final Live Streaming: How to Watch Spain vs England On TV And Online",
+   "url": "https://www.news18.com/football/esp-vs-eng-euro-2024-final-live-streaming-how-to-watch-spain-vs-england-on-tv-and-online-8962229.html",
+   "date": "Sat, 13 Jul 2024 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6088722963519883,
+   "allSents": [
+    {
+     "text": "Check out the live streaming details for the England and Spain Euro 2024 final match to be played at the Olympiastadion in Berlin.",
+     "entail": 0.001372663660549404,
+     "contradict": 0.00538589506945463,
+     "sim": 0.6088722963519883
+    },
+    {
+     "text": "ESP vs ENG Euro 2024 Final Live Streaming: How to Watch Spain vs England On TV And Online.",
+     "entail": 0.01235808179738017,
+     "contradict": 0.01623188333529467,
+     "sim": 0.5670114978207121
+    }
+   ]
+  },
+  {
+   "support": 0.08631466870857128,
+   "refute": 0.04014535506440412,
+   "stance": "neutral",
+   "quote": "Spain's players celebrate with the trophy after winning the final match between Spain and England at the Euro 2024 soccer tournament in Berlin, Germany, Sunday, July 14, 2024.(Photo | AP)Updated on: 15 Jul 2024, 1:31 am4 min readBERLIN: Spain is the king of European soccer for a record fourth time.",
+   "quoteProb": 0.11475907414110074,
+   "supQuote": "Spain's players celebrate with the trophy after winning the final match between Spain and England at the Euro 2024 soccer tournament in Berlin, Germany, Sunday, July 14, 2024.(Photo | AP)Updated on: 15 Jul 2024, 1:31 am4 min readBERLIN: Spain is the king of European soccer for a record fourth time.",
+   "refQuote": "Spain's players celebrate with the trophy after winning the final match between Spain and England at the Euro 2024 soccer tournament in Berlin, Germany, Sunday, July 14, 2024.(Photo | AP)Updated on: 15 Jul 2024, 1:31 am4 min readBERLIN: Spain is the king of European soccer for a record fourth time.",
+   "read": true,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "Spain wins record fourth European Championship title by inflicting another painful loss on England",
+   "url": "https://www.newindianexpress.com/sport/sports-news/2024/Jul/15/spain-wins-record-fourth-european-championship-title-by-inflicting-another-painful-loss-on-england",
+   "date": "Sun, 14 Jul 2024 18:31:00 GMT",
+   "words": 979,
+   "maxSim": 0.73897259539062,
+   "allSents": [
+    {
+     "text": "Spain's players celebrate with the trophy after winning the final match between Spain and England at the Euro 2024 soccer tournament in Berlin, Germany, Sunday, July 14, 2024.(Photo | AP)Updated on: 15 Jul 2024, 1:31 am4 min readBERLIN: Spain is the king of European soccer for a record fourth time.",
+     "entail": 0.11475907414110074,
+     "contradict": 0.05054189041139279,
+     "sim": 0.73897259539062
+    },
+    {
+     "text": "To make it to Spain, they had to ride on the back of a crowded truck and walk barefoot through the Sahara desert.“I believe there is a historical change, we are really grateful,\" said Williams, the player of the match with his darting runs and his second goal of Euro 2024.“My parents have suffered a lot to get here.",
+     "entail": 0.0020349925088687486,
+     "contradict": 0.0053328984298846305,
+     "sim": 0.58133465057567
+    },
+    {
+     "text": "Spain wins record fourth European Championship title by inflicting another painful loss on England",
+     "entail": 0.0014048066105151608,
+     "contradict": 0.02388399252005437,
+     "sim": 0.5324906024307079
+    },
+    {
+     "text": "By then, Yamal and his team mates were wearing Spain jerseys with “Kings of Europe” and the number “4” on the back.Meanwhile, fans who had watched the game on a big screen in Madrid celebrated wildly, chanting “champions, champions” in Spanish.",
+     "entail": 0.0012293876301136097,
+     "contradict": 0.020905399592051753,
+     "sim": 0.3554442275122726
+    },
+    {
+     "text": "Spain coach Luis de la Fuente was thrown into the air by his players.",
+     "entail": 0.0007911024382545014,
+     "contradict": 0.030924878060172353,
+     "sim": 0.3338876381455628
+    }
+   ]
+  },
+  {
+   "support": 0.7354904143220253,
+   "refute": 0.0003736021346324934,
+   "stance": "supports",
+   "quote": "Euro 2024: Spain beat England with late Oyarzabal goal to lift 4th European championship trophy",
+   "quoteProb": 0.9806538857627005,
+   "supQuote": "Euro 2024: Spain beat England with late Oyarzabal goal to lift 4th European championship trophy",
+   "refQuote": "Euro 2024: Spain beat England with late Oyarzabal goal to lift 4th European championship trophy",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Euro 2024: Spain beat England with late Oyarzabal goal to lift 4th European championship trophy",
+   "url": "https://www.thehindu.com/sport/football/spain-beat-england-to-win-euro-2024-final-with-late-oyarzabal-goal/article68404587.ece",
+   "date": "Sun, 14 Jul 2024 21:55:00 GMT",
+   "words": 763,
+   "maxSim": 0.786279584713644,
+   "allSents": [
+    {
+     "text": "Euro 2024: Spain beat England with late Oyarzabal goal to lift 4th European championship trophy",
+     "entail": 0.9806538857627005,
+     "contradict": 0.0004981361795099912,
+     "sim": 0.786279584713644
+    }
+   ]
+  },
+  {
+   "support": 0.7140367941963991,
+   "refute": 0.22813317951636272,
+   "stance": "supports",
+   "quote": "If the match goes to penalties, Germany has the upper hand, having won their last six shootouts, while Spain has emerged victorious in seven out of 13.La Roja is the only team to have won all its matches at Euro 2024, beating Croatia, Italy and Albania in the group stage before thumping Georgia 4-1 in the round of 16.",
+   "quoteProb": 0.9511114614538814,
+   "supQuote": "If the match goes to penalties, Germany has the upper hand, having won their last six shootouts, while Spain has emerged victorious in seven out of 13.La Roja is the only team to have won all its matches at Euro 2024, beating Croatia, Italy and Albania in the group stage before thumping Georgia 4-1 in the round of 16.",
+   "refQuote": "However, Spain has never managed to eliminate a host nation in a major tournament, while Germany hasn't defeated Spain since their group-stage victory at Euro '88.Despite some players missing training sessions earlier in the week, Spain is expected to have a fully fit squad for the match.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "UEFA EURO 2024 quarterfinals Germany vs Spain: When and where to watch in India, USA and UK",
+   "url": "https://timesofindia.indiatimes.com/sports/football/uefa-euro-2024/uefa-euro-2024-quaterfinals-germany-vs-spain-when-and-where-to-watch-in-india-usa-and-uk/articleshow/111507525.cms",
+   "date": "Fri, 05 Jul 2024 07:32:00 GMT",
+   "words": 623,
+   "maxSim": 0.7410459915690852,
+   "allSents": [
+    {
+     "text": "If the match goes to penalties, Germany has the upper hand, having won their last six shootouts, while Spain has emerged victorious in seven out of 13.La Roja is the only team to have won all its matches at Euro 2024, beating Croatia, Italy and Albania in the group stage before thumping Georgia 4-1 in the round of 16.",
+     "entail": 0.9511114614538814,
+     "contradict": 0.0037515456448420116,
+     "sim": 0.7410459915690852
+    },
+    {
+     "text": "UEFA EURO 2024 quarterfinals Germany vs Spain: When and where to watch in India, USA and UK",
+     "entail": 0.0030785706312720955,
+     "contradict": 0.29010470075474964,
+     "sim": 0.6197839082796923
+    },
+    {
+     "text": "However, Spain has scored more goals overall.The winner will advance to face France or Portugal in the semi final in Munich on Tuesday.Defensively, both teams have been solid, conceding only three goals between them.",
+     "entail": 0.0006470884073425017,
+     "contradict": 0.011290036550177636,
+     "sim": 0.5472724852731956
+    },
+    {
+     "text": "However, Spain has never managed to eliminate a host nation in a major tournament, while Germany hasn't defeated Spain since their group-stage victory at Euro '88.Despite some players missing training sessions earlier in the week, Spain is expected to have a fully fit squad for the match.",
+     "entail": 0.0011447806576580114,
+     "contradict": 0.8280197217061541,
+     "sim": 0.5068745670485064
+    },
+    {
+     "text": "NEW DELHI: Spain and Germany, two powerhouses of European football, are set to clash in a highly anticipated quarterfinal match at the European Championship hosted by Germany.",
+     "entail": 0.0007752481655564875,
+     "contradict": 0.09457606098692817,
+     "sim": 0.46805720731916045
+    },
+    {
+     "text": "The winner of this encounter will face either France or Portugal in the semifinal in Munich.Spain and Germany have been the most prolific teams in the tournament, scoring nine and ten goals respectively.They have also created the highest number of attempts on target.",
+     "entail": 0.0005273624318642862,
+     "contradict": 0.004528194216349041,
+     "sim": 0.44813670202110434
+    },
+    {
+     "text": "Both teams have showcased exceptional performances throughout the tournament, with Spain winning all their matches and Germany remaining undefeated.",
+     "entail": 0.0004972807417490828,
+     "contradict": 0.009390471829155282,
+     "sim": 0.42774871177721513
+    }
+   ]
+  },
+  {
+   "support": 0.00036811345871574534,
+   "refute": 0.0003079057273848791,
+   "stance": "neutral",
+   "quote": "Catch all the latest & breaking news on UEFA Euro 2024 Football series.",
+   "quoteProb": 0.00041054096984650544,
+   "supQuote": "Catch all the latest & breaking news on UEFA Euro 2024 Football series.",
+   "refQuote": "Catch all the latest & breaking news on UEFA Euro 2024 Football series.",
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV Sports",
+   "title": "UEFA Euro 2024 News",
+   "url": "https://sports.ndtv.com/uefa-euro-2024/news",
+   "date": "Sun, 14 Jul 2024 17:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45375358348959016,
+   "allSents": [
+    {
+     "text": "Catch all the latest & breaking news on UEFA Euro 2024 Football series.",
+     "entail": 0.0009043036463115965,
+     "contradict": 0.003648865637982873,
+     "sim": 0.45375358348959016
+    },
+    {
+     "text": "Get all updates on UEFA Euro 2024 Football team players and coaches at NDTV Sports.",
+     "entail": 0.0008505816608789757,
+     "contradict": 0.001975965372080297,
+     "sim": 0.41549633406296616
+    }
+   ]
+  },
+  {
+   "support": 0.8401280164660159,
+   "refute": 0.02810065149181347,
+   "stance": "supports",
+   "quote": "Rodri’s inspiring message to Lamine Yamal after Spain won Euro 2024 final comes to light",
+   "quoteProb": 0.851410419731811,
+   "supQuote": "Rodri’s inspiring message to Lamine Yamal after Spain won Euro 2024 final comes to light",
+   "refQuote": "Rodri and Lamine Yamal picked up awards at Euro 2024 The Manchester City star was named Euro 2024's Player of the Tournament.",
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "Rodri’s inspiring message to Lamine Yamal after Spain won Euro 2024 final comes to light",
+   "url": "https://www.sportskeeda.com/football/news-rodri-s-inspiring-message-lamine-yamal-spain-won-euro-2024-final-comes-light",
+   "date": "Mon, 15 Jul 2024 12:29:00 GMT",
+   "words": 422,
+   "maxSim": 0.6155198913304494,
+   "allSents": [
+    {
+     "text": "He was equally important for Spain during Euro 2024, appearing in six games as La Roja's midfield anchor.",
+     "entail": 0.002552614705850534,
+     "contradict": 0.001016313740345806,
+     "sim": 0.6155198913304494
+    },
+    {
+     "text": "Rodri’s inspiring message to Lamine Yamal after Spain won Euro 2024 final comes to light",
+     "entail": 0.9864342305162495,
+     "contradict": 0.0009897702082328965,
+     "sim": 0.6020917540038925
+    },
+    {
+     "text": "Rodri and Lamine Yamal's superb Euro 2024 campaigns were rewarded with deserved prizes after Spain's win against England.",
+     "entail": 0.9635532409032485,
+     "contradict": 0.0009555526957538208,
+     "sim": 0.5928725371412626
+    },
+    {
+     "text": "The Barca attacker struck a stunner in Spain's 2-1 win against France in the semifinals.The duo will now rest ahead of pre-season with their clubs but will be buoyed by their outings at Euro 2024.",
+     "entail": 0.015930194253846244,
+     "contradict": 0.01921890703596727,
+     "sim": 0.5757188120014664
+    },
+    {
+     "text": "Mikel Oyarzabal (86') struck the winner to hand Spain their fourth European title.",
+     "entail": 0.001709651428610494,
+     "contradict": 0.032283517226995115,
+     "sim": 0.4791175114259524
+    },
+    {
+     "text": "Rodri and Lamine Yamal picked up awards at Euro 2024 The Manchester City star was named Euro 2024's Player of the Tournament.",
+     "entail": 0.0004927620183605496,
+     "contradict": 0.9889825611839606,
+     "sim": 0.4303567840406888
+    },
+    {
+     "text": "Rodri's motivational message to Lamine Yamal after Spain beat England 2-1 to win Euro 2024 has left fans in awe.",
+     "entail": 0.9441301462310707,
+     "contradict": 0.001138772526538403,
+     "sim": 0.3902358746019946
+    }
+   ]
+  },
+  {
+   "support": 0.48385821524073364,
+   "refute": 0.015082209314544865,
+   "stance": "supports",
+   "quote": "Photograph: Wolfgang Rattay/Reuters Spain winger Nico Williams had to do more than his share of heavy lifting, including score the opening goal, to help his team to the Euro 2024 title with a 2-1 victory over England on Sunday and a deserved man-of-the-match award.",
+   "quoteProb": 0.6344814394295534,
+   "supQuote": "Photograph: Wolfgang Rattay/Reuters Spain winger Nico Williams had to do more than his share of heavy lifting, including score the opening goal, to help his team to the Euro 2024 title with a 2-1 victory over England on Sunday and a deserved man-of-the-match award.",
+   "refQuote": "IMAGE: Nico Williams celebrates putting Spain into the lead in the Euro 2024 final against England at Berlin Olympiastadion, Germany, on Sunday.",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "rediff.com",
+   "title": "Meet the 22-year-old behind Spain's Euro triumph",
+   "url": "https://www.rediff.com/sports/report/meet-the-22-year-old-behind-spain-euro-triumph-nico-williams/20240715.htm",
+   "date": "Sun, 14 Jul 2024 19:45:00 GMT",
+   "words": 455,
+   "maxSim": 0.6997288954702185,
+   "allSents": [
+    {
+     "text": "IMAGE: Nico Williams celebrates putting Spain into the lead in the Euro 2024 final against England at Berlin Olympiastadion, Germany, on Sunday.",
+     "entail": 0.03198854267427425,
+     "contradict": 0.02113745656036753,
+     "sim": 0.6997288954702185
+    },
+    {
+     "text": "Meet the 22-year-old behind Spain's Euro triumph",
+     "entail": 0.00101747717798531,
+     "contradict": 0.0020812569179576306,
+     "sim": 0.593154522298708
+    },
+    {
+     "text": "Photograph: Wolfgang Rattay/Reuters Spain winger Nico Williams had to do more than his share of heavy lifting, including score the opening goal, to help his team to the Euro 2024 title with a 2-1 victory over England on Sunday and a deserved man-of-the-match award.",
+     "entail": 0.9553892497844317,
+     "contradict": 0.002055805472263101,
+     "sim": 0.5324377250952425
+    },
+    {
+     "text": "IMAGE: 22-year-old Nico Williams kisses his Euro 2024 champions' medal.",
+     "entail": 0.007787929497488802,
+     "contradict": 0.14622692240245863,
+     "sim": 0.3986520982174114
+    },
+    {
+     "text": "The 22-year-old Athletic Bilbao player, a major transfer target for top European clubs, has been one of the most exciting players in Spain's seven-match winning run at the tournament.",
+     "entail": 0.0007560231390639535,
+     "contradict": 0.011446368197686385,
+     "sim": 0.36087123023812506
+    }
+   ]
+  },
+  {
+   "support": 0.04318383963608098,
+   "refute": 0.389425457270021,
+   "stance": "neutral",
+   "quote": "NEW DELHI: Spain enters the Euro 2024 final as the slight favourite against England, having won all their matches while playing an attractive brand of football.",
+   "quoteProb": 0.49889722485660665,
+   "supQuote": "NEW DELHI: Spain enters the Euro 2024 final as the slight favourite against England, having won all their matches while playing an attractive brand of football.",
+   "refQuote": "NEW DELHI: Spain enters the Euro 2024 final as the slight favourite against England, having won all their matches while playing an attractive brand of football.",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Euro Cup 2024 England vs Spain final: Date, time (IST), teams, live telecast and streaming",
+   "url": "https://timesofindia.indiatimes.com/sports/football/uefa-euro-2024/euro-cup-2024-england-vs-spain-final-date-time-ist-teams-live-telecast-and-streaming/articleshow/111708500.cms",
+   "date": "Sat, 13 Jul 2024 06:03:00 GMT",
+   "words": 467,
+   "maxSim": 0.8280060377044098,
+   "allSents": [
+    {
+     "text": "NEW DELHI: Spain enters the Euro 2024 final as the slight favourite against England, having won all their matches while playing an attractive brand of football.",
+     "entail": 0.055482923406636415,
+     "contradict": 0.49889722485660665,
+     "sim": 0.8280060377044098
+    },
+    {
+     "text": "Euro Cup 2024 England vs Spain final: Date, time (IST), teams, live telecast and streaming",
+     "entail": 0.0012961860493126078,
+     "contradict": 0.028071629122646803,
+     "sim": 0.6506804488611784
+    },
+    {
+     "text": "Which teams will lock horns in the final of Euro Cup 2024?The thrilling encounter will feature Spain and England, two powerhouse teams, battling it out for the coveted title.At what time will the Euro Cup 2024 final take place?Football enthusiasts in India can catch the live action of the Euro Cup 2024 final at 12:30 AM IST on July 15.",
+     "entail": 0.006575293271530749,
+     "contradict": 0.08527626609579785,
+     "sim": 0.6346323612776131
+    },
+    {
+     "text": "The Spanish team has shown the ability to adapt their strategy to their opponents without sacrificing their direct attacking style.In the semi-finals, Spain demonstrated their resilience by quickly scoring twice after falling behind to France, thanks to their relentless pressing and vertical passing.The midfield battle is expected to be crucial, with Rodri and Fabian Ruiz being key players for Spain.",
+     "entail": 0.00046016090669105545,
+     "contradict": 0.0039564188739970646,
+     "sim": 0.45478004124279614
+    },
+    {
+     "text": "England will need to wrestle possession from the Spaniards and deal with their lightning-fast wingers, Nico Williams and Lamine Yamal.Despite facing criticism for lacklustre performances in the group stage, England has reached their second consecutive Euro final under Gareth Southgate.",
+     "entail": 0.0006730772563347119,
+     "contradict": 0.3670308027194293,
+     "sim": 0.35537905119451935
+    }
+   ]
+  },
+  {
+   "support": 0.0013382006695619349,
+   "refute": 0.6475957421081303,
+   "stance": "refutes",
+   "quote": "Euro 2024 final: England men’s team aim to end trophy drought while Spain are on the cusp of history",
+   "quoteProb": 0.863460989477507,
+   "supQuote": "Euro 2024 final: England men’s team aim to end trophy drought while Spain are on the cusp of history",
+   "refQuote": "Euro 2024 final: England men’s team aim to end trophy drought while Spain are on the cusp of history",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Scroll",
+   "title": "Euro 2024 final: England men’s team aim to end trophy drought while Spain are on the cusp of history",
+   "url": "https://scroll.in/field/1070606/euro-2024-final-england-mens-team-aim-to-end-trophy-drought-while-spain-are-on-the-cusp-of-history",
+   "date": "Sun, 14 Jul 2024 03:23:00 GMT",
+   "words": 695,
+   "maxSim": 0.6919126810435109,
+   "allSents": [
+    {
+     "text": "Euro 2024 final: England men’s team aim to end trophy drought while Spain are on the cusp of history",
+     "entail": 0.001784267559415913,
+     "contradict": 0.9526525053894096,
+     "sim": 0.6919126810435109
+    }
+   ]
+  },
+  {
+   "support": 0.05428409311535266,
+   "refute": 0.4848804064777517,
+   "stance": "refutes",
+   "quote": "Spain's wonderkid Lamine Yamal won't be allowed to take part in penalties in Euro Cup 2024 final; here's why",
+   "quoteProb": 0.6407661017801208,
+   "supQuote": "As per reports, they are unlikely to fine Spain even if they violate the labour laws.Euro Cup 2024 FinalSpain are the team with the highest number of Euro Cup wins (3).",
+   "refQuote": "Spain's wonderkid Lamine Yamal won't be allowed to take part in penalties in Euro Cup 2024 final; here's why",
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Spain's wonderkid Lamine Yamal won't be allowed to take part in penalties in Euro Cup 2024 final; here's why",
+   "url": "https://www.livemint.com/sports/football-news/spains-wonderkid-lamine-yamal-wont-be-allowed-to-take-part-in-penalties-in-euro-cup-2024-final-heres-why-11720762010513.html",
+   "date": "Thu, 11 Jul 2024 22:35:00 GMT",
+   "words": 388,
+   "maxSim": 0.6869188999541056,
+   "allSents": [
+    {
+     "text": "Euro Cup 2024: Lamine Yamal hit the headlines across the globe after scoring a historic goal for Spain against France in the semifinal.Spain's wonderkid Lamine Yamal won't be allowed to take part in penalties in Euro Cup 2024 final; here's why (Photo by MIGUEL MEDINA / AFP)(MIGUEL MEDINA / AFP)Lamine Yamal hit the headlines across the globe after scoring a historic goal for Spain.",
+     "entail": 0.024956615643350763,
+     "contradict": 0.01935792546755501,
+     "sim": 0.6869188999541056
+    },
+    {
+     "text": "Spain's wonderkid Lamine Yamal won't be allowed to take part in penalties in Euro Cup 2024 final; here's why",
+     "entail": 0.0037479884994843873,
+     "contradict": 0.853996736547104,
+     "sim": 0.6450943385466127
+    },
+    {
+     "text": "As per reports, they are unlikely to fine Spain even if they violate the labour laws.Euro Cup 2024 FinalSpain are the team with the highest number of Euro Cup wins (3).",
+     "entail": 0.06660280057340026,
+     "contradict": 0.0028026700141908388,
+     "sim": 0.6366370698491035
+    },
+    {
+     "text": "If Yamal plays after 11 PM, the Spanish Football Association would be fined €30,000 (over ₹27 lakh).The Euro Cup 2024 final starts at 9 PM.",
+     "entail": 0.010439768351914454,
+     "contradict": 0.03561759120257188,
+     "sim": 0.4954045281840019
+    },
+    {
+     "text": "While his young age has brought him into the limelight, it is also a cause of concern for Spain.The final will be held at the Olympiastadion Berlin in Germany.",
+     "entail": 0.0009207864452183842,
+     "contradict": 0.0670508367784051,
+     "sim": 0.4450371474835626
+    },
+    {
+     "text": "The only time the Three Lions reached a Euro Cup final was in 2020.",
+     "entail": 0.00143116602266911,
+     "contradict": 0.2900737011055392,
+     "sim": 0.39641597573522347
+    },
+    {
+     "text": "At 16 years and 362 days old, he became the youngest player to score in the tournament's history.Now that Spain are looking forward to taking on England in the final, the “wonderkid” will be in focus.",
+     "entail": 0.0006756830584900904,
+     "contradict": 0.006346356897997426,
+     "sim": 0.38934336540567255
+    }
+   ]
+  },
+  {
+   "support": 0.15944445397142828,
+   "refute": 0.452815532531597,
+   "stance": "refutes",
+   "quote": "We are just minutes away from a huge encounter in the Euro 2024.Jul 05, 2024 21:21 (IST)Spain vs Germany LIVE: HistoryBoth Germany and Spain have won three Euros titles, - the most by any side in the history of the competition.",
+   "quoteProb": 0.5528500071899637,
+   "supQuote": "Jul 06, 2024 00:16 (IST)Spain vs Germany LIVE: Match summarySpain defeated hosts Germany 2-1 after extra time in a dramatic Euro 2024 quarter-final on Friday to set up a last-four clash against either France or Portugal.",
+   "refQuote": "We are just minutes away from a huge encounter in the Euro 2024.Jul 05, 2024 21:21 (IST)Spain vs Germany LIVE: HistoryBoth Germany and Spain have won three Euros titles, - the most by any side in the history of the competition.",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Spain vs Germany Highlights, Euro 2024 Quarterfinal: Merino Scores Late As Spain Beat Germany To Reach Euro 2024 Semifinals",
+   "url": "https://sports.ndtv.com/uefa-euro-2024/uefa-euro-2024-quarterfinal-spain-vs-germany-live-score-football-match-today-esp-vs-ger-live-updates-6040881",
+   "date": "Thu, 04 Jul 2024 17:00:00 GMT",
+   "words": 2094,
+   "maxSim": 0.7770133179360377,
+   "allSents": [
+    {
+     "text": "We are just minutes away from a huge encounter in the Euro 2024.Jul 05, 2024 21:21 (IST)Spain vs Germany LIVE: HistoryBoth Germany and Spain have won three Euros titles, - the most by any side in the history of the competition.",
+     "entail": 0.013193599552778261,
+     "contradict": 0.5528500071899637,
+     "sim": 0.7770133179360377
+    },
+    {
+     "text": "Spain vs Germany Highlights, Euro 2024 Quarterfinal: Merino Scores Late As Spain Beat Germany To Reach Euro 2024 Semifinals",
+     "entail": 0.12173634633939086,
+     "contradict": 0.03687681178820573,
+     "sim": 0.7336840286436593
+    },
+    {
+     "text": "Jul 06, 2024 00:14 (IST)Spain vs Germany LIVE: Spain are through!Spain continue their unbeaten run while Germany are out of the Euro 2024.",
+     "entail": 0.02620455518769913,
+     "contradict": 0.07114100881130764,
+     "sim": 0.693314144812507
+    },
+    {
+     "text": "Jul 06, 2024 00:16 (IST)Spain vs Germany LIVE: Match summarySpain defeated hosts Germany 2-1 after extra time in a dramatic Euro 2024 quarter-final on Friday to set up a last-four clash against either France or Portugal.",
+     "entail": 0.1720138231821074,
+     "contradict": 0.1946477483927771,
+     "sim": 0.6553668765512888
+    },
+    {
+     "text": "So close yet so far!Jul 05, 2024 23:05 (IST)Spain vs Germany LIVE: Young power of SpainSpain have relied heavily on their young superstars and they have delivered!",
+     "entail": 0.011378207912551494,
+     "contradict": 0.01444660698482989,
+     "sim": 0.5851301466886503
+    },
+    {
+     "text": "Spain looked all set to book their spot in the semifinals but Germany have fought back valiantly and they have the momentum at the moment.Jul 05, 2024 23:21 (IST)Spain vs Germany LIVE: Writz equalises!Florian Writz has produced a moment of pure magic and Germany are back in this game!",
+     "entail": 0.015861723819149607,
+     "contradict": 0.018130309056920032,
+     "sim": 0.5654448918360481
+    },
+    {
+     "text": "Game on!Jul 05, 2024 22:33 (IST)Spain vs Germany LIVE: Another substitutiton for SpainSpain are going for a substitute ahead of the second half - Nacho replaces Le Normand and this is a precautionary measure as the defender was on a yellow card.Jul 05, 2024 22:23 (IST)Spain vs Germany LIVE: End of first halfThat is the end of first half and the scoreline reads Spain 0-0 Germany.",
+     "entail": 0.01575213064425566,
+     "contradict": 0.06159179798653958,
+     "sim": 0.5434354489694586
+    }
+   ]
+  },
+  {
+   "support": 0.7372732158535287,
+   "refute": 0.0011250985878328882,
+   "stance": "supports",
+   "quote": "How Spain won Euro 2024: Proper wingers, an old-school No 9 and a Real Sociedad core.",
+   "quoteProb": 0.9830309544713716,
+   "supQuote": "How Spain won Euro 2024: Proper wingers, an old-school No 9 and a Real Sociedad core.",
+   "refQuote": "How Spain won Euro 2024: Proper wingers, an old-school No 9 and a Real Sociedad core.",
+   "read": false,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "How Spain won Euro 2024: Proper wingers, an old-school No 9 and a Real Sociedad core",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTGsxSUd2YkRkVHU3NE5xX3lQaG5nUUVBV2lUd29rQ2o0ckh1dEszWXgxWV9UMU14UU9PcHlqRmFmcVMybVRWVFE4UHAxT05PY3hsYjVORFVTeURXaUprX015cUxfQ3phVHExcFcycnE3ZjNmeEllaHk1SE9walA0Y3hUb3dDS09UdzJDWnB3?oc=5",
+   "date": "Fri, 26 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7702736768643823,
+   "allSents": [
+    {
+     "text": "How Spain won Euro 2024: Proper wingers, an old-school No 9 and a Real Sociedad core.",
+     "entail": 0.9830309544713716,
+     "contradict": 0.0015001314504438509,
+     "sim": 0.7702736768643823
+    }
+   ]
+  },
+  {
+   "support": 0.00014481497839759276,
+   "refute": 0.08592252450708884,
+   "stance": "neutral",
+   "quote": "FIFA World Cup Semifinal | Spain Prepares For The France Challenge In World Cup Semifinal",
+   "quoteProb": 0.1145633660094518,
+   "supQuote": "FIFA World Cup Semifinal | Spain Prepares For The France Challenge In World Cup Semifinal",
+   "refQuote": "FIFA World Cup Semifinal | Spain Prepares For The France Challenge In World Cup Semifinal",
+   "read": true,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "FIFA World Cup Semifinal | Spain Prepares For The France Challenge In World Cup Semifinal",
+   "url": "https://sports.ndtv.com/fifa-world-cup-2026/videos/fifa-world-cup-semifinal-spain-prepares-for-the-france-challenge-in-world-cup-semifinal-1126765",
+   "date": "Sun, 12 Jul 2026 07:00:00 GMT",
+   "words": 170,
+   "maxSim": 0.45817038464974447,
+   "allSents": [
+    {
+     "text": "FIFA World Cup Semifinal | Spain Prepares For The France Challenge In World Cup Semifinal",
+     "entail": 0.0004272628115677983,
+     "contradict": 0.9004103604983088,
+     "sim": 0.45817038464974447
+    }
+   ]
+  },
+  {
+   "support": 0.01144362058497983,
+   "refute": 0.07810338677884823,
+   "stance": "neutral",
+   "quote": "France vs Spain Highlights, FIFA World Cup 2026 Semi-Final: Spain Through To World Cup Final, Kylian Mbappe's France Knocked Out | FRA 0-2 ESP",
+   "quoteProb": 0.08729172136124382,
+   "supQuote": "Spain score penalty, take lead!15 Jul 2026, 00:55 AMPENALTY for Spain!",
+   "refQuote": "France vs Spain Highlights, FIFA World Cup 2026 Semi-Final: Spain Through To World Cup Final, Kylian Mbappe's France Knocked Out | FRA 0-2 ESP",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "France vs Spain Highlights, FIFA World Cup 2026 Semi-Final: Spain Through To World Cup Final, Kylian Mbappe's France Knocked Out | FRA 0-2 ESP",
+   "url": "https://sports.ndtv.com/fifa-world-cup-2026/france-vs-spain-fifa-world-cup-semi-final-spain-vs-france-live-score-fra-vs-esp-live-updates-football-kylian-mbappe-lamine-yamal-11771667",
+   "date": "Sun, 12 Jul 2026 07:00:00 GMT",
+   "words": 215,
+   "maxSim": 0.5642694532936806,
+   "allSents": [
+    {
+     "text": "SPAIN ENTER FINAL, FRANCE OUT!15 Jul 2026, 02:16 AMAnother blunder!",
+     "entail": 0.008312917103903365,
+     "contradict": 0.10509165012662146,
+     "sim": 0.5642694532936806
+    },
+    {
+     "text": "Spain score penalty, take lead!15 Jul 2026, 00:55 AMPENALTY for Spain!",
+     "entail": 0.020396205731011346,
+     "contradict": 0.07992305871417484,
+     "sim": 0.5259279486090648
+    },
+    {
+     "text": "15 Jul 2026, 03:02 AMWho will Spain face in the final?15 Jul 2026, 02:46 AMFrance fail to make history15 Jul 2026, 02:43 AMSpain enter second-ever final15 Jul 2026, 02:32 AMFULL TIME!",
+     "entail": 0.002114833288416022,
+     "contradict": 0.04848510830066316,
+     "sim": 0.5161734948124002
+    },
+    {
+     "text": "France vs Spain Highlights, FIFA World Cup 2026 Semi-Final: Spain Through To World Cup Final, Kylian Mbappe's France Knocked Out | FRA 0-2 ESP",
+     "entail": 0.0006551061874684953,
+     "contradict": 0.298232411426221,
+     "sim": 0.5078090891702145
+    },
+    {
+     "text": "Porro scores, Spain lead by 2!15 Jul 2026, 01:47 AMHistory made by Spain15 Jul 2026, 01:38 AMSecond half begins15 Jul 2026, 01:25 AMHALF TIME!",
+     "entail": 0.0064514841396598206,
+     "contradict": 0.006721594235438685,
+     "sim": 0.44095207790717694
+    },
+    {
+     "text": "FRA 0-1 ESP15 Jul 2026, 01:13 AMSuperb stuff from Unai Simon!15 Jul 2026, 01:09 AMLovely Spain move, crucial block!15 Jul 2026, 02:24 AMDisastrous for France; Saliba off injured15 Jul 2026, 00:57 AMGOAL!",
+     "entail": 0.00035644213689585246,
+     "contradict": 0.2801411109504122,
+     "sim": 0.3330925134643784
+    }
+   ]
+  },
+  {
+   "support": 0.0032541499231282574,
+   "refute": 0.26032645067470916,
+   "stance": "neutral",
+   "quote": "Spain’s Euro Wins: Spain has three Euro wins under its belt.",
+   "quoteProb": 0.3384279532090063,
+   "supQuote": "Euro 2024, Spain vs England Preview: Prize money, historic records, head-to-head stats and more",
+   "refQuote": "Spain’s Euro Wins: Spain has three Euro wins under its belt.",
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "Euro 2024, Spain vs England Preview: Prize money, historic records, head-to-head stats and more",
+   "url": "https://www.financialexpress.com/sports/euro-2024-spain-vs-england-preview-prize-money-historic-records-head-to-head-stats-and-more/3551767/",
+   "date": "Fri, 25 Sep 2026 16:15:52 GMT",
+   "words": 443,
+   "maxSim": 0.7430174216497465,
+   "allSents": [
+    {
+     "text": "(AP) Spain vs England Euro 2024 Preview: After a long month of continental competition stretching from one end of Germany to the other, Euro 2024 is set to conclude on Sunday in Berlin, where Spain will take on England at the Olympiastadion.",
+     "entail": 0.0006272146832746726,
+     "contradict": 0.01110831459338104,
+     "sim": 0.7430174216497465
+    },
+    {
+     "text": "Euro 2024, Spain vs England Preview: Prize money, historic records, head-to-head stats and more",
+     "entail": 0.0034955948354871294,
+     "contradict": 0.008308436080872596,
+     "sim": 0.7278605694042742
+    },
+    {
+     "text": "Spain vs England UEFA Euro 2024 Final Match Preview: The paths these two teams have taken to the German capital are starkly different, promising an exciting final clash.",
+     "entail": 0.0025298151860516415,
+     "contradict": 0.005754121854571349,
+     "sim": 0.7028715851392588
+    },
+    {
+     "text": "Spain’s Euro Wins: Spain has three Euro wins under its belt.",
+     "entail": 0.0013138900537001579,
+     "contradict": 0.450247945791017,
+     "sim": 0.6454943901728013
+    },
+    {
+     "text": "Spain has won 10 times, England 13 times, and there have been 4 draws.",
+     "entail": 0.0015496616641908396,
+     "contradict": 0.05867365701331287,
+     "sim": 0.5530509008459111
+    },
+    {
+     "text": "Spain has won 10 times, England 13 times, and there have been 4 draws.",
+     "entail": 0.0015496616641908396,
+     "contradict": 0.05867365701331287,
+     "sim": 0.5530509008459111
+    },
+    {
+     "text": "Also Read Preview Spain’s Dominance Spain has been the standout team of the tournament, consistently delivering eye-catching performances that showcase a coherent and clearly defined identity.",
+     "entail": 0.0005405163804623717,
+     "contradict": 0.0009745952635954114,
+     "sim": 0.44835322844630493
+    }
+   ]
+  },
+  {
+   "support": 0.7408637314040946,
+   "refute": 0.0009619745116618641,
+   "stance": "supports",
+   "quote": "How Spain won Euro 2024: Decisive De la Fuente, Morata’s leadership, Yamal and Williams’ bond - The Athletic.",
+   "quoteProb": 0.9878183085387927,
+   "supQuote": "How Spain won Euro 2024: Decisive De la Fuente, Morata’s leadership, Yamal and Williams’ bond - The Athletic.",
+   "refQuote": "How Spain won Euro 2024: Decisive De la Fuente, Morata’s leadership, Yamal and Williams’ bond - The Athletic.",
+   "read": false,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "How Spain won Euro 2024: Decisive De la Fuente, Morata’s leadership, Yamal and Williams’ bond - The Athletic",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUmFBaHMwaVBGSE5hZjF4M0pEYnBpMmZyMmdnUXJXUVdTbkJvb25kWFpEbXRLVTlKbl9QdmJKV2UybjltWFBad1ZCeW1LUW54Zk93UDFhOVdJb0xKYzVhaVB1SnJBX0lUamY5dG9WcjhKcGh5TEZXcHU3QXVJQmU1SDh3TDl6LVdRNjFiWHlRZnFuc0taZy1rM2E5X09YVTRRWmc?oc=5",
+   "date": "Fri, 19 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.793157373098996,
+   "allSents": [
+    {
+     "text": "How Spain won Euro 2024: Decisive De la Fuente, Morata’s leadership, Yamal and Williams’ bond - The Athletic.",
+     "entail": 0.9878183085387927,
+     "contradict": 0.001282632682215819,
+     "sim": 0.793157373098996
+    }
+   ]
+  },
+  {
+   "support": 0.0012542847030623397,
+   "refute": 0.0831017869078044,
+   "stance": "neutral",
+   "quote": "France vs Spain Highlights, FIFA World Cup 2026 Semi-Final: Spain Through To World Cup Final, Kylian Mbappe's France Knocked Out | FRA 0-2 ESP.",
+   "quoteProb": 0.10659392938036072,
+   "supQuote": "France vs Spain Highlights, FIFA World Cup 2026 Semi-Final: Spain are through to the FIFA World Cup 2026 final, outclassing France 2-0 in their blockbuster semi-final clash in Dallas.",
+   "refQuote": "France vs Spain Highlights, FIFA World Cup 2026 Semi-Final: Spain Through To World Cup Final, Kylian Mbappe's France Knocked Out | FRA 0-2 ESP.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "France vs Spain Highlights, FIFA World Cup 2026 Semi-Final: Spain Through To World Cup Final, Kylian Mbappe's France Knocked Out | FRA 0-2 ESP",
+   "url": "https://sports.ndtv.com/fifa-world-cup-2026/france-vs-spain-fifa-world-cup-semi-final-spain-vs-france-live-score-fra-vs-esp-live-updates-football-kylian-mbappe-lamine-yamal-11771667",
+   "date": "Mon, 13 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5368131888335659,
+   "allSents": [
+    {
+     "text": "France vs Spain Highlights, FIFA World Cup 2026 Semi-Final: Spain are through to the FIFA World Cup 2026 final, outclassing France 2-0 in their blockbuster semi-final clash in Dallas.",
+     "entail": 0.0022544195250129937,
+     "contradict": 0.032424488063904966,
+     "sim": 0.5368131888335659
+    },
+    {
+     "text": "France vs Spain Highlights, FIFA World Cup 2026 Semi-Final: Spain Through To World Cup Final, Kylian Mbappe's France Knocked Out | FRA 0-2 ESP.",
+     "entail": 0.0006790994416140972,
+     "contradict": 0.297983158788087,
+     "sim": 0.5273153897158656
+    }
+   ]
+  },
+  {
+   "support": 0.009609800855409127,
+   "refute": 0.33814621341366613,
+   "stance": "neutral",
+   "quote": "Spain U19 EURO final reaction: Paco Gallardo on victory over GermanyQuim Junyent, Spain captain, speaking to UEFA: \"The truth is, this is the moment the whole team has been dreaming of since the start of the year, and now it’s time to enjoy it.",
+   "quoteProb": 0.3683002693300032,
+   "supQuote": "They most recently won in 2024 and were runners-up in 2025.La Roja are the first team to win the Under-19 EURO without conceding a goal.This was the second time that Spain have defeated Germany in the final of this competition, also winning the inaugural final in 2002.",
+   "refQuote": "Spain U19 EURO final reaction: Paco Gallardo on victory over GermanyQuim Junyent, Spain captain, speaking to UEFA: \"The truth is, this is the moment the whole team has been dreaming of since the start of the year, and now it’s time to enjoy it.",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "UEFA.com",
+   "title": "2026 Under-19 EURO final highlights & report: Spain overcome Germany to seal tenth title",
+   "url": "https://www.uefa.com/under19/news/02a7-2114bbaa1133-7d48cf3671c0-1000--2026-under-19-euro-final-highlights-report-spain-overcome-ge/",
+   "date": "Sat, 11 Jul 2026 07:00:00 GMT",
+   "words": 833,
+   "maxSim": 0.8072183433953801,
+   "allSents": [
+    {
+     "text": "They most recently won in 2024 and were runners-up in 2025.La Roja are the first team to win the Under-19 EURO without conceding a goal.This was the second time that Spain have defeated Germany in the final of this competition, also winning the inaugural final in 2002.",
+     "entail": 0.010574970195870267,
+     "contradict": 0.013680267069864447,
+     "sim": 0.8072183433953801
+    },
+    {
+     "text": "2026 Under-19 EURO final highlights & report: Spain overcome Germany to seal tenth title",
+     "entail": 0.006714292834025707,
+     "contradict": 0.29135605212689103,
+     "sim": 0.6750323329718757
+    },
+    {
+     "text": "Spain U19 EURO final reaction: Paco Gallardo on victory over GermanyQuim Junyent, Spain captain, speaking to UEFA: \"The truth is, this is the moment the whole team has been dreaming of since the start of the year, and now it’s time to enjoy it.",
+     "entail": 0.002034913355418716,
+     "contradict": 0.9762849109186559,
+     "sim": 0.5331740125892481
+    },
+    {
+     "text": "Germany U19 EURO final reaction: Christian Wörns on defeat against SpainLuca Erlein, Germany defender, speaking to UEFA: \"I think Spain have very good quality and they played a very good tournament.",
+     "entail": 0.0006824006390391538,
+     "contradict": 0.9512317395175504,
+     "sim": 0.4577412359114047
+    },
+    {
+     "text": "Mario Rivas reaction to Spain's U19 EURO final triumphHugo López, Spain striker, on his goal: \"It’s a classic striker’s goal, it was about believing, going after every ball, every second chance.",
+     "entail": 0.01228384058442697,
+     "contradict": 0.7705259434344743,
+     "sim": 0.45579549650626205
+    },
+    {
+     "text": "At the end of the day, if you work hard and try hard, you get rewarded.\"Mario Rivas, Spain defender, speaking to UEFA: \"It’s an incredible feeling.",
+     "entail": 0.0008722848019840784,
+     "contradict": 0.0034599925151465086,
+     "sim": 0.39925326918125903
+    },
+    {
+     "text": "Hugo López celebrates after putting Spain aheadGetty ImagesSpain quickly doubled their advantage in the second half thanks to a pair of unlikely protagonists: centre-backs Cuenca and Mario Rivas.",
+     "entail": 0.0007661854114851665,
+     "contradict": 0.004380176573104101,
+     "sim": 0.39054889358708494
+    }
+   ]
+  },
+  {
+   "support": 0.0004886589653080692,
+   "refute": 0.16859840520887093,
+   "stance": "neutral",
+   "quote": "How Spain won Euro 2008: A change of style, a sense of adventure and the steel of Senna.",
+   "quoteProb": 0.2247978736118279,
+   "supQuote": "How Spain won Euro 2008: A change of style, a sense of adventure and the steel of Senna.",
+   "refQuote": "How Spain won Euro 2008: A change of style, a sense of adventure and the steel of Senna.",
+   "read": false,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "How Spain won Euro 2008: A change of style, a sense of adventure and the steel of Senna",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa0pmdHNwZ040bDdEc1JuRjAxZ1B0SVNqcEVTbzl2SDM2OU12TFBnRy11VXdiS3NYWGh3cDloM1BkNXFhN3RRd21BRHV0cTBqRk1OcUVJUHVMd1NfSUVoMEJEekhtajRPNnBfTWtVR3hJU2RUOUhPV0VONzN2SFhEbVlCVlFZaFJrMHpVRk5OeEdDdw?oc=5",
+   "date": "Fri, 09 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.645710088918642,
+   "allSents": [
+    {
+     "text": "How Spain won Euro 2008: A change of style, a sense of adventure and the steel of Senna.",
+     "entail": 0.0006596303023449371,
+     "contradict": 0.298787539390218,
+     "sim": 0.645710088918642
+    }
+   ]
+  },
+  {
+   "support": 0.00005566629925547209,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "World Cup final Lamine Yamal: What to know about teenage Spain prodigy.",
+   "quoteProb": 0.00007422173234062946,
+   "supQuote": "World Cup final Lamine Yamal: What to know about teenage Spain prodigy.",
+   "refQuote": "World Cup final Lamine Yamal: What to know about teenage Spain prodigy.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Al Jazeera",
+   "title": "World Cup final Lamine Yamal: What to know about teenage Spain prodigy",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbDlTSG9VTE0wV2ZNeWM5czk5RXFtUG42VVZuT1oybTFzOVpjQWJPRmZ3RGp2aF9yRTBaVE9ZUzdraDBYR0dfbkcyd0RaejFfamxfQWRRTTU1UFZtYW1OakVZNnJpeEVkTmV4YkVjWVpJeUkxVlNHTGtzenRhUWtGM2kyelhzQWN1YjNaeVZLb1JxRFpJckJ4THlldXZuOVE2WVl6dVVObU1JVEV1ZHc0d1NXZ3pjSl9hVlA4M0pXZFLSAcYBQVVfeXFMUEJib3BaeXhWQWhNMUZmZTJFYlJQSTZLZ2cxd25BdUlmdmxzWldVd2VVSTZ4M044cURlMnhUZE5aRk5KRm9yc2Rkc3Y4ZHdWSDNvQXhETzdzZ1FuY3BXbmI4YUp2UkEwWUItZTJTeUZpVlBfOXZyRHhNRF9mOHktTHE0dnRqWFRzX1Qzekw2bmhVMlRjVVRpU0VjU3k1bzktM2xyVUcxVjlXcUw0dFA3T0hHaXhKQ1lsOHc2VFgzUkVTU0UxTUNR?oc=5",
+   "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3313139003289357,
+   "allSents": [
+    {
+     "text": "World Cup final Lamine Yamal: What to know about teenage Spain prodigy.",
+     "entail": 0.0008295870538751,
+     "contradict": 0.9833165421844217,
+     "sim": 0.3313139003289357
+    }
+   ]
+  },
+  {
+   "support": 0.00038345077027481444,
+   "refute": 0.1550516713736538,
+   "stance": "neutral",
+   "quote": "How Spain won Euro 2012: Defensively elite, Fabregas up top – but really a bit dull.",
+   "quoteProb": 0.2067355618315384,
+   "supQuote": "How Spain won Euro 2012: Defensively elite, Fabregas up top – but really a bit dull.",
+   "refQuote": "How Spain won Euro 2012: Defensively elite, Fabregas up top – but really a bit dull.",
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "How Spain won Euro 2012: Defensively elite, Fabregas up top – but really a bit dull",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTDlmNEhNWWVKZ3JOY1BlZUlkVDhCR3BkajJqRFU0b1Z5OFJQajhYSEZMUGNTZEVrNEtSbDZGNy1KM242ZWVqeGQwQWNTS3pVa3RfbnZ4WkdpQUFHNy1pX3VjOXVCa2tURzRsRDlXMTU3MFNPczlQTTFjTzJqUktyRDU3ejdEQURzMkE?oc=5",
+   "date": "Fri, 09 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.627846947490961,
+   "allSents": [
+    {
+     "text": "How Spain won Euro 2012: Defensively elite, Fabregas up top – but really a bit dull.",
+     "entail": 0.000545814728989804,
+     "contradict": 0.29839585954063,
+     "sim": 0.627846947490961
+    }
+   ]
+  },
+  {
+   "support": 0.001914084319876085,
+   "refute": 0.12125950511550061,
+   "stance": "neutral",
+   "quote": "2026 Women's Under-19 EURO final highlights, report: Germany 0-1 Spain.",
+   "quoteProb": 0.16167934015400082,
+   "supQuote": "2026 Women's Under-19 EURO final highlights, report: Germany 0-1 Spain.",
+   "refQuote": "2026 Women's Under-19 EURO final highlights, report: Germany 0-1 Spain.",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "UEFA.com",
+   "title": "2026 Women's Under-19 EURO final highlights, report: Germany 0-1 Spain",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeERIN1JObHVkZUlTbHczUGdEVlFfekllanQydTZYcUxaZXJYd0tlQ0gwNG02aGJwYWpLeFNfdlZyRWVlQndOR2UtSlBkYUZ5b0dlTVk3NndqSUNXOE9mekJ4aGlJUTEwWjU3bGlSeV9FdXlFby1UZWZpSVJBazZET2hOUHpkSjhYdG1SWFdGMjA1ckh6MG9lcGNtbHhrS0ZXeGJZcnU2MmNUX0I2NGlTTmIyaEZIRWtGYzQxU2o1OEpQcjlQb0IxSHEwdXZWLVBSN0E?oc=5",
+   "date": "Fri, 10 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5892108404962499,
+   "allSents": [
+    {
+     "text": "2026 Women's Under-19 EURO final highlights, report: Germany 0-1 Spain.",
+     "entail": 0.003088540345662072,
+     "contradict": 0.28664713149554494,
+     "sim": 0.5892108404962499
+    }
+   ]
+  },
+  {
+   "support": 0.0007194966754166742,
+   "refute": 0.00634312462824397,
+   "stance": "neutral",
+   "quote": "The schoolboy at Euro 2024 is now a World Cup superstar.",
+   "quoteProb": 0.008457499504325294,
+   "supQuote": "The schoolboy at Euro 2024 is now a World Cup superstar.",
+   "refQuote": "The schoolboy at Euro 2024 is now a World Cup superstar.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Lamine Yamal has changed. The schoolboy at Euro 2024 is now a World Cup superstar",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRFZuai1BSU1SSGdkNnRXT0Fqbk84WHFmRF9MaDlGRVFldndLMVpqVHJmaDJJaE4yLXh4UHJHRGRBaDNqcWRFS0Y1X2tnSUV0TklIeEotWFFVRzVaOHdlQlBwcm5lSGV2N1ZIVC1XTWpUMkRyQjVCT19MWHpUOEVCZWlZdE5ycnFxa3hBcWhUMUl4ZlQ4V3RZZHl5Yi1MZUZ2Q3Vn?oc=5",
+   "date": "Mon, 15 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4454024738625426,
+   "allSents": [
+    {
+     "text": "The schoolboy at Euro 2024 is now a World Cup superstar.",
+     "entail": 0.0023092118467796232,
+     "contradict": 0.09988199830564161,
+     "sim": 0.4454024738625426
+    }
+   ]
+  },
+  {
+   "support": 0.000154961830775337,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "2024/25 Nations League: All the results.",
+   "quoteProb": 0.000206615774367116,
+   "supQuote": "2024/25 Nations League: All the results.",
+   "refQuote": "2024/25 Nations League: All the results.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "UEFA.com",
+   "title": "2024/25 Nations League: All the results",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLTMwTmtvZFNLVGlTWDB6RkdoRWpJdzJGUk9DNjVVVmZKYTRNUWFLSTY2Q2hGTWt5U2NwbDhNSzd0T3Q4bGdfT1ZWVGNVaDJjVUlYYkl0SS1SaUhJSC1tOFRhMDFlTm5fdHRTZHY1ZlNpcGU5elFfc3FmZkpfcDZlTTFwdkM4cm9WRjh3Nk9kNmpMb1JDOEV0aTlxTDFKTTJKNHhnNDh2SUNyRnNtYmwybHhGc0l4TllacG5ZTg?oc=5",
+   "date": "Thu, 26 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36665446626637765,
+   "allSents": [
+    {
+     "text": "2024/25 Nations League: All the results.",
+     "entail": 0.001084931364381332,
+     "contradict": 0.005702751512862573,
+     "sim": 0.36665446626637765
+    }
+   ]
+  },
+  {
+   "support": 0.0003262824534850665,
+   "refute": 0.0007332038510897888,
+   "stance": "neutral",
+   "quote": "Messi sobs in Argentina’s Copa win after ‘inhuman’ fan chaos; inside Spain’s Euro glory.",
+   "quoteProb": 0.000977605134786385,
+   "supQuote": "Messi sobs in Argentina’s Copa win after ‘inhuman’ fan chaos; inside Spain’s Euro glory.",
+   "refQuote": "Messi sobs in Argentina’s Copa win after ‘inhuman’ fan chaos; inside Spain’s Euro glory.",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Messi sobs in Argentina’s Copa win after ‘inhuman’ fan chaos; inside Spain’s Euro glory",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRHQyXzdIbnNnVlk1LVFrV0FvalBPcFRIb3dDTGlZLUpDSkprVWJFTzAtN0drUGF0NHhkTE13UDc1NmtBVm1xQS1zczZPWGVMNjV0SHpWb3FRZzAyVkd4ZHJHa2Q1elFoN2dSRk84ZU93YWQ2MVRwNUk5dDRxZzhYXzc0Y2JXbUFGY2tIcTc3c3pYRXNEVHNCdEY3dmlIMVpFQzU0?oc=5",
+   "date": "Tue, 13 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45953469601849734,
+   "allSents": [
+    {
+     "text": "Messi sobs in Argentina’s Copa win after ‘inhuman’ fan chaos; inside Spain’s Euro glory.",
+     "entail": 0.0009544327896048595,
+     "contradict": 0.007418333008016451,
+     "sim": 0.45953469601849734
+    }
+   ]
+  },
+  {
+   "support": 0.6940738710249785,
+   "refute": 0.014891876318253849,
+   "stance": "supports",
+   "quote": "The forward, who scored Spain’s winning goal in the EURO 2024 final, delivered another decisive performance against the English side.",
+   "quoteProb": 0.9245516874862737,
+   "supQuote": "The forward, who scored Spain’s winning goal in the EURO 2024 final, delivered another decisive performance against the English side.",
+   "refQuote": "New Delhi, Sep 27: Spain once again found a match-winner against England as Mikel Oyarzabal struck late to secure a victory for the world champions at Wembley in the UEFA Nations League.",
+   "read": true,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Spain Beat England, Croatia Edge Czechia In UEFA Nations League Action",
+   "url": "https://www.freepressjournal.in/sports/spain-beat-england-croatia-edge-czechia-in-uefa-nations-league-action",
+   "date": "Fri, 25 Sep 2026 07:00:00 GMT",
+   "words": 298,
+   "maxSim": 0.6479626652397118,
+   "allSents": [
+    {
+     "text": "The forward, who scored Spain’s winning goal in the EURO 2024 final, delivered another decisive performance against the English side.",
+     "entail": 0.929964973102135,
+     "contradict": 0.0004464499685282914,
+     "sim": 0.6479626652397118
+    },
+    {
+     "text": "Spain Beat England, Croatia Edge Czechia In UEFA Nations League Action",
+     "entail": 0.003292346960526008,
+     "contradict": 0.015849041420710308,
+     "sim": 0.5177900119335759
+    },
+    {
+     "text": "New Delhi, Sep 27: Spain once again found a match-winner against England as Mikel Oyarzabal struck late to secure a victory for the world champions at Wembley in the UEFA Nations League.",
+     "entail": 0.004693646211394087,
+     "contradict": 0.0707489897842407,
+     "sim": 0.49689331763845185
+    },
+    {
+     "text": "Spain regained control after the setback, with substitute Alex Baena levelling the score before setting up Oyarzabal for the winning goal 16 minutes from time, according to UEFA.",
+     "entail": 0.0005733472692610806,
+     "contradict": 0.010547053984828584,
+     "sim": 0.4069530303532283
+    },
+    {
+     "text": "Spain Complete Wembley ComebackThe visitors made a dream start when Lamine Yamal opened the scoring within two minutes.",
+     "entail": 0.0006135310623619933,
+     "contradict": 0.011035261542189092,
+     "sim": 0.37063973663263006
+    }
+   ]
+  },
+  {
+   "support": 0.012623688445842388,
+   "refute": 0.4266003021282222,
+   "stance": "neutral",
+   "quote": "46' ESP 0-0 CPV Jun 15, 2026 23:16 (IST)FIFA World Cup 2026 LIVE: Big low for SpainFor the first time since November 2024, Spain have failed to score in the first half of a competitive match.",
+   "quoteProb": 0.5308092012839406,
+   "supQuote": "The trio of Pedri, Rodri and Fabian Ruiz helped Spain to Euros glory in 2024, and are all starting today.For Cape Verde, winger Jovane Cabral and midfielder Jamiro Monteiro will be the ones to watch out for.Jun 15, 2026 20:30 (IST)FIFA World Cup 2026 LIVE: Cape Verde starting XICape Verde XI vs Spain: Cape Verde have announced their starting lineup for their first-ever FIFA World Cup match.",
+   "refQuote": "46' ESP 0-0 CPV Jun 15, 2026 23:16 (IST)FIFA World Cup 2026 LIVE: Big low for SpainFor the first time since November 2024, Spain have failed to score in the first half of a competitive match.",
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Spain vs Cabo Verde Highlights, FIFA World Cup 2026: First Upset Of World Cup, Cape Verde Make History vs Lamine Yamal's Spain",
+   "url": "https://sports.ndtv.com/fifa-world-cup-2026/spain-vs-cape-verde-live-score-fifa-world-cup-2026-esp-vs-cpv-match-live-updates-football-lamine-yamal-pedri-rodri-11640041",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 2655,
+   "maxSim": 0.5948175075907373,
+   "allSents": [
+    {
+     "text": "46' ESP 0-0 CPV Jun 15, 2026 23:16 (IST)FIFA World Cup 2026 LIVE: Big low for SpainFor the first time since November 2024, Spain have failed to score in the first half of a competitive match.",
+     "entail": 0.0016935492610877098,
+     "contradict": 0.910908538737339,
+     "sim": 0.5948175075907373
+    },
+    {
+     "text": "The trio of Pedri, Rodri and Fabian Ruiz helped Spain to Euros glory in 2024, and are all starting today.For Cape Verde, winger Jovane Cabral and midfielder Jamiro Monteiro will be the ones to watch out for.Jun 15, 2026 20:30 (IST)FIFA World Cup 2026 LIVE: Cape Verde starting XICape Verde XI vs Spain: Cape Verde have announced their starting lineup for their first-ever FIFA World Cup match.",
+     "entail": 0.01888135285284059,
+     "contradict": 0.0031280039159620916,
+     "sim": 0.588901373502221
+    },
+    {
+     "text": "Spain's agony continues, as the clock ticks towards the hour mark.56' ESP 0-0 CPVJun 15, 2026 22:45 (IST)FIFA World Cup 2026 LIVE: Nearly disaster for Cape Verde!Once again, Spain win back the ball in the Cape Verde half.",
+     "entail": 0.0011957102309459054,
+     "contradict": 0.2914266457760204,
+     "sim": 0.5373265447545893
+    },
+    {
+     "text": "But their qualification is among the many wonderful stories of the expanded 48-team World Cup.Jun 15, 2026 20:48 (IST)Spain vs Cape Verde LIVE: Spain's first Real Madrid representativeA major development took place just a few hours ahead of Spain's opening match, as Spain left-back Marc Cucurella was signed by Real Madrid from Chelsea.",
+     "entail": 0.001703861339746921,
+     "contradict": 0.25326238399187995,
+     "sim": 0.5112977725986544
+    },
+    {
+     "text": "Spain drew 1-1 with Iraq in a friendly leading up to the World Cup, without Yamal.Nevertheless, the squad should still have enough talent to comfortably beat Cape Verde.Jun 15, 2026 21:01 (IST)Spain vs Cape Verde LIVE: 30 minutes to goWe are just about half an hour away from the start of the FIFA World Cup 2026 Group H match between Spain and Cape Verde.",
+     "entail": 0.006640766921262668,
+     "contradict": 0.016578670405077316,
+     "sim": 0.4970581894226976
+    },
+    {
+     "text": "The Spain players have begun warming up ahead of the match.Jun 15, 2026 20:54 (IST)Spain vs Cape Verde LIVE: Cape Verde's historic dayCape Verde, an West African country with an estimated population of just 530,000, are going to make their FIFA World Cup debut today.",
+     "entail": 0.00151046318728795,
+     "contradict": 0.25364352151321806,
+     "sim": 0.4908206440905763
+    },
+    {
+     "text": "Couple this with the 1-1 friendly draw against Iraq before the World Cup, and Spain have some issues to start when it comes to their final output.Jun 15, 2026 23:43 (IST)FIFA World Cup LIVE: First upset of the World Cup?It's the first shock result of FIFA World Cup 2026.",
+     "entail": 0.0027453699610362125,
+     "contradict": 0.25820642505367675,
+     "sim": 0.4856965914634875
+    }
+   ]
+  },
+  {
+   "support": 0.011434007362031838,
+   "refute": 0.006589584951324164,
+   "stance": "neutral",
+   "quote": "The men won the Nations League in 2023 and gold at the 2024 Olympics, while the women won the Nations League in both 2024 and 2025.\"It is a dominance,\" Spanish football expert Guillem Balague told BBC Sport.\"It's like the perfect storm.",
+   "quoteProb": 0.015083910454360267,
+   "supQuote": "The men won the Nations League in 2023 and gold at the 2024 Olympics, while the women won the Nations League in both 2024 and 2025.\"It is a dominance,\" Spanish football expert Guillem Balague told BBC Sport.\"It's like the perfect storm.",
+   "refQuote": "The men won the Nations League in 2023 and gold at the 2024 Olympics, while the women won the Nations League in both 2024 and 2025.\"It is a dominance,\" Spanish football expert Guillem Balague told BBC Sport.\"It's like the perfect storm.",
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Seventeen titles in five years - why Spain are a dominant force",
+   "url": "https://www.bbc.com/sport/football/articles/c39elvrye40o",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 1109,
+   "maxSim": 0.47844843358903677,
+   "allSents": [
+    {
+     "text": "The men won the Nations League in 2023 and gold at the 2024 Olympics, while the women won the Nations League in both 2024 and 2025.\"It is a dominance,\" Spanish football expert Guillem Balague told BBC Sport.\"It's like the perfect storm.",
+     "entail": 0.029584841698215042,
+     "contradict": 0.03971777321517226,
+     "sim": 0.47844843358903677
+    },
+    {
+     "text": "Seventeen titles in five years - why Spain are a dominant force",
+     "entail": 0.001053566606170185,
+     "contradict": 0.023068345956104443,
+     "sim": 0.4608862019483087
+    }
+   ]
+  },
+  {
+   "support": 0.002662874522391178,
+   "refute": 0.3704153071039261,
+   "stance": "neutral",
+   "quote": "De La Fuente: Spain know France 'much better' than Euro '24.",
+   "quoteProb": 0.49388707613856814,
+   "supQuote": "De La Fuente: Spain know France 'much better' than Euro '24.",
+   "refQuote": "De La Fuente: Spain know France 'much better' than Euro '24.",
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "De La Fuente: Spain know France 'much better' than Euro '24",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbnkzbEhPNWZOX0Y2SHNYTWJsUG1NZHFFckJ0VFR6bkJBYzZZejZNM0EtZHhVcElGZmlUaTBsbzJiWHpYRWcyUEpGR0piM2llS1ZtVEdsdjhHUl8wNlcxRTh4MjhtTURlcE5vTk9zVGtOSllhQVdxMHM5TG9MZmtMLUY3WEJ2blI2MkRJMGJR?oc=5",
+   "date": "Mon, 13 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5759569851234665,
+   "allSents": [
+    {
+     "text": "De La Fuente: Spain know France 'much better' than Euro '24.",
+     "entail": 0.0045031466645422845,
+     "contradict": 0.9500448006498184,
+     "sim": 0.5759569851234665
+    }
+   ]
+  },
+  {
+   "support": 0.0005380926876464285,
+   "refute": 0.005376147181113129,
+   "stance": "neutral",
+   "quote": "How Spain Built A Foundation That Produced Its Current World Cup Stars.",
+   "quoteProb": 0.007168196241484173,
+   "supQuote": "How Spain Built A Foundation That Produced Its Current World Cup Stars.",
+   "refQuote": "How Spain Built A Foundation That Produced Its Current World Cup Stars.",
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "FOX Sports",
+   "title": "How Spain Built A Foundation That Produced Its Current World Cup Stars",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVUdJQ1NqWE5tVnhaMlZyaXd2dXcxVkhUQmI1U2ZLRGEzRmstNlY4NmJoQTlUUW5JQW44bXpweW1UQm9kdmdtbnQwM0M2TTd3WF91NENQYkMzT1pTUzZaRDkyU0xSNlFHanU1cjJ1YkdvZE96RGlwUDN4bDljTUlUbTI5SHM3LVdDNmRGYnAzYkQ1R3IxOUxpMVZ0RdIBmwFBVV95cUxOYmlBemhLUlVLczVzdVpKSV9DVExlYWVVMDhodFdKMjJ6Q21mOGduRWRYRjByeFQ2cDVTVThlRENiamxLRFkycTczN0VhM0YwQ3gtWXoyS1UxVGZnYjEyTFZCeG40QW1ldDRYRDlmdERyVVFyM3dTMGlWMTRlTmdlc1MxQzhVSGlXSXB6MVlTVFpkTFZoTXZ3emFfaw?oc=5",
+   "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.43392198989882347,
+   "allSents": [
+    {
+     "text": "How Spain Built A Foundation That Produced Its Current World Cup Stars.",
+     "entail": 0.0018750462197535843,
+     "contradict": 0.15446490681816846,
+     "sim": 0.43392198989882347
+    }
+   ]
+  },
+  {
+   "support": 0.0004165588959014884,
+   "refute": 0.2304300552810844,
+   "stance": "neutral",
+   "quote": "Women's Under-19 EURO semi-final preview: Spain vs Sweden, Germany vs Austria.",
+   "quoteProb": 0.3072400737081125,
+   "supQuote": "Women's Under-19 EURO semi-final preview: Spain vs Sweden, Germany vs Austria.",
+   "refQuote": "Women's Under-19 EURO semi-final preview: Spain vs Sweden, Germany vs Austria.",
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "UEFA.com",
+   "title": "Women's Under-19 EURO semi-final preview: Spain vs Sweden, Germany vs Austria",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWEg3cXR0X2hFeDRzNHFtZ0NHZlY3NWdnWWJVM0FwdC12cDlzZHNhaVVjTzlXTmltNFkyY3UxWTE0aF9iRkE0eFZoY1V4T25HQ0JpRl9KRHU3Mk5qSEFfRkl1UTU4X3JiRWFGUWtMbWdWM2xUemdfSHh3WkhydTRza1FqaFRScW5YcXFZbXdpWUNDQmE2T08xR0pGVWs5RzRyWW51cl9WN1gyNlNsdmtTYllYYXd4SWdKaDJNTFpFdUJBNzZOTVh0d0ctN2hJYkdIVWV1cg?oc=5",
+   "date": "Tue, 07 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5186302806535492,
+   "allSents": [
+    {
+     "text": "Women's Under-19 EURO semi-final preview: Spain vs Sweden, Germany vs Austria.",
+     "entail": 0.0008891455970307231,
+     "contradict": 0.9345205296150288,
+     "sim": 0.5186302806535492
+    }
+   ]
+  },
+  {
+   "support": 0.0010998171785273963,
+   "refute": 0.07467643092800905,
+   "stance": "neutral",
+   "quote": "Spain Vs Argentina, Finalissima 2026: Check Date, Venue Details As Messi And Yamal Go Head-to-head",
+   "quoteProb": 0.08051756431100351,
+   "supQuote": "Spain Vs Argentina, Finalissima 2026: Check Date, Venue Details As Messi And Yamal Go Head-to-head",
+   "refQuote": "Spain Vs Argentina, Finalissima 2026: Check Date, Venue Details As Messi And Yamal Go Head-to-head",
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "Spain Vs Argentina, Finalissima 2026: Check Date, Venue Details As Messi And Yamal Go Head-to-head",
+   "url": "https://www.outlookindia.com/sports/football/spain-vs-argentina-mens-finalissima-2026-date-venue-details-messi-v-lamal",
+   "date": "Thu, 18 Dec 2025 08:00:00 GMT",
+   "words": 412,
+   "maxSim": 0.5093898996997462,
+   "allSents": [
+    {
+     "text": "Spain Vs Argentina, Finalissima 2026: Check Date, Venue Details As Messi And Yamal Go Head-to-head",
+     "entail": 0.002188776338133276,
+     "contradict": 0.27022369836454374,
+     "sim": 0.5093898996997462
+    },
+    {
+     "text": "Spain and Argentina have faced each other 14 times, with both nations winning six apiece.",
+     "entail": 0.0010987168837997949,
+     "contradict": 0.5712955665211886,
+     "sim": 0.4500123267857913
+    }
+   ]
+  },
+  {
+   "support": 0.03815854252477417,
+   "refute": 0.16189248000439094,
+   "stance": "neutral",
+   "quote": "Euro 2028 outright winner odds: Spain favourites after World Cup glory.",
+   "quoteProb": 0.21585664000585458,
+   "supQuote": "Euro 2028 outright winner odds: Spain favourites after World Cup glory.",
+   "refQuote": "Euro 2028 outright winner odds: Spain favourites after World Cup glory.",
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Ladbrokes",
+   "title": "Euro 2028 outright winner odds: Spain favourites after World Cup glory",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX2pYSVdMNXBPbVYwVzBPdWhSbFYxSkY5Y0dGN3JEa3QxSFR0ckxrRmpjaEpBZjN3cFprSmRNS0UwUy1reHhXS09DRXVyelNRLWs1MlpUYVk4azJvS2FJQjNFTlltRU9fV3hyOFozRm92aWcxMFhTdV8yc3M3YWxDMUREcWZyOG1CU3JRTmNtYw?oc=5",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6612068376878557,
+   "allSents": [
+    {
+     "text": "Euro 2028 outright winner odds: Spain favourites after World Cup glory.",
+     "entail": 0.0508780566996989,
+     "contradict": 0.268470797190078,
+     "sim": 0.6612068376878557
+    }
+   ]
+  },
+  {
+   "support": 0.03735397206479994,
+   "refute": 0.6366218746994441,
+   "stance": "refutes",
+   "quote": "England will next take on Spain in the Euro 2024 final at the Olympiastadion in Berlin on Sunday.Recommended StoriesSmart Entertainment on a Budget: 43-Inch TVs Under Rs 20,000 Tailored for Smaller SpacesWhy Is Declan Rice Not Playing Today's Arsenal Vs Manchester City Match?Palmeiras Defeat Estudiantes 1-0 To Win 4th Copa Libertadores TitleLazio Retain No.",
+   "quoteProb": 0.8462425196901614,
+   "supQuote": "1 Position In Serie A Points Table With 2-1 Win Over TorinoSpain has so far been unbeaten at the Euro 2024.",
+   "refQuote": "England will next take on Spain in the Euro 2024 final at the Olympiastadion in Berlin on Sunday.Recommended StoriesSmart Entertainment on a Budget: 43-Inch TVs Under Rs 20,000 Tailored for Smaller SpacesWhy Is Declan Rice Not Playing Today's Arsenal Vs Manchester City Match?Palmeiras Defeat Estudiantes 1-0 To Win 4th Copa Libertadores TitleLazio Retain No.",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "ESP vs ENG Euro 2024 Final Live Streaming: How to Watch Spain vs England On TV And Online",
+   "url": "https://www.news18.com/football/esp-vs-eng-euro-2024-final-live-streaming-how-to-watch-spain-vs-england-on-tv-and-online-8962229.html",
+   "date": "Sat, 23 May 2026 14:45:12 GMT",
+   "words": 567,
+   "maxSim": 0.6748793701329099,
+   "allSents": [
+    {
+     "text": "England will next take on Spain in the Euro 2024 final at the Olympiastadion in Berlin on Sunday.Recommended StoriesSmart Entertainment on a Budget: 43-Inch TVs Under Rs 20,000 Tailored for Smaller SpacesWhy Is Declan Rice Not Playing Today's Arsenal Vs Manchester City Match?Palmeiras Defeat Estudiantes 1-0 To Win 4th Copa Libertadores TitleLazio Retain No.",
+     "entail": 0.0007839624499833383,
+     "contradict": 0.996050624947258,
+     "sim": 0.6748793701329099
+    },
+    {
+     "text": "ESP vs ENG Euro 2024 Final Live Streaming: How to Watch Spain vs England On TV And Online",
+     "entail": 0.008758000302526062,
+     "contradict": 0.01660438510749006,
+     "sim": 0.560202838173003
+    },
+    {
+     "text": "Check Updated list of Highest Goal-Scorer in Euro 2024.",
+     "entail": 0.0007820158560864519,
+     "contradict": 0.006476432560607026,
+     "sim": 0.47646359382244985
+    },
+    {
+     "text": "1 Position In Serie A Points Table With 2-1 Win Over TorinoSpain has so far been unbeaten at the Euro 2024.",
+     "entail": 0.37362625131801824,
+     "contradict": 0.08040336611388672,
+     "sim": 0.34462276064992914
+    }
+   ]
+  },
+  {
+   "support": 0.6481389424727891,
+   "refute": 0.5654826731880475,
+   "stance": "mixed",
+   "quote": "EURO 2024 host cities: BerlinWhich teams were involved in the EURO 2024 final?Champions in 1964, 2008 and 2012, Spain became the first team to win four titles in what was their fifth EURO decider, their only defeat to date against France in the 1984 competition.England finished runners-up for the second successive EURO, having lost the 2020 showpiece to Italy on penalties at Wembley Stadium – their first final appearance in the competition.",
+   "quoteProb": 0.8265677026518322,
+   "supQuote": "EURO 2024 host cities: BerlinWhich teams were involved in the EURO 2024 final?Champions in 1964, 2008 and 2012, Spain became the first team to win four titles in what was their fifth EURO decider, their only defeat to date against France in the 1984 competition.England finished runners-up for the second successive EURO, having lost the 2020 showpiece to Italy on penalties at Wembley Stadium – their first final appearance in the competition.",
+   "refQuote": "Germany have featured in six finals in total, while Spain appeared in their fifth at EURO 2024.Have the hosts ever won a EURO final?Spain (1964), Italy (1968) and France (1984) all won the EURO final as host nations, but the hosts have also lost the decider on three occasions, with Portugal (2004), France (2016) and England (2020) all upstaged on home soil.",
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "UEFA.com",
+   "title": "EURO 2024 final: Who was in it? When and where was it?",
+   "url": "https://www.uefa.com/uefaeuro/history/news/0284-18bb952a9458-2a9e1ff202c4-1000--euro-2024-final-who-was-in-it-when-and-where-was-it/",
+   "date": "Sat, 13 Jul 2024 22:00:00 GMT",
+   "words": 793,
+   "maxSim": 0.764572023792158,
+   "allSents": [
+    {
+     "text": "Germany have featured in six finals in total, while Spain appeared in their fifth at EURO 2024.Have the hosts ever won a EURO final?Spain (1964), Italy (1968) and France (1984) all won the EURO final as host nations, but the hosts have also lost the decider on three occasions, with Portugal (2004), France (2016) and England (2020) all upstaged on home soil.",
+     "entail": 0.1128526619356599,
+     "contradict": 0.7162902952081434,
+     "sim": 0.764572023792158
+    },
+    {
+     "text": "EURO 2024 host cities: BerlinWhich teams were involved in the EURO 2024 final?Champions in 1964, 2008 and 2012, Spain became the first team to win four titles in what was their fifth EURO decider, their only defeat to date against France in the 1984 competition.England finished runners-up for the second successive EURO, having lost the 2020 showpiece to Italy on penalties at Wembley Stadium – their first final appearance in the competition.",
+     "entail": 0.8265677026518322,
+     "contradict": 0.08462467373166896,
+     "sim": 0.7628700206227419
+    },
+    {
+     "text": "EURO '88 final: Netherlands 2-0 USSRWho was the referee for the EURO 2024 final?François Letexier from France refereed the UEFA EURO 2024 final.Who has played in and won the most EURO finals?Spain became the most successful side in the history of the UEFA European Championship after winning the competition for the fourth time in Berlin.",
+     "entail": 0.037541230038784915,
+     "contradict": 0.008209379919305643,
+     "sim": 0.7209278523241166
+    },
+    {
+     "text": "Olympiastadion Berlin, Germany, hosted the UEFA EURO 2024 final between Spain and England on Sunday 14 July.",
+     "entail": 0.0012929023878783972,
+     "contradict": 0.0012426785920526865,
+     "sim": 0.6979830041604127
+    },
+    {
+     "text": "Germany were knocked out by Spain in the quarter-finals in 2024.What has been the biggest win in a EURO final?Spain beat Italy 4-0 to win the EURO 2012 final in Kyiv.",
+     "entail": 0.10966578082091898,
+     "contradict": 0.14079190914464806,
+     "sim": 0.6609083188401186
+    },
+    {
+     "text": "EURO 2024 final: Who was in it? When and where was it?",
+     "entail": 0.0005766723406069081,
+     "contradict": 0.006308748266803193,
+     "sim": 0.6190111915700547
+    },
+    {
+     "text": "When and where was the EURO 2024 final?The UEFA EURO 2024 final was played on Sunday 14 July, kicking off at 21:00 CET.The final: all the reactionThe match took place at Olympiastadion Berlin, the biggest stadium at the tournament with a capacity of 71,000.",
+     "entail": 0.0003235976584556726,
+     "contradict": 0.012831882708009343,
+     "sim": 0.5512139046922168
+    }
+   ]
+  },
+  {
+   "support": 0.7380498790907741,
+   "refute": 0.0007055485129269805,
+   "stance": "supports",
+   "quote": "Heartbreak for England as Spain score late goal to win Euro 2024",
+   "quoteProb": 0.9840665054543655,
+   "supQuote": "Heartbreak for England as Spain score late goal to win Euro 2024",
+   "refQuote": "Heartbreak for England as Spain score late goal to win Euro 2024",
+   "read": true,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Heartbreak for England as Spain score late goal to win Euro 2024",
+   "url": "https://www.bbc.co.uk/sport/football/live/cp68zzx8x4rt?page=1",
+   "date": "Sun, 14 Jul 2024 16:00:00 GMT",
+   "words": 270,
+   "maxSim": 0.6557000243649734,
+   "allSents": [
+    {
+     "text": "Heartbreak for England as Spain score late goal to win Euro 2024",
+     "entail": 0.9840665054543655,
+     "contradict": 0.0011973668901017382,
+     "sim": 0.6557000243649734
+    }
+   ]
+  },
+  {
+   "support": 0.000041622543727649116,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "‘That was pretty hard-hitting’ – Gareth Southgate reveals brutal way he crashed down to earth after Euro 2024 final.",
+   "quoteProb": 0.00005549672497019882,
+   "supQuote": "‘That was pretty hard-hitting’ – Gareth Southgate reveals brutal way he crashed down to earth after Euro 2024 final.",
+   "refQuote": "‘That was pretty hard-hitting’ – Gareth Southgate reveals brutal way he crashed down to earth after Euro 2024 final.",
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Sun",
+   "title": "‘That was pretty hard-hitting’ – Gareth Southgate reveals brutal way he crashed down to earth after Euro 2024 final",
+   "url": "https://www.thesun.co.uk/sport/37208776/gareth-southgate-euro-2024-final/",
+   "date": "Mon, 03 Nov 2025 14:24:00 GMT",
+   "words": 0,
+   "maxSim": 0.33319550693138994,
+   "allSents": [
+    {
+     "text": "‘That was pretty hard-hitting’ – Gareth Southgate reveals brutal way he crashed down to earth after Euro 2024 final.",
+     "entail": 0.0005851350238366815,
+     "contradict": 0.0055889264011950955,
+     "sim": 0.33319550693138994
+    }
+   ]
+  },
+  {
+   "support": 0.013241707398993585,
+   "refute": 0.5342668524144468,
+   "stance": "refutes",
+   "quote": "World and European champion Spain loses first match since 2024 after 3-2 home defeat to England.",
+   "quoteProb": 0.6755770066533879,
+   "supQuote": "World and European champion Spain loses first match since 2024 after 3-2 home defeat to England.",
+   "refQuote": "World and European champion Spain loses first match since 2024 after 3-2 home defeat to England.",
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Huron Daily Tribune on MSN",
+   "title": "World and European champion Spain loses first match since 2024 after 3-2 home defeat to England",
+   "url": "https://www.msn.com/en-us/sports/soccer/world-and-european-champion-spain-loses-first-match-since-2024-after-3-2-home-defeat-to-england/ar-AA2huyWd",
+   "date": "Sun, 15 Nov 2026 14:48:21 GMT",
+   "words": 0,
+   "maxSim": 0.645596888904045,
+   "allSents": [
+    {
+     "text": "World and European champion Spain loses first match since 2024 after 3-2 home defeat to England.",
+     "entail": 0.01780703234289256,
+     "contradict": 0.898386068090775,
+     "sim": 0.645596888904045
+    },
+    {
+     "text": "World Cup winner Spain has been beaten for the first time in more than two years after losing 3-2 at home to England in the Nations League.",
+     "entail": 0.0003397549657443355,
+     "contradict": 0.9749408247573911,
+     "sim": 0.45395171898512293
+    },
+    {
+     "text": "Spain’s 43-game unbeaten streak ended Sunday with a first ...",
+     "entail": 0.0006088094630771449,
+     "contradict": 0.041301321661640106,
+     "sim": 0.4252040716542403
+    }
+   ]
+  },
+  {
+   "support": 0.00017296227411201203,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Spain midfielder Marc Cucurella, who set up Mikel Oyarzabal's late winner ...",
+   "quoteProb": 0.00023061636548268272,
+   "supQuote": "Spain midfielder Marc Cucurella, who set up Mikel Oyarzabal's late winner ...",
+   "refQuote": "Spain midfielder Marc Cucurella, who set up Mikel Oyarzabal's late winner ...",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Independent",
+   "title": "Become an Independent member to bookmark this article",
+   "url": "https://www.independent.co.uk/sport/football/world-cup/marc-cucurella-wife-pyjama-top-world-cup-2026-b2995248.html",
+   "date": "Sat, 13 Jun 2026 12:14:00 GMT",
+   "words": 0,
+   "maxSim": 0.3563014492783285,
+   "allSents": [
+    {
+     "text": "Spain midfielder Marc Cucurella, who set up Mikel Oyarzabal's late winner ...",
+     "entail": 0.0014336349943660852,
+     "contradict": 0.07385712839625784,
+     "sim": 0.3563014492783285
+    }
+   ]
+  },
+  {
+   "support": 0.7496730468723055,
+   "refute": 0.15860902675854577,
+   "stance": "supports",
+   "quote": "Spain, who won the 2024 European Championships, are the first team to book their place in the final of this summer’s World Cup, having beaten France in their semi-final.",
+   "quoteProb": 0.9889248781384228,
+   "supQuote": "Spain, who won the 2024 European Championships, are the first team to book their place in the final of this summer’s World Cup, having beaten France in their semi-final.",
+   "refQuote": "Now, Spain’s squad will inevitably watch on as England and Argentina face off in the other semi-final, with a repeat of the Euro 2024 final to be set with a win for The Three Lions.",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Football365",
+   "title": "Spain players’ ‘clear’ preference for World Cup final opponent revealed ahead of England vs Argentina",
+   "url": "https://www.football365.com/news/spain-players-clear-preference-world-cup-final-opponent-england-argentina",
+   "date": "Wed, 15 Jul 2026 12:40:00 GMT",
+   "words": 584,
+   "maxSim": 0.6981987304253748,
+   "allSents": [
+    {
+     "text": "Spain, who won the 2024 European Championships, are the first team to book their place in the final of this summer’s World Cup, having beaten France in their semi-final.",
+     "entail": 0.9889248781384228,
+     "contradict": 0.000374190765085753,
+     "sim": 0.6981987304253748
+    },
+    {
+     "text": "Now, Spain’s squad will inevitably watch on as England and Argentina face off in the other semi-final, with a repeat of the Euro 2024 final to be set with a win for The Three Lions.",
+     "entail": 0.036914674826668575,
+     "contradict": 0.29173465208432847,
+     "sim": 0.6026206685643971
+    },
+    {
+     "text": "However, France’s superstars didn’t turn up in the semi-final, and Spain dominated en route to a deserved 2-0 victory and could have easily won by a greater margin.",
+     "entail": 0.001670218681513336,
+     "contradict": 0.002635910641198009,
+     "sim": 0.5645450106037536
+    },
+    {
+     "text": "READ NEXT: World Cup 2026 Power Rankings: Spain top for first time after outclassing France",
+     "entail": 0.0008190319227365787,
+     "contradict": 0.29238563723540606,
+     "sim": 0.5243160012151099
+    },
+    {
+     "text": "Spain players’ ‘clear’ preference for World Cup final opponent revealed ahead of England vs Argentina",
+     "entail": 0.0008848529996725449,
+     "contradict": 0.7265627123096374,
+     "sim": 0.4385588999082636
+    },
+    {
+     "text": "“And looking at how things are going, with the confidence they [Spain] show every day, and how they play like they’re untouchable yet still deliver a performance like today’s, let them keep acting that way, with that ego.",
+     "entail": 0.00039258508142325056,
+     "contradict": 0.04960617939292446,
+     "sim": 0.40307452882903
+    },
+    {
+     "text": "I don’t even want to see England, I want Argentina in the final,” Sanz said after Spain’s win over France.",
+     "entail": 0.0015342906305124487,
+     "contradict": 0.01750525719350642,
+     "sim": 0.37626232641866275
+    }
+   ]
+  },
+  {
+   "support": 0.05201283003046603,
+   "refute": 0.007933712667962408,
+   "stance": "neutral",
+   "quote": "Squad has evolved since 2024 but the European champions are happy to embrace the tag of tournament favourites Spain knew, now everyone else does too.",
+   "quoteProb": 0.06848577416119826,
+   "supQuote": "Squad has evolved since 2024 but the European champions are happy to embrace the tag of tournament favourites Spain knew, now everyone else does too.",
+   "refQuote": "Squad has evolved since 2024 but the European champions are happy to embrace the tag of tournament favourites Spain knew, now everyone else does too.",
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "‘We’re the same as we were then’: bullish Spain confident of repeating Euros success | World Cup 2026",
+   "url": "https://www.theguardian.com/football/2026/jun/14/were-the-same-as-we-were-then-spain-confident-of-repeating-euros-success",
+   "date": "Sun, 14 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5272549057845584,
+   "allSents": [
+    {
+     "text": "Squad has evolved since 2024 but the European champions are happy to embrace the tag of tournament favourites Spain knew, now everyone else does too.",
+     "entail": 0.10547636308957568,
+     "contradict": 0.027894626961157926,
+     "sim": 0.5272549057845584
+    },
+    {
+     "text": "‘We’re the same as we were then’: bullish Spain confident of repeating Euros success | World Cup 2026.",
+     "entail": 0.004569590248575656,
+     "contradict": 0.006925886684750555,
+     "sim": 0.49868284113160166
+    },
+    {
+     "text": "It was almost 1.30am on 15 July 2024 when Álvaro ...",
+     "entail": 0.003070440704945117,
+     "contradict": 0.0060881388099213885,
+     "sim": 0.33604024615296
+    }
+   ]
+  },
+  {
+   "support": 0.0021700574825469017,
+   "refute": 0.22080626579707296,
+   "stance": "neutral",
+   "quote": "Spain won 1-0 in their last meeting in the 2006 edition.Jun 21, 2026 20:31 (IST)FIFA World Cup 2026 LIVE: Spain's changes explainedFour attacking changes made by Luis de la Fuente to Spain's starting XI.",
+   "quoteProb": 0.23881394756029206,
+   "supQuote": "Spain have won all three of their previous meetings.The two nations are playing in the World Cup after 20 years.",
+   "refQuote": "Spain won 1-0 in their last meeting in the 2006 edition.Jun 21, 2026 20:31 (IST)FIFA World Cup 2026 LIVE: Spain's changes explainedFour attacking changes made by Luis de la Fuente to Spain's starting XI.",
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Spain vs Saudi Arabia Highlights, FIFA World Cup 2026: Lamine Yamal Joins Pele In Record Books, Spain Thrash Saudi Arabia 4-0",
+   "url": "https://sports.ndtv.com/fifa-world-cup-2026/spain-vs-saudi-arabia-live-score-fifa-world-cup-2026-esp-vs-ksa-live-updates-football-lamine-yamal-rodri-pedri-11667688",
+   "date": "Mon, 15 Jun 2026 07:00:00 GMT",
+   "words": 2550,
+   "maxSim": 0.6655365007479143,
+   "allSents": [
+    {
+     "text": "Spain won 1-0 in their last meeting in the 2006 edition.Jun 21, 2026 20:31 (IST)FIFA World Cup 2026 LIVE: Spain's changes explainedFour attacking changes made by Luis de la Fuente to Spain's starting XI.",
+     "entail": 0.0013738496448041592,
+     "contradict": 0.2917862885960193,
+     "sim": 0.6655365007479143
+    },
+    {
+     "text": "Spain have won all three of their previous meetings.The two nations are playing in the World Cup after 20 years.",
+     "entail": 0.002927956097045412,
+     "contradict": 0.28932240201814313,
+     "sim": 0.5911283520114594
+    },
+    {
+     "text": "First win of FIFA World Cup 2026 for Spain.",
+     "entail": 0.0013542937440363702,
+     "contradict": 0.29680402542703016,
+     "sim": 0.588579135947487
+    },
+    {
+     "text": "A 0-0 draw against Cape Verde was a very unexpected result, and they need to secure three points today before a tough contest against Uruguay in their final group game.Jun 21, 2026 20:38 (IST)FIFA World Cup 2026 LIVE: Spain vs Saudi Arabia H2HSpain and Saudi Arabia have faced off three times in the past in international football, and the historic head-to-head advantage is totally in favour of Spain.",
+     "entail": 0.001680745832639187,
+     "contradict": 0.07628804067359089,
+     "sim": 0.5277665822335396
+    },
+    {
+     "text": "Spain vs Saudi Arabia Highlights, FIFA World Cup 2026: Lamine Yamal Joins Pele In Record Books, Spain Thrash Saudi Arabia 4-0",
+     "entail": 0.0009787882565925798,
+     "contradict": 0.2962728142020421,
+     "sim": 0.4924971423114667
+    },
+    {
+     "text": "Saudi Arabia will take inspiration from that match and hope to pull off a similar upset against yet another World Cup favourite today.Jun 21, 2026 20:46 (IST)Spain vs Saudi Arabia LIVE: Pressure on SpainThe number of changes made by Luis de la Fuente also emphasizes the need for Spain to win today's match against Saudi Arabia.",
+     "entail": 0.00175218228582266,
+     "contradict": 0.00511632299682319,
+     "sim": 0.49211572367276024
+    },
+    {
+     "text": "Spain have made an intense start to the match.",
+     "entail": 0.0006499614680275509,
+     "contradict": 0.009206893957871129,
+     "sim": 0.4821341281986431
+    }
+   ]
+  },
+  {
+   "support": 0.0004605726452024896,
+   "refute": 0.0013331486805349562,
+   "stance": "neutral",
+   "quote": "Spain is at 2pm local time on Tuesday, July 14, in Arlington, Texas.",
+   "quoteProb": 0.0017775315740466084,
+   "supQuote": "Spain preview: Team news and how to watch World Cup match.",
+   "refQuote": "Spain is at 2pm local time on Tuesday, July 14, in Arlington, Texas.",
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "DAZN",
+   "title": "France vs. Spain preview: Team news and how to watch World Cup match",
+   "url": "https://www.dazn.com/en-CA/news/soccer/fifa-world-cup-26-france-vs-spain-preview-team-news-how-to-watch/1uvfampblogxb1wu7a9k6tnn5l",
+   "date": "Tue, 14 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4395876658149531,
+   "allSents": [
+    {
+     "text": "Spain is at 2pm local time on Tuesday, July 14, in Arlington, Texas.",
+     "entail": 0.0011248605316223855,
+     "contradict": 0.02722424801667254,
+     "sim": 0.4395876658149531
+    },
+    {
+     "text": "Spain preview: Team news and how to watch World Cup match.",
+     "entail": 0.0015934803316556393,
+     "contradict": 0.2346922925121987,
+     "sim": 0.40203766719859385
+    }
+   ]
+  },
+  {
+   "support": 0.0012731575851736784,
+   "refute": 0.0219916564419881,
+   "stance": "neutral",
+   "quote": "Spain odds: Who is the favourite?Spain are the favourites to beat England in the Nations League.",
+   "quoteProb": 0.023178844860169988,
+   "supQuote": "Spain today, which came to 29/4 with Bet365 at the time of writing.Spain to winElliot Anderson to commit over 1.5 foulsMikel Oyarzabal to have a shot on targetLamine Yamal to score or assistHow to watch England vs.",
+   "refQuote": "Spain odds: Who is the favourite?Spain are the favourites to beat England in the Nations League.",
+   "read": true,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sporting News",
+   "title": "England vs. Spain prediction, lineups, odds and bet builder tips for Nations League match",
+   "url": "https://www.sportingnews.com/uk/football/news/england-vs-spain-prediction-lineups-odds-bet-builder-tips-nations-league/2004cf3b04c9e05c1a940176",
+   "date": "Sat, 26 Sep 2026 07:00:00 GMT",
+   "words": 999,
+   "maxSim": 0.4756345893792244,
+   "allSents": [
+    {
+     "text": "Spain odds: Who is the favourite?Spain are the favourites to beat England in the Nations League.",
+     "entail": 0.0011929480237283959,
+     "contradict": 0.12498795327943393,
+     "sim": 0.4756345893792244
+    },
+    {
+     "text": "Spain today, which came to 29/4 with Bet365 at the time of writing.Spain to winElliot Anderson to commit over 1.5 foulsMikel Oyarzabal to have a shot on targetLamine Yamal to score or assistHow to watch England vs.",
+     "entail": 0.003451613790640651,
+     "contradict": 0.17332516957359842,
+     "sim": 0.4518997371809001
+    },
+    {
+     "text": "They lost the Nations League final on penalties to Portugal in 2025 and will want to add to their 35-match unbeaten run.Score Prediction: England 0-2 Spain (12/1 with Betway)MORE: What are the best free bets for the match?England vs.",
+     "entail": 0.0011648284420239085,
+     "contradict": 0.2939188877682736,
+     "sim": 0.4333127206643293
+    },
+    {
+     "text": "Spain best betsWe’ve picked four betting angles for England vs.",
+     "entail": 0.0006214512918539455,
+     "contradict": 0.033575332596194406,
+     "sim": 0.42784900712120466
+    },
+    {
+     "text": "Spain in the Nations League:Date: Saturday, September 26Venue: Wembley Stadium, London, EnglandTime: 19:45 GMTTV channel: ITV1Live stream: ITVX",
+     "entail": 0.001486659047688566,
+     "contradict": 0.10021472481531352,
+     "sim": 0.4190538692899335
+    },
+    {
+     "text": "England vs. Spain prediction, lineups, odds and bet builder tips for Nations League match",
+     "entail": 0.0009639542464449117,
+     "contradict": 0.7236622973398916,
+     "sim": 0.3603674509194254
+    },
+    {
+     "text": "Spain: Live Stream, TV ChannelHere is the key information for how to watch England vs.",
+     "entail": 0.0021027010810903287,
+     "contradict": 0.14247681097251597,
+     "sim": 0.3568440587035408
+    }
+   ]
+  },
+  {
+   "support": 0.000123065845871559,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "France ready to get ‘revenge for the Euros’ in World Cup semi-final against Spain.",
+   "quoteProb": 0.000164087794495412,
+   "supQuote": "France ready to get ‘revenge for the Euros’ in World Cup semi-final against Spain.",
+   "refQuote": "France ready to get ‘revenge for the Euros’ in World Cup semi-final against Spain.",
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "France ready to get ‘revenge for the Euros’ in World Cup semi-final against Spain",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS2E3bWk1X0ZiaHhOWllzbmJyM05nSUpPb0RxX09TWDJVRmFSUnkzb0F5d20tM2lBWlRYRnBKQ0kzTk4tb3dsRUYwWnhNbEZLVkpiVjN6VVdqcGlnWWxfV3U3OWJxNEl2SUJQckVyWUhlOGllb2N4czgtc2I0dFZXLTNJM21QN1FGZXEwWTd3eUJBUUVuYmtoSlRjaTV3eGdPNmhOdnllVl8?oc=5",
+   "date": "Mon, 13 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3970906624188969,
+   "allSents": [
+    {
+     "text": "France ready to get ‘revenge for the Euros’ in World Cup semi-final against Spain.",
+     "entail": 0.0005915164923441326,
+     "contradict": 0.8657211547205367,
+     "sim": 0.3970906624188969
+    }
+   ]
+  },
+  {
+   "support": 0.0002901228800953516,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "UEFA Nations League Matchday 1 highlights and round-up: Spain's Mikel Oyarzabal sinks England again, Croatia edge Czechia.",
+   "quoteProb": 0.00038683050679380214,
+   "supQuote": "UEFA Nations League Matchday 1 highlights and round-up: Spain's Mikel Oyarzabal sinks England again, Croatia edge Czechia.",
+   "refQuote": "UEFA Nations League Matchday 1 highlights and round-up: Spain's Mikel Oyarzabal sinks England again, Croatia edge Czechia.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "UEFA.com",
+   "title": "UEFA Nations League Matchday 1 highlights and round-up: Spain's Mikel Oyarzabal sinks England again, Croatia edge Czechia",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQURERHBJdWttSjR4NU8zSEVZRTk2Mjg4OXdKS1RWTTlyM3Nzel9ULTVBb1R6NV9TSlJTZXZTNV9ERnZXcEJla05abmEtU2VGUW12MGdnQXlGS0hpY1JUcGxld1JEVDNKMEF6VWlvYWU0eGhscW9paWNYSWlTY0lnbUZ1cEt0ZHpkb1hfaGNQcnFnU1hpblYtWE9neWM4eXYzbmQtcHc5cVdhYm5rVG9EWXU0ZjNYU0tUa2Z0aEtwSTNiNWNvV0F0R1g5bk1hWXgzdmIwXzg0UjI?oc=5",
+   "date": "Sat, 26 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.361446823401787,
+   "allSents": [
+    {
+     "text": "UEFA Nations League Matchday 1 highlights and round-up: Spain's Mikel Oyarzabal sinks England again, Croatia edge Czechia.",
+     "entail": 0.00220337960340995,
+     "contradict": 0.2770700472810411,
+     "sim": 0.361446823401787
+    }
+   ]
+  },
+  {
+   "support": 0.002305379053073201,
+   "refute": 0.1233027130184399,
+   "stance": "neutral",
+   "quote": "Spain also won 2-1 in an October 2006 friendly.",
+   "quoteProb": 0.12402256041761205,
+   "supQuote": "Spain also won 2-1 in an October 2006 friendly.",
+   "refQuote": "Spain also won 2-1 in an October 2006 friendly.",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Spain vs Argentina FIFA World Cup 2026 Final Preview: Everything you need to know",
+   "url": "https://www.goal.com/en/news/spain-argentina-world-cup-preview/blt6ba073f5ae018b3f",
+   "date": "Fri, 05 Jun 2026 07:00:00 GMT",
+   "words": 1070,
+   "maxSim": 0.6091600554572196,
+   "allSents": [
+    {
+     "text": "Spain also won 2-1 in an October 2006 friendly.",
+     "entail": 0.003188050594601946,
+     "contradict": 0.19669463532007833,
+     "sim": 0.6091600554572196
+    },
+    {
+     "text": "Before that, Argentina beat Spain 4-1 in a friendly in September 2010, and Spain won 2-1 in a November 2009 friendly.",
+     "entail": 0.0004935066693034483,
+     "contradict": 0.2899938488478225,
+     "sim": 0.5453231797525071
+    },
+    {
+     "text": "Spain vs Argentina FIFA World Cup 2026 Final Preview: Everything you need to know",
+     "entail": 0.0009191791223793484,
+     "contradict": 0.28806780517954933,
+     "sim": 0.5033232664761723
+    },
+    {
+     "text": "Across those five matches, Spain have scored seven goals and conceded one, keeping multiple clean sheets along the way.Argentina have also won all five of their World Cup matches.",
+     "entail": 0.000538591884190497,
+     "contradict": 0.05206061212435258,
+     "sim": 0.502106943624161
+    },
+    {
+     "text": "Across the four recorded meetings, Spain hold three wins to Argentina's one.StandingsSpain finished top of Group H in the 2026 FIFA World Cup group stage.",
+     "entail": 0.0014657050664050664,
+     "contradict": 0.24461523686531245,
+     "sim": 0.4725202646543547
+    },
+    {
+     "text": "Scaloni's side have scored 12 goals across their last five matches and conceded five, making them the tournament's most prolific attack heading into the final.Head-to-Head RecordThe most recent meeting between Spain and Argentina in the available dataset was a friendly on March 27, 2018, when Spain won 6-1.",
+     "entail": 0.001131870514009968,
+     "contradict": 0.04082692775284903,
+     "sim": 0.4661859824135945
+    },
+    {
+     "text": "While the teenager has only managed one goal and one assist this summer, his directness and threat from the right wing remain Spain's most explosive outlet.Read more: How to get FIFA World Cup 2026 Final tickets: Spain vs Argentina, last-minute sales, and MetLife Stadium informationRodri vs Enzo Fernández (The midfield engine room)This battle in the middle of the park will dictate the tempo.",
+     "entail": 0.0016765158746924243,
+     "contradict": 0.2695401111845198,
+     "sim": 0.46145208196699067
+    }
+   ]
+  },
+  {
+   "support": 0.015439097214979592,
+   "refute": 0.0379813935232934,
+   "stance": "neutral",
+   "quote": "NEWLY crowned World Cup winners Spain are joint-favourites with France to back up global success by winning Euro 2028.",
+   "quoteProb": 0.04347866371153637,
+   "supQuote": "NEWLY crowned World Cup winners Spain are joint-favourites with France to back up global success by winning Euro 2028.",
+   "refQuote": "NEWLY crowned World Cup winners Spain are joint-favourites with France to back up global success by winning Euro 2028.",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Sun",
+   "title": "Euro 2028 odds: England trail World Cup winners Spain and France in betting",
+   "url": "https://www.thesun.co.uk/betting/39811962/euro-2028-odds-england-spain-france/?cmp=amcid-OxMVBEYqZQmUplgVbBeiM",
+   "date": "Mon, 16 Nov 2026 16:30:33 GMT",
+   "words": 0,
+   "maxSim": 0.6400270037880007,
+   "allSents": [
+    {
+     "text": "NEWLY crowned World Cup winners Spain are joint-favourites with France to back up global success by winning Euro 2028.",
+     "entail": 0.018917690278221003,
+     "contradict": 0.05928181036373431,
+     "sim": 0.6400270037880007
+    },
+    {
+     "text": "Euro 2028 odds: England trail World Cup winners Spain and France in betting.",
+     "entail": 0.007949788777161548,
+     "contradict": 0.03759673158485882,
+     "sim": 0.5914743440668034
+    }
+   ]
+  },
+  {
+   "support": 0.2979107928587227,
+   "refute": 0.7287484399323839,
+   "stance": "refutes",
+   "quote": "A 2-1 win in the Euro 2024 semi-final in Munich, with Yamal and Dani Olmo scoring after Randal Kolo Muani’s opener for France, and a 5-4 extraordinary Nations League semi-final victory in June 2025, where Spain led 5-1 before France made it dramatic in the final quarter.",
+   "quoteProb": 0.949301094846899,
+   "supQuote": "Spain have won seven of their last 10 meetings with France, including the last two competitive encounters: 2-1 at Euro 2024 and 5-4 in the 2025 Nations League semi-final.",
+   "refQuote": "A 2-1 win in the Euro 2024 semi-final in Munich, with Yamal and Dani Olmo scoring after Randal Kolo Muani’s opener for France, and a 5-4 extraordinary Nations League semi-final victory in June 2025, where Spain led 5-1 before France made it dramatic in the final quarter.",
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Soccer Laduma",
+   "title": "France vs Spain World Cup 2026 Semi-Final Preview Betting Tips & Prediction",
+   "url": "https://www.soccerladuma.co.za/betting/predictions/france-vs-spain-world-cup-2026-semi-final-preview/",
+   "date": "Mon, 13 Jul 2026 07:00:00 GMT",
+   "words": 3118,
+   "maxSim": 0.7654162955624899,
+   "allSents": [
+    {
+     "text": "Spain have won seven of their last 10 meetings with France, including the last two competitive encounters: 2-1 at Euro 2024 and 5-4 in the 2025 Nations League semi-final.",
+     "entail": 0.3923937461007306,
+     "contradict": 0.03674215821249182,
+     "sim": 0.7654162955624899
+    },
+    {
+     "text": "A 2-1 win in the Euro 2024 semi-final in Munich, with Yamal and Dani Olmo scoring after Randal Kolo Muani’s opener for France, and a 5-4 extraordinary Nations League semi-final victory in June 2025, where Spain led 5-1 before France made it dramatic in the final quarter.",
+     "entail": 0.014461933132698921,
+     "contradict": 0.949301094846899,
+     "sim": 0.7383844807497891
+    },
+    {
+     "text": "The loser goes home with a tournament record that deserves enormous respect and a result that will sting for a long time.These two teams have met twice in the last 13 months of competitive football and Spain have won both times.",
+     "entail": 0.0008575407830410203,
+     "contradict": 0.005756553211264198,
+     "sim": 0.5663717513762114
+    },
+    {
+     "text": "Spain under De la Fuente have won 12 of 13 competitive matches.",
+     "entail": 0.0005480444628881878,
+     "contradict": 0.026627576412763438,
+     "sim": 0.5483139389453315
+    },
+    {
+     "text": "Spain have the better recent competitive head-to-head record against France, the tournament’s strongest defensive record, the most complete collective system, and the super-sub who has already won two knockout matches from the bench.",
+     "entail": 0.00036025056706309397,
+     "contradict": 0.01043982933320619,
+     "sim": 0.5340894798656654
+    },
+    {
+     "text": "Spain have the luxury of a selection headache that almost every other semi-finalist would take.Spain are pursuing their first World Cup triumph since South Africa 2010.",
+     "entail": 0.001131150513247837,
+     "contradict": 0.25505809037415134,
+     "sim": 0.49891199423286936
+    },
+    {
+     "text": "France have won all four of their previous World Cup semi-finals without conceding, while Spain arrive unbeaten in 36 consecutive matches, one short of Argentina’s all-time international record.",
+     "entail": 0.0012328736213925399,
+     "contradict": 0.09144134375281766,
+     "sim": 0.49840602595289657
+    }
+   ]
+  },
+  {
+   "support": 0.0002453108459106588,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "World Cup 2026 Group H guide - fixtures, schedule, standings and odds for Spain, Cape Verde, Saudi Arabia and Uruguay",
+   "quoteProb": 0.0003270811278808784,
+   "supQuote": "World Cup 2026 Group H guide - fixtures, schedule, standings and odds for Spain, Cape Verde, Saudi Arabia and Uruguay",
+   "refQuote": "World Cup 2026 Group H guide - fixtures, schedule, standings and odds for Spain, Cape Verde, Saudi Arabia and Uruguay",
+   "read": true,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "World Cup 2026 Group H guide - fixtures, schedule, standings and odds for Spain, Cape Verde, Saudi Arabia and Uruguay",
+   "url": "https://www.skysports.com/football/news/13543099/world-cup-2026-group-h-guide-fixtures-schedule-standings-and-odds-for-spain-cape-verde-saudi-arabia-and-uruguay",
+   "date": "Sun, 21 Jun 2026 07:00:00 GMT",
+   "words": 1216,
+   "maxSim": 0.4068015545657828,
+   "allSents": [
+    {
+     "text": "World Cup 2026 Group H guide - fixtures, schedule, standings and odds for Spain, Cape Verde, Saudi Arabia and Uruguay",
+     "entail": 0.001071879479879632,
+     "contradict": 0.2916395821483401,
+     "sim": 0.4068015545657828
+    }
+   ]
+  },
+  {
+   "support": 0.0007186500746983572,
+   "refute": 0.00127569573117127,
+   "stance": "neutral",
+   "quote": "La Roja Roll On: 4 Takeaways From Spain's World Cup Semifinal Win Over France.",
+   "quoteProb": 0.0017009276415616936,
+   "supQuote": "La Roja Roll On: 4 Takeaways From Spain's World Cup Semifinal Win Over France.",
+   "refQuote": "La Roja Roll On: 4 Takeaways From Spain's World Cup Semifinal Win Over France.",
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "FOX Sports",
+   "title": "La Roja Roll On: 4 Takeaways From Spain's World Cup Semifinal Win Over France",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamdfWkRxUGVDbmhfdDdHa1p4M0NTNHNjVnJ2MW1rLUhwS3pDbVE5bksyaTd5UVNyWnhiZGE0VVF0UkZwdVJNQVd0NXh5ZElzX2N0U3Ixa1Q4UkVKRmprMWFfbWJkMEhVbnZoNTdvZ0x3dEFwMUJ2RW9vWlc2ZENYUWlER0lIWkZjcnRFbVBaUdIBjwFBVV95cUxNWm5fMGFkX2tBdkRBZUNuZlBneThweElpeUszTE52TldMcG80UVp6SWs5M290M0ctQ3pjazhmUl8tQ1JoeHlLdVJDQmREbjZYZ1oxT08zME1QZ1p3LWRPSzl3aGJ6RldOT2VITXhiVUZaOXZnbzJ0SVBJYl8wMlBKcWhGYnNYbjM3MjBxWTMwaw?oc=5",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4381044722933548,
+   "allSents": [
+    {
+     "text": "La Roja Roll On: 4 Takeaways From Spain's World Cup Semifinal Win Over France.",
+     "entail": 0.0024283792500713274,
+     "contradict": 0.028185206627414583,
+     "sim": 0.4381044722933548
+    }
+   ]
+  },
+  {
+   "support": 0.0005635022214041735,
+   "refute": 0.08682496928530295,
+   "stance": "neutral",
+   "quote": "Spain will now appear in its first final since winning the 2010 World Cup, and will face the winner of England vs.",
+   "quoteProb": 0.09896057045783334,
+   "supQuote": "Spain defeated France, 2-0, to advance to the World Cup final, where it will play the winner of England-Argentina.Spain continued its dominance over France at major tournaments as Mikel Oyarzabal and Pedro Porro each found the back of the net.",
+   "refQuote": "Spain will now appear in its first final since winning the 2010 World Cup, and will face the winner of England vs.",
+   "read": true,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Fox Sports",
+   "title": "France vs Spain Live Updates, Score: Spain Defeats France To Advance To Final",
+   "url": "https://www.foxsports.com/live-blog/soccer/france-vs-spain-live-updates-score-latest-world-cup-news-goals",
+   "date": "Sun, 12 Jul 2026 07:00:00 GMT",
+   "words": 306,
+   "maxSim": 0.5381349383923693,
+   "allSents": [
+    {
+     "text": "Spain defeated France, 2-0, to advance to the World Cup final, where it will play the winner of England-Argentina.Spain continued its dominance over France at major tournaments as Mikel Oyarzabal and Pedro Porro each found the back of the net.",
+     "entail": 0.0008286358945705972,
+     "contradict": 0.032494347054929394,
+     "sim": 0.5381349383923693
+    },
+    {
+     "text": "Spain will now appear in its first final since winning the 2010 World Cup, and will face the winner of England vs.",
+     "entail": 0.0007694017377688097,
+     "contradict": 0.2952185508214616,
+     "sim": 0.5205633658682391
+    },
+    {
+     "text": "France vs Spain Live Updates, Score: Spain Defeats France To Advance To Final",
+     "entail": 0.0009561831077916933,
+     "contradict": 0.01469124214323829,
+     "sim": 0.5059455299422817
+    },
+    {
+     "text": "More so, after conceding its first goal of the 2026 World Cup in the quarterfinals against Belgium, Spain's defense rediscovered its brilliance, holding France's dynamic attack scoreless.",
+     "entail": 0.0007613533446054367,
+     "contradict": 0.29263369283864316,
+     "sim": 0.4716873145521683
+    }
+   ]
+  },
+  {
+   "support": 0.000659915422772483,
+   "refute": 0.031114335653252032,
+   "stance": "neutral",
+   "quote": "Spain vs Argentina: Everything you need to know about the FIFA World Cup final — kick off, key players, tactical battle, Shawk's prediction vs what supercomputers predict",
+   "quoteProb": 0.03617541530078649,
+   "supQuote": "Expect an entertaining match with goals.This is inherently uncertain — football has surprises — but Spain enters as the in-form favourite per most current analyses.",
+   "refQuote": "Spain vs Argentina: Everything you need to know about the FIFA World Cup final — kick off, key players, tactical battle, Shawk's prediction vs what supercomputers predict",
+   "read": true,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Gulf News",
+   "title": "Spain vs Argentina: Everything you need to know about the FIFA World Cup final — kick off, key players, tactical battle, Shawk's prediction vs what supercomputers predict",
+   "url": "https://gulfnews.com/sport/football/world-cup/spain-vs-argentina-everything-you-need-to-know-about-the-fifa-world-cup-final-kick-off-key-players-tactical-battle-shawks-prediction-vs-what-supercomputers-predict-1.500612926",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 1320,
+   "maxSim": 0.505495792420176,
+   "allSents": [
+    {
+     "text": "Betting markets had France leading pre-semis, but Spain overtook as favorites post-France win.SB Nation and others: Multiple sites predict Spain wins (e.g., 2-0 or 3-1), praising their consistency under Luis de la Fuente and overall tournament dominance.Grok: Prediction aligns with recent expert/model consensus: Spain 2-1 Argentina.",
+     "entail": 0.0009983650734849087,
+     "contradict": 0.04118194030662431,
+     "sim": 0.505495792420176
+    },
+    {
+     "text": "They recommend betting Spain on the moneyline.sportsbookwire.usatoday.comSquawka Signal model (recent updates): Spain as the narrow favourite to win the tournament (~59% in one late update) and the final, citing their control and defensive solidity.",
+     "entail": 0.0010372951779106453,
+     "contradict": 0.05673719748149296,
+     "sim": 0.5042362546150356
+    },
+    {
+     "text": "Expect an entertaining match with goals.This is inherently uncertain — football has surprises — but Spain enters as the in-form favourite per most current analyses.",
+     "entail": 0.0014810318905065223,
+     "contradict": 0.03318008783060015,
+     "sim": 0.4602550029203514
+    },
+    {
+     "text": "Spain's defensive record (conceding very few goals) and midfield control should edge a competitive, high-quality final, though Argentina's experience and counter-attacking talent (Messi et al.) make an upset or extra time/penalties very possible.",
+     "entail": 0.0005804341704128085,
+     "contradict": 0.02865660574952199,
+     "sim": 0.441912123299085
+    },
+    {
+     "text": "Spain vs Argentina: Everything you need to know about the FIFA World Cup final — kick off, key players, tactical battle, Shawk's prediction vs what supercomputers predict",
+     "entail": 0.0008784423076322371,
+     "contradict": 0.9286242994387777,
+     "sim": 0.43168677644640013
+    },
+    {
+     "text": "They highlight Spain's dynamic form (dominating France in the semi with strong expected goals) versus Argentina's reliance on comebacks.",
+     "entail": 0.000733227504423643,
+     "contradict": 0.018089097075854123,
+     "sim": 0.4204486819954453
+    },
+    {
+     "text": "After all the debating, and all the analysing...Shawk has made his choice: It's Messi's team.Sportsbook Wire / USA Today (July 18): Predicts Spain 2-1 Argentina.",
+     "entail": 0.0006268224830236567,
+     "contradict": 0.9175432858776577,
+     "sim": 0.3947831829993657
+    }
+   ]
+  },
+  {
+   "support": 0.000993549185644333,
+   "refute": 0.009897192425525968,
+   "stance": "neutral",
+   "quote": "England and Spain clash in rematch of Euro 2024 final.",
+   "quoteProb": 0.013196256567367958,
+   "supQuote": "England and Spain clash in rematch of Euro 2024 final.",
+   "refQuote": "England and Spain clash in rematch of Euro 2024 final.",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Diario AS",
+   "title": "England and Spain clash in rematch of Euro 2024 final",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUHVnUzdZVzRhQ3ZNVFZQZXlCZDZFV1NzSzV3MklWcEk5alFmalVBb29qUWtUbnc0VEc4LXRYQ1NKZ0NrVXRHVmpLQm5PLU1makNla0ZBSkl3M2k5aHY5cGtmV0kwQWNCdjJFOENpZFVMTGNHbFlrbVVYMFA2bmtLUFd5THdfM28yeWZkS0IzQngwZUHSAacBQVVfeXFMTnBsMklRU1Zva3FaNzJ3M25Ub1p0LS04c2ZYV25wd1MwVU1Qd3pocU4yLXY2RVFtbGt5ZnVvNFNoN1dZLVppV2JDbDhPTHZBc2c0MTJzdzBSS1dIZ0h2VWJWLWFWYnNxV3V0cjJ5Y2E4NUpCNVRvaEdVMmhhUXZDZlBlelJJM05WTEEwVUdmOTFDV0I1VEVRT2taZEIyM0VjS29neFhoSm8?oc=5",
+   "date": "Thu, 12 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.705454504446685,
+   "allSents": [
+    {
+     "text": "England and Spain clash in rematch of Euro 2024 final.",
+     "entail": 0.0013247322475257776,
+     "contradict": 0.013868679276524767,
+     "sim": 0.705454504446685
+    }
+   ]
+  },
+  {
+   "support": 0.0002856849215484426,
+   "refute": 0.03942091395194608,
+   "stance": "neutral",
+   "quote": "World Cup 2026: Spain ex-players, fans cautiously embrace favourites tag.",
+   "quoteProb": 0.05256121860259477,
+   "supQuote": "World Cup 2026: Spain ex-players, fans cautiously embrace favourites tag.",
+   "refQuote": "World Cup 2026: Spain ex-players, fans cautiously embrace favourites tag.",
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Al Jazeera",
+   "title": "World Cup 2026: Spain ex-players, fans cautiously embrace favourites tag",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaXZJbDE5RXBhYTNrRFhuN2N1QkpzQllkTU00OF9hS1o1eHNqZEttUlVkOHZhd25UR2tCekhfMlJVRjZmc2dvZVRqRTR0MzFBREJ0SFQtSXZHNzlvZUlTT3FuRXJLZmVGZjItYXJmRXNEXzJ3d3FrSTRTeW9odjV3eEZBbkFObGowUC0tRldIS3F2bVhoOFpEVHlFUkNGTy1HdU01RkJYTXlzWDNVS0xLdGlYONIBuAFBVV95cUxOOTJYS1dLbTlpX2lLUWdQcElFMzQ1cjJXZ3RMd19JbzRwT3dCS0pTVU80eUJJa0VCRkhWcHhiSURJRTZRUDlZSDhKeWpRaFBXamdBR0FTQWpWVTBOLVFJNjdGMW5BUXFBNWlaWlZqT2VPZ1pybFloUWlpYXU5c2hvRjlwZVUza3YtUlNjeE5Xb1lzRjlpSUpqdjk3R3VqZDRqZWpuZXZabVJQNTQtVnNzb1drSTdSWE1S?oc=5",
+   "date": "Thu, 21 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.47315402095227754,
+   "allSents": [
+    {
+     "text": "World Cup 2026: Spain ex-players, fans cautiously embrace favourites tag.",
+     "entail": 0.0007699482190637876,
+     "contradict": 0.29665423797261725,
+     "sim": 0.47315402095227754
+    }
+   ]
+  },
+  {
+   "support": 0.00018397581685883387,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "FIFA referee with controversial history on Portugal-Spain match at Dallas Stadium.",
+   "quoteProb": 0.0002453010891451118,
+   "supQuote": "FIFA referee with controversial history on Portugal-Spain match at Dallas Stadium.",
+   "refQuote": "FIFA referee with controversial history on Portugal-Spain match at Dallas Stadium.",
+   "read": false,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NBC 5 Dallas-Fort Worth",
+   "title": "FIFA referee with controversial history on Portugal-Spain match at Dallas Stadium",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONk1BUzQ2UXd5VEpNTWt6N3BpWlpOZkdzQWNWbENwaUswZW5ocmJhZUJMeFVOcHRqdXJ6akYtQnJDS0FPSERabUdWTXBaVDAyVUZBVGNWejh6SXJuVWVuSGZJMWppMmd3U241NExaOVJtNUs0UjFfWUFjcDNUbmhPRmtlVF9jeXc3d19qNVM3MG1xNlhNaVhhZU5NV0dmdlhuVmJ2N0cwOUJ0NU1uM3IwYjdvRHJTcDhHdWdDbWpOd3dlX0NiRi1vLVhqZ9IB0wFBVV95cUxPQ19KRUpiSHBqX0RJVUI4MEMydUtEY1Q2cXNpSjJsaVFHWnpycVQtQjZhclUxU1gxcHpZamNaY2VHYkZHSlZTek9meHlYVjFQbEhPLXZ2UFUyTWlyeHcta0FnUTlORXc4a1d0NHQtZ082bjR0THhVVGcyLWF0eFFiM3BKVXh2R2hQOHRJRlYtWkFzRWF6UnVCSDJ0ei1za1hPMktOMGdBa3JRbTNxbTVxdkVKMWxRQ0F3MktFQkg1N1RndTkwOTFFVjBYV0prRHQ1Q09J?oc=5",
+   "date": "Mon, 06 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3833220180317376,
+   "allSents": [
+    {
+     "text": "FIFA referee with controversial history on Portugal-Spain match at Dallas Stadium.",
+     "entail": 0.001030404486459828,
+     "contradict": 0.5466488498080073,
+     "sim": 0.3833220180317376
+    }
+   ]
+  },
+  {
+   "support": 0.000199894360009915,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "4 Takeaways From Spain's World Cup Roster Selection.",
+   "quoteProb": 0.00026652581334655334,
+   "supQuote": "4 Takeaways From Spain's World Cup Roster Selection.",
+   "refQuote": "4 Takeaways From Spain's World Cup Roster Selection.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "FOX Sports",
+   "title": "4 Takeaways From Spain's World Cup Roster Selection",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUd1N2NZYWh2b045U1FUN3NvTWlLczNvLXV3RHNGOUxfT1hpMlRMLUJWXzlYQ1NlVTI5Q094d0tNMjFkWE9JTjVWQmwtM09RcmJidEZfelpOSlIzMU4xRVozRGlMZ0x6ZHprdjdSaFN1UzY2X3ppZVpaWFBhV1lFVllIMjMyY2RuY0VMZ095Zmh4dFRUTkHSAZYBQVVfeXFMUFNKVkJDaXZZYjQtVmdKQVY5VXYyVU81Wno3MzJXdU5pZFRONHR1VlgySDQ5bmhLczdjdnZUMk5qcXNZNDdkMW9qaWIxZk1RaENzaHZzZldEVWE0QTMzcktmTkM0NlE4SjVMVkl1NDhBbnh6YWlwMUJSMUh1c0xlbDV3c2RKRXRuaTk1S1M2LWt5U1phbXVn?oc=5",
+   "date": "Mon, 25 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3822795046338407,
+   "allSents": [
+    {
+     "text": "4 Takeaways From Spain's World Cup Roster Selection.",
+     "entail": 0.0011337457011490917,
+     "contradict": 0.5369785112167229,
+     "sim": 0.3822795046338407
+    }
+   ]
+  },
+  {
+   "support": 0.44740394798589267,
+   "refute": 0.03012319116509574,
+   "stance": "neutral",
+   "quote": "That makes them an intriguing match-up for a French unit, led by megastar Kylian Mbappé, who has scored eight of Les Blues' 13 goals in this year's competition.This is not the first high-profile meeting between these two teams, as Spain defeated France, 2-1, in the 2024 Euros.",
+   "quoteProb": 0.5963344277632087,
+   "supQuote": "That makes them an intriguing match-up for a French unit, led by megastar Kylian Mbappé, who has scored eight of Les Blues' 13 goals in this year's competition.This is not the first high-profile meeting between these two teams, as Spain defeated France, 2-1, in the 2024 Euros.",
+   "refQuote": "The semifinals are set in the 2026 World Cup, with superstars dominating the field.Kylian Mbappé leads France into a semifinal showdown with Spain and budding star Lamine Yamal on Tuesday at 3:00 p.m.",
+   "read": true,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Bleacher Report",
+   "title": "World Cup 2026 Semifinal Form Guide for France vs. Spain, England vs. Argentina",
+   "url": "https://bleacherreport.com/articles/25454094-world-cup-2026-semifinal-form-guide-france-vs-spain-england-vs-argentina",
+   "date": "Mon, 13 Jul 2026 07:00:00 GMT",
+   "words": 629,
+   "maxSim": 0.5818680655501914,
+   "allSents": [
+    {
+     "text": "Spain has won seven of the last 10 games in the series more than enough to argue that they hold the edge in the rivalry heading into Tuesday's game.France has been here, though, with this being their third consecutive trip to the semifinals.",
+     "entail": 0.00063669673456747,
+     "contradict": 0.01758581656129883,
+     "sim": 0.5818680655501914
+    },
+    {
+     "text": "That makes them an intriguing match-up for a French unit, led by megastar Kylian Mbappé, who has scored eight of Les Blues' 13 goals in this year's competition.This is not the first high-profile meeting between these two teams, as Spain defeated France, 2-1, in the 2024 Euros.",
+     "entail": 0.8805713523532033,
+     "contradict": 0.0037721901302174023,
+     "sim": 0.537024574055647
+    },
+    {
+     "text": "They have advanced to the finals each time and won the entire tournament, behind Mbappé, in 2018.Lamine Yamal has been fantastic for Spain, breaking Lionel Messi's record as the youngest World Cup goal scorer, and the defense has been outstanding.",
+     "entail": 0.0005013877608650507,
+     "contradict": 0.012427945842082259,
+     "sim": 0.46823817757596936
+    },
+    {
+     "text": "The semifinals are set in the 2026 World Cup, with superstars dominating the field.Kylian Mbappé leads France into a semifinal showdown with Spain and budding star Lamine Yamal on Tuesday at 3:00 p.m.",
+     "entail": 0.0013286637777248746,
+     "contradict": 0.260569057954973,
+     "sim": 0.46134859132507683
+    },
+    {
+     "text": "World Cup 2026 Semifinal Form Guide for France vs. Spain, England vs. Argentina",
+     "entail": 0.0011419780454148623,
+     "contradict": 0.2881445042780457,
+     "sim": 0.43327576571233956
+    },
+    {
+     "text": "(FOX, Fox Sports, Peacock).Then, defending World Cup champions Argentina, led by the incomparable Lionel Messi, will battle Harry Kane and England on Wednesday at 3:00 p.m.Dive deeper into the match-ups and how each team got here inthis form guide.Spain vs.",
+     "entail": 0.0026304345260527657,
+     "contradict": 0.6294422724417426,
+     "sim": 0.3484222933771402
+    }
+   ]
+  },
+  {
+   "support": 0.0003917319482552967,
+   "refute": 0.0166443867866001,
+   "stance": "neutral",
+   "quote": "France vs Spain Odds: How to Bet on France vs Spain.",
+   "quoteProb": 0.0221925157154668,
+   "supQuote": "France vs Spain Odds: How to Bet on France vs Spain.",
+   "refQuote": "France vs Spain Odds: How to Bet on France vs Spain.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Oddschecker",
+   "title": "France vs Spain Odds: How to Bet on France vs Spain",
+   "url": "https://www.oddschecker.com/us/insight/soccer/20260714-france-vs-spain-odds-how-to-bet-on-france-vs-spain",
+   "date": "Fri, 10 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4705362349611454,
+   "allSents": [
+    {
+     "text": "France vs Spain Odds: How to Bet on France vs Spain.",
+     "entail": 0.0010719612905772727,
+     "contradict": 0.13174219883532737,
+     "sim": 0.4705362349611454
+    }
+   ]
+  },
+  {
+   "support": 0.00039077459948598113,
+   "refute": 0.0028302999296723036,
+   "stance": "neutral",
+   "quote": "Spain’s Rodri wins World Cup Golden Ball as Pau Cubarsi, Unai Simon also collect awards - The Athletic.",
+   "quoteProb": 0.0037737332395630717,
+   "supQuote": "Spain’s Rodri wins World Cup Golden Ball as Pau Cubarsi, Unai Simon also collect awards - The Athletic.",
+   "refQuote": "Spain’s Rodri wins World Cup Golden Ball as Pau Cubarsi, Unai Simon also collect awards - The Athletic.",
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Spain’s Rodri wins World Cup Golden Ball as Pau Cubarsi, Unai Simon also collect awards - The Athletic",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQTFOampsRk51YXg5MlhWU0E0blJlemx5MnlHaFpyeU1NRTJDRFd0amQ4YUg0OHlJcVljY19WejEtQzNBeWRZMFVrZmQxN3lzbUdEQkFzaE5IdEpCRWl5dVBfblJwWFBSbUh3UVNPQWJZQnZrS0x3b0pHMEpYOUZkU2FPWUl3RjBPMUhKbVVyTUxuUjQ4MVE?oc=5",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.42119664384560884,
+   "allSents": [
+    {
+     "text": "Spain’s Rodri wins World Cup Golden Ball as Pau Cubarsi, Unai Simon also collect awards - The Athletic.",
+     "entail": 0.001504674337289677,
+     "contradict": 0.9460793000551416,
+     "sim": 0.42119664384560884
+    }
+   ]
+  },
+  {
+   "support": 0.00018620036502362298,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Lamine Yamal at FIFA World Cup 2026: Stats, form and how to watch Spain star.",
+   "quoteProb": 0.00024826715336483064,
+   "supQuote": "Lamine Yamal at FIFA World Cup 2026: Stats, form and how to watch Spain star.",
+   "refQuote": "Lamine Yamal at FIFA World Cup 2026: Stats, form and how to watch Spain star.",
+   "read": false,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Lamine Yamal at FIFA World Cup 2026: Stats, form and how to watch Spain star",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDR4bk5ldTlRSzFNS3VDckFPYWF0c0d3MW1XNG5DV3EwbXVlSmd5WVNudU9wQzNaSkVQMUFieGM4X1ZjOUs2UXM2andhWFB5WmZoblFHQ2lJUWw5Z1pwUnh5SnUxUnVzNldEQ3lPXzBfaXk2WGVJY3JzcWxvdjNYQ3V5MkFfdkFpU1RIWHJELVpxT2tRbUVBbWZxQUxKV1F4aXh5cDBxaw?oc=5",
+   "date": "Sun, 14 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3928113617238988,
+   "allSents": [
+    {
+     "text": "Lamine Yamal at FIFA World Cup 2026: Stats, form and how to watch Spain star.",
+     "entail": 0.0009362377845094773,
+     "contradict": 0.29531213107538495,
+     "sim": 0.3928113617238988
+    }
+   ]
+  },
+  {
+   "support": 0.40759624886084667,
+   "refute": 0.0006383907127586866,
+   "stance": "neutral",
+   "quote": "Álvaro Morata, Spain’s Euro 2024-winning captain, makes shock move.",
+   "quoteProb": 0.5434616651477956,
+   "supQuote": "Álvaro Morata, Spain’s Euro 2024-winning captain, makes shock move.",
+   "refQuote": "Álvaro Morata, Spain’s Euro 2024-winning captain, makes shock move.",
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Diario AS",
+   "title": "Álvaro Morata, Spain’s Euro 2024-winning captain, makes shock move",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdXhMVkNUNUFLdUJEaURZXzZHTzRqOUFILVMzcDNxYlN2b3hibHBDRkh4dUJadXBJMGlwLWxIdWJiWHBDVGZfTUlXcnh2cGJOOVYxaGFvRFRsQmVCYjJCQmVzQlJQS1NwZ3lJUGxTOWZzbmpoQ0xvbGQzQWxPN0g4VWVBNmFPdklkOFFIV2ZaMjV2Tm4tSDhjdlBBVHBxVkRi0gG0AUFVX3lxTE9JN2tQMUVIaml6MHZBVmFaLXpJUktCbnNTaG9XMTcxa2hXeWFleHVxenZQRUZyRzl6b2t3S2c1ZVp2WWE1eVBqLXBXSWkxU1RIRG1memd3MUdSLXM5bHhlazNtTEc0WjZzY2VEYlFNdzdQdnJzamxNZkFpanV1ZDN3QWE5Yl9HV2ZYdWg1UnJmakhaZFJWeHV2VWRCRjBpRGFFWWZnRzlZTUJjQi16OWhoT3IxWA?oc=5",
+   "date": "Fri, 28 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5118004545793566,
+   "allSents": [
+    {
+     "text": "Álvaro Morata, Spain’s Euro 2024-winning captain, makes shock move.",
+     "entail": 0.8980697571187726,
+     "contradict": 0.002781645104847848,
+     "sim": 0.5118004545793566
+    }
+   ]
+  },
+  {
+   "support": 0.013731348953061547,
+   "refute": 0.009486515307503447,
+   "stance": "neutral",
+   "quote": "@nikolas@journa.host: Unfortunately, it seems the right has won in #Spain https://www.nytimes.com/live/2026/11/….",
+   "quoteProb": 0.01830846527074873,
+   "supQuote": "@nikolas@journa.host: Unfortunately, it seems the right has won in #Spain https://www.nytimes.com/live/2026/11/….",
+   "refQuote": "@nikolas@journa.host: Unfortunately, it seems the right has won in #Spain https://www.nytimes.com/live/2026/11/….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@nikolas@journa.host: Unfortunately, it seems the right has won in #Spain https://www.nytimes.com/live/2026/11/…",
+   "url": "https://journa.host/@nikolas/117701943101027501",
+   "date": "2026-11-29T21:52:02.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.5217844156899294,
+   "allSents": [
+    {
+     "text": "@nikolas@journa.host: Unfortunately, it seems the right has won in #Spain https://www.nytimes.com/live/2026/11/….",
+     "entail": 0.028892755267894244,
+     "contradict": 0.03728081649121083,
+     "sim": 0.5217844156899294
+    },
+    {
+     "text": "Unfortunately, it seems the right has won in #Spain https://www.nytimes.com/live/2026/11/29/world/spain-election-results What are the stakes for leftists?",
+     "entail": 0.002916322705257743,
+     "contradict": 0.2762291078479641,
+     "sim": 0.48159784366652686
+    }
+   ]
+  },
+  {
+   "support": 0.0010834514238987427,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Why Spain’s World Cup Victory Mattered in Gaza.",
+   "quoteProb": 0.0013503310944275992,
+   "supQuote": "Why Spain’s World Cup Victory Mattered in Gaza.",
+   "refQuote": "By Huda Skaik – Aug 4, 2026 **Spain’s solidarity with Palestine travelled all the way to Gaza.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!latam",
+   "title": "Why Spain’s World Cup Victory Mattered in Gaza",
+   "url": "https://news.abolish.capital/post/69964",
+   "date": "2026-08-06T20:12:20.316535Z",
+   "score": 2,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.39880200873729144,
+   "allSents": [
+    {
+     "text": "By Huda Skaik – Aug 4, 2026 **Spain’s solidarity with Palestine travelled all the way to Gaza.",
+     "entail": 0.0010018454642198025,
+     "contradict": 0.2155625848750041,
+     "sim": 0.39880200873729144
+    },
+    {
+     "text": "Why Spain’s World Cup Victory Mattered in Gaza.",
+     "entail": 0.004790535846698309,
+     "contradict": 0.3965463146159494,
+     "sim": 0.39865616251998026
+    }
+   ]
+  },
+  {
+   "support": 0.00015252065836685852,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Spain: Conservative Opposition Retains Majority in Galicia. * Spain’s conservative People’s Party (PP) managed to preserve its outright majority in the northwest Galicia's regional election on Sunday, frustrating hopes from Socialist Prime Minister Pedro Sánchez that an improved economic performance would boost his party's performance. [Reuters (LR: 3 CP: 5)](https://www.reuters.com/world/europe/spains-pm-sanchez-weakened-by-defeat-galicia-regio…",
+   "quoteProb": 0.00020336087782247801,
+   "supQuote": "Spain: Conservative Opposition Retains Majority in Galicia. * Spain’s conservative People’s Party (PP) managed to preserve its outright majority in the northwest Galicia's regional election on Sunday, frustrating hopes from Socialist Prime Minister Pedro Sánchez that an improved economic performance would boost his party's performance. [Reuters (LR: 3 CP: 5)](https://www.reuters.com/world/europe/spains-pm-sanchez-weakened-by-defeat-galicia-regio…",
+   "refQuote": "Spain: Conservative Opposition Retains Majority in Galicia. * Spain’s conservative People’s Party (PP) managed to preserve its outright majority in the northwest Galicia's regional election on Sunday, frustrating hopes from Socialist Prime Minister Pedro Sánchez that an improved economic performance would boost his party's performance. [Reuters (LR: 3 CP: 5)](https://www.reuters.com/world/europe/spains-pm-sanchez-weakened-by-defeat-galicia-regio…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!ImproveTheNews",
+   "title": "Spain: Conservative Opposition Retains Majority in Galicia",
+   "url": "https://fedinews.net/m/ImproveTheNews/t/5915",
+   "date": "2024-02-20T15:53:30Z",
+   "score": 3,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.34238796642388886,
+   "allSents": [
+    {
+     "text": "Spain: Conservative Opposition Retains Majority in Galicia. * Spain’s conservative People’s Party (PP) managed to preserve its outright majority in the northwest Galicia's regional election on Sunday, frustrating hopes from Socialist Prime Minister Pedro Sánchez that an improved economic performance would boost his party's performance. [Reuters (LR: 3 CP: 5)](https://www.reuters.com/world/europe/spains-pm-sanchez-weakened-by-defeat-galicia-regio…",
+     "entail": 0.0016791630559977514,
+     "contradict": 0.13264342572954385,
+     "sim": 0.34238796642388886
+    }
+   ]
+  },
+  {
+   "support": 0.9571865113893632,
+   "refute": 0.0004814915817305426,
+   "stance": "supports",
+   "quote": "2024 CHAMPIONS: Spain 🇪🇸#EURO2024 pic.twitter.com/8jGoI5ZSv0",
+   "quoteProb": 0.98248230029482,
+   "supQuote": "2024 CHAMPIONS: Spain 🇪🇸#EURO2024 pic.twitter.com/8jGoI5ZSv0",
+   "refQuote": "2024 CHAMPIONS: Spain 🇪🇸#EURO2024 pic.twitter.com/8jGoI5ZSv0",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@EURO2024: 2024 CHAMPIONS: Spain 🇪🇸#EURO2024 pic.twitter.com/8jGoI5ZSv0",
+   "url": "https://x.com/EURO2024/status/1812591272588156971",
+   "date": "",
+   "foundIn": "Scroll",
+   "words": 0,
+   "maxSim": 0.6793852090704121,
+   "allSents": [
+    {
+     "text": "2024 CHAMPIONS: Spain 🇪🇸#EURO2024 pic.twitter.com/8jGoI5ZSv0",
+     "entail": 0.98248230029482,
+     "contradict": 0.0005713003314799267,
+     "sim": 0.6793852090704121
+    },
+    {
+     "text": "@EURO2024: 2024 CHAMPIONS: Spain 🇪🇸#EURO2024 pic.twitter.com/8jGoI5ZSv0.",
+     "entail": 0.9721100261503325,
+     "contradict": 0.000675247948839859,
+     "sim": 0.6173043095307469
+    }
+   ]
+  },
+  {
+   "support": 0.0004582292642155821,
+   "refute": 0.0354310022552818,
+   "stance": "neutral",
+   "quote": "Spain are the first team to start a @FIFAWorldCup semi-final with two teenagers pic.twitter.com/rLnv5ACcrD",
+   "quoteProb": 0.047241336340375736,
+   "supQuote": "@FIFAcom: Spain are the first team to start a @FIFAWorldCup semi-final with two teenagers pic.twitt….",
+   "refQuote": "Spain are the first team to start a @FIFAWorldCup semi-final with two teenagers pic.twitter.com/rLnv5ACcrD",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@FIFAcom: Spain are the first team to start a @FIFAWorldCup semi-final with two teenagers pic.twitt…",
+   "url": "https://x.com/FIFAcom/status/2077119726271033785",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.43843351008819864,
+   "allSents": [
+    {
+     "text": "Spain are the first team to start a @FIFAWorldCup semi-final with two teenagers pic.twitter.com/rLnv5ACcrD",
+     "entail": 0.001148722249465993,
+     "contradict": 0.7688389695886544,
+     "sim": 0.43843351008819864
+    },
+    {
+     "text": "@FIFAcom: Spain are the first team to start a @FIFAWorldCup semi-final with two teenagers pic.twitt….",
+     "entail": 0.001457095322437159,
+     "contradict": 0.793668159181377,
+     "sim": 0.4103792614804799
+    }
+   ]
+  },
+  {
+   "support": 0.0002940785631576506,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Spain and France starting XI for the World Cup Semi Final! pic.twitter.com/TBifjhm9aV",
+   "quoteProb": 0.00034790575800699395,
+   "supQuote": "Spain and France starting XI for the World Cup Semi Final! pic.twitter.com/TBifjhm9aV",
+   "refQuote": "Spain and France starting XI for the World Cup Semi Final! pic.twitter.com/TBifjhm9aV",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@TouchlineX: Spain and France starting XI for the World Cup Semi Final! pic.twitter.com/TBifjhm9aV",
+   "url": "https://x.com/TouchlineX/status/2077086506011730383",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.37816139464416265,
+   "allSents": [
+    {
+     "text": "Spain and France starting XI for the World Cup Semi Final! pic.twitter.com/TBifjhm9aV",
+     "entail": 0.0015578920496084293,
+     "contradict": 0.7765046199345593,
+     "sim": 0.37816139464416265
+    },
+    {
+     "text": "@TouchlineX: Spain and France starting XI for the World Cup Semi Final! pic.twitter.com/TBifjhm9aV.",
+     "entail": 0.0009811068984227113,
+     "contradict": 0.8950489813139533,
+     "sim": 0.3473026360205774
+    }
+   ]
+  },
+  {
+   "support": 0.0014566845805818243,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Saudi Arab…. : There is a mini Lamine Yamal look-a-like who will be attending the Spain vs.",
+   "quoteProb": 0.001709794447533729,
+   "supQuote": "Saudi Arab…. : There is a mini Lamine Yamal look-a-like who will be attending the Spain vs.",
+   "refQuote": "@TouchlineX: : There is a mini Lamine Yamal look-a-like who will be attending the Spain vs.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@TouchlineX: : There is a mini Lamine Yamal look-a-like who will be attending the Spain vs. Saudi Arab…",
+   "url": "https://x.com/TouchlineX/status/2068703907841290298",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.3894540809554673,
+   "allSents": [
+    {
+     "text": "@TouchlineX: : There is a mini Lamine Yamal look-a-like who will be attending the Spain vs.",
+     "entail": 0.0027284863954462357,
+     "contradict": 0.8317802108035586,
+     "sim": 0.3894540809554673
+    },
+    {
+     "text": "Saudi Arab…. : There is a mini Lamine Yamal look-a-like who will be attending the Spain vs.",
+     "entail": 0.015911563247187975,
+     "contradict": 0.5334106773148133,
+     "sim": 0.33760963315421344
+    }
+   ]
+  },
+  {
+   "support": 0.00006221884309992782,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Chosen for the challenge Our line-up to face Spain #FIFAWorldCup | #GreenFalcons pic.twitter.com/0Rtuxv210i",
+   "quoteProb": 0.00006380085583207493,
+   "supQuote": "Chosen for the challenge Our line-up to face Spain #FIFAWorldCup | #GreenFalcons pic.twitter.com/0Rtuxv210i",
+   "refQuote": "Chosen for the challenge Our line-up to face Spain #FIFAWorldCup | #GreenFalcons pic.twitter.com/0Rtuxv210i",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@SaudiNT_EN: Chosen for the challenge Our line-up to face Spain #FIFAWorldCup | #GreenFalcons pic.twit…",
+   "url": "https://x.com/SaudiNT_EN/status/2068704115002114341",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.3899677187685342,
+   "allSents": [
+    {
+     "text": "Chosen for the challenge Our line-up to face Spain #FIFAWorldCup | #GreenFalcons pic.twitter.com/0Rtuxv210i",
+     "entail": 0.00024820346505258,
+     "contradict": 0.9920402345677647,
+     "sim": 0.3899677187685342
+    },
+    {
+     "text": "@SaudiNT_EN: Chosen for the challenge Our line-up to face Spain #FIFAWorldCup | #GreenFalcons pic.twit….",
+     "entail": 0.00036233546198499294,
+     "contradict": 0.9883500503063828,
+     "sim": 0.35551618272752283
+    }
+   ]
+  },
+  {
+   "support": 0.002223809797602995,
+   "refute": 0.5638835520100491,
+   "stance": "refutes",
+   "quote": "England handed Spain their first home defeat since March 2024",
+   "quoteProb": 0.6998076268142979,
+   "supQuote": "Spain-England | UEFA Nations League 2027.",
+   "refQuote": "England handed Spain their first home defeat since March 2024",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/sports",
+   "title": "Spain-England | UEFA Nations League 2027",
+   "url": "https://www.reddit.com/r/sports/comments/1xx7unx/spainengland_uefa_nations_league_2027/",
+   "date": "2026-11-15T21:52:07.000Z",
+   "score": 8,
+   "numComments": 1,
+   "words": 0,
+   "maxSim": 0.6335788030679508,
+   "allSents": [
+    {
+     "text": "England handed Spain their first home defeat since March 2024",
+     "entail": 0.0018229511839633037,
+     "contradict": 0.9829734272716919,
+     "sim": 0.6335788030679508
+    },
+    {
+     "text": "Spain-England | UEFA Nations League 2027.",
+     "entail": 0.0029467214056920874,
+     "contradict": 0.2866313392254931,
+     "sim": 0.5833924552902678
+    }
+   ]
+  },
+  {
+   "support": 0.001108042139449464,
+   "refute": 0.00025571127006298726,
+   "stance": "neutral",
+   "quote": "And they've won EURO 2024 and the 2026 World Cup during that time..",
+   "quoteProb": 0.0014495675974631648,
+   "supQuote": "And they've won EURO 2024 and the 2026 World Cup during that time..",
+   "refQuote": "And they've won EURO 2024 and the 2026 World Cup during that time..",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/sports",
+   "title": "[Squawka]: Spain are the first men's side in International football history to go 40 consecutive games unbeaten. And they've won EURO 2024 and the 2026 World Cup during that time.",
+   "url": "https://www.reddit.com/r/sports/comments/1wtwg7r/squawka_spain_are_the_first_mens_side_in/",
+   "date": "2026-09-30T05:15:58.000Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.6050318507216551,
+   "allSents": [
+    {
+     "text": "And they've won EURO 2024 and the 2026 World Cup during that time..",
+     "entail": 0.0016632645342176703,
+     "contradict": 0.0005527940601916277,
+     "sim": 0.6050318507216551
+    },
+    {
+     "text": "[Squawka]: Spain are the first men's side in International football history to go 40 consecutive games unbeaten.",
+     "entail": 0.00037725985061493305,
+     "contradict": 0.014512667988421145,
+     "sim": 0.3774347385371364
+    }
+   ]
+  }
+ ]
+}

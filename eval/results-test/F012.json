@@ -1,0 +1,1729 @@
+{
+ "id": "F012",
+ "claim": "Did Lewis Hamilton win the 2023 Formula 1 world championship?",
+ "label": false,
+ "cat": "sports",
+ "type": "near-miss",
+ "ms": 54385,
+ "verdict": "MOSTLY_FALSE",
+ "truth_score": 31,
+ "confidence": 25,
+ "counts": {
+  "read": 16,
+  "words": 11553,
+  "sentences": 120,
+  "supports": 0,
+  "refutes": 3,
+  "neutral": 38
+ },
+ "statement": "Lewis Hamilton won the 2023 Formula 1 world championship",
+ "units": [
+  {
+   "support": 0.0010965618560095161,
+   "refute": 0.3688015611345817,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton and Ferrari could actually be favourites to win the United States Grand Prix",
+   "quoteProb": 0.4875177032449218,
+   "supQuote": "Article continues under videoF1 HEADLINES: Lewis Hamilton 'power struggle' claim as Ferrari plan 2027 changeUnited States Grand Prix favouritesOfficially, according to bookies, Hamilton is fifth favourite to win at the Circuit of the Americas.",
+   "refQuote": "Lewis Hamilton and Ferrari could actually be favourites to win the United States Grand Prix",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "GPFans",
+   "title": "Lewis Hamilton and Ferrari could actually be favourites to win the United States Grand Prix",
+   "url": "https://www.gpfans.com/en/f1-news/1091812/f1-lewis-hamilton-ferrari-favourites-united-states-grand-prix-cota-2026/",
+   "date": "Wed, 21 Oct 2026 20:32:00 GMT",
+   "words": 860,
+   "maxSim": 0.5730572372560361,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton and Ferrari could actually be favourites to win the United States Grand Prix",
+     "entail": 0.000579256607092825,
+     "contradict": 0.955559590617847,
+     "sim": 0.5730572372560361
+    },
+    {
+     "text": "Article continues under videoF1 HEADLINES: Lewis Hamilton 'power struggle' claim as Ferrari plan 2027 changeUnited States Grand Prix favouritesOfficially, according to bookies, Hamilton is fifth favourite to win at the Circuit of the Americas.",
+     "entail": 0.001754507577382722,
+     "contradict": 0.026804653468954165,
+     "sim": 0.5616149791104366
+    },
+    {
+     "text": "Now the previous three tracks have been on the F1 calendar since Hamilton debuted in 2007, Austin is a little different.",
+     "entail": 0.0014236719488759256,
+     "contradict": 0.2481899493644307,
+     "sim": 0.3579629400311697
+    }
+   ]
+  },
+  {
+   "support": 0.0001617696859857237,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton’s best helmets through the years.",
+   "quoteProb": 0.00021569291464763163,
+   "supQuote": "Lewis Hamilton’s best helmets through the years.",
+   "refQuote": "Lewis Hamilton’s best helmets through the years.",
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Formula 1",
+   "title": "Lewis Hamilton’s best helmets through the years",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTS1FSFk2TTl6Sk1NX1ZtaXQ5VG82R2pBcTRNMjZveVQ5QzFnU2owQUVoSUl0aEJWcVpMaGpyX0JuUkE4TGJZaXdKLXhmMmhmNVo5S3BoSWlMWlFIMG5FQjBYNVdtU2huMHFkekFORG5Ec2NzcC1kemw5M0xfVGZXNHRCVGNieDBTLV9hYmdUcVczQlpuTGo5STl0ZmJWQWlXQW0xZmh0dm1yMkdVT25RSzV3?oc=5",
+   "date": "Wed, 07 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3930197999935937,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton’s best helmets through the years.",
+     "entail": 0.0008115747414192488,
+     "contradict": 0.15624373269545236,
+     "sim": 0.3930197999935937
+    }
+   ]
+  },
+  {
+   "support": 0.002089569715950584,
+   "refute": 0.031147415471365764,
+   "stance": "neutral",
+   "quote": "44) Lewis Hamilton used to win a Formula 1 title.",
+   "quoteProb": 0.041529887295154354,
+   "supQuote": "44) Lewis Hamilton used to win a Formula 1 title.",
+   "refQuote": "44) Lewis Hamilton used to win a Formula 1 title.",
+   "read": false,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Beyond the Flag",
+   "title": "The other number (not No. 44) Lewis Hamilton used to win a Formula 1 title",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY0VsLVBJUW9aMGZNNGtBcEE2Z0RwcTc5WmNLZGlock1ydXlCdWtiMEZfaXJiNmg4LUFvSVB3ak9saElGR2xUOWVSNk9TY1lXV1J3aTdNRkh0amNlT1FRWHJCb20zT1BSdGV3QURWMzFuZUhwMU1GMGNZS2RwTktvUnZ2b2k1YkRQc2lwMUV1ODRaNlpwaENhVXAtOUpuenU3ZHZz?oc=5",
+   "date": "Fri, 12 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6856650507411689,
+   "allSents": [
+    {
+     "text": "44) Lewis Hamilton used to win a Formula 1 title.",
+     "entail": 0.002786092954600778,
+     "contradict": 0.04689727216202322,
+     "sim": 0.6856650507411689
+    }
+   ]
+  },
+  {
+   "support": 0.0003118730345051944,
+   "refute": 0.005162931937850904,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton Delivers Long-Awaited First F1 Win With Ferrari.",
+   "quoteProb": 0.006883909250467871,
+   "supQuote": "Lewis Hamilton Delivers Long-Awaited First F1 Win With Ferrari.",
+   "refQuote": "Lewis Hamilton Delivers Long-Awaited First F1 Win With Ferrari.",
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Front Office Sports",
+   "title": "Lewis Hamilton Delivers Long-Awaited First F1 Win With Ferrari",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaE5HM3E4Q3hSTTlXUEhSdUU1dzZuRHM1YUVnd3k5aGZvQ19HRi0tMjRraE8wRHRuQnJXcVFGX0RQN18zSjlPcnNpMVNfSkVfS3NZRm04ZmhVNnlnNnVFVGY3dkZqdWxBR0YwTEpMV3VmTXY4TEwwSmxkaElhUmUtWXk4LTliNFVFUVNoNHBOb0FfdkdZUHFZdA?oc=5",
+   "date": "Sun, 14 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6209850958701084,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton Delivers Long-Awaited First F1 Win With Ferrari.",
+     "entail": 0.00045341902570657884,
+     "contradict": 0.01027525332761505,
+     "sim": 0.6209850958701084
+    }
+   ]
+  },
+  {
+   "support": 0.0016425837933972595,
+   "refute": 0.054160120553992365,
+   "stance": "neutral",
+   "quote": "Hamilton is 124 points behind with a maximum 100 to win after Mexico, and Russell is 123 off the lead.The Italian replaced Hamilton at Mercedes, and the Briton spoke warmly of his admiration for what ​the \"little kid\" he recalled standing at the back of the garage had achieved.\"I ⁠think it's really, really great to see.",
+   "quoteProb": 0.06395523656437654,
+   "supQuote": "So, it's ⁠very, very special,\" said Hamilton.The Briton, who won in Spain this year ​to become Formula One's oldest winner ‌since Australian Jack Brabham in 1970, suggested age was all in the mind.\"I ice bath a ⁠lot.",
+   "refQuote": "Hamilton is 124 points behind with a maximum 100 to win after Mexico, and Russell is 123 off the lead.The Italian replaced Hamilton at Mercedes, and the Briton spoke warmly of his admiration for what ​the \"little kid\" he recalled standing at the back of the garage had achieved.\"I ⁠think it's really, really great to see.",
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Star",
+   "title": "Motor racing-Hamilton recalls Schumacher after first Ferrari pole, hails Antonelli",
+   "url": "https://www.thestar.com.my/sport/motorsport/2026/11/01/motor-racing-hamilton-recalls-schumacher-after-first-ferrari-pole-hails-antonelli",
+   "date": "Sat, 31 Oct 2026 07:00:00 GMT",
+   "words": 440,
+   "maxSim": 0.47945032179266245,
+   "allSents": [
+    {
+     "text": "So, it's ⁠very, very special,\" said Hamilton.The Briton, who won in Spain this year ​to become Formula One's oldest winner ‌since Australian Jack Brabham in 1970, suggested age was all in the mind.\"I ice bath a ⁠lot.",
+     "entail": 0.004173958862049419,
+     "contradict": 0.07907000200532523,
+     "sim": 0.47945032179266245
+    },
+    {
+     "text": "Hamilton is 124 points behind with a maximum 100 to win after Mexico, and Russell is 123 off the lead.The Italian replaced Hamilton at Mercedes, and the Briton spoke warmly of his admiration for what ​the \"little kid\" he recalled standing at the back of the garage had achieved.\"I ⁠think it's really, really great to see.",
+     "entail": 0.00037631624364667187,
+     "contradict": 0.9751018419234888,
+     "sim": 0.43967647905521895
+    },
+    {
+     "text": "Motor racing-Hamilton recalls Schumacher after first Ferrari pole, hails Antonelli",
+     "entail": 0.000209435008062324,
+     "contradict": 0.9736722141137777,
+     "sim": 0.42763340233922237
+    },
+    {
+     "text": "These guys keep me ​going, and so I hope they're happy with that today, and I hope that I can deliver for them tomorrow.\"Sunday looks set to crown Mercedes' Kimi Antonelli as the youngest ever champion, at 20 years old.Antonelli starts fourth and needs ⁠only finish in the top nine to take the title, and not even that if Hamilton or Mercedes' George Russell fails to win.",
+     "entail": 0.0002972714180305646,
+     "contradict": 0.9773423027665967,
+     "sim": 0.3668398626306637
+    }
+   ]
+  },
+  {
+   "support": 0.0003708398517427633,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "This is absolutely not the end of my Formula 1 career.\"It's not the first time in Ocon's career that he's been left without a seat.",
+   "quoteProb": 0.0004530702523952274,
+   "supQuote": "This is absolutely not the end of my Formula 1 career.\"It's not the first time in Ocon's career that he's been left without a seat.",
+   "refQuote": "This is absolutely not the end of my Formula 1 career.\"It's not the first time in Ocon's career that he's been left without a seat.",
+   "read": true,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "Esteban Ocon: Haas driver to leave team at end of 2026 F1 season after two years with American-owned squad",
+   "url": "https://www.skysports.com/f1/news/13593556/esteban-ocon-haas-driver-to-leave-team-at-end-of-2026-f1-season-after-two-years-with-american-owned-squad",
+   "date": "Tue, 16 Dec 2025 08:00:00 GMT",
+   "words": 903,
+   "maxSim": 0.39367648379611003,
+   "allSents": [
+    {
+     "text": "This is absolutely not the end of my Formula 1 career.\"It's not the first time in Ocon's career that he's been left without a seat.",
+     "entail": 0.001692789715329969,
+     "contradict": 0.3765388780005655,
+     "sim": 0.39367648379611003
+    },
+    {
+     "text": "Esteban Ocon will leave Haas at the end of the 2026 Formula 1 season, both driver and team have confirmed.",
+     "entail": 0.0012103059885446537,
+     "contradict": 0.008278559629109268,
+     "sim": 0.33590168753699157
+    }
+   ]
+  },
+  {
+   "support": 0.0006083641085862318,
+   "refute": 0.026381499090776903,
+   "stance": "neutral",
+   "quote": "Nov 8 (Reuters) - List of Formula One constructors' champions after Mercedes clinched the 2026 title ‌at the Sao Paulo Grand Prix in Brazil on Sunday: ...",
+   "quoteProb": 0.03517533212103587,
+   "supQuote": "Nov 8 (Reuters) - List of Formula One constructors' champions after Mercedes clinched the 2026 title ‌at the Sao Paulo Grand Prix in Brazil on Sunday: ...",
+   "refQuote": "Nov 8 (Reuters) - List of Formula One constructors' champions after Mercedes clinched the 2026 title ‌at the Sao Paulo Grand Prix in Brazil on Sunday: ...",
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "List of Formula One constructors' champions",
+   "url": "https://www.reuters.com/sports/formula1/list-formula-one-constructors-champions-2026-11-08/",
+   "date": "Sun, 08 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4555289367950017,
+   "allSents": [
+    {
+     "text": "Nov 8 (Reuters) - List of Formula One constructors' champions after Mercedes clinched the 2026 title ‌at the Sao Paulo Grand Prix in Brazil on Sunday: ...",
+     "entail": 0.0018254046901110088,
+     "contradict": 0.29701422525526616,
+     "sim": 0.4555289367950017
+    }
+   ]
+  },
+  {
+   "support": 0.000429950908869101,
+   "refute": 0.019167981663067372,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton’s mentality singled out in hunt for eighth world title.",
+   "quoteProb": 0.02555730888408983,
+   "supQuote": "Lewis Hamilton’s mentality singled out in hunt for eighth world title.",
+   "refQuote": "Lewis Hamilton’s mentality singled out in hunt for eighth world title.",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "GPblog",
+   "title": "Lewis Hamilton’s mentality singled out in hunt for eighth world title",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSG52cnU3TjYzTE9lWUV2Q1IwSHE4dlJ6S0twRHFfbTNLUkdzRDZHYnF6Umo2bmZmWnRxTnlkTktaX2gyODBnM3d0U2h2Y2VLdmYzNzA0aXlUZXUtaVZyYTlUdFRhMlVvMFZTQkRROFFoZWRqWldJdUtXVHdFeHdSc3VEajMzMzB1dm9HckhmWmE1blBWdXVwNTJ1R05OaHdP?oc=5",
+   "date": "Wed, 25 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.48145287608757714,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton’s mentality singled out in hunt for eighth world title.",
+     "entail": 0.0011057623433613011,
+     "contradict": 0.12476539998388927,
+     "sim": 0.48145287608757714
+    }
+   ]
+  },
+  {
+   "support": 0.00010094880963283333,
+   "refute": 0.2169466842341621,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton enjoys Mexico City Grand Prix pole as Kimi Antonelli aims to clinch title.",
+   "quoteProb": 0.2892622456455495,
+   "supQuote": "Lewis Hamilton enjoys Mexico City Grand Prix pole as Kimi Antonelli aims to clinch title.",
+   "refQuote": "Lewis Hamilton enjoys Mexico City Grand Prix pole as Kimi Antonelli aims to clinch title.",
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Lewis Hamilton enjoys Mexico City Grand Prix pole as Kimi Antonelli aims to clinch title",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtZzJqZU5TS1pULUZKQ3ZNaGx5THB6SjNsTE41QUpqdktEc0gzSFJpMC1wMFRfRTBFdzFRQnB6bzdocW1aN0pLQnVhazhKVXowdmQwTkxhMU5kbjVaUTlGaFlpSm1uX0o0?oc=5",
+   "date": "Sun, 01 Nov 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5082145227591863,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton enjoys Mexico City Grand Prix pole as Kimi Antonelli aims to clinch title.",
+     "entail": 0.0002262543643500188,
+     "contradict": 0.9837232122261641,
+     "sim": 0.5082145227591863
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "New York Post",
+   "title": "Lewis Hamilton doesn’t think billionaires should exist? That’s pretty rich from an F1 driver boyfriend of Kim Kardashian",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeTUwemNKV3c1QXJuU3lCLTVzd1Y0OWFzYmp4dGE4UVl1aXdHYXFPMXlSTzJtTGJfNXRRdXJOYjZmQzMwT3hDX3cwZENxMEZ6aHM5NXp4aHBiSDFHT1dNWU9RX0M4Sk5zNDNEQTFBSEpBbGU2YWpfUUx2bVk5dDFpVXJIeEI0aDlGQk1NMGU4LXZzTW1UNG81UXV6Zi0yYzZpa2o3X1hwekp3dmVrNkxIRU9vLW0tSVZ0OXl2ZWJPMzY2cDh0Q3psTQ?oc=5",
+   "date": "Mon, 08 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36193587004741823,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton doesn’t think billionaires should exist?",
+     "entail": 0.0006080122205541961,
+     "contradict": 0.977938234878691,
+     "sim": 0.36193587004741823
+    }
+   ]
+  },
+  {
+   "support": 0.0002846109596914056,
+   "refute": 0.07430307310795854,
+   "stance": "neutral",
+   "quote": "From an emotional comeback to a dramatic final lap – Lewis Hamilton's best Silverstone wins ranked by you.",
+   "quoteProb": 0.09907076414394472,
+   "supQuote": "From an emotional comeback to a dramatic final lap – Lewis Hamilton's best Silverstone wins ranked by you.",
+   "refQuote": "From an emotional comeback to a dramatic final lap – Lewis Hamilton's best Silverstone wins ranked by you.",
+   "read": false,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Formula 1",
+   "title": "From an emotional comeback to a dramatic final lap – Lewis Hamilton's best Silverstone wins ranked by you",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPR1RtSmpkaUQycHB1OHlHSG9xMFNlNUdNNU5zZ1dxenBER0ZzU3ZmWU5FYjRtaGhVNGxwUUtHZWRrSG5nSVpiMUdUQ2laRDZTbVFNczlUVnktVENHaWRJVDFFZW44WTBRMXp6NktLRDhFVDdxMHdtX25oSEdGWVhiWkRrSUFTZW5abUN1ZGtHa3lWQ1VZZzhuQjA0dXRsQWxfRHF2U0dFWEl2ck5iazd6aExQaWI1TlNSWkpVeTlFV2JhVk81SlRWQmM2R2RjWE1CalJBLWkyNGdtME1yN29Ya0ZwMDRuLUJyYWQ5ZzI1Q0hUMGxO?oc=5",
+   "date": "Wed, 01 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4917464249032446,
+   "allSents": [
+    {
+     "text": "From an emotional comeback to a dramatic final lap – Lewis Hamilton's best Silverstone wins ranked by you.",
+     "entail": 0.000692677571031687,
+     "contradict": 0.4142538012627765,
+     "sim": 0.4917464249032446
+    }
+   ]
+  },
+  {
+   "support": 0.00013556664038903504,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "All-time F1 drivers' and constructors' championship winners.",
+   "quoteProb": 0.0001807555205187134,
+   "supQuote": "All-time F1 drivers' and constructors' championship winners.",
+   "refQuote": "All-time F1 drivers' and constructors' championship winners.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "All-time F1 drivers' and constructors' championship winners",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeUtoVloxNnFMNS1jTzN1NnViMjNUN1htODQ0aXdZcUtsTkJTaElXWnU1TU1ZeTdhOUNEVmJuTEJjcGlWcjNSSWg4ZmFhQk1mN0k2aEh2ZWtlX3c2WV9ERTQ4U3NEWVpMdjNEWl9KaFdVZ1FkeDh2VkVEeTR0ZDkwNU56Sm1LRXhyMG9LVDNZbDdFMHNidlJ4VGRB?oc=5",
+   "date": "Sun, 08 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3999876158919104,
+   "allSents": [
+    {
+     "text": "All-time F1 drivers' and constructors' championship winners.",
+     "entail": 0.0006327226788759562,
+     "contradict": 0.0026977324210713054,
+     "sim": 0.3999876158919104
+    }
+   ]
+  },
+  {
+   "support": 0.0008586611737489556,
+   "refute": 0.08490062978561987,
+   "stance": "neutral",
+   "quote": "Kimi Antonelli has been confirmed as Formula 1's 2026 world champion, sealing the title with a third-place finish at the Mexico City Grand Prix.",
+   "quoteProb": 0.10229925214250402,
+   "supQuote": "After sweeping European karting titles, he dominated Italian and ADAC Formula 4 in 2022 before Mercedes made the unconventional call to skip him past Formula 3 entirely, fast-tracking him into Formula 2 for 2024.",
+   "refQuote": "Kimi Antonelli has been confirmed as Formula 1's 2026 world champion, sealing the title with a third-place finish at the Mexico City Grand Prix.",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "RacingNews365",
+   "title": "Kimi Antonelli smashes F1 record as youngest world champion",
+   "url": "https://racingnews365.com/breaking-kimi-antonelli-smashes-f1-record-as-youngest-world-champion",
+   "date": "Tue, 03 Nov 2026 08:00:00 GMT",
+   "words": 370,
+   "maxSim": 0.5524606886065142,
+   "allSents": [
+    {
+     "text": "Max Verstappen won in Mexico City, with Lewis Hamilton second and Antonelli completing the podium four seconds back.",
+     "entail": 0.0004293221627728707,
+     "contradict": 0.054024235341789954,
+     "sim": 0.5524606886065142
+    },
+    {
+     "text": "Kimi Antonelli has been confirmed as Formula 1's 2026 world champion, sealing the title with a third-place finish at the Mexico City Grand Prix.",
+     "entail": 0.00020899445411424168,
+     "contradict": 0.29849199745028954,
+     "sim": 0.5228160751541161
+    },
+    {
+     "text": "After sweeping European karting titles, he dominated Italian and ADAC Formula 4 in 2022 before Mercedes made the unconventional call to skip him past Formula 3 entirely, fast-tracking him into Formula 2 for 2024.",
+     "entail": 0.0023800811953233747,
+     "contradict": 0.2957078892848817,
+     "sim": 0.45317946246959273
+    },
+    {
+     "text": "It sealed Antonelli's place in F1 history as the youngest world champion, breaking Sebastian Vettel's record.",
+     "entail": 0.0004444336789942326,
+     "contradict": 0.9445702614915908,
+     "sim": 0.37662730424346436
+    },
+    {
+     "text": "Kimi Antonelli smashes F1 record as youngest world champion",
+     "entail": 0.00031594086894596213,
+     "contradict": 0.9860727936372474,
+     "sim": 0.3513583475595199
+    }
+   ]
+  },
+  {
+   "support": 0.00017149941575793102,
+   "refute": 0.06113957693728716,
+   "stance": "neutral",
+   "quote": "Kimi Antonelli Wins 2026 Formula 1 Qatar Grand Prix.",
+   "quoteProb": 0.06379388981548932,
+   "supQuote": "Kimi Antonelli wins the 2026 Formula 1 Qatar Grand Prix, finishing ahead of Mercedes teammate George Russell and McLaren's Oscar Piastri.",
+   "refQuote": "Kimi Antonelli Wins 2026 Formula 1 Qatar Grand Prix.",
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Tempo.co English",
+   "title": "Kimi Antonelli Wins 2026 Formula 1 Qatar Grand Prix",
+   "url": "https://en.tempo.co/read/2124668/kimi-antonelli-wins-2026-formula-1-qatar-grand-prix",
+   "date": "Sat, 03 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.48389685359191914,
+   "allSents": [
+    {
+     "text": "Kimi Antonelli Wins 2026 Formula 1 Qatar Grand Prix.",
+     "entail": 0.00016283383893107712,
+     "contradict": 0.29951657818511335,
+     "sim": 0.48389685359191914
+    },
+    {
+     "text": "Kimi Antonelli wins the 2026 Formula 1 Qatar Grand Prix, finishing ahead of Mercedes teammate George Russell and McLaren's Oscar Piastri.",
+     "entail": 0.00040401654315480557,
+     "contradict": 0.2988137381136884,
+     "sim": 0.4733877444575009
+    }
+   ]
+  },
+  {
+   "support": 0.0003104171655536927,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "All the ex-Formula 1 drivers taking part in the 2026 Le Mans 24 Hours.",
+   "quoteProb": 0.00041388955407159033,
+   "supQuote": "All the ex-Formula 1 drivers taking part in the 2026 Le Mans 24 Hours.",
+   "refQuote": "All the ex-Formula 1 drivers taking part in the 2026 Le Mans 24 Hours.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Formula 1",
+   "title": "All the ex-Formula 1 drivers taking part in the 2026 Le Mans 24 Hours",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNVN6WXNvcGxjbnRQN0FVazl3aHhWT1J2SndISE9EdXRwYW9yWEk2QnpWMzVacDdoSzdZc3hnbUJ6S2IyeTB6bXQ0VThpYU9nS3ZiM05lS1VYQWhTYzU0eGZGRnVBQ2VoZXM5Wmh5Q1VRMzB4Q3pLOVlPd3dfXzlxSGE2M0V1RlcxNUZqTU1OT0tkSTVDaHd0TGNDbmoxTjl3ZV9RVjRxLXp3SXpMQW5LX0hYSW93VEx0ejIzZXdpdDZxaFRLSE04UW9WMklBWmdx?oc=5",
+   "date": "Fri, 12 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.39941163295522364,
+   "allSents": [
+    {
+     "text": "All the ex-Formula 1 drivers taking part in the 2026 Le Mans 24 Hours.",
+     "entail": 0.0014571870476195088,
+     "contradict": 0.026656317854325023,
+     "sim": 0.39941163295522364
+    }
+   ]
+  },
+  {
+   "support": 0.0004197041788633232,
+   "refute": 0.006489218508141558,
+   "stance": "neutral",
+   "quote": "Why one statistic suggests Hamilton's F1 title fight is far from over.",
+   "quoteProb": 0.008652291344188745,
+   "supQuote": "Why one statistic suggests Hamilton's F1 title fight is far from over.",
+   "refQuote": "Why one statistic suggests Hamilton's F1 title fight is far from over.",
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "GPblog",
+   "title": "Why one statistic suggests Hamilton's F1 title fight is far from over",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRFhMSFdBeXNwcXZBbEZ3cS0xcklrd09Yb3FNNVBwYWVWcUFjc1JyVUx1bkxwQTFydnZIcXIwanVxQ0FETjdBanBMeGF0S28zeFNBcWhCZlVYeE8wWXFFMUpCOGMwdmthbjZ5blFWOHJxbHQxdHViQVVTS3lDQUZmcVp0UU85TlBkRENHalZpRmc4Q1NrMUJySWRJaTg?oc=5",
+   "date": "Sat, 15 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.47136614832138574,
+   "allSents": [
+    {
+     "text": "Why one statistic suggests Hamilton's F1 title fight is far from over.",
+     "entail": 0.0011429442282199836,
+     "contradict": 0.05053303562914676,
+     "sim": 0.47136614832138574
+    }
+   ]
+  },
+  {
+   "support": 0.00003949711353871711,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Brazilian star Neymar echoes Hamilton's emotional phrase after FIFA World Cup return.",
+   "quoteProb": 0.00005266281805162281,
+   "supQuote": "Brazilian star Neymar echoes Hamilton's emotional phrase after FIFA World Cup return.",
+   "refQuote": "Brazilian star Neymar echoes Hamilton's emotional phrase after FIFA World Cup return.",
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "GPblog",
+   "title": "Brazilian star Neymar echoes Hamilton's emotional phrase after FIFA World Cup return",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZmV1V1BmYkZsRFZrMzlIdmVoTi0tTHFlWnVJNlJFN2x2OTBqNmlpd1NRdllvMFV0V29uc0dIMGpNNXpkVUlRak8tRlgtV2ZnZmxKN1dYM2hTNEpjazVMS2lzc0xBLXh6M0pnOEZPbVJUaExuWTFVbTZqVEhmQmw2NVNGTEJia1J2NEstZ2dnT3dKVHQxTXBsS0tnYVAtTGYzYmhhNXFvcnBfRF9TVmhXNlp5dVNueGVG?oc=5",
+   "date": "Thu, 25 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.35940236924979985,
+   "allSents": [
+    {
+     "text": "Brazilian star Neymar echoes Hamilton's emotional phrase after FIFA World Cup return.",
+     "entail": 0.00031029042361185085,
+     "contradict": 0.9697871914946463,
+     "sim": 0.35940236924979985
+    }
+   ]
+  },
+  {
+   "support": 0.00016879958595864033,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Hamilton's return to form delights former F1 champion: 'I was called too old as well'.",
+   "quoteProb": 0.00022506611461152045,
+   "supQuote": "Hamilton's return to form delights former F1 champion: 'I was called too old as well'.",
+   "refQuote": "Hamilton's return to form delights former F1 champion: 'I was called too old as well'.",
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "GPblog",
+   "title": "Hamilton's return to form delights former F1 champion: 'I was called too old as well'",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQanJFcVM2YUNaOXpmVGJHa25NUjRRa18zaFZXOHE3dkhPa3pXZk5WSHhJcW40eGRFMHFPTFVxUFF0NWZKOTFaeU9RLXZxU0trYnFPcUdTVW5RN2VSb2tyOHVrVERWTmk5NEZOYXIyLTU2RUJzSlYweUdoMzhSZmM0UzRuM19XbzlBei1hTDlWcjBzaDdMdkhWclRiVVdRY2tWNnlRQnZIQzNNMTdldEtkem13?oc=5",
+   "date": "Tue, 04 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41710781907046274,
+   "allSents": [
+    {
+     "text": "Hamilton's return to form delights former F1 champion: 'I was called too old as well'.",
+     "entail": 0.0006726548298763471,
+     "contradict": 0.01857567403347668,
+     "sim": 0.41710781907046274
+    }
+   ]
+  },
+  {
+   "support": 0.0001502106571942013,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton shares highlights of time spent on his passion.",
+   "quoteProb": 0.00020028087625893507,
+   "supQuote": "Lewis Hamilton shares highlights of time spent on his passion.",
+   "refQuote": "Lewis Hamilton shares highlights of time spent on his passion.",
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "GPblog",
+   "title": "Lewis Hamilton shares highlights of time spent on his passion",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHlHSE8wS3Q0dDM4NzhQeXFrS0NlZE9WU2VCQW1rMVlFM0EyUkhvUDJFa1liZTk5cUF1bHFXb25xWGJUNHNTNUs1cWtRbFo0WHp6TjNNcm1BaFZkZW84dTh1ZXIydHZpbWtLTk16TFdHU2FXT1hncUNFZW1na2hqRWFvaWJhVl9zX1JRQVpOMVM4clJQUm5N?oc=5",
+   "date": "Sat, 04 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.38810600190550026,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton shares highlights of time spent on his passion.",
+     "entail": 0.0007956132973303285,
+     "contradict": 0.2841102969704449,
+     "sim": 0.38810600190550026
+    }
+   ]
+  },
+  {
+   "support": 0.0020319377450373683,
+   "refute": 0.45390540726713363,
+   "stance": "refutes",
+   "quote": "Lewis Hamilton Wins 7th F1 Driver's Championship to Equal Michael Schumacher's Record",
+   "quoteProb": 0.6033147313644586,
+   "supQuote": "Lewis Hamilton Wins 7th F1 Driver's Championship to Equal Michael Schumacher's Record",
+   "refQuote": "Lewis Hamilton Wins 7th F1 Driver's Championship to Equal Michael Schumacher's Record",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Lewis Hamilton Wins 7th F1 Driver's Championship to Equal Michael Schumacher's Record",
+   "url": "https://www.news18.com/news/sports/formula-one-lewis-hamilton-7-world-championship-f1-mercedes-turkish-gp-michael-schumacher-3082670.html",
+   "date": "Sun, 15 Nov 2020 05:27:00 GMT",
+   "words": 626,
+   "maxSim": 0.6122064823462313,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton Wins 7th F1 Driver's Championship to Equal Michael Schumacher's Record",
+     "entail": 0.0027460605897172996,
+     "contradict": 0.9416665723235238,
+     "sim": 0.6122064823462313
+    },
+    {
+     "text": "I want to also thank ‘Team LH’ for sticking with me, and my family.\"Hamilton, who sealed his first title in 2008, added to his unprecedented roster of records — most wins with 94, most pole positions (97), most podium finishes (163) and most consecutive points finishes (47).He added: “We dreamed of this when I was young.“I remember watching Michael win those world championships.",
+     "entail": 0.0003666743834408831,
+     "contradict": 0.0027507669063335763,
+     "sim": 0.46550891941363826
+    },
+    {
+     "text": "Physically, I’m in great shape.\"Blew away rivalsHe lapped his team-mate and only remaining title rival Valtteri Bottas, who finished 14th after a desultory outing, to claim his 10th victory in 14 races of a season delayed by the coronavirus pandemic.Hamilton came home over half a minute clear of Racing Point’s Sergio Perez.",
+     "entail": 0.0019883042557271875,
+     "contradict": 0.09930451915323815,
+     "sim": 0.43715159095548645
+    },
+    {
+     "text": "This is way beyond my dreams.\"“That’s for all the kids out there that believe in the impossible,\" said an emotional Hamilton on Mercedes’ team radio.",
+     "entail": 0.0003629448319863038,
+     "contradict": 0.1552211535572044,
+     "sim": 0.34473017994809924
+    }
+   ]
+  },
+  {
+   "support": 0.0005132534809544114,
+   "refute": 0.2531970635761577,
+   "stance": "neutral",
+   "quote": "And that's Lewis all over.\"While Schumacher perhaps lacked Hamilton's innate talent, he is widely considered to have raised the bar in terms of his preparation, fitness and dedication away from the circuit.Much like Schumacher during his latter Mercedes years at the twilight of his career, Hamilton's abilities now appear to be diminishing.His first season with Ferrari did not yield a single podium or race win.",
+   "quoteProb": 0.33092258337953656,
+   "supQuote": "While Hamilton claimed six world titles with the Silver Arrows, Vowles didn't witness Schumacher at the peak of his powers.Nevertheless, he feels he saw sufficient evidence to declare Hamilton the more naturally gifted driver.",
+   "refQuote": "And that's Lewis all over.\"While Schumacher perhaps lacked Hamilton's innate talent, he is widely considered to have raised the bar in terms of his preparation, fitness and dedication away from the circuit.Much like Schumacher during his latter Mercedes years at the twilight of his career, Hamilton's abilities now appear to be diminishing.His first season with Ferrari did not yield a single podium or race win.",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "'I worked with Lewis Hamilton and Michael Schumacher - it's clear who's more talented'",
+   "url": "https://www.express.co.uk/sport/f1-autosport/2269866/Lewis-Hamilton-Michael-Schumacher-F1-news",
+   "date": "Fri, 27 Nov 2026 23:30:00 GMT",
+   "words": 662,
+   "maxSim": 0.5536353183402735,
+   "allSents": [
+    {
+     "text": "And that's Lewis all over.\"While Schumacher perhaps lacked Hamilton's innate talent, he is widely considered to have raised the bar in terms of his preparation, fitness and dedication away from the circuit.Much like Schumacher during his latter Mercedes years at the twilight of his career, Hamilton's abilities now appear to be diminishing.His first season with Ferrari did not yield a single podium or race win.",
+     "entail": 0.0004334347588509788,
+     "contradict": 0.7428932429455071,
+     "sim": 0.5536353183402735
+    },
+    {
+     "text": "That journey we took him on was, 'We'll win Championships together.' Lewis just has oodles of natural talent.Make sure you don't miss the biggest sports news and strongest opinion by making the Daily Express one of your Google preferred sourcesLewis Hamilton has been named superior to Michael Schumacher (Image: Getty)\"And, with him, he's got these tendencies and traits where, when you go out in FP1, he's like an octopus all over the wheel.",
+     "entail": 0.0004858756438620892,
+     "contradict": 0.0068525266435185235,
+     "sim": 0.5496731912053775
+    },
+    {
+     "text": "07:30, Sat, Nov 28, 2026 Lewis Hamilton and Michael Schumacher both drove for Mercedes but not at the same time (Image: Getty)Lewis Hamilton has greater natural talent behind the wheel than Michael Schumacher, according to a man who has worked with both F1 legends.",
+     "entail": 0.00046689771076776303,
+     "contradict": 0.006712890951621752,
+     "sim": 0.5413533786206275
+    },
+    {
+     "text": "Michael Schumacher and Lewis Hamilton are statistically the most successful drivers in F1 history.",
+     "entail": 0.00044997125441202743,
+     "contradict": 0.005679163203434833,
+     "sim": 0.48718343149310217
+    },
+    {
+     "text": "'I worked with Lewis Hamilton and Michael Schumacher - it's clear who's more talented'",
+     "entail": 0.00030030624196810215,
+     "contradict": 0.01622943363163221,
+     "sim": 0.4854328764654293
+    },
+    {
+     "text": "While Hamilton claimed six world titles with the Silver Arrows, Vowles didn't witness Schumacher at the peak of his powers.Nevertheless, he feels he saw sufficient evidence to declare Hamilton the more naturally gifted driver.",
+     "entail": 0.0011064235659545166,
+     "contradict": 0.10021522473451853,
+     "sim": 0.4799325228847944
+    },
+    {
+     "text": "Hamilton and Schumacher are statistically the sport's most decorated drivers, each having claimed seven Drivers' Championships.",
+     "entail": 0.00037209203525160223,
+     "contradict": 0.01081829038379868,
+     "sim": 0.46166515854109524
+    }
+   ]
+  },
+  {
+   "support": 0.0024693293215258313,
+   "refute": 0.2364043572406843,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton delivered a stunning qualifying lap in Mexico City to claim his first pole for Ferrari and the 105th of his career.",
+   "quoteProb": 0.28542167505525856,
+   "supQuote": "Lewis Hamilton Secures Record 105th F1 Pole Position As Ferrari Ends 30-Race Pole Drought At Mexico City Grand Prix 2026.",
+   "refQuote": "Lewis Hamilton delivered a stunning qualifying lap in Mexico City to claim his first pole for Ferrari and the 105th of his career.",
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Lewis Hamilton Secures Record 105th F1 Pole Position As Ferrari Ends 30-Race Pole Drought At Mexico City Grand Prix 2026",
+   "url": "https://www.freepressjournal.in/sports/lewis-hamilton-secures-record-105th-f1-pole-position-as-ferrari-ends-30-race-pole-drought-at-mexico-city-grand-prix-2026",
+   "date": "Sat, 31 Oct 2026 20:07:07 GMT",
+   "words": 0,
+   "maxSim": 0.5389174173529852,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton delivered a stunning qualifying lap in Mexico City to claim his first pole for Ferrari and the 105th of his career.",
+     "entail": 0.0005970167686824501,
+     "contradict": 0.7200501358216563,
+     "sim": 0.5389174173529852
+    },
+    {
+     "text": "Lewis Hamilton Secures Record 105th F1 Pole Position As Ferrari Ends 30-Race Pole Drought At Mexico City Grand Prix 2026.",
+     "entail": 0.005132189808679188,
+     "contradict": 0.2813650768130708,
+     "sim": 0.515270249750637
+    }
+   ]
+  },
+  {
+   "support": 0.000632571734585999,
+   "refute": 0.22879700015651266,
+   "stance": "neutral",
+   "quote": "Article continues under videoREAD MORE: Lewis Hamilton has lost trust with Ferrari and the ending is going to be uglyPhil Prew's F1 CVPrew has been in the F1 game a long time.",
+   "quoteProb": 0.2450697032818393,
+   "supQuote": "During Prew's time at Mercedes, Hamilton won four straight titles between 2017 and 2020.Phil Prew was Lewis Hamilton's race engineer at McLaren from 2007 to 2009Then the bombshell announcement came.",
+   "refQuote": "Article continues under videoREAD MORE: Lewis Hamilton has lost trust with Ferrari and the ending is going to be uglyPhil Prew's F1 CVPrew has been in the F1 game a long time.",
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "gpfans",
+   "title": "Lewis Hamilton ally behind five F1 title wins is now masterminding Max Verstappen comeback",
+   "url": "https://www.gpfans.com/en/f1-news/1091473/f1-lewis-hamilton-max-verstappen-phil-prew-race-engineer-rbpt-mercedes-mclaren/",
+   "date": "Mon, 12 Oct 2026 20:29:00 GMT",
+   "words": 920,
+   "maxSim": 0.6110581433128098,
+   "allSents": [
+    {
+     "text": "During Prew's time at Mercedes, Hamilton won four straight titles between 2017 and 2020.Phil Prew was Lewis Hamilton's race engineer at McLaren from 2007 to 2009Then the bombshell announcement came.",
+     "entail": 0.0007558416641037009,
+     "contradict": 0.2826033284839303,
+     "sim": 0.6110581433128098
+    },
+    {
+     "text": "Lewis Hamilton ally behind five F1 title wins is now masterminding Max Verstappen comeback",
+     "entail": 0.0007741817626431941,
+     "contradict": 0.04608049431861045,
+     "sim": 0.5328501174985646
+    },
+    {
+     "text": "Article continues under videoREAD MORE: Lewis Hamilton has lost trust with Ferrari and the ending is going to be uglyPhil Prew's F1 CVPrew has been in the F1 game a long time.",
+     "entail": 0.0004282828647916985,
+     "contradict": 0.7827278717795437,
+     "sim": 0.5139290826802946
+    }
+   ]
+  },
+  {
+   "support": 0.0007658698509044703,
+   "refute": 0.11051474776477038,
+   "stance": "neutral",
+   "quote": "2 min readUpdated: Nov 2, 2026 09:15 AM IST Mercedes driver Andrea Kimi Antonelli of Italy celebrates with his team after clinching the world championship at the Formula One Mexico Grand Prix in Mexico City, Sunday, Nov.",
+   "quoteProb": 0.11640531542659416,
+   "supQuote": "2 min readUpdated: Nov 2, 2026 09:15 AM IST Mercedes driver Andrea Kimi Antonelli of Italy celebrates with his team after clinching the world championship at the Formula One Mexico Grand Prix in Mexico City, Sunday, Nov.",
+   "refQuote": "2 min readUpdated: Nov 2, 2026 09:15 AM IST Mercedes driver Andrea Kimi Antonelli of Italy celebrates with his team after clinching the world championship at the Formula One Mexico Grand Prix in Mexico City, Sunday, Nov.",
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Indian Express",
+   "title": "Kimi Antonelli becomes youngest-ever Formula 1 world champion",
+   "url": "https://indianexpress.com/article/sports/motor-sport/kimi-antonelli-becomes-youngest-ever-formula-1-world-champion-10946642/",
+   "date": "Tue, 03 Nov 2026 08:00:00 GMT",
+   "words": 399,
+   "maxSim": 0.543441748431081,
+   "allSents": [
+    {
+     "text": "2 min readUpdated: Nov 2, 2026 09:15 AM IST Mercedes driver Andrea Kimi Antonelli of Italy celebrates with his team after clinching the world championship at the Formula One Mexico Grand Prix in Mexico City, Sunday, Nov.",
+     "entail": 0.0014100206092599406,
+     "contradict": 0.2828993842992705,
+     "sim": 0.543441748431081
+    },
+    {
+     "text": "(AP Photo/Fernando Llano) AI Narration Listen 00:00 Italian Kimi Antonelli has become the youngest ever Formula 1 world champion with a third-place finish at the Mexican Grand Prix.",
+     "entail": 0.00012458932500566478,
+     "contradict": 0.9973964724659778,
+     "sim": 0.44792561855059077
+    },
+    {
+     "text": "Kimi Antonelli becomes youngest-ever Formula 1 world champion",
+     "entail": 0.00019894929987234795,
+     "contradict": 0.9947518423642885,
+     "sim": 0.4369699217741668
+    },
+    {
+     "text": "Red Bull’s Max Verstappen finished first while Ferrari’s Lewis Hamilton was second in a race that had been red-flagged and restarted again due to multiple crashes and an agonising 33-minute halt with 25 of the 71 laps remaining.",
+     "entail": 0.0003130275568635622,
+     "contradict": 0.937697892766072,
+     "sim": 0.4355923560380487
+    },
+    {
+     "text": "Leclerc cut turn four and went across the grass as they battled for the lead, with Verstappen then taking second from Hamilton as the Ferrari looped wide.",
+     "entail": 0.00031332607557092707,
+     "contradict": 0.48961093608358414,
+     "sim": 0.36481190397386476
+    },
+    {
+     "text": "“It’s been an incredible season, and to share this podium with Max and Lewis is truly incredible.",
+     "entail": 0.00043729375026256475,
+     "contradict": 0.08818460472363111,
+     "sim": 0.35628888778896806
+    }
+   ]
+  },
+  {
+   "support": 0.0012274659453639328,
+   "refute": 0.3404190018258828,
+   "stance": "neutral",
+   "quote": "Credit: Getty ImagesThe world of Formula One is has seen the arrival of teenage sensation Andrea Kimi Antonelli, who is set to make his debut with Mercedes following Lewis Hamilton’s high-profile move to Ferrari.",
+   "quoteProb": 0.4283791450894297,
+   "supQuote": "“I feel like what he (Hamilton) did really well is starting off well and then keep developing without trying to do too much,” he observed.Who Is Lewis Hamilton's Replacement Kimi Antonelli? | Mercedes' 2025 F1 DriverThe Italian prodigy’s journey to Mercedes was confirmed at the 2023 Italian Grand Prix, just a day after a challenging start in an F1 race weekend that ended in an early crash during first practice at Monza.",
+   "refQuote": "Credit: Getty ImagesThe world of Formula One is has seen the arrival of teenage sensation Andrea Kimi Antonelli, who is set to make his debut with Mercedes following Lewis Hamilton’s high-profile move to Ferrari.",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "\"I am not Hamilton's replacement\": Future F1 star Andrea Kimi Antonelli shuts down Lewis Hamilton successor talk, focused on his own legacy",
+   "url": "https://timesofindia.indiatimes.com/sports/formula-one/news/i-am-not-hamiltons-replacement-future-f1-star-andrea-kimi-antonelli-shuts-down-lewis-hamilton-successor-talk-focused-on-his-own-legacy/articleshow/118374452.cms",
+   "date": "Tue, 03 Nov 2026 08:00:00 GMT",
+   "words": 540,
+   "maxSim": 0.5935753734349809,
+   "allSents": [
+    {
+     "text": "“I feel like what he (Hamilton) did really well is starting off well and then keep developing without trying to do too much,” he observed.Who Is Lewis Hamilton's Replacement Kimi Antonelli? | Mercedes' 2025 F1 DriverThe Italian prodigy’s journey to Mercedes was confirmed at the 2023 Italian Grand Prix, just a day after a challenging start in an F1 race weekend that ended in an early crash during first practice at Monza.",
+     "entail": 0.0017651639666717664,
+     "contradict": 0.06390566178505913,
+     "sim": 0.5935753734349809
+    },
+    {
+     "text": "Credit: Getty ImagesThe world of Formula One is has seen the arrival of teenage sensation Andrea Kimi Antonelli, who is set to make his debut with Mercedes following Lewis Hamilton’s high-profile move to Ferrari.",
+     "entail": 0.00020937213389704746,
+     "contradict": 0.9814830543027422,
+     "sim": 0.5509383213122581
+    },
+    {
+     "text": "“I mean, the Tifosi (Ferrari’s most committed fans) have a really strong passion for Ferrari but I think they’re very excited for the next Italian driver,” he said.Also Read: Lewis Hamilton feels ‘Invigorated’ as he sets to start his exciting Ferrari journey for the new F1 seasonAs the 2025 season approaches, all eyes will be on Antonelli to see if he can live up to the promise and become Italy’s next great Formula One star.",
+     "entail": 0.000535460228199832,
+     "contradict": 0.004441634683137415,
+     "sim": 0.5387522108954825
+    },
+    {
+     "text": "\"I am not Hamilton's replacement\": Future F1 star Andrea Kimi Antonelli shuts down Lewis Hamilton successor talk, focused on his own legacy",
+     "entail": 0.0004107122397603844,
+     "contradict": 0.2627929946443887,
+     "sim": 0.5073751282512086
+    },
+    {
+     "text": "Despite stepping into the seat vacated by the seven-time world champion, Antonelli has been quick to reject the notion that he is Hamilton’s direct “replacement.”",
+     "entail": 0.0010536922711263635,
+     "contradict": 0.07335998451151715,
+     "sim": 0.4554783269554332
+    },
+    {
+     "text": "Instead, the 18-year-old Italian is focused on carving out his own path in the sport.Andrea Kimi Antonelli Dismisses Lewis Hamilton “Replacement” Tag Ahead of F1 DebutWith George Russell as his experienced teammate, Antonelli is stepping into one of the most prestigious teams on the grid.",
+     "entail": 0.0001485432345271541,
+     "contradict": 0.9474528141012428,
+     "sim": 0.4314991861399772
+    },
+    {
+     "text": "At the same time, it’s a great opportunity, it’s a privilege to be where I am today and I just try to make the best of this opportunity,” he added.Hamilton, who had a remarkable rookie season in 2007 by finishing second in the championship, has already shared valuable advice with the young Italian.",
+     "entail": 0.0006647171325429494,
+     "contradict": 0.14758826875763642,
+     "sim": 0.4292750518365889
+    }
+   ]
+  },
+  {
+   "support": 0.0002469859514790856,
+   "refute": 0.0002067727082352216,
+   "stance": "neutral",
+   "quote": "In it, the seven-time Formula One world champion argues that no individual should be allowed to accumulate billions of dollars while poverty and homelessness continue to exist.The renewed attention has been driven not only by what Hamilton said, but also by who he is today.",
+   "quoteProb": 0.00030335920472515513,
+   "supQuote": "In it, the seven-time Formula One world champion argues that no individual should be allowed to accumulate billions of dollars while poverty and homelessness continue to exist.The renewed attention has been driven not only by what Hamilton said, but also by who he is today.",
+   "refQuote": "In it, the seven-time Formula One world champion argues that no individual should be allowed to accumulate billions of dollars while poverty and homelessness continue to exist.The renewed attention has been driven not only by what Hamilton said, but also by who he is today.",
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Lewis Hamilton accused of hypocrisy over ‘billionaires shouldn’t exist’ rant as fans point to his fortune and billionaire girlfriend",
+   "url": "https://timesofindia.indiatimes.com/sports/international-sports/lewis-hamilton-accused-of-hypocrisy-over-billionaires-shouldnt-exist-rant-as-fans-point-to-his-fortune-and-billionaire-girlfriend/articleshow/131583628.cms",
+   "date": "Mon, 08 Jun 2026 07:00:00 GMT",
+   "words": 915,
+   "maxSim": 0.4364091055606199,
+   "allSents": [
+    {
+     "text": "In it, the seven-time Formula One world champion argues that no individual should be allowed to accumulate billions of dollars while poverty and homelessness continue to exist.The renewed attention has been driven not only by what Hamilton said, but also by who he is today.",
+     "entail": 0.0007783624210234267,
+     "contradict": 0.005040438248662469,
+     "sim": 0.4364091055606199
+    },
+    {
+     "text": "According to Celebrity Net Worth, Hamilton's fortune was estimated at roughly $300 million in 2023 when the interview originally aired.",
+     "entail": 0.0004091020969869079,
+     "contradict": 0.011970475323372101,
+     "sim": 0.36661703107862353
+    },
+    {
+     "text": "Lewis Hamilton accused of hypocrisy over ‘billionaires shouldn’t exist’ rant as fans point to his fortune and billionaire girlfriend",
+     "entail": 0.00010957698986633519,
+     "contradict": 0.9793278358555547,
+     "sim": 0.3320717348979312
+    }
+   ]
+  },
+  {
+   "support": 0.006082593062974333,
+   "refute": 0.09569527912026234,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton Secures Record 105th F1 Pole Position As Ferrari Ends 30-Race Pole Drought At Mexico City Grand Prix 2026",
+   "quoteProb": 0.10034672956709066,
+   "supQuote": "Lewis Hamilton Secures Record 105th F1 Pole Position As Ferrari Ends 30-Race Pole Drought At Mexico City Grand Prix 2026",
+   "refQuote": "Lewis Hamilton Secures Record 105th F1 Pole Position As Ferrari Ends 30-Race Pole Drought At Mexico City Grand Prix 2026",
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Lewis Hamilton Secures Record 105th F1 Pole Position As Ferrari Ends 30-Race Pole Drought At Mexico City Grand Prix 2026",
+   "url": "https://www.freepressjournal.in/sports/lewis-hamilton-secures-record-105th-f1-pole-position-as-ferrari-ends-30-race-pole-drought-at-mexico-city-grand-prix-2026",
+   "date": "Sat, 31 Oct 2026 07:00:00 GMT",
+   "words": 836,
+   "maxSim": 0.5317433344079355,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton Secures Record 105th F1 Pole Position As Ferrari Ends 30-Race Pole Drought At Mexico City Grand Prix 2026",
+     "entail": 0.011329600156880911,
+     "contradict": 0.2694032626610911,
+     "sim": 0.5317433344079355
+    },
+    {
+     "text": "Lewis Hamilton Secures Record 105th F1 Pole Position As Ferrari Ends 30-Race Pole Drought At Mexico City Grand Prix 2026 | X / @F1 Mexico City: Upon his arrival at the Mexico City Grand Prix, British driver Lewis Hamilton claimed there has never been a driver like him in the history of motorsport.",
+     "entail": 0.003039547687325567,
+     "contradict": 0.2718265392257822,
+     "sim": 0.5102129659737334
+    },
+    {
+     "text": "Hamilton edged out Mercedes' George Russell and Ferrari teammate Charles Leclerc.“I feel great, that feels good, I am at a loss of words,” Hamilton said.",
+     "entail": 0.0004186762057934408,
+     "contradict": 0.0035323348524496263,
+     "sim": 0.4275212962467505
+    },
+    {
+     "text": "1 driver and won the first race of the year in Australia, but Antonelli has since won nine grands prix.Antonelli can also become the first Italian driver to win the title since Alberto Ascari in 1953. while Mercedes can clinch the constructors' title on Sunday for the first time since 2021.",
+     "entail": 0.0010260494116645677,
+     "contradict": 0.2625776780843361,
+     "sim": 0.4263434425751595
+    },
+    {
+     "text": "I like that number.”Furthermore, at 41 years and some months Hamilton was the fifth oldest driver to secure an F1 pole position and the oldest since Mario Andretti did it in 1982 at age 42.",
+     "entail": 0.0015330663698290361,
+     "contradict": 0.013453482476648458,
+     "sim": 0.38193620347628604
+    },
+    {
+     "text": "But we've really done a good job with the set-up over the weekend.”Kimi Antonelli could become the youngest world champion in F1 history.",
+     "entail": 0.0002891412960025903,
+     "contradict": 0.990714791372473,
+     "sim": 0.34878210777793406
+    },
+    {
+     "text": "The seven-time world champion Hamilton rebounded from a wretched Friday practice to capture pole position on Saturday.",
+     "entail": 0.0006882370109344496,
+     "contradict": 0.036491471803430084,
+     "sim": 0.34086451466242973
+    }
+   ]
+  },
+  {
+   "support": 0.0002734499050045236,
+   "refute": 0.05898472850504484,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton - F1 news, results, standings and career statistics - Ferrari.",
+   "quoteProb": 0.07864630467339312,
+   "supQuote": "Lewis Hamilton - F1 news, results, standings and career statistics - Ferrari.",
+   "refQuote": "Lewis Hamilton - F1 news, results, standings and career statistics - Ferrari.",
+   "read": false,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "RacingNews365",
+   "title": "Lewis Hamilton - F1 news, results, standings and career statistics - Ferrari",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DRGVGU2VFT0ZrTXByOEY3dGtNcmFjNXpCcFNSenI3Mms1TENPdE5yMlRHZFIzcUtYMURLZzc5VDdOOGtreGlSNTg4X0FrcnBGMEpNdnE5eW84VTRz?oc=5",
+   "date": "Mon, 02 Feb 2026 09:23:22 GMT",
+   "words": 0,
+   "maxSim": 0.5962368463156564,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton - F1 news, results, standings and career statistics - Ferrari.",
+     "entail": 0.00043077003166851956,
+     "contradict": 0.1338760417884413,
+     "sim": 0.5962368463156564
+    }
+   ]
+  },
+  {
+   "support": 0.00004936176730779108,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Top 10: The drivers with the highest win percentages in F1 history.",
+   "quoteProb": 0.00006581568974372144,
+   "supQuote": "Top 10: The drivers with the highest win percentages in F1 history.",
+   "refQuote": "Top 10: The drivers with the highest win percentages in F1 history.",
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "PlanetF1",
+   "title": "Top 10: The drivers with the highest win percentages in F1 history",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hSUJyX04yOVpiZ1hOMWRpNU9UNjZBVU92QnZ6UnZOd0wyMmpNSVJzeGZjYUFBZXM2R0NUYllzTmVTSXF0WUVUUzllejRha0NYME9CWVp4T0h4dnhRRDlzT21Gc0tvemxyLXBzOVF4RkZ3MUhCRlE?oc=5",
+   "date": "Sun, 22 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3378674586919952,
+   "allSents": [
+    {
+     "text": "Top 10: The drivers with the highest win percentages in F1 history.",
+     "entail": 0.0006083189156596867,
+     "contradict": 0.018927607301087206,
+     "sim": 0.3378674586919952
+    }
+   ]
+  },
+  {
+   "support": 0.0037947575471058543,
+   "refute": 0.414482430543101,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton has promised the Silverstone crowd he \"won't stop until we get there\" in pursuit of a record eighth world title in Formula 1 ahead of this weekend's British Grand Prix.Hamilton prepares for his 20th home event enjoying a much-improved second season at Ferrari having already won one race - last month's Barcelona-Catalunya Grand Prix - and finished on the podium four times.",
+   "quoteProb": 0.5285973240989121,
+   "supQuote": "Lewis Hamilton has promised the Silverstone crowd he \"won't stop until we get there\" in pursuit of a record eighth world title in Formula 1 ahead of this weekend's British Grand Prix.Hamilton prepares for his 20th home event enjoying a much-improved second season at Ferrari having already won one race - last month's Barcelona-Catalunya Grand Prix - and finished on the podium four times.",
+   "refQuote": "Lewis Hamilton has promised the Silverstone crowd he \"won't stop until we get there\" in pursuit of a record eighth world title in Formula 1 ahead of this weekend's British Grand Prix.Hamilton prepares for his 20th home event enjoying a much-improved second season at Ferrari having already won one race - last month's Barcelona-Catalunya Grand Prix - and finished on the podium four times.",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "Lewis Hamilton: Ferrari driver 'won't stop' in Formula 1 until he wins record eighth world title",
+   "url": "https://www.skysports.com/f1/news/13559728/lewis-hamilton-ferrari-driver-wont-stop-in-formula-1-until-he-wins-record-eighth-world-title",
+   "date": "Fri, 03 Jul 2026 04:49:00 GMT",
+   "words": 1130,
+   "maxSim": 0.7324421224360725,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton: Ferrari driver 'won't stop' in Formula 1 until he wins record eighth world title",
+     "entail": 0.00266408447489091,
+     "contradict": 0.07213774987566775,
+     "sim": 0.7324421224360725
+    },
+    {
+     "text": "Lewis Hamilton has promised the Silverstone crowd he \"won't stop until we get there\" in pursuit of a record eighth world title in Formula 1 ahead of this weekend's British Grand Prix.Hamilton prepares for his 20th home event enjoying a much-improved second season at Ferrari having already won one race - last month's Barcelona-Catalunya Grand Prix - and finished on the podium four times.",
+     "entail": 0.004171648571177502,
+     "contradict": 0.5933758258893571,
+     "sim": 0.6872491704426847
+    },
+    {
+     "text": "Please use Chrome browser for a more accessible video player Lewis Hamilton wins the 2020 British GP on three wheels!",
+     "entail": 0.0004133181590935431,
+     "contradict": 0.29874179462364975,
+     "sim": 0.4765199311988738
+    },
+    {
+     "text": "Please use Chrome browser for a more accessible video player Lewis Hamilton overtakes Sergio Perez and Charles Leclerc at the 2022 British Grand Prix \"Whether or not we can compete with them at this current stage, we are pushing really hard to try and close the gap on those straights.\"If we had the same power as them, we would be battling them every single weekend.",
+     "entail": 0.0018846628236504053,
+     "contradict": 0.011375410646594662,
+     "sim": 0.46897806761306327
+    },
+    {
+     "text": "Mercedes have won pretty much everything, particularly at the beginning, very easily,\" said Hamilton.\"Even when people brought upgrades, they still won and they didn't bring an upgrade so I think they have plenty in their pocket.\"But there is also races we will be able to challenge them.",
+     "entail": 0.0003326910966394729,
+     "contradict": 0.013960961484110038,
+     "sim": 0.45608123832037806
+    },
+    {
+     "text": "That's what we are working towards.\"Can Hamilton claim landmark 10th British GP win on Sunday?Hamilton is comfortably the most-successful driver in British Grand Prix history with nine wins at the blue-riband event - four more than any other - while he has finished in the top four at Silverstone in each of the last 13 seasons.",
+     "entail": 0.0016575729145552032,
+     "contradict": 0.43199772381768636,
+     "sim": 0.41943124003192267
+    },
+    {
+     "text": "That historic first win for Ferrari in Spain raised expectations that the 41-year-old could challenge for a record eighth world title this year.",
+     "entail": 0.0006490497466938844,
+     "contradict": 0.9740149266781699,
+     "sim": 0.4008073903695258
+    }
+   ]
+  },
+  {
+   "support": 0.0004218093203553631,
+   "refute": 0.9029668445050545,
+   "stance": "refutes",
+   "quote": "Lewis Hamilton has conceded the Formula One world ­championship this year is all but out of reach after a bruising Italian Grand Prix. ­Hamilton’s afternoon included a clash with his Ferrari teammate ...",
+   "quoteProb": 0.9697888631154904,
+   "supQuote": "Lewis Hamilton has conceded the Formula One world ­championship this year is all but out of reach after a bruising Italian Grand Prix. ­Hamilton’s afternoon included a clash with his Ferrari teammate ...",
+   "refQuote": "Lewis Hamilton has conceded the Formula One world ­championship this year is all but out of reach after a bruising Italian Grand Prix. ­Hamilton’s afternoon included a clash with his Ferrari teammate ...",
+   "read": false,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Lewis Hamilton rules out world title challenge after Italian Grand Prix setback",
+   "url": "https://www.theguardian.com/sport/2026/sep/06/lewis-hamilton-ferrari-italian-grand-prix-formula-one",
+   "date": "Sun, 06 Sep 2026 01:54:00 GMT",
+   "words": 0,
+   "maxSim": 0.7725157782368968,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton has conceded the Formula One world ­championship this year is all but out of reach after a bruising Italian Grand Prix. ­Hamilton’s afternoon included a clash with his Ferrari teammate ...",
+     "entail": 0.0004821702519508582,
+     "contradict": 0.9697888631154904,
+     "sim": 0.7725157782368968
+    },
+    {
+     "text": "Lewis Hamilton rules out world title challenge after Italian Grand Prix setback.",
+     "entail": 0.000253182713790508,
+     "contradict": 0.9904581593305934,
+     "sim": 0.6327805547531263
+    }
+   ]
+  },
+  {
+   "support": 0.00021365841025303115,
+   "refute": 0.6872350846296182,
+   "stance": "refutes",
+   "quote": "Antonelli leads way by 81 points after Spanish GP win Lewis Hamilton has conceded his Formula One world title hopes are over as he praised the championship leader, Kimi Antonelli, saying there was no ...",
+   "quoteProb": 0.8235750964000248,
+   "supQuote": "Antonelli leads way by 81 points after Spanish GP win Lewis Hamilton has conceded his Formula One world title hopes are over as he praised the championship leader, Kimi Antonelli, saying there was no ...",
+   "refQuote": "Antonelli leads way by 81 points after Spanish GP win Lewis Hamilton has conceded his Formula One world title hopes are over as he praised the championship leader, Kimi Antonelli, saying there was no ...",
+   "read": false,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "‘No stopping him’: Hamilton admits defeat as Antonelli charges towards F1 world title",
+   "url": "https://www.theguardian.com/sport/2026/sep/13/lewis-hamilton-kimi-antonelli-formula-one-title-spanish-grand-prix",
+   "date": "Sun, 13 Sep 2026 18:31:00 GMT",
+   "words": 0,
+   "maxSim": 0.6721362454506362,
+   "allSents": [
+    {
+     "text": "Antonelli leads way by 81 points after Spanish GP win Lewis Hamilton has conceded his Formula One world title hopes are over as he praised the championship leader, Kimi Antonelli, saying there was no ...",
+     "entail": 0.00022126609689773904,
+     "contradict": 0.9799167449266227,
+     "sim": 0.6721362454506362
+    },
+    {
+     "text": "‘No stopping him’: Hamilton admits defeat as Antonelli charges towards F1 world title.",
+     "entail": 0.0003259939068808025,
+     "contradict": 0.9832262934649383,
+     "sim": 0.5048884080402147
+    }
+   ]
+  },
+  {
+   "support": 0.0014518264787660314,
+   "refute": 0.10328964802946584,
+   "stance": "neutral",
+   "quote": "Hamilton's first Ferrari win a statement to himself and rest of F1",
+   "quoteProb": 0.1207498176854432,
+   "supQuote": "Hamilton's first Ferrari win a statement to himself and rest of F1",
+   "refQuote": "Hamilton's first Ferrari win a statement to himself and rest of F1",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Hamilton's first Ferrari win a statement to himself and rest of F1",
+   "url": "https://www.bbc.com/sport/formula1/articles/c621q2l6lz5o",
+   "date": "Sun, 14 Jun 2026 12:29:00 GMT",
+   "words": 1261,
+   "maxSim": 0.5500050211574037,
+   "allSents": [
+    {
+     "text": "Hamilton's first Ferrari win a statement to himself and rest of F1",
+     "entail": 0.0023545112795136606,
+     "contradict": 0.2786426630535568,
+     "sim": 0.5500050211574037
+    },
+    {
+     "text": "If they are in a good place, you win.\"Hamilton also seems to have had a galvanising effect on Ferrari.",
+     "entail": 0.00031791471550756154,
+     "contradict": 0.008882760539846121,
+     "sim": 0.4783746553296484
+    },
+    {
+     "text": "The first could come, it is said, as early as the next race in Austria.Hamilton has been seeking that elusive eighth title ever since he lost it in the controversy of Abu Dhabi 2021.",
+     "entail": 0.0004993408231745962,
+     "contradict": 0.28761944087592234,
+     "sim": 0.4731005194640119
+    },
+    {
+     "text": "But this time he was the fastest driver in the race.The win - in combination with Antonelli's first retirement of the year - puts Hamilton 41 points adrift of the Italian, and extends his lead over Russell to nine.And under F1's engine rules, Ferrari have been granted two upgrades this season, Mercedes only one.",
+     "entail": 0.0016099324408425408,
+     "contradict": 0.08614131899709934,
+     "sim": 0.46562070355103
+    },
+    {
+     "text": "For Hamilton it was a moment of redemption after a first season at Ferrari that left him questioning himself, and others questioning him.It was painful to watch him at points last year, as he wrestled with the confusion created by his lack of pace.",
+     "entail": 0.00045133805088541103,
+     "contradict": 0.9056575229299773,
+     "sim": 0.43279007508592315
+    },
+    {
+     "text": "Ferrari introduced their second major upgrade of the year, to follow the first at the fourth race of the season in Miami.And on a track where power is not such an important part in lap time, it made a critical difference.Hamilton was left behind by Antonelli in Monaco a week ago, on a track where power is even less important.",
+     "entail": 0.00024087225491739234,
+     "contradict": 0.9182575307563648,
+     "sim": 0.4293026429604033
+    },
+    {
+     "text": "Can he do it?\"With the way that the year started out, I have not really been thinking about it like that,\" Hamilton said.",
+     "entail": 0.0006961022080490592,
+     "contradict": 0.7065988334636509,
+     "sim": 0.35631858995433513
+    }
+   ]
+  },
+  {
+   "support": 0.0021194613296372632,
+   "refute": 0.3154372598993346,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton, 41, in tears after first F1 win for Ferrari as TWO YEAR drought ended in all-Brit podium at Spanish GP.",
+   "quoteProb": 0.3695872729243686,
+   "supQuote": "LEWIS HAMILTON wiped away tears as he won his first Grand Prix in Ferrari red, ending his 686-day winless drought.",
+   "refQuote": "Lewis Hamilton, 41, in tears after first F1 win for Ferrari as TWO YEAR drought ended in all-Brit podium at Spanish GP.",
+   "read": false,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Sun",
+   "title": "Lewis Hamilton, 41, in tears after first F1 win for Ferrari as TWO YEAR drought ended in all-Brit podium at Spanish GP",
+   "url": "https://www.thesun.co.uk/sport/39408780/lewis-hamilton-ferrari-spanish-grand-prix-all-british-podium/",
+   "date": "Sun, 14 Jun 2026 08:50:00 GMT",
+   "words": 0,
+   "maxSim": 0.5369115716589636,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton, 41, in tears after first F1 win for Ferrari as TWO YEAR drought ended in all-Brit podium at Spanish GP.",
+     "entail": 0.0008826565612779591,
+     "contradict": 0.9483764549906268,
+     "sim": 0.5369115716589636
+    },
+    {
+     "text": "LEWIS HAMILTON wiped away tears as he won his first Grand Prix in Ferrari red, ending his 686-day winless drought.",
+     "entail": 0.004001483693727568,
+     "contradict": 0.4181528596343924,
+     "sim": 0.529759302584702
+    }
+   ]
+  },
+  {
+   "support": 0.0015911165513275904,
+   "refute": 0.22569234972528143,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton Says First Ferrari Pole Takes Him Back To Watching Michael Schumacher Wins",
+   "quoteProb": 0.2563728850046336,
+   "supQuote": "Hamilton topped qualifying ahead of George Russell and Ferrari team-mate Charles Leclerc at the 2026 Mexico City Grand Prix Jen_ross83, CC BY 2.0 , via Wikimedia Commons Ferrari team principal Fred Vasseur praised the lap, describing it as 'a fantastic job' in an interview with F1 TV.",
+   "refQuote": "Lewis Hamilton Says First Ferrari Pole Takes Him Back To Watching Michael Schumacher Wins",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "IBTimes UK",
+   "title": "Lewis Hamilton Says First Ferrari Pole Takes Him Back To Watching Michael Schumacher Wins",
+   "url": "https://www.ibtimes.co.uk/lewis-hamilton-says-first-ferrari-pole-takes-him-back-watching-michael-schumacher-wins-1829396",
+   "date": "Sun, 01 Nov 2026 06:39:00 GMT",
+   "words": 644,
+   "maxSim": 0.5584001205051552,
+   "allSents": [
+    {
+     "text": "Russell recorded 1:16.523, while Ferrari team-mate Charles Leclerc took third with 1:16.633.Lewis Hamilton Ends Three-Year Grand Prix Pole DroughtIt was Hamilton's 105th career Grand Prix pole, extending his Formula 1 record.",
+     "entail": 0.0007498490509042713,
+     "contradict": 0.024663684100206022,
+     "sim": 0.5584001205051552
+    },
+    {
+     "text": "Lewis Hamilton claimed his first Grand Prix pole position for Ferrari in Mexico City on Saturday, 31 October 2026, then recalled watching Michael Schumacher win for the same team.",
+     "entail": 0.00046740446883355345,
+     "contradict": 0.2913933359759798,
+     "sim": 0.5575982845725497
+    },
+    {
+     "text": "He said it was the team's first pole of 2026, making the result important beyond Hamilton's personal milestone.Lewis Hamilton Faces Unanswered Questions Before Sunday's RaceThe front row offers Hamilton a valuable opportunity, but his pole does not resolve the uncertainty over Ferrari's race pace.He acknowledged that Friday's stoppage left him without a representative long run on heavier fuel.",
+     "entail": 0.0006662605908601774,
+     "contradict": 0.25867899648920684,
+     "sim": 0.5455418513045474
+    },
+    {
+     "text": "Lewis Hamilton Says First Ferrari Pole Takes Him Back To Watching Michael Schumacher Wins",
+     "entail": 0.0008629129486562614,
+     "contradict": 0.7532485809118868,
+     "sim": 0.5221068840359183
+    },
+    {
+     "text": "Hamilton topped qualifying ahead of George Russell and Ferrari team-mate Charles Leclerc at the 2026 Mexico City Grand Prix Jen_ross83, CC BY 2.0 , via Wikimedia Commons Ferrari team principal Fred Vasseur praised the lap, describing it as 'a fantastic job' in an interview with F1 TV.",
+     "entail": 0.00314525889962203,
+     "contradict": 0.0565745378197714,
+     "sim": 0.515541566068291
+    },
+    {
+     "text": "Hamilton later matched the German's career total of seven world titles, although his own Ferrari journey began much later in his racing career.For Hamilton, the connection was about a sporting memory rather than a comparison of careers.",
+     "entail": 0.0006193890240867194,
+     "contradict": 0.03751054590814633,
+     "sim": 0.49631618269729527
+    },
+    {
+     "text": "He called the milestone 'very, very special'.Schumacher won five consecutive world championships with Ferrari from 2000 to 2004.",
+     "entail": 0.0003267420296027099,
+     "contradict": 0.2865302609640263,
+     "sim": 0.49340194436302953
+    }
+   ]
+  },
+  {
+   "support": 0.00025651293003823395,
+   "refute": 0.008544485156324139,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton to extend Formula One career to realise dream of racing in Africa",
+   "quoteProb": 0.011023144916183995,
+   "supQuote": "Lewis Hamilton to extend Formula One career to realise dream of racing in Africa",
+   "refQuote": "Lewis Hamilton to extend Formula One career to realise dream of racing in Africa",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Irish News",
+   "title": "Lewis Hamilton to extend Formula One career to realise dream of racing in Africa",
+   "url": "https://www.irishnews.com/sport/motorsport/lewis-hamilton-to-extend-formula-one-career-to-realise-dream-of-racing-in-africa-KJ6F6SZMKVPWRDXQXIMDNQM5UU/",
+   "date": "Thu, 22 Oct 2026 07:00:00 GMT",
+   "words": 607,
+   "maxSim": 0.6261378369524928,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton to extend Formula One career to realise dream of racing in Africa",
+     "entail": 0.00028205305957686855,
+     "contradict": 0.016042389518316946,
+     "sim": 0.6261378369524928
+    },
+    {
+     "text": "It’s massively impressive and he deserves to be champion.Hamilton hailed Antonelli (left) for the way he has handled the pressure (Bradley Collyer/PA) “I guess you never know how anyone will do under pressure until you see it.",
+     "entail": 0.00053740171165111,
+     "contradict": 0.009574622084085868,
+     "sim": 0.45473262548671356
+    }
+   ]
+  },
+  {
+   "support": 0.00013610784929233332,
+   "refute": 0.18739695316737792,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton's remarkable projects away from F1 as he marks 400 Grand Prix starts.",
+   "quoteProb": 0.24986260422317058,
+   "supQuote": "Lewis Hamilton's remarkable projects away from F1 as he marks 400 Grand Prix starts.",
+   "refQuote": "Lewis Hamilton's remarkable projects away from F1 as he marks 400 Grand Prix starts.",
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Formula 1",
+   "title": "Lewis Hamilton's remarkable projects away from F1 as he marks 400 Grand Prix starts",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQUltampidjR3bEk1Vmo2ZklHMUJSRElRWjZmVVNNV0g3T215V0dJaGhZVkRQLXBwVU1tbWh3MVdtSkNVdjVmcWl0Qm95WldTak9jYldsejdJbVZqNnFMLW41eEJRX1hqNWpIanhmYzBzNE42TGJzZFU2UEVrT2R6VWhsSDBsZ2RoeG1xX094V1JTbU1tcE9JMEhNQ3F1MmZFNm1maFd5Z21QSHcyMXJyY0JOX2RpVlFEajg3UXNWWWZralhVUVloLUF2em5NNkFQRXBOVkpXcUNmVWp5SDNlN1ZXb3ZHWEtDOWdSTEdzLWk?oc=5",
+   "date": "Sun, 08 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49575290179152853,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton's remarkable projects away from F1 as he marks 400 Grand Prix starts.",
+     "entail": 0.0003244753756144369,
+     "contradict": 0.9895169623103972,
+     "sim": 0.49575290179152853
+    }
+   ]
+  },
+  {
+   "support": 0.00020074172800537055,
+   "refute": 0.0005137961559309988,
+   "stance": "neutral",
+   "quote": "7 athletes who enjoyed amazing late-career resurgences, including Formula 1's Lewis Hamilton.",
+   "quoteProb": 0.0006850615412413317,
+   "supQuote": "7 athletes who enjoyed amazing late-career resurgences, including Formula 1's Lewis Hamilton.",
+   "refQuote": "7 athletes who enjoyed amazing late-career resurgences, including Formula 1's Lewis Hamilton.",
+   "read": false,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Formula 1",
+   "title": "7 athletes who enjoyed amazing late-career resurgences, including Formula 1's Lewis Hamilton",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORXZ5ZFVFaVpSS3NJVk55WFNRbmdCcG1jZGgwb00zREtUOVVsVTF5UFR1dnBVZlFtNzNiMGhMOU9GMlRFenNTNTl4YkpLV1JLOUJUSWJWYkxMTm1aVGF4eV9CcDMtLTlTNGYtYjNPbW5sV0tFVk1DZWJEa1JndklUUG5pZFh1Z3c2NFEtZ1YxUGo5aDdaNTRTTWt3UGxuZUl5dlhPcEt1OGpjN2FaWlRaSlZvS3pXRkptam81dERxYnJLUEljTldlTWlEdEtFOXNfWnJ3MmwzV19oMUxIbFl0bQ?oc=5",
+   "date": "Mon, 22 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49273645671726696,
+   "allSents": [
+    {
+     "text": "7 athletes who enjoyed amazing late-career resurgences, including Formula 1's Lewis Hamilton.",
+     "entail": 0.0004860495760103923,
+     "contradict": 0.0028255220510846153,
+     "sim": 0.49273645671726696
+    }
+   ]
+  },
+  {
+   "support": 0.00020785854576915535,
+   "refute": 0.05020287697215971,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton refuses to commit to supporting England at World Cup with rival nation ‘tied’ in F1 legend's affections.",
+   "quoteProb": 0.06693716929621295,
+   "supQuote": "Lewis Hamilton refuses to commit to supporting England at World Cup with rival nation ‘tied’ in F1 legend's affections.",
+   "refQuote": "Lewis Hamilton refuses to commit to supporting England at World Cup with rival nation ‘tied’ in F1 legend's affections.",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Sun",
+   "title": "Lewis Hamilton refuses to commit to supporting England at World Cup with rival nation ‘tied’ in F1 legend's affections",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1BwZ0Q5SXhza2FnNkMxOUNqVXJ5d2k2M1pIN0Z2SVdnTGZOam5WSWxQRG4zblRCaVlXZkVzS2l2R043RV9CRVM1NE5WNmdCLWRDQkZQVkFQTGtFMXJFemRKUkZQTDJKMnlJeWppa0dwOWhIUHNGM3FQTGF5Z1g5cUs3OHhCSklyMjdpUGx0VEM4UmhQcXI0VUZR?oc=5",
+   "date": "Fri, 05 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4433535216511038,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton refuses to commit to supporting England at World Cup with rival nation ‘tied’ in F1 legend's affections.",
+     "entail": 0.0006766534478891582,
+     "contradict": 0.8598767710014619,
+     "sim": 0.4433535216511038
+    }
+   ]
+  },
+  {
+   "support": 0.0004624326714585757,
+   "refute": 0.06809413335120455,
+   "stance": "neutral",
+   "quote": "Image: Lewis Hamilton and Felipe Massa battled for the 2008 Formula 1 Drivers' Championship \"I look forward to proving in court that they conspired to conceal the truth, and I will use all legal means to ensure that this injustice is corrected.",
+   "quoteProb": 0.09079217780160607,
+   "supQuote": "Image: Lewis Hamilton and Felipe Massa battled for the 2008 Formula 1 Drivers' Championship \"I look forward to proving in court that they conspired to conceal the truth, and I will use all legal means to ensure that this injustice is corrected.",
+   "refQuote": "Image: Lewis Hamilton and Felipe Massa battled for the 2008 Formula 1 Drivers' Championship \"I look forward to proving in court that they conspired to conceal the truth, and I will use all legal means to ensure that this injustice is corrected.",
+   "read": true,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "Felipe Massa: Courts order FIA, Bernie Ecclestone and Formula One Management to pay former Ferrari F1 driver £250,000",
+   "url": "https://www.skysports.com/f1/news/13516524/felipe-massa-courts-order-fia-bernie-ecclestone-and-formula-one-management-to-pay-former-ferrari-f1-driver-lb250-000",
+   "date": "Sat, 07 Mar 2026 08:00:00 GMT",
+   "words": 440,
+   "maxSim": 0.5238211127853476,
+   "allSents": [
+    {
+     "text": "Image: Lewis Hamilton and Felipe Massa battled for the 2008 Formula 1 Drivers' Championship \"I look forward to proving in court that they conspired to conceal the truth, and I will use all legal means to ensure that this injustice is corrected.",
+     "entail": 0.0009098014957629614,
+     "contradict": 0.2623517761439935,
+     "sim": 0.5238211127853476
+    },
+    {
+     "text": "Formula One is the greatest sport in the world, but it is essential that it is also the fairest,\" Massa said in a statement.",
+     "entail": 0.00047651915581883354,
+     "contradict": 0.08601600628103015,
+     "sim": 0.3766126398275713
+    },
+    {
+     "text": "Felipe Massa: Courts order FIA, Bernie Ecclestone and Formula One Management to pay former Ferrari F1 driver £250,000",
+     "entail": 0.0006749000189452412,
+     "contradict": 0.9790850541573423,
+     "sim": 0.34388834472035734
+    }
+   ]
+  },
+  {
+   "support": 0.00029662312137669427,
+   "refute": 0.20311453612586916,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton picks up Formula 1 dinner bill despite hidden rule ahead of Abu Dhabi Grand Prix.",
+   "quoteProb": 0.27081938150115886,
+   "supQuote": "Lewis Hamilton picks up Formula 1 dinner bill despite hidden rule ahead of Abu Dhabi Grand Prix.",
+   "refQuote": "Lewis Hamilton picks up Formula 1 dinner bill despite hidden rule ahead of Abu Dhabi Grand Prix.",
+   "read": false,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "talkSPORT",
+   "title": "Lewis Hamilton picks up Formula 1 dinner bill despite hidden rule ahead of Abu Dhabi Grand Prix",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOVk5T292c2psTXV6YW1FSEZjX1poRHQ4UG5EY1F0Qi0yMFF5WHh4UVh0RVJaZ3pxYXV3aDF4MjQ4aXNtdlkzWUNSa0lKRURhTEJnV3l0eTFtY0tDaHIxdmFfWkJ4NktIRzdwSDdkRHZzUENtZ0dTcGk3cnZ3cHZMUkZVQjdYaVZjZ1Bla0c5Zm94TnR3ZGc?oc=5",
+   "date": "Fri, 05 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5084423260879374,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton picks up Formula 1 dinner bill despite hidden rule ahead of Abu Dhabi Grand Prix.",
+     "entail": 0.0006640883639473769,
+     "contradict": 0.9186304572040054,
+     "sim": 0.5084423260879374
+    }
+   ]
+  },
+  {
+   "support": 0.0006662466889910442,
+   "refute": 0.08053226080043739,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton is now the apex sports protester as US athletes stay silentBy Andrew LawrenceThe Ferrari driver has always used his fame to highlight causes he cares about.",
+   "quoteProb": 0.09420193197830268,
+   "supQuote": "Now he stands out as other athletes tone down their rhetorichttps://www.theguardian.com/sport/2026/nov/20/lewis-hamilton-formula-one-activism-gaza#LewisHamilton #Ferrari #FormulaOne #Motorsport #Sport #USsports #TheGuardian #AndrewLawrence",
+   "refQuote": "Lewis Hamilton is now the apex sports protester as US athletes stay silentBy Andrew LawrenceThe Ferrari driver has always used his fame to highlight causes he cares about.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@guardianfeeds@rssfeed.media: Lewis Hamilton is now the apex sports protester as US athletes stay silentBy Andrew Lawre…",
+   "url": "https://rssfeed.media/@guardianfeeds/117648221993594082",
+   "date": "2026-11-20T10:10:02.000Z",
+   "score": 1,
+   "words": 0,
+   "maxSim": 0.4933945283181282,
+   "allSents": [
+    {
+     "text": "Now he stands out as other athletes tone down their rhetorichttps://www.theguardian.com/sport/2026/nov/20/lewis-hamilton-formula-one-activism-gaza#LewisHamilton #Ferrari #FormulaOne #Motorsport #Sport #USsports #TheGuardian #AndrewLawrence",
+     "entail": 0.0013376900908028694,
+     "contradict": 0.0025410856888080937,
+     "sim": 0.4933945283181282
+    },
+    {
+     "text": "Lewis Hamilton is now the apex sports protester as US athletes stay silentBy Andrew LawrenceThe Ferrari driver has always used his fame to highlight causes he cares about.",
+     "entail": 0.0008640563711817004,
+     "contradict": 0.4611417864477794,
+     "sim": 0.48128392703507705
+    },
+    {
+     "text": "@guardianfeeds@rssfeed.media: Lewis Hamilton is now the apex sports protester as US athletes stay silentBy Andrew Lawre….",
+     "entail": 0.00016344782915690115,
+     "contradict": 0.9827824287336794,
+     "sim": 0.43206469899480215
+    }
+   ]
+  },
+  {
+   "support": 0.00038742333404558017,
+   "refute": 0.002925756815079145,
+   "stance": "neutral",
+   "quote": "Lewis Hamilton is now the apex sports protester as US athletes stay silent https://www.theguardian.com/sport/2026/nov/20/lewis-hamilton-formula-one-activism-gaza #LewisHamilton #Ferrari #FormulaOne #MotorSport #Sport #UsSports",
+   "quoteProb": 0.0039010090867721936,
+   "supQuote": "Lewis Hamilton is now the apex sports protester as US athletes stay silent https://www.theguardian.com/sport/2026/nov/20/lewis-hamilton-formula-one-activism-gaza #LewisHamilton #Ferrari #FormulaOne #MotorSport #Sport #UsSports",
+   "refQuote": "Lewis Hamilton is now the apex sports protester as US athletes stay silent https://www.theguardian.com/sport/2026/nov/20/lewis-hamilton-formula-one-activism-gaza #LewisHamilton #Ferrari #FormulaOne #MotorSport #Sport #UsSports",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@theguardian_us_news@halo.nu: Lewis Hamilton is now the apex sports protester as US athletes stay silent https://www.th…",
+   "url": "https://halo.nu/@theguardian_us_news/117648217850338902",
+   "date": "2026-11-20T10:08:59.000Z",
+   "score": 2,
+   "words": 0,
+   "maxSim": 0.5106103928527513,
+   "allSents": [
+    {
+     "text": "Lewis Hamilton is now the apex sports protester as US athletes stay silent https://www.theguardian.com/sport/2026/nov/20/lewis-hamilton-formula-one-activism-gaza #LewisHamilton #Ferrari #FormulaOne #MotorSport #Sport #UsSports",
+     "entail": 0.0008158138529732854,
+     "contradict": 0.012915767045988723,
+     "sim": 0.5106103928527513
+    },
+    {
+     "text": "@theguardian_us_news@halo.nu: Lewis Hamilton is now the apex sports protester as US athletes stay silent https://www.th….",
+     "entail": 0.0002661047264457767,
+     "contradict": 0.9929858152543501,
+     "sim": 0.4012234536955501
+    }
+   ]
+  },
+  {
+   "support": 0.0004055120987961,
+   "refute": 0.0018534519036156963,
+   "stance": "neutral",
+   "quote": "@citelink: Formula One champion Lewis Hamilton visits Egypt-Gaza border to highlight aid crisisThe v….",
+   "quoteProb": 0.002417017394111925,
+   "supQuote": "Formula One champion Lewis Hamilton visits Egypt-Gaza border to highlight aid crisisThe visit by a prominent global figure draws international attention to the severe humanitarian bottlenecks and flooding affecting displaced Palestinians in Gaza.https://www.citelink.news/brief/formula-one-champion-lewis-hamilton-visits-egypt-gaza-border-to-c96aa9beAI-drafted, source-cited brief#LewisHamilton #EgyptianRedCrescent #WorldNews #News",
+   "refQuote": "@citelink: Formula One champion Lewis Hamilton visits Egypt-Gaza border to highlight aid crisisThe v….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@citelink: Formula One champion Lewis Hamilton visits Egypt-Gaza border to highlight aid crisisThe v…",
+   "url": "https://mastodon.social/@citelink/117646743492175729",
+   "date": "2026-11-20T03:54:02.850Z",
+   "score": 1,
+   "words": 0,
+   "maxSim": 0.5171058721372613,
+   "allSents": [
+    {
+     "text": "@citelink: Formula One champion Lewis Hamilton visits Egypt-Gaza border to highlight aid crisisThe v….",
+     "entail": 0.00043679591727893724,
+     "contradict": 0.007467161380401639,
+     "sim": 0.5171058721372613
+    },
+    {
+     "text": "Formula One champion Lewis Hamilton visits Egypt-Gaza border to highlight aid crisisThe visit by a prominent global figure draws international attention to the severe humanitarian bottlenecks and flooding affecting displaced Palestinians in Gaza.https://www.citelink.news/brief/formula-one-champion-lewis-hamilton-visits-egypt-gaza-border-to-c96aa9beAI-drafted, source-cited brief#LewisHamilton #EgyptianRedCrescent #WorldNews #News",
+     "entail": 0.0011043680458481468,
+     "contradict": 0.002147924936040468,
+     "sim": 0.4427319999962899
+    }
+   ]
+  },
+  {
+   "support": 0.017712145344938385,
+   "refute": 0.007354362464604728,
+   "stance": "neutral",
+   "quote": "LEWIS HAMILTON IS A SEVEN TIME WORLD CHAMPION!#TurkishGP 🇹🇷 #F1 pic.twitter.com/gOGfeEZxp8— Formula 1 (@F1) November 15, 2020",
+   "quoteProb": 0.022697956462837576,
+   "supQuote": "LEWIS HAMILTON IS A SEVEN TIME WORLD CHAMPION!#TurkishGP 🇹🇷 #F1 pic.twitter.com/gOGfeEZxp8— Formula 1 (@F1) November 15, 2020",
+   "refQuote": "LEWIS HAMILTON IS A SEVEN TIME WORLD CHAMPION!#TurkishGP 🇹🇷 #F1 pic.twitter.com/gOGfeEZxp8— Formula 1 (@F1) November 15, 2020",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@F1: LEWIS HAMILTON IS A SEVEN TIME WORLD CHAMPION!#TurkishGP 🇹🇷 #F1 pic.twitter.com/gOGfeEZ…",
+   "url": "https://x.com/F1/status/1327943632175980544",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.6713539371749222,
+   "allSents": [
+    {
+     "text": "LEWIS HAMILTON IS A SEVEN TIME WORLD CHAMPION!#TurkishGP 🇹🇷 #F1 pic.twitter.com/gOGfeEZxp8— Formula 1 (@F1) November 15, 2020",
+     "entail": 0.022697956462837576,
+     "contradict": 0.010309768958501228,
+     "sim": 0.6713539371749222
+    },
+    {
+     "text": "@F1: LEWIS HAMILTON IS A SEVEN TIME WORLD CHAMPION!#TurkishGP 🇹🇷 #F1 pic.twitter.com/gOGfeEZ….",
+     "entail": 0.003658230889416146,
+     "contradict": 0.0073214000551656356,
+     "sim": 0.5635561357605191
+    }
+   ]
+  },
+  {
+   "support": 0.024991911250913462,
+   "refute": 0.018308491954179072,
+   "stance": "neutral",
+   "quote": "LEWIS #HAMIL7ON. ✊ CHAMPION OF THE WORLD FOR THE SEVENTH TIME!! 💜 pic.twitter.com/0ApmspAXEv— Mercedes-AMG PETRONAS F1 Team (@MercedesAMGF1) November 15, 2020",
+   "quoteProb": 0.031462880534392675,
+   "supQuote": "LEWIS #HAMIL7ON. ✊ CHAMPION OF THE WORLD FOR THE SEVENTH TIME!! 💜 pic.twitter.com/0ApmspAXEv— Mercedes-AMG PETRONAS F1 Team (@MercedesAMGF1) November 15, 2020",
+   "refQuote": "LEWIS #HAMIL7ON. ✊ CHAMPION OF THE WORLD FOR THE SEVENTH TIME!! 💜 pic.twitter.com/0ApmspAXEv— Mercedes-AMG PETRONAS F1 Team (@MercedesAMGF1) November 15, 2020",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@MercedesAMGF1: LEWIS #HAMIL7ON. ✊ CHAMPION OF THE WORLD FOR THE SEVENTH TIME!! 💜 pic.twitter.com/0Apmsp…",
+   "url": "https://x.com/MercedesAMGF1/status/1327943387329286146",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.5010957565181564,
+   "allSents": [
+    {
+     "text": "LEWIS #HAMIL7ON. ✊ CHAMPION OF THE WORLD FOR THE SEVENTH TIME!! 💜 pic.twitter.com/0ApmspAXEv— Mercedes-AMG PETRONAS F1 Team (@MercedesAMGF1) November 15, 2020",
+     "entail": 0.054760022676277546,
+     "contradict": 0.0903055486020653,
+     "sim": 0.5010957565181564
+    },
+    {
+     "text": "@MercedesAMGF1: LEWIS #HAMIL7ON. ✊ CHAMPION OF THE WORLD FOR THE SEVENTH TIME!! 💜 pic.twitter.com/0Apmsp….",
+     "entail": 0.01979501298725279,
+     "contradict": 0.015043976942912,
+     "sim": 0.3986435922736685
+    }
+   ]
+  },
+  {
+   "support": 0.011507197839008566,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The emotions spill out, as @LewisHamilton conquers the world for the seventh time ❤️👑#TurkishGP 🇹🇷 #F1 pic.twitter.com/KzqVKysLqL— Formula 1 (@F1) November 15, 2020",
+   "quoteProb": 0.01521370552652502,
+   "supQuote": "The emotions spill out, as @LewisHamilton conquers the world for the seventh time ❤️👑#TurkishGP 🇹🇷 #F1 pic.twitter.com/KzqVKysLqL— Formula 1 (@F1) November 15, 2020",
+   "refQuote": "The emotions spill out, as @LewisHamilton conquers the world for the seventh time ❤️👑#TurkishGP 🇹🇷 #F1 pic.twitter.com/KzqVKysLqL— Formula 1 (@F1) November 15, 2020",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@F1: The emotions spill out, as @LewisHamilton conquers the world for the seventh time ❤️👑#Tu…",
+   "url": "https://x.com/F1/status/1327950874514165761",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.39032196043246814,
+   "allSents": [
+    {
+     "text": "The emotions spill out, as @LewisHamilton conquers the world for the seventh time ❤️👑#TurkishGP 🇹🇷 #F1 pic.twitter.com/KzqVKysLqL— Formula 1 (@F1) November 15, 2020",
+     "entail": 0.058953513727871276,
+     "contradict": 0.042656857693491125,
+     "sim": 0.39032196043246814
+    },
+    {
+     "text": "@F1: The emotions spill out, as @LewisHamilton conquers the world for the seventh time ❤️👑#Tu….",
+     "entail": 0.002975684539227656,
+     "contradict": 0.004736275666735872,
+     "sim": 0.34559830518726226
+    }
+   ]
+  }
+ ]
+}

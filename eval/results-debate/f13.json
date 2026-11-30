@@ -1,0 +1,2332 @@
+{
+ "id": "f13",
+ "claim": "Did Brazil win the 2022 FIFA World Cup?",
+ "label": false,
+ "ms": 47515,
+ "verdict": "MOSTLY_FALSE",
+ "truth_score": 30,
+ "confidence": 27,
+ "counts": {
+  "read": 23,
+  "words": 16736,
+  "sentences": 154,
+  "supports": 0,
+  "refutes": 1,
+  "neutral": 61
+ },
+ "statement": "Brazil won the 2022 FIFA World Cup",
+ "units": [
+  {
+   "support": 0.00014393143779488802,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Footage from Brazil-Panama friendly misrepresented as World Cup highlight.",
+   "quoteProb": 0.00019190858372651736,
+   "supQuote": "Footage from Brazil-Panama friendly misrepresented as World Cup highlight.",
+   "refQuote": "Footage from Brazil-Panama friendly misrepresented as World Cup highlight.",
+   "read": false,
+   "aid": "A53",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Footage from Brazil-Panama friendly misrepresented as World Cup highlight",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhVS13aHY2dEZJWEJZS0daWU5HZHZqTjlzOFdkbVlDcUZicEl1anRnZ1EzZGFsSDU2S1VxZjVERG1HTnBOS3duZXg1aHItUThsWVhFT19vcV8?oc=5",
+   "date": "Fri, 10 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3729979629353747,
+   "allSents": [
+    {
+     "text": "Footage from Brazil-Panama friendly misrepresented as World Cup highlight.",
+     "entail": 0.0009201353243753543,
+     "contradict": 0.3811466304336089,
+     "sim": 0.3729979629353747
+    }
+   ]
+  },
+  {
+   "support": 0.00015573913923531846,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Has the 2026 World Cup sold more tickets than ever before?.",
+   "quoteProb": 0.00020765218564709127,
+   "supQuote": "Has the 2026 World Cup sold more tickets than ever before?.",
+   "refQuote": "Has the 2026 World Cup sold more tickets than ever before?.",
+   "read": false,
+   "aid": "A55",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "Has the 2026 World Cup sold more tickets than ever before?",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2pCX3lfRXJleE1IaTJzblZHaWZIRWwwbGd2TEg3X0JOQVFZNVAyam5wMjZCMWg3OWNBWmRjS2lsUkdWUThqUGhnUFczUW14SVFkTnQ2TDRjVzlFd2ZyWFVWWjRJd0VZTjg4YndqMXNDWFZpRjhHaEc5N3ZHOHNubVRGUmlVLUE?oc=5",
+   "date": "Fri, 12 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36956264262276756,
+   "allSents": [
+    {
+     "text": "Has the 2026 World Cup sold more tickets than ever before?.",
+     "entail": 0.0010447887290684188,
+     "contradict": 0.27517214300006215,
+     "sim": 0.36956264262276756
+    }
+   ]
+  },
+  {
+   "support": 0.0007300805591705603,
+   "refute": 0.004524832391891206,
+   "stance": "neutral",
+   "quote": "Who Lifted the FIFA World Cup Trophy in 2022? Full Final Recap",
+   "quoteProb": 0.006033109855854941,
+   "supQuote": "Who Lifted the FIFA World Cup Trophy in 2022? Full Final Recap",
+   "refQuote": "Who Lifted the FIFA World Cup Trophy in 2022? Full Final Recap",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "jagranjosh.com",
+   "title": "Who Lifted the FIFA World Cup Trophy in 2022? Full Final Recap",
+   "url": "https://www.jagranjosh.com/general-knowledge/which-team-lifted-the-fifa-world-cup-trophy-in-2022-here-is-the-full-recap-1820010648-1",
+   "date": "Fri, 17 Jul 2026 00:26:00 GMT",
+   "words": 106,
+   "maxSim": 0.6512134251227945,
+   "allSents": [
+    {
+     "text": "Who Lifted the FIFA World Cup Trophy in 2022? Full Final Recap",
+     "entail": 0.0009734407455607469,
+     "contradict": 0.007827975195623914,
+     "sim": 0.6512134251227945
+    }
+   ]
+  },
+  {
+   "support": 0.0014357598160522486,
+   "refute": 0.7736146166000414,
+   "stance": "refutes",
+   "quote": "The win also updated the FIFA World Cup winners list for the first time since Argentina won the tournament in 2022.",
+   "quoteProb": 0.7887660234000329,
+   "supQuote": "FIFA World Cup winners list from 1930 to 2022Since the first World Cup in Uruguay, football has produced some of the sport’s most memorable finals.",
+   "refQuote": "The win also updated the FIFA World Cup winners list for the first time since Argentina won the tournament in 2022.",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "FIFA World Cup winners list (1930–2026): Every champion, runner-up and title count",
+   "url": "https://timesofindia.indiatimes.com/sports/football/fifa-world-cup/fifa-world-cup-winners-list-19302026-every-champion-runner-up-and-title-count/articleshow/132499522.cms",
+   "date": "Sun, 19 Jul 2026 21:43:00 GMT",
+   "words": 481,
+   "maxSim": 0.6644182141721188,
+   "allSents": [
+    {
+     "text": "Since the 2026 FIFA World Cup final has not been played yet, the winners list officially runs through 2022.",
+     "entail": 0.001060476861079552,
+     "contradict": 0.0482105894985816,
+     "sim": 0.6644182141721188
+    },
+    {
+     "text": "The win also updated the FIFA World Cup winners list for the first time since Argentina won the tournament in 2022.",
+     "entail": 0.0013526291253320299,
+     "contradict": 0.979078696205166,
+     "sim": 0.6616861973783812
+    },
+    {
+     "text": "Until FIFA confirms the next champion, Argentina remains the defending World Cup winner after its victory over France in Qatar in 2022.When will the 2026 FIFA World Cup winner be decided?Spain are the 2026 FIFA World Cup champions after beating Argentina 1-0 in the final.",
+     "entail": 0.0004763700716091394,
+     "contradict": 0.9945468438110809,
+     "sim": 0.6396458821617007
+    },
+    {
+     "text": "Hungary, Czechoslovakia and Sweden also reached multiple finals but never lifted the trophy.CountryRunner-up finishesNetherlands3Hungary2Czechoslovakia2Croatia1Sweden1Why does the FIFA World Cup winners list end in 2022?Many fans search for a “1930 to 2026 winners list,” but the 2026 tournament has not crowned a champion yet.",
+     "entail": 0.0014843716811022288,
+     "contradict": 0.9286379578660443,
+     "sim": 0.6299559561584787
+    },
+    {
+     "text": "Uruguay secured the title by defeating Brazil in the final round group match.Which countries have won the FIFA World Cup the most?Only eight nations have lifted football’s biggest trophy.",
+     "entail": 0.0005497255874540184,
+     "contradict": 0.8789826206603755,
+     "sim": 0.6279972330283325
+    },
+    {
+     "text": "FIFA World Cup winners list from 1930 to 2022Since the first World Cup in Uruguay, football has produced some of the sport’s most memorable finals.",
+     "entail": 0.0017292342786141969,
+     "contradict": 0.013492281066280814,
+     "sim": 0.5930558116468457
+    },
+    {
+     "text": "Argentina is the defending champion after winning the 2022 World Cup in Qatar.",
+     "entail": 0.0016784728280810745,
+     "contradict": 0.9767022367263106,
+     "sim": 0.5834826294527604
+    }
+   ]
+  },
+  {
+   "support": 0.0006147343703918646,
+   "refute": 0.02014884487193941,
+   "stance": "neutral",
+   "quote": "Brazil are the most successful team at the FIFA World Cup, winning it five times.",
+   "quoteProb": 0.02537685422222786,
+   "supQuote": "Brazil are the most successful team at the FIFA World Cup, winning it five times.",
+   "refQuote": "Brazil are the most successful team at the FIFA World Cup, winning it five times.",
+   "read": false,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "FIFA World Cup winners: Why Brazilians are unique and Germany, Italy relentless - full roll of honour",
+   "url": "https://www.olympics.com/en/news/fifa-world-cup-winners-list-champions-record",
+   "date": "Sun, 19 Jul 2026 08:13:00 GMT",
+   "words": 0,
+   "maxSim": 0.6150349852725834,
+   "allSents": [
+    {
+     "text": "Brazil are the most successful team at the FIFA World Cup, winning it five times.",
+     "entail": 0.0007771905984398037,
+     "contradict": 0.0390343109777369,
+     "sim": 0.6150349852725834
+    },
+    {
+     "text": "Get the full FIFA World Cup winners list.",
+     "entail": 0.0004832913409548585,
+     "contradict": 0.012225093677165875,
+     "sim": 0.5295652173875807
+    },
+    {
+     "text": "FIFA World Cup winners: Why Brazilians are unique and Germany, Italy relentless - full roll of honour.",
+     "entail": 0.0005565860718326783,
+     "contradict": 0.007894871899063186,
+     "sim": 0.5265623211392501
+    }
+   ]
+  },
+  {
+   "support": 0.00046506362771225716,
+   "refute": 0.17241454529879766,
+   "stance": "neutral",
+   "quote": "Germany and Italy have won the World Cup four times.",
+   "quoteProb": 0.22608706920346283,
+   "supQuote": "Brazil hold the record for the most FIFA World Cup wins, lifting the title five times.",
+   "refQuote": "Germany and Italy have won the World Cup four times.",
+   "read": false,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Most FIFA World Cup wins: Brazil lead men's winners list; USA dominate women's roll of honour",
+   "url": "https://www.olympics.com/en/news/most-fifa-world-cup-football-wins",
+   "date": "Sun, 19 Jul 2026 08:21:00 GMT",
+   "words": 0,
+   "maxSim": 0.6289668886911011,
+   "allSents": [
+    {
+     "text": "Brazil hold the record for the most FIFA World Cup wins, lifting the title five times.",
+     "entail": 0.0005236269444191046,
+     "contradict": 0.016361884396406977,
+     "sim": 0.6289668886911011
+    },
+    {
+     "text": "Most FIFA World Cup wins: Brazil lead men's winners list; USA dominate women's roll of honour.",
+     "entail": 0.00044912023497272504,
+     "contradict": 0.006582907189079592,
+     "sim": 0.5990764791173891
+    },
+    {
+     "text": "Germany and Italy have won the World Cup four times.",
+     "entail": 0.00042009633637885615,
+     "contradict": 0.9571786313676297,
+     "sim": 0.4908604627582711
+    }
+   ]
+  },
+  {
+   "support": 0.0006752137807539198,
+   "refute": 0.021106190606219568,
+   "stance": "neutral",
+   "quote": "Brazil are the most successful team at the FIFA World Cup, winning it five times.",
+   "quoteProb": 0.02682851221922357,
+   "supQuote": "Brazil are the most successful team at the FIFA World Cup, winning it five times.",
+   "refQuote": "Brazil are the most successful team at the FIFA World Cup, winning it five times.",
+   "read": false,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "FIFA World Cup winners list: Know the champions",
+   "url": "https://www.olympics.com/en/news/fifa-world-cup-winners-list-champions-record",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6150349852725834,
+   "allSents": [
+    {
+     "text": "Brazil are the most successful team at the FIFA World Cup, winning it five times.",
+     "entail": 0.0008111143940245488,
+     "contradict": 0.04126723036135444,
+     "sim": 0.6150349852725834
+    },
+    {
+     "text": "FIFA World Cup winners list: Know the champions.",
+     "entail": 0.000764052026946317,
+     "contradict": 0.010017145851617306,
+     "sim": 0.533899071300195
+    },
+    {
+     "text": "Get the full FIFA World Cup winners list.",
+     "entail": 0.0004922696284231906,
+     "contradict": 0.010785975315339653,
+     "sim": 0.5295652173875807
+    }
+   ]
+  },
+  {
+   "support": 0.00047599469752041093,
+   "refute": 0.16459367397460964,
+   "stance": "neutral",
+   "quote": "Germany and Italy have won the World Cup four times.",
+   "quoteProb": 0.2164429172120314,
+   "supQuote": "Most FIFA World Cup wins: Know the most successful football nations.",
+   "refQuote": "Germany and Italy have won the World Cup four times.",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Most FIFA World Cup wins: Know the most successful football nations",
+   "url": "https://www.olympics.com/en/news/most-fifa-world-cup-football-wins",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6289668886911011,
+   "allSents": [
+    {
+     "text": "Brazil hold the record for the most FIFA World Cup wins, lifting the title five times.",
+     "entail": 0.0004160669165091555,
+     "contradict": 0.012986666431708585,
+     "sim": 0.6289668886911011
+    },
+    {
+     "text": "Germany and Italy have won the World Cup four times.",
+     "entail": 0.0005307058997235234,
+     "contradict": 0.9163484492772408,
+     "sim": 0.4908604627582711
+    },
+    {
+     "text": "Most FIFA World Cup wins: Know the most successful football nations.",
+     "entail": 0.001007739902350377,
+     "contradict": 0.013558385102421557,
+     "sim": 0.47515112655631503
+    }
+   ]
+  },
+  {
+   "support": 0.0006248847890307618,
+   "refute": 0.060988761965947214,
+   "stance": "neutral",
+   "quote": "Brazil Vs Morocco LIVE Streaming, FIFA World Cup 2026: Where To Watch, Prediction, H2H - All You Need To Know",
+   "quoteProb": 0.08131834928792962,
+   "supQuote": "Brazil Vs Morocco LIVE Streaming, FIFA World Cup 2026: Where To Watch, Prediction, H2H - All You Need To Know",
+   "refQuote": "Brazil Vs Morocco LIVE Streaming, FIFA World Cup 2026: Where To Watch, Prediction, H2H - All You Need To Know",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "Brazil Vs Morocco LIVE Streaming, FIFA World Cup 2026: Where To Watch, Prediction, H2H - All You Need To Know",
+   "url": "https://www.outlookindia.com/sports/football/brazil-vs-morocco-fifa-world-cup-2026-where-to-watch-live-streaming-prediction-head-to-head",
+   "date": "Fri, 05 Jun 2026 07:00:00 GMT",
+   "words": 727,
+   "maxSim": 0.5031382716449232,
+   "allSents": [
+    {
+     "text": "Brazil Vs Morocco LIVE Streaming, FIFA World Cup 2026: Where To Watch, Prediction, H2H - All You Need To Know",
+     "entail": 0.0014355389518003548,
+     "contradict": 0.2934329076573795,
+     "sim": 0.5031382716449232
+    }
+   ]
+  },
+  {
+   "support": 0.00014571794803357413,
+   "refute": 0.00016616509815762522,
+   "stance": "neutral",
+   "quote": "World Cup winners list: Which countries have taken sport's ultimate crown?.",
+   "quoteProb": 0.00022155346421016698,
+   "supQuote": "World Cup winners list: Which countries have taken sport's ultimate crown?.",
+   "refQuote": "World Cup winners list: Which countries have taken sport's ultimate crown?.",
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "World Cup winners list: Which countries have taken sport's ultimate crown?",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQzhnVTVGa2MzeDhNcTUtV0JkN2hLcVpuTG1YWWZ0OTdZZ2FTazNwYXhRWXFTT2o0blZQTGtrdGkxV2tRZEk1cnhYUW1temlhc1V4bVQyQjZvWnRZUXJBdEtzSHgzbVJSbXZqYTBBM1hQRS1MbkZXNFM2THE4ekFDRFY1NzFFZE93?oc=5",
+   "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.42736144599201026,
+   "allSents": [
+    {
+     "text": "World Cup winners list: Which countries have taken sport's ultimate crown?.",
+     "entail": 0.000533926955309541,
+     "contradict": 0.009028937974304074,
+     "sim": 0.42736144599201026
+    }
+   ]
+  },
+  {
+   "support": 0.009995137859127545,
+   "refute": 0.1643937301783478,
+   "stance": "neutral",
+   "quote": "Argentina, Italy and France round out the top five for career World Cup match wins, reflecting sustained success across multiple editions of the tournament rather than title counts alone.Where does this leave the record books ahead of the 2026 final?Argentina enter the ongoing tournament as defending champions from 2022.",
+   "quoteProb": 0.1766288067373956,
+   "supQuote": "As the 2026 FIFA World Cup enters its knockout stages in the United States, Canada and Mexico, with the final set for July 19 in New Jersey, Brazil continues to hold the record for the most World Cup titles in the tournament's history, with five championships to its name, according to FIFA's official website.Complete FIFA World Cup Winners List (1930–2022)FIFA's records list eight nations as World Cup winners since the tournament began in 1930.",
+   "refQuote": "Argentina, Italy and France round out the top five for career World Cup match wins, reflecting sustained success across multiple editions of the tournament rather than title counts alone.Where does this leave the record books ahead of the 2026 final?Argentina enter the ongoing tournament as defending champions from 2022.",
+   "read": true,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Indiatimes",
+   "title": "FIFA 2026: Which country has won the most FIFA World Cup titles?",
+   "url": "https://economictimes.indiatimes.com/news/sports/football/fifa-2026-which-country-has-won-the-most-fifa-world-cup-titles/articleshow/132280323.cms",
+   "date": "Sun, 07 Jun 2026 07:00:00 GMT",
+   "words": 444,
+   "maxSim": 0.7465539845737824,
+   "allSents": [
+    {
+     "text": "West Germany won in 1990, Brazil in 1994, France in 1998, Brazil again in 2002, Italy in 2006, Spain in 2010, Germany in 2014, France in 2018, and Argentina in the most recent edition in 2022.Countries with the Most FIFA World Cup TrophiesAccording to FIFA's website, Brazil sits at the top with five titles, won in 1958, 1962, 1970, 1994 and 2002.",
+     "entail": 0.00589733563917757,
+     "contradict": 0.03103361728319796,
+     "sim": 0.7465539845737824
+    },
+    {
+     "text": "As the 2026 FIFA World Cup enters its knockout stages in the United States, Canada and Mexico, with the final set for July 19 in New Jersey, Brazil continues to hold the record for the most World Cup titles in the tournament's history, with five championships to its name, according to FIFA's official website.Complete FIFA World Cup Winners List (1930–2022)FIFA's records list eight nations as World Cup winners since the tournament began in 1930.",
+     "entail": 0.011111535447996456,
+     "contradict": 0.10871252251698878,
+     "sim": 0.6872139911531182
+    },
+    {
+     "text": "FIFA 2026: Which country has won the most FIFA World Cup titles?",
+     "entail": 0.0061097079978416615,
+     "contradict": 0.1343726849724768,
+     "sim": 0.6716542703155611
+    },
+    {
+     "text": "Brazil claimed its first two titles in 1958 and 1962, followed by England's solitary title in 1966.Also read: FIFA World Cup 2026 quarter-final ticket prices: Tickets now nearly 50% cheaper.",
+     "entail": 0.007786930466555288,
+     "contradict": 0.21434313921285933,
+     "sim": 0.5987160078509439
+    },
+    {
+     "text": "England and Spain round out the list of World Cup winners, with one title each.FIFA's records also show Brazil have featured in the World Cup 22 times, reaching eight semi-finals and six finals, the most participations of any nation.Teams with the Most World Cup Match WinsBeyond outright titles, Brazil also lead the all-time list for World Cup match victories, according to football statistics records.",
+     "entail": 0.0036645057784858597,
+     "contradict": 0.005467850073470207,
+     "sim": 0.5741051619893499
+    },
+    {
+     "text": "Argentina, Italy and France round out the top five for career World Cup match wins, reflecting sustained success across multiple editions of the tournament rather than title counts alone.Where does this leave the record books ahead of the 2026 final?Argentina enter the ongoing tournament as defending champions from 2022.",
+     "entail": 0.002761703669923163,
+     "contradict": 0.5074612042380533,
+     "sim": 0.5244190995857121
+    },
+    {
+     "text": "Brazil have recorded the most wins in tournament history, followed by Germany in second place.",
+     "entail": 0.0004420223167671616,
+     "contradict": 0.012209773908808359,
+     "sim": 0.5066451418954958
+    }
+   ]
+  },
+  {
+   "support": 0.00031317684669851157,
+   "refute": 0.014746118145853509,
+   "stance": "neutral",
+   "quote": "Have Brazil lost aura that made them defining World Cup team?.",
+   "quoteProb": 0.019661490861138012,
+   "supQuote": "Have Brazil lost aura that made them defining World Cup team?.",
+   "refQuote": "Have Brazil lost aura that made them defining World Cup team?.",
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Have Brazil lost aura that made them defining World Cup team?",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRHdXRzNzb1M1OFE5MzhDbDF6dGRJWnBjSG1Lamxyd3ROeThnTG5iVmw4UW9IQnN6QVhscE1xdG03R1F3M3QzMWQwVFBFVzJVN2N0QTZTaDNMRjB0ajU3OTdha01nLWNBZm5BMzR1bWdVd25taERqaWRPNUVVZW0zSUxtTnNJYTJiODBxNTBabFdQZ0lTV1R6SkZGOWpybzg?oc=5",
+   "date": "Fri, 03 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49747110507542003,
+   "allSents": [
+    {
+     "text": "Have Brazil lost aura that made them defining World Cup team?.",
+     "entail": 0.0007401042044614748,
+     "contradict": 0.0761373837716542,
+     "sim": 0.49747110507542003
+    }
+   ]
+  },
+  {
+   "support": 0.001251963619702528,
+   "refute": 0.1116197422218035,
+   "stance": "neutral",
+   "quote": "Brazil vs Norway Highlights, FIFA World Cup 2026 Round Of 16: Brazil Knocked Out Of World Cup, Haaland Leads Norway To History | BRA 1-2 NOR",
+   "quoteProb": 0.14882632296240467,
+   "supQuote": "NORWAY WIN, BRAZIL OUT!06 Jul 2026, 03:35 AMPENALTY for Brazil; Neymar GOAL!06 Jul 2026, 03:26 AMGOAL!",
+   "refQuote": "Brazil vs Norway Highlights, FIFA World Cup 2026 Round Of 16: Brazil Knocked Out Of World Cup, Haaland Leads Norway To History | BRA 1-2 NOR",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Brazil vs Norway Highlights, FIFA World Cup 2026 Round Of 16: Brazil Knocked Out Of World Cup, Haaland Leads Norway To History | BRA 1-2 NOR",
+   "url": "https://sports.ndtv.com/fifa-world-cup-2026/brazil-vs-norway-fifa-world-cup-round-of-16-bra-vs-nor-live-score-live-streaming-football-neymar-vinicius-jr-erling-haaland-11731109",
+   "date": "Sun, 05 Jul 2026 07:00:00 GMT",
+   "words": 156,
+   "maxSim": 0.5695001471884734,
+   "allSents": [
+    {
+     "text": "Brazil vs Norway Highlights, FIFA World Cup 2026 Round Of 16: Brazil Knocked Out Of World Cup, Haaland Leads Norway To History | BRA 1-2 NOR",
+     "entail": 0.00044640508451245094,
+     "contradict": 0.2986478456936515,
+     "sim": 0.5695001471884734
+    },
+    {
+     "text": "NORWAY WIN, BRAZIL OUT!06 Jul 2026, 03:35 AMPENALTY for Brazil; Neymar GOAL!06 Jul 2026, 03:26 AMGOAL!",
+     "entail": 0.004573090375142432,
+     "contradict": 0.07734387203832142,
+     "sim": 0.41898903496237355
+    },
+    {
+     "text": "BRA 0-0 NOR06 Jul 2026, 02:20 AMTerrific save by Alisson!06 Jul 2026, 02:02 AMHuge chance for Brazil, huge save!06 Jul 2026, 01:46 AMBrazil MISS PENALTY!06 Jul 2026, 01:35 AMNorway goal ruled out, OFFSIDE!06 Jul 2026, 01:31 AMKICK OFF!06 Jul 2026, 00:53 AMVinicius Jr vs Erling Haaland06 Jul 2026, 00:21 AMNorway starting XI06 Jul 2026, 00:13 AMCan Brazil end 38-year curse?06 Jul 2026, 00:12 AMBrazil vs Norway, Round of 16!",
+     "entail": 0.0004741532450898201,
+     "contradict": 0.2905450373010642,
+     "sim": 0.3714399041930025
+    }
+   ]
+  },
+  {
+   "support": 0.0016744640417569894,
+   "refute": 0.07349814783447887,
+   "stance": "neutral",
+   "quote": "27 - reached the round of 16 during the 2022 tournament before losing to eventual champion Argentina.Turkey is back in the World Cup for the first time since 2002, when it finished third.",
+   "quoteProb": 0.07856403072901352,
+   "supQuote": "FIFA World Cup 2026 Day 3, Today's Schedule: Brazil vs Morocco, Qatar vs Switzerland, Haiti vs Scotland, Australia vs Turkiye",
+   "refQuote": "27 - reached the round of 16 during the 2022 tournament before losing to eventual champion Argentina.Turkey is back in the World Cup for the first time since 2002, when it finished third.",
+   "read": true,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "FIFA World Cup 2026 Day 3, Today's Schedule: Brazil vs Morocco, Qatar vs Switzerland, Haiti vs Scotland, Australia vs Turkiye",
+   "url": "https://sports.ndtv.com/fifa-world-cup-2026/fifa-world-cup-2026-day-3-todays-schedule-brazil-vs-morocco-qatar-vs-switzerland-haiti-vs-scotland-australia-vs-turkiye-11631660",
+   "date": "Fri, 05 Dec 2025 08:00:00 GMT",
+   "words": 553,
+   "maxSim": 0.5809995427150026,
+   "allSents": [
+    {
+     "text": "Five-time champions Brazil will begin their bid for a record-extending sixth FIFA World Cup title.© X (Twitter)Five-time champions Brazil will begin their bid for a record-extending sixth FIFA World Cup title on Saturday, as they face Morocco in a Group C fixture at the New York New Jersey Stadium.",
+     "entail": 0.0006655956971397092,
+     "contradict": 0.07655947860250854,
+     "sim": 0.5809995427150026
+    },
+    {
+     "text": "FIFA World Cup 2026 Day 3, Today's Schedule: Brazil vs Morocco, Qatar vs Switzerland, Haiti vs Scotland, Australia vs Turkiye",
+     "entail": 0.003149275474888204,
+     "contradict": 0.04450119281439583,
+     "sim": 0.5214757174136229
+    },
+    {
+     "text": "The Swiss have never won a knockout-round game despite advancing out of their group three times.Key detailsDate and kick-off time: Sunday, June 14, 12:30 AM IST (Saturday, 12 PM Local Time)Venue: San Francisco Bay Stadium (Santa Clara)Referee: Said MartinezBrazil vs Morocco - Group C - 3:30 AM IST, Sunday (6 PM Local Time, Saturday)Brazil have one of the most historically successful teams, winning World Cups in 1958, 1962, 1970, 1994 and 2002.",
+     "entail": 0.0011974721201933576,
+     "contradict": 0.19376617557872844,
+     "sim": 0.5102642047458696
+    },
+    {
+     "text": "27 - reached the round of 16 during the 2022 tournament before losing to eventual champion Argentina.Turkey is back in the World Cup for the first time since 2002, when it finished third.",
+     "entail": 0.0005808547149368533,
+     "contradict": 0.9657500140277202,
+     "sim": 0.44440508296801073
+    },
+    {
+     "text": "Scotland is back for the first time since 1998.Haiti has never earned a World Cup point.",
+     "entail": 0.00019277622258526714,
+     "contradict": 0.298905181516954,
+     "sim": 0.33040892717935505
+    }
+   ]
+  },
+  {
+   "support": 0.00011160302647654605,
+   "refute": 0.04718888123939874,
+   "stance": "neutral",
+   "quote": "How many times has France won the World Cup.",
+   "quoteProb": 0.06291850831919832,
+   "supQuote": "How many times has France won the World Cup.",
+   "refQuote": "How many times has France won the World Cup.",
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "How many times has France won the World Cup",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnVpQW5Lc2FxZGlKZ2pBRU9jbDVDLVJNeTFhclJNNjRmTC1oYmtyWnlTVkVCUFluRGVzOWxuRWlWdmk4dzVOVFg5R1NwaEVyMXVONW5FSTZaNEFZcEk2cFNEVHg4QlZBQldnREtQLUhMUWJSUXE1QzBXYU56c2JpTzB0NHp1NXZfaEhxUm5URnowUQ?oc=5",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.43903708604912556,
+   "allSents": [
+    {
+     "text": "How many times has France won the World Cup.",
+     "entail": 0.00037458647786475986,
+     "contradict": 0.9915147962797859,
+     "sim": 0.43903708604912556
+    }
+   ]
+  },
+  {
+   "support": 0.00024911207480812043,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "More than 25 years separate youngest and oldest players at FIFA World Cup 2026",
+   "quoteProb": 0.00025953655938400064,
+   "supQuote": "More than 25 years separate youngest and oldest players at FIFA World Cup 2026",
+   "refQuote": "More than 25 years separate youngest and oldest players at FIFA World Cup 2026",
+   "read": true,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "More than 25 years separate youngest and oldest players at FIFA World Cup 2026",
+   "url": "https://www.livemint.com/sports/more-than-25-years-separate-youngest-and-oldest-players-at-fifa-world-cup-2026-11780741111856.html",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 480,
+   "maxSim": 0.4112904477019139,
+   "allSents": [
+    {
+     "text": "More than 25 years separate youngest and oldest players at FIFA World Cup 2026",
+     "entail": 0.0008162227546042841,
+     "contradict": 0.2921235316367398,
+     "sim": 0.4112904477019139
+    },
+    {
+     "text": "Brazil manager Carlo Ancelotti has opted for experience in key areas, selecting 34-year-olds Neymar, Casemiro and Danilo as he attempts to guide the five-time champions to their first World Cup title since 2002.Scotland, returning to the World Cup for the first time since 1998, also possesses one of the older squads in the competition.In contrast, the Ivory Coast has assembled the youngest squad among the 48 finalists.",
+     "entail": 0.0008617039368801436,
+     "contradict": 0.012970614552170388,
+     "sim": 0.38847994550682063
+    }
+   ]
+  },
+  {
+   "support": 0.0017032073235930124,
+   "refute": 0.1307645805052746,
+   "stance": "neutral",
+   "quote": "The winner of that match will advance to the FIFA Women’s World Cup 2027 Play-Off Tournament in February for a place in Brazil 2027.",
+   "quoteProb": 0.16405571702041938,
+   "supQuote": "The winner of that match will advance to the FIFA Women’s World Cup 2027 Play-Off Tournament in February for a place in Brazil 2027.",
+   "refQuote": "The winner of that match will advance to the FIFA Women’s World Cup 2027 Play-Off Tournament in February for a place in Brazil 2027.",
+   "read": true,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Haitian Times",
+   "title": "Haiti faces Mexico in rematch for 2027 Women’s World Cup spot",
+   "url": "https://haitiantimes.com/2026/11/28/haiti-mexico-2026-concacaf-w-quarterfinal/",
+   "date": "Sat, 28 Nov 2026 10:00:00 GMT",
+   "words": 940,
+   "maxSim": 0.6448101429425779,
+   "allSents": [
+    {
+     "text": "The winner of that match will advance to the FIFA Women’s World Cup 2027 Play-Off Tournament in February for a place in Brazil 2027.",
+     "entail": 0.0021539864646948617,
+     "contradict": 0.2189256875242368,
+     "sim": 0.6448101429425779
+    },
+    {
+     "text": "In July 2022, Haiti defeated Mexico 3-0 in the group stage of the Concacaf W Championship.",
+     "entail": 0.0007833135827452656,
+     "contradict": 0.9926093760370818,
+     "sim": 0.42933635276038923
+    },
+    {
+     "text": "Haiti’s women’s national soccer team will face Mexico in a Concacaf W Championship quarterfinal that may send Les Grenadières to their second consecutive FIFA Women’s World Cup in 2027 and possibly qualify them for the 2028 Olympics.",
+     "entail": 0.0012437353127973067,
+     "contradict": 0.1064724943859554,
+     "sim": 0.42570287991192235
+    },
+    {
+     "text": "A win over El Tri will send Les Grenadières to their second consecutive FIFA World Cup.",
+     "entail": 0.0003338427086708489,
+     "contradict": 0.9652377490413838,
+     "sim": 0.40689990862979863
+    },
+    {
+     "text": "Haiti faces Mexico in rematch for 2027 Women’s World Cup spot",
+     "entail": 0.00038354177118568524,
+     "contradict": 0.29671234927406526,
+     "sim": 0.38258127047168705
+    },
+    {
+     "text": "A two-time Olympic gold medal-winning coach with the United States and a former coach of Brazil and Sweden, she brings extensive international experience to Haiti’s effort to return to the World Cup.",
+     "entail": 0.0006179968106381559,
+     "contradict": 0.9170294377038738,
+     "sim": 0.3490989272525915
+    },
+    {
+     "text": "1 and automatically qualify for the World Cup.",
+     "entail": 0.0007137100474207994,
+     "contradict": 0.33566618114175273,
+     "sim": 0.3461027777275148
+    }
+   ]
+  },
+  {
+   "support": 0.0024551593724111997,
+   "refute": 0.029663992312773058,
+   "stance": "neutral",
+   "quote": "Mexico Women's National Football Team: Win vs Haiti Can Seal Brazil 2027",
+   "quoteProb": 0.03725793819802225,
+   "supQuote": "Mexico Women's National Football Team: Win vs Haiti Can Seal Brazil 2027",
+   "refQuote": "Mexico Women's National Football Team: Win vs Haiti Can Seal Brazil 2027",
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "El-Balad",
+   "title": "Mexico Women's National Football Team: Win vs Haiti Can Seal Brazil 2027",
+   "url": "https://www.el-balad.com/17070863",
+   "date": "Sat, 28 Nov 2026 23:14:45 GMT",
+   "words": 530,
+   "maxSim": 0.46543586818730853,
+   "allSents": [
+    {
+     "text": "That failure was followed by a scoreless group-stage exit in 2022, another reminder that talent alone had not been enough to carry the team through qualification.Why this match matters nowPedro López was appointed by the Mexican Football Federation in September 2022 to end that drought, and the target has been clear ever since: get Mexico back to a World Cup and build toward Brazil 2027.",
+     "entail": 0.0009616921435886801,
+     "contradict": 0.04544089239356401,
+     "sim": 0.46543586818730853
+    },
+    {
+     "text": "Mexico Women's National Football Team: Win vs Haiti Can Seal Brazil 2027",
+     "entail": 0.006760191629768755,
+     "contradict": 0.2684376523949664,
+     "sim": 0.46163865001680465
+    }
+   ]
+  },
+  {
+   "support": 0.0004040949411779182,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The program booked its spot at the 2027 World Cup on Friday night, with a lopsided 8-0, win against El Salvador in the Concacaf W Championship quarterfinals at Texas Health Mansfield Stadium.",
+   "quoteProb": 0.00048635162643205954,
+   "supQuote": "The program booked its spot at the 2027 World Cup on Friday night, with a lopsided 8-0, win against El Salvador in the Concacaf W Championship quarterfinals at Texas Health Mansfield Stadium.",
+   "refQuote": "The program booked its spot at the 2027 World Cup on Friday night, with a lopsided 8-0, win against El Salvador in the Concacaf W Championship quarterfinals at Texas Health Mansfield Stadium.",
+   "read": true,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "CBS Sports",
+   "title": "USWNT vs. El Salvador takeaways: Ashley Sanchez six-minute hat trick helps clinch spot in 2027 World Cup",
+   "url": "https://www.cbssports.com/soccer/news/uswnt-vs-el-salvador-takeaways-ashley-sanchez-six-minute-hat-trick-helps-clinch-spot-in-2027-world-cup/",
+   "date": "Sat, 28 Nov 2026 03:36:36 GMT",
+   "words": 1506,
+   "maxSim": 0.41192799364469257,
+   "allSents": [
+    {
+     "text": "The program booked its spot at the 2027 World Cup on Friday night, with a lopsided 8-0, win against El Salvador in the Concacaf W Championship quarterfinals at Texas Health Mansfield Stadium.",
+     "entail": 0.0015208265931361353,
+     "contradict": 0.26566743860573355,
+     "sim": 0.41192799364469257
+    },
+    {
+     "text": "The U.S. women's national team are officially looking ahead to the 2027 FIFA Women's World Cup.",
+     "entail": 0.0004570892301747966,
+     "contradict": 0.2917058848617376,
+     "sim": 0.4014420934467805
+    },
+    {
+     "text": "USWNT vs. El Salvador takeaways: Ashley Sanchez six-minute hat trick helps clinch spot in 2027 World Cup",
+     "entail": 0.0011009102523065794,
+     "contradict": 0.28420456294901514,
+     "sim": 0.34996279367113187
+    },
+    {
+     "text": "Sanchez's six-minute hat trick With a new knockout format for the Concacaf W Championship, the four quarterfinal winners qualify for Brazil directly, while the four losers drop into a play-in round for a shot at an intercontinental playoff spot.",
+     "entail": 0.0013254798143957195,
+     "contradict": 0.596181769946086,
+     "sim": 0.3415424733725773
+    },
+    {
+     "text": "El Salvador's World Cup hopes are not over.",
+     "entail": 0.0004862083920282466,
+     "contradict": 0.959609224121955,
+     "sim": 0.3344547582565321
+    }
+   ]
+  },
+  {
+   "support": 0.0019580675104520716,
+   "refute": 0.016159989085123692,
+   "stance": "neutral",
+   "quote": "Win and they’re in! Reggae Girlz face Costa Rica with Brazil 2027 in sight",
+   "quoteProb": 0.02154665211349826,
+   "supQuote": "Win and they’re in! Reggae Girlz face Costa Rica with Brazil 2027 in sight",
+   "refQuote": "Win and they’re in! Reggae Girlz face Costa Rica with Brazil 2027 in sight",
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Caribbean National Weekly",
+   "title": "Win and they’re in! Reggae Girlz face Costa Rica with Brazil 2027 in sight",
+   "url": "https://www.caribbeannationalweekly.com/posts/win-and-theyre-in--reggae-girlz-face-costa-rica-with-brazil-2027-in-sight",
+   "date": "Fri, 27 Nov 2026 19:42:28 GMT",
+   "words": 1259,
+   "maxSim": 0.4720562572075459,
+   "allSents": [
+    {
+     "text": "Win and they’re in! Reggae Girlz face Costa Rica with Brazil 2027 in sight",
+     "entail": 0.00531084921316591,
+     "contradict": 0.1241732690899736,
+     "sim": 0.4720562572075459
+    }
+   ]
+  },
+  {
+   "support": 0.00006365247003615115,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "USWNT dismantles El Salvador 8-0, claiming 2027 Women’s World Cup spot - The Athletic.",
+   "quoteProb": 0.00008486996004820153,
+   "supQuote": "USWNT dismantles El Salvador 8-0, claiming 2027 Women’s World Cup spot - The Athletic.",
+   "refQuote": "USWNT dismantles El Salvador 8-0, claiming 2027 Women’s World Cup spot - The Athletic.",
+   "read": false,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "USWNT dismantles El Salvador 8-0, claiming 2027 Women’s World Cup spot - The Athletic",
+   "url": "https://www.nytimes.com/athletic/7817619/2026/11/27/uswnt-el-salvador-womens-world-cup-qualification/",
+   "date": "Sat, 28 Nov 2026 14:07:00 GMT",
+   "words": 0,
+   "maxSim": 0.34706063461304565,
+   "allSents": [
+    {
+     "text": "USWNT dismantles El Salvador 8-0, claiming 2027 Women’s World Cup spot - The Athletic.",
+     "entail": 0.0006311960359462761,
+     "contradict": 0.29717322422467807,
+     "sim": 0.34706063461304565
+    }
+   ]
+  },
+  {
+   "support": 0.000060453443520936366,
+   "refute": 0.0488305894798081,
+   "stance": "neutral",
+   "quote": "England at FIFA World Cup 2026: The Three Lions' results, scores and standings - full list.",
+   "quoteProb": 0.06510745263974413,
+   "supQuote": "England at FIFA World Cup 2026: The Three Lions' results, scores and standings - full list.",
+   "refQuote": "England at FIFA World Cup 2026: The Three Lions' results, scores and standings - full list.",
+   "read": false,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "England at FIFA World Cup 2026: The Three Lions' results, scores and standings - full list",
+   "url": "https://www.olympics.com/en/news/england-fifa-world-cup-2026-three-lions-results-scores-standings-full-list",
+   "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4852369336075605,
+   "allSents": [
+    {
+     "text": "England at FIFA World Cup 2026: The Three Lions' results, scores and standings - full list.",
+     "entail": 0.0001215866320118259,
+     "contradict": 0.2994045659690478,
+     "sim": 0.4852369336075605
+    },
+    {
+     "text": "This year’s showpiece is England’s eighth consecutive year competing at the World Cup, 60 years after they won the event on home soil.",
+     "entail": 0.00024489335071851384,
+     "contradict": 0.9912744835856626,
+     "sim": 0.3696948946739865
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Brazil at FIFA World Cup 2026: Can Neymar and Vini Jr make the difference? All players, full squad list, key stats and schedule",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWlZMaV8tRk9mOWQ1Z2JER1hLcG5EWFMydmxKU2xqS2plYXBobkRrdVM2emNqT25MMURfZ0RwUEdBLVZlOTZ6UDlZZHF0amJoN1F0WFZWa0JSMFhZT21DNENHNVNUbHJfUGxVWll5azFHUDZHSzZQMUpoRnY4UzNqbHQyaVlWbnpUblFfM0l2TGo1aXR5azUxVC1NMTBIdw?oc=5",
+   "date": "Sun, 07 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5043314958536079,
+   "allSents": [
+    {
+     "text": "Brazil at FIFA World Cup 2026: Can Neymar and Vini Jr make the difference?",
+     "entail": 0.0008447846600973124,
+     "contradict": 0.2918769989329643,
+     "sim": 0.5043314958536079
+    }
+   ]
+  },
+  {
+   "support": 0.00023682675611653176,
+   "refute": 0.0034330157869162958,
+   "stance": "neutral",
+   "quote": "Know all the FIFA World Cup Golden Boot winners.",
+   "quoteProb": 0.004577354382555061,
+   "supQuote": "Know all the FIFA World Cup Golden Boot winners.",
+   "refQuote": "Know all the FIFA World Cup Golden Boot winners.",
+   "read": false,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "FIFA World Cup Golden Boot winners: Know the top goal scorers",
+   "url": "https://www.olympics.com/en/news/fifa-world-cup-golden-boot-winners-top-goal-scorers",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4439523677173975,
+   "allSents": [
+    {
+     "text": "Know all the FIFA World Cup Golden Boot winners.",
+     "entail": 0.0006782977957356659,
+     "contradict": 0.057330712811707,
+     "sim": 0.4439523677173975
+    },
+    {
+     "text": "FIFA World Cup Golden Boot winners: Know the top goal scorers.",
+     "entail": 0.0007274578941116545,
+     "contradict": 0.020071838815794663,
+     "sim": 0.3531023688586066
+    }
+   ]
+  },
+  {
+   "support": 0.00009021643585064905,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Emotional Truths on Neymar Retirement from Brazil After 16 Years. ![Neymar retirement from Brazil national team after World Cup 2026](https://ikona.telesurenglish.net/content/uploads/2026/07/rss-efe8a8b83cf8faa1687f764c2b1caa58aa0aa57df92w-696x464-1.jpg.webp) **Neymar retirement ends a 16-year Brazil career with 80 goals, 130 caps, and a complex legacy after the World Cup 2026 exit.** **Related:** [Top House Democrat Launches Investigation Into …",
+   "quoteProb": 0.00012028858113419873,
+   "supQuote": "Emotional Truths on Neymar Retirement from Brazil After 16 Years. ![Neymar retirement from Brazil national team after World Cup 2026](https://ikona.telesurenglish.net/content/uploads/2026/07/rss-efe8a8b83cf8faa1687f764c2b1caa58aa0aa57df92w-696x464-1.jpg.webp) **Neymar retirement ends a 16-year Brazil career with 80 goals, 130 caps, and a complex legacy after the World Cup 2026 exit.** **Related:** [Top House Democrat Launches Investigation Into …",
+   "refQuote": "Emotional Truths on Neymar Retirement from Brazil After 16 Years. ![Neymar retirement from Brazil national team after World Cup 2026](https://ikona.telesurenglish.net/content/uploads/2026/07/rss-efe8a8b83cf8faa1687f764c2b1caa58aa0aa57df92w-696x464-1.jpg.webp) **Neymar retirement ends a 16-year Brazil career with 80 goals, 130 caps, and a complex legacy after the World Cup 2026 exit.** **Related:** [Top House Democrat Launches Investigation Into …",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!latam",
+   "title": "Emotional Truths on Neymar Retirement from Brazil After 16 Years",
+   "url": "https://news.abolish.capital/post/68095",
+   "date": "2026-07-29T19:41:28.027419Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.3755286393873968,
+   "allSents": [
+    {
+     "text": "Emotional Truths on Neymar Retirement from Brazil After 16 Years. ![Neymar retirement from Brazil national team after World Cup 2026](https://ikona.telesurenglish.net/content/uploads/2026/07/rss-efe8a8b83cf8faa1687f764c2b1caa58aa0aa57df92w-696x464-1.jpg.webp) **Neymar retirement ends a 16-year Brazil career with 80 goals, 130 caps, and a complex legacy after the World Cup 2026 exit.** **Related:** [Top House Democrat Launches Investigation Into …",
+     "entail": 0.0005574177389986825,
+     "contradict": 0.23505190117545388,
+     "sim": 0.3755286393873968
+    }
+   ]
+  },
+  {
+   "support": 0.0004978422616364506,
+   "refute": 0.0006598236236025143,
+   "stance": "neutral",
+   "quote": "World Cup Juggernauts Reflect Global Power Imbalances. ![](https://ikona.telesurenglish.net/content/uploads/2026/06/cnne-527761-datomundialista-paises-que-han-ganado-el-trofeo-en-el-mundial-3-1024x576.jpg.webp) ***European institutional wealth contrasts with Brazil’s street-born creativity amid a corporate takeover of the people’s game*** The FIFA [World Cup](https://www.telesurenglish.net/messi-equals-world-cup-goals-record/) is often presented…",
+   "quoteProb": 0.000879764831470019,
+   "supQuote": "World Cup Juggernauts Reflect Global Power Imbalances. ![](https://ikona.telesurenglish.net/content/uploads/2026/06/cnne-527761-datomundialista-paises-que-han-ganado-el-trofeo-en-el-mundial-3-1024x576.jpg.webp) ***European institutional wealth contrasts with Brazil’s street-born creativity amid a corporate takeover of the people’s game*** The FIFA [World Cup](https://www.telesurenglish.net/messi-equals-world-cup-goals-record/) is often presented…",
+   "refQuote": "World Cup Juggernauts Reflect Global Power Imbalances. ![](https://ikona.telesurenglish.net/content/uploads/2026/06/cnne-527761-datomundialista-paises-que-han-ganado-el-trofeo-en-el-mundial-3-1024x576.jpg.webp) ***European institutional wealth contrasts with Brazil’s street-born creativity amid a corporate takeover of the people’s game*** The FIFA [World Cup](https://www.telesurenglish.net/messi-equals-world-cup-goals-record/) is often presented…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!latam",
+   "title": "World Cup Juggernauts Reflect Global Power Imbalances",
+   "url": "https://news.abolish.capital/post/57895",
+   "date": "2026-06-18T19:20:18.889739Z",
+   "score": 0,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.4657270457389212,
+   "allSents": [
+    {
+     "text": "World Cup Juggernauts Reflect Global Power Imbalances. ![](https://ikona.telesurenglish.net/content/uploads/2026/06/cnne-527761-datomundialista-paises-que-han-ganado-el-trofeo-en-el-mundial-3-1024x576.jpg.webp) ***European institutional wealth contrasts with Brazil’s street-born creativity amid a corporate takeover of the people’s game*** The FIFA [World Cup](https://www.telesurenglish.net/messi-equals-world-cup-goals-record/) is often presented…",
+     "entail": 0.001401861643812038,
+     "contradict": 0.005771845636998115,
+     "sim": 0.4657270457389212
+    }
+   ]
+  },
+  {
+   "support": 0.0006756985578334288,
+   "refute": 0.02720107916712167,
+   "stance": "neutral",
+   "quote": "ABOUT THE 2022 WORLD CUP The 2022 FIFA World Cup™ in Qatar is the 22nd edition of the biggest sporting event on the planet.",
+   "quoteProb": 0.035854112880184086,
+   "supQuote": "ABOUT THE 2022 WORLD CUP The 2022 FIFA World Cup™ in Qatar is the 22nd edition of the biggest sporting event on the planet.",
+   "refQuote": "ABOUT THE 2022 WORLD CUP The 2022 FIFA World Cup™ in Qatar is the 22nd edition of the biggest sporting event on the planet.",
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "FOX Sports",
+   "title": "FIFA 2022 World Cup News",
+   "url": "https://www.foxsports.com/soccer/2022-fifa-world-cup/news",
+   "date": "Fri, 27 Nov 2026 21:27:00 GMT",
+   "words": 99,
+   "maxSim": 0.5775738800637632,
+   "allSents": [
+    {
+     "text": "ABOUT THE 2022 WORLD CUP The 2022 FIFA World Cup™ in Qatar is the 22nd edition of the biggest sporting event on the planet.",
+     "entail": 0.0009465363476051455,
+     "contradict": 0.06826152824124564,
+     "sim": 0.5775738800637632
+    },
+    {
+     "text": "FIFA 2022 World Cup News",
+     "entail": 0.0006344520803352276,
+     "contradict": 0.0028954632887953627,
+     "sim": 0.5486817932805986
+    },
+    {
+     "text": "Check out our FIFA World Cup 2022 Fan Guide for everything you need to know about this year's event.",
+     "entail": 0.00044465874445022576,
+     "contradict": 0.001707978316293542,
+     "sim": 0.4990052713876466
+    }
+   ]
+  },
+  {
+   "support": 0.0002217478048902733,
+   "refute": 0.031410068026381216,
+   "stance": "neutral",
+   "quote": "List of World Cup winners: Where Spain ranks on title leaderboard after 2026 triumph.",
+   "quoteProb": 0.04188009070184162,
+   "supQuote": "List of World Cup winners: Where Spain ranks on title leaderboard after 2026 triumph.",
+   "refQuote": "List of World Cup winners: Where Spain ranks on title leaderboard after 2026 triumph.",
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NBC New York",
+   "title": "List of World Cup winners: Where Spain ranks on title leaderboard after 2026 triumph",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWGt4endQRkg3NTB0UFNDNGM3eVVuOWxWU0lhNVlIajIzOVN3MUltTDlHYzBsd2ZwVmpoc1QtZzVXbTA4VGg2bjktUm9reVI3d0cwWE9CQmRONW01cG9jd2gwQ1Z3R0ZWSlllT1ZvbFYyX1VwNmFlWWJTR1NMZ0M0S0NXdm1MR3hMMG92YW5JSdIBlwFBVV95cUxOUXBEZ3VQcFdwSDZZZmo2cXhpYlhWaWoxSmY3akVkcnV6ZGVPTWdaR1M1VGpGV1Z6RmNOTUlVdVZaWFdlNlRSS0V4eDdmR3FYOXVZM2hoQkh0a2Vhcy0tZ1Uzamp4SnNNUThZeGk1ZkFPcGFCcEdfclluM19wWk9KOHVHQUlPbVl2NWhSdERKTkswUmY0dnpZ?oc=5",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.46653727143525464,
+   "allSents": [
+    {
+     "text": "List of World Cup winners: Where Spain ranks on title leaderboard after 2026 triumph.",
+     "entail": 0.0006213762724521725,
+     "contradict": 0.269977736619825,
+     "sim": 0.46653727143525464
+    }
+   ]
+  },
+  {
+   "support": 0.0003191215489084955,
+   "refute": 0.000550125258063678,
+   "stance": "neutral",
+   "quote": "A look back at the 2022 FIFA World Cup final.",
+   "quoteProb": 0.000733500344084904,
+   "supQuote": "A look back at the 2022 FIFA World Cup final.",
+   "refQuote": "A look back at the 2022 FIFA World Cup final.",
+   "read": false,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CBS News",
+   "title": "A look back at the 2022 FIFA World Cup final",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUzN3M3lUdDUtOHFaM3d5QWN3SE1mS2gyR202SkYxZHc2Z1FmSXg3WmlWMXE4NlNqS05KNTUxS3BpSjdvZFRieDRPbFlucFhSaWZ2R2U2OXBrZFljTmhyT3hFd0Qyb3U1V3pqZnptUnRxNlpHVHh3eXJodWRuRnBtaEtKVFE?oc=5",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5686149191522752,
+   "allSents": [
+    {
+     "text": "A look back at the 2022 FIFA World Cup final.",
+     "entail": 0.0005544122045068091,
+     "contradict": 0.0014806730339098817,
+     "sim": 0.5686149191522752
+    }
+   ]
+  },
+  {
+   "support": 0.00036492353377102533,
+   "refute": 0.0039046631643540283,
+   "stance": "neutral",
+   "quote": "Brazil avoid World Cup shock with late win vs.",
+   "quoteProb": 0.005206217552472038,
+   "supQuote": "Brazil avoid World Cup shock with late win vs.",
+   "refQuote": "Brazil avoid World Cup shock with late win vs.",
+   "read": false,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Brazil avoid World Cup shock with late win vs. Japan to reach round of 16",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0ZEaUJJcm5vYjlSRF9WSURGOHNhZkdOUzM1ZDF2aDRiWjJWdngtTmZqampCem91X25uQ19oQzgwZjRfNnA1Zlk1QmhlNU5PWVF6TnpkMUJJamxOUzROUjZGRFJRbTNVZ0IwUUJwMUFndDFVa2dQVC13ckN2dk1Fb2FEYWp5NXJHVUNyTGMwMDRXd251U1ZuLW83TnpGWUY5azVoZzBlVWM1SmFsZ0E?oc=5",
+   "date": "Mon, 29 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5243614865394507,
+   "allSents": [
+    {
+     "text": "Brazil avoid World Cup shock with late win vs.",
+     "entail": 0.0007590324512455963,
+     "contradict": 0.0149659162353077,
+     "sim": 0.5243614865394507
+    }
+   ]
+  },
+  {
+   "support": 0.0009965748704395597,
+   "refute": 0.10375796655537595,
+   "stance": "neutral",
+   "quote": "FIFA World Cup winners list (1930–2026): Every champion, runner-up and title count.",
+   "quoteProb": 0.13089435595032142,
+   "supQuote": "FIFA World Cup winners list (1930–2026): Every champion, runner-up and title count.",
+   "refQuote": "FIFA World Cup winners list (1930–2026): Every champion, runner-up and title count.",
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "FIFA World Cup winners list (1930–2026): Every champion, runner-up and title count",
+   "url": "https://timesofindia.indiatimes.com/sports/football/fifa-world-cup/fifa-world-cup-winners-list-19302026-every-champion-runner-up-and-title-count/articleshow/132499522.cms",
+   "date": "Fri, 26 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5816314790014714,
+   "allSents": [
+    {
+     "text": "FIFA World Cup winners list (1930–2026): Every champion, runner-up and title count.",
+     "entail": 0.0014194050747035284,
+     "contradict": 0.24294962236124157,
+     "sim": 0.5816314790014714
+    },
+    {
+     "text": "The FIFA World Cup is the biggest tournament in men’s football, and only eight countries have won it since the competition began in 1930.",
+     "entail": 0.0010257494249628384,
+     "contradict": 0.09438070675745643,
+     "sim": 0.49103824225847037
+    },
+    {
+     "text": "Brazil leads the all-time list with five titles, followed by ...",
+     "entail": 0.0005560855990408163,
+     "contradict": 0.028040177595743218,
+     "sim": 0.4056122709071353
+    }
+   ]
+  },
+  {
+   "support": 0.0009405151167016183,
+   "refute": 0.17261562274636863,
+   "stance": "neutral",
+   "quote": "Brazil leads the way with five World Cup titles, winning in 1958, 1962, 1970, 1994 and 2002.",
+   "quoteProb": 0.19230727425627672,
+   "supQuote": "Brazil leads the way with five World Cup titles, winning in 1958, 1962, 1970, 1994 and 2002.",
+   "refQuote": "Brazil leads the way with five World Cup titles, winning in 1958, 1962, 1970, 1994 and 2002.",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NBC Washington",
+   "title": "List of World Cup winners: Where Spain ranks on title leaderboard after 2026 triumph",
+   "url": "https://www.nbcwashington.com/world-cup/fifa-world-cup-winners-list-year-by-year/4131159/?os",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 659,
+   "maxSim": 0.6181203110761317,
+   "allSents": [
+    {
+     "text": "Brazil leads the way with five World Cup titles, winning in 1958, 1962, 1970, 1994 and 2002.",
+     "entail": 0.00122592900587375,
+     "contradict": 0.29119771700092684,
+     "sim": 0.6181203110761317
+    },
+    {
+     "text": "How many countries have won the FIFA World Cup?",
+     "entail": 0.0010263940267638493,
+     "contradict": 0.4793911671400692,
+     "sim": 0.5783752767031745
+    },
+    {
+     "text": "The Spaniards won their second World Cup Sunday, taking down reigning champion Argentina 1-0 in extra time of the 2026 final at New York New Jersey Stadium in East Rutherford, New Jersey.",
+     "entail": 0.0003289916145046594,
+     "contradict": 0.291851582199803,
+     "sim": 0.5367106931826539
+    },
+    {
+     "text": "List of every FIFA World Cup winner Here's a look at all of the World Cup champions, along with their final results: 1930: Uruguay (4-2 win vs.",
+     "entail": 0.0001943939615945694,
+     "contradict": 0.2981041659986836,
+     "sim": 0.4935034346872482
+    },
+    {
+     "text": "Argentina in extra time) The 2026 FIFA World Cup is the first with 48 teams, but FIFA is already considering expanding to 64.",
+     "entail": 0.0009768020526272053,
+     "contradict": 0.16064639187518406,
+     "sim": 0.4502273801228778
+    },
+    {
+     "text": "Spain has reached the World Cup final twice and won both games by a 1-0 score on a goal in the second half of extra time.",
+     "entail": 0.0002878150646484956,
+     "contradict": 0.9795584335840296,
+     "sim": 0.449953323822593
+    },
+    {
+     "text": "List of World Cup winners: Where Spain ranks on title leaderboard after 2026 triumph",
+     "entail": 0.0008169336689524262,
+     "contradict": 0.2706509619895828,
+     "sim": 0.43861211826538055
+    }
+   ]
+  },
+  {
+   "support": 0.00010370141880351064,
+   "refute": 0.06349861217858178,
+   "stance": "neutral",
+   "quote": "Argentina football team in action during FIFA World Cup 2026© AFPLionel Messi could not control his emotions as the final whistle sounded during the FIFA World Cup 2026 Round of 16 clash between Argentina and Egypt.",
+   "quoteProb": 0.06787910016675905,
+   "supQuote": "FIFA Favouring Argentina? The Big Controversy That Has World Cup 2026 In A Chokehold",
+   "refQuote": "Argentina football team in action during FIFA World Cup 2026© AFPLionel Messi could not control his emotions as the final whistle sounded during the FIFA World Cup 2026 Round of 16 clash between Argentina and Egypt.",
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "FIFA Favouring Argentina? The Big Controversy That Has World Cup 2026 In A Chokehold",
+   "url": "https://sports.ndtv.com/fifa-world-cup-2026/fifa-favouring-argentina-the-big-controversy-that-has-world-cup-2026-in-a-chokehold-11747197",
+   "date": "Thu, 09 Jul 2026 07:00:00 GMT",
+   "words": 831,
+   "maxSim": 0.48885580084162594,
+   "allSents": [
+    {
+     "text": "Argentina football team in action during FIFA World Cup 2026© AFPLionel Messi could not control his emotions as the final whistle sounded during the FIFA World Cup 2026 Round of 16 clash between Argentina and Egypt.",
+     "entail": 0.0001241526997542522,
+     "contradict": 0.29574458217203775,
+     "sim": 0.48885580084162594
+    },
+    {
+     "text": "FIFA Favouring Argentina? The Big Controversy That Has World Cup 2026 In A Chokehold",
+     "entail": 0.00021305297792161598,
+     "contradict": 0.29806002225342193,
+     "sim": 0.47068490685198405
+    },
+    {
+     "text": "Even in 2022, Argentina were awarded a record-breaking 5 penalties as they went on to clinch the title with a win over France in the final.The other factor that a number of fans have been pointing out is the relatively easy fixtures that Argentina have received in the tournament till now.",
+     "entail": 0.00036920627387188,
+     "contradict": 0.9718544381575647,
+     "sim": 0.3977426598773648
+    }
+   ]
+  },
+  {
+   "support": 0.00014180011102870972,
+   "refute": 0.0014070110051736205,
+   "stance": "neutral",
+   "quote": "ODDS and EVENS | World Cup Storylines Collide in Japan-Brazil Showdown.",
+   "quoteProb": 0.0018760146735648275,
+   "supQuote": "ODDS and EVENS | World Cup Storylines Collide in Japan-Brazil Showdown.",
+   "refQuote": "ODDS and EVENS | World Cup Storylines Collide in Japan-Brazil Showdown.",
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "JAPAN Forward",
+   "title": "ODDS and EVENS | World Cup Storylines Collide in Japan-Brazil Showdown",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOWh6alc2WHFkUHRvSzZCTnF5VmlndkR2RVBaVldIb0p6MTJQY0VUVTFXNG1ReXZqbHlpeVRrTWExZ2JKMmlldWFsUS1LYm9Lemk0R1ZRNjk3dlF1SmgxcWpWbVlzX3BkelRFTmF0VTNBNGRIMmNFaXNDV2lBOGIxRnZfdFRTR0t0bFFNbTY0cDI4MUdFY0JWN19FOA?oc=5",
+   "date": "Mon, 29 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.43856273112242583,
+   "allSents": [
+    {
+     "text": "ODDS and EVENS | World Cup Storylines Collide in Japan-Brazil Showdown.",
+     "entail": 0.00047756986752999484,
+     "contradict": 0.03031905156399738,
+     "sim": 0.43856273112242583
+    }
+   ]
+  },
+  {
+   "support": 0.00006981016390020692,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "History Says To Expect Many Goals In The World Cup Final.",
+   "quoteProb": 0.00009308021853360923,
+   "supQuote": "History Says To Expect Many Goals In The World Cup Final.",
+   "refQuote": "History Says To Expect Many Goals In The World Cup Final.",
+   "read": false,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "FOX Sports",
+   "title": "History Says To Expect Many Goals In The World Cup Final",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZlRiQURJVUhycXV1NFJ0aFQzSlpTZ0kwbFk4VEx3bkVhclR4cHJBZGJKNkc0UVZ0TTZvU0dCZ09ISkRhbEYxdGRxLS1nZDVJdEdKUjlSMEZsN0NTYlNEdUlhYnJqV01sUjQ3cV9yZ2hsZHY3VGVQWS1sMVhtT0E3TmVHUE9TUXVod0E?oc=5",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36981471944184435,
+   "allSents": [
+    {
+     "text": "History Says To Expect Many Goals In The World Cup Final.",
+     "entail": 0.00046663621578971973,
+     "contradict": 0.013675856302457285,
+     "sim": 0.36981471944184435
+    }
+   ]
+  },
+  {
+   "support": 0.0003951687667019159,
+   "refute": 0.009137064600371551,
+   "stance": "neutral",
+   "quote": "Like Mexico, the United States and Argentina also mathematically qualified after just two group matchdays.The other 29 qualifiers filtered their way into their knockout stage pairings by the end of the group stage on June 27, with Algeria and Austria proving the final teams to get their ticket to the Round of 32.Here are the 32 nations that reached the 2026 World Cup knockout rounds.",
+   "quoteProb": 0.0121827528004954,
+   "supQuote": "Like Mexico, the United States and Argentina also mathematically qualified after just two group matchdays.The other 29 qualifiers filtered their way into their knockout stage pairings by the end of the group stage on June 27, with Algeria and Austria proving the final teams to get their ticket to the Round of 32.Here are the 32 nations that reached the 2026 World Cup knockout rounds.",
+   "refQuote": "Like Mexico, the United States and Argentina also mathematically qualified after just two group matchdays.The other 29 qualifiers filtered their way into their knockout stage pairings by the end of the group stage on June 27, with Algeria and Austria proving the final teams to get their ticket to the Round of 32.Here are the 32 nations that reached the 2026 World Cup knockout rounds.",
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sporting News",
+   "title": "World Cup Round of 32 bracket: Updated schedule, results for 2026 FIFA knockout round",
+   "url": "https://www.sportingnews.com/us/soccer/news/world-cup-round-32-bracket-updated-schedule-results-2026-fifa-knockout-round/279e79b45b091b98b01c0b41",
+   "date": "Sun, 28 Jun 2026 07:00:00 GMT",
+   "words": 1010,
+   "maxSim": 0.44326486611196386,
+   "allSents": [
+    {
+     "text": "Like Mexico, the United States and Argentina also mathematically qualified after just two group matchdays.The other 29 qualifiers filtered their way into their knockout stage pairings by the end of the group stage on June 27, with Algeria and Austria proving the final teams to get their ticket to the Round of 32.Here are the 32 nations that reached the 2026 World Cup knockout rounds.",
+     "entail": 0.0010865481003836431,
+     "contradict": 0.15709636249611333,
+     "sim": 0.44326486611196386
+    },
+    {
+     "text": "World Cup Round of 32 bracket: Updated schedule, results for 2026 FIFA knockout round",
+     "entail": 0.0009090460081241696,
+     "contradict": 0.2549076156543397,
+     "sim": 0.3948728317762856
+    },
+    {
+     "text": "Teams that finish in first place in the group stage match up against teams that are runners-up (or third-place finishers) in their respective groups.How teams advance in World CupThere are 32 teams that reach the World Cup after emerging from qualifying matches in their respective regions.",
+     "entail": 0.0004085132110068356,
+     "contradict": 0.015860103293565176,
+     "sim": 0.33101855258589075
+    }
+   ]
+  },
+  {
+   "support": 0.00002729337601397883,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "FIFA opens proceedings against Argentina FA, players over Falklands banner and World Cup final scrap.",
+   "quoteProb": 0.00003639116801863844,
+   "supQuote": "FIFA opens proceedings against Argentina FA, players over Falklands banner and World Cup final scrap.",
+   "refQuote": "FIFA opens proceedings against Argentina FA, players over Falklands banner and World Cup final scrap.",
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "nytimes.com",
+   "title": "FIFA opens proceedings against Argentina FA, players over Falklands banner and World Cup final scrap",
+   "url": "https://www.nytimes.com/athletic/7477708/2026/07/29/argentina-world-cup-final-investigation-fifa-scrap/",
+   "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3755623781112454,
+   "allSents": [
+    {
+     "text": "FIFA opens proceedings against Argentina FA, players over Falklands banner and World Cup final scrap.",
+     "entail": 0.00016856151334691667,
+     "contradict": 0.9895400765878118,
+     "sim": 0.3755623781112454
+    }
+   ]
+  },
+  {
+   "support": 0.00005143177908779936,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "World Cup panic meter: Brazil, Spain and Portugal all dropped points.",
+   "quoteProb": 0.00006857570545039915,
+   "supQuote": "World Cup panic meter: Brazil, Spain and Portugal all dropped points.",
+   "refQuote": "World Cup panic meter: Brazil, Spain and Portugal all dropped points.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "World Cup panic meter: Brazil, Spain and Portugal all dropped points. Who should be most concerned?",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORXBwUTg4X1ZaMEtFQkVPTU1UZ0Zab3VZMURFeUh3al95RHhNaDhaWFluMGk2NFRRQTBhYTU4SlpJNGxENHdVLUlaY0V2aEVzQUVfOTZMTnVGMjQwSktSc0lodmJBMGhFNHRiS0xOQjdqU0MtMS1INElaWVNOTkVOeEtMYmppVXBIREVFUDBPSDNXa0d4QnVmcV9ZOFR0SEp6WndXZDdFMzBDdlc2RnZ5NEFxb0lBclMzUnJySmxpbHQyaDZiRTFfZjQxdFZ3YVBmXzcybGswWVVxRTdpS2Fmb1IwYnk?oc=5",
+   "date": "Wed, 17 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3390858678199858,
+   "allSents": [
+    {
+     "text": "World Cup panic meter: Brazil, Spain and Portugal all dropped points.",
+     "entail": 0.0006140709736363331,
+     "contradict": 0.8027279342756899,
+     "sim": 0.3390858678199858
+    }
+   ]
+  },
+  {
+   "support": 0.00043285165789918776,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Why Ancelotti is key to Brazil winning sixth World Cup title.",
+   "quoteProb": 0.0005434981378837256,
+   "supQuote": "Why Ancelotti is key to Brazil winning sixth World Cup title.",
+   "refQuote": "Why Ancelotti is key to Brazil winning sixth World Cup title.",
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Why Ancelotti is key to Brazil winning sixth World Cup title",
+   "url": "https://www.espn.com/soccer/story/_/id/50110277/following-world-cup-failure-carlo-ancelottis-brazil-havent-convinced-many",
+   "date": "Sat, 04 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40002296105761914,
+   "allSents": [
+    {
+     "text": "Why Ancelotti is key to Brazil winning sixth World Cup title.",
+     "entail": 0.0019018068076361331,
+     "contradict": 0.09958581567677775,
+     "sim": 0.40002296105761914
+    },
+    {
+     "text": "\"In these three games, we've gone backwards in relation to where we were during the World Cup,\" former Brazil midfielder Felipe Melo said on Brazilian television.",
+     "entail": 0.000520873926760985,
+     "contradict": 0.05513444656204514,
+     "sim": 0.367807725567262
+    }
+   ]
+  },
+  {
+   "support": 0.0004923557116596282,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "He Has To Help Brazil Do It With Style..",
+   "quoteProb": 0.0006564742822128376,
+   "supQuote": "He Has To Help Brazil Do It With Style..",
+   "refQuote": "He Has To Help Brazil Do It With Style..",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "FOX Sports",
+   "title": "Vinícius Júnior Can't Just Win. He Has To Help Brazil Do It With Style.",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KRjBPY0gyTnZoRmNnc3V1RVh0VUZMXzJ2NEdLSjBfbi1zLXVsSVJTSEJzQWFwQ0E4cGlaWE4wYUEybXJacGhTZVRrUVhWTnNZYUs0NG1wTEZta0M4dGo1RGs3cE9OZXEwWG5FbUpzdDQ5elNkTmZlNlNGSHowdw?oc=5",
+   "date": "Sat, 04 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3659052963147114,
+   "allSents": [
+    {
+     "text": "He Has To Help Brazil Do It With Style..",
+     "entail": 0.0034863055266046144,
+     "contradict": 0.391763527525994,
+     "sim": 0.3659052963147114
+    }
+   ]
+  },
+  {
+   "support": 0.00019797440534043988,
+   "refute": 0.01516364012403715,
+   "stance": "neutral",
+   "quote": "Haaland, Norway condemn Brazil to earliest World Cup exit since 1990.",
+   "quoteProb": 0.020218186832049533,
+   "supQuote": "Haaland, Norway condemn Brazil to earliest World Cup exit since 1990.",
+   "refQuote": "Haaland, Norway condemn Brazil to earliest World Cup exit since 1990.",
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Haaland, Norway condemn Brazil to earliest World Cup exit since 1990",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNczFnejZyNkxscTVsc3MtWG9IdVY5MTFZVWZaX2c3Nk1mclhqOGxmdDNkazlfS21IZVhwNDk4WVVGWE5WRHFzY3RJTlZmczM2bWhJcUQ3a29ieUxpX2RfUWlGNGdZaGlNZnU1NFpNUHlTalVibTZlWjYxZk1LZm1aWUhzUUttLTNxclNuWWs3TERydXRIMkE?oc=5",
+   "date": "Sun, 05 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4405009148024779,
+   "allSents": [
+    {
+     "text": "Haaland, Norway condemn Brazil to earliest World Cup exit since 1990.",
+     "entail": 0.0006575619522151983,
+     "contradict": 0.29586270213082105,
+     "sim": 0.4405009148024779
+    }
+   ]
+  },
+  {
+   "support": 0.0014674083624913918,
+   "refute": 0.12284916898087064,
+   "stance": "neutral",
+   "quote": "2026 World Cup Group C: Brazil beats Scotland to win group and put Scotland's knockout round chances in peril.",
+   "quoteProb": 0.16379889197449418,
+   "supQuote": "2026 World Cup Group C: Brazil beats Scotland to win group and put Scotland's knockout round chances in peril.",
+   "refQuote": "2026 World Cup Group C: Brazil beats Scotland to win group and put Scotland's knockout round chances in peril.",
+   "read": false,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "2026 World Cup Group C: Brazil beats Scotland to win group and put Scotland's knockout round chances in peril",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPaHJkRm5aZ2puM0NaNENLbWFpb2daM3RFY3FZQURBRldOY3pHN0s5U0d6ZjJKUkpGRWZzQ1p5Q3FxYnF0cmFxaEF5TjNZVzIxQjdCaDdQWWV0QV8wNVBfd0VodlI1UFBCLWNOeDZSWGdfbGZmd2JUMUpISWRtQkI1TjZJaUczZy1RbHRXYWQ0SGtzTE9pWGpZbDh3VVhMdGR5NUFUcUFJcHVkWUNUY255UFFGak02YVRucWdIb1ZhYzRZZnlEN0UwRDlWekFVeS1ack5qV1hTREFkZzV6TjVQRWpydTFPRFFfM0lvNWJYUjk4VEk0UlRxU3RQRGVLLUxYRFk5ZVYxaw?oc=5",
+   "date": "Wed, 24 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5859909930750595,
+   "allSents": [
+    {
+     "text": "2026 World Cup Group C: Brazil beats Scotland to win group and put Scotland's knockout round chances in peril.",
+     "entail": 0.002394448027189875,
+     "contradict": 0.2960381565409863,
+     "sim": 0.5859909930750595
+    }
+   ]
+  },
+  {
+   "support": 0.004462123068373783,
+   "refute": 0.08244192202438065,
+   "stance": "neutral",
+   "quote": "Lionel Messi Hypes Argentina as 'Best Team' Ahead of 2026 FIFA World Cup Final vs. Spain",
+   "quoteProb": 0.09328605703783559,
+   "supQuote": "I knew I was going to give everything to arrive in the best possible shape.\"It's been quite the run for Argentina.The men's national team won the Copa Américas in both 2021 and 2024 and a World Cup title in 2022.",
+   "refQuote": "Lionel Messi Hypes Argentina as 'Best Team' Ahead of 2026 FIFA World Cup Final vs. Spain",
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Bleacher Report",
+   "title": "Lionel Messi Hypes Argentina as 'Best Team' Ahead of 2026 FIFA World Cup Final vs. Spain",
+   "url": "https://bleacherreport.com/articles/25455392-lionel-messi-hypes-argentina-best-team-ahead-2026-fifa-world-cup-final-vs-spain",
+   "date": "Thu, 16 Jul 2026 07:00:00 GMT",
+   "words": 292,
+   "maxSim": 0.5343944785918843,
+   "allSents": [
+    {
+     "text": "I knew I was going to give everything to arrive in the best possible shape.\"It's been quite the run for Argentina.The men's national team won the Copa Américas in both 2021 and 2024 and a World Cup title in 2022.",
+     "entail": 0.007659544417040699,
+     "contradict": 0.13088791766447205,
+     "sim": 0.5343944785918843
+    },
+    {
+     "text": "We're coming off winning the [2022] World Cup and we've been the best team over the last four years.",
+     "entail": 0.0037743304338737744,
+     "contradict": 0.0027416807817857236,
+     "sim": 0.5280954333902363
+    },
+    {
+     "text": "Lionel Messi Hypes Argentina as 'Best Team' Ahead of 2026 FIFA World Cup Final vs. Spain",
+     "entail": 0.00021961544881703897,
+     "contradict": 0.29692145840537354,
+     "sim": 0.5142532657007999
+    },
+    {
+     "text": "Lionel Messi believes Argentina are the best team in international football ahead of a World Cup final matchup against Spain on Sunday.\"This wasn't just another victory, it was one the Argentine people desperately wanted,\" he told reporters following Wednesday's 2-1 win over England.",
+     "entail": 0.00022195058483186807,
+     "contradict": 0.9768111396026331,
+     "sim": 0.3772818061027684
+    },
+    {
+     "text": "This Spanish side is the defending European champions, has only lost once since claiming that title and has only given up a single goal in this year's World Cup.",
+     "entail": 0.0003717015337580119,
+     "contradict": 0.9615164554094355,
+     "sim": 0.3386481284939047
+    },
+    {
+     "text": "It doesn't get much better than that to conclude an already fantastic World Cup.",
+     "entail": 0.0008942705679394012,
+     "contradict": 0.026170902589497804,
+     "sim": 0.33497278641935196
+    }
+   ]
+  },
+  {
+   "support": 0.0001359549744276092,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Every Teenager To Start In A World Cup Final — And Win It.",
+   "quoteProb": 0.00018127329923681225,
+   "supQuote": "Every Teenager To Start In A World Cup Final — And Win It.",
+   "refQuote": "Every Teenager To Start In A World Cup Final — And Win It.",
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "FOX Sports",
+   "title": "Every Teenager To Start In A World Cup Final — And Win It",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX0RsZzFGMVJ6WEdOX2JZQVVMMmtMV0pPMVFfbzZZYmRoWHFfeDJ0QXdMMXRNLXByNW5pOEJMQXJmTFBoczBhWFVodWs3alcyck55YW1sOHdGaWdTc2loZVVVbnhYLVFTcHA2Z2Z5WVhuMlhKZUdCLTJaOW1PV2wxTm9HUE9oTzhEWks5eTJR0gGOAUFVX3lxTE1DYVhkUE1XTnhlMWdzai1SSVFKM3RVby1aRktHSHFfTUNnYjlOTU4xcGxxQk9KNGtlN1ZFcVZGTUE3Y194cWpmWjFGZTFOUjlfQ0o2N3FiV0VNNXg5anYzSk91UFg5akRxdUNUS3NYeHktWjluaDJZcl91c0V2RHpZYlFLVHBheXIzMEUxNHc?oc=5",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3681673739152164,
+   "allSents": [
+    {
+     "text": "Every Teenager To Start In A World Cup Final — And Win It.",
+     "entail": 0.0009307334445917658,
+     "contradict": 0.17207895084840158,
+     "sim": 0.3681673739152164
+    }
+   ]
+  },
+  {
+   "support": 0.0001275782113496632,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "10 FIFA World Cup winners who have attended a Formula 1 Grand Prix.",
+   "quoteProb": 0.00017010428179955095,
+   "supQuote": "10 FIFA World Cup winners who have attended a Formula 1 Grand Prix.",
+   "refQuote": "10 FIFA World Cup winners who have attended a Formula 1 Grand Prix.",
+   "read": false,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Formula 1",
+   "title": "10 FIFA World Cup winners who have attended a Formula 1 Grand Prix",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOODZSY3dZR0xIUm5HMklNS2diQVhSSnI4bUhreDBUR3ZnR0xWenFOTXNTc0hUYmJkUnZVSGlycDZTa1o4TENYem5OQzBFa2M3eDhsT1NldlRHa2pIZV9nQ3ktSUVPV0tJWmx0YmZTQUhWcDU3V05aYUl0RlFLLW1VdEVGT3pYaGx0MUpRdlFZMjdPeWtsZU5vWG05M2tGZjhiRUx0bHBpSFRiNjVnZnhmZjh0anQyRmtE?oc=5",
+   "date": "Thu, 09 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.38269414905042654,
+   "allSents": [
+    {
+     "text": "10 FIFA World Cup winners who have attended a Formula 1 Grand Prix.",
+     "entail": 0.0007199602307236721,
+     "contradict": 0.7862468136758899,
+     "sim": 0.38269414905042654
+    }
+   ]
+  },
+  {
+   "support": 0.0003550874198422603,
+   "refute": 0.06030898817322863,
+   "stance": "neutral",
+   "quote": "Spain defeat Argentina, win 2026 FIFA World Cup: Lionel Messi's side falls to Ferran Torres extra time goal",
+   "quoteProb": 0.07495740038573934,
+   "supQuote": "This is the second World Cup win for Spain after the first one in 2010 Jul 19, 2026 at 7:32 pm ET • 1 min read Getty Images Spain are the FIFA 2026 World Cup champions, winning 1-0 against Lionel Messi's Argentina after extra time. in the final played at the MetLife stadium.",
+   "refQuote": "Spain defeat Argentina, win 2026 FIFA World Cup: Lionel Messi's side falls to Ferran Torres extra time goal",
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "CBSSports.com",
+   "title": "Spain defeat Argentina, win 2026 FIFA World Cup: Lionel Messi's side falls to Ferran Torres extra time goal",
+   "url": "https://www.cbssports.com/soccer/news/argentina-spain-world-cup-2026-final-live-updates-score-result/live/",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 1320,
+   "maxSim": 0.5910136584664896,
+   "allSents": [
+    {
+     "text": "This is the second World Cup win for Spain after the first one in 2010 Jul 19, 2026 at 7:32 pm ET • 1 min read Getty Images Spain are the FIFA 2026 World Cup champions, winning 1-0 against Lionel Messi's Argentina after extra time. in the final played at the MetLife stadium.",
+     "entail": 0.0005013076708602601,
+     "contradict": 0.007876681131438433,
+     "sim": 0.5910136584664896
+    },
+    {
+     "text": "Spain defeat Argentina, win 2026 FIFA World Cup: Lionel Messi's side falls to Ferran Torres extra time goal",
+     "entail": 0.00020749561127598892,
+     "contradict": 0.2977849747566232,
+     "sim": 0.4955149588527775
+    },
+    {
+     "text": "Managed by Luis de la Fuente, La Roja captured their second World Cup title, adding to their historic triumph in 2010.",
+     "entail": 0.00043522909154368954,
+     "contradict": 0.29540515017847524,
+     "sim": 0.4366182798700124
+    },
+    {
+     "text": "Will it be the second ever World Cup win for Spain or a back to back win for Lionel Messi's Argentina?",
+     "entail": 0.0003087178432908827,
+     "contradict": 0.9645624022830223,
+     "sim": 0.42469979368576005
+    },
+    {
+     "text": "Together, they take part in the post-match trophy ceremony, presenting the players with their medals before handing the FIFA World Cup trophy to the Spanish captain.",
+     "entail": 0.0004684938014967048,
+     "contradict": 0.9237450220908917,
+     "sim": 0.37680616027502084
+    },
+    {
+     "text": "Those 10 saves are already a record in a World Cup final.",
+     "entail": 0.0003115340495168487,
+     "contradict": 0.010352296452296107,
+     "sim": 0.35195918733839987
+    }
+   ]
+  },
+  {
+   "support": 0.0001250252724239308,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "12 of the World Cup 2026’s oldest players, from Cristiano Ronaldo to Lionel Messi.",
+   "quoteProb": 0.00016670036323190773,
+   "supQuote": "12 of the World Cup 2026’s oldest players, from Cristiano Ronaldo to Lionel Messi.",
+   "refQuote": "12 of the World Cup 2026’s oldest players, from Cristiano Ronaldo to Lionel Messi.",
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "scmp.com",
+   "title": "12 of the World Cup 2026’s oldest players, from Cristiano Ronaldo to Lionel Messi",
+   "url": "https://www.scmp.com/magazines/style/people/celebrities/article/3358007/12-world-cup-2026s-oldest-players-cristiano-ronaldo-lionel-messi",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3848312208108733,
+   "allSents": [
+    {
+     "text": "12 of the World Cup 2026’s oldest players, from Cristiano Ronaldo to Lionel Messi.",
+     "entail": 0.0006877789400348848,
+     "contradict": 0.2909664747102029,
+     "sim": 0.3848312208108733
+    }
+   ]
+  },
+  {
+   "support": 0.0002919035034910668,
+   "refute": 0.034299052211574234,
+   "stance": "neutral",
+   "quote": "FIFA World Rankings: Every team at the 2026 World Cup",
+   "quoteProb": 0.04324965314447394,
+   "supQuote": "FIFA World Rankings: Every team at the 2026 World Cup",
+   "refQuote": "FIFA World Rankings: Every team at the 2026 World Cup",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Major League Soccer",
+   "title": "FIFA World Rankings: Every team at the 2026 World Cup",
+   "url": "https://www.mlssoccer.com/news/fifa-world-rankings-every-team-at-the-world-cup",
+   "date": "Sun, 26 Jul 2026 07:00:00 GMT",
+   "words": 322,
+   "maxSim": 0.46396498436725964,
+   "allSents": [
+    {
+     "text": "FIFA World Rankings: Every team at the 2026 World Cup",
+     "entail": 0.0007045468745516039,
+     "contradict": 0.2951188572013795,
+     "sim": 0.46396498436725964
+    },
+    {
+     "text": "MLSsoccer staff The 2026 FIFA World Cup has arrived, featuring an expanded 48-nation field for the globe's most-watched sporting event.",
+     "entail": 0.00048675107219620756,
+     "contradict": 0.29457426142634224,
+     "sim": 0.42758441967415806
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Talksport",
+   "title": "When is the 2030 World Cup? Six teams get automatic qualification immediately after 2026 final as hosts",
+   "url": "https://talksport.com/football/4442476/when-2030-world-cup-six-teams-automatic-qualification/",
+   "date": "Mon, 29 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.34337496060398326,
+   "allSents": [
+    {
+     "text": "The defeat meant no second fairytale for the 39-year-old Lionel Messi, raising the question of whether the icon will feature at the 2030 World Cup?",
+     "entail": 0.00043050343459562744,
+     "contradict": 0.267758050103353,
+     "sim": 0.34337496060398326
+    }
+   ]
+  },
+  {
+   "support": 0.00008481015761546806,
+   "refute": 0.00027574328294160987,
+   "stance": "neutral",
+   "quote": "‘An incredible man’: how Carlo Ancelotti has turned Brazil into potential World Cup winners.",
+   "quoteProb": 0.0003676577105888131,
+   "supQuote": "‘An incredible man’: how Carlo Ancelotti has turned Brazil into potential World Cup winners.",
+   "refQuote": "‘An incredible man’: how Carlo Ancelotti has turned Brazil into potential World Cup winners.",
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "‘An incredible man’: how Carlo Ancelotti has turned Brazil into potential World Cup winners",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUkpBVmkzb1JoUHA1T1FLMFVNejRtZ2tsZWhOMUItamdJeHdfRkJXU2JpTUxmYTdCalZRNnIyN3FaeEVOblFiY0x5Z05GdWduWmRFY083d1B3eFRILVk3b29jODBUTGR1enVkbTZvb3NHMllJTVZ0d3pESVEybERUZ0IwX0ExY3NI?oc=5",
+   "date": "Sat, 04 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4343157417358018,
+   "allSents": [
+    {
+     "text": "‘An incredible man’: how Carlo Ancelotti has turned Brazil into potential World Cup winners.",
+     "entail": 0.00029466444545074176,
+     "contradict": 0.007704617421310749,
+     "sim": 0.4343157417358018
+    }
+   ]
+  },
+  {
+   "support": 0.0012960870966673079,
+   "refute": 0.14837943017265479,
+   "stance": "neutral",
+   "quote": "\"And he said to me, 'Brazil have lost the World Cup'.\"I remember jokingly saying to him, 'Don't cry, dad – I'll win the World Cup for you'.\"Image source, Getty ImagesImage caption, Brazil had been beaten by Uruguay in the decisive match at the 1950 World Cup - eight years later, they secured their first crown in Sweden3.",
+   "quoteProb": 0.15238482518412877,
+   "supQuote": "Beautiful.Image source, Getty ImagesImage caption, Brazil kept the Jules Rimet trophy after beating Italy in 1970 for their third World Cup triumph",
+   "refQuote": "\"And he said to me, 'Brazil have lost the World Cup'.\"I remember jokingly saying to him, 'Don't cry, dad – I'll win the World Cup for you'.\"Image source, Getty ImagesImage caption, Brazil had been beaten by Uruguay in the decisive match at the 1950 World Cup - eight years later, they secured their first crown in Sweden3.",
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "England 1966? Messi's first? Pele and 1970 Brazil? Ranking the best World Cup finals",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cgjx946py51o?amp;at_campaign=rss",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 1878,
+   "maxSim": 0.5923580539218793,
+   "allSents": [
+    {
+     "text": "\"And he said to me, 'Brazil have lost the World Cup'.\"I remember jokingly saying to him, 'Don't cry, dad – I'll win the World Cup for you'.\"Image source, Getty ImagesImage caption, Brazil had been beaten by Uruguay in the decisive match at the 1950 World Cup - eight years later, they secured their first crown in Sweden3.",
+     "entail": 0.0003432607047426,
+     "contradict": 0.26523534302585583,
+     "sim": 0.5923580539218793
+    },
+    {
+     "text": "France 3-0 Brazil (1998)Given France's modern World Cup prestige, it is hard to imagine a time when Les Bleus had never won the game's biggest prize.",
+     "entail": 0.0008185140867793337,
+     "contradict": 0.29599186430586394,
+     "sim": 0.558209790452877
+    },
+    {
+     "text": "Beautiful.Image source, Getty ImagesImage caption, Brazil kept the Jules Rimet trophy after beating Italy in 1970 for their third World Cup triumph",
+     "entail": 0.0028285967509534275,
+     "contradict": 0.022195239668832082,
+     "sim": 0.48892448867255867
+    },
+    {
+     "text": "England 1966? Messi's first? Pele and 1970 Brazil? Ranking the best World Cup finals",
+     "entail": 0.0007258013364539714,
+     "contradict": 0.293560943336265,
+     "sim": 0.4864913566992144
+    },
+    {
+     "text": "But in the second half Brazil blew their European counterparts away.Gerson fired beyond gloveless Italy goalkeeper Enrico Albertosi, Jairzinho pounced on Pele's nod down, and Carlos Alberto capped perhaps the World Cup final's most complete performance with arguably its greatest goal.",
+     "entail": 0.0006435989399110123,
+     "contradict": 0.011265320312637358,
+     "sim": 0.4493607122956281
+    },
+    {
+     "text": "Brazil 4-1 Italy (1970)The magic and mystique of the Azteca.",
+     "entail": 0.0017208241256150584,
+     "contradict": 0.29333987404841316,
+     "sim": 0.4200897851648732
+    },
+    {
+     "text": "ByAlex BysouthBBC Sport Senior JournalistEvery World Cup final, by its very nature, is iconic.",
+     "entail": 0.0005574635397502112,
+     "contradict": 0.038810290253095896,
+     "sim": 0.34217239208871136
+    }
+   ]
+  },
+  {
+   "support": 0.000679750462518363,
+   "refute": 0.02125370927283922,
+   "stance": "neutral",
+   "quote": "World Cup 2026: Morocco warned not to dwell on Brazil draw before Scotland test.",
+   "quoteProb": 0.028338279030452294,
+   "supQuote": "World Cup 2026: Morocco warned not to dwell on Brazil draw before Scotland test.",
+   "refQuote": "World Cup 2026: Morocco warned not to dwell on Brazil draw before Scotland test.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "CAFOnline.com",
+   "title": "World Cup 2026: Morocco warned not to dwell on Brazil draw before Scotland test",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOVFWNXpqNkE4THBubFdxMGpFT1lhMnhrdHNNcFR3Y2d6RGhqZ3BFMldONEVpVXVLTlRwX2Jwc3l4RUluRlFxTXF0SG5XTjRaQmVISWk2VmR3dUx6OUtOYVVoVGJuUGhxbjRvb2tYV19yd2JkWDlENWhKZXVoMEhlZGNORU5hTkk2TVpSN2x6YVE3TTBrUXFPOWc1REluRzQ2Y0Q5bXVySGM3R0MtSGppbGgyUEUtODdSVFRjZW5oSHNCTDA?oc=5",
+   "date": "Fri, 19 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44906364649141284,
+   "allSents": [
+    {
+     "text": "World Cup 2026: Morocco warned not to dwell on Brazil draw before Scotland test.",
+     "entail": 0.0021280633472685333,
+     "contradict": 0.29251263125731786,
+     "sim": 0.44906364649141284
+    }
+   ]
+  },
+  {
+   "support": 0.0008526535795597169,
+   "refute": 0.05022527278280574,
+   "stance": "neutral",
+   "quote": "Which country has won the World Cup the most times?.",
+   "quoteProb": 0.06696703037707431,
+   "supQuote": "Which country has won the World Cup the most times?.",
+   "refQuote": "Which country has won the World Cup the most times?.",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "talkSPORT",
+   "title": "Which country has won the World Cup the most times?",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTXNrbFlENm84eHZtcDhvd3dFS1lVTW8yNEN5RlF6V0pwV3ZrVWxIdktnZmpNUVZGUDdpaGZBbTZneTFtV1hSSTNpMVJTbnRDLWxvTTl1TlpGOUVXN3A2V1RsbGFJZXljeTJjdXd3WVBhaXRGOF9wb3lXcG1tdUluaXNyc25zc3pTM09lbWYySjdvZUNUNFJKNGpSeEtyR2phanc?oc=5",
+   "date": "Sun, 19 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5174697941615434,
+   "allSents": [
+    {
+     "text": "Which country has won the World Cup the most times?.",
+     "entail": 0.0018297023976532494,
+     "contradict": 0.20611625669205347,
+     "sim": 0.5174697941615434
+    }
+   ]
+  },
+  {
+   "support": 0.0021835199959156417,
+   "refute": 0.012736496178929595,
+   "stance": "neutral",
+   "quote": "Here is every nation to have to won the World Cup from 1930 to 2026 - and how they won it.",
+   "quoteProb": 0.01698199490523946,
+   "supQuote": "Here is every nation to have to won the World Cup from 1930 to 2026 - and how they won it.",
+   "refQuote": "Here is every nation to have to won the World Cup from 1930 to 2026 - and how they won it.",
+   "read": false,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Scotsman",
+   "title": "Here is every nation to have to won the World Cup from 1930 to 2026 - and how they won it",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZGo2MUNBaTBacUlSWnZham9YeDNSQS1KMkJpZFJSSUtKZnZ4Wi1Bemt1LWJ5RXM5SjFvU3hqcy1XUmhXRE5oal9GT0tyeGFFcDdnU0tlNnNGUkc0MDFmVlIyTFpPWXlWT1BEZXJ6UXRiX1ZNVm1IXzhQTG5YMWhva3RkRTJERFBWZXhQNUVLX2JXbEk2SnVYU2NwaFVDRUlnUzk5ZFZGVlpDQlAwZTRDUFhDMGcyQ0N1cFdPNkU4LVNDUDVnSUhzakk4bHRDNDMxQy1EOVlTNlpDZ0MxUkUzSHhoeFdBY19tbTFtdkhIQ2l3OTlLSnZhMg?oc=5",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5889098878398331,
+   "allSents": [
+    {
+     "text": "Here is every nation to have to won the World Cup from 1930 to 2026 - and how they won it.",
+     "entail": 0.003526968238134064,
+     "contradict": 0.030161635513030076,
+     "sim": 0.5889098878398331
+    }
+   ]
+  },
+  {
+   "support": 0.00012457260199583386,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Paraguay stun Germany, as Brazil and Morocco sneak through.",
+   "quoteProb": 0.0001660968026611118,
+   "supQuote": "Paraguay stun Germany, as Brazil and Morocco sneak through.",
+   "refQuote": "Paraguay stun Germany, as Brazil and Morocco sneak through.",
+   "read": false,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Oceania Football Confederation",
+   "title": "Paraguay stun Germany, as Brazil and Morocco sneak through",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNWJWMWFwQTFvWkwxeGZ5UExlM2JmQ0ZYdjFLUWhXRVVIRmRpTXdMaDlvTUxzU0dNNHdiQXVRZlNUdmdHRzBjTUhHRFNlZDJUNnhHaVgtQ2tzSm1weEdZdENqekNGVG9BYW9LYVpTUFRSU3p3dDVQYXZQWnYyOGgzU1ptWHVON1Vta1ZWVjBoVmVfVWhM?oc=5",
+   "date": "Tue, 30 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3535964747565888,
+   "allSents": [
+    {
+     "text": "Paraguay stun Germany, as Brazil and Morocco sneak through.",
+     "entail": 0.0010846586682315806,
+     "contradict": 0.3873637567511753,
+     "sim": 0.3535964747565888
+    }
+   ]
+  },
+  {
+   "support": 0.0007834934555624735,
+   "refute": 0.10783324678701281,
+   "stance": "neutral",
+   "quote": "FIFA World Cup 2026: Highlights: Brazil v Norway: Round of 16",
+   "quoteProb": 0.14377766238268375,
+   "supQuote": "FIFA World Cup 2026: Highlights: Brazil v Norway: Round of 16",
+   "refQuote": "FIFA World Cup 2026: Highlights: Brazil v Norway: Round of 16",
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "SBS",
+   "title": "FIFA World Cup 2026: Highlights: Brazil v Norway: Round of 16",
+   "url": "https://www.sbs.com.au/sport/video/fifa-world-cup-2026-highlights-brazil-v-norway-round-of-16/j5p5kjs7f",
+   "date": "Sun, 05 Jul 2026 07:00:00 GMT",
+   "words": 199,
+   "maxSim": 0.5667712361282725,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026: Highlights: Brazil v Norway: Round of 16",
+     "entail": 0.0013705760957177572,
+     "contradict": 0.29388114355804873,
+     "sim": 0.5667712361282725
+    }
+   ]
+  },
+  {
+   "support": 0.0002583818621758457,
+   "refute": 0.0004789180488478244,
+   "stance": "neutral",
+   "quote": "Visualizing Every FIFA World Cup Champion (1930–2022).",
+   "quoteProb": 0.0006385573984637659,
+   "supQuote": "Visualizing Every FIFA World Cup Champion (1930–2022).",
+   "refQuote": "Visualizing Every FIFA World Cup Champion (1930–2022).",
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Visual Capitalist",
+   "title": "Visualizing Every FIFA World Cup Champion (1930–2022)",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWQ2T1Rzbi1FMmI4QzVrRDhCWWkzb3A1TnM1c01oSWNLMHF3aUlMZ3VJMGtBanEyY1I2bFNobmRGN1ktSUtnUTlVLVI4M0ZmSVZCODQxN2xxdktrUmxHSzdpVlVVdnI4Y0xOOXg3R2FtV0szeS1DWi02RXNHRnlUSHE4amFwX2FMd29PeWdMVzl4dw?oc=5",
+   "date": "Sat, 04 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.47477304128000897,
+   "allSents": [
+    {
+     "text": "Visualizing Every FIFA World Cup Champion (1930–2022).",
+     "entail": 0.0006899130521826082,
+     "contradict": 0.0034974727541566657,
+     "sim": 0.47477304128000897
+    }
+   ]
+  },
+  {
+   "support": 0.00014373455585146757,
+   "refute": 0.02743299199633563,
+   "stance": "neutral",
+   "quote": "FIFA World Cup 2026 stats: Ronaldo's nightmare 0 worst all-time, 27 second to Messi; Lukaku's 93 only behind Ronaldo, Messi.",
+   "quoteProb": 0.03657732266178084,
+   "supQuote": "FIFA World Cup 2026 stats: Ronaldo's nightmare 0 worst all-time, 27 second to Messi; Lukaku's 93 only behind Ronaldo, Messi.",
+   "refQuote": "FIFA World Cup 2026 stats: Ronaldo's nightmare 0 worst all-time, 27 second to Messi; Lukaku's 93 only behind Ronaldo, Messi.",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "FIFA World Cup 2026 stats: Ronaldo's nightmare 0 worst all-time, 27 second to Messi; Lukaku's 93 only behind Ronaldo, Messi",
+   "url": "https://www.espn.co.uk/football/story/_/id/49291530/fifa-world-cup-2026-stats-cristiano-ronaldo-nightmare-0-worst-all-27-second-lionel-messi-romelu-lukaku-93",
+   "date": "Tue, 30 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4572735754497699,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026 stats: Ronaldo's nightmare 0 worst all-time, 27 second to Messi; Lukaku's 93 only behind Ronaldo, Messi.",
+     "entail": 0.000362989372446738,
+     "contradict": 0.29439614166668293,
+     "sim": 0.4572735754497699
+    },
+    {
+     "text": "Cristiano Ronaldo reacts after his final World Cup was ended by Spain's win over Portugal.",
+     "entail": 0.0006098899607884133,
+     "contradict": 0.9834931998837191,
+     "sim": 0.3491276636008595
+    }
+   ]
+  },
+  {
+   "support": 0.00008035646009142043,
+   "refute": 0.06511758778265352,
+   "stance": "neutral",
+   "quote": "Is France, Spain, Argentina and England best FIFA World Cup semifinals yet?.",
+   "quoteProb": 0.08682345037687135,
+   "supQuote": "Is France, Spain, Argentina and England best FIFA World Cup semifinals yet?.",
+   "refQuote": "Is France, Spain, Argentina and England best FIFA World Cup semifinals yet?.",
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Al Jazeera",
+   "title": "Is France, Spain, Argentina and England best FIFA World Cup semifinals yet?",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcC0tYWp3UW5zbGNDN1ZzNm9ZcG5jQ3JWUnRhd05vN1FJcmRwREc4eV85d1MtNE4tX0xSeUgycmtmNnU5c3hOSnUxMXR5VjlwNGpmRENJWkgwakxISVR2c2x3dGJtQVNscDBvX2pVaUREVGlJR2ZRV2R6WEI3bTJzN19Bb0hjMkQtYlZhMDNhaEk4RmhnX3JNaUZ1UXljLVpkdWFpMk12N0RDcHVXSGZ4SjNZcXczZ9IBuwFBVV95cUxNNjR6bE1XWmh0ZE5HMTBlNFcyakp0cnR1dE9OVEZKbHdYcDVvM0w4cmVGYkNBcE84SFJXMmRBeGY0bHBGNlRPa1g3bk9Tbjd2N09CZ05OdWhJUHJTOG1fa3lTOXVNckw1Rm1lM05yOUx1d1V6dkhoSXFkNVI1blg2TE1MRnFMNVItZG5CaEk2RmVfbGp3bVVuQkM3ODVqMFUzcGdJa0VLdXBJYnA1bW5qMFFXbzFLREU5bTVn?oc=5",
+   "date": "Mon, 13 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4463310163022314,
+   "allSents": [
+    {
+     "text": "Is France, Spain, Argentina and England best FIFA World Cup semifinals yet?.",
+     "entail": 0.0002562661172156731,
+     "contradict": 0.9892149552485779,
+     "sim": 0.4463310163022314
+    }
+   ]
+  },
+  {
+   "support": 0.0017889384117102491,
+   "refute": 0.26626797321798573,
+   "stance": "neutral",
+   "quote": "Brazil vs Japan; FIFA World Cup Round of 32",
+   "quoteProb": 0.3520224069283807,
+   "supQuote": "Brazil vs Japan; FIFA World Cup Round of 32",
+   "refQuote": "Brazil vs Japan; FIFA World Cup Round of 32",
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "Brazil vs Japan; FIFA World Cup Round of 32",
+   "url": "https://www.skysports.com/football/brazil-vs-japan/549839",
+   "date": "Mon, 29 Jun 2026 07:00:00 GMT",
+   "words": 787,
+   "maxSim": 0.5796048858782336,
+   "allSents": [
+    {
+     "text": "Brazil vs Japan; FIFA World Cup Round of 32",
+     "entail": 0.0025425577256358452,
+     "contradict": 0.6616759975573939,
+     "sim": 0.5796048858782336
+    },
+    {
+     "text": "Gabriel Martinelli's 95th-minute winner saw Brazil dramatically come from behind to win 2-1 and advance to the World Cup last 16, cruelly denying Japan a first-ever knockout stage victory in the competition.Carlo Ancelotti's side were staring down the barrel of a disastrous early exit when Kaishu Sano scored from the edge of the box in the first half - after he had breezed past Casemiro too easily.",
+     "entail": 0.0018687287809125946,
+     "contradict": 0.03421765767833324,
+     "sim": 0.49894759049362725
+    },
+    {
+     "text": "Japan, meanwhile, have led in each of their last three World Cup knockout games - and lost them all.",
+     "entail": 0.0005100843911961065,
+     "contradict": 0.8013724691005337,
+     "sim": 0.40180299004595277
+    },
+    {
+     "text": "Brazil start games slowly - and better teams will put them away earlier.Brazil cannot rely on Martinelli moments - they have to play better in the main.Rate the players",
+     "entail": 0.0018547897102494148,
+     "contradict": 0.03202839323628145,
+     "sim": 0.38390182180992816
+    },
+    {
+     "text": "Brazil advance to the round of 16 where they will play Ivory Coast or Erling Haaland's Norway.",
+     "entail": 0.0005118904581787281,
+     "contradict": 0.9372826427866952,
+     "sim": 0.35967810913585874
+    },
+    {
+     "text": "They are physical.\"Analysis: Brazil have an aura - but they are beatableSky Sports' Sam Blitz:Brazil have the aura to get over the line in games like this.",
+     "entail": 0.000647225253771376,
+     "contradict": 0.025742965983691697,
+     "sim": 0.35772320472548275
+    },
+    {
+     "text": "Endrick and match-winner Gabriel Martinelli contributed more.Were it not for Bruno Guimaraes, who excelled at both ends of the pitch, Brazil would have had no midfield presence at all.There is also a No 9 issue for Brazil.",
+     "entail": 0.0006836336633070036,
+     "contradict": 0.013024353231926432,
+     "sim": 0.33626732947398486
+    }
+   ]
+  },
+  {
+   "support": 0.0005156028685839234,
+   "refute": 0.06439483840882998,
+   "stance": "neutral",
+   "quote": "Learn how to unlock an exceptional introductory deal by checking out our guide to the latest bet365 bonus code.Brazil and Norway meet in the FIFA World Cup 2026 Round of 16 at MetLife Stadium in East Rutherford, New Jersey, with a place in the quarter-finals at stake.Carlo Ancelotti's side arrive as the tournament favourites many expected them to be, though their path through the group stage was not without drama.",
+   "quoteProb": 0.08496278289352602,
+   "supQuote": "Learn how to unlock an exceptional introductory deal by checking out our guide to the latest bet365 bonus code.Brazil and Norway meet in the FIFA World Cup 2026 Round of 16 at MetLife Stadium in East Rutherford, New Jersey, with a place in the quarter-finals at stake.Carlo Ancelotti's side arrive as the tournament favourites many expected them to be, though their path through the group stage was not without drama.",
+   "refQuote": "Learn how to unlock an exceptional introductory deal by checking out our guide to the latest bet365 bonus code.Brazil and Norway meet in the FIFA World Cup 2026 Round of 16 at MetLife Stadium in East Rutherford, New Jersey, with a place in the quarter-finals at stake.Carlo Ancelotti's side arrive as the tournament favourites many expected them to be, though their path through the group stage was not without drama.",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "How to watch today's Brazil vs Norway World Cup game: Live stream, TV channel, and start time",
+   "url": "https://www.goal.com/en-gb/news/live-stream-online-tv-where-to-watch-brazil-v-norway/blt0fa76159fdc7fe2a",
+   "date": "Sun, 05 Jul 2026 07:00:00 GMT",
+   "words": 1087,
+   "maxSim": 0.514290601013293,
+   "allSents": [
+    {
+     "text": "Learn how to unlock an exceptional introductory deal by checking out our guide to the latest bet365 bonus code.Brazil and Norway meet in the FIFA World Cup 2026 Round of 16 at MetLife Stadium in East Rutherford, New Jersey, with a place in the quarter-finals at stake.Carlo Ancelotti's side arrive as the tournament favourites many expected them to be, though their path through the group stage was not without drama.",
+     "entail": 0.0009718152082093838,
+     "contradict": 0.27032211688272506,
+     "sim": 0.514290601013293
+    },
+    {
+     "text": "Across those five matches, Brazil have scored nine goals and conceded three.Norway have also won four of their last five, with their sole defeat a 4-1 loss to France on June 26, a game in which Solbakken rested key players.",
+     "entail": 0.000795439500207295,
+     "contradict": 0.39187586969402693,
+     "sim": 0.42206009491488433
+    },
+    {
+     "text": "How to watch the World Cup match between Brazil and Norway, as well as kick-off time and team newsToday's game between Brazil and Norway will kick-off at 5 Jul 2026, 21:00.GeminiBrazil vs Norway is available to watch live in the UK on ITV1 and STV, with free live streams available via ITVX and STV Player.",
+     "entail": 0.0009222341173619956,
+     "contradict": 0.004989014181295221,
+     "sim": 0.35061710612911223
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "FIFA World Cup 2026: Spain vs Argentina on penalties? How the finalists have performed in shootouts and extra time",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ1FJZEsyeTdPU2MxeWZFck1PLTdCMTRGS2xRbENGaEZNT3VMSHIxUXZlRHZHX0dFWmgwQzFmdmF1NnhSaVVibkRYbEdLTnFSY2V5ZlVJZ2h3OThWSGxvaUh5YXRZeHozQjA4TTRIWXZDMC1iTVB4U1FCRjZYcEFHVy1nUjRaaUtjRk84MFpGck1xT0d5SWNaMExQeWJEYzB4?oc=5",
+   "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4361045813250748,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026: Spain vs Argentina on penalties?",
+     "entail": 0.00024014687936148305,
+     "contradict": 0.29870687185178496,
+     "sim": 0.4361045813250748
+    }
+   ]
+  },
+  {
+   "support": 0.00025420732969096767,
+   "refute": 0.05109124318310857,
+   "stance": "neutral",
+   "quote": "Tearful Neymar: Brazil career 'over' after World Cup exit to Norway.",
+   "quoteProb": 0.06685572862256932,
+   "supQuote": "An emotional Neymar said his career with Brazil had \"finished\" after his team's World Cup exit against Norway in the round of 16 on Sunday.",
+   "refQuote": "Tearful Neymar: Brazil career 'over' after World Cup exit to Norway.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Tearful Neymar: Brazil career 'over' after World Cup exit to Norway",
+   "url": "https://www.espn.co.uk/football/story/_/id/49281072/neymar-brazil-retires-world-cup-2026-exit-norway",
+   "date": "Mon, 06 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44138009047246174,
+   "allSents": [
+    {
+     "text": "Tearful Neymar: Brazil career 'over' after World Cup exit to Norway.",
+     "entail": 0.00045543893034896086,
+     "contradict": 0.9381026059082628,
+     "sim": 0.44138009047246174
+    },
+    {
+     "text": "An emotional Neymar said his career with Brazil had \"finished\" after his team's World Cup exit against Norway in the round of 16 on Sunday.",
+     "entail": 0.0007900506268039174,
+     "contradict": 0.38130256026377596,
+     "sim": 0.42298801051487755
+    }
+   ]
+  },
+  {
+   "support": 0.0010171311014621485,
+   "refute": 0.02681093505434795,
+   "stance": "neutral",
+   "quote": "Their tactical discipline was on full display in a composed 2-0 semi-final triumph over France.Standing in their way is Lionel Scaloni’s relentless Argentina side, determined to become the first nation since Brazil in 1962 to win back-to-back World Cups.",
+   "quoteProb": 0.02701278591188628,
+   "supQuote": "Their tactical discipline was on full display in a composed 2-0 semi-final triumph over France.Standing in their way is Lionel Scaloni’s relentless Argentina side, determined to become the first nation since Brazil in 1962 to win back-to-back World Cups.",
+   "refQuote": "Their tactical discipline was on full display in a composed 2-0 semi-final triumph over France.Standing in their way is Lionel Scaloni’s relentless Argentina side, determined to become the first nation since Brazil in 1962 to win back-to-back World Cups.",
+   "read": true,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Spain vs Argentina FIFA World Cup 2026 Final Preview: Everything you need to know",
+   "url": "https://www.goal.com/en/news/spain-argentina-world-cup-preview/blt6ba073f5ae018b3f",
+   "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+   "words": 1070,
+   "maxSim": 0.48137587220130823,
+   "allSents": [
+    {
+     "text": "Their tactical discipline was on full display in a composed 2-0 semi-final triumph over France.Standing in their way is Lionel Scaloni’s relentless Argentina side, determined to become the first nation since Brazil in 1962 to win back-to-back World Cups.",
+     "entail": 0.0023987346476836494,
+     "contradict": 0.1320361810417278,
+     "sim": 0.48137587220130823
+    },
+    {
+     "text": "Spain vs Argentina FIFA World Cup 2026 Final Preview: Everything you need to know",
+     "entail": 0.00022722845102474893,
+     "contradict": 0.298802579956431,
+     "sim": 0.4463103978073623
+    },
+    {
+     "text": "Across the four recorded meetings, Spain hold three wins to Argentina's one.StandingsSpain finished top of Group H in the 2026 FIFA World Cup group stage.",
+     "entail": 0.0008486649053508858,
+     "contradict": 0.19011514234107815,
+     "sim": 0.4399442519524761
+    },
+    {
+     "text": "Across those five matches, Spain have scored seven goals and conceded one, keeping multiple clean sheets along the way.Argentina have also won all five of their World Cup matches.",
+     "entail": 0.0008454166456457822,
+     "contradict": 0.5028881619549533,
+     "sim": 0.38123144359135225
+    },
+    {
+     "text": "While the teenager has only managed one goal and one assist this summer, his directness and threat from the right wing remain Spain's most explosive outlet.Read more: How to get FIFA World Cup 2026 Final tickets: Spain vs Argentina, last-minute sales, and MetLife Stadium informationRodri vs Enzo Fernández (The midfield engine room)This battle in the middle of the park will dictate the tempo.",
+     "entail": 0.00018048119235852236,
+     "contradict": 0.2956545658277313,
+     "sim": 0.3789439096430064
+    },
+    {
+     "text": "Comprehensive match preview of Spain vs Argentina at World Cup 2026.",
+     "entail": 0.000203424915163323,
+     "contradict": 0.2984883478600085,
+     "sim": 0.3697504440643231
+    },
+    {
+     "text": "Argentina won Group J to advance to the knockout rounds.",
+     "entail": 0.0002557558707845263,
+     "contradict": 0.9799535784111301,
+     "sim": 0.3468949418863564
+    }
+   ]
+  },
+  {
+   "support": 0.002422636713865509,
+   "refute": 0.06947224983984715,
+   "stance": "neutral",
+   "quote": "USWNT Secures Berth to FIFA Women’s World Cup 2027 in Brazil.",
+   "quoteProb": 0.09262966645312953,
+   "supQuote": "USWNT Secures Berth to FIFA Women’s World Cup 2027 in Brazil.",
+   "refQuote": "USWNT Secures Berth to FIFA Women’s World Cup 2027 in Brazil.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/sports",
+   "title": "USWNT Secures Berth to FIFA Women’s World Cup 2027 in Brazil",
+   "url": "https://www.reddit.com/r/sports/comments/1y7c43g/uswnt_secures_berth_to_fifa_womens_world_cup_2027/",
+   "date": "2026-11-28T03:38:19.000Z",
+   "score": 101,
+   "numComments": 1,
+   "words": 0,
+   "maxSim": 0.5198273682503238,
+   "allSents": [
+    {
+     "text": "USWNT Secures Berth to FIFA Women’s World Cup 2027 in Brazil.",
+     "entail": 0.005142961992414421,
+     "contradict": 0.2783695535903173,
+     "sim": 0.5198273682503238
+    }
+   ]
+  },
+  {
+   "support": 0.0000918202149437558,
+   "refute": 0.15817096325942515,
+   "stance": "neutral",
+   "quote": "Brazil with a population of 214 million has never won a Nobel Prize😂😂😭😭🫵. [removed]",
+   "quoteProb": 0.21089461767923354,
+   "supQuote": "Brazil with a population of 214 million has never won a Nobel Prize😂😂😭😭🫵. [removed]",
+   "refQuote": "Brazil with a population of 214 million has never won a Nobel Prize😂😂😭😭🫵. [removed]",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/Brazil",
+   "title": "Brazil with a population of 214 million has never won a Nobel Prize😂😂😭😭🫵",
+   "url": "https://www.reddit.com/r/Brazil/comments/1y3cz5f/brazil_with_a_population_of_214_million_has_never/",
+   "date": "2026-11-23T08:22:25.000Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.4841024448648277,
+   "allSents": [
+    {
+     "text": "Brazil with a population of 214 million has never won a Nobel Prize😂😂😭😭🫵. [removed]",
+     "entail": 0.00023274777079620223,
+     "contradict": 0.9869886466449695,
+     "sim": 0.4841024448648277
+    }
+   ]
+  }
+ ]
+}

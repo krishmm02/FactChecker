@@ -1,0 +1,2557 @@
+{
+ "id": "T042",
+ "claim": "Was King Charles III crowned in May 2023?",
+ "label": true,
+ "cat": "celebrity",
+ "type": "event",
+ "region": "GB",
+ "ms": 44459,
+ "verdict": "TRUE",
+ "truth_score": 90,
+ "confidence": 92,
+ "counts": {
+  "read": 33,
+  "words": 27115,
+  "sentences": 202,
+  "supports": 25,
+  "refutes": 1,
+  "neutral": 35
+ },
+ "statement": "King Charles III was crowned in May 2023",
+ "units": [
+  {
+   "support": 0.07361608579141184,
+   "refute": 0.001789413339214725,
+   "stance": "neutral",
+   "quote": "Old photo of former Kenyan president meeting King Charles III shared out of context.",
+   "quoteProb": 0.09815478105521579,
+   "supQuote": "Old photo of former Kenyan president meeting King Charles III shared out of context.",
+   "refQuote": "Old photo of former Kenyan president meeting King Charles III shared out of context.",
+   "read": false,
+   "aid": "A43",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Old photo of former Kenyan president meeting King Charles III shared out of context",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDMm5Zemw2SnV3cGlFa3ZtVVJCYkZreThQZDlrZmhIeGpIc2w5TEJpWmxieTlqdFVPemREOTBnYWpJZElMMWpPNnRWU2RITWR0M2tDVklnWjI?oc=5",
+   "date": "Wed, 08 Nov 2023 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.46260126484705794,
+   "allSents": [
+    {
+     "text": "Old photo of former Kenyan president meeting King Charles III shared out of context.",
+     "entail": 0.21127863551146978,
+     "contradict": 0.01680150432752517,
+     "sim": 0.46260126484705794
+    }
+   ]
+  },
+  {
+   "support": 0.020308092274196107,
+   "refute": 0.039775043705124496,
+   "stance": "neutral",
+   "quote": "Fact Check: King Charles III Did NOT Make Urgent Announcement About His Son.",
+   "quoteProb": 0.05303339160683266,
+   "supQuote": "Fact Check: King Charles III Did NOT Make Urgent Announcement About His Son.",
+   "refQuote": "Fact Check: King Charles III Did NOT Make Urgent Announcement About His Son.",
+   "read": false,
+   "aid": "A48",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Yahoo",
+   "title": "Fact Check: King Charles III Did NOT Make Urgent Announcement About His Son",
+   "url": "https://www.yahoo.com/news/world/articles/fact-check-king-charles-iii-050821677.html",
+   "date": "Mon, 16 Nov 2026 21:09:00 GMT",
+   "words": 0,
+   "maxSim": 0.48953453713477013,
+   "allSents": [
+    {
+     "text": "Did King Charles III deliver an address that included the words \"my son has\"?",
+     "entail": 0.19158393194359769,
+     "contradict": 0.05768094747753234,
+     "sim": 0.48953453713477013
+    },
+    {
+     "text": "Fact Check: King Charles III Did NOT Make Urgent Announcement About His Son.",
+     "entail": 0.06183866904519539,
+     "contradict": 0.4784191222229319,
+     "sim": 0.4532553962478032
+    }
+   ]
+  },
+  {
+   "support": 0.012033321525787205,
+   "refute": 0.0004939126801272343,
+   "stance": "neutral",
+   "quote": "King Charles To Be Crowned On May 6, 2023",
+   "quoteProb": 0.016044428701049607,
+   "supQuote": "King Charles To Be Crowned On May 6, 2023",
+   "refQuote": "King Charles To Be Crowned On May 6, 2023",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "King Charles To Be Crowned On May 6, 2023",
+   "url": "https://www.ndtv.com/world-news/king-charles-to-be-crowned-on-may-6-2023-3423149",
+   "date": "Tue, 11 Oct 2022 10:23:00 GMT",
+   "words": 750,
+   "maxSim": 0.8559044570649531,
+   "allSents": [
+    {
+     "text": "King Charles To Be Crowned On May 6, 2023",
+     "entail": 0.016044428701049607,
+     "contradict": 0.0006585502401696456,
+     "sim": 0.8559044570649531
+    }
+   ]
+  },
+  {
+   "support": 0.9177211266154319,
+   "refute": 0.013431566072422648,
+   "stance": "supports",
+   "quote": "May 06, 2023 15:37 Coronation service starts to crown Charles III KingThe Coronation service has started to crown Charles III as the King of United Kingdom in a ceremony built on ancient traditionsMay 06, 2023 15:26 The King’s procession has arrived at Westminster AbbeyKing Charles III and Camilla, the queen consort, arrive at Westminster Abbey for their historic coronation.",
+   "quoteProb": 0.9441280252553583,
+   "supQuote": "May 06, 2023 15:37 Coronation service starts to crown Charles III KingThe Coronation service has started to crown Charles III as the King of United Kingdom in a ceremony built on ancient traditionsMay 06, 2023 15:26 The King’s procession has arrived at Westminster AbbeyKing Charles III and Camilla, the queen consort, arrive at Westminster Abbey for their historic coronation.",
+   "refQuote": "(PTI)May 06, 2023 15:14 King Charles III and Camilla arrive at Buckingham PalaceKing Charles III and Camilla, the queen consort, have arrived in a motorcade at Buckingham Palace ahead of their coronation.Loud cheers erupted among the crowds of wellwishers lining the Mall, the grand avenue leading to the palace, as the line of cars drove by.",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "King Charles III’s coronation ceremony live updates | Charles III crowned King at first U.K. coronation in 70 years",
+   "url": "https://www.thehindu.com/news/international/king-charles-iii-coronation-ceremony-live-updates/article66819601.ece",
+   "date": "Sat, 06 May 2023 07:53:00 GMT",
+   "words": 3512,
+   "maxSim": 0.8260485917434444,
+   "allSents": [
+    {
+     "text": "No other country could put on such a dazzling display – the processions, the pageantry, the ceremonies, and street parties,” he said.May 06, 2023 16:26 Charles III being crowned as KingThe ceremony to crown Charles III as the next King of United Kingdom began with hymns and prayers.",
+     "entail": 0.4655761357738507,
+     "contradict": 0.000887065947048151,
+     "sim": 0.8260485917434444
+    },
+    {
+     "text": "May 06, 2023 15:37 Coronation service starts to crown Charles III KingThe Coronation service has started to crown Charles III as the King of United Kingdom in a ceremony built on ancient traditionsMay 06, 2023 15:26 The King’s procession has arrived at Westminster AbbeyKing Charles III and Camilla, the queen consort, arrive at Westminster Abbey for their historic coronation.",
+     "entail": 0.9441280252553583,
+     "contradict": 0.0022463773895162226,
+     "sim": 0.7487256670694371
+    },
+    {
+     "text": "King Charles III’s coronation ceremony live updates | Charles III crowned King at first U.K. coronation in 70 years",
+     "entail": 0.8385004306956529,
+     "contradict": 0.0005492669515813278,
+     "sim": 0.728170020168495
+    },
+    {
+     "text": "(PTI)May 06, 2023 15:05 5 things to look for during King Charles III’s coronationThis coronation will be shorter and more inclusive than his mother’s in 1953.",
+     "entail": 0.008167451374300238,
+     "contradict": 0.0037238304329646216,
+     "sim": 0.6783778469274658
+    },
+    {
+     "text": "May 06, 2023 15:56 King and Queen at Westminster AbbeyBritain’s King Charles III and Britain’s Camilla, Queen Consort attend their coronations at Westminster Abbey.Britain's King Charles III and Britain's Camilla, Queen Consort attend their coronations at Westminster Abbey, in central London on May 6, 2023. - The set-piece coronation is the first in Britain in 70 years, and only the second in history to be televised.",
+     "entail": 0.050200234522256824,
+     "contradict": 0.0012613120607656686,
+     "sim": 0.6490650812693779
+    },
+    {
+     "text": "King Charles III wore St Edward’s Crown for the historic coronation ceremony.",
+     "entail": 0.8285380301470575,
+     "contradict": 0.0006809461333777493,
+     "sim": 0.6410599380626625
+    },
+    {
+     "text": "(PTI)May 06, 2023 15:14 King Charles III and Camilla arrive at Buckingham PalaceKing Charles III and Camilla, the queen consort, have arrived in a motorcade at Buckingham Palace ahead of their coronation.Loud cheers erupted among the crowds of wellwishers lining the Mall, the grand avenue leading to the palace, as the line of cars drove by.",
+     "entail": 0.08626219842182915,
+     "contradict": 0.023012167104673357,
+     "sim": 0.6395320404256487
+    }
+   ]
+  },
+  {
+   "support": 0.6131310952220467,
+   "refute": 0.499072035972708,
+   "stance": "mixed",
+   "quote": "King Charles III to be crowned on May 6, 2023, Buckingham Palace says",
+   "quoteProb": 0.8169804657571954,
+   "supQuote": "King Charles III to be crowned on May 6, 2023, Buckingham Palace says",
+   "refQuote": "King Charles III pictured during the State Funeral of Queen Elizabeth II on September 19, 2022 in Windsor, England.",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "King Charles III to be crowned on May 6, 2023, Buckingham Palace says",
+   "url": "https://www.thehindu.com/news/international/king-charles-iii-to-be-crowned-may-6-next-year-buckingham-palace-says/article65998541.ece",
+   "date": "Tue, 11 Oct 2022 22:31:00 GMT",
+   "words": 536,
+   "maxSim": 0.9270509174651187,
+   "allSents": [
+    {
+     "text": "King Charles III to be crowned on May 6, 2023, Buckingham Palace says",
+     "entail": 0.8169804657571954,
+     "contradict": 0.0031975812506643275,
+     "sim": 0.9270509174651187
+    },
+    {
+     "text": "King Charles III pictured during the State Funeral of Queen Elizabeth II on September 19, 2022 in Windsor, England.",
+     "entail": 0.00041958023189222517,
+     "contradict": 0.9870571110987847,
+     "sim": 0.6211901187861625
+    },
+    {
+     "text": "Camilla, the queen consort, will be crowned alongside her husband.“The coronation will reflect the monarch’s role today and look towards the future, while being rooted in longstanding traditions and pageantry,’’ the palace said.Charles will be anointed with holy oil before receiving the orb, scepter and coronation ring.",
+     "entail": 0.0042037280928903945,
+     "contradict": 0.008437769019775346,
+     "sim": 0.43179831177645517
+    },
+    {
+     "text": "Camilla will also be anointed with holy oil and crowned, as was Queen Elizabeth, the Queen Mother.The palace is planning the coronation, known as Operation Golden Orb, as Charles and his heir, Prince William, seek to demonstrate that the monarchy is still relevant in modern, multi-cultural Britain.",
+     "entail": 0.001094163046282224,
+     "contradict": 0.8755600713199645,
+     "sim": 0.423572605669947
+    },
+    {
+     "text": "While the palace provided few details, British media reported that the guest list would be pared to 2,000 from 8,000.Charles will be crowned in a solemn religious ceremony conducted by Justin Welby, the archbishop of Canterbury, the palace said in a statement.",
+     "entail": 0.0026140774251688756,
+     "contradict": 0.0031188889501808127,
+     "sim": 0.4132796131469955
+    },
+    {
+     "text": "Charles is expected to sign a proclamation formally declaring the date of the ceremony at a meeting of his senior advisers, known as the Privy Council, later this year.",
+     "entail": 0.0035785800652168433,
+     "contradict": 0.014470091968814571,
+     "sim": 0.3326101187892378
+    }
+   ]
+  },
+  {
+   "support": 0.9795522105279965,
+   "refute": 0.7401853254418163,
+   "stance": "mixed",
+   "quote": "King Charles III crowned in UK's first coronation since 1953, see best pictures from the ceremony",
+   "quoteProb": 0.986633862425251,
+   "supQuote": "(Reuters)Shop Similar Look04 / 50Britain's King Charles III with the St Edward's Crown on his head during the coronation ceremony inside Westminster Abbey in central London on May 06, 2023.",
+   "refQuote": "King Charles III crowned in UK's first coronation since 1953, see best pictures from the ceremony",
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Indiatimes",
+   "title": "King Charles III crowned in UK's first coronation since 1953, see best pictures from the ceremony",
+   "url": "https://photogallery.indiatimes.com/celebs/royalty/king-charles-iii-crowned-in-uks-first-coronation-since-1953-see-best-pictures-from-the-ceremony/articleshow/100038030.cms",
+   "date": "Sat, 06 May 2023 08:00:00 GMT",
+   "words": 730,
+   "maxSim": 0.7497506300921645,
+   "allSents": [
+    {
+     "text": "(Reuters)Shop Similar Look04 / 50Britain's King Charles III with the St Edward's Crown on his head during the coronation ceremony inside Westminster Abbey in central London on May 06, 2023.",
+     "entail": 0.9797721257441168,
+     "contradict": 0.0006226381710755824,
+     "sim": 0.7497506300921645
+    },
+    {
+     "text": "King Charles III crowned in UK's first coronation since 1953, see best pictures from the ceremony",
+     "entail": 0.0004007719612018783,
+     "contradict": 0.986633862425251,
+     "sim": 0.7248288698406469
+    },
+    {
+     "text": "(AP)Shop Similar Look07 / 50Britain's King Charles III attends the coronation ceremony inside Westminster Abbey in central London on May 06, 2023.",
+     "entail": 0.9704876877342314,
+     "contradict": 0.0008423962113365755,
+     "sim": 0.7157228960066344
+    },
+    {
+     "text": "Read MoreShop Similar Look01 / 50King Charles III was officially crowned as the 40th King of the United Kingdom at a ceremony steeped in history with modern multi-faith touches amid pomp, pageantry and choir music inside the iconic Westminster Abbey on a rainy Saturday, reminiscent of the coronation of his late mother, Queen Elizabeth II, 70 years ago.",
+     "entail": 0.8422831629767549,
+     "contradict": 0.0008626174560679806,
+     "sim": 0.712034836162408
+    },
+    {
+     "text": "(AFP)Shop Similar Look06 / 50The Archbishop of Canterbury Justin Welby places the St Edward's Crown onto the head of Britain's King Charles III during the coronation ceremony inside Westminster Abbey in central London on May 6, 2023.",
+     "entail": 0.9788924648796357,
+     "contradict": 0.0006751686105530396,
+     "sim": 0.6698578283140647
+    },
+    {
+     "text": "(Reuters)Shop Similar Look02 / 50King Charles III waves from the balcony of Buckingham Palace during the coronation ceremony in London, England on May 06, 2023.",
+     "entail": 0.9811807397699777,
+     "contradict": 0.000657430163938571,
+     "sim": 0.6197039379478496
+    },
+    {
+     "text": "(AFP)Shop Similar Look05 / 50Britain's Prince William, Prince of Wales touches ​St Edward's Crown of his father, Britain's King Charles III during the King's coronation ceremony inside Westminster Abbey in central London.",
+     "entail": 0.8001911928104911,
+     "contradict": 0.002356098831699171,
+     "sim": 0.46467699050610745
+    }
+   ]
+  },
+  {
+   "support": 0.8319308146395759,
+   "refute": 0.0009298524730474496,
+   "stance": "supports",
+   "quote": "King Charles III crowned in ancient rite at uncertain moment",
+   "quoteProb": 0.8353500941781801,
+   "supQuote": "King Charles III crowned in ancient rite at uncertain moment",
+   "refQuote": "King Charles III crowned in ancient rite at uncertain moment",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "King Charles III crowned in ancient rite at uncertain moment",
+   "url": "https://www.newindianexpress.com/world/2023/may/06/king-charles-iii-crowned-in-ancient-rite-at-uncertain-moment-2572671.html",
+   "date": "Sat, 06 May 2023 04:55:00 GMT",
+   "words": 1056,
+   "maxSim": 0.777215455421759,
+   "allSents": [
+    {
+     "text": "King Charles III crowned in ancient rite at uncertain moment",
+     "entail": 0.8353500941781801,
+     "contradict": 0.0009354512377318817,
+     "sim": 0.777215455421759
+    },
+    {
+     "text": "LONDON: King Charles III was crowned Saturday at Westminster Abbey, in a ceremony built on ancient traditions at a time when the British monarchy faces an uncertain future.Trumpets sounded inside the medieval abbey and the congregation shouted “God save King Charles” as the ceremony began in front of more than 2,000 guests, including world leaders, aristocrats and celebrities.",
+     "entail": 0.8216729760237629,
+     "contradict": 0.0009648374904652041,
+     "sim": 0.7038994715744046
+    }
+   ]
+  },
+  {
+   "support": 0.0005536891655244003,
+   "refute": 0.6343698096511969,
+   "stance": "refutes",
+   "quote": "Charles III to be crowned king in first UK coronation since 1953",
+   "quoteProb": 0.8458264128682627,
+   "supQuote": "Charles III to be crowned king in first UK coronation since 1953",
+   "refQuote": "Charles III to be crowned king in first UK coronation since 1953",
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "Charles III to be crowned king in first UK coronation since 1953",
+   "url": "https://www.newindianexpress.com/world/2023/may/06/charles-iii-to-be-crowned-king-in-first-uk-coronation-since-1953-2572627.html",
+   "date": "Fri, 05 May 2023 20:47:00 GMT",
+   "words": 715,
+   "maxSim": 0.7532380319706388,
+   "allSents": [
+    {
+     "text": "Charles III to be crowned king in first UK coronation since 1953",
+     "entail": 0.0007382522206992003,
+     "contradict": 0.8458264128682627,
+     "sim": 0.7532380319706388
+    }
+   ]
+  },
+  {
+   "support": 0.7083785035350223,
+   "refute": 0.002788127184326936,
+   "stance": "supports",
+   "quote": "King Charles III wears St Edward's Crown for coronation",
+   "quoteProb": 0.7147678975194811,
+   "supQuote": "King Charles III wears St Edward's Crown for coronation",
+   "refQuote": "King Charles III holds holds The Sovereign's Sceptre with Cross after he was crowned with St Edward's Crown during the coronation ceremony at Westminster Abbey, London, on Saturday.",
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "King Charles III wears St Edward's Crown for coronation",
+   "url": "https://timesofindia.indiatimes.com/world/uk/king-charles-iii-wears-st-edwards-crown-for-coronation/articleshow/100036476.cms",
+   "date": "Sat, 06 May 2023 09:58:00 GMT",
+   "words": 369,
+   "maxSim": 0.6327260330077378,
+   "allSents": [
+    {
+     "text": "King Charles III wears St Edward's Crown for coronation",
+     "entail": 0.7518761362625344,
+     "contradict": 0.0039288247478998445,
+     "sim": 0.6327260330077378
+    },
+    {
+     "text": "King Charles III holds holds The Sovereign's Sceptre with Cross after he was crowned with St Edward's Crown during the coronation ceremony at Westminster Abbey, London, on Saturday.",
+     "entail": 0.815356582291809,
+     "contradict": 0.0047578104096844456,
+     "sim": 0.5958504509469259
+    },
+    {
+     "text": "It was also worn by Elizabeth II towards the end of her coronation, as it is lighter to wear than St Edward's Crown, the report added.Queen Camilla was crowned with Queen Mary's Crown, but reset with the Cullinan III, IV and V diamonds.",
+     "entail": 0.001348524057027082,
+     "contradict": 0.7094086054010735,
+     "sim": 0.38475618444216947
+    }
+   ]
+  },
+  {
+   "support": 0.895210489209364,
+   "refute": 0.013232688204088006,
+   "stance": "supports",
+   "quote": "74-year-old becomes oldest British monarch to have 360-year-old St Edward's Crown placed on his head AFP May 06, 2023 5 min read King Charles III and Queen Camilla crowned LONDON: Charles III was crowned monarch of the United Kingdom and 14 Commonwealth realms on Saturday at Britain's first coronation for 70 years, during a ceremony steeped in a millennium of ritual and spectacle.",
+   "quoteProb": 0.9449399491548294,
+   "supQuote": "74-year-old becomes oldest British monarch to have 360-year-old St Edward's Crown placed on his head AFP May 06, 2023 5 min read King Charles III and Queen Camilla crowned LONDON: Charles III was crowned monarch of the United Kingdom and 14 Commonwealth realms on Saturday at Britain's first coronation for 70 years, during a ceremony steeped in a millennium of ritual and spectacle.",
+   "refQuote": "King Charles III and Queen Camilla crowned",
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Express Tribune",
+   "title": "King Charles III and Queen Camilla crowned",
+   "url": "https://tribune.com.pk/story/2415401/king-charles-iii-and-queen-camilla-crowned",
+   "date": "Fri, 05 May 2023 17:00:00 GMT",
+   "words": 1072,
+   "maxSim": 0.7504513113623749,
+   "allSents": [
+    {
+     "text": "King Charles III and Queen Camilla crowned",
+     "entail": 0.7460221093729675,
+     "contradict": 0.01542287454437496,
+     "sim": 0.7504513113623749
+    },
+    {
+     "text": "74-year-old becomes oldest British monarch to have 360-year-old St Edward's Crown placed on his head AFP May 06, 2023 5 min read King Charles III and Queen Camilla crowned LONDON: Charles III was crowned monarch of the United Kingdom and 14 Commonwealth realms on Saturday at Britain's first coronation for 70 years, during a ceremony steeped in a millennium of ritual and spectacle.",
+     "entail": 0.9449399491548294,
+     "contradict": 0.006582937969522212,
+     "sim": 0.6956899944379691
+    },
+    {
+     "text": "Britain's King Charles speaks to guests during a reception for overseas guests attending his coronation at Buckingham Palace in London, Britain, May 5, 2023.",
+     "entail": 0.022432297123886096,
+     "contradict": 0.0007007467175970353,
+     "sim": 0.5857491242347299
+    },
+    {
+     "text": "Charles, 74, became the oldest sovereign yet to be crowned at London's Westminster Abbey, after a lifetime as heir to his late mother Queen Elizabeth II.",
+     "entail": 0.06962317806856558,
+     "contradict": 0.02301562577472758,
+     "sim": 0.5068383408094321
+    },
+    {
+     "text": "Charles pledged \"I come not to be served but to serve\" during the Anglican service, much of which would have been recognisable to the 39 other monarchs crowned at Westminster Abbey since William the Conqueror in 1066.",
+     "entail": 0.007343493237654607,
+     "contradict": 0.00835634206493391,
+     "sim": 0.4583856220649567
+    },
+    {
+     "text": "Well-wishers gather on the Mall outside Buckingham Palace ahead of the coronation of Britain's King Charles and Camilla, Queen Consort, in London, Britain, May 5, 2023.",
+     "entail": 0.013688437955032284,
+     "contradict": 0.001844944255349526,
+     "sim": 0.446073492825266
+    },
+    {
+     "text": "But while many of the intricate rituals and ceremony to recognise Charles as his people's \"undoubted king\" remained, the sovereign sought to bring other aspects of the service up to date.",
+     "entail": 0.0103979309612565,
+     "contradict": 0.0030721349470001717,
+     "sim": 0.41593188265368103
+    }
+   ]
+  },
+  {
+   "support": 0.8147687521966761,
+   "refute": 0.005224749473959971,
+   "stance": "supports",
+   "quote": "Charles III crowned King, Camilla coronated and crowned with Queen Mary's crown",
+   "quoteProb": 0.8420749838224313,
+   "supQuote": "Charles III crowned King, Camilla coronated and crowned with Queen Mary's crown",
+   "refQuote": "Updated: May 06, 2023 17:29 IST London [United Kingdom], May 6 (ANI): As King Charles III was crowned, gun salutes were fired from 13 locations across the UK including Edinburgh, Cardiff and Belfast, and on deployed Royal Navy ships, CNN reported.The largest, a 62-round salute, happened from the Tower of London.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Asian News International",
+   "title": "Charles III crowned King, Camilla coronated and crowned with Queen Mary's crown",
+   "url": "https://www.aninews.in/news/world/europe/charles-iii-crowned-king-camilla-coronated-and-crowned-with-queen-marys-crown20230506172939/",
+   "date": "Sat, 06 May 2023 04:59:00 GMT",
+   "words": 214,
+   "maxSim": 0.7438792061086683,
+   "allSents": [
+    {
+     "text": "Charles III crowned King, Camilla coronated and crowned with Queen Mary's crown",
+     "entail": 0.8420749838224313,
+     "contradict": 0.000902278549253008,
+     "sim": 0.7438792061086683
+    },
+    {
+     "text": "Updated: May 06, 2023 17:29 IST London [United Kingdom], May 6 (ANI): As King Charles III was crowned, gun salutes were fired from 13 locations across the UK including Edinburgh, Cardiff and Belfast, and on deployed Royal Navy ships, CNN reported.The largest, a 62-round salute, happened from the Tower of London.",
+     "entail": 0.7649615467974809,
+     "contradict": 0.00928750645137908,
+     "sim": 0.6353077303501373
+    }
+   ]
+  },
+  {
+   "support": 0.8924220146117188,
+   "refute": 0.06036786904479133,
+   "stance": "supports",
+   "quote": "However, a report by the Guardian said that police officers on coronation duty will have “a lower tolerance” for disruption.May 05, 2023 11:05 ISTUK Prepares for First Coronation in 70 Years, with Charles III as King: Rundown of Key EventsKing Charles III’s coronation will take place on Saturday at Westminster Abbey, with the archbishop of Canterbury conducting the ceremony.",
+   "quoteProb": 0.9293720922216684,
+   "supQuote": "However, a report by the Guardian said that police officers on coronation duty will have “a lower tolerance” for disruption.May 05, 2023 11:05 ISTUK Prepares for First Coronation in 70 Years, with Charles III as King: Rundown of Key EventsKing Charles III’s coronation will take place on Saturday at Westminster Abbey, with the archbishop of Canterbury conducting the ceremony.",
+   "refQuote": "The coronation ceremony takes place on Saturday and it is essentially a religious confirmation of Charles’s accession to the throne after the passing of his mother, Queen Elizabeth II, in September 2022.",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "King Charles III Coronation Rehearsal Highlights: Republicans, Anti-Monarchists Protest Against Coronation",
+   "url": "https://www.news18.com/world/king-charles-iii-coronation-ceremony-live-updates-queen-camilla-rehearsals-check-full-schedule-date-and-time-buckingham-palace-livenews-7726831.html",
+   "date": "Fri, 05 May 2023 03:49:00 GMT",
+   "words": 603,
+   "maxSim": 0.7409806651518311,
+   "allSents": [
+    {
+     "text": "Charles III will be crowned king in a grand ceremony which will take place in accordance with Christian tradition.",
+     "entail": 0.7815717817818699,
+     "contradict": 0.005272032805535159,
+     "sim": 0.7409806651518311
+    },
+    {
+     "text": "However, a report by the Guardian said that police officers on coronation duty will have “a lower tolerance” for disruption.May 05, 2023 11:05 ISTUK Prepares for First Coronation in 70 Years, with Charles III as King: Rundown of Key EventsKing Charles III’s coronation will take place on Saturday at Westminster Abbey, with the archbishop of Canterbury conducting the ceremony.",
+     "entail": 0.9293720922216684,
+     "contradict": 0.004799631752681719,
+     "sim": 0.6603599074411948
+    },
+    {
+     "text": "King Charles III Coronation Rehearsal Highlights: Republicans, Anti-Monarchists Protest Against Coronation",
+     "entail": 0.7745092886932127,
+     "contradict": 0.010505570805186389,
+     "sim": 0.5709764791963654
+    },
+    {
+     "text": "Read all the Latest News hereMay 05, 2023 11:53 ISTWhy Camilla’s Coronation Crown Won’t Bear the Kohinoor?Due to diplomatic sensitivities, Queen consort Camilla has decided not to wear the 105-carat oval jewel during King Charles’ coronation ceremony.May 05, 2023 11:16 ISTCritics of Monarchy Plan Protests during King Charles III's CoronationA report by the AFP said that not everyone is jubilant regarding the May 6 mega event.",
+     "entail": 0.10998375896752118,
+     "contradict": 0.020871547325676382,
+     "sim": 0.5630240745908744
+    },
+    {
+     "text": "The coronation ceremony takes place on Saturday and it is essentially a religious confirmation of Charles’s accession to the throne after the passing of his mother, Queen Elizabeth II, in September 2022.",
+     "entail": 0.004223719981923897,
+     "contradict": 0.2425229832071006,
+     "sim": 0.5154635421816268
+    },
+    {
+     "text": "During the ceremony, Charles’s second wife, Camilla, will also be crowned queen.",
+     "entail": 0.013189809759274584,
+     "contradict": 0.008349298479111216,
+     "sim": 0.47956691826525794
+    }
+   ]
+  },
+  {
+   "support": 0.8280282525645535,
+   "refute": 0.004386715549748464,
+   "stance": "supports",
+   "quote": "Charles III was crowned as King of United Kingdom at Westminster Abbey in London in a solemn religious ceremony that dates back almost a thousand years.",
+   "quoteProb": 0.8294591004616764,
+   "supQuote": "Charles III was crowned as King of United Kingdom at Westminster Abbey in London in a solemn religious ceremony that dates back almost a thousand years.",
+   "refQuote": "Charles’ wife, Camilla, will be crowned as queen consort.",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "Charles III crowned as King of United Kingdom at Westminster Abbey in London | WATCH",
+   "url": "https://www.indiatvnews.com/news/world/uk-king-charles-the-coronation-service-live-updates-westminster-abbey-buckingham-palace-the-king-procession-camilla-vice-president-jagdeep-dhankar-2023-05-06-869133",
+   "date": "Sat, 06 May 2023 06:43:00 GMT",
+   "words": 1177,
+   "maxSim": 0.7632221709399032,
+   "allSents": [
+    {
+     "text": "Charles III was crowned as King of United Kingdom at Westminster Abbey in London in a solemn religious ceremony that dates back almost a thousand years.",
+     "entail": 0.8294591004616764,
+     "contradict": 0.0007907423304173837,
+     "sim": 0.7632221709399032
+    },
+    {
+     "text": "Charles III crowned as King of United Kingdom at Westminster Abbey in London | WATCH",
+     "entail": 0.8237357088731849,
+     "contradict": 0.0010151643848323284,
+     "sim": 0.7519210310059306
+    },
+    {
+     "text": "London: The Coronation: The United Kingdom’s royal family turns the page on a new chapter Saturday with the coronation of King Charles III — a spectacle that echoes medieval times but features modern flourishes.",
+     "entail": 0.8349508349563034,
+     "contradict": 0.0006022866669200566,
+     "sim": 0.5719190371505807
+    },
+    {
+     "text": "WHY HAVE THE CORONATION IF CHARLES IS ALREADY KING?",
+     "entail": 0.0128304452866818,
+     "contradict": 0.006577557639240358,
+     "sim": 0.5260026121579673
+    },
+    {
+     "text": "Charles automatically ascended to the throne when Elizabeth died on September 8 last year, and he was officially proclaimed the United Kingdom’s monarch two days later in an ascension ceremony broadcast for the first time on television.",
+     "entail": 0.007169817637249439,
+     "contradict": 0.0023472188046350564,
+     "sim": 0.49866435866848996
+    },
+    {
+     "text": "Charles’ wife, Camilla, will be crowned as queen consort.",
+     "entail": 0.0035071504458811338,
+     "contradict": 0.026571145008097888,
+     "sim": 0.4822167310032115
+    },
+    {
+     "text": "Here is the Link: (With inputs from AP) Also Read: After Jawaharlal Nehru, VP Jagdeep Dhankhar to represent India at coronation event of King Charles III in UK Read all the Breaking News Live on indiatvnews.com and Get Latest English News & Updates from World",
+     "entail": 0.4140055238140617,
+     "contradict": 0.004857134651055844,
+     "sim": 0.4109267643479355
+    }
+   ]
+  },
+  {
+   "support": 0.42977591690434397,
+   "refute": 0.0020644634184749594,
+   "stance": "neutral",
+   "quote": "King Charles III will wear St Edward's Crown weighing in at 2.2 kg.",
+   "quoteProb": 0.5722308000476343,
+   "supQuote": "King Charles III will wear St Edward's Crown weighing in at 2.2 kg.",
+   "refQuote": "King Charles III will wear St Edward's Crown weighing in at 2.2 kg.",
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Business Today",
+   "title": "700-year-old coronation chair, coach with 8 horses, spectre & crown: King Charles' coronation is one heck of an event",
+   "url": "https://www.businesstoday.in/latest/world/story/700-year-old-coronation-chair-coach-with-8-horses-spectre-crown-king-charles-coronation-is-one-heck-of-an-event-380109-2023-05-05",
+   "date": "Thu, 04 May 2023 17:00:00 GMT",
+   "words": 326,
+   "maxSim": 0.554162467414243,
+   "allSents": [
+    {
+     "text": "King Charles III will wear St Edward's Crown weighing in at 2.2 kg.",
+     "entail": 0.788002973272396,
+     "contradict": 0.0058777959592386094,
+     "sim": 0.554162467414243
+    },
+    {
+     "text": "Around 4,000 armed forces personnel in a one-mile-long procession.Anointment: Charles will be anointed using holy Chrism oil which is made with olives from the Mount of Olives and venerated in Jerusalem.Crowning: For crowning, King Charles will sit on a coronation chair which is around 700 years old and will be given bejewelled orbs, spectres, swords and rings.",
+     "entail": 0.001801953742806528,
+     "contradict": 0.0028448578866395345,
+     "sim": 0.45923474566071915
+    },
+    {
+     "text": "700-year-old coronation chair, coach with 8 horses, spectre & crown: King Charles' coronation is one heck of an event",
+     "entail": 0.006263151233990897,
+     "contradict": 0.000981868229437902,
+     "sim": 0.4090398389865723
+    },
+    {
+     "text": "Princess Eugenie, Princess Beatrice, King Charles III's niece Zara Tindall, Zara Tindall's husband Mike Tindall, and younger royals will also attend the ceremony.",
+     "entail": 0.0170686980101549,
+     "contradict": 0.02471981072568989,
+     "sim": 0.34944393623716663
+    }
+   ]
+  },
+  {
+   "support": 0.005332437822369869,
+   "refute": 0.0010943918015968188,
+   "stance": "neutral",
+   "quote": "All the talk was about this momentpublished at 12:05 BST 6 May 2023Sean CoughlanReporting inside Westminster Abbey The literal crowning moment of the ceremony is reached as the Archbishop of Canterbury lowers St Edward’s Crown onto the head of King Charles.All the talk about a coronation revolves around this moment, when that 17th-Century crown, a flurry of gold and jewels, is put upon the monarch’s head.",
+   "quoteProb": 0.005432952228082722,
+   "supQuote": "All the talk was about this momentpublished at 12:05 BST 6 May 2023Sean CoughlanReporting inside Westminster Abbey The literal crowning moment of the ceremony is reached as the Archbishop of Canterbury lowers St Edward’s Crown onto the head of King Charles.All the talk about a coronation revolves around this moment, when that 17th-Century crown, a flurry of gold and jewels, is put upon the monarch’s head.",
+   "refQuote": "Charles and Camilla crowned in historic Coronation celebrations",
+   "read": true,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Charles and Camilla crowned in historic Coronation celebrations",
+   "url": "https://www.bbc.com/news/live/uk-65474712?pinned_post_locator=urn%3Aasset%3Ac359caf1-44f6-41ac-b8d5-b4e2d9620e70&pinned_post_asset_id=64564319588b295993d1a70a&pinned_post_type=share&page=6",
+   "date": "Fri, 05 May 2023 21:00:00 GMT",
+   "words": 150,
+   "maxSim": 0.5095852202207156,
+   "allSents": [
+    {
+     "text": "Charles and Camilla crowned in historic Coronation celebrations",
+     "entail": 0.008401418334635594,
+     "contradict": 0.004751719422125648,
+     "sim": 0.5095852202207156
+    },
+    {
+     "text": "All the talk was about this momentpublished at 12:05 BST 6 May 2023Sean CoughlanReporting inside Westminster Abbey The literal crowning moment of the ceremony is reached as the Archbishop of Canterbury lowers St Edward’s Crown onto the head of King Charles.All the talk about a coronation revolves around this moment, when that 17th-Century crown, a flurry of gold and jewels, is put upon the monarch’s head.",
+     "entail": 0.011228974564955288,
+     "contradict": 0.0007340382074880956,
+     "sim": 0.4693416677390545
+    },
+    {
+     "text": "It holds 444 separate jewels and gemstones, including sapphires, rubies, amethysts and topaz.There is a blast of sound to mark the moment, with the abbey bells being rung and gun salutes fired.What does King Charles think at this moment?",
+     "entail": 0.0033885137652351844,
+     "contradict": 0.0661872641189708,
+     "sim": 0.3441908762858277
+    }
+   ]
+  },
+  {
+   "support": 0.4849022554637516,
+   "refute": 0.017047933330316886,
+   "stance": "supports",
+   "quote": "The head of the Commonwealth is known to be charming, funny, and socially confident like a member of the royal family.Akin to the coronation ceremonies of previous British monarchs, King Charles III's royal coronation ceremony will be rooted in long-standing traditions.",
+   "quoteProb": 0.5113511761055778,
+   "supQuote": "The head of the Commonwealth is known to be charming, funny, and socially confident like a member of the royal family.Akin to the coronation ceremonies of previous British monarchs, King Charles III's royal coronation ceremony will be rooted in long-standing traditions.",
+   "refQuote": "The much-awaited ceremony of King Charles will be shorter and smaller in scale than Queen Elizabeth II's coronation in 1953.Recently, the King's coronation has been in the news for several other reasons as well, prominently because the world was left speculating whether the Duke and Duchess of Sussex will join the Royal function or not.",
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "King Charles features on Time's list of most influential people of 2023",
+   "url": "https://www.livemint.com/news/world/king-charles-features-in-time-s-list-of-most-influential-people-of-2023-11681404341926.html",
+   "date": "Thu, 13 Apr 2023 10:44:00 GMT",
+   "words": 425,
+   "maxSim": 0.8670786301782183,
+   "allSents": [
+    {
+     "text": "King Charles III will be officially crowned in a royal coronation ceremony in May,2023King Charles III has been featured in Time's list of most influential people in 2023(AP)After becoming the oldest successor to the British throne, King Charles III, was featured in Time's list of ‘100 most influential people of 2023’.",
+     "entail": 0.40555549353827297,
+     "contradict": 0.0013446041445117486,
+     "sim": 0.8670786301782183
+    },
+    {
+     "text": "King Charles' coronation is scheduled to take place on 6 May, 2023.In a ceremony at St James's Palace in London, the longest-serving Prince of Wales was officially proclaimed King of Britain, after the demise of the longest-reigning British monarch, Queen Elizabeth II on 8 September 2022.Despite being the official proclamation of the King of Britain, the symbolic accession of the throne will be held at the coronation ceremony.",
+     "entail": 0.08475402461806619,
+     "contradict": 0.007245120444844488,
+     "sim": 0.6676073454647551
+    },
+    {
+     "text": "King Charles will be formally crowned at the ceremony.",
+     "entail": 0.013358871041220828,
+     "contradict": 0.022570743191510007,
+     "sim": 0.6332819504642234
+    },
+    {
+     "text": "Time magazine has featured Britain's King Charles III in its list of Top 100 most influential people in 2023.",
+     "entail": 0.0007660461842958145,
+     "contradict": 0.0010517617234292766,
+     "sim": 0.6044030715126657
+    },
+    {
+     "text": "King Charles features on Time's list of most influential people of 2023",
+     "entail": 0.00037444022437281934,
+     "contradict": 0.0014438297709199648,
+     "sim": 0.5667433741037441
+    },
+    {
+     "text": "The head of the Commonwealth is known to be charming, funny, and socially confident like a member of the royal family.Akin to the coronation ceremonies of previous British monarchs, King Charles III's royal coronation ceremony will be rooted in long-standing traditions.",
+     "entail": 0.7088322880095227,
+     "contradict": 0.0016679596542488058,
+     "sim": 0.552489784487001
+    },
+    {
+     "text": "The much-awaited ceremony of King Charles will be shorter and smaller in scale than Queen Elizabeth II's coronation in 1953.Recently, the King's coronation has been in the news for several other reasons as well, prominently because the world was left speculating whether the Duke and Duchess of Sussex will join the Royal function or not.",
+     "entail": 0.0010905470004879828,
+     "contradict": 0.09010870747581458,
+     "sim": 0.47786931623401174
+    }
+   ]
+  },
+  {
+   "support": 0.21486206661627325,
+   "refute": 0.21468983604007624,
+   "stance": "neutral",
+   "quote": "Still getting better with age… 🚙The Prince and The Duchess have made their entrance to the Opening Ceremony of @BirminghamCG22 in His Royal Highness’s Aston Martin, which runs on a by-product of wine and cheese. 🧀🍷 pic.twitter.com/bA77MBl3CF— Clarence House (@ClarenceHouse) July 28, 2022 That’s not all, King Charles III inherited his mother’s Rolls Royce Phantom VI and the Bentley State Limousine.",
+   "quoteProb": 0.25930195189988153,
+   "supQuote": "King Charles III will now inherit it along with the late Queen’s children — Prince Andrew, Princess Anne, and Prince Edward.",
+   "refQuote": "Still getting better with age… 🚙The Prince and The Duchess have made their entrance to the Opening Ceremony of @BirminghamCG22 in His Royal Highness’s Aston Martin, which runs on a by-product of wine and cheese. 🧀🍷 pic.twitter.com/bA77MBl3CF— Clarence House (@ClarenceHouse) July 28, 2022 That’s not all, King Charles III inherited his mother’s Rolls Royce Phantom VI and the Bentley State Limousine.",
+   "read": true,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "As per Fortune, King Charles III’s net worth is around $440 million",
+   "url": "https://www.financialexpress.com/life/lifestyle-charles-iii-crowned-as-king-a-look-at-his-net-worth-and-the-expensive-properties-cars-and-things-he-owns-3076634/",
+   "date": "Sun, 07 May 2023 01:18:00 GMT",
+   "words": 551,
+   "maxSim": 0.6544951115035982,
+   "allSents": [
+    {
+     "text": "King Charles III is the oldest British monarch.",
+     "entail": 0.09974995365969211,
+     "contradict": 0.00598746524631532,
+     "sim": 0.6544951115035982
+    },
+    {
+     "text": "As per Fortune, King Charles III’s net worth is around $440 million Know everything about King Charles III King Charles III was crowned at Westminster Abbey.",
+     "entail": 0.19548548965164944,
+     "contradict": 0.008749269594050374,
+     "sim": 0.6380426436813224
+    },
+    {
+     "text": "As per Fortune, King Charles III’s net worth is around $440 million",
+     "entail": 0.00453860249100541,
+     "contradict": 0.0018027221851619154,
+     "sim": 0.5839809977202053
+    },
+    {
+     "text": "Recently, King Charles III was spotted driving the car himself to the opening ceremony.",
+     "entail": 0.060340765468710665,
+     "contradict": 0.14919396597123216,
+     "sim": 0.5825806136347044
+    },
+    {
+     "text": "As per Fortune, King Charles III’s net worth is around $440 million by Wealth-X.",
+     "entail": 0.02919824209072406,
+     "contradict": 0.007866235361604645,
+     "sim": 0.557854843948413
+    },
+    {
+     "text": "King Charles III will now inherit it along with the late Queen’s children — Prince Andrew, Princess Anne, and Prince Edward.",
+     "entail": 0.33914062309555604,
+     "contradict": 0.023593487017705906,
+     "sim": 0.5307051466312303
+    },
+    {
+     "text": "Still getting better with age… 🚙The Prince and The Duchess have made their entrance to the Opening Ceremony of @BirminghamCG22 in His Royal Highness’s Aston Martin, which runs on a by-product of wine and cheese. 🧀🍷 pic.twitter.com/bA77MBl3CF— Clarence House (@ClarenceHouse) July 28, 2022 That’s not all, King Charles III inherited his mother’s Rolls Royce Phantom VI and the Bentley State Limousine.",
+     "entail": 0.000415367353737817,
+     "contradict": 0.8874606885024562,
+     "sim": 0.5076552466805397
+    }
+   ]
+  },
+  {
+   "support": 0.596875000738519,
+   "refute": 0.0168502314174027,
+   "stance": "supports",
+   "quote": "Charles III to be crowned King today",
+   "quoteProb": 0.7587018013506572,
+   "supQuote": "Charles III to be crowned King today",
+   "refQuote": "Charles will be crowned the King of the United Kingdom amid spectacular pomp and pageantry at Westminster Abbey in London on Saturday in a solemn religious ceremony that dates back almost a thousand years.",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "rediff.com",
+   "title": "Charles III to be crowned King today",
+   "url": "https://www.rediff.com/news/report/charles-iii-to-be-crowned-king-today/20230506.htm",
+   "date": "Fri, 05 May 2023 21:33:00 GMT",
+   "words": 828,
+   "maxSim": 0.84685700586218,
+   "allSents": [
+    {
+     "text": "Charles III to be crowned King today",
+     "entail": 0.7587018013506572,
+     "contradict": 0.011865076745291093,
+     "sim": 0.84685700586218
+    },
+    {
+     "text": "Charles will be crowned the King of the United Kingdom amid spectacular pomp and pageantry at Westminster Abbey in London on Saturday in a solemn religious ceremony that dates back almost a thousand years.",
+     "entail": 0.011590434995491929,
+     "contradict": 0.026396095339901757,
+     "sim": 0.6303941822045502
+    },
+    {
+     "text": "IMAGE: Well-wishers gather along the path that Britain's King Charles and Queen Consort Camilla will travel during the procession marking their coronation along the main streets of London, on May 5, 2023.",
+     "entail": 0.0197590376276903,
+     "contradict": 0.0007832720621781317,
+     "sim": 0.5181506251301086
+    },
+    {
+     "text": "Photograph: Violeta Santos Moura/Reuters Westminster Abbey has been the site of every British Coronation since that of William The Conqueror in 1066 and King Charles III and his wife, Queen Camilla, will follow in the footsteps of this grand tradition in a service themed Called to Serve.",
+     "entail": 0.23911239819797003,
+     "contradict": 0.01675995776606906,
+     "sim": 0.4630534840918487
+    }
+   ]
+  },
+  {
+   "support": 0.7884196658607397,
+   "refute": 0.22600864373143623,
+   "stance": "supports",
+   "quote": "Live updates: Charles III crowned king in coronation ceremony",
+   "quoteProb": 0.8350979923497633,
+   "supQuote": "Live updates: Charles III crowned king in coronation ceremony",
+   "refQuote": "Charles acceded to the throne on 8 September 2022, following the death of his mother, Elizabeth II.",
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "telegraphindia.com",
+   "title": "Live updates: Charles III crowned king in coronation ceremony",
+   "url": "https://www.telegraphindia.com/world/live-updates-charles-iii-to-be-crowned-king-in-coronation-ceremony/cid/1934779",
+   "date": "Sun, 04 Jun 2023 17:00:00 GMT",
+   "words": 1127,
+   "maxSim": 0.7545675182135229,
+   "allSents": [
+    {
+     "text": "Live updates: Charles III crowned king in coronation ceremony",
+     "entail": 0.8350979923497633,
+     "contradict": 0.0008402882196015582,
+     "sim": 0.7545675182135229
+    },
+    {
+     "text": "Following the ceremonies, the newly crowned King Charles III and Queen Consort Camilla will process back to Buckingham Palace in a golden coach.",
+     "entail": 0.8374517384659921,
+     "contradict": 0.0008627881258069921,
+     "sim": 0.5709823501632144
+    },
+    {
+     "text": "What to expect on coronation day The ceremonies and celebrations for King Charles III's coronation have been planned down to every last detail.",
+     "entail": 0.6596844225055617,
+     "contradict": 0.011516838520921563,
+     "sim": 0.5614971772485734
+    },
+    {
+     "text": "King Charles along with the Queen consort will be making their way in procession from Buckingham palace to Westminster Abbey where they will be crowned at 15:30 UTC.",
+     "entail": 0.006872064333822856,
+     "contradict": 0.013525787626925075,
+     "sim": 0.5507011065403123
+    },
+    {
+     "text": "Days before the coronation of King Charles III, some South Africans called on the United Kingdom to return diamonds set in the crown jewels.",
+     "entail": 0.7807424979604676,
+     "contradict": 0.001388931852291061,
+     "sim": 0.5493212598331225
+    },
+    {
+     "text": "Charles acceded to the throne on 8 September 2022, following the death of his mother, Elizabeth II.",
+     "entail": 0.001369912521268476,
+     "contradict": 0.8493378402933047,
+     "sim": 0.5257461174597722
+    },
+    {
+     "text": "King Charles and Queen Camilla arrive at Buckingham Palace King Charles III and Queen Camilla have departed Clarence House in London and are making their way to Buckingham Palace where they will be preparing themselves for the procession to Westminster Abbey.",
+     "entail": 0.010056303897078397,
+     "contradict": 0.0026236962625014433,
+     "sim": 0.4581053805161703
+    }
+   ]
+  },
+  {
+   "support": 0.8726386486495745,
+   "refute": 0.005337871397521245,
+   "stance": "supports",
+   "quote": "IMAGE: King Charles III and Queen Camilla waves from The Buckingham Palace balcony after their coronation ceremony on May 06, 2023 in London.",
+   "quoteProb": 0.8828406765599175,
+   "supQuote": "IMAGE: King Charles III and Queen Camilla waves from The Buckingham Palace balcony after their coronation ceremony on May 06, 2023 in London.",
+   "refQuote": "IMAGE: King Charles III takes part in his and Queen Camilla's coronation.",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "rediff.com",
+   "title": "King Charles III crowned UK's new monarch",
+   "url": "https://www.rediff.com/news/report/pix-king-charles-formally-crowned/20230506.htm",
+   "date": "Sat, 06 May 2023 10:51:00 GMT",
+   "words": 1179,
+   "maxSim": 0.8023705710489789,
+   "allSents": [
+    {
+     "text": "King Charles III crowned UK's new monarch",
+     "entail": 0.8358580656581417,
+     "contradict": 0.0006271033499216902,
+     "sim": 0.8023705710489789
+    },
+    {
+     "text": "King Charles III was officially crowned as the 40th King of the United Kingdom at a ceremony steeped in history with modern multi-faith touches amid pomp, pageantry and choir music inside the iconic Westminster Abbey in London on a rainy Saturday, reminiscent of the Coronation of his late mother, Queen Elizabeth II, 70 years ago.",
+     "entail": 0.8420325649185453,
+     "contradict": 0.0008287068173092975,
+     "sim": 0.7217079586631118
+    },
+    {
+     "text": "IMAGE: King Charles III and Queen Camilla waves from The Buckingham Palace balcony after their coronation ceremony on May 06, 2023 in London.",
+     "entail": 0.9712840019394625,
+     "contradict": 0.0008951140603688724,
+     "sim": 0.6181296471258361
+    },
+    {
+     "text": "IMAGE: King Charles III holding the Sword of State during his coronation ceremony.",
+     "entail": 0.8193974370189696,
+     "contradict": 0.0015551130560300527,
+     "sim": 0.6086427203827166
+    },
+    {
+     "text": "IMAGE: King Charles III takes part in his and Queen Camilla's coronation.",
+     "entail": 0.7408924754337946,
+     "contradict": 0.010593117288520222,
+     "sim": 0.5811658349524085
+    },
+    {
+     "text": "IMAGE: King Charles III wearing the St Edward's Crown and Queen Camilla wearing the Queen Mary's Crown during their coronation ceremony in Westminster Abbey in London, England.",
+     "entail": 0.8188721463273643,
+     "contradict": 0.0018183763590406742,
+     "sim": 0.549447250118746
+    },
+    {
+     "text": "IMAGE: King Charles III kisses the Bible during the ceremony.",
+     "entail": 0.09557985443880501,
+     "contradict": 0.01259809861109724,
+     "sim": 0.5218963209444367
+    }
+   ]
+  },
+  {
+   "support": 0.8378004440251707,
+   "refute": 0.14695334499649415,
+   "stance": "supports",
+   "quote": "Charles III crowned king at London's Westminster Abbey in Britain's first coronation in seven decades: Key events",
+   "quoteProb": 0.8382680658784517,
+   "supQuote": "Charles III crowned king at London's Westminster Abbey in Britain's first coronation in seven decades: Key events",
+   "refQuote": "God save the King!Bank of England unveiled the design of King Charles III banknotes on 20 December 2022.",
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Charles III crowned king at London's Westminster Abbey in Britain's first coronation in seven decades: Key events",
+   "url": "https://timesofindia.indiatimes.com/world/uk/king-charles-iii-crowned-at-londons-westminster-abbey-in-britains-first-coronation-in-seven-decades-key-events/articleshow/100035306.cms",
+   "date": "Sat, 06 May 2023 10:05:00 GMT",
+   "words": 1116,
+   "maxSim": 0.7580125106541948,
+   "allSents": [
+    {
+     "text": "NEW DELHI: King Charles III was crowned on Saturday in Britain's biggest ceremonial event in seven decades.",
+     "entail": 0.8363975784653278,
+     "contradict": 0.001061881783225824,
+     "sim": 0.7580125106541948
+    },
+    {
+     "text": "Charles III crowned king at London's Westminster Abbey in Britain's first coronation in seven decades: Key events",
+     "entail": 0.8382680658784517,
+     "contradict": 0.000590567941915708,
+     "sim": 0.7324025525215969
+    },
+    {
+     "text": "God save the King!Bank of England unveiled the design of King Charles III banknotes on 20 December 2022.",
+     "entail": 0.004937934577804067,
+     "contradict": 0.5427998867422766,
+     "sim": 0.5279983440963694
+    },
+    {
+     "text": "Thus, After King Charles III ascends to the throne, the first three lines of the anthem will be: \"God save our gracious King!",
+     "entail": 0.8028615645723337,
+     "contradict": 0.004205728321039473,
+     "sim": 0.49758574882316786
+    },
+    {
+     "text": "Charles' second wife Camilla, 75, was also crowned queen.",
+     "entail": 0.02629340875236092,
+     "contradict": 0.012156580533271911,
+     "sim": 0.45944753731465354
+    },
+    {
+     "text": "The banknotes featuring the portrait of Queen Elizabeth II will co-circulate with those featuring King Charles III.(With inputs from agencies)",
+     "entail": 0.05552301770207721,
+     "contradict": 0.0041602969523697655,
+     "sim": 0.44879545708165425
+    }
+   ]
+  },
+  {
+   "support": 0.785836822574349,
+   "refute": 0.0009828070129196725,
+   "stance": "supports",
+   "quote": "King Charles III crowned King of United Kingdom at Westminster Abbey",
+   "quoteProb": 0.8353222705323082,
+   "supQuote": "King Charles III crowned King of United Kingdom at Westminster Abbey",
+   "refQuote": "He later kissed the holy book.For his coronation, King Charles III wore the crimson velvet Robe of State, a Crimson Coronation Tunic and cream silk overshirt with Royal Naval trousers.",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "King Charles III crowned King of United Kingdom at Westminster Abbey",
+   "url": "https://www.moneycontrol.com/news/world/king-charles-iii-crowned-king-of-united-kingdom-at-westminster-abbey-10538851.html",
+   "date": "Sat, 06 May 2023 04:17:00 GMT",
+   "words": 683,
+   "maxSim": 0.7552477231794424,
+   "allSents": [
+    {
+     "text": "King Charles III crowned King of United Kingdom at Westminster Abbey",
+     "entail": 0.8353222705323082,
+     "contradict": 0.0007926479685691705,
+     "sim": 0.7552477231794424
+    },
+    {
+     "text": "He later kissed the holy book.For his coronation, King Charles III wore the crimson velvet Robe of State, a Crimson Coronation Tunic and cream silk overshirt with Royal Naval trousers.",
+     "entail": 0.8269004740757537,
+     "contradict": 0.002095426942740126,
+     "sim": 0.5697823674542093
+    }
+   ]
+  },
+  {
+   "support": 0.9092054724597436,
+   "refute": 0.005872716099503784,
+   "stance": "supports",
+   "quote": "King Charles III and Queen Camilla travel in the Gold State Coach back to Buckingham Palace following their coronation in London on May 6, 2023. | Photo Credit: Getty Images Coronation celebrations are scheduled for the next two days — with a Coronation concert, community and volunteer events on Sunday as well as Monday, which have been declared a U.K-wide holiday.",
+   "quoteProb": 0.9543874190664904,
+   "supQuote": "King Charles III and Queen Camilla travel in the Gold State Coach back to Buckingham Palace following their coronation in London on May 6, 2023. | Photo Credit: Getty Images Coronation celebrations are scheduled for the next two days — with a Coronation concert, community and volunteer events on Sunday as well as Monday, which have been declared a U.K-wide holiday.",
+   "refQuote": "Charles was seated on the throne of Edward the Confessor, used at every coronation since 1300 and was crowned by the Archbishop of Canterbury, to cheers of “God Save the King”.After some members of the clergy and royal family pledged allegiance to the King, the public was invited to do so if they wished.",
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Ancient tradition meets modernity as King Charles III takes the throne",
+   "url": "https://www.thehindu.com/news/international/king-charles-iii-crowned-in-uks-first-coronation-since-1953/article66820997.ece",
+   "date": "Sat, 06 May 2023 08:40:00 GMT",
+   "words": 811,
+   "maxSim": 0.7152462641649766,
+   "allSents": [
+    {
+     "text": "King Charles III holds the Sovereign’s Ring, also called the Coronation Ring, during his coronation ceremony in Westminster Abbey in London on May 6, 2023. | Photo Credit: Getty Images Some of these diverse elements were designed to reflect the King’s personal preferences.",
+     "entail": 0.22544954477025808,
+     "contradict": 0.0010120584613873742,
+     "sim": 0.7152462641649766
+    },
+    {
+     "text": "King Charles III and Queen Camilla travel in the Gold State Coach back to Buckingham Palace following their coronation in London on May 6, 2023. | Photo Credit: Getty Images Coronation celebrations are scheduled for the next two days — with a Coronation concert, community and volunteer events on Sunday as well as Monday, which have been declared a U.K-wide holiday.",
+     "entail": 0.9543874190664904,
+     "contradict": 0.0029314031107082823,
+     "sim": 0.6740937464517167
+    },
+    {
+     "text": "Ancient tradition meets modernity as King Charles III takes the throne",
+     "entail": 0.8261900383070171,
+     "contradict": 0.002524570411499668,
+     "sim": 0.6277464734126972
+    },
+    {
+     "text": "Ancient tradition met modernity on Saturday, when Britain’s King Charles III was crowned at Westminster Abbey in a two-hour ceremony that was watched by millions of Britons and many more across the world.",
+     "entail": 0.841619882308925,
+     "contradict": 0.00037523270749818306,
+     "sim": 0.6029484196349418
+    },
+    {
+     "text": "Charles was seated on the throne of Edward the Confessor, used at every coronation since 1300 and was crowned by the Archbishop of Canterbury, to cheers of “God Save the King”.After some members of the clergy and royal family pledged allegiance to the King, the public was invited to do so if they wished.",
+     "entail": 0.004781933067751933,
+     "contradict": 0.02297924271769263,
+     "sim": 0.5114217553942277
+    },
+    {
+     "text": "Police officers and ceremonial guards waiting in the rain for King Charles and Queen Camilla to leave Westminster Abbey after their coronation on May 6, 2023. | Photo Credit: Reuters “Our Head of State is a very important position and it should be decided democratically and not depend on which uterus you happen to come out of,” a protester, Stephen Purse, a member of the anti-monarchy group Republic, told The Hindu.",
+     "entail": 0.013112764147404718,
+     "contradict": 0.016730279526363082,
+     "sim": 0.4639417004832581
+    },
+    {
+     "text": "The constitutional monarch formally ascended the throne at the age of 74, as titular head of the U.K. and 14 former commonwealth countries.Charles’s ascension to the throne is in sharp contrast to his mother’s.",
+     "entail": 0.007255399913997565,
+     "contradict": 0.0032327777478088184,
+     "sim": 0.4413630628508068
+    }
+   ]
+  },
+  {
+   "support": 0.6274016511083151,
+   "refute": 0.6558503554817836,
+   "stance": "mixed",
+   "quote": "LONDON: Charles III on Saturday finally met his date with destiny after a lifetime as heir to his late mother Queen Elizabeth II, as he was officially crowned king in the first coronation in Britain since 1953.",
+   "quoteProb": 0.874175180542376,
+   "supQuote": "Charles III crowned king at first UK coronation in 70 years",
+   "refQuote": "LONDON: Charles III on Saturday finally met his date with destiny after a lifetime as heir to his late mother Queen Elizabeth II, as he was officially crowned king in the first coronation in Britain since 1953.",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Deccan Chronicle",
+   "title": "Charles III crowned king at first UK coronation in 70 years",
+   "url": "https://www.deccanchronicle.com/world/europe/060523/charles-iii-crowned-king-at-first-uk-coronation-in-70-years.html",
+   "date": "Fri, 05 May 2023 21:12:00 GMT",
+   "words": 925,
+   "maxSim": 0.7708982764239519,
+   "allSents": [
+    {
+     "text": "Charles III crowned king at first UK coronation in 70 years",
+     "entail": 0.8359245878071084,
+     "contradict": 0.0008758803000065388,
+     "sim": 0.7708982764239519
+    },
+    {
+     "text": "LONDON: Charles III on Saturday finally met his date with destiny after a lifetime as heir to his late mother Queen Elizabeth II, as he was officially crowned king in the first coronation in Britain since 1953.",
+     "entail": 0.00044691889180450826,
+     "contradict": 0.9801116674406026,
+     "sim": 0.6875741580013442
+    },
+    {
+     "text": "But while many of the intricate rituals and ceremony to recognise Charles as his people's \"undoubted king\" remained, the king sought to bring other aspects of the service up to date.",
+     "entail": 0.006600037628834122,
+     "contradict": 0.00339242733437855,
+     "sim": 0.3971955601245026
+    },
+    {
+     "text": "Changes Much of the two-hour Anglican service, in which Charles pledged \"I come not to be served but to serve\", would have been recognisable to the 39 other monarchs crowned at Westminster Abbey since 1066.",
+     "entail": 0.004069096893751342,
+     "contradict": 0.005085828355715425,
+     "sim": 0.37997190617513965
+    },
+    {
+     "text": "As king, Charles is supreme governor of the Church of England and has described himself as a \"committed Anglican Christian\".",
+     "entail": 0.004155460538475962,
+     "contradict": 0.0018264306208535565,
+     "sim": 0.35773140663861186
+    },
+    {
+     "text": "Charles was anointed out of sight of the congregation behind a three-sided screen in front of the High Altar to the strains of Handel's soaring anthem \"Zadok the Priest\", sung at every coronation since 1727.",
+     "entail": 0.003459130929914779,
+     "contradict": 0.0008162057840984621,
+     "sim": 0.3532287052733469
+    },
+    {
+     "text": "At 12:02 pm exactly (1102 GMT), the Archbishop of Canterbury Justin Welby placed the solid gold St Edward's Crown on Charles's head as a sacred and ancient symbol of the monarch's authority.",
+     "entail": 0.0038139084456269125,
+     "contradict": 0.0014321720206604083,
+     "sim": 0.34207211705103086
+    }
+   ]
+  },
+  {
+   "support": 0.8330823241068164,
+   "refute": 0.001486116780242912,
+   "stance": "supports",
+   "quote": "King Charles III’s coronation ceremony live updates | Charles III crowned King at first U.K. coronation in 70 years.",
+   "quoteProb": 0.8369111572010868,
+   "supQuote": "King Charles III’s coronation ceremony live updates | Charles III crowned King at first U.K. coronation in 70 years.",
+   "refQuote": "King Charles III becomes the 40th British monarch to be crowned at Westminster Abbey in London on May 6, surrounded by heavy symbolism of his many passions, including a drive towards more sustainable ...",
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "King Charles III’s coronation ceremony live updates | Charles III crowned King at first U.K. coronation in 70 years",
+   "url": "https://www.thehindu.com/news/international/king-charles-iii-coronation-ceremony-live-updates/article66819601.ece",
+   "date": "Mon, 23 Feb 2026 18:17:02 GMT",
+   "words": 0,
+   "maxSim": 0.7774780482738325,
+   "allSents": [
+    {
+     "text": "King Charles III becomes the 40th British monarch to be crowned at Westminster Abbey in London on May 6, surrounded by heavy symbolism of his many passions, including a drive towards more sustainable ...",
+     "entail": 0.8215958248240051,
+     "contradict": 0.0017365709286660414,
+     "sim": 0.7774780482738325
+    },
+    {
+     "text": "King Charles III’s coronation ceremony live updates | Charles III crowned King at first U.K. coronation in 70 years.",
+     "entail": 0.8369111572010868,
+     "contradict": 0.0007416355237571154,
+     "sim": 0.7172164809142104
+    }
+   ]
+  },
+  {
+   "support": 0.0011538249425158396,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "What does King Charles do and who else is in the Royal Family?.",
+   "quoteProb": 0.0015384332566877861,
+   "supQuote": "What does King Charles do and who else is in the Royal Family?.",
+   "refQuote": "What does King Charles do and who else is in the Royal Family?.",
+   "read": false,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "What does King Charles do and who else is in the Royal Family?",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xRlFUSF9jSlJQbzFWWnJBOEFrLXd4ejZUTlE4WC1JNXRBRThaci1oU0dNSzBEY0lJbllKZXdaeG9ZRVV1d2Q3UnUybS1hRXhUcWUzRDJBQk84QQ?oc=5",
+   "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41103318368005326,
+   "allSents": [
+    {
+     "text": "What does King Charles do and who else is in the Royal Family?.",
+     "entail": 0.004849465916354302,
+     "contradict": 0.11488704233499114,
+     "sim": 0.41103318368005326
+    }
+   ]
+  },
+  {
+   "support": 0.011708189833275004,
+   "refute": 0.36345079998092283,
+   "stance": "neutral",
+   "quote": "King Charles III has lived at Clarence House since 2003.",
+   "quoteProb": 0.4831841627937185,
+   "supQuote": "Royal accounts also confirm Charles and Queen Camilla will leave the Buckingham PalaceUnited Kingdom King Charles III and Queen Camilla have announced that they won't move into Buckingham Palace after its renovation is complete next year.",
+   "refQuote": "King Charles III has lived at Clarence House since 2003.",
+   "read": true,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WION",
+   "title": "UK King Charles won't live in Buckingham Palace, becomes first British monarch to reveal tax bill",
+   "url": "https://www.wionews.com/world/uk-king-charles-won-t-live-in-buckingham-palace-becomes-first-british-monarch-to-reveal-tax-bill-1782452140787",
+   "date": "Fri, 26 Jun 2026 07:00:00 GMT",
+   "words": 995,
+   "maxSim": 0.5688775314544454,
+   "allSents": [
+    {
+     "text": "King Charles III has lived at Clarence House since 2003.",
+     "entail": 0.00032913607474816816,
+     "contradict": 0.9736543011023121,
+     "sim": 0.5688775314544454
+    },
+    {
+     "text": "Story highlightsKing Charles III has become the first British monarch to publicly disclose his tax bill, revealing he paid £12.9 million in 2024-25.",
+     "entail": 0.0005127095762284253,
+     "contradict": 0.007134133606781194,
+     "sim": 0.471401753186244
+    },
+    {
+     "text": "Royal accounts also confirm Charles and Queen Camilla will leave the Buckingham PalaceUnited Kingdom King Charles III and Queen Camilla have announced that they won't move into Buckingham Palace after its renovation is complete next year.",
+     "entail": 0.037937160129749736,
+     "contradict": 0.06101846585141601,
+     "sim": 0.4408988122688303
+    },
+    {
+     "text": "King Charles also became the first British monarch to reveal his tax bill, stating that he paid £12.9m in tax for 2024-2025.",
+     "entail": 0.0004646026771962434,
+     "contradict": 0.003005154734593438,
+     "sim": 0.38205770526595756
+    },
+    {
+     "text": "UK King Charles won't live in Buckingham Palace, becomes first British monarch to reveal tax bill",
+     "entail": 0.0047589987263958,
+     "contradict": 0.02302091736371256,
+     "sim": 0.3747139004703617
+    }
+   ]
+  },
+  {
+   "support": 0.021896609528583508,
+   "refute": 0.262624014651374,
+   "stance": "neutral",
+   "quote": "King Charles III will not live at Buckingham Palace after the completion of a 10-year, £369 million ($487 million) refurbishment programme as the monarchy seeks to increase public access to the historic building that has been the centre of royal life for almost 200 years.Royal officials stressed that the king and Queen Camilla would continue to work out of the palace, which will remain \"the ceremonial and operational centre\" of the monarchy.",
+   "quoteProb": 0.26967245871123346,
+   "supQuote": "King Charles III will not live in Buckingham Palace after completion of costly refurbishment",
+   "refQuote": "King Charles III will not live at Buckingham Palace after the completion of a 10-year, £369 million ($487 million) refurbishment programme as the monarchy seeks to increase public access to the historic building that has been the centre of royal life for almost 200 years.Royal officials stressed that the king and Queen Camilla would continue to work out of the palace, which will remain \"the ceremonial and operational centre\" of the monarchy.",
+   "read": true,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "King Charles III will not live in Buckingham Palace after completion of costly refurbishment",
+   "url": "https://www.thehindu.com/news/international/king-charles-iii-will-not-live-in-buckingham-palace-after-completion-of-costly-refurbishment/article71148122.ece",
+   "date": "Thu, 25 Jun 2026 07:00:00 GMT",
+   "words": 823,
+   "maxSim": 0.5593635518434321,
+   "allSents": [
+    {
+     "text": "King Charles III will not live in Buckingham Palace after completion of costly refurbishment",
+     "entail": 0.03916755452497798,
+     "contradict": 0.5198174399496177,
+     "sim": 0.5593635518434321
+    },
+    {
+     "text": "King Charles III will not live at Buckingham Palace after the completion of a 10-year, £369 million ($487 million) refurbishment programme as the monarchy seeks to increase public access to the historic building that has been the centre of royal life for almost 200 years.Royal officials stressed that the king and Queen Camilla would continue to work out of the palace, which will remain \"the ceremonial and operational centre\" of the monarchy.",
+     "entail": 0.0008446519648488022,
+     "contradict": 0.8762213496226398,
+     "sim": 0.51233025153771
+    },
+    {
+     "text": "The project is scheduled to be completed next year.But now the King and Queen have decided to live at Clarence House, a stately home close to the palace where Charles has lived since he was Prince of Wales.That decision will allow the palace to increase access public access, hosting more events and expanding the number of visitors and tours of the building, Chalmers said.",
+     "entail": 0.0008302759581671301,
+     "contradict": 0.004180303480133168,
+     "sim": 0.3509232014986204
+    },
+    {
+     "text": "William paid £7.76 million in income and capital gains taxes in the 2024-25 tax year, down from £8.34 million the previous year, his office said.The figures for the first time give the public a concrete idea about the King's personal wealth, as opposed to the castles, jewels and artwork that go with the job but are not the monarch's personal property.Charles did not have to do this.",
+     "entail": 0.0014983760968453358,
+     "contradict": 0.40117641364939305,
+     "sim": 0.34515684824478504
+    }
+   ]
+  },
+  {
+   "support": 0.8351287085119009,
+   "refute": 0.0010900641308838601,
+   "stance": "supports",
+   "quote": "King Charles III’s coronation ceremony live updates | Charles III crowned King at first U.K. coronation in 70 years.",
+   "quoteProb": 0.8372063580644479,
+   "supQuote": "King Charles III’s coronation ceremony live updates | Charles III crowned King at first U.K. coronation in 70 years.",
+   "refQuote": "King Charles III becomes the 40th British monarch to be crowned at Westminster Abbey in London on May 6, surrounded by heavy symbolism of his many passions, including a drive towards more sustainable ...",
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "King Charles III’s coronation ceremony live updates | Charles III crowned King at first U.K. coronation in 70 years",
+   "url": "https://www.thehindu.com/news/international/king-charles-iii-coronation-ceremony-live-updates/article66819601.ece",
+   "date": "Wed, 06 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7774780482738325,
+   "allSents": [
+    {
+     "text": "King Charles III becomes the 40th British monarch to be crowned at Westminster Abbey in London on May 6, surrounded by heavy symbolism of his many passions, including a drive towards more sustainable ...",
+     "entail": 0.8288957598542601,
+     "contradict": 0.001204691383828221,
+     "sim": 0.7774780482738325
+    },
+    {
+     "text": "King Charles III’s coronation ceremony live updates | Charles III crowned King at first U.K. coronation in 70 years.",
+     "entail": 0.8372063580644479,
+     "contradict": 0.0007531705877368463,
+     "sim": 0.7172164809142104
+    }
+   ]
+  },
+  {
+   "support": 0.0017901442487253338,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Princess Anne Leads Celebrations for King Charles' Coronation Anniversary, Arriving in a Horse-Drawn Carriage.",
+   "quoteProb": 0.002386858998300445,
+   "supQuote": "Princess Anne Leads Celebrations for King Charles' Coronation Anniversary, Arriving in a Horse-Drawn Carriage.",
+   "refQuote": "Princess Anne Leads Celebrations for King Charles' Coronation Anniversary, Arriving in a Horse-Drawn Carriage.",
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "People.com",
+   "title": "Princess Anne Leads Celebrations for King Charles' Coronation Anniversary, Arriving in a Horse-Drawn Carriage",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGstTmdiM3l5azB2aGRLdnF5VDMyZ1hGOGRKelZCa3NGYnNZWGJHRWx6by1mWXluR3owZzRlclZtR2hDazMxMTRqdW5kVjQ3S0k2VXFKQktVcFdNaWVtc0R6RWtKMnJRXzByU3BUc0lkOFpsRkxZSlRmNndORHZUdU53QUI3R043ZFBpR1ZMWDBlclpmY1dWZVZPN0Yyd21OaUFRcU9aQUUxX3hWSkhEbFhqcE93SHVf?oc=5",
+   "date": "Wed, 06 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41487528753154973,
+   "allSents": [
+    {
+     "text": "Princess Anne Leads Celebrations for King Charles' Coronation Anniversary, Arriving in a Horse-Drawn Carriage.",
+     "entail": 0.0072722398990794105,
+     "contradict": 0.0023415650819765344,
+     "sim": 0.41487528753154973
+    }
+   ]
+  },
+  {
+   "support": 0.0023337638652442642,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Happy birthday, Queen Camilla! See King Charles wife in photos.",
+   "quoteProb": 0.003111685153659019,
+   "supQuote": "Happy birthday, Queen Camilla! See King Charles wife in photos.",
+   "refQuote": "Happy birthday, Queen Camilla! See King Charles wife in photos.",
+   "read": false,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Happy birthday, Queen Camilla! See King Charles wife in photos",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN3dxSWNBTFFBcXN3cUR1Y1RMazM2Tjg4RnFFSU5vSzVNNDB0WUNpNkwzRXdjTnNoeUNscVRSVDVrZGx3SGR0Z1lsQ1J1SDlGaExvMW00alhBVWp0QjRiTDBLaUVxVl8xY0s3TlhoVWthTW9XSWRldkwyYkpKdklBbHljU0F0OFVJWXRlaWhuVDAxTnpEWmFvZndfWGFDbFJoVl93aGQ5MUNEdHZNSkthZGFlQU50V0VYQlpRNjBkVQ?oc=5",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4043765757379138,
+   "allSents": [
+    {
+     "text": "Happy birthday, Queen Camilla! See King Charles wife in photos.",
+     "entail": 0.010434235805122843,
+     "contradict": 0.041211873845800974,
+     "sim": 0.4043765757379138
+    }
+   ]
+  },
+  {
+   "support": 0.003743008200846062,
+   "refute": 0.000005730415125570194,
+   "stance": "neutral",
+   "quote": "King Charles has a special relationship with Wales as the former Prince of Wales, the traditional title for the male heir to the throne and one he bore for 64 years before becoming monarch.",
+   "quoteProb": 0.003749974546081605,
+   "supQuote": "King Charles has a special relationship with Wales as the former Prince of Wales, the traditional title for the male heir to the throne and one he bore for 64 years before becoming monarch.",
+   "refQuote": "Andrew John, told The Times about the Pope's present.After helming the procession on the King's May 6, 2023, coronation day, the Cross of Wales was officially received by the Church of Wales in January 2024.",
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL.co.uk",
+   "title": "Coronation Cross Makes Rare Appearance in Royal Spotlight at King Charles and Queen Camilla's Pre-Easter Tradition",
+   "url": "https://www.aol.co.uk/articles/coronation-cross-makes-rare-appearance-201114944.html",
+   "date": "Wed, 13 May 2026 07:00:00 GMT",
+   "words": 852,
+   "maxSim": 0.4232497920865673,
+   "allSents": [
+    {
+     "text": "King Charles attends a Royal Maundy Service at St Asaph Cathedral, in north Wales on April 2, 2026.Credit: Chris Jackson / POOL / AFP via GettyCan't get enough of PEOPLE's Royals coverage?",
+     "entail": 0.0005271466586699675,
+     "contradict": 0.9100945702732246,
+     "sim": 0.4232497920865673
+    },
+    {
+     "text": "Andrew John, told The Times about the Pope's present.After helming the procession on the King's May 6, 2023, coronation day, the Cross of Wales was officially received by the Church of Wales in January 2024.",
+     "entail": 0.005176723881095067,
+     "contradict": 0.0016022101490473116,
+     "sim": 0.42143062759375916
+    },
+    {
+     "text": "King Charles has a special relationship with Wales as the former Prince of Wales, the traditional title for the male heir to the throne and one he bore for 64 years before becoming monarch.",
+     "entail": 0.010945599118520959,
+     "contradict": 0.006396886951311673,
+     "sim": 0.41991039292748317
+    },
+    {
+     "text": "King Charles also became the head of the Church of England upon his accession, a significant position and one dovetailing with his lifelong passion for interfaith relations.",
+     "entail": 0.013934864627175542,
+     "contradict": 0.0011940849459292973,
+     "sim": 0.3934876830635457
+    },
+    {
+     "text": "Weeks before King Charles' coronation, The Times reported that Pope Francis, then the leader of the Catholic Church, gave King Charles two splinters of wood believed to be from the True Cross as a personal gift in honor of the coronation.",
+     "entail": 0.0021534526115962725,
+     "contradict": 0.0014591701288907894,
+     "sim": 0.39012562670849016
+    },
+    {
+     "text": "It contains a relic of the True Cross, a coronation gift from the late Pope Francis to the King that is believed to be part of the cross Jesus was crucified on.When he was the Prince of Wales, Charles had the Cross of Wales commissioned to celebrate the centenary of the Church in Wales in 2020.",
+     "entail": 0.002016293384667595,
+     "contradict": 0.11110024369000229,
+     "sim": 0.37676628749188684
+    },
+    {
+     "text": "Coronation Cross Makes Rare Appearance in Royal Spotlight at King Charles and Queen Camilla's Pre-Easter Tradition",
+     "entail": 0.00647292596204721,
+     "contradict": 0.0036630454003044655,
+     "sim": 0.36357564776982626
+    }
+   ]
+  },
+  {
+   "support": 0.0014582382564587368,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Royal fans leap to correct mistake over King Charles’ accession to the throne.",
+   "quoteProb": 0.0019443176752783156,
+   "supQuote": "Royal fans leap to correct mistake over King Charles’ accession to the throne.",
+   "refQuote": "Royal fans leap to correct mistake over King Charles’ accession to the throne.",
+   "read": false,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "Royal fans leap to correct mistake over King Charles’ accession to the throne",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeTNab2p6WFl1WWdCWlJ6X3JqLWZISS1XbmVhZFJlNHJoQUp0UUZVTVFuQUJ0RTkxMC1BNmtpQTNaUVNrZmg4c01GS29zelZQNEpiVFZUUWtFNEZuc2FMYWFreTlySGpkQUtCbXBfQmNPR1ZESXMzZV8wak1oZmZBcWhaYkxJWU1RQUhBMzljN3NWamRCY05xcmRBS1JoeGNnbjRz?oc=5",
+   "date": "Sun, 13 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40349810787264845,
+   "allSents": [
+    {
+     "text": "Royal fans leap to correct mistake over King Charles’ accession to the throne.",
+     "entail": 0.006575107510030623,
+     "contradict": 0.0017175271647379756,
+     "sim": 0.40349810787264845
+    }
+   ]
+  },
+  {
+   "support": 0.7116325719206664,
+   "refute": 0.007888751907962618,
+   "stance": "supports",
+   "quote": "Charles III will be crowned king in a grand ceremony which will take place in accordance with Christian tradition.",
+   "quoteProb": 0.7638937382024086,
+   "supQuote": "Charles III will be crowned king in a grand ceremony which will take place in accordance with Christian tradition.",
+   "refQuote": "Charles III will be crowned king in a grand ceremony which will take place in accordance with Christian tradition.",
+   "read": false,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "King Charles III Coronation Rehearsal Highlights: Republicans, Anti-Monarchists Protest Against Coronation",
+   "url": "https://www.news18.com/world/king-charles-iii-coronation-ceremony-live-updates-queen-camilla-rehearsals-check-full-schedule-date-and-time-buckingham-palace-livenews-7726831.html",
+   "date": "Fri, 27 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7409806651518311,
+   "allSents": [
+    {
+     "text": "Charles III will be crowned king in a grand ceremony which will take place in accordance with Christian tradition.",
+     "entail": 0.7638937382024086,
+     "contradict": 0.009441755467428311,
+     "sim": 0.7409806651518311
+    },
+    {
+     "text": "King Charles III Coronation Rehearsal Highlights: Republicans, Anti-Monarchists Protest Against Coronation.",
+     "entail": 0.7875600612167495,
+     "contradict": 0.007654577222631852,
+     "sim": 0.5465807817582534
+    }
+   ]
+  },
+  {
+   "support": 0.009561870497589093,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Usta Kaitesi hails Rwanda-UK ties at King Charles III birthday celebration.",
+   "quoteProb": 0.012749160663452124,
+   "supQuote": "Usta Kaitesi hails Rwanda-UK ties at King Charles III birthday celebration.",
+   "refQuote": "Usta Kaitesi hails Rwanda-UK ties at King Charles III birthday celebration.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Umunota.com",
+   "title": "Dr. Usta Kaitesi hails Rwanda-UK ties at King Charles III birthday celebration",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdzl0b0tEeE4teVhXSTdmbzVESlVNdHlnUm5TZU1mRkpmWHNseEpmblpKRWdfOXNHZ2h2RFpxSXpQTzdUb2JYdFlibFY3VzV6eXBnUThxU2JrY0UyYUhLdm4xb1FuU04zSVZuZ0dnbWhaWXI0V2IzcHI3N2ZJMUk3UHVMNzlXSmFheWpLUzBGQzZLTWgycUpfWmF2R0R0aTFtUWFz?oc=5",
+   "date": "Fri, 19 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4155157549259758,
+   "allSents": [
+    {
+     "text": "Usta Kaitesi hails Rwanda-UK ties at King Charles III birthday celebration.",
+     "entail": 0.03862855101512075,
+     "contradict": 0.06601083119147444,
+     "sim": 0.4155157549259758
+    }
+   ]
+  },
+  {
+   "support": 0.00010428964836007348,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The Cross of Wales led King Charles and Queen Camilla's procession at the Royal Maundy Service on April 2 King Charles commissioned the cross in 2020 to mark the Church in Wales' centenary when he was ...",
+   "quoteProb": 0.00013905286448009796,
+   "supQuote": "The Cross of Wales led King Charles and Queen Camilla's procession at the Royal Maundy Service on April 2 King Charles commissioned the cross in 2020 to mark the Church in Wales' centenary when he was ...",
+   "refQuote": "The Cross of Wales led King Charles and Queen Camilla's procession at the Royal Maundy Service on April 2 King Charles commissioned the cross in 2020 to mark the Church in Wales' centenary when he was ...",
+   "read": false,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL.co.uk",
+   "title": "Coronation Cross Makes Rare Appearance in Royal Spotlight at King Charles and Queen Camilla's Pre-Easter Tradition",
+   "url": "https://www.aol.co.uk/articles/coronation-cross-makes-rare-appearance-201114944.html",
+   "date": "Thu, 02 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.36295818147398035,
+   "allSents": [
+    {
+     "text": "The Cross of Wales led King Charles and Queen Camilla's procession at the Royal Maundy Service on April 2 King Charles commissioned the cross in 2020 to mark the Church in Wales' centenary when he was ...",
+     "entail": 0.0007730290397308922,
+     "contradict": 0.030497970695121064,
+     "sim": 0.36295818147398035
+    }
+   ]
+  },
+  {
+   "support": 0.008866977056419142,
+   "refute": 0.00004475556008755693,
+   "stance": "neutral",
+   "quote": "King Charles Makes Rare Appearance Wearing His Coronation Crown While Queen Camilla Sports Historic Diadem.",
+   "quoteProb": 0.011822636075225521,
+   "supQuote": "King Charles Makes Rare Appearance Wearing His Coronation Crown While Queen Camilla Sports Historic Diadem.",
+   "refQuote": "King Charles Makes Rare Appearance Wearing His Coronation Crown While Queen Camilla Sports Historic Diadem.",
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "People.com",
+   "title": "King Charles Makes Rare Appearance Wearing His Coronation Crown While Queen Camilla Sports Historic Diadem",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQamNXZXU5WmlwT001VXZTdThrLS10alFiS3ZhSnlzU3p2cEFqSXJCU0hIQ2Z4VTZGZ2hHQjRkY2ltZWNfYTY3enR1NldEXzFDZlRJQ20xNTBKYzZhWHdOak5WdUtGWkg0M1liWHJjcUtjamxaaGgwZDAySG5DcFlMTTdkd1JSY094Rk5fbWVpSDVGVFg1aTV0MHNtOEJWRE1qdTZYTGlsNE5xellsb0JMdG5LbWQycHhE?oc=5",
+   "date": "Wed, 13 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4294124041589655,
+   "allSents": [
+    {
+     "text": "King Charles Makes Rare Appearance Wearing His Coronation Crown While Queen Camilla Sports Historic Diadem.",
+     "entail": 0.03197469866370815,
+     "contradict": 0.0019019820794637854,
+     "sim": 0.4294124041589655
+    }
+   ]
+  },
+  {
+   "support": 0.036448479942270406,
+   "refute": 0.00487991306848614,
+   "stance": "neutral",
+   "quote": "Where Does King Charles III Live Now? A Look Inside His Royal Residences.",
+   "quoteProb": 0.04859797325636054,
+   "supQuote": "Where Does King Charles III Live Now? A Look Inside His Royal Residences.",
+   "refQuote": "Where Does King Charles III Live Now? A Look Inside His Royal Residences.",
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "House Beautiful",
+   "title": "Where Does King Charles III Live Now? A Look Inside His Royal Residences",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYUZDYy1OYy1kYmRIUE9SSkN1Z1hiNENaZ3VFczhzNkdVRS10MFEtTXBFWnlzRHlPeHc0NVVod1c4VkoyVHQxOGtqaDFrY0dTbk1jczdpUXNYNWx6U2Z4YkVmQlpFYzNiTkdXdVZMTTN5WGNZcEd5NkR6S0NDTkg5blRoTDdXam1FX0dITmRuWGVJNUVCMTVVSDduTG9qamZuaGc?oc=5",
+   "date": "Sat, 07 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5684953539794277,
+   "allSents": [
+    {
+     "text": "Where Does King Charles III Live Now? A Look Inside His Royal Residences.",
+     "entail": 0.06335040956064159,
+     "contradict": 0.013144958243372902,
+     "sim": 0.5684953539794277
+    }
+   ]
+  },
+  {
+   "support": 0.11031462990258797,
+   "refute": 0.005704333896966516,
+   "stance": "neutral",
+   "quote": "Every royal who was in attendance at King Charles III's pre-coronation reception at Buckingham Palace.",
+   "quoteProb": 0.14708617320345063,
+   "supQuote": "Every royal who was in attendance at King Charles III's pre-coronation reception at Buckingham Palace.",
+   "refQuote": "Every royal who was in attendance at King Charles III's pre-coronation reception at Buckingham Palace.",
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Tatler",
+   "title": "Every royal who was in attendance at King Charles III's pre-coronation reception at Buckingham Palace",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVnlGdzE0WHRoMm4yaW42OGlBazBMc1otLV9jRU8wb3BoQjRSOTVkM1ZRdVpLeUx1UlNRZFZkS2JYaTNvRy1kbjN3MFJIdDR0bnd6cmdCYUo4NlZPRThTV1lJMnR3T2VyT2lEbThwYTU0eGN0OEZMaTVWN2dka2xfNUJ4UUpBblZ0WklQYkNhaw?oc=5",
+   "date": "Tue, 05 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5561242761429613,
+   "allSents": [
+    {
+     "text": "Every royal who was in attendance at King Charles III's pre-coronation reception at Buckingham Palace.",
+     "entail": 0.20099680278831886,
+     "contradict": 0.016762135479716115,
+     "sim": 0.5561242761429613
+    }
+   ]
+  },
+  {
+   "support": 0.0008422943226480559,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "King Charles is the happiest monarch around – here's the photo proof.",
+   "quoteProb": 0.0011230590968640745,
+   "supQuote": "King Charles is the happiest monarch around – here's the photo proof.",
+   "refQuote": "King Charles is the happiest monarch around – here's the photo proof.",
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "HELLO!",
+   "title": "King Charles is the happiest monarch around – here's the photo proof",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVkF3cno0TGhNWUR1Y2MwUE5YQVlMckRQbGJzN0ZqSEZtcWdFWjdrWUpaM21SNVZtLXQzZzVPWE1BZTh4UDV1M283TzhZeWxnOElkYmFJWkpwSmhKcU5pV3loMkUxSzM3eWJkZDB6aUVsemtFRnRKTVpxbHRwRHVPN1VpS0R4UkNvYkdKWGVQelZNU3df?oc=5",
+   "date": "Fri, 29 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40617420880857086,
+   "allSents": [
+    {
+     "text": "King Charles is the happiest monarch around – here's the photo proof.",
+     "entail": 0.0037021296255771636,
+     "contradict": 0.001524075120105809,
+     "sim": 0.40617420880857086
+    }
+   ]
+  },
+  {
+   "support": 0.0006445410469680477,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Is King Charles Dead? False Death Alert and Health Update.",
+   "quoteProb": 0.0008593880626240637,
+   "supQuote": "Is King Charles Dead? False Death Alert and Health Update.",
+   "refQuote": "Is King Charles Dead? False Death Alert and Health Update.",
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "Is King Charles Dead? False Death Alert and Health Update",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMmJOcjAzUHMwcElQNDY1c3lGOWw0djhIMy1rd3JWNXROcWxNNEJkRGlUVG9od2hFSEN0Y0VBT3N2V2RkUGdPbFJSWnE5bFd4WmZDTWNXQ2xhWk9pVk1qX2tTWjMxaENkSXhZY2FlcnVsaTlMVW9Qa2hHZlVJdE1PS3dPZFAwT3hjbG9VYjk5QQ?oc=5",
+   "date": "Tue, 26 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3893550532322851,
+   "allSents": [
+    {
+     "text": "Is King Charles Dead? False Death Alert and Health Update.",
+     "entail": 0.0033661870374192175,
+     "contradict": 0.015750110046271804,
+     "sim": 0.3893550532322851
+    }
+   ]
+  },
+  {
+   "support": 0.0015745290742500656,
+   "refute": 0.025552250798611162,
+   "stance": "neutral",
+   "quote": "King Charles – latest: Camilla to be crowned Queen, coronation invitations confirm.",
+   "quoteProb": 0.03406966773148155,
+   "supQuote": "The official invitations for the King's coronation have been unveiled, with confirmation that Camilla will be crowned queen at the ceremony next month.",
+   "refQuote": "King Charles – latest: Camilla to be crowned Queen, coronation invitations confirm.",
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Finance",
+   "title": "King Charles – latest: Camilla to be crowned Queen, coronation invitations confirm",
+   "url": "https://finance.yahoo.com/news/king-charles-coronation-latest-camilla-075759561.html",
+   "date": "Wed, 05 Apr 2023 06:20:00 GMT",
+   "words": 0,
+   "maxSim": 0.5227159461817144,
+   "allSents": [
+    {
+     "text": "King Charles – latest: Camilla to be crowned Queen, coronation invitations confirm.",
+     "entail": 0.001378581863635129,
+     "contradict": 0.09950646125931323,
+     "sim": 0.5227159461817144
+    },
+    {
+     "text": "The official invitations for the King's coronation have been unveiled, with confirmation that Camilla will be crowned queen at the ceremony next month.",
+     "entail": 0.00576317117779109,
+     "contradict": 0.05445675118352836,
+     "sim": 0.40973753172056243
+    }
+   ]
+  },
+  {
+   "support": 0.8297061409614989,
+   "refute": 0.0006376269989977482,
+   "stance": "supports",
+   "quote": "LONDON — King Charles III was crowned Saturday at Westminster Abbey, in a ceremony steeped in ancient ritual and brimming with bling at a time when the monarchy is striving to remain relevant in a ...",
+   "quoteProb": 0.842149741390346,
+   "supQuote": "LONDON — King Charles III was crowned Saturday at Westminster Abbey, in a ceremony steeped in ancient ritual and brimming with bling at a time when the monarchy is striving to remain relevant in a ...",
+   "refQuote": "LONDON — King Charles III was crowned Saturday at Westminster Abbey, in a ceremony steeped in ancient ritual and brimming with bling at a time when the monarchy is striving to remain relevant in a ...",
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Napa Valley Register",
+   "title": "King Charles III crowned with regal pomp, cheers and shrugs",
+   "url": "https://napavalleyregister.com/news/regional/king-charles-iii-crowned-with-regal-pomp-cheers-and-shrugs/article_d7962956-87fa-5f06-866e-e97e29c6574a.html",
+   "date": "Sat, 06 May 2023 13:30:00 GMT",
+   "words": 0,
+   "maxSim": 0.7042086355992491,
+   "allSents": [
+    {
+     "text": "LONDON — King Charles III was crowned Saturday at Westminster Abbey, in a ceremony steeped in ancient ritual and brimming with bling at a time when the monarchy is striving to remain relevant in a ...",
+     "entail": 0.842149741390346,
+     "contradict": 0.0007650263614052111,
+     "sim": 0.7042086355992491
+    },
+    {
+     "text": "King Charles III crowned with regal pomp, cheers and shrugs.",
+     "entail": 0.8411645613486951,
+     "contradict": 0.0005382521663751484,
+     "sim": 0.6296993021693296
+    }
+   ]
+  },
+  {
+   "support": 0.8341283106707386,
+   "refute": 0.05695846635285204,
+   "stance": "supports",
+   "quote": "King Charles III and Queen Consort Camilla were officially crowned at a historic coronation ceremony at Westminster Abbey on Saturday.",
+   "quoteProb": 0.8414347461627101,
+   "supQuote": "King Charles III and Queen Consort Camilla were officially crowned at a historic coronation ceremony at Westminster Abbey on Saturday.",
+   "refQuote": "Edward's Crown #Coronation pic.twitter.com/bRUrmncYPe— Scripps News (@scrippsnews) May 6, 2023 After taking his coronation oath, the king was heard praying aloud for the first time.",
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "LEX 18",
+   "title": "King Charles, Queen Camilla officially crowned at coronation ceremony",
+   "url": "https://www.lex18.com/king-charles-queen-camilla-officially-crowned-at-coronation-ceremony",
+   "date": "Sat, 06 May 2023 09:06:00 GMT",
+   "words": 529,
+   "maxSim": 0.6745268825324765,
+   "allSents": [
+    {
+     "text": "This marked the first time in recent history that a queen consort used an existing crown for coronation.King Charles III is crowned with the 360-year-old St.",
+     "entail": 0.8122090041948237,
+     "contradict": 0.0074929143124475685,
+     "sim": 0.6745268825324765
+    },
+    {
+     "text": "King Charles III and Queen Consort Camilla were officially crowned at a historic coronation ceremony at Westminster Abbey on Saturday.",
+     "entail": 0.8414347461627101,
+     "contradict": 0.00040561141554835766,
+     "sim": 0.6710778238635591
+    },
+    {
+     "text": "King Charles, Queen Camilla officially crowned at coronation ceremony",
+     "entail": 0.01642085102793216,
+     "contradict": 0.003227266820687669,
+     "sim": 0.5683887307251387
+    },
+    {
+     "text": "Edward's Crown #Coronation pic.twitter.com/bRUrmncYPe— Scripps News (@scrippsnews) May 6, 2023 After taking his coronation oath, the king was heard praying aloud for the first time.",
+     "entail": 0.004775327463646304,
+     "contradict": 0.8546766225054684,
+     "sim": 0.44591350917715744
+    },
+    {
+     "text": "\"Grant that I may be a blessing to all the children of every faith and belief,\" said King Charles, signaling his efforts to be a more inclusive and globally-friendly king.",
+     "entail": 0.001505904644739993,
+     "contradict": 0.001336705913785219,
+     "sim": 0.40124591025416695
+    },
+    {
+     "text": "The two were seated next to each other.King Charles and Queen Consort Camilla received Holy Communion towards the end of the service.At the conclusion of the ceremony, the king and queen made their way to Buckingham Palace in a gold state coach.",
+     "entail": 0.001437782226600902,
+     "contradict": 0.16179404380547147,
+     "sim": 0.33926035677576466
+    }
+   ]
+  },
+  {
+   "support": 0.47221551576517645,
+   "refute": 0.008765887560876023,
+   "stance": "supports",
+   "quote": "UK pub claims King Charles III was crowned using fake coronation stone.",
+   "quoteProb": 0.6296206876869019,
+   "supQuote": "UK pub claims King Charles III was crowned using fake coronation stone.",
+   "refQuote": "UK pub claims King Charles III was crowned using fake coronation stone.",
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "UK pub claims King Charles III was crowned using fake coronation stone",
+   "url": "https://www.yahoo.com/news/videos/uk-pub-claims-king-charles-065900222.html",
+   "date": "Tue, 14 Jul 2026 23:58:00 GMT",
+   "words": 0,
+   "maxSim": 0.6387047235967747,
+   "allSents": [
+    {
+     "text": "UK pub claims King Charles III was crowned using fake coronation stone.",
+     "entail": 0.6506175595967216,
+     "contradict": 0.01603236988522967,
+     "sim": 0.6387047235967747
+    }
+   ]
+  },
+  {
+   "support": 0.8597780816205599,
+   "refute": 0.06864564714947334,
+   "stance": "supports",
+   "quote": "Britain's King Charles III and Britain's Queen Camilla travel in the Gold State Coach back to Buckingham Palace from Westminster Abbey in central London on May 6, 2023, after their coronations. [AFP Photo] Hundreds of thousands of people lined the streets of London on Saturday to witness the coronation of Britain's King Charles III in a ceremony of pageantry and tradition watched by millions around the world on television and online.",
+   "quoteProb": 0.8674140760721384,
+   "supQuote": "Britain's King Charles III and Britain's Queen Camilla travel in the Gold State Coach back to Buckingham Palace from Westminster Abbey in central London on May 6, 2023, after their coronations. [AFP Photo] Hundreds of thousands of people lined the streets of London on Saturday to witness the coronation of Britain's King Charles III in a ceremony of pageantry and tradition watched by millions around the world on television and online.",
+   "refQuote": "The first British monarch to be crowned at Westminster Abbey was William the Conqueror in 1066.Placing his hand on the Bible, Charles proclaimed his allegiance to God: \"In His name, and after His example, I come not to be served, but to serve,\" he said.Justin Welby, the Archbishop of Canterbury, led the service.",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "standardmedia.co.ke",
+   "title": "Britain's King Charles III crowned in historic ceremony",
+   "url": "https://www.standardmedia.co.ke/entertainment/europe/article/2001472411/britains-king-charles-iii-crowned-in-historic-ceremony",
+   "date": "Sat, 06 May 2023 14:00:00 GMT",
+   "words": 904,
+   "maxSim": 0.8101991001329194,
+   "allSents": [
+    {
+     "text": "Britain's King Charles III crowned in historic ceremony",
+     "entail": 0.8368700982658247,
+     "contradict": 0.00043471802040837254,
+     "sim": 0.8101991001329194
+    },
+    {
+     "text": "Britain's King Charles III and Britain's Queen Camilla travel in the Gold State Coach back to Buckingham Palace from Westminster Abbey in central London on May 6, 2023, after their coronations. [AFP Photo] Hundreds of thousands of people lined the streets of London on Saturday to witness the coronation of Britain's King Charles III in a ceremony of pageantry and tradition watched by millions around the world on television and online.",
+     "entail": 0.8674140760721384,
+     "contradict": 0.011217879612407899,
+     "sim": 0.7222386502799093
+    },
+    {
+     "text": "The first British monarch to be crowned at Westminster Abbey was William the Conqueror in 1066.Placing his hand on the Bible, Charles proclaimed his allegiance to God: \"In His name, and after His example, I come not to be served, but to serve,\" he said.Justin Welby, the Archbishop of Canterbury, led the service.",
+     "entail": 0.0022329055546665313,
+     "contradict": 0.3021783515728595,
+     "sim": 0.4908757842953982
+    },
+    {
+     "text": "Charles, now 74 years old, became heir to the British throne in 1952 at the age of just three, when his mother Queen Elizabeth II ascended the throne and was the longest-serving British heir-apparent.",
+     "entail": 0.0016207276030378503,
+     "contradict": 0.34431686358817526,
+     "sim": 0.4726358000478122
+    },
+    {
+     "text": "He asked of King Charles: \"The coronation oath has stood for centuries and is enshrined in law.",
+     "entail": 0.005800389156482334,
+     "contradict": 0.010370679142205177,
+     "sim": 0.4413274083728305
+    },
+    {
+     "text": "So, I'm thrilled to be here to see the coronation in person,\" she told Reuters.Buckingham PalaceAt the end of the two-hour service, King Charles and Queen Camilla returned to Buckingham Palace in the gold state coach, which was built in 1762 and has been used in every coronation since 1831.",
+     "entail": 0.0021835208623653753,
+     "contradict": 0.0062189735210559675,
+     "sim": 0.42849222786950897
+    },
+    {
+     "text": "Archbishop Welby then invited all those watching the service, within the abbey and on television, to pledge their allegiance to the king.Crowning momentAs the crown was placed upon Charles' head, trumpets sounded throughout the abbey.",
+     "entail": 0.005746985812519772,
+     "contradict": 0.0005133114185264166,
+     "sim": 0.3361455302709287
+    }
+   ]
+  },
+  {
+   "support": 0.15102037973923335,
+   "refute": 0.0009025740337525156,
+   "stance": "neutral",
+   "quote": "King Charles III's road from prince to king definitely had its warts.",
+   "quoteProb": 0.20037013693940398,
+   "supQuote": "King Charles III's road from prince to king definitely had its warts.",
+   "refQuote": "King Charles is crowned: 12 biting cartoons about coronation, journey to crown.",
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Finance",
+   "title": "King Charles is crowned: 12 biting cartoons about coronation, journey to crown",
+   "url": "https://finance.yahoo.com/news/king-charles-crowned-12-biting-090941474.html",
+   "date": "Sat, 06 May 2023 02:08:00 GMT",
+   "words": 0,
+   "maxSim": 0.5061281460510956,
+   "allSents": [
+    {
+     "text": "King Charles is crowned: 12 biting cartoons about coronation, journey to crown.",
+     "entail": 0.005044861017159359,
+     "contradict": 0.003681931912387279,
+     "sim": 0.5061281460510956
+    },
+    {
+     "text": "King Charles III's road from prince to king definitely had its warts.",
+     "entail": 0.4447903957198589,
+     "contradict": 0.0034971936822616036,
+     "sim": 0.45766875499928933
+    }
+   ]
+  },
+  {
+   "support": 0.30034159551876,
+   "refute": 0.001505572328428653,
+   "stance": "neutral",
+   "quote": "King Charles III is the sovereign of the United Kingdom and 14 other Commonwealth realms.",
+   "quoteProb": 0.3978221690019715,
+   "supQuote": "King Charles III is the sovereign of the United Kingdom and 14 other Commonwealth realms.",
+   "refQuote": "King Charles III is the sovereign of the United Kingdom and 14 other Commonwealth realms.",
+   "read": false,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Wall Street Journal",
+   "title": "King Charles III",
+   "url": "https://www.wsj.com/topics/person/king-charles-iii",
+   "date": "Mon, 07 Sep 2026 17:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5991127854957083,
+   "allSents": [
+    {
+     "text": "King Charles III is the sovereign of the United Kingdom and 14 other Commonwealth realms.",
+     "entail": 0.46550253249768814,
+     "contradict": 0.003028527392543565,
+     "sim": 0.5991127854957083
+    },
+    {
+     "text": "Charles acceded to the throne following the death of his mother, Queen Elizabeth II, after serving as the ...",
+     "entail": 0.017162683931815286,
+     "contradict": 0.004363277046852293,
+     "sim": 0.4611027905180042
+    }
+   ]
+  },
+  {
+   "support": 0.30034159551876,
+   "refute": 0.001505572328428653,
+   "stance": "neutral",
+   "quote": "King Charles III is the sovereign of the United Kingdom and 14 other Commonwealth realms.",
+   "quoteProb": 0.3978221690019715,
+   "supQuote": "King Charles III is the sovereign of the United Kingdom and 14 other Commonwealth realms.",
+   "refQuote": "King Charles III is the sovereign of the United Kingdom and 14 other Commonwealth realms.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Wall Street Journal",
+   "title": "King Charles III",
+   "url": "https://www.wsj.com/topics/person/king-charles-iii",
+   "date": "Thu, 21 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5991127854957083,
+   "allSents": [
+    {
+     "text": "King Charles III is the sovereign of the United Kingdom and 14 other Commonwealth realms.",
+     "entail": 0.46550253249768814,
+     "contradict": 0.003028527392543565,
+     "sim": 0.5991127854957083
+    },
+    {
+     "text": "Charles acceded to the throne following the death of his mother, Queen Elizabeth II, after serving as the ...",
+     "entail": 0.017162683931815286,
+     "contradict": 0.004363277046852293,
+     "sim": 0.4611027905180042
+    }
+   ]
+  },
+  {
+   "support": 0.00012203249949812995,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "King Charles fears Andrew scandal not over as Epstein fallout threatens monarchy: experts.",
+   "quoteProb": 0.00016270999933083993,
+   "supQuote": "King Charles fears Andrew scandal not over as Epstein fallout threatens monarchy: experts.",
+   "refQuote": "King Charles fears Andrew scandal not over as Epstein fallout threatens monarchy: experts.",
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Fox News",
+   "title": "King Charles fears Andrew scandal not over as Epstein fallout threatens monarchy: experts",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUduNC1tTkNIWVFmb2xYRUVNN25QR3cxRmNwU2VtNmRzWnFnVk5XbjdOUGRtamV3ZTYza3QzLXphVUF3c1hidUVhLVgtdXR0LXdKdC0xWTNEb25yOEZzclZMdUtWMVhLWHgwTGNzVW5uQmNucWVFakZxS0VlWUZ4VTFENEZBUzdsS3hKMUFxT0I2b2pta1BlbmREa1Bmb2tvMDJ3SGxWMlc2dzg5c2ViMFhXelA2RUd1a0ZUbGg1S1bSAcYBQVVfeXFMTTVneVpBTTVIMXpqalVQb1BzN3Nicm5zWU9LdTAxdTcwMHRMRkplcWJuVjctT0xJODE1R2hWaW5pZjZMZWVIUThMSGt3ZGdOVlhvUjJoSWlEQUtpZXFjR0Z3by1tRFdTcnVLR2x5ZGt2cEVNb3J2UXloNzVIU25WX1lMTnE0b3JNSUhPcXlqQ3BrU2ZMcFQwdy1pZTI4clVLb201WDUxUjYzbkJMU2NyX0RJYUV3NEZLcER0bFZSQTNoOC1JeXl3?oc=5",
+   "date": "Thu, 19 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.34510258988464415,
+   "allSents": [
+    {
+     "text": "King Charles fears Andrew scandal not over as Epstein fallout threatens monarchy: experts.",
+     "entail": 0.001262643673266819,
+     "contradict": 0.024942273468984446,
+     "sim": 0.34510258988464415
+    }
+   ]
+  },
+  {
+   "support": 0.0007859826478221984,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Operation Menai Bridge: This Is What Happens If King Charles Dies.",
+   "quoteProb": 0.0010479768637629311,
+   "supQuote": "Operation Menai Bridge: This Is What Happens If King Charles Dies.",
+   "refQuote": "Operation Menai Bridge: This Is What Happens If King Charles Dies.",
+   "read": false,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Grazia Daily UK",
+   "title": "Operation Menai Bridge: This Is What Happens If King Charles Dies",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwLWtVbU9EWUZXeHhGVTloM3ppR2ozMmtLelVLa1d6Q3BWY3NiSDFsX2xzcW5mNzIxcmVZV1hkX1pEOFhfYmpBakRBOGZkUVFFQ09iMkpYck1wUEFWbDEtUVo4X3RvMlZ6Y1pMSjNiVjZVTFpKVzRTQXNoZw?oc=5",
+   "date": "Fri, 12 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3330574544428708,
+   "allSents": [
+    {
+     "text": "Operation Menai Bridge: This Is What Happens If King Charles Dies.",
+     "entail": 0.011095588226580107,
+     "contradict": 0.17769766232653583,
+     "sim": 0.3330574544428708
+    }
+   ]
+  },
+  {
+   "support": 0.1727163897095264,
+   "refute": 0.006113660727023727,
+   "stance": "neutral",
+   "quote": "No, King Charles III Is Not Dead — Again.",
+   "quoteProb": 0.23028851961270186,
+   "supQuote": "No, King Charles III Is Not Dead — Again.",
+   "refQuote": "No, King Charles III Is Not Dead — Again.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Complex",
+   "title": "No, King Charles III Is Not Dead — Again",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeG1IWWdlaTVQNGZpNnp1NklXVzczQVdIY29TRVRSeEdRWmlNcDA5c29Pamk5cWtFekNwZ0JNaXBCVG5Yc3ZhTmpINEVLMHgyb2JrLU9lVWdqYnJQZXpOQ0U1dGZ4dVptTldBTnM3Q3lvcmQ2S2ZhUzVGenVKc3FtTmQtN2ZBSFhkRWRma3B3?oc=5",
+   "date": "Tue, 11 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6105544001394634,
+   "allSents": [
+    {
+     "text": "No, King Charles III Is Not Dead — Again.",
+     "entail": 0.25953901096957394,
+     "contradict": 0.012833418115875038,
+     "sim": 0.6105544001394634
+    }
+   ]
+  },
+  {
+   "support": 0.22670251084534157,
+   "refute": 0.06393457984988055,
+   "stance": "neutral",
+   "quote": "King Charles III coronation date announced as May 6 with Camilla also to be crowned",
+   "quoteProb": 0.3022700144604554,
+   "supQuote": "King Charles III coronation date announced as May 6 with Camilla also to be crowned",
+   "refQuote": "King Charles III coronation date announced as May 6 with Camilla also to be crowned",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "London Evening",
+   "title": "King Charles III coronation date announced as May 6 with Camilla also to be crowned",
+   "url": "https://www.standard.co.uk/news/uk/coronation-king-charles-iii-queen-camilla-date-may-6-2023-b1031916.html?itm_source=Internal&itm_channel=homepage_banner&itm_campaign=breaking-news-ticker",
+   "date": "Tue, 11 Oct 2022 15:28:00 GMT",
+   "words": 1067,
+   "maxSim": 0.7771872656144091,
+   "allSents": [
+    {
+     "text": "King Charles III coronation date announced as May 6 with Camilla also to be crowned",
+     "entail": 0.3022700144604554,
+     "contradict": 0.0852461064665074,
+     "sim": 0.7771872656144091
+    }
+   ]
+  },
+  {
+   "support": 0.015723940299503802,
+   "refute": 0.0030591550120122124,
+   "stance": "neutral",
+   "quote": "Have your say as the monarch marks the third anniversary of his Coronation 06:00, Wed, May 6, 2026 Updated: 10:34, Wed, May 6, 2026 King Charles has been monarch for three years (Image: Getty)King Charles was crowned on this day in 2023, just eight months after officially becoming monarch on September 8, 2022.",
+   "quoteProb": 0.019404921779698204,
+   "supQuote": "Have your say as the monarch marks the third anniversary of his Coronation 06:00, Wed, May 6, 2026 Updated: 10:34, Wed, May 6, 2026 King Charles has been monarch for three years (Image: Getty)King Charles was crowned on this day in 2023, just eight months after officially becoming monarch on September 8, 2022.",
+   "refQuote": "Today marks three years since dignitaries, leaders and monarchs from around the world gathered at Westminster Abbey to celebrate King Charles's coronation.The King had already made history as the longest-serving Prince of Wales at the time that he ascended the throne, all thanks to Queen Elizabeth II's record-breaking reign of a remarkable 70 years.",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "POLL: Has King Charles done a good job as King?",
+   "url": "https://www.express.co.uk/news/royal/2202163/king-charles-poll",
+   "date": "Tue, 05 May 2026 23:00:00 GMT",
+   "words": 416,
+   "maxSim": 0.7884241598805285,
+   "allSents": [
+    {
+     "text": "Have your say as the monarch marks the third anniversary of his Coronation 06:00, Wed, May 6, 2026 Updated: 10:34, Wed, May 6, 2026 King Charles has been monarch for three years (Image: Getty)King Charles was crowned on this day in 2023, just eight months after officially becoming monarch on September 8, 2022.",
+     "entail": 0.019404921779698204,
+     "contradict": 0.0019790405468446915,
+     "sim": 0.7884241598805285
+    },
+    {
+     "text": "Today marks three years since dignitaries, leaders and monarchs from around the world gathered at Westminster Abbey to celebrate King Charles's coronation.The King had already made history as the longest-serving Prince of Wales at the time that he ascended the throne, all thanks to Queen Elizabeth II's record-breaking reign of a remarkable 70 years.",
+     "entail": 0.0067359949918183335,
+     "contradict": 0.008324406921704544,
+     "sim": 0.5432229466637338
+    },
+    {
+     "text": "POLL: Has King Charles done a good job as King?",
+     "entail": 0.009977775658836008,
+     "contradict": 0.006946950532190595,
+     "sim": 0.45745712684319856
+    }
+   ]
+  },
+  {
+   "support": 0.0010294721702192422,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "King Charles' coronation cost UK taxpayers &#163;72 million",
+   "quoteProb": 0.001372629560292323,
+   "supQuote": "King Charles' coronation cost UK taxpayers &#163;72 million",
+   "refQuote": "King Charles' coronation cost UK taxpayers &#163;72 million",
+   "read": true,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WION",
+   "title": "King Charles' coronation cost UK taxpayers &#163;72 million",
+   "url": "https://www.wionews.com/entertainment/lifestyle/news-king-charless-coronation-cost-uk-taxpayers-%C2%A372-million-778174",
+   "date": "Fri, 27 Nov 2026 16:11:00 GMT",
+   "words": 847,
+   "maxSim": 0.4063042198965385,
+   "allSents": [
+    {
+     "text": "King Charles' coronation cost UK taxpayers &#163;72 million",
+     "entail": 0.004519297037971647,
+     "contradict": 0.0009711134911768012,
+     "sim": 0.4063042198965385
+    }
+   ]
+  },
+  {
+   "support": 0.0005950871127261256,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "King Charles was \"bored out of his mind\" at Coronation rehearsals until his grandson Prince Louis came to the rescue, Penny Mordaunt has said.",
+   "quoteProb": 0.0006805796623982032,
+   "supQuote": "King Charles was \"bored out of his mind\" at Coronation rehearsals until his grandson Prince Louis came to the rescue, Penny Mordaunt has said.",
+   "refQuote": "King Charles was \"bored out of his mind\" at Coronation rehearsals until his grandson Prince Louis came to the rescue, Penny Mordaunt has said.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Hello!",
+   "title": "How Prince Louis saved 'bored out of his mind' grandad King Charles at major event",
+   "url": "https://www.hellomagazine.com/royalty/928509/prince-louis-saved-bored-grandad-king-charles-coronation/",
+   "date": "Mon, 12 Oct 2026 03:18:00 GMT",
+   "words": 0,
+   "maxSim": 0.3809428955778028,
+   "allSents": [
+    {
+     "text": "King Charles was \"bored out of his mind\" at Coronation rehearsals until his grandson Prince Louis came to the rescue, Penny Mordaunt has said.",
+     "entail": 0.0029428510079727624,
+     "contradict": 0.007362350176694614,
+     "sim": 0.3809428955778028
+    },
+    {
+     "text": "How Prince Louis saved 'bored out of his mind' grandad King Charles at major event.",
+     "entail": 0.002252913713784406,
+     "contradict": 0.009298356841496653,
+     "sim": 0.3526044613130726
+    }
+   ]
+  },
+  {
+   "support": 0.053984198758603205,
+   "refute": 0.0006297552580320704,
+   "stance": "neutral",
+   "quote": "She actively supports King Charles III, undertaking numerous public engagements and charity events.",
+   "quoteProb": 0.07197893167813761,
+   "supQuote": "She actively supports King Charles III, undertaking numerous public engagements and charity events.",
+   "refQuote": "She actively supports King Charles III, undertaking numerous public engagements and charity events.",
+   "read": false,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "South China Morning Post",
+   "title": "Queen Camilla",
+   "url": "https://www.scmp.com/topics/queen-camilla",
+   "date": "Sun, 08 Nov 2026 16:52:00 GMT",
+   "words": 0,
+   "maxSim": 0.49297094424781795,
+   "allSents": [
+    {
+     "text": "She actively supports King Charles III, undertaking numerous public engagements and charity events.",
+     "entail": 0.1305513956287387,
+     "contradict": 0.0034520877564272533,
+     "sim": 0.49297094424781795
+    }
+   ]
+  },
+  {
+   "support": 0.8376441111313251,
+   "refute": 0.17922861895829326,
+   "stance": "supports",
+   "quote": "The King was “anointed, blessed and consecrated” by the Archbishop of Canterbury, Justin Welby.King Charles III has been officially crowned as the new monarch of the United Kingdom.",
+   "quoteProb": 0.837789750036928,
+   "supQuote": "The King was “anointed, blessed and consecrated” by the Archbishop of Canterbury, Justin Welby.King Charles III has been officially crowned as the new monarch of the United Kingdom.",
+   "refQuote": "Today's Coronation ceremony saw Charles crowned as King in a historic moment, marking the first change of monarch since 1953.",
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Daily Record",
+   "title": "King Charles III officially crowned as the new monarch in lavish Coronation ceremony at Westminster Abbey",
+   "url": "https://www.dailyrecord.co.uk/news/scottish-news/king-charles-iii-officially-crowned-29908705.amp",
+   "date": "Fri, 05 May 2023 17:00:00 GMT",
+   "words": 239,
+   "maxSim": 0.724424387458256,
+   "allSents": [
+    {
+     "text": "King Charles III officially crowned as the new monarch in lavish Coronation ceremony at Westminster Abbey",
+     "entail": 0.8372071944145164,
+     "contradict": 0.0005157412184739159,
+     "sim": 0.724424387458256
+    },
+    {
+     "text": "The King was “anointed, blessed and consecrated” by the Archbishop of Canterbury, Justin Welby.King Charles III has been officially crowned as the new monarch of the United Kingdom.",
+     "entail": 0.837789750036928,
+     "contradict": 0.00029977938373461295,
+     "sim": 0.7152034375083715
+    },
+    {
+     "text": "King Charles III arriving at the Coronation(Image: Getty Images) Following the presentation of regalia, the Archbishop anointed the King.",
+     "entail": 0.7366766218209441,
+     "contradict": 0.0006625880524238918,
+     "sim": 0.6161535608119941
+    },
+    {
+     "text": "Today's Coronation ceremony saw Charles crowned as King in a historic moment, marking the first change of monarch since 1953.",
+     "entail": 0.0010007122281153757,
+     "contradict": 0.49728503107110456,
+     "sim": 0.5640619946012942
+    },
+    {
+     "text": "He placed St Edward’s Crown on Charles’s head and said \"God save the King\" as trumpets sounded and gun salutes fired across the UK to mark the historic moment.",
+     "entail": 0.008928099698135867,
+     "contradict": 0.003042384539883066,
+     "sim": 0.3550260556249848
+    },
+    {
+     "text": "King Charles sat in King Edward’s chair, under which was the Stone of Destiny - a historic symbol of Scotland's monarchy.",
+     "entail": 0.00244747527445892,
+     "contradict": 0.0030487008760126874,
+     "sim": 0.3337054135890284
+    }
+   ]
+  },
+  {
+   "support": 0.664083132144468,
+   "refute": 0.0024512595096446736,
+   "stance": "supports",
+   "quote": "Millions see history made as King Charles III is crowned in lavish ceremony",
+   "quoteProb": 0.8288932556930779,
+   "supQuote": "Millions see history made as King Charles III is crowned in lavish ceremony",
+   "refQuote": "May the King live forever.”Prince Harry, center, speaks with Anne, the Princess Royal in Westminster Abbey, ahead of the coronation of King Charles III and Camilla, the Queen Consort.",
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "London Evening",
+   "title": "Millions see history made as King Charles III is crowned in lavish ceremony",
+   "url": "https://www.standard.co.uk/news/uk/millions-history-king-charles-iii-crowned-lavish-ceremony-coronation-westminster-abbey-b1079389.html?itm_source=Internal&itm_channel=homepage_banner&itm_campaign=breaking-news-ticker",
+   "date": "Sat, 06 May 2023 23:56:00 GMT",
+   "words": 888,
+   "maxSim": 0.759141969343818,
+   "allSents": [
+    {
+     "text": "Millions see history made as King Charles III is crowned in lavish ceremony",
+     "entail": 0.8288932556930779,
+     "contradict": 0.0011136308525484554,
+     "sim": 0.759141969343818
+    },
+    {
+     "text": "May the King live forever.”Prince Harry, center, speaks with Anne, the Princess Royal in Westminster Abbey, ahead of the coronation of King Charles III and Camilla, the Queen Consort.",
+     "entail": 0.3625468951955468,
+     "contradict": 0.01985179003021284,
+     "sim": 0.4637814785105152
+    }
+   ]
+  },
+  {
+   "support": 0.6300563630784828,
+   "refute": 0.0007375098938622563,
+   "stance": "supports",
+   "quote": "King Charles III crowned in ceremony blending history and change. © Reuters.",
+   "quoteProb": 0.83845108931007,
+   "supQuote": "King Charles III crowned in ceremony blending history and change. © Reuters.",
+   "refQuote": "King Charles III crowned in ceremony blending history and change. © Reuters.",
+   "read": false,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Investing",
+   "title": "King Charles III crowned in ceremony blending history and change",
+   "url": "https://uk.investing.com/news/general/in-a-coronation-brimming-with-history-king-charles-and-britain-look-to-future-3010735",
+   "date": "Sat, 06 May 2023 16:47:00 GMT",
+   "words": 0,
+   "maxSim": 0.7471809001835504,
+   "allSents": [
+    {
+     "text": "King Charles III crowned in ceremony blending history and change. © Reuters.",
+     "entail": 0.83845108931007,
+     "contradict": 0.0007757717574590394,
+     "sim": 0.7471809001835504
+    },
+    {
+     "text": "Britain's King Charles speaks to guests during a reception for overseas guests attending his coronation at Buckingham Palace in London, Britain, May 5 ...",
+     "entail": 0.010280992805898817,
+     "contradict": 0.00407313322063891,
+     "sim": 0.46586574531246683
+    }
+   ]
+  },
+  {
+   "support": 0.5962477983593856,
+   "refute": 0.0008134087734807219,
+   "stance": "supports",
+   "quote": "Charles immediately became King Charles III.",
+   "quoteProb": 0.7916424443708487,
+   "supQuote": "Charles immediately became King Charles III.",
+   "refQuote": "Charles immediately became King Charles III.",
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "IBTimes UK",
+   "title": "King Charles Marks Four Years on the Throne With a &#163;640M Fortune, &#163;270M More Than His Mother",
+   "url": "https://www.ibtimes.co.uk/king-charles-iii-four-years-duty-growing-fortune-1818538",
+   "date": "Tue, 08 Sep 2026 13:18:00 GMT",
+   "words": 700,
+   "maxSim": 0.7098458878760525,
+   "allSents": [
+    {
+     "text": "Charles immediately became King Charles III.",
+     "entail": 0.7916424443708487,
+     "contradict": 0.0010706212188874536,
+     "sim": 0.7098458878760525
+    },
+    {
+     "text": "King Charles Marks Four Years on the Throne With a &#163;640M Fortune, &#163;270M More Than His Mother",
+     "entail": 0.025053582491264364,
+     "contradict": 0.0021922830927237724,
+     "sim": 0.4405927122389334
+    },
+    {
+     "text": "The exact contents of her private estate have never been fully public, with the Queen's will sealed.Charles therefore did not simply accumulate his entire fortune during four years as King.",
+     "entail": 0.004943576465573863,
+     "contradict": 0.0045583882474273685,
+     "sim": 0.40278909126503537
+    },
+    {
+     "text": "Four years later, he marks the anniversary with a packed record of public duties and a personal fortune that has drawn fresh attention.The 2025 Sunday Times Rich List estimated Charles's personal wealth at £640 million, £270 million more than the £370 million attributed to Elizabeth II in 2022.",
+     "entail": 0.0006774221822799203,
+     "contradict": 0.001540678177812715,
+     "sim": 0.37261639425278353
+    },
+    {
+     "text": "Four years into his reign, Charles therefore stands at the intersection of two very different legacies: a private fortune shaped by generations of family wealth and a Crown whose most valuable assets are held not for him personally, but for the institution and its successors.",
+     "entail": 0.01293093506701473,
+     "contradict": 0.002972292104874105,
+     "sim": 0.36380554630898637
+    },
+    {
+     "text": "He also appeared in one of the more unusual moments of his reign when he and Queen Camilla emerged from a Tardis during the opening ceremony of the 2026 Commonwealth Games in Glasgow.How Charles Reached £640MThe £640 million figure comes from the 2025 Sunday Times Rich List.",
+     "entail": 0.0006267687297941675,
+     "contradict": 0.02395684143719931,
+     "sim": 0.36288686348575966
+    },
+    {
+     "text": "Its profits go to the Treasury rather than directly into the King's personal bank account.The Crown Jewels and official royal residences are also not treated as Charles's personal possessions.",
+     "entail": 0.0019400384500736772,
+     "contradict": 0.0012840222230323303,
+     "sim": 0.34422326276611825
+    }
+   ]
+  },
+  {
+   "support": 0.8134374717429512,
+   "refute": 0.004718586031074311,
+   "stance": "supports",
+   "quote": "King Charles III being crowned. pic.twitter.com/RbGLIi9sVq",
+   "quoteProb": 0.8241937288713304,
+   "supQuote": "King Charles III being crowned. pic.twitter.com/RbGLIi9sVq",
+   "refQuote": "@spectatorindex: King Charles III being crowned. pic.twitter.com/RbGLIi9sVq.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@spectatorindex: King Charles III being crowned. pic.twitter.com/RbGLIi9sVq",
+   "url": "https://x.com/spectatorindex/status/1654805578596888577",
+   "date": "",
+   "foundIn": "The Express Tribune",
+   "words": 0,
+   "maxSim": 0.7371152528784172,
+   "allSents": [
+    {
+     "text": "King Charles III being crowned. pic.twitter.com/RbGLIi9sVq",
+     "entail": 0.8241937288713304,
+     "contradict": 0.0027914716069783597,
+     "sim": 0.7371152528784172
+    },
+    {
+     "text": "@spectatorindex: King Charles III being crowned. pic.twitter.com/RbGLIi9sVq.",
+     "entail": 0.7811687003578142,
+     "contradict": 0.00604926739531046,
+     "sim": 0.6858647976081652
+    }
+   ]
+  },
+  {
+   "support": 0.8289074075694115,
+   "refute": 0.0025302940748239966,
+   "stance": "supports",
+   "quote": "@scrippsnews: King Charles III is crowned with the 360-year-old St.",
+   "quoteProb": 0.8300074573768521,
+   "supQuote": "@scrippsnews: King Charles III is crowned with the 360-year-old St.",
+   "refQuote": "King Charles III is crowned with the 360-year-old St.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@scrippsnews: King Charles III is crowned with the 360-year-old St. Edward's Crown #Coronation pic.twit…",
+   "url": "https://x.com/scrippsnews/status/1654805728404684800",
+   "date": "",
+   "foundIn": "LEX 18",
+   "words": 0,
+   "maxSim": 0.7563171122748452,
+   "allSents": [
+    {
+     "text": "King Charles III is crowned with the 360-year-old St.",
+     "entail": 0.8256072581470897,
+     "contradict": 0.00273800396823811,
+     "sim": 0.7563171122748452
+    },
+    {
+     "text": "@scrippsnews: King Charles III is crowned with the 360-year-old St.",
+     "entail": 0.8300074573768521,
+     "contradict": 0.0019071643945816569,
+     "sim": 0.7325759452124422
+    }
+   ]
+  }
+ ]
+}

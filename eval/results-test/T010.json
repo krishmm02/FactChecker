@@ -1,0 +1,3278 @@
+{
+ "id": "T010",
+ "claim": "Was Shinzo Abe assassinated in 2022?",
+ "label": true,
+ "cat": "politics",
+ "type": "event",
+ "ms": 39473,
+ "verdict": "TRUE",
+ "truth_score": 92,
+ "confidence": 95,
+ "counts": {
+  "read": 34,
+  "words": 18821,
+  "sentences": 255,
+  "supports": 45,
+  "refutes": 0,
+  "neutral": 17
+ },
+ "statement": "Shinzo Abe was assassinated in 2022",
+ "units": [
+  {
+   "support": 0.8941256305215397,
+   "refute": 0.13321410829995467,
+   "stance": "supports",
+   "quote": "8 July 2022: A look back at when Shinzo Abe was assassinated while giving speech",
+   "quoteProb": 0.9756425655370567,
+   "supQuote": "8 July 2022: A look back at when Shinzo Abe was assassinated while giving speech",
+   "refQuote": "Local media identified the man as 41-year-old Tetsuya Yamagami, citing police sources, with several media outlets describing him as a former member of the Maritime Self-Defense Force, the country's navy.Sinzo Abe served two terms as Prime Minister, stepping down in 2020 citing ill health.",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "8 July 2022: A look back at when Shinzo Abe was assassinated while giving speech",
+   "url": "https://www.livemint.com/news/world/8-july-2022-a-look-back-at-when-shinzo-abe-was-assassinated-while-giving-speech-11664239342197.html",
+   "date": "Mon, 26 Sep 2022 18:19:00 GMT",
+   "words": 369,
+   "maxSim": 0.8856340119512859,
+   "allSents": [
+    {
+     "text": "8 July 2022: A look back at when Shinzo Abe was assassinated while giving speech",
+     "entail": 0.9756425655370567,
+     "contradict": 0.0008229148216327405,
+     "sim": 0.8856340119512859
+    },
+    {
+     "text": "Security officials were then seen tackling a man in a grey T-shirt and beige trousers.Shinzo Abe was shot shortly before noon while campaigning in the western region of Nara ahead of weekend upper house elections.",
+     "entail": 0.7737298343326827,
+     "contradict": 0.015267776446318437,
+     "sim": 0.5938379507006204
+    },
+    {
+     "text": "Local media identified the man as 41-year-old Tetsuya Yamagami, citing police sources, with several media outlets describing him as a former member of the Maritime Self-Defense Force, the country's navy.Sinzo Abe served two terms as Prime Minister, stepping down in 2020 citing ill health.",
+     "entail": 0.0004405108635655643,
+     "contradict": 0.8629398377801173,
+     "sim": 0.48072374307312127
+    }
+   ]
+  },
+  {
+   "support": 0.802247817387137,
+   "refute": 0.05908803796626699,
+   "stance": "supports",
+   "quote": "Shinzo Abe assassination: Japan PM Kishida enhances security for top politicians",
+   "quoteProb": 0.8164495270496513,
+   "supQuote": "Shinzo Abe assassination: Japan PM Kishida enhances security for top politicians",
+   "refQuote": "Abe, who is believed to have been killed by a self-modified gun, was, however, provided the highest protection, according to Japan's NHK public television.",
+   "read": true,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "Shinzo Abe assassination: Japan PM Kishida enhances security for top politicians",
+   "url": "https://www.indiatvnews.com/news/world/shinzo-abe-assassination-japan-pm-kishida-enhances-security-for-top-officials-politicians-2022-07-08-790646",
+   "date": "Fri, 08 Jul 2022 11:06:00 GMT",
+   "words": 235,
+   "maxSim": 0.6410243594692687,
+   "allSents": [
+    {
+     "text": "Shinzo Abe assassination: Japan PM Kishida enhances security for top politicians",
+     "entail": 0.8379381898469012,
+     "contradict": 0.000566215637218929,
+     "sim": 0.6410243594692687
+    },
+    {
+     "text": "Tokyo: Shinzo Abe assassination: Japanese Prime Minister Kishida Fumio increased the security cover for Cabinet ministers and other politicians, following the assassination of former Prime Minister Shinzo Abe during an election campaign in western Japan's Nara city.",
+     "entail": 0.8365702513868398,
+     "contradict": 0.0011765886660547726,
+     "sim": 0.6178154380927349
+    },
+    {
+     "text": "Also Read: Shinzo Abe dies: PM Modi says 'saddened beyond words'; one-day national mourning tomorrow Read all the Breaking News Live on indiatvnews.com and Get Latest English News & Updates from World",
+     "entail": 0.013607186925203652,
+     "contradict": 0.006337952689487344,
+     "sim": 0.5434906165324151
+    },
+    {
+     "text": "Abe, who is believed to have been killed by a self-modified gun, was, however, provided the highest protection, according to Japan's NHK public television.",
+     "entail": 0.16266491411967113,
+     "contradict": 0.4352006849386799,
+     "sim": 0.4737092965009332
+    }
+   ]
+  },
+  {
+   "support": 0.7727278574633554,
+   "refute": 0.07556705208170986,
+   "stance": "supports",
+   "quote": "Ex-Japanese PM Shinzo Abe assassinated, succumbs to gunshot wound",
+   "quoteProb": 0.8389334358831525,
+   "supQuote": "Ex-Japanese PM Shinzo Abe assassinated, succumbs to gunshot wound",
+   "refQuote": "Today, whole India mourns with Japan and we stand in solidarity with our Japanese brothers and sisters in this difficult moment.— Narendra Modi (@narendramodi) July 8, 2022 As a mark of our deepest respect for former Prime Minister Abe Shinzo, a one day national mourning shall be observed on 9 July 2022.— Narendra Modi (@narendramodi) July 8, 2022 Deeply saddened by the demise of former PM of Japan, Shinzo Abe.",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Business Today",
+   "title": "Ex-Japanese PM Shinzo Abe assassinated, succumbs to gunshot wound",
+   "url": "https://www.businesstoday.in/latest/world/story/ex-japanese-pm-shinzo-abe-assassinated-succumbs-to-gunshot-wound-340836-2022-07-08",
+   "date": "Thu, 07 Jul 2022 17:00:00 GMT",
+   "words": 1086,
+   "maxSim": 0.7704143685358756,
+   "allSents": [
+    {
+     "text": "Ex-Japanese PM Shinzo Abe assassinated, succumbs to gunshot wound",
+     "entail": 0.8389334358831525,
+     "contradict": 0.0004469988262601253,
+     "sim": 0.7704143685358756
+    },
+    {
+     "text": "1/2— Rajnath Singh (@rajnathsingh) July 8, 2022 Deeply saddened by the death of Shinzo Abe, the former Japanese PM.",
+     "entail": 0.05990780294866145,
+     "contradict": 0.03409652164993011,
+     "sim": 0.708596606708264
+    },
+    {
+     "text": "May his soul rest in peace.— Shivraj Singh Chouhan (@ChouhanShivraj) July 8, 2022 Incredibly sad news about Shinzo Abe.",
+     "entail": 0.0056702575453961845,
+     "contradict": 0.03202180619775925,
+     "sim": 0.6873930633612287
+    },
+    {
+     "text": "Express my condolences to the people of Japan in this hour of grief. @IndianEmbTokyo @JPN_PMO @PIB_India pic.twitter.com/XwiWDu4LFK— Nirmala Sitharaman (@nsitharaman) July 8, 2022 Deeply saddened by the heinous killing of Shinzo Abe, a defender of democracy and my friend & colleague over many years.",
+     "entail": 0.3601057147841021,
+     "contradict": 0.014153531012931925,
+     "sim": 0.6503325229383152
+    },
+    {
+     "text": "I am shocked and saddened beyond words at the tragic demise of one of my dearest friends, Shinzo Abe.",
+     "entail": 0.20000547553619333,
+     "contradict": 0.0017663018880381943,
+     "sim": 0.6051027998486457
+    },
+    {
+     "text": "Shinzo Abe has lost his life in pursuit of that noble aim.",
+     "entail": 0.6914555975489061,
+     "contradict": 0.0016656125450102263,
+     "sim": 0.5906027422204433
+    },
+    {
+     "text": "Today, whole India mourns with Japan and we stand in solidarity with our Japanese brothers and sisters in this difficult moment.— Narendra Modi (@narendramodi) July 8, 2022 As a mark of our deepest respect for former Prime Minister Abe Shinzo, a one day national mourning shall be observed on 9 July 2022.— Narendra Modi (@narendramodi) July 8, 2022 Deeply saddened by the demise of former PM of Japan, Shinzo Abe.",
+     "entail": 0.011547286791309458,
+     "contradict": 0.16910785944363596,
+     "sim": 0.579346668481862
+    }
+   ]
+  },
+  {
+   "support": 0.9487894206401567,
+   "refute": 0.014844467976013997,
+   "stance": "supports",
+   "quote": "Japanese Prime Minister Shinzo Abe was assassinated in July 2022 during a campaign speech.",
+   "quoteProb": 0.9843356400391994,
+   "supQuote": "Japanese Prime Minister Shinzo Abe was assassinated in July 2022 during a campaign speech.",
+   "refQuote": "The conviction has brought an end to a four-year-old case that stood shocking for the entire of Japan.At sentencing, presiding judge Shinichi Tanaka called the attack “despicable and extremely malicious,” noting that Yamagami shot Abe “from behind and… when (Abe) was least expecting it.”",
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Shinzo Abe assassination: Convict sentenced to life in prison; two-month trial ends",
+   "url": "https://timesofindia.indiatimes.com/world/rest-of-world/shinzo-abe-assassination-convict-sentenced-to-life-in-prison-two-month-trial-ends/articleshow/126949309.cms",
+   "date": "Wed, 21 Jan 2026 05:05:00 GMT",
+   "words": 299,
+   "maxSim": 0.9154170279570688,
+   "allSents": [
+    {
+     "text": "Japanese Prime Minister Shinzo Abe was assassinated in July 2022 during a campaign speech.",
+     "entail": 0.9843356400391994,
+     "contradict": 0.0006249488302791174,
+     "sim": 0.9154170279570688
+    },
+    {
+     "text": "Shinzo Abe assassination: Convict sentenced to life in prison; two-month trial ends",
+     "entail": 0.8421507624430283,
+     "contradict": 0.000494169142229585,
+     "sim": 0.6901988513520565
+    },
+    {
+     "text": "The assassin of Japan's longest-serving Prime Minister, Shinzo Abe, has been sentenced to life in prison.",
+     "entail": 0.8400757323537803,
+     "contradict": 0.0004418536089039274,
+     "sim": 0.5960427912643045
+    },
+    {
+     "text": "The conviction has brought an end to a four-year-old case that stood shocking for the entire of Japan.At sentencing, presiding judge Shinichi Tanaka called the attack “despicable and extremely malicious,” noting that Yamagami shot Abe “from behind and… when (Abe) was least expecting it.”",
+     "entail": 0.08660378489346288,
+     "contradict": 0.1490049028308429,
+     "sim": 0.4594301945490182
+    },
+    {
+     "text": "The judge also cited the “serious consequences” of Abe’s death and said his widow “still suffers from a significant sense of grief.”Prosecutors had sought life imprisonment, describing the murder as “unprecedented in our post-war history.”",
+     "entail": 0.08021238400434147,
+     "contradict": 0.01564956789143009,
+     "sim": 0.4155305786135197
+    }
+   ]
+  },
+  {
+   "support": 0.7018206252627458,
+   "refute": 0.28283855248330564,
+   "stance": "supports",
+   "quote": "Shinzo Abe assassination: Doctors say bullet penetrated former Japan PM's heart",
+   "quoteProb": 0.8368922234303537,
+   "supQuote": "Shinzo Abe assassination: Doctors say bullet penetrated former Japan PM's heart",
+   "refQuote": "“As a mark of our deepest respect for former Prime Minister Abe Shinzo, a one day national mourning shall be observed on 9 July 2022,” PM Modi wrote on Twitter.",
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Shinzo Abe assassination: Doctors say bullet penetrated former Japan PM's heart",
+   "url": "https://www.livemint.com/news/world/shinzo-abe-shot-in-chest-taken-to-hospital-attacker-in-custody-11657253035030.html",
+   "date": "Fri, 08 Jul 2022 09:52:00 GMT",
+   "words": 1261,
+   "maxSim": 0.6908266079627227,
+   "allSents": [
+    {
+     "text": "8 Jul 2022, 02:00:11 PM IST'No grudge against Abe's political beliefs', says shooterThe shooter told police that he has no grudge against Shinzo Abe's political belief.HomeNewsWorldShinzo Abe assassination: Doctors say bullet penetrated former Japan PM's heart",
+     "entail": 0.08523538084011241,
+     "contradict": 0.052212059344873475,
+     "sim": 0.6908266079627227
+    },
+    {
+     "text": "Shinzo Abe assassination: Doctors say bullet penetrated former Japan PM's heart",
+     "entail": 0.8368922234303537,
+     "contradict": 0.0004514100125674052,
+     "sim": 0.6532873998359413
+    },
+    {
+     "text": "Japan's former Prime Minister Shinzo Abe died on Friday after being shot while campaigning for a parliamentary election, as per reports.",
+     "entail": 0.3136328019389592,
+     "contradict": 0.008394863627139041,
+     "sim": 0.6309986714533039
+    },
+    {
+     "text": "“I am shocked and saddened beyond words at the tragic demise of one of my dearest friends, Shinzo Abe.",
+     "entail": 0.06250738304319056,
+     "contradict": 0.0015230614973384532,
+     "sim": 0.5703915740795698
+    },
+    {
+     "text": "“As a mark of our deepest respect for former Prime Minister Abe Shinzo, a one day national mourning shall be observed on 9 July 2022,” PM Modi wrote on Twitter.",
+     "entail": 0.0011160814469166403,
+     "contradict": 0.9256420717523696,
+     "sim": 0.5371316134601476
+    },
+    {
+     "text": "A man opened fire on Abe, 67, from behind with an apparently homemade gun as he spoke at a drab traffic island in the western city of Nara.Immediately after the attack, Abe was rushed to a hospital.",
+     "entail": 0.0181506558719033,
+     "contradict": 0.008352179671399918,
+     "sim": 0.42383815539294656
+    },
+    {
+     "text": "8 Jul 2022, 02:58:08 PM ISTIndia to observe state mourning tomorrowExpressing his condolence, Prime Minister Narendra Modi said on Friday that India will observe national mourning tomorrow following former Japanese PM Shinzo Abe's death.",
+     "entail": 0.02293841250691775,
+     "contradict": 0.010871700249627091,
+     "sim": 0.41654436295459507
+    }
+   ]
+  },
+  {
+   "support": 0.6401386879194516,
+   "refute": 0.005085736469450233,
+   "stance": "supports",
+   "quote": "Ex-Japan Prime Minister Shinzo Abe declared dead; was assassinated while campaigning",
+   "quoteProb": 0.7887726377158444,
+   "supQuote": "Ex-Japan Prime Minister Shinzo Abe declared dead; was assassinated while campaigning",
+   "refQuote": "Ex-Japan Prime Minister Shinzo Abe declared dead; was assassinated while campaigning",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WION",
+   "title": "Ex-Japan Prime Minister Shinzo Abe declared dead; was assassinated while campaigning",
+   "url": "https://www.wionews.com/world/japans-former-prime-minister-shinzo-abe-shot-in-nara-city-495443",
+   "date": "Sat, 28 Nov 2026 10:15:00 GMT",
+   "words": 788,
+   "maxSim": 0.7497591032330501,
+   "allSents": [
+    {
+     "text": "Ex-Japan Prime Minister Shinzo Abe declared dead; was assassinated while campaigning",
+     "entail": 0.7887726377158444,
+     "contradict": 0.0061836541780297275,
+     "sim": 0.7497591032330501
+    },
+    {
+     "text": "Japan’s former prime minister Shinzo Abe was declared dead by the officials after he was shot while giving a speech in western Japan’s Nara prefecture on Friday morning.He was reportedly shot in the chest.",
+     "entail": 0.197481779785265,
+     "contradict": 0.0023973134570607632,
+     "sim": 0.6442489406340066
+    }
+   ]
+  },
+  {
+   "support": 0.7670248320842858,
+   "refute": 0.6460107473511706,
+   "stance": "mixed",
+   "quote": "Shinzo Abe dies at 67, after being shot twice.",
+   "quoteProb": 0.7937881122185979,
+   "supQuote": "Shinzo Abe dies at 67, after being shot twice.",
+   "refQuote": "A quarter century of memories of Shinzo Abe.",
+   "read": true,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "Shinzo Abe assassination: PM Modi announces one-day national mourning as mark of respect to former Japanese PM",
+   "url": "https://www.financialexpress.com/india-news/shinzo-abe-assassination-pm-modi-announces-one-day-national-mourning-a-mark-of-respect-to-former-japanese-pm/2587659/",
+   "date": "Fri, 08 Jul 2022 03:54:00 GMT",
+   "words": 576,
+   "maxSim": 0.671460483566259,
+   "allSents": [
+    {
+     "text": "Shinzo Abe dies at 67, after being shot twice.",
+     "entail": 0.7937881122185979,
+     "contradict": 0.0012287050414212099,
+     "sim": 0.671460483566259
+    },
+    {
+     "text": "A quarter century of memories of Shinzo Abe.",
+     "entail": 0.002700583694596351,
+     "contradict": 0.8750813593582241,
+     "sim": 0.6414688064518761
+    },
+    {
+     "text": "A quarter century of memories of Shinzo Abe.",
+     "entail": 0.002700583694596351,
+     "contradict": 0.8750813593582241,
+     "sim": 0.6414688064518761
+    },
+    {
+     "text": "Shinzo Abe assassination: PM Modi announces one-day national mourning as mark of respect to former Japanese PM",
+     "entail": 0.83690679110331,
+     "contradict": 0.0005731112062803134,
+     "sim": 0.5871971522319767
+    },
+    {
+     "text": "Jaishankar (@DrSJaishankar) July 8, 2022 Soon after the 67-year-old Abe was shot in the middle of the street at Nara, he was airlifted from the scene and taken to the hospital immediately.",
+     "entail": 0.10400880702689257,
+     "contradict": 0.02226465705556826,
+     "sim": 0.5617444182807023
+    },
+    {
+     "text": "(PTI) Former Japan PM Shinzo Abe Dead: Prime Minister Narendra Modi on Friday announced a one-day national mourning on July 9 for former Japanese Prime Minister Shinzo Abe, moments after he succumbed to gunshot wounds after being shot at in Nara, near Kyoto.",
+     "entail": 0.12847179371447484,
+     "contradict": 0.006523681424836529,
+     "sim": 0.5601329328365134
+    },
+    {
+     "text": "Always passionate about strengthening India-Japan ties, he had just taken over as the Chairman of the Japan-India Association. pic.twitter.com/Mw2nR1bIGz— Narendra Modi (@narendramodi) July 8, 2022 PM Modi also shared a recent picture of him with Abe, and tweeted, “Sharing a picture from my most recent meeting with my dear friend, Shinzo Abe in Tokyo.",
+     "entail": 0.00013745225062844173,
+     "contradict": 0.99533160719139,
+     "sim": 0.550870952668173
+    }
+   ]
+  },
+  {
+   "support": 0.9121750894124847,
+   "refute": 0.26666954696488876,
+   "stance": "supports",
+   "quote": "Tables were set up at the temple for flower laying by the public later Saturday.Abe was assassinated on July 8, 2022, during an election campaign speech.The suspect, Tetsuya Yamagami, was arrested at the scene and was charged with murder and several other crimes, including violating the gun control law.",
+   "quoteProb": 0.96422112017537,
+   "supQuote": "Tables were set up at the temple for flower laying by the public later Saturday.Abe was assassinated on July 8, 2022, during an election campaign speech.The suspect, Tetsuya Yamagami, was arrested at the scene and was charged with murder and several other crimes, including violating the gun control law.",
+   "refQuote": "Abe maintained influence even after stepped down as prime minister in 2020.READ | Shinzo Abe state funeral: The legacy of Japan's longest-serving prime ministerAn anti-China hawk, Abe was remembered by Taiwanese President Tsai Ing-wen, who tweeted Saturday in Japanese that Abe had demonstrated his support for Taiwan and promoted deeper exchanges between the two sides.",
+   "read": true,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Japanese leaders mark 1 year since assassination of former PM Shinzo Abe",
+   "url": "https://www.hindustantimes.com/world-news/japan-former-pm-shinzo-abe-assassination-1-year-tokyo-zojoji-temple-101688813142033.html",
+   "date": "Sat, 08 Jul 2023 03:59:00 GMT",
+   "words": 530,
+   "maxSim": 0.6739939880389122,
+   "allSents": [
+    {
+     "text": "Tables were set up at the temple for flower laying by the public later Saturday.Abe was assassinated on July 8, 2022, during an election campaign speech.The suspect, Tetsuya Yamagami, was arrested at the scene and was charged with murder and several other crimes, including violating the gun control law.",
+     "entail": 0.96422112017537,
+     "contradict": 0.0036194265480404626,
+     "sim": 0.6739939880389122
+    },
+    {
+     "text": "Japanese leaders mark 1 year since assassination of former PM Shinzo Abe",
+     "entail": 0.7560369971238285,
+     "contradict": 0.006402546316289479,
+     "sim": 0.6686919665278988
+    },
+    {
+     "text": "Japanese political and business leaders on Saturday marked one year since the assassination of former leader Shinzo Abe, with Prime Minister Fumio Kishida pledging to tackle pressing political goals as a way of honoring Abe’s wishes.People offer prayers for Abe in Tokyo.",
+     "entail": 0.01980255668520369,
+     "contradict": 0.008876158066609548,
+     "sim": 0.6332704297881551
+    },
+    {
+     "text": "Abe maintained influence even after stepped down as prime minister in 2020.READ | Shinzo Abe state funeral: The legacy of Japan's longest-serving prime ministerAn anti-China hawk, Abe was remembered by Taiwanese President Tsai Ing-wen, who tweeted Saturday in Japanese that Abe had demonstrated his support for Taiwan and promoted deeper exchanges between the two sides.",
+     "entail": 0.00033199336114804435,
+     "contradict": 0.8820092696969158,
+     "sim": 0.540221878704081
+    },
+    {
+     "text": "A date for his trial hasn't been set.Yamagami has told investigators that he killed Abe, one of Japan’s most influential and divisive politicians, because of the former prime minister’s apparent links to a religious group that he hated.",
+     "entail": 0.6853961106049433,
+     "contradict": 0.01058457784713615,
+     "sim": 0.5008731344163002
+    },
+    {
+     "text": "“But my husband won't come back, so I'm trying to figure out how I can make my husband's death meaningful.”Abe, born into a prominent political family and Japan’s longest-serving prime minister, bolstered Japan’s military role and promoted the “free and open” Indo-Pacific vision now inherited by Kishida.",
+     "entail": 0.05439488629733975,
+     "contradict": 0.029312975432393824,
+     "sim": 0.4272786283452171
+    },
+    {
+     "text": "Former Prime Minister Nobusuke Kishi, Abe's grandfather, helped the church take root in Japan in the 1960s over shared interests in conservative and anti-communist causes.Kishida’s popularity has plunged over his handling of the church controversy and his insistence on holding a state funeral for Abe in September last year.",
+     "entail": 0.004798390147873873,
+     "contradict": 0.20207515681868318,
+     "sim": 0.39483853879511716
+    }
+   ]
+  },
+  {
+   "support": 0.6972859383651351,
+   "refute": 0.003930174994781505,
+   "stance": "supports",
+   "quote": "Shinzo Abe's assassination: Japan police chief Itaru Nakamura to resign, cites 'fresh start'",
+   "quoteProb": 0.783618302062396,
+   "supQuote": "Shinzo Abe's assassination: Japan police chief Itaru Nakamura to resign, cites 'fresh start'",
+   "refQuote": "In order to prevent such an incident from happening again, under a new system I believe it is necessary to firmly implement measures based on a new security plan.\"Add WION as a Preferred SourceALSO READ |South Korea may face 'age quake' as fertility rate hits record low in 2021Shinzo Abe, Japan's longest-serving modern leader and the country's best-known politician was killed on July 8 by a man when Abe was delivering a campaign speech in Nara.",
+   "read": true,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WION",
+   "title": "Shinzo Abe's assassination: Japan police chief Itaru Nakamura to resign, cites 'fresh start'",
+   "url": "https://www.wionews.com/world/shinzo-abes-assassination-japan-police-chief-itaru-nakamura-to-resign-cites-fresh-start-510195",
+   "date": "Thu, 19 Nov 2026 23:31:00 GMT",
+   "words": 856,
+   "maxSim": 0.624781795951535,
+   "allSents": [
+    {
+     "text": "Shinzo Abe's assassination: Japan police chief Itaru Nakamura to resign, cites 'fresh start'",
+     "entail": 0.844463603381162,
+     "contradict": 0.00038799149728868833,
+     "sim": 0.624781795951535
+    },
+    {
+     "text": "The assassination shocked the world.Nakamura is the most senior official to step down in connection with Abe's assassination.",
+     "entail": 0.6594724894451923,
+     "contradict": 0.0026060274276349217,
+     "sim": 0.5326118208126136
+    },
+    {
+     "text": "In order to prevent such an incident from happening again, under a new system I believe it is necessary to firmly implement measures based on a new security plan.\"Add WION as a Preferred SourceALSO READ |South Korea may face 'age quake' as fertility rate hits record low in 2021Shinzo Abe, Japan's longest-serving modern leader and the country's best-known politician was killed on July 8 by a man when Abe was delivering a campaign speech in Nara.",
+     "entail": 0.6502099519165325,
+     "contradict": 0.013774951500008825,
+     "sim": 0.525550854153064
+    },
+    {
+     "text": "Itaru Nakamura, Japan's National Police Agency chief, said on Thursday (August 25) that he step down and take responsibility for the murder of former prime minister Shinzo Abe.",
+     "entail": 0.6799907836338779,
+     "contradict": 0.004877920047655819,
+     "sim": 0.49264085922835144
+    },
+    {
+     "text": "The police chief said he \"take[s] responsibility\" for the security failure that resulted in Abe's demise.(With inputs from agencies)WATCH WION LIVE HEREYou can now write for wionews.com and be a part of the community.",
+     "entail": 0.12165001006550688,
+     "contradict": 0.014052613103547417,
+     "sim": 0.40136817429132643
+    },
+    {
+     "text": "I would like to seek approval at the cabinet meeting in the near future.\"He also said, \"The state funeral of former Prime Minister Abe will be held next month and the G7 Summit in Hiroshima will be held in May next year.",
+     "entail": 0.01762332949521705,
+     "contradict": 0.009174392872803291,
+     "sim": 0.35026840328136516
+    }
+   ]
+  },
+  {
+   "support": 0.9308646895850933,
+   "refute": 0.17613144185038623,
+   "stance": "supports",
+   "quote": "Japan court gives life sentence to man who assassinated Shinzo Abe during 2022 campaign speech",
+   "quoteProb": 0.9684563965837154,
+   "supQuote": "Japan court gives life sentence to man who assassinated Shinzo Abe during 2022 campaign speech",
+   "refQuote": "People offer prayers for former Prime Minister Shinzo Abe at Zojoji temple in Tokyo, Japan, July 8, 2023.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "Japan court gives life sentence to man who assassinated Shinzo Abe during 2022 campaign speech",
+   "url": "https://www.financialexpress.com/world-news/japan-court-gives-life-sentence-to-man-who-assassinated-shinzo-abe-during-2022-campaign-speech/4114312/",
+   "date": "Tue, 20 Jan 2026 21:47:00 GMT",
+   "words": 525,
+   "maxSim": 0.8283258355121901,
+   "allSents": [
+    {
+     "text": "Japan court gives life sentence to man who assassinated Shinzo Abe during 2022 campaign speech",
+     "entail": 0.9684563965837154,
+     "contradict": 0.0014647951789841021,
+     "sim": 0.8283258355121901
+    },
+    {
+     "text": "Abe, one of Japan’s most influential politicians, was serving as a regular lawmaker after leaving the prime minister’s job when he was killed in 2022 while campaigning in the western city of Nara.",
+     "entail": 0.945132380295798,
+     "contradict": 0.00040482072097503235,
+     "sim": 0.6029536972552102
+    },
+    {
+     "text": "(Photo source: AP) A Japanese court sentenced a man who admitted assassinating former Japanese Prime Minister Shinzo Abe to life imprisonment on Wednesday, according to NHK public television.",
+     "entail": 0.7438301006496315,
+     "contradict": 0.009371195053544128,
+     "sim": 0.559861552031249
+    },
+    {
+     "text": "ALSO READ Shooting at a crowded election campaign venue Abe was shot on July 8, 2022, while giving a speech outside a train station in Nara.",
+     "entail": 0.11989717671513611,
+     "contradict": 0.00920768767336449,
+     "sim": 0.542929580348154
+    },
+    {
+     "text": "People offer prayers for former Prime Minister Shinzo Abe at Zojoji temple in Tokyo, Japan, July 8, 2023.",
+     "entail": 0.0007742321807139854,
+     "contradict": 0.7280968349448271,
+     "sim": 0.5157948777786987
+    },
+    {
+     "text": "Tetsuya Yamagami, 45, earlier pleaded guilty to killing Abe in July 2022 during his election campaign speech in the western city of Nara.",
+     "entail": 0.8567440130445667,
+     "contradict": 0.03356335750556595,
+     "sim": 0.4829820266438367
+    },
+    {
+     "text": "Tetsuya Yamagami, 45, earlier pleaded guilty to killing Abe in July 2022 during his election campaign speech in the western city of Nara.",
+     "entail": 0.8567440130445667,
+     "contradict": 0.03356335750556595,
+     "sim": 0.4829820266438367
+    }
+   ]
+  },
+  {
+   "support": 0.8899763835766695,
+   "refute": 0.018621907675124984,
+   "stance": "supports",
+   "quote": "The verdict was delivered on Wednesday, January 21, 2026.Why Was Shinzo Abe Killed?Abe, Japan’s longest-serving prime minister, was shot dead in July 2022 while delivering a campaign speech in the city of Nara.",
+   "quoteProb": 0.9485899085225228,
+   "supQuote": "The verdict was delivered on Wednesday, January 21, 2026.Why Was Shinzo Abe Killed?Abe, Japan’s longest-serving prime minister, was shot dead in July 2022 while delivering a campaign speech in the city of Nara.",
+   "refQuote": "HomeInternationalGunman jailed for life over assassination of former japan pm shinzo abeThe daylight killing forced Japan to confront rare gun violence and triggered scrutiny of alleged ties between conservative politicians and the Unification Church.Yamagami is alleged to have used a homemade gun to shoot Abe during a political campaign event in Nara in 2022.",
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "Gunman Jailed For Life Over Assassination Of Former Japan PM Shinzo Abe",
+   "url": "https://www.outlookindia.com/international/gunman-jailed-for-life-over-assassination-of-former-japan-pm-shinzo-abe",
+   "date": "Wed, 21 Jan 2026 03:56:00 GMT",
+   "words": 395,
+   "maxSim": 0.7791325167951426,
+   "allSents": [
+    {
+     "text": "The verdict was delivered on Wednesday, January 21, 2026.Why Was Shinzo Abe Killed?Abe, Japan’s longest-serving prime minister, was shot dead in July 2022 while delivering a campaign speech in the city of Nara.",
+     "entail": 0.9485899085225228,
+     "contradict": 0.0030468513768555864,
+     "sim": 0.7791325167951426
+    },
+    {
+     "text": "HomeInternationalGunman jailed for life over assassination of former japan pm shinzo abeThe daylight killing forced Japan to confront rare gun violence and triggered scrutiny of alleged ties between conservative politicians and the Unification Church.Yamagami is alleged to have used a homemade gun to shoot Abe during a political campaign event in Nara in 2022.",
+     "entail": 0.09465131288471414,
+     "contradict": 0.03364071996619036,
+     "sim": 0.632364002302697
+    },
+    {
+     "text": "Gunman Jailed For Life Over Assassination Of Former Japan PM Shinzo Abe",
+     "entail": 0.8211969300054971,
+     "contradict": 0.001456029932063275,
+     "sim": 0.6043697850368428
+    }
+   ]
+  },
+  {
+   "support": 0.7536440417397942,
+   "refute": 0.3223538014046833,
+   "stance": "supports",
+   "quote": "Man Who Assassinated Former Japanese PM Shinzo Abe Gets Life Sentence",
+   "quoteProb": 0.8125549582703016,
+   "supQuote": "Man Who Assassinated Former Japanese PM Shinzo Abe Gets Life Sentence",
+   "refQuote": "He added that his goal was to hurt the church, which he hated, and expose its ties with Abe.Tetsuya Yamagami, now 45, was arrested on the spot in July 2022 after fatally firing at Shinzo Abe.Prosecutors demanded life imprisonment for Yamagami, while his lawyers sought a sentence of no more than 20 years, citing his troubles as the child of a church adherent.",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Man Who Assassinated Former Japanese PM Shinzo Abe Gets Life Sentence",
+   "url": "https://www.ndtv.com/world-news/tetsuya-yamagami-man-who-assassinated-former-japanese-pm-shinzo-abe-gets-life-sentence-10796581",
+   "date": "Tue, 20 Jan 2026 20:58:00 GMT",
+   "words": 460,
+   "maxSim": 0.7608217071803705,
+   "allSents": [
+    {
+     "text": "Man Who Assassinated Former Japanese PM Shinzo Abe Gets Life Sentence",
+     "entail": 0.8125549582703016,
+     "contradict": 0.002123889425887722,
+     "sim": 0.7608217071803705
+    },
+    {
+     "text": "It also prompted investigations that ended with the church's Japanese branch being stripped of its tax-exempt religious status and ordered dissolved.The killing has also led to officials working to increase police protection of dignitaries.Abe was shot on July 8, 2022, while giving a speech outside a train station in Nara.",
+     "entail": 0.6312321138720975,
+     "contradict": 0.004163686531157131,
+     "sim": 0.5969837962646308
+    },
+    {
+     "text": "The case has revealed decades of cozy ties between Japan's governing party and a controversial South Korean church.Tetsuya Yamagami, 45, earlier pleaded guilty to killing Abe in July 2022 during his election campaign speech in the western city of Nara.Abe, one of Japan's most influential politicians, was serving as a regular lawmaker after leaving the prime minister's job when he was killed in 2022 while campaigning in the western city of Nara.",
+     "entail": 0.7681067735056581,
+     "contradict": 0.013646548504466047,
+     "sim": 0.5628787549032177
+    },
+    {
+     "text": "He added that his goal was to hurt the church, which he hated, and expose its ties with Abe.Tetsuya Yamagami, now 45, was arrested on the spot in July 2022 after fatally firing at Shinzo Abe.Prosecutors demanded life imprisonment for Yamagami, while his lawyers sought a sentence of no more than 20 years, citing his troubles as the child of a church adherent.",
+     "entail": 0.01242995904681291,
+     "contradict": 0.9494543864707856,
+     "sim": 0.5551213796438719
+    },
+    {
+     "text": "Tokyo: A Japanese court sentenced a man who admitted to assassinating former Japanese Prime Minister Shinzo Abe to life imprisonment on Wednesday, according to NHK public television.",
+     "entail": 0.7153749751516886,
+     "contradict": 0.010682708834202151,
+     "sim": 0.5461782071593845
+    },
+    {
+     "text": "Officials say Abe died almost instantly.Yamagami was captured on the spot.",
+     "entail": 0.5710792268897276,
+     "contradict": 0.011216338976220182,
+     "sim": 0.4828218367552265
+    },
+    {
+     "text": "The Nara District Court confirmed the verdict and sentenced Yamagami to life in prison, as prosecutors requested.Yamagami said he killed Abe after seeing a video message the former leader sent to a group affiliated with the Unification Church.",
+     "entail": 0.15088726946955536,
+     "contradict": 0.02474349598910895,
+     "sim": 0.4569494125043849
+    }
+   ]
+  },
+  {
+   "support": 0.9315555096580175,
+   "refute": 0.0015319123109303488,
+   "stance": "supports",
+   "quote": "July 09, 2022 / 17:35 IST Shinzo Abe, Japan’s longest-serving prime minister, was shot dead on July 8.",
+   "quoteProb": 0.9613634216797458,
+   "supQuote": "July 09, 2022 / 17:35 IST Shinzo Abe, Japan’s longest-serving prime minister, was shot dead on July 8.",
+   "refQuote": "July 09, 2022 / 17:35 IST Shinzo Abe, Japan’s longest-serving prime minister, was shot dead on July 8.",
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Shinzo Abe's assassination, Boris Johnson's impending exit: World news this week in cartoons",
+   "url": "https://www.moneycontrol.com/news/trends/current-affairs-trends/shinzo-abes-assassination-boris-johnsons-impending-exit-world-news-this-week-in-cartoons-8802621.html",
+   "date": "Sat, 09 Jul 2022 05:06:00 GMT",
+   "words": 382,
+   "maxSim": 0.7507722456614346,
+   "allSents": [
+    {
+     "text": "Former Japan Prime Minister Shinzo Abe was assassinated at an election event in Nara city on July 8, sending shockwaves around the world.",
+     "entail": 0.8421317735928326,
+     "contradict": 0.00042819802533093735,
+     "sim": 0.7507722456614346
+    },
+    {
+     "text": "July 09, 2022 / 17:35 IST Shinzo Abe, Japan’s longest-serving prime minister, was shot dead on July 8.",
+     "entail": 0.9613634216797458,
+     "contradict": 0.002032551762649538,
+     "sim": 0.7004086628013312
+    },
+    {
+     "text": "Shinzo Abe's assassination, Boris Johnson's impending exit: World news this week in cartoons",
+     "entail": 0.84603693036951,
+     "contradict": 0.0004713430599204151,
+     "sim": 0.5369837038693392
+    }
+   ]
+  },
+  {
+   "support": 0.5286810739287187,
+   "refute": 0.024293657445616387,
+   "stance": "supports",
+   "quote": "Japan Court To Rule Today In Ex-PM Shinzo Abe Assassination Case",
+   "quoteProb": 0.5490262770596599,
+   "supQuote": "Japan Court To Rule Today In Ex-PM Shinzo Abe Assassination Case",
+   "refQuote": "Tetsuya Yamagami, now 45, was arrested on the spot in July 2022 after fatally firing at Abe with a homemade gun while the former prime minister was delivering a campaign speech in the western city of Nara.",
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Japan Court To Rule Today In Ex-PM Shinzo Abe Assassination Case",
+   "url": "https://www.ndtv.com/world-news/japan-court-to-rule-today-in-ex-pm-shinzo-abe-assassination-case-10795838",
+   "date": "Tue, 20 Jan 2026 16:43:00 GMT",
+   "words": 484,
+   "maxSim": 0.6035025315027535,
+   "allSents": [
+    {
+     "text": "Japan Court To Rule Today In Ex-PM Shinzo Abe Assassination Case",
+     "entail": 0.6331386958106398,
+     "contradict": 0.016257790599777427,
+     "sim": 0.6035025315027535
+    },
+    {
+     "text": "Tokyo: A Japanese court will on Wednesday deliver its verdict on a man accused of fatally shooting former Prime Minister Shinzo Abe, three and a half years after the assassination of the country's longest-serving premier stunned the nation.",
+     "entail": 0.7464048241478807,
+     "contradict": 0.013957999709623714,
+     "sim": 0.519285711040816
+    },
+    {
+     "text": "Tetsuya Yamagami, now 45, was arrested on the spot in July 2022 after fatally firing at Abe with a homemade gun while the former prime minister was delivering a campaign speech in the western city of Nara.",
+     "entail": 0.6317366071106324,
+     "contradict": 0.11830955874019586,
+     "sim": 0.4884817906814495
+    },
+    {
+     "text": "Abe himself served as prime minister for a total of 3,188 days over two separate terms, stepping down in September 2020 citing health reasons.His protegee Sanae Takaichi now leads Japan and the LDP, but the party's grip on power has considerably diminished.Abe's killing also brought to light a deep link between his party and the Unification Church, an organisation many consider a cult.",
+     "entail": 0.000743817691746436,
+     "contradict": 0.015839561431639344,
+     "sim": 0.45761615833391756
+    },
+    {
+     "text": "Abe was 67.Although he was no longer Japan's leader at the time, Abe remained a powerful and binding force within the ruling Liberal Democratic Party.",
+     "entail": 0.00018407482093887244,
+     "contradict": 0.9683005061270419,
+     "sim": 0.4250048901062142
+    },
+    {
+     "text": "A guilty verdict is all but certain after Yamagami admitted to killing Abe in the first court hearing at the Nara District Court in October, and attention is on the severity of the sentence.Prosecutors sought a life sentence last month, calling the act an \"extremely grave incident that is unprecedented in post-war history\".",
+     "entail": 0.07428981825961141,
+     "contradict": 0.01604293691760708,
+     "sim": 0.4056651811472526
+    },
+    {
+     "text": "Yamagami's lawyers, meanwhile, argued that the family's misfortune caused by the donation to the Unification Church should be taken into consideration and limit his prison term to 20 years at most.While Abe was a divisive figure domestically, he was among the few global leaders to have a strong rapport with U.S.",
+     "entail": 0.0005572044779267148,
+     "contradict": 0.7844533906958111,
+     "sim": 0.39701880498798725
+    }
+   ]
+  },
+  {
+   "support": 0.5763602167911022,
+   "refute": 0.003935019619907367,
+   "stance": "supports",
+   "quote": "Shinzo Abe assassination: Shooter checked YouTube on how to make firearms; tested weapon in car, claim reports",
+   "quoteProb": 0.6792599914222947,
+   "supQuote": "Shinzo Abe assassination: Shooter checked YouTube on how to make firearms; tested weapon in car, claim reports",
+   "refQuote": "How Shinzo Abe was shot dead during a campaign speech Tetsuya Yamagami, a 41-year-old resident of Nara City, in western Japan shot Abe while he was delivering a campaign speech on Friday.",
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "Shinzo Abe assassination: Shooter checked YouTube on how to make firearms; tested weapon in car, claim reports",
+   "url": "https://www.indiatvnews.com/news/world/shinzo-abe-assassination-former-japan-prime-minister-shooter-tetsuya-yamagami-checked-youtube-on-how-to-make-firearms-2022-07-11-791238",
+   "date": "Mon, 11 Jul 2022 00:54:00 GMT",
+   "words": 496,
+   "maxSim": 0.6186839438907499,
+   "allSents": [
+    {
+     "text": "How Shinzo Abe was shot dead during a campaign speech Tetsuya Yamagami, a 41-year-old resident of Nara City, in western Japan shot Abe while he was delivering a campaign speech on Friday.",
+     "entail": 0.2939630763018582,
+     "contradict": 0.007244048876890361,
+     "sim": 0.6186839438907499
+    },
+    {
+     "text": "Shinzo Abe assassination: Shooter checked YouTube on how to make firearms; tested weapon in car, claim reports",
+     "entail": 0.8384825417577004,
+     "contradict": 0.000923984727200117,
+     "sim": 0.5835372057949229
+    },
+    {
+     "text": "(With inputs from ANI) Also Read | PM Modi, Joe Biden, PM Anthony Albanese issue joint statement condoling death of Shinzo Abe Read all the Breaking News Live on indiatvnews.com and Get Latest English News & Updates from World",
+     "entail": 0.08975098405755634,
+     "contradict": 0.003160482078607388,
+     "sim": 0.5478902813057996
+    },
+    {
+     "text": "The police said that Abe died from blood loss.",
+     "entail": 0.16978064563818163,
+     "contradict": 0.047112917191359356,
+     "sim": 0.4277920081550031
+    },
+    {
+     "text": "Abe, Japan's longest-serving prime minister, stepped down in 2020 citing health reasons.",
+     "entail": 0.00012638792351493948,
+     "contradict": 0.9788130888363583,
+     "sim": 0.39538562674191985
+    },
+    {
+     "text": "The man denied that he committed the crime because he was opposed to Abe's political beliefs, according to the police.",
+     "entail": 0.0005760169779780956,
+     "contradict": 0.975292730959068,
+     "sim": 0.39012000144406234
+    },
+    {
+     "text": "These are similar to the one used to kill Abe.",
+     "entail": 0.6758071996558371,
+     "contradict": 0.0025055226079052856,
+     "sim": 0.3817329546041708
+    }
+   ]
+  },
+  {
+   "support": 0.7727265450425804,
+   "refute": 0.4527786215916547,
+   "stance": "supports",
+   "quote": "Japan’s former Prime Minister Shinzo Abe was assassinated on July 8, 2022.",
+   "quoteProb": 0.9815358205097566,
+   "supQuote": "Japan’s former Prime Minister Shinzo Abe was assassinated on July 8, 2022.",
+   "refQuote": "Watch | The life and career of Shinzo Abe",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Watch | The life and career of Shinzo Abe",
+   "url": "https://www.thehindu.com/news/international/the-life-and-career-of-shinzo-abe/article65623542.ece",
+   "date": "Thu, 07 Jul 2022 17:00:00 GMT",
+   "words": 142,
+   "maxSim": 0.9274671732357757,
+   "allSents": [
+    {
+     "text": "Japan’s former Prime Minister Shinzo Abe was assassinated on July 8, 2022.",
+     "entail": 0.9815358205097566,
+     "contradict": 0.0003911852680196255,
+     "sim": 0.9274671732357757
+    },
+    {
+     "text": "Watch | The life and career of Shinzo Abe",
+     "entail": 0.0008986151288513187,
+     "contradict": 0.9832265240970898,
+     "sim": 0.6034550841920471
+    },
+    {
+     "text": "The attack was a shock in a country that is one of the world’s safest and with some of the strictest gun control laws anywhere.Here is a look at some key dates in Abe’s life and career.",
+     "entail": 0.011692393536189661,
+     "contradict": 0.026293553443145313,
+     "sim": 0.5036947216163754
+    },
+    {
+     "text": "He was shot during a campaign speech in western Japan and later died of heart failure.Abe was campaigning ahead of July 10 election for the parliament’s upper house.",
+     "entail": 0.29986962715377163,
+     "contradict": 0.005122543487567937,
+     "sim": 0.47075604491985
+    },
+    {
+     "text": "Public broadcaster NHK quoted the suspect as telling police he was dissatisfied with Abe and wanted to kill him.It was the first assassination of a sitting or former Japanese premier since the days of pre-war militarism in the 1930s.",
+     "entail": 0.017370687734554465,
+     "contradict": 0.002048318094195139,
+     "sim": 0.46914563238006224
+    },
+    {
+     "text": "A man opened fire on Abe from behind with an apparently homemade gun as he spoke in Nara.",
+     "entail": 0.01359180883753522,
+     "contradict": 0.006469751332443969,
+     "sim": 0.40713165159239895
+    }
+   ]
+  },
+  {
+   "support": 0.6047107061364977,
+   "refute": 0.0018137855091828329,
+   "stance": "supports",
+   "quote": "Shinzo Abe assassination case: Gunman pleads guilty to Japan ex-PM’s murder",
+   "quoteProb": 0.8062603557920995,
+   "supQuote": "Shinzo Abe assassination case: Gunman pleads guilty to Japan ex-PM’s murder",
+   "refQuote": "Shinzo Abe assassination case: Gunman pleads guilty to Japan ex-PM’s murder",
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Shinzo Abe assassination case: Gunman pleads guilty to Japan ex-PM’s murder",
+   "url": "https://www.thehindu.com/news/international/shinzo-abe-assassination-trial-in-japan-proceedings-against-yamagami/article70211304.ece",
+   "date": "Tue, 28 Oct 2025 10:12:00 GMT",
+   "words": 285,
+   "maxSim": 0.6446193602288328,
+   "allSents": [
+    {
+     "text": "Shinzo Abe assassination case: Gunman pleads guilty to Japan ex-PM’s murder",
+     "entail": 0.8188487273026546,
+     "contradict": 0.0032299718195885232,
+     "sim": 0.6446193602288328
+    },
+    {
+     "text": "Abe for promoting the Unification Church, a religious group against which he held a grudge after his mother donated some 100 million yen ($660,000) to it, domestic media have said.Founded in South Korea in 1954, the Unification Church is famous for its mass weddings and counts Japanese followers as a key source of income.The shooting was followed by revelations that more than a hundred lawmakers of Mr.",
+     "entail": 0.0005606850941480817,
+     "contradict": 0.026094856820327052,
+     "sim": 0.3385510683587889
+    }
+   ]
+  },
+  {
+   "support": 0.8909140431292004,
+   "refute": 0.019845767941029276,
+   "stance": "supports",
+   "quote": "Defence lawyers argued for a lighter sentence, pointing to the lasting harm inflicted on Yamagami’s family by the Unification Church.Shinzo Abe assassination: What happened in NaraAbe was shot on 8 July 2022 while delivering a campaign speech near a railway station in the western city of Nara.",
+   "quoteProb": 0.9575914120040462,
+   "supQuote": "Defence lawyers argued for a lighter sentence, pointing to the lasting harm inflicted on Yamagami’s family by the Unification Church.Shinzo Abe assassination: What happened in NaraAbe was shot on 8 July 2022 while delivering a campaign speech near a railway station in the western city of Nara.",
+   "refQuote": "Public distrust grew, and voters delivered a sharp rebuke at the ballot box, handing seats to opposition parties and stripping the LDP of its parliamentary majority.Shinzo Abe’s legacy and Japan’s political uncertaintyAbe, Japan’s longest-serving prime minister, led the country from 2006 to 2007 and again from 2012 to 2020, stepping down due to health concerns.",
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Japan court hands life sentence to man who killed ex-PM Shinzo Abe",
+   "url": "https://www.livemint.com/news/world/japan-court-hands-life-sentence-to-tetsuya-yamagami-man-who-killed-ex-pm-shinzo-abe-11768971062649.html",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT",
+   "words": 704,
+   "maxSim": 0.6794503981411092,
+   "allSents": [
+    {
+     "text": "Defence lawyers argued for a lighter sentence, pointing to the lasting harm inflicted on Yamagami’s family by the Unification Church.Shinzo Abe assassination: What happened in NaraAbe was shot on 8 July 2022 while delivering a campaign speech near a railway station in the western city of Nara.",
+     "entail": 0.9575914120040462,
+     "contradict": 0.005535625597592918,
+     "sim": 0.6794503981411092
+    },
+    {
+     "text": "Japan court hands life sentence to man who killed ex-PM Shinzo Abe",
+     "entail": 0.8337908367975311,
+     "contradict": 0.0007156332424114125,
+     "sim": 0.5900111959797784
+    },
+    {
+     "text": "Public distrust grew, and voters delivered a sharp rebuke at the ballot box, handing seats to opposition parties and stripping the LDP of its parliamentary majority.Shinzo Abe’s legacy and Japan’s political uncertaintyAbe, Japan’s longest-serving prime minister, led the country from 2006 to 2007 and again from 2012 to 2020, stepping down due to health concerns.",
+     "entail": 0.0005745339392647262,
+     "contradict": 0.11785586079057984,
+     "sim": 0.4832939850250486
+    },
+    {
+     "text": "He said he targeted Abe because he believed the former leader was connected to the sect, which originated in South Korea.A subsequent government investigation found that the organisation had violated Japanese regulations by allegedly pressuring followers to make exorbitant donations.",
+     "entail": 0.0009113341995477998,
+     "contradict": 0.01818286602176782,
+     "sim": 0.44363485422729015
+    },
+    {
+     "text": "Even after leaving office, he remained a dominant and influential political figure.During his tenure, Abe reshaped Japan’s security policy, pushing through major legislation in 2015 that expanded the country’s military role and its ability to support the United States.",
+     "entail": 0.00015020091123183426,
+     "contradict": 0.9242365933214894,
+     "sim": 0.4198545760644541
+    }
+   ]
+  },
+  {
+   "support": 0.5644917912984597,
+   "refute": 0.0038636312195518985,
+   "stance": "supports",
+   "quote": "Japanese Court Sentences Former PM Shinzo Abe's Killer To Life Imprisonment.",
+   "quoteProb": 0.6039158357783742,
+   "supQuote": "Japanese Court Sentences Former PM Shinzo Abe's Killer To Life Imprisonment.",
+   "refQuote": "Tokyo [Japan]: A Japanese court sentenced the killer of former Japanese Prime Minister Shinzo Abe to life in prison, Al Jazeera reported.",
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Japanese Court Sentences Former PM Shinzo Abe's Killer To Life Imprisonment",
+   "url": "https://www.freepressjournal.in/world/japanese-court-sentences-former-pm-shinzo-abes-killer-to-life-imprisonment",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5767070000558767,
+   "allSents": [
+    {
+     "text": "Japanese Court Sentences Former PM Shinzo Abe's Killer To Life Imprisonment.",
+     "entail": 0.7638785519692234,
+     "contradict": 0.005983445434628811,
+     "sim": 0.5767070000558767
+    },
+    {
+     "text": "Tokyo [Japan]: A Japanese court sentenced the killer of former Japanese Prime Minister Shinzo Abe to life in prison, Al Jazeera reported.",
+     "entail": 0.6020908526913736,
+     "contradict": 0.008844934229428624,
+     "sim": 0.559390886861066
+    },
+    {
+     "text": "Tetsuya Yamagami, 45, had admitted to fatally shooting Abe in ...",
+     "entail": 0.8042690953771159,
+     "contradict": 0.0032767265112721078,
+     "sim": 0.476710284573526
+    }
+   ]
+  },
+  {
+   "support": 0.6874866769846865,
+   "refute": 0.16780107467965508,
+   "stance": "supports",
+   "quote": "Japanese Court Sentences Former PM Shinzo Abe's Killer To Life Imprisonment",
+   "quoteProb": 0.6987913975017932,
+   "supQuote": "Japanese Court Sentences Former PM Shinzo Abe's Killer To Life Imprisonment",
+   "refQuote": "Tetsuya Yamagami, 45, had admitted to fatally shooting Abe in 2022, in a crime that shocked the nation.Prosecutors had sought a life sentence for Yamagami, calling the murder \"unprecedented in our post-war history\" and citing the \"extremely serious consequences\" it had on society, as per Al Jazeera.Yamagami's lawyers argued for a maximum punishment of 20 years imprisonment.",
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Japanese Court Sentences Former PM Shinzo Abe's Killer To Life Imprisonment",
+   "url": "https://www.freepressjournal.in/world/japanese-court-sentences-former-pm-shinzo-abes-killer-to-life-imprisonment",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT",
+   "words": 365,
+   "maxSim": 0.6263709157519193,
+   "allSents": [
+    {
+     "text": "There were \"undeniable\" flaws in the security for former Japanese Prime Minister Shinzo Abe, the head of police in the area where the leader was assassinated has admitted, pledging an investigation, as per Al Jazeera.",
+     "entail": 0.7008908250132057,
+     "contradict": 0.014190794889120152,
+     "sim": 0.6263709157519193
+    },
+    {
+     "text": "Japanese Court Sentences Former PM Shinzo Abe's Killer To Life Imprisonment",
+     "entail": 0.8189699920489992,
+     "contradict": 0.0018383893279552254,
+     "sim": 0.5986397444352204
+    },
+    {
+     "text": "Tokyo [Japan]: A Japanese court sentenced the killer of former Japanese Prime Minister Shinzo Abe to life in prison, Al Jazeera reported.",
+     "entail": 0.27513008405776657,
+     "contradict": 0.03430566297832612,
+     "sim": 0.559390886861066
+    },
+    {
+     "text": "The urgent matter is for us to conduct a thorough investigation to clarify what happened,\" Al Jazeera quoted Tomoaki Onizuka, head of the Nara prefectural police, as saying.Japan is considered one of the safest countries in the world and has extremely strict gun laws.Abe, 67, was shot from behind, minutes after he started his speech in Nara.",
+     "entail": 0.013998723544095718,
+     "contradict": 0.11314794008363442,
+     "sim": 0.5057789513100134
+    },
+    {
+     "text": "Tetsuya Yamagami, 45, had admitted to fatally shooting Abe in 2022, in a crime that shocked the nation.Prosecutors had sought a life sentence for Yamagami, calling the murder \"unprecedented in our post-war history\" and citing the \"extremely serious consequences\" it had on society, as per Al Jazeera.Yamagami's lawyers argued for a maximum punishment of 20 years imprisonment.",
+     "entail": 0.1618292179616951,
+     "contradict": 0.7709313162837966,
+     "sim": 0.5028675542270016
+    },
+    {
+     "text": "About The CaseShinzo Abe, who was a popular leader, was on the campaign trail in the western region of Nara when Yamagami opened fire at close range.\"I believe it is undeniable that there were problems with the guarding and safety measures for former prime minister Abe.",
+     "entail": 0.052114388202977605,
+     "contradict": 0.016479680436825135,
+     "sim": 0.499504210111633
+    }
+   ]
+  },
+  {
+   "support": 0.8078047738870632,
+   "refute": 0.009548368302539875,
+   "stance": "supports",
+   "quote": "Shinzo Abe assassination: Lesser-known facts about former Japanese PM",
+   "quoteProb": 0.8265578871022887,
+   "supQuote": "Shinzo Abe assassination: Lesser-known facts about former Japanese PM",
+   "refQuote": "Updated On: 08 July, 2022 06:40 PM IST | Mumbai | Abe, 67, was shot from behind minutes after he started his speech in NaraListen to this article :Shinzo Abe.",
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Mid Day",
+   "title": "Shinzo Abe assassination: Lesser-known facts about former Japanese PM",
+   "url": "https://www.mid-day.com/news/world-news/article/shinzo-abe-assassination-lesser-known-facts-about-former-japanese-pm-23235020",
+   "date": "Sat, 10 Oct 2026 07:00:00 GMT",
+   "words": 134,
+   "maxSim": 0.7291255992626808,
+   "allSents": [
+    {
+     "text": "Shinzo Abe assassination: Lesser-known facts about former Japanese PM",
+     "entail": 0.8265578871022887,
+     "contradict": 0.0007680113116976968,
+     "sim": 0.7291255992626808
+    },
+    {
+     "text": "Updated On: 08 July, 2022 06:40 PM IST | Mumbai | Abe, 67, was shot from behind minutes after he started his speech in NaraListen to this article :Shinzo Abe.",
+     "entail": 0.7515454342413865,
+     "contradict": 0.01173202398194518,
+     "sim": 0.7163521779235105
+    },
+    {
+     "text": "File Pic/AFPFormer Japanese Prime Minister Shinzo Abe passed away after being shot during a campaign speech Friday in western Japan, hospital officials said.",
+     "entail": 0.5095737804461976,
+     "contradict": 0.005957741267125698,
+     "sim": 0.5924830504502063
+    },
+    {
+     "text": "Abe, 67, was shot from behind minutes after he started his speech in Nara.",
+     "entail": 0.4140689984939881,
+     "contradict": 0.004267362899946601,
+     "sim": 0.4906007282824112
+    },
+    {
+     "text": "Tributes pour in from across the world after Abe's untimely demise.Read Next StoryTrending StoriesLatest PhotosLatest VideosLatest Web Stories",
+     "entail": 0.2865393016275404,
+     "contradict": 0.0018022998155938477,
+     "sim": 0.33767791262523394
+    }
+   ]
+  },
+  {
+   "support": 0.441517677437043,
+   "refute": 0.3597260907732972,
+   "stance": "neutral",
+   "quote": "Gunman jailed for life in killing of Japan’s ex-PM Shinzo Abe.",
+   "quoteProb": 0.5866779268593486,
+   "supQuote": "Gunman jailed for life in killing of Japan’s ex-PM Shinzo Abe.",
+   "refQuote": "The gunman charged with killing Japan's former Prime Minister Shinzo Abe was found guilty and jailed for life Wednesday (January 21, 2026), more than three years after the broad-daylight assassination ...",
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Gunman jailed for life in killing of Japan’s ex-PM Shinzo Abe",
+   "url": "https://www.thehindu.com/news/international/gunman-jailed-for-life-in-killing-of-japans-ex-pm-shinzo-abe/article70532167.ece",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5784649321543763,
+   "allSents": [
+    {
+     "text": "The gunman charged with killing Japan's former Prime Minister Shinzo Abe was found guilty and jailed for life Wednesday (January 21, 2026), more than three years after the broad-daylight assassination ...",
+     "entail": 0.007587760488178254,
+     "contradict": 0.907667660698889,
+     "sim": 0.5784649321543763
+    },
+    {
+     "text": "Gunman jailed for life in killing of Japan’s ex-PM Shinzo Abe.",
+     "entail": 0.8265515563628503,
+     "contradict": 0.0013301473720885712,
+     "sim": 0.5484264566681554
+    }
+   ]
+  },
+  {
+   "support": 0.5780562848095564,
+   "refute": 0.012334020156272026,
+   "stance": "supports",
+   "quote": "Japanese Court Sentences Former PM Shinzo Abe's Killer To Life Imprisonment.",
+   "quoteProb": 0.6325275517268615,
+   "supQuote": "Japanese Court Sentences Former PM Shinzo Abe's Killer To Life Imprisonment.",
+   "refQuote": "Tokyo [Japan]: A Japanese court sentenced the killer of former Japanese Prime Minister Shinzo Abe to life in prison, Al Jazeera reported.",
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Japanese Court Sentences Former PM Shinzo Abe's Killer To Life Imprisonment",
+   "url": "https://www.freepressjournal.in/world/japanese-court-sentences-former-pm-shinzo-abes-killer-to-life-imprisonment",
+   "date": "Tue, 20 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5767070000558767,
+   "allSents": [
+    {
+     "text": "Japanese Court Sentences Former PM Shinzo Abe's Killer To Life Imprisonment.",
+     "entail": 0.8000688203034121,
+     "contradict": 0.0029043618131097794,
+     "sim": 0.5767070000558767
+    },
+    {
+     "text": "Tokyo [Japan]: A Japanese court sentenced the killer of former Japanese Prime Minister Shinzo Abe to life in prison, Al Jazeera reported.",
+     "entail": 0.27513008405776657,
+     "contradict": 0.03430566297832612,
+     "sim": 0.559390886861066
+    },
+    {
+     "text": "Tetsuya Yamagami, 45, had admitted to fatally shooting Abe in ...",
+     "entail": 0.8212587613132986,
+     "contradict": 0.0024396408109681614,
+     "sim": 0.476710284573526
+    }
+   ]
+  },
+  {
+   "support": 0.00016578470587647845,
+   "refute": 0.1514056226895252,
+   "stance": "neutral",
+   "quote": "\"Shinzo Abe Had Many Plans For World\": Wife Breaks Down At NDTV Summit.",
+   "quoteProb": 0.2018741635860336,
+   "supQuote": "\"Shinzo Abe Had Many Plans For World\": Wife Breaks Down At NDTV Summit.",
+   "refQuote": "\"Shinzo Abe Had Many Plans For World\": Wife Breaks Down At NDTV Summit.",
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "\"Shinzo Abe Had Many Plans For World\": Wife Breaks Down At NDTV Summit",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYUpsS3lKaVRGdkZtMUxpc2czbVUwNXB4cWdXcGVOVEFYc21rOHc3cDNsTTZSWFJSV0tqNmJ4NERwa19GR3Q2VXk3OHdUSm8tUzJXMmFKSnJLSU9KUWs5UERkZTU4YV8tb1luU3R5UC0ySXZpblNRcU01c2lMcWpyTWFOS1I0anF3eENGbEdqWF90SlctWkExb01ERTUtLTQwVWxIUEExMGlKbDNx0gG0AUFVX3lxTFBzRzAzT2hENFgtZWw1dUtraDlUckJYbEFEeTFnY2c1bWlNQWdoZU1KZVJLYU5vSldRREVXVEpXRmt1eVFFN3BfcWFPR2lkWUF4b0wzVTlLU1R4Z29VVnJ3Wmxjb21HTEZ4T0ZvT0ZzYXo0eU1YVVVadlh0c1I0MXBHckl2YWc5NEZGWmpTUE1veFlCVDMxUVItS2htNlBRTjdoSFBDdFF6ZkpKa3dIVHJqdU83MQ?oc=5",
+   "date": "Thu, 08 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4813277281210221,
+   "allSents": [
+    {
+     "text": "\"Shinzo Abe Had Many Plans For World\": Wife Breaks Down At NDTV Summit.",
+     "entail": 0.0004266650052773729,
+     "contradict": 0.9875182226920022,
+     "sim": 0.4813277281210221
+    }
+   ]
+  },
+  {
+   "support": 0.5081566619272986,
+   "refute": 0.40756598412008005,
+   "stance": "neutral",
+   "quote": "Japan court hands life sentence to man who killed ex-PM Shinzo Abe.",
+   "quoteProb": 0.6769569389173075,
+   "supQuote": "Japan court hands life sentence to man who killed ex-PM Shinzo Abe.",
+   "refQuote": "This photo taken on September 27, 2022 shows people offering their respects to former Japanese prime minister Shinzo Abe outside the Nippon Budokan in Tokyo, ahead of his state funeral later in the ...",
+   "read": false,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Japan court hands life sentence to man who killed ex-PM Shinzo Abe",
+   "url": "https://www.livemint.com/news/world/japan-court-hands-life-sentence-to-tetsuya-yamagami-man-who-killed-ex-pm-shinzo-abe-11768971062649.html",
+   "date": "Fri, 05 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6093401812682067,
+   "allSents": [
+    {
+     "text": "This photo taken on September 27, 2022 shows people offering their respects to former Japanese prime minister Shinzo Abe outside the Nippon Budokan in Tokyo, ahead of his state funeral later in the ...",
+     "entail": 0.001986618203059642,
+     "contradict": 0.8607845279715987,
+     "sim": 0.6093401812682067
+    },
+    {
+     "text": "Japan court hands life sentence to man who killed ex-PM Shinzo Abe.",
+     "entail": 0.8307224115318821,
+     "contradict": 0.0008224727499284928,
+     "sim": 0.5852155248636437
+    }
+   ]
+  },
+  {
+   "support": 0.39375763357903426,
+   "refute": 0.04733621593108649,
+   "stance": "neutral",
+   "quote": "Shinzo Abe’s suspected assassin to undergo psychiatric evaluation: Media",
+   "quoteProb": 0.525010178105379,
+   "supQuote": "Shinzo Abe’s suspected assassin to undergo psychiatric evaluation: Media",
+   "refQuote": "Shinzo Abe’s suspected assassin to undergo psychiatric evaluation: Media",
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Tribune",
+   "title": "Shinzo Abe’s suspected assassin to undergo psychiatric evaluation: Media",
+   "url": "https://www.tribuneindia.com/news/world/shinzo-abes-suspected-assassin-to-undergo-psychiatric-evaluation-media-414976",
+   "date": "Tue, 23 Dec 2025 08:00:00 GMT",
+   "words": 139,
+   "maxSim": 0.6317871422994996,
+   "allSents": [
+    {
+     "text": "Shinzo Abe’s suspected assassin to undergo psychiatric evaluation: Media",
+     "entail": 0.5538296664040431,
+     "contradict": 0.08940338004872041,
+     "sim": 0.6317871422994996
+    }
+   ]
+  },
+  {
+   "support": 0.7704054993783354,
+   "refute": 0.4160563341066004,
+   "stance": "supports",
+   "quote": "Man who assassinated former Japanese PM Shinzo Abe sentenced to life imprisonment",
+   "quoteProb": 0.8324155869102547,
+   "supQuote": "Man who assassinated former Japanese PM Shinzo Abe sentenced to life imprisonment",
+   "refQuote": "People offer prayers for former Prime Minister Shinzo Abe at Zojoji temple in Tokyo, Japan,APUpdated on: 21 Jan 2026, 10:03 am3 min readTOKYO: A Japanese court sentenced a man who admitted assassinating former Japanese Prime Minister Shinzo Abe to life imprisonment on Wednesday.",
+   "read": true,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "Man who assassinated former Japanese PM Shinzo Abe sentenced to life imprisonment",
+   "url": "https://www.newindianexpress.com/world/2026/Jan/21/man-who-assassinated-former-japanese-pm-shinzo-abe-sentenced-to-life-imprisonment",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT",
+   "words": 719,
+   "maxSim": 0.7621191562751919,
+   "allSents": [
+    {
+     "text": "Man who assassinated former Japanese PM Shinzo Abe sentenced to life imprisonment",
+     "entail": 0.8324155869102547,
+     "contradict": 0.0006922659601361823,
+     "sim": 0.7621191562751919
+    },
+    {
+     "text": "The case has revealed decades of cozy ties between Japan’s governing party and a controversial South Korean church.Tetsuya Yamagami, 45, earlier admitted to killing Abe in July 2022 during his election campaign speech in the western city of Nara.Abe, one of Japan’s most influential politicians, was serving as a regular lawmaker after leaving the prime minister's job when he was killed in 2022 while campaigning in the western city of Nara.",
+     "entail": 0.6864749125188329,
+     "contradict": 0.012690786154663786,
+     "sim": 0.5979443664203691
+    },
+    {
+     "text": "People offer prayers for former Prime Minister Shinzo Abe at Zojoji temple in Tokyo, Japan,APUpdated on: 21 Jan 2026, 10:03 am3 min readTOKYO: A Japanese court sentenced a man who admitted assassinating former Japanese Prime Minister Shinzo Abe to life imprisonment on Wednesday.",
+     "entail": 0.0026799716463801124,
+     "contradict": 0.9157667945061544,
+     "sim": 0.5949396009683536
+    },
+    {
+     "text": "Officials say Abe died almost instantly.Yamagami was captured on the spot.",
+     "entail": 0.645007689952207,
+     "contradict": 0.012248597662314734,
+     "sim": 0.4828218367552265
+    },
+    {
+     "text": "The church has since appealed, pending a decision.The killing also led the National Police Agency to increase police protection of dignitaries.Abe was one of Japan's most influential politiciansA political blue blood, Abe was Japan's longest-serving postwar leader, holding power for nine years before stepping down in 2021.",
+     "entail": 0.012954331235413655,
+     "contradict": 0.30375153313393605,
+     "sim": 0.4814185150030812
+    },
+    {
+     "text": "President Donald Trump.Abe is remembered for his arch-conservative views on security and historical issues, and was backed by right-wing groups including the Unification Church.",
+     "entail": 0.0030269163753707754,
+     "contradict": 0.9368065711472447,
+     "sim": 0.3693589098222013
+    },
+    {
+     "text": "He added that his goal was to hurt the church, which he hated, and expose its ties with Abe, investigators have said.Prosecutors demanded life imprisonment for Yamagami, noting the seriousness of the attack and the danger it caused at a crowded campaign venue.",
+     "entail": 0.0008870855086400059,
+     "contradict": 0.724733325961205,
+     "sim": 0.3366135385643436
+    }
+   ]
+  },
+  {
+   "support": 0.8182421792192937,
+   "refute": 0.0008445122674778653,
+   "stance": "supports",
+   "quote": "Man who assassinated former Japanese Prime Minister Shinzo Abe gets life in prison.",
+   "quoteProb": 0.8349838241176553,
+   "supQuote": "Man who assassinated former Japanese Prime Minister Shinzo Abe gets life in prison.",
+   "refQuote": "Man who assassinated former Japanese Prime Minister Shinzo Abe gets life in prison.",
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL.co.uk",
+   "title": "Man who assassinated former Japanese Prime Minister Shinzo Abe gets life in prison",
+   "url": "https://www.aol.co.uk/videos/man-assassinated-former-japanese-prime-103021130.html",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.735754205122052,
+   "allSents": [
+    {
+     "text": "Man who assassinated former Japanese Prime Minister Shinzo Abe gets life in prison.",
+     "entail": 0.8349838241176553,
+     "contradict": 0.0010351836805618188,
+     "sim": 0.735754205122052
+    },
+    {
+     "text": "Abe was serving as a regular lawmaker after leaving the prime minister's job when he was killed in 2022 while campaigning in the western city of Nara.",
+     "entail": 0.9513178871386735,
+     "contradict": 0.000502882224759264,
+     "sim": 0.5825617380032393
+    }
+   ]
+  },
+  {
+   "support": 0.854217388586594,
+   "refute": 0.003302633442739961,
+   "stance": "supports",
+   "quote": "4 appealed the life sentence he received for assassinating former Prime Minister Shinzo Abe in 2022.",
+   "quoteProb": 0.9441409447997252,
+   "supQuote": "4 appealed the life sentence he received for assassinating former Prime Minister Shinzo Abe in 2022.",
+   "refQuote": "4 appealed the life sentence he received for assassinating former Prime Minister Shinzo Abe in 2022.",
+   "read": true,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Asahi Shimbun",
+   "title": "Yamagami appeals life sentence for Abe assassination",
+   "url": "https://www.asahi.com/ajw/articles/16330820",
+   "date": "Wed, 04 Feb 2026 08:00:00 GMT",
+   "words": 395,
+   "maxSim": 0.6628617585427892,
+   "allSents": [
+    {
+     "text": "4 appealed the life sentence he received for assassinating former Prime Minister Shinzo Abe in 2022.",
+     "entail": 0.9441409447997252,
+     "contradict": 0.004893545216153425,
+     "sim": 0.6628617585427892
+    },
+    {
+     "text": "Yamagami, 45, admitted to fatally shooting Abe in July 2022 with a homemade gun, saying he targeted the influential politician over his ties to the church.",
+     "entail": 0.9222990318583036,
+     "contradict": 0.003908012825052263,
+     "sim": 0.5217896201944043
+    },
+    {
+     "text": "Yamagami appeals life sentence for Abe assassination",
+     "entail": 0.7154986510077918,
+     "contradict": 0.007425564319461112,
+     "sim": 0.47258504069952395
+    },
+    {
+     "text": "However, the ruling said the redirection of his murderous intent, from senior members of the Unification Church to Abe, represented “a major leap in logic.”",
+     "entail": 0.018882046590503087,
+     "contradict": 0.019072427754831502,
+     "sim": 0.3446865598461981
+    },
+    {
+     "text": "The ruling found “no fault whatsoever” on the part of Abe and concluded that Yamagami’s upbringing did not have “a significant influence on the commission of the crime.”",
+     "entail": 0.0052301051214180645,
+     "contradict": 0.044539434613219804,
+     "sim": 0.3344132052779649
+    }
+   ]
+  },
+  {
+   "support": 0.7304706099901042,
+   "refute": 0.00033771831353774154,
+   "stance": "supports",
+   "quote": "On this day in 2022, Japan's former prime minister Shinzo Abe was assassinated during a political event..",
+   "quoteProb": 0.9739608133201388,
+   "supQuote": "On this day in 2022, Japan's former prime minister Shinzo Abe was assassinated during a political event..",
+   "refQuote": "On this day in 2022, Japan's former prime minister Shinzo Abe was assassinated during a political event..",
+   "read": false,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Facebook",
+   "title": "On this day in 2022, Japan's former prime minister Shinzo Abe was assassinated during a political event.",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPek5JX3Q3Tm9RNk1KM1FKM05Xb29ha1BFZGlnNzM3SmtycTVWQ1dfR2JGOHpkUVRiZU42RFd2TGc3cENhUFlTT1draHZiSF9yVkF4ekJyaThEb0c0V1ZnenNzeURWZkZJUXZtUEVvd0FkcXhkRHNITEx6S2tpa3dLWmlNREVXZjFNT0NYV0tYWU1OX1d0WTkzbmdIUkdXX1hscEVkcXZJeXR2WTZ4T2VacUZyZnpjQllvZTBDX1NzM1pTcFZfZF9pSmMyc1JBM0RmT0pVbXlieWltdEVR?oc=5",
+   "date": "Tue, 07 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.9240859750778496,
+   "allSents": [
+    {
+     "text": "On this day in 2022, Japan's former prime minister Shinzo Abe was assassinated during a political event..",
+     "entail": 0.9739608133201388,
+     "contradict": 0.0004502910847169887,
+     "sim": 0.9240859750778496
+    }
+   ]
+  },
+  {
+   "support": 0.7612466820354462,
+   "refute": 0.0015150793089601436,
+   "stance": "supports",
+   "quote": "Man who assassinated former Japanese PM Shinzo Abe sentenced to life imprisonment.",
+   "quoteProb": 0.8357337462214506,
+   "supQuote": "Man who assassinated former Japanese PM Shinzo Abe sentenced to life imprisonment.",
+   "refQuote": "TOKYO: A Japanese court sentenced a man who admitted assassinating former Japanese Prime Minister Shinzo Abe to life imprisonment on Wednesday.",
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "Man who assassinated former Japanese PM Shinzo Abe sentenced to life imprisonment",
+   "url": "https://www.newindianexpress.com/world/2026/Jan/21/man-who-assassinated-former-japanese-pm-shinzo-abe-sentenced-to-life-imprisonment",
+   "date": "Tue, 20 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7528517846514428,
+   "allSents": [
+    {
+     "text": "Man who assassinated former Japanese PM Shinzo Abe sentenced to life imprisonment.",
+     "entail": 0.8357337462214506,
+     "contradict": 0.0008284226678292124,
+     "sim": 0.7528517846514428
+    },
+    {
+     "text": "TOKYO: A Japanese court sentenced a man who admitted assassinating former Japanese Prime Minister Shinzo Abe to life imprisonment on Wednesday.",
+     "entail": 0.799525703734321,
+     "contradict": 0.004532890033703932,
+     "sim": 0.5354207256101524
+    }
+   ]
+  },
+  {
+   "support": 0.00008243068729837111,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Fact Check: Japan’s Abe resigned as premier before COVID vaccine rollout, contrary to claims.",
+   "quoteProb": 0.00010990758306449481,
+   "supQuote": "Fact Check: Japan’s Abe resigned as premier before COVID vaccine rollout, contrary to claims.",
+   "refQuote": "Fact Check: Japan’s Abe resigned as premier before COVID vaccine rollout, contrary to claims.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: Japan’s Abe resigned as premier before COVID vaccine rollout, contrary to claims",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWTZkdEJCaHB2OXNPQ1dKYkZaUUFLd2s5YTIzN0xvOGdtMS1ScDFYdVpZekJrNC1ZUVdNeDFCNC1xbzJ0eTk2TTlaUkpOSG90TllGMXNyUzQ4Vlc1eXczME1EYWxOMHpWaUlhU2VYcjZkOG9hMS1IZTNuR3Z0c3RqLTRVeTl6bUN4bFFpYm4zdE5hVVpSRWtBLUpIQnRmNTJuTWR4aHZUQmlKUFRwTmpwc05McWNSa0J6Y2pF?oc=5",
+   "date": "Tue, 10 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.38322944036272755,
+   "allSents": [
+    {
+     "text": "Fact Check: Japan’s Abe resigned as premier before COVID vaccine rollout, contrary to claims.",
+     "entail": 0.0004621880659646975,
+     "contradict": 0.9667824632982331,
+     "sim": 0.38322944036272755
+    }
+   ]
+  },
+  {
+   "support": 0.5189682025250939,
+   "refute": 0.0006612031259579841,
+   "stance": "supports",
+   "quote": "Gunman jailed for life in killing of Japan’s ex-PM Shinzo Abe",
+   "quoteProb": 0.6918843622527937,
+   "supQuote": "Gunman jailed for life in killing of Japan’s ex-PM Shinzo Abe",
+   "refQuote": "Gunman jailed for life in killing of Japan’s ex-PM Shinzo Abe",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Gunman jailed for life in killing of Japan’s ex-PM Shinzo Abe",
+   "url": "https://www.thehindu.com/news/international/gunman-jailed-for-life-in-killing-of-japans-ex-pm-shinzo-abe/article70532167.ece",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT",
+   "words": 634,
+   "maxSim": 0.5938647812485743,
+   "allSents": [
+    {
+     "text": "Gunman jailed for life in killing of Japan’s ex-PM Shinzo Abe",
+     "entail": 0.8240508636645365,
+     "contradict": 0.001521189331639655,
+     "sim": 0.5938647812485743
+    },
+    {
+     "text": "He contested some of the other charges, media reports said.Under Japan's legal system, a trial continues even if a defendant admits guilt.Manabu Kawashima, a logistics worker who was waiting outside court, said he wanted \"to know the truth about Yamagami\".\"What happened to former prime minister Abe was the incident of the century.",
+     "entail": 0.0013649779606615309,
+     "contradict": 0.40090119859349893,
+     "sim": 0.35634022813145755
+    }
+   ]
+  },
+  {
+   "support": 0.4462391501414699,
+   "refute": 0.32224229208014704,
+   "stance": "neutral",
+   "quote": "Gunman jailed for life in killing of Japan’s ex-PM Shinzo Abe.",
+   "quoteProb": 0.5911206375480863,
+   "supQuote": "Gunman jailed for life in killing of Japan’s ex-PM Shinzo Abe.",
+   "refQuote": "The gunman charged with killing Japan's former Prime Minister Shinzo Abe was found guilty and jailed for life Wednesday (January 21, 2026), more than three years after the broad-daylight assassination ...",
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Gunman jailed for life in killing of Japan’s ex-PM Shinzo Abe",
+   "url": "https://www.thehindu.com/news/international/gunman-jailed-for-life-in-killing-of-japans-ex-pm-shinzo-abe/article70532167.ece",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5784649321543763,
+   "allSents": [
+    {
+     "text": "The gunman charged with killing Japan's former Prime Minister Shinzo Abe was found guilty and jailed for life Wednesday (January 21, 2026), more than three years after the broad-daylight assassination ...",
+     "entail": 0.014573256105072346,
+     "contradict": 0.8131709731352696,
+     "sim": 0.5784649321543763
+    },
+    {
+     "text": "Gunman jailed for life in killing of Japan’s ex-PM Shinzo Abe.",
+     "entail": 0.8328107477626425,
+     "contradict": 0.0008837838849958113,
+     "sim": 0.5484264566681554
+    }
+   ]
+  },
+  {
+   "support": 0.07251719101277629,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "4 yrs after PM Abe's assassination, Japan reflects as Unification Church faces dissolution.",
+   "quoteProb": 0.09668958801703506,
+   "supQuote": "4 yrs after PM Abe's assassination, Japan reflects as Unification Church faces dissolution.",
+   "refQuote": "4 yrs after PM Abe's assassination, Japan reflects as Unification Church faces dissolution.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "毎日新聞",
+   "title": "4 yrs after PM Abe's assassination, Japan reflects as Unification Church faces dissolution",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43Y1IySHBRU3NFRzBZUi1WdWx5aEJnblhJZE5iTEVxN1NDZWhrOHlvRURkMUd5Y0tzYi1aQzhXWFBwWXdtOGYzQ2JEb1JVRjlURDBjWUNJaVZ0VWxRd3Y5ZGczRkIyR1hySE5vT2NEaFhuT2M?oc=5",
+   "date": "Thu, 09 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3405752885126334,
+   "allSents": [
+    {
+     "text": "4 yrs after PM Abe's assassination, Japan reflects as Unification Church faces dissolution.",
+     "entail": 0.8340385748686792,
+     "contradict": 0.0006597158039106206,
+     "sim": 0.3405752885126334
+    }
+   ]
+  },
+  {
+   "support": 0.9453362715439729,
+   "refute": 0.0018177031456115989,
+   "stance": "supports",
+   "quote": "Shinzo Abe was killed in 2022 while campaigning in the western city of Nara.",
+   "quoteProb": 0.9872130448644805,
+   "supQuote": "Shinzo Abe was killed in 2022 while campaigning in the western city of Nara.",
+   "refQuote": "Man Who Assassinated Former Japanese PM Shinzo Abe Gets Life Sentence.",
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Man Who Assassinated Former Japanese PM Shinzo Abe Gets Life Sentence",
+   "url": "https://www.ndtv.com/world-news/tetsuya-yamagami-man-who-assassinated-former-japanese-pm-shinzo-abe-gets-life-sentence-10796581",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.8221096755483916,
+   "allSents": [
+    {
+     "text": "Shinzo Abe was killed in 2022 while campaigning in the western city of Nara.",
+     "entail": 0.9872130448644805,
+     "contradict": 0.0006865389314788773,
+     "sim": 0.8221096755483916
+    },
+    {
+     "text": "Man Who Assassinated Former Japanese PM Shinzo Abe Gets Life Sentence.",
+     "entail": 0.8197059515824505,
+     "contradict": 0.002165779921194052,
+     "sim": 0.7383116138669111
+    },
+    {
+     "text": "A Japanese court sentenced a man who admitted to assassinating former Japanese Prime Minister Shinzo Abe to life ...",
+     "entail": 0.8255442307182326,
+     "contradict": 0.0016108951014068339,
+     "sim": 0.564045286037945
+    }
+   ]
+  },
+  {
+   "support": 0.8135616353806265,
+   "refute": 0.00105136111748819,
+   "stance": "supports",
+   "quote": "Man who assassinated former Japanese Prime Minister Shinzo Abe gets life in prison.",
+   "quoteProb": 0.8337057935663399,
+   "supQuote": "Man who assassinated former Japanese Prime Minister Shinzo Abe gets life in prison.",
+   "refQuote": "Man who assassinated former Japanese Prime Minister Shinzo Abe gets life in prison.",
+   "read": false,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL.co.uk",
+   "title": "Man who assassinated former Japanese Prime Minister Shinzo Abe gets life in prison",
+   "url": "https://www.aol.co.uk/videos/man-assassinated-former-japanese-prime-103021130.html",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.735754205122052,
+   "allSents": [
+    {
+     "text": "Man who assassinated former Japanese Prime Minister Shinzo Abe gets life in prison.",
+     "entail": 0.8337057935663399,
+     "contradict": 0.001275365278066328,
+     "sim": 0.735754205122052
+    },
+    {
+     "text": "Abe was serving as a regular lawmaker after leaving the prime minister's job when he was killed in 2022 while campaigning in the western city of Nara.",
+     "entail": 0.9328765039136273,
+     "contradict": 0.0007000699680257171,
+     "sim": 0.5825617380032393
+    }
+   ]
+  },
+  {
+   "support": 0.747721829953115,
+   "refute": 0.0017687398793380222,
+   "stance": "supports",
+   "quote": "Tetsuya Yamagami was found guilty and jailed for life for the 2022 assassination of former Japanese Prime Minister Shinzo Abe, an act prosecutors called unprecedented in post-war Japan.",
+   "quoteProb": 0.781301398546048,
+   "supQuote": "Tetsuya Yamagami was found guilty and jailed for life for the 2022 assassination of former Japanese Prime Minister Shinzo Abe, an act prosecutors called unprecedented in post-war Japan.",
+   "refQuote": "Tetsuya Yamagami was found guilty and jailed for life for the 2022 assassination of former Japanese Prime Minister Shinzo Abe, an act prosecutors called unprecedented in post-war Japan.",
+   "read": false,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "Gunman Jailed For Life Over Assassination Of Former Japan PM Shinzo Abe",
+   "url": "https://www.outlookindia.com/international/gunman-jailed-for-life-over-assassination-of-former-japan-pm-shinzo-abe",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5899865798728783,
+   "allSents": [
+    {
+     "text": "Tetsuya Yamagami was found guilty and jailed for life for the 2022 assassination of former Japanese Prime Minister Shinzo Abe, an act prosecutors called unprecedented in post-war Japan.",
+     "entail": 0.9429936020176926,
+     "contradict": 0.0035300799065870274,
+     "sim": 0.5899865798728783
+    },
+    {
+     "text": "Gunman Jailed For Life Over Assassination Of Former Japan PM Shinzo Abe.",
+     "entail": 0.8147545329759918,
+     "contradict": 0.0020407193877934053,
+     "sim": 0.5779292219877505
+    }
+   ]
+  },
+  {
+   "support": 0.562763130870727,
+   "refute": 0.01288759857561709,
+   "stance": "supports",
+   "quote": "Man who admitted to killing former Japan PM Shinzo Abe jailed for life",
+   "quoteProb": 0.5678608754563502,
+   "supQuote": "Man who admitted to killing former Japan PM Shinzo Abe jailed for life",
+   "refQuote": "Man who admitted to killing former Japan PM Shinzo Abe jailed for life",
+   "read": true,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Man who admitted to killing former Japan PM Shinzo Abe jailed for life",
+   "url": "https://www.hindustantimes.com/world-news/tetsuya-yamagami-who-admitted-to-killing-former-japan-pm-shinzo-abe-jailed-for-life-101768972903753.html",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT",
+   "words": 641,
+   "maxSim": 0.6164092903084758,
+   "allSents": [
+    {
+     "text": "Man who admitted to killing former Japan PM Shinzo Abe jailed for life",
+     "entail": 0.6281462412685628,
+     "contradict": 0.024324766659748878,
+     "sim": 0.6164092903084758
+    },
+    {
+     "text": "The gunman charged with killing Japan's former prime minister Shinzo Abe was found guilty and jailed for life Wednesday, more than three years after the broad-daylight assassination shocked the world.Tetsuya Yamagami, charged with killing former Japanese premier Shinzo Abe, is escorted by police officers as he is taken to prosecutors, at Nara-nishi police station in Nara, western Japan.",
+     "entail": 0.782760988351074,
+     "contradict": 0.00907332304249613,
+     "sim": 0.5447930681797208
+    },
+    {
+     "text": "He contested some of the other charges, media reports said.Under Japan's legal system, a trial continues even if a defendant admits guilt.Manabu Kawashima, a logistics worker who was waiting outside court, said he wanted \"to know the truth about Yamagami\".\"What happened to former prime minister Abe was the incident of the century.",
+     "entail": 0.0015730265294261515,
+     "contradict": 0.34695722506897964,
+     "sim": 0.35634022813145755
+    }
+   ]
+  },
+  {
+   "support": 0.42147359047433797,
+   "refute": 0.29498792012460845,
+   "stance": "neutral",
+   "quote": "Facebook, Twitter remove Shinzo Abe assassination videos.",
+   "quoteProb": 0.5619285508583542,
+   "supQuote": "Facebook, Twitter remove Shinzo Abe assassination videos.",
+   "refQuote": "In this image from a video, Japan’s former Prime Minister Shinzo Abe makes a campaign speech in Nara, western Japan shortly before ...",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Facebook, Twitter remove Shinzo Abe assassination videos",
+   "url": "https://uk.news.yahoo.com/facebook-twitter-remove-abe-assassination-124149321.html",
+   "date": "Thu, 07 Jul 2022 22:41:00 GMT",
+   "words": 0,
+   "maxSim": 0.5814875532532005,
+   "allSents": [
+    {
+     "text": "Facebook, Twitter remove Shinzo Abe assassination videos.",
+     "entail": 0.6986987187441043,
+     "contradict": 0.01042417502109988,
+     "sim": 0.5814875532532005
+    },
+    {
+     "text": "In this image from a video, Japan’s former Prime Minister Shinzo Abe makes a campaign speech in Nara, western Japan shortly before ...",
+     "entail": 0.0001591996259617274,
+     "contradict": 0.9868640260865571,
+     "sim": 0.5389971871564906
+    }
+   ]
+  },
+  {
+   "support": 0.6434624325829272,
+   "refute": 0.0008993158410893169,
+   "stance": "supports",
+   "quote": "Tense Japan holds funeral for assassinated ex-leader Shinzo Abe",
+   "quoteProb": 0.8121165942833835,
+   "supQuote": "Tense Japan holds funeral for assassinated ex-leader Shinzo Abe",
+   "refQuote": "A tense Japan is holding a rare and controversial state funeral for assassinated former prime minister Shinzo Abe, its longest-serving modern leader and one of the most divisive.Tokyo was under maximum security, with angry protests opposing the funeral planned around the capital and nation.",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Irish News",
+   "title": "Tense Japan holds funeral for assassinated ex-leader Shinzo Abe",
+   "url": "https://www.irishnews.com/news/worldnews/2022/09/27/news/tense_japan_holds_funeral_for_assassinated_ex-leader_shinzo_abe-2841306/",
+   "date": "Tue, 27 Sep 2022 00:15:00 GMT",
+   "words": 698,
+   "maxSim": 0.705658349944558,
+   "allSents": [
+    {
+     "text": "Tense Japan holds funeral for assassinated ex-leader Shinzo Abe",
+     "entail": 0.8121165942833835,
+     "contradict": 0.0004269609359926825,
+     "sim": 0.705658349944558
+    },
+    {
+     "text": "A tense Japan is holding a rare and controversial state funeral for assassinated former prime minister Shinzo Abe, its longest-serving modern leader and one of the most divisive.Tokyo was under maximum security, with angry protests opposing the funeral planned around the capital and nation.",
+     "entail": 0.15804890051144577,
+     "contradict": 0.0017294379029384782,
+     "sim": 0.6044942512273939
+    },
+    {
+     "text": "He will meet with his Australian and Indian counterparts separately and host a reception on Tuesday.About 4,300 people, including Japanese lawmakers and foreign and local dignitaries, are attending the funeral.Japanese troops will line the streets around the venue, and 20 of them will act as honour guards outside of Mr Abe’s home as his family leaves for the funeral.",
+     "entail": 0.0015902338714493141,
+     "contradict": 0.035055290677211755,
+     "sim": 0.3571818890157963
+    }
+   ]
+  },
+  {
+   "support": 0.8582896821371573,
+   "refute": 0.0038586109639687617,
+   "stance": "supports",
+   "quote": "28 to murder and other charges in connection with the assassination of former Prime Minister Shinzo Abe in 2022.",
+   "quoteProb": 0.975840708859522,
+   "supQuote": "28 to murder and other charges in connection with the assassination of former Prime Minister Shinzo Abe in 2022.",
+   "refQuote": "Yamagami is accused of murdering Abe with a homemade gun at around 11:30 a.m. on July 8, 2022, in Nara, where the former prime minister was giving a campaign speech in support of a Liberal Democratic Party candidate ahead of an Upper House election.",
+   "read": true,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Asahi Shimbun",
+   "title": "Accused killer of Abe admits to all charges as trial opens in Nara",
+   "url": "https://www.asahi.com/ajw/articles/16120382",
+   "date": "Tue, 28 Oct 2025 10:46:00 GMT",
+   "words": 667,
+   "maxSim": 0.6916437910636534,
+   "allSents": [
+    {
+     "text": "28 to murder and other charges in connection with the assassination of former Prime Minister Shinzo Abe in 2022.",
+     "entail": 0.975840708859522,
+     "contradict": 0.0008387472685985016,
+     "sim": 0.6916437910636534
+    },
+    {
+     "text": "Yamagami is accused of murdering Abe with a homemade gun at around 11:30 a.m. on July 8, 2022, in Nara, where the former prime minister was giving a campaign speech in support of a Liberal Democratic Party candidate ahead of an Upper House election.",
+     "entail": 0.8395414287603108,
+     "contradict": 0.016162402180762554,
+     "sim": 0.5107969953916924
+    },
+    {
+     "text": "Observers are watching whether the trial proceedings can shed light on why Yamagami specifically targeted Abe.",
+     "entail": 0.03842063395612247,
+     "contradict": 0.0831038802791206,
+     "sim": 0.39138400720195254
+    },
+    {
+     "text": "Accused killer of Abe admits to all charges as trial opens in Nara",
+     "entail": 0.036199222609967135,
+     "contradict": 0.02017252226133739,
+     "sim": 0.37513460059853354
+    },
+    {
+     "text": "The suspect said he held a grudge against the church, now formally known as the Family Federation for World Peace and Unification, and targeted Abe because of his perceived close ties to it.",
+     "entail": 0.0005708500004659791,
+     "contradict": 0.033023058001897226,
+     "sim": 0.3352349122793292
+    }
+   ]
+  },
+  {
+   "support": 0.7363992886948708,
+   "refute": 0.0005975878255278031,
+   "stance": "supports",
+   "quote": "In July 2022, former Japanese Prime Minister Shinzo Abe was assassinated during a campaign appearance in Nara.",
+   "quoteProb": 0.9818657182598277,
+   "supQuote": "In July 2022, former Japanese Prime Minister Shinzo Abe was assassinated during a campaign appearance in Nara.",
+   "refQuote": "In July 2022, former Japanese Prime Minister Shinzo Abe was assassinated during a campaign appearance in Nara.",
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Spectacles on MSN",
+   "title": "The man who killed Japan's former prime minister had a motive nobody expected",
+   "url": "https://www.msn.com/en-us/news/other/the-man-who-killed-japans-former-prime-minister-had-a-motive-nobody-expected/vi-AA2hCJNE",
+   "date": "Tue, 17 Nov 2026 06:33:59 GMT",
+   "words": 0,
+   "maxSim": 0.8955775172588858,
+   "allSents": [
+    {
+     "text": "In July 2022, former Japanese Prime Minister Shinzo Abe was assassinated during a campaign appearance in Nara.",
+     "entail": 0.9818657182598277,
+     "contradict": 0.0007967837673704042,
+     "sim": 0.8955775172588858
+    }
+   ]
+  },
+  {
+   "support": 0.6871641253578108,
+   "refute": 0.0004540326140497722,
+   "stance": "supports",
+   "quote": "How the assassination of Shinzo Abe became a political scandal in Japan.",
+   "quoteProb": 0.8369490934211306,
+   "supQuote": "How the assassination of Shinzo Abe became a political scandal in Japan.",
+   "refQuote": "The killing of the former prime minister shocked Japan, and the ensuing scandal has shaken the government, says Justin McCurry in Tokyo On Friday 8 July, Shinzo Abe, Japan’s former prime minister, was ...",
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "How the assassination of Shinzo Abe became a political scandal in Japan",
+   "url": "https://www.theguardian.com/news/audio/2022/oct/03/today-in-focus-podcast-assassination-shinzo-abe-political-scandal-japan",
+   "date": "Sun, 02 Oct 2022 19:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6702202568848071,
+   "allSents": [
+    {
+     "text": "How the assassination of Shinzo Abe became a political scandal in Japan.",
+     "entail": 0.8369490934211306,
+     "contradict": 0.00037962983495154636,
+     "sim": 0.6702202568848071
+    },
+    {
+     "text": "The killing of the former prime minister shocked Japan, and the ensuing scandal has shaken the government, says Justin McCurry in Tokyo On Friday 8 July, Shinzo Abe, Japan’s former prime minister, was ...",
+     "entail": 0.44123710775819674,
+     "contradict": 0.0021847023930520655,
+     "sim": 0.48863605518500675
+    }
+   ]
+  },
+  {
+   "support": 0.818932418926857,
+   "refute": 0.14747503387449895,
+   "stance": "supports",
+   "quote": "World Leaders React to Assassination of Former Japanese Prime Minister Shinzo Abe: 'A Tragedy for Japan'.",
+   "quoteProb": 0.8229627735704784,
+   "supQuote": "World Leaders React to Assassination of Former Japanese Prime Minister Shinzo Abe: 'A Tragedy for Japan'.",
+   "refQuote": "Abe — who served as prime minister of Japan from ...",
+   "read": false,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo UK & Ireland",
+   "title": "World Leaders React to Assassination of Former Japanese Prime Minister Shinzo Abe: 'A Tragedy for Japan'",
+   "url": "https://uk.sports.yahoo.com/news/world-leaders-react-assassination-former-153436790.html",
+   "date": "Fri, 08 Jul 2022 08:34:00 GMT",
+   "words": 0,
+   "maxSim": 0.7367108179248305,
+   "allSents": [
+    {
+     "text": "Current and former world leaders are reacting to the news that former Japanese Prime Minister Shinzo Abe was assassinated on Friday morning local time.",
+     "entail": 0.8068413549959927,
+     "contradict": 0.0015497328386289352,
+     "sim": 0.7367108179248305
+    },
+    {
+     "text": "World Leaders React to Assassination of Former Japanese Prime Minister Shinzo Abe: 'A Tragedy for Japan'.",
+     "entail": 0.8229627735704784,
+     "contradict": 0.0013320191981473623,
+     "sim": 0.6606735113130013
+    },
+    {
+     "text": "Abe — who served as prime minister of Japan from ...",
+     "entail": 0.000860693878084378,
+     "contradict": 0.9147654456142945,
+     "sim": 0.48431707772523813
+    }
+   ]
+  },
+  {
+   "support": 0.7636161788411728,
+   "refute": 0.00043795424595284154,
+   "stance": "supports",
+   "quote": "Killer who shot ex-Japan PM Shinzo Abe dead with homemade shotgun-style weapon in horror assassination jailed for life.",
+   "quoteProb": 0.7716602063272006,
+   "supQuote": "Killer who shot ex-Japan PM Shinzo Abe dead with homemade shotgun-style weapon in horror assassination jailed for life.",
+   "refQuote": "Killer who shot ex-Japan PM Shinzo Abe dead with homemade shotgun-style weapon in horror assassination jailed for life.",
+   "read": false,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Sun",
+   "title": "Killer who shot ex-Japan PM Shinzo Abe dead with homemade shotgun-style weapon in horror assassination jailed for life",
+   "url": "https://www.thesun.co.uk/news/37972626/killer-shot-ex-japan-pm-shinzo-abe-jailed-life/",
+   "date": "Wed, 21 Jan 2026 00:29:00 GMT",
+   "words": 0,
+   "maxSim": 0.6217669652450293,
+   "allSents": [
+    {
+     "text": "Killer who shot ex-Japan PM Shinzo Abe dead with homemade shotgun-style weapon in horror assassination jailed for life.",
+     "entail": 0.8393685536016735,
+     "contradict": 0.0007272527709588054,
+     "sim": 0.6217669652450293
+    },
+    {
+     "text": "THE gunman who assassinated Japan’s ex-Prime Minister Shinzo Abe has been jailed for life three years after the shocking killing.",
+     "entail": 0.8389781887495109,
+     "contradict": 0.00044364681918382116,
+     "sim": 0.6084936381002339
+    },
+    {
+     "text": "Tetsuya Yamagami, 45, executed Abe in broad daylight using a ...",
+     "entail": 0.8317139266964787,
+     "contradict": 0.0011431586620168333,
+     "sim": 0.49465135356247125
+    }
+   ]
+  },
+  {
+   "support": 0.21342263556690524,
+   "refute": 0.2349742580826254,
+   "stance": "neutral",
+   "quote": "The state funeral for Mr Abe, who was assassinated in July, has provoked opposition across the country Danielle Demetriou moved from London to Japan in 2007.",
+   "quoteProb": 0.31222258044564083,
+   "supQuote": "Shinzo Abe proves as divisive in death as he was in life.",
+   "refQuote": "The state funeral for Mr Abe, who was assassinated in July, has provoked opposition across the country Danielle Demetriou moved from London to Japan in 2007.",
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Daily Telegraph",
+   "title": "Shinzo Abe proves as divisive in death as he was in life",
+   "url": "https://www.telegraph.co.uk/world-news/2022/09/27/shinzo-abe-funeral-world-leaders-honour-japans-slain-former/",
+   "date": "Tue, 27 Sep 2022 02:10:00 GMT",
+   "words": 0,
+   "maxSim": 0.6441547871594653,
+   "allSents": [
+    {
+     "text": "Shinzo Abe proves as divisive in death as he was in life.",
+     "entail": 0.2892384045409072,
+     "contradict": 0.004321956761889433,
+     "sim": 0.6441547871594653
+    },
+    {
+     "text": "The state funeral for Mr Abe, who was assassinated in July, has provoked opposition across the country Danielle Demetriou moved from London to Japan in 2007.",
+     "entail": 0.0007620459718188614,
+     "contradict": 0.9927505905289317,
+     "sim": 0.514350761437258
+    }
+   ]
+  },
+  {
+   "support": 0.00021673082793495073,
+   "refute": 0.18119990115338125,
+   "stance": "neutral",
+   "quote": "Brandon Herrera appeared to entertain the idea of politicians being assassinated during a 2022 discussion about the killing of ...",
+   "quoteProb": 0.24159986820450835,
+   "supQuote": "Brandon Herrera appeared to entertain the idea of politicians being assassinated during a 2022 discussion about the killing of ...",
+   "refQuote": "Brandon Herrera appeared to entertain the idea of politicians being assassinated during a 2022 discussion about the killing of ...",
+   "read": false,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "GOP Candidate Appeared To Welcome Political Assassinations",
+   "url": "https://www.yahoo.com/news/politics/articles/gop-candidate-appeared-welcome-political-132731622.html",
+   "date": "Thu, 24 Sep 2026 06:27:00 GMT",
+   "words": 0,
+   "maxSim": 0.4953982308344273,
+   "allSents": [
+    {
+     "text": "Brandon Herrera appeared to entertain the idea of politicians being assassinated during a 2022 discussion about the killing of ...",
+     "entail": 0.0005176149886536754,
+     "contradict": 0.9612952407400214,
+     "sim": 0.4953982308344273
+    }
+   ]
+  },
+  {
+   "support": 0.0062588888578636575,
+   "refute": 0.00932789495818587,
+   "stance": "neutral",
+   "quote": "Public anger at cost of ceremony for former PM and revelations over his party’s ties to religious group A state funeral for Japan’s longest-serving prime minister, Shinzo Abe, has been held in Tokyo ...",
+   "quoteProb": 0.011367521008486314,
+   "supQuote": "State funeral for Shinzo Abe held in Tokyo amid controversy.",
+   "refQuote": "Public anger at cost of ceremony for former PM and revelations over his party’s ties to religious group A state funeral for Japan’s longest-serving prime minister, Shinzo Abe, has been held in Tokyo ...",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "State funeral for Shinzo Abe held in Tokyo amid controversy",
+   "url": "https://www.theguardian.com/world/2022/sep/27/state-funeral-for-shinzo-abe-held-in-tokyo-amid-controversy",
+   "date": "Tue, 27 Sep 2022 15:32:00 GMT",
+   "words": 0,
+   "maxSim": 0.6079836252023574,
+   "allSents": [
+    {
+     "text": "State funeral for Shinzo Abe held in Tokyo amid controversy.",
+     "entail": 0.008183928602929498,
+     "contradict": 0.005121217558971135,
+     "sim": 0.6079836252023574
+    },
+    {
+     "text": "Public anger at cost of ceremony for former PM and revelations over his party’s ties to religious group A state funeral for Japan’s longest-serving prime minister, Shinzo Abe, has been held in Tokyo ...",
+     "entail": 0.0051786686967734705,
+     "contradict": 0.030477866691624732,
+     "sim": 0.531892880727214
+    }
+   ]
+  },
+  {
+   "support": 0.7369737049620831,
+   "refute": 0.0009381516309662165,
+   "stance": "supports",
+   "quote": "Former Japanese Prime Minister Shinzo Abe is assassinated at a campaign rally. https://www.npr.org/2022/07/08/1110440504/former-japan-prime-minister-shinzo-abe-killed",
+   "quoteProb": 0.9826316066161108,
+   "supQuote": "Former Japanese Prime Minister Shinzo Abe is assassinated at a campaign rally. https://www.npr.org/2022/07/08/1110440504/former-japan-prime-minister-shinzo-abe-killed",
+   "refQuote": "Former Japanese Prime Minister Shinzo Abe is assassinated at a campaign rally. https://www.npr.org/2022/07/08/1110440504/former-japan-prime-minister-shinzo-abe-killed",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Former Japanese Prime Minister Shinzo Abe is assassinated at a campaign rally",
+   "url": "https://news.ycombinator.com/item?id=32029317",
+   "date": "2022-07-08T23:30:04Z",
+   "score": 19,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.8412704456703431,
+   "allSents": [
+    {
+     "text": "Former Japanese Prime Minister Shinzo Abe is assassinated at a campaign rally. https://www.npr.org/2022/07/08/1110440504/former-japan-prime-minister-shinzo-abe-killed",
+     "entail": 0.9826316066161108,
+     "contradict": 0.0012508688412882886,
+     "sim": 0.8412704456703431
+    }
+   ]
+  },
+  {
+   "support": 0.7361967461676568,
+   "refute": 0.0006199421206798791,
+   "stance": "supports",
+   "quote": "Japan PM Shinzo Abe Assassinated. https://www.nytimes.com/live/2022/07/08/world/japan-shinzo-abe-shooting",
+   "quoteProb": 0.9815956615568758,
+   "supQuote": "Japan PM Shinzo Abe Assassinated. https://www.nytimes.com/live/2022/07/08/world/japan-shinzo-abe-shooting",
+   "refQuote": "Japan PM Shinzo Abe Assassinated. https://www.nytimes.com/live/2022/07/08/world/japan-shinzo-abe-shooting",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Japan PM Shinzo Abe Assassinated",
+   "url": "https://news.ycombinator.com/item?id=32024771",
+   "date": "2022-07-08T09:26:46Z",
+   "score": 3,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.845046490421319,
+   "allSents": [
+    {
+     "text": "Japan PM Shinzo Abe Assassinated. https://www.nytimes.com/live/2022/07/08/world/japan-shinzo-abe-shooting",
+     "entail": 0.9815956615568758,
+     "contradict": 0.0008265894942398389,
+     "sim": 0.845046490421319
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “AI is not our future”",
+   "url": "https://news.ycombinator.com/item?id=44135793",
+   "date": "2025-05-30T13:00:42Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.9326141150618812,
+   "allSents": [
+    {
+     "text": "Shinzo Abe who was assassinated in 2022???",
+     "entail": 0.981810208764337,
+     "contradict": 0.0011949627950588737,
+     "sim": 0.9326141150618812
+    }
+   ]
+  },
+  {
+   "support": 0.8374956188941577,
+   "refute": 0.010006698057442484,
+   "stance": "supports",
+   "quote": "The gunman who assassinated former Japanese prime minister Shinzo Abe has been sentenced to life in prison.",
+   "quoteProb": 0.8383301289389141,
+   "supQuote": "The gunman who assassinated former Japanese prime minister Shinzo Abe has been sentenced to life in prison.",
+   "refQuote": "Tetsuya Yamagami, 45, fatally shot Mr Abe with a homemade gun in July 2022 while the ...",
+   "read": false,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Man who assassinated Shinzo Abe sentenced to life in prison by Japanese court",
+   "url": "https://www.msn.com/en-au/news/australia/man-who-assassinated-shinzo-abe-sentenced-to-life-in-prison-by-japanese-court/ar-AA1UDafA",
+   "date": "Tue, 20 Jan 2026 20:40:00 GMT",
+   "words": 0,
+   "maxSim": 0.760169298522256,
+   "allSents": [
+    {
+     "text": "Man who assassinated Shinzo Abe sentenced to life in prison by Japanese court.",
+     "entail": 0.8349920887598885,
+     "contradict": 0.0008819579814847769,
+     "sim": 0.760169298522256
+    },
+    {
+     "text": "The gunman who assassinated former Japanese prime minister Shinzo Abe has been sentenced to life in prison.",
+     "entail": 0.8383301289389141,
+     "contradict": 0.00047191425319879806,
+     "sim": 0.6835419306723893
+    },
+    {
+     "text": "Tetsuya Yamagami, 45, fatally shot Mr Abe with a homemade gun in July 2022 while the ...",
+     "entail": 0.9184462127560546,
+     "contradict": 0.02290345886083086,
+     "sim": 0.5909123258899119
+    }
+   ]
+  },
+  {
+   "support": 0.7574419842213874,
+   "refute": 0.001300375441451566,
+   "stance": "supports",
+   "quote": "Shinzo Abe assassination: Man who shot dead Japan’s ex-PM sentenced to life.",
+   "quoteProb": 0.837488076114095,
+   "supQuote": "Shinzo Abe assassination: Man who shot dead Japan’s ex-PM sentenced to life.",
+   "refQuote": "A Japanese court today sentenced the man who shot former Japanese Prime Minister Shinzo Abe to life in prison.",
+   "read": false,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Shinzo Abe assassination: Man who shot dead Japan’s ex-PM sentenced to life",
+   "url": "https://www.msn.com/en-in/news/world/shinzo-abe-assassination-man-who-shot-dead-japan-s-ex-pm-sentenced-to-life/ar-AA1UDaS9",
+   "date": "Tue, 20 Jan 2026 20:57:00 GMT",
+   "words": 0,
+   "maxSim": 0.692941184445069,
+   "allSents": [
+    {
+     "text": "Shinzo Abe assassination: Man who shot dead Japan’s ex-PM sentenced to life.",
+     "entail": 0.837488076114095,
+     "contradict": 0.0005884034878681469,
+     "sim": 0.692941184445069
+    },
+    {
+     "text": "A Japanese court today sentenced the man who shot former Japanese Prime Minister Shinzo Abe to life in prison.",
+     "entail": 0.7741995926169183,
+     "contradict": 0.004098072260076709,
+     "sim": 0.5338625591084896
+    }
+   ]
+  },
+  {
+   "support": 0.9059743986576314,
+   "refute": 0.0022175795574815257,
+   "stance": "supports",
+   "quote": "Tokyo man gets life term for 2022 assassination of ex-Japanese prime minister Shinzo Abe.",
+   "quoteProb": 0.9699891458865361,
+   "supQuote": "Tokyo man gets life term for 2022 assassination of ex-Japanese prime minister Shinzo Abe.",
+   "refQuote": "Tokyo man gets life term for 2022 assassination of ex-Japanese prime minister Shinzo Abe.",
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Tokyo man gets life term for 2022 assassination of ex-Japanese prime minister Shinzo Abe",
+   "url": "https://www.msn.com/en-in/news/world/tokyo-man-gets-life-term-for-2022-assassination-of-ex-japanese-prime-minister-shinzo-abe/ar-AA1UCYb9",
+   "date": "Tue, 20 Jan 2026 21:36:00 GMT",
+   "words": 0,
+   "maxSim": 0.7368482584143359,
+   "allSents": [
+    {
+     "text": "Tokyo man gets life term for 2022 assassination of ex-Japanese prime minister Shinzo Abe.",
+     "entail": 0.9699891458865361,
+     "contradict": 0.0024483480090999646,
+     "sim": 0.7368482584143359
+    },
+    {
+     "text": "Tetsuya Yamagami, 45, who shot dead Japan's longest-serving prime minister Shinzo Abe with a homemade gun at a campaign rally in 2022, was sentenced to life imprisonment on Wednesday.",
+     "entail": 0.9604615685718243,
+     "contradict": 0.003264668189646363,
+     "sim": 0.5601619503749412
+    }
+   ]
+  },
+  {
+   "support": 0.8231215103420502,
+   "refute": 0.0295388229766462,
+   "stance": "supports",
+   "quote": "Abe, one of Japan's most influential politicians, was serving as a regular lawmaker after leaving the prime minister's job when he was killed in 2022 while campaigning in the western city of Nara.",
+   "quoteProb": 0.8329095307275838,
+   "supQuote": "Abe, one of Japan's most influential politicians, was serving as a regular lawmaker after leaving the prime minister's job when he was killed in 2022 while campaigning in the western city of Nara.",
+   "refQuote": "Tetsuya Yamagami, 45, gets life in prison By Newser Editors and Wire Services Posted Jan 21, 2026 1:00 AM CST A Japanese court sentenced a man who admitted assassinating former Japanese Prime Minister Shinzo Abe to life imprisonment on Wednesday, according to NHK public television.",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "newser",
+   "title": "Man Who Assassinated Shinzo Abe Sentenced",
+   "url": "https://www.newser.com/story/382303/shinzo-abes-killer-sentenced.html",
+   "date": "Tue, 20 Jan 2026 23:00:00 GMT",
+   "words": 357,
+   "maxSim": 0.8220758597632003,
+   "allSents": [
+    {
+     "text": "Man Who Assassinated Shinzo Abe Sentenced",
+     "entail": 0.7937574491854492,
+     "contradict": 0.0018410619452146355,
+     "sim": 0.8220758597632003
+    },
+    {
+     "text": "Abe, one of Japan's most influential politicians, was serving as a regular lawmaker after leaving the prime minister's job when he was killed in 2022 while campaigning in the western city of Nara.",
+     "entail": 0.9500516902449556,
+     "contradict": 0.0003660949641816461,
+     "sim": 0.6068447103962217
+    },
+    {
+     "text": "Tetsuya Yamagami, 45, gets life in prison By Newser Editors and Wire Services Posted Jan 21, 2026 1:00 AM CST A Japanese court sentenced a man who admitted assassinating former Japanese Prime Minister Shinzo Abe to life imprisonment on Wednesday, according to NHK public television.",
+     "entail": 0.007485799048951614,
+     "contradict": 0.15279753057134018,
+     "sim": 0.4937367915238439
+    },
+    {
+     "text": "Tetsuya Yamagami, 45, earlier pleaded guilty to killing Abe in July 2022 during his election campaign speech in the western city of Nara.",
+     "entail": 0.8176592205226924,
+     "contradict": 0.026137434573094753,
+     "sim": 0.4829820266438367
+    },
+    {
+     "text": "Yamagami said he killed Abe after seeing a video message the former leader sent to a group affiliated with the Unification Church.",
+     "entail": 0.5595135534825432,
+     "contradict": 0.004268319156697975,
+     "sim": 0.432992315535913
+    }
+   ]
+  },
+  {
+   "support": 0.00006927579772441451,
+   "refute": 0.2535297848066419,
+   "stance": "neutral",
+   "quote": "Fake Shinzo Abe Tweet Dredges Up Baseless Clinton Conspiracy Theory.",
+   "quoteProb": 0.3380397130755225,
+   "supQuote": "Fake Shinzo Abe Tweet Dredges Up Baseless Clinton Conspiracy Theory.",
+   "refQuote": "Fake Shinzo Abe Tweet Dredges Up Baseless Clinton Conspiracy Theory.",
+   "read": false,
+   "aid": "A53",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Fake Shinzo Abe Tweet Dredges Up Baseless Clinton Conspiracy Theory",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV0xGZmZkSllDd0dPRVFhempUZXZkZHdnd0JuMUo2MUgtYzAyejg0ak13VkZ1bDNUWTFRNlJ3d25vbEV3dVlRYzhKQmJlZmwzbUxBYWdBQkhTOWhaN09hMjd0QVJhaUJ1bUd3WS1iang1RHNjOFRkb1dPMWF6V2o2Q1otMl9Hby1URHcxNkJlVlpzXzdWYzBUTWZVS3NPWTNuWXBKOQ?oc=5",
+   "date": "Thu, 14 Jul 2022 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5222320452754452,
+   "allSents": [
+    {
+     "text": "Fake Shinzo Abe Tweet Dredges Up Baseless Clinton Conspiracy Theory.",
+     "entail": 0.00024245457463659213,
+     "contradict": 0.9919777467957451,
+     "sim": 0.5222320452754452
+    }
+   ]
+  },
+  {
+   "support": 0.09442606114252605,
+   "refute": 0.017696039546835896,
+   "stance": "neutral",
+   "quote": "Photos show Japanese video game designer, not 'suspect in Shinzo Abe killing'.",
+   "quoteProb": 0.1259014148567014,
+   "supQuote": "Photos show Japanese video game designer, not 'suspect in Shinzo Abe killing'.",
+   "refQuote": "Photos show Japanese video game designer, not 'suspect in Shinzo Abe killing'.",
+   "read": false,
+   "aid": "A55",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Photos show Japanese video game designer, not 'suspect in Shinzo Abe killing'",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xLU9MYm02UFpEYi1LMlVYYWQ5cVJVZXZFY2hTQkhvUE11SExiczZHMFpVV3E0WFVqNU5lUVZXcDlOMDg4cW1BWUhWZnlaWlJyOVk5UWRnQVU?oc=5",
+   "date": "Wed, 13 Jul 2022 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5008331389187369,
+   "allSents": [
+    {
+     "text": "Photos show Japanese video game designer, not 'suspect in Shinzo Abe killing'.",
+     "entail": 0.21941346650801336,
+     "contradict": 0.08756824136014835,
+     "sim": 0.5008331389187369
+    }
+   ]
+  },
+  {
+   "support": 0.21989231634243783,
+   "refute": 0.06999624014525092,
+   "stance": "neutral",
+   "quote": "The $3,755 driver was one of three clubs Abe, who was assassinated July 8 of last year, presented to Trump, along with another $3,040 driver and a $460 putter.",
+   "quoteProb": 0.2907110197111465,
+   "supQuote": "The $3,755 driver was one of three clubs Abe, who was assassinated July 8 of last year, presented to Trump, along with another $3,040 driver and a $460 putter.",
+   "refQuote": "Driver given to me by my friend & former Prime Minister of Japan, Shinzo Abe,” Trump, 76, announced on his Truth Social platform.",
+   "read": true,
+   "aid": "A38",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "New York Post",
+   "title": "Trump says he found Shinzo Abe’s golden golf club, will return it",
+   "url": "https://nypost.com/2023/04/10/trump-says-he-found-shinzo-abes-gold-golf-club-in-locker/",
+   "date": "Tue, 02 Jul 2019 21:53:10 GMT",
+   "words": 634,
+   "maxSim": 0.4495277197422509,
+   "allSents": [
+    {
+     "text": "Driver given to me by my friend & former Prime Minister of Japan, Shinzo Abe,” Trump, 76, announced on his Truth Social platform.",
+     "entail": 0.0004073126189658372,
+     "contradict": 0.9110208241454057,
+     "sim": 0.4495277197422509
+    },
+    {
+     "text": "Trump says he found Shinzo Abe’s golden golf club, will return it",
+     "entail": 0.02055308069211478,
+     "contradict": 0.49676102902652775,
+     "sim": 0.4266317308678518
+    },
+    {
+     "text": "The $3,755 driver was one of three clubs Abe, who was assassinated July 8 of last year, presented to Trump, along with another $3,040 driver and a $460 putter.",
+     "entail": 0.8149532159553674,
+     "contradict": 0.002282502112236756,
+     "sim": 0.42485239018244914
+    },
+    {
+     "text": "Former President Donald Trump found a golden golf club given to him by the late Japanese Prime Minister Shinzo Abe.",
+     "entail": 0.003650406514539548,
+     "contradict": 0.18113477500711905,
+     "sim": 0.3787799677656888
+    }
+   ]
+  },
+  {
+   "support": 0.06470912672243628,
+   "refute": 0.004318136059064452,
+   "stance": "neutral",
+   "quote": "No, Shinzo Abe Didn't Tweet This About Hillary Clinton Before His Death.",
+   "quoteProb": 0.08627883562991505,
+   "supQuote": "No, Shinzo Abe Didn't Tweet This About Hillary Clinton Before His Death.",
+   "refQuote": "No, Shinzo Abe Didn't Tweet This About Hillary Clinton Before His Death.",
+   "read": false,
+   "aid": "A47",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes.com",
+   "title": "No, Shinzo Abe Didn't Tweet This About Hillary Clinton Before His Death",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wXy1ZemhYV1NTNS1vQ0laMloyN0hWN1M0OUxwQWdHdXJpVTVGN3AxMWdKaFhLbnpzWmVlMXVxM05wX3NqbTh1dWpkbEVnOEdNdmpVNGVlQTNXQ1U5eFJwSWdpN2dmQmFYcFlqWVY3dVJHandmekE?oc=5",
+   "date": "Mon, 11 Jul 2022 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5867508691737591,
+   "allSents": [
+    {
+     "text": "No, Shinzo Abe Didn't Tweet This About Hillary Clinton Before His Death.",
+     "entail": 0.10530950632331573,
+     "contradict": 0.010358293376125875,
+     "sim": 0.5867508691737591
+    }
+   ]
+  },
+  {
+   "support": 0.027729021982234144,
+   "refute": 0.17829716426817083,
+   "stance": "neutral",
+   "quote": "8 de julio de 2022.Asesinato del ex primer ministro Shinzo Abe #efemérides #julio #shinzoabe",
+   "quoteProb": 0.17834415617398436,
+   "supQuote": "@Hchistoria: 8 de julio de 2022.Asesinato del ex primer ministro Shinzo Abe #efemérides #julio #shinzo….",
+   "refQuote": "8 de julio de 2022.Asesinato del ex primer ministro Shinzo Abe #efemérides #julio #shinzoabe",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@Hchistoria: 8 de julio de 2022.Asesinato del ex primer ministro Shinzo Abe #efemérides #julio #shinzo…",
+   "url": "https://mastodon.social/@Hchistoria/116884844229594925",
+   "date": "2026-07-08T14:33:02.708Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.535477946525241,
+   "allSents": [
+    {
+     "text": "@Hchistoria: 8 de julio de 2022.Asesinato del ex primer ministro Shinzo Abe #efemérides #julio #shinzo….",
+     "entail": 0.0451207022271288,
+     "contradict": 0.46283171959190234,
+     "sim": 0.535477946525241
+    },
+    {
+     "text": "8 de julio de 2022.Asesinato del ex primer ministro Shinzo Abe #efemérides #julio #shinzoabe",
+     "entail": 0.03368792096272903,
+     "contradict": 0.6208176104916003,
+     "sim": 0.5061819090631599
+    }
+   ]
+  },
+  {
+   "support": 0.27501844086251953,
+   "refute": 0.010341256675192891,
+   "stance": "neutral",
+   "quote": "Increased forest fires, covid, January 6, Shinzo Abe getting assassinated, and Ukraine will probably be mentioned.",
+   "quoteProb": 0.3666912544833594,
+   "supQuote": "Increased forest fires, covid, January 6, Shinzo Abe getting assassinated, and Ukraine will probably be mentioned.",
+   "refQuote": "Increased forest fires, covid, January 6, Shinzo Abe getting assassinated, and Ukraine will probably be mentioned.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!bikinibottomtwitter",
+   "title": "Comment in !bikinibottomtwitter",
+   "url": "https://feddit.de/comment/5308716",
+   "date": "2023-12-01T10:22:40.603520Z",
+   "score": 29,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.535096516920211,
+   "allSents": [
+    {
+     "text": "Increased forest fires, covid, January 6, Shinzo Abe getting assassinated, and Ukraine will probably be mentioned.",
+     "entail": 0.5459116993755102,
+     "contradict": 0.03593942528204157,
+     "sim": 0.535096516920211
+    }
+   ]
+  },
+  {
+   "support": 0.7926125774747377,
+   "refute": 0.2734858633366271,
+   "stance": "supports",
+   "quote": "“Shinzo Abe: Japan ex-leader assassinated while giving speech.”",
+   "quoteProb": 0.8141611018986076,
+   "supQuote": "“Shinzo Abe: Japan ex-leader assassinated while giving speech.”",
+   "refQuote": "Fake Shinzo Abe Tweet Dredges Up Baseless Clinton Conspiracy ...",
+   "read": true,
+   "aid": "A52",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FactCheck.org",
+   "title": "Fake Shinzo Abe Tweet Dredges Up Baseless Clinton Conspiracy ...",
+   "url": "https://www.factcheck.org/2022/07/fake-shinzo-abe-tweet-dredges-up-baseless-clinton-conspiracy-theory/",
+   "date": "2022-07-13T00:00:00Z",
+   "words": 692,
+   "maxSim": 0.7405730202348536,
+   "rating": "False",
+   "claimText": "Former Japanese Prime Minister Shinzo Abe tweeted before his death: \"I have information that will lead to the arrest of Hillary Clinton.\"",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "“Shinzo Abe: Japan ex-leader assassinated while giving speech.”",
+     "entail": 0.8141611018986076,
+     "contradict": 0.0032177437927375474,
+     "sim": 0.7405730202348536
+    },
+    {
+     "text": "Full Story Former Japanese Prime Minister Shinzo Abe was assassinated on July 8, and almost immediately, misinformation about who was responsible started circulating on social media in Japan and elsewhere.",
+     "entail": 0.841686316030303,
+     "contradict": 0.0003382213517525567,
+     "sim": 0.7301137808323139
+    },
+    {
+     "text": "“Fabricated tweet circulates after Shinzo Abe assassination.”",
+     "entail": 0.8281089214233023,
+     "contradict": 0.0012477148733252218,
+     "sim": 0.6076750471824167
+    },
+    {
+     "text": "Fake Shinzo Abe Tweet Dredges Up Baseless Clinton Conspiracy ...",
+     "entail": 0.0005437431672897347,
+     "contradict": 0.9862460982239432,
+     "sim": 0.5305799264413835
+    },
+    {
+     "text": "Quick Take Internet trolls have used the death of former Japanese Prime Minister Shinzo Abe, and a fake tweet purportedly from Abe, to promote a long-standing, unfounded conspiracy theory that the Clintons are responsible for the deaths of multiple people.",
+     "entail": 0.44090933530730086,
+     "contradict": 0.009199898295653968,
+     "sim": 0.50421951526178
+    },
+    {
+     "text": "“Shinzo Abe killing: Hideo Kojima threatens to sue over false posts.”",
+     "entail": 0.7948434967060978,
+     "contradict": 0.0121576480228915,
+     "sim": 0.5027440486797186
+    },
+    {
+     "text": "I don’t see it on his Twitter” and “Did Shinzo Abe tweet this???”",
+     "entail": 0.0013220278577547552,
+     "contradict": 0.9326589598623034,
+     "sim": 0.49846886795541634
+    }
+   ],
+   "fcSim": 0.5124983404584662,
+   "fcLink": {
+    "fwd": 0.0006862870703114959,
+    "back": 0.0004974700565784625
+   }
+  },
+  {
+   "support": 0.6833905111746481,
+   "refute": 0.02458700041315779,
+   "stance": "supports",
+   "quote": "On July 8, Japan’s former prime minister, Shinzo Abe, died after being shot at a campaign event in the city of Nara.",
+   "quoteProb": 0.7413864320419802,
+   "supQuote": "On July 8, Japan’s former prime minister, Shinzo Abe, died after being shot at a campaign event in the city of Nara.",
+   "refQuote": "A vehicle carrying the body of the late former Japanese Prime Minister Shinzo Abe leaves Zojoji Temple in Tokyo, Japan, after his funeral on July 12, 2022.",
+   "read": true,
+   "aid": "A54",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "VOA",
+   "title": "Russian Pundit Falsely Claims U.S. had Japan's Abe Killed",
+   "url": "https://www.voanews.com/a/fact-check-russian-pundit-falsely-claims-us-had-japans-abe-killed/6743418.html",
+   "date": "2022-07-12T15:49:14Z",
+   "words": 1414,
+   "maxSim": 0.637798243713571,
+   "rating": "False",
+   "claimText": "“What is happening now is a political assassination, sewn with white thread, actually carried out by the hands of the Americans, to show, most importantly, to other leaders, who is next.”",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "On July 8, Japan’s former prime minister, Shinzo Abe, died after being shot at a campaign event in the city of Nara.",
+     "entail": 0.7681663716248276,
+     "contradict": 0.0014175484938619882,
+     "sim": 0.637798243713571
+    },
+    {
+     "text": "The website of Kremlin-friendly Tsargrad TV also released an article on July 8 titled, \"Execution of Shinzo Abe: US involvement – one of the first versions.\"",
+     "entail": 0.6386254391271937,
+     "contradict": 0.00949383426263073,
+     "sim": 0.5791792357098983
+    },
+    {
+     "text": "That highly speculative article questions \"the role of the United States in the tragedy,\" and asks, \"What political actions by Shinzo Abe could have angered the suspect?\"",
+     "entail": 0.018547048943696347,
+     "contradict": 0.01436215264319688,
+     "sim": 0.5695386370249813
+    },
+    {
+     "text": "A vehicle carrying the body of the late former Japanese Prime Minister Shinzo Abe leaves Zojoji Temple in Tokyo, Japan, after his funeral on July 12, 2022.",
+     "entail": 0.02390509472423074,
+     "contradict": 0.08107309610295077,
+     "sim": 0.5242943647174934
+    },
+    {
+     "text": "(Issei Kato/Reuters) Since Abe’s death, more has become known about what inspired the killing.",
+     "entail": 0.49042351217905644,
+     "contradict": 0.011379170822391864,
+     "sim": 0.47444584392541744
+    },
+    {
+     "text": "President Joe Biden called Abe’s murder “a tragedy for Japan and for all who knew him.”",
+     "entail": 0.7575619130759171,
+     "contradict": 0.001393021626350127,
+     "sim": 0.4705254658136335
+    },
+    {
+     "text": "Russian Pundit Falsely Claims U.S. had Japan's Abe Killed",
+     "entail": 0.05326630864779869,
+     "contradict": 0.08330168449336882,
+     "sim": 0.4696748578344311
+    }
+   ],
+   "fcSim": 0.21068537387524944,
+   "fcLink": {
+    "fwd": 0.00041084701861307066,
+    "back": 0.0016202445622719782
+   }
+  },
+  {
+   "support": 0.4492771423423536,
+   "refute": 0.3422468107919834,
+   "stance": "neutral",
+   "quote": "Fact Check Shortly after former Japanese Prime Minister Shinzo Abe was assassinated on July 8, 2022, he became the target of a hackneyed conspiracy-theory meme.",
+   "quoteProb": 0.5865606706145622,
+   "supQuote": "Fact Check Shortly after former Japanese Prime Minister Shinzo Abe was assassinated on July 8, 2022, he became the target of a hackneyed conspiracy-theory meme.",
+   "refQuote": "No, Shinzo Abe Didn't Tweet This About Hillary Clinton Before His ...",
+   "read": true,
+   "aid": "A34",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes.com",
+   "title": "No, Shinzo Abe Didn't Tweet This About Hillary Clinton Before His ...",
+   "url": "https://www.snopes.com/fact-check/shinzo-abe-tweet-hillary-clinton/",
+   "date": "2022-07-11T07:24:09Z",
+   "words": 285,
+   "maxSim": 0.8221917098916541,
+   "rating": "False",
+   "claimText": "Before his death on July 8, 2022, former Japanese Prime Minister Shinzo Abe tweeted he had evidence that would \"lead to the arrest of Hillary Clinton.\"",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Fact Check Shortly after former Japanese Prime Minister Shinzo Abe was assassinated on July 8, 2022, he became the target of a hackneyed conspiracy-theory meme.",
+     "entail": 0.9776011176909369,
+     "contradict": 0.0014555971304391956,
+     "sim": 0.8221917098916541
+    },
+    {
+     "text": "Claim: Before his death on July 8, 2022, former Japanese Prime Minister Shinzo Abe tweeted he had evidence that would \"lead to the arrest of Hillary Clinton.\"",
+     "entail": 0.020026654808002885,
+     "contradict": 0.18789516472083373,
+     "sim": 0.6337938967454653
+    },
+    {
+     "text": "Abe was assassinated while delivering a speech in the Japanese city of Nara.",
+     "entail": 0.04670232745422672,
+     "contradict": 0.0005796051261459998,
+     "sim": 0.5804848462176406
+    },
+    {
+     "text": "No, Shinzo Abe Didn't Tweet This About Hillary Clinton Before His ...",
+     "entail": 0.0011557033743181625,
+     "contradict": 0.8438420455125729,
+     "sim": 0.5663644116318849
+    },
+    {
+     "text": "Supreme Court Justice Ruth Bader Ginsburg and Halyna Hutchins, a cinematographer killed by a prop gun misfire shot by actor Alec Baldwin, made the same claim — verbatim — after their deaths.Also, the Twitter handle shown in the image above (@ShinzoAbe) was not the handle for Abe's official Twitter account (@AbeShinzo).",
+     "entail": 0.0604284009724581,
+     "contradict": 0.07062103714526884,
+     "sim": 0.41169965506192746
+    },
+    {
+     "text": "In the days after Abe's death, this fake screenshot was shared on social media: The text of the fake tweet read, \"I have information that will lead to the arrest of Hillary Clinton.\"",
+     "entail": 0.11746836463758133,
+     "contradict": 0.014319433268381197,
+     "sim": 0.3401785361566742
+    }
+   ],
+   "fcSim": 0.6647308494254147,
+   "fcLink": {
+    "fwd": 0.017175052403521216,
+    "back": 0.0006566005884369694
+   }
+  },
+  {
+   "support": 0.6510922774592574,
+   "refute": 0.12429207909068378,
+   "stance": "supports",
+   "quote": "Authorities in Japan are working to piece together how and why a gunman assassinated former Prime Minister Shinzo Abe using a homemade firearm on July 8.",
+   "quoteProb": 0.7191113895954189,
+   "supQuote": "Authorities in Japan are working to piece together how and why a gunman assassinated former Prime Minister Shinzo Abe using a homemade firearm on July 8.",
+   "refQuote": "No evidence Shinzo Abe was assassinated over his response to ...",
+   "read": true,
+   "aid": "A10",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "No evidence Shinzo Abe was assassinated over his response to ...",
+   "url": "https://politifact.com/factchecks/2022/jul/11/instagram-posts/no-evidence-shinzo-abe-was-assassinated-over-his-r/",
+   "date": "2022-07-10T00:00:00Z",
+   "words": 793,
+   "maxSim": 0.7030999781270579,
+   "rating": "False",
+   "claimText": "Shinzo Abe was assassinated because he “didn’t mandate vaccines, sent 1.6 million doses back and gave citizens ivermectin.”",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "No evidence Shinzo Abe was assassinated over his response to ...",
+     "entail": 0.19266676363994345,
+     "contradict": 0.16546958761818004,
+     "sim": 0.7030999781270579
+    },
+    {
+     "text": "Authorities in Japan are working to piece together how and why a gunman assassinated former Prime Minister Shinzo Abe using a homemade firearm on July 8.",
+     "entail": 0.813413661220557,
+     "contradict": 0.0011551445792775984,
+     "sim": 0.6094231119510927
+    },
+    {
+     "text": "Our ruling An Instagram post claimed that Abe was assassinated because he “didn’t mandate vaccines, sent 1.6 million doses back and gave citizens ivermectin.”",
+     "entail": 0.7016575111558331,
+     "contradict": 0.005017027834577535,
+     "sim": 0.5229894597864873
+    },
+    {
+     "text": "There is no evidence that Abe was killed for this reason; the investigation into his assassination continues, but police have said the shooter denied a political motive, according to reports.",
+     "entail": 0.13975038286042746,
+     "contradict": 0.10131740714553028,
+     "sim": 0.5050513771068258
+    },
+    {
+     "text": "The investigation into Abe’s assassination is continuing as of July 11.",
+     "entail": 0.22660252870300132,
+     "contradict": 0.00742122307338564,
+     "sim": 0.4746630498951345
+    },
+    {
+     "text": "Police said Tetsuya Yamagami, the 41-year-old shooter, denied having a political motive and told investigators he wanted to kill Abe because he believed Abe was affiliated with an organization he disliked, according to reports from the Guardian and other outlets.",
+     "entail": 0.015554618658101132,
+     "contradict": 0.0666635695329604,
+     "sim": 0.4534304323215719
+    },
+    {
+     "text": "One conspiratorial Instagram post baselessly suggested that Abe was killed for shunning the COVID-19 vaccines and embracing the drug ivermectin as he led Japan’s pandemic response.",
+     "entail": 0.04189516478405089,
+     "contradict": 0.05776851458633426,
+     "sim": 0.44812844055923295
+    }
+   ],
+   "fcSim": 0.7536658599352226,
+   "fcLink": {
+    "fwd": 0.0005996394127917825,
+    "back": 0.0002336283242344199
+   }
+  },
+  {
+   "support": 0.6616567199282161,
+   "refute": 0.28145677993361273,
+   "stance": "supports",
+   "quote": "Former Japanese Prime Minister Shinzo Abe was assassinated at an event in Nara, Japan on July 8.",
+   "quoteProb": 0.8374431751768513,
+   "supQuote": "Former Japanese Prime Minister Shinzo Abe was assassinated at an event in Nara, Japan on July 8.",
+   "refQuote": "According to reports, the Yakuza has existed in Japan for many centuries and its modern-day activities include drug trade, prostitution rings, extortion, and intimidation.At the time of writing this, no evidence links the Yakuza to the assassination of Shinzo Abe.Who is the man in the photo?A Bing reverse-search of the viral photo took us to several web pages that mentioned US comedian-actor Sam Hyde.",
+   "read": true,
+   "aid": "A50",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "India Today",
+   "title": "Fact Check: Netizens falsely share US comedian's photo as ex ...",
+   "url": "https://www.indiatoday.in/fact-check/story/netizens-falsely-share-us-comedian-photo-as-ex-japanese-pm-shinzo-abe-suspected-assassin-1973516-2022-07-08",
+   "date": "2022-07-08T00:00:00Z",
+   "words": 381,
+   "maxSim": 0.7575722557810501,
+   "rating": "False",
+   "claimText": "This is Samzuki Hydaiko of the Yakuza crime syndicate, the man who assassinated former Japanese PM Shinzo Abe.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Former Japanese Prime Minister Shinzo Abe was assassinated at an event in Nara, Japan on July 8.",
+     "entail": 0.8374431751768513,
+     "contradict": 0.0004649840987252228,
+     "sim": 0.7575722557810501
+    },
+    {
+     "text": "According to reports, the Yakuza has existed in Japan for many centuries and its modern-day activities include drug trade, prostitution rings, extortion, and intimidation.At the time of writing this, no evidence links the Yakuza to the assassination of Shinzo Abe.Who is the man in the photo?A Bing reverse-search of the viral photo took us to several web pages that mentioned US comedian-actor Sam Hyde.",
+     "entail": 0.00047652841385933703,
+     "contradict": 0.9762801778746562,
+     "sim": 0.5331488480931699
+    },
+    {
+     "text": "According to reports, Hyde's photos are regularly linked to false claims on the internet — once even as the renowned “Ghost of Kyiv” fighter pilot, USA Today said.This confirmed that the viral photo of Shinzo Abe's supposed assassin being shared online is really that of an American comedian and actor.",
+     "entail": 0.019709950037621174,
+     "contradict": 0.11107820255807026,
+     "sim": 0.4737680235637233
+    },
+    {
+     "text": "Abe’s alleged killer is a man called Tetsuya Yamagami.(With input from Sanjana Saxena)--- ENDS ---",
+     "entail": 0.11643252085735137,
+     "contradict": 0.18699259029233964,
+     "sim": 0.45397569541266763
+    },
+    {
+     "text": "In the aftermath of the shooting, several social media users \"identified\" the shooter as Samzuki Hydaiko, a member of Japan's Yakuza syndicate.People shared the photo of the man supposedly responsible for 67-year-old Abe's death.",
+     "entail": 0.3198255567944006,
+     "contradict": 0.013372073247273908,
+     "sim": 0.44696784845754234
+    },
+    {
+     "text": "The man suspected of shooting Abe has been reported to be Tetsuya Yamagami, not Samzuki Hydaiko.AFWA ProbeInternational media outlets have identified the shooter as Tetsuya Yamagami, a man in his early forties.",
+     "entail": 0.0036799463414833892,
+     "contradict": 0.00341753353472533,
+     "sim": 0.4390491743076762
+    },
+    {
+     "text": "Reports state that Yamagami worked for the Japan Maritime Self-Defense Force in the past and shot Abe with a handmade gun because he was \"dissatisfied\" with the former PM.",
+     "entail": 0.03152379211282968,
+     "contradict": 0.02147703218398789,
+     "sim": 0.3781846174150908
+    }
+   ],
+   "fcSim": 0.6479317738828891,
+   "fcLink": {
+    "fwd": 0.000630689911908664,
+    "back": 0.024692799790004338
+   }
+  },
+  {
+   "support": 0.08449633871963812,
+   "refute": 0.0009537053652020832,
+   "stance": "neutral",
+   "quote": "I am shocked and saddened beyond words at the tragic demise of one of my dearest friends, Shinzo Abe.",
+   "quoteProb": 0.1126617849595175,
+   "supQuote": "I am shocked and saddened beyond words at the tragic demise of one of my dearest friends, Shinzo Abe.",
+   "refQuote": "I am shocked and saddened beyond words at the tragic demise of one of my dearest friends, Shinzo Abe.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@narendramodi: I am shocked and saddened beyond words at the tragic demise of one of my dearest friends,…",
+   "url": "https://x.com/narendramodi/status/1545335314977538048",
+   "date": "",
+   "foundIn": "Business Today",
+   "words": 0,
+   "maxSim": 0.6051027998486457,
+   "allSents": [
+    {
+     "text": "I am shocked and saddened beyond words at the tragic demise of one of my dearest friends, Shinzo Abe.",
+     "entail": 0.12924045520195887,
+     "contradict": 0.002060920452811964,
+     "sim": 0.6051027998486457
+    }
+   ]
+  },
+  {
+   "support": 0.000060943574297209996,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Abe made an immense contribution to elevating India-Japan relations to the level of a….",
+   "quoteProb": 0.00007540057078920787,
+   "supQuote": "Abe made an immense contribution to elevating India-Japan relations to the level of a….",
+   "refQuote": "Abe made an immense contribution to elevating India-Japan relations to the level of a….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@narendramodi: Mr. Abe made an immense contribution to elevating India-Japan relations to the level of a…",
+   "url": "https://x.com/narendramodi/status/1545335846785626112",
+   "date": "",
+   "foundIn": "Business Today",
+   "words": 0,
+   "maxSim": 0.4162341005409803,
+   "allSents": [
+    {
+     "text": "Abe made an immense contribution to elevating India-Japan relations to the level of a….",
+     "entail": 0.00022704352383161804,
+     "contradict": 0.9904239172212478,
+     "sim": 0.4162341005409803
+    },
+    {
+     "text": "Abe made an immense contribution to elevating India-Japan relations to the level of a Special Strategic and Global Partnership.",
+     "entail": 0.00008949202347693841,
+     "contradict": 0.9892452263741263,
+     "sim": 0.3687257305005587
+    }
+   ]
+  },
+  {
+   "support": 0.0010222955241647996,
+   "refute": 0.3705895204488942,
+   "stance": "neutral",
+   "quote": "@narendramodi: As a mark of our deepest respect for former Prime Minister Abe Shinzo, a one day national….",
+   "quoteProb": 0.3724259606926657,
+   "supQuote": "As a mark of our deepest respect for former Prime Minister Abe Shinzo, a one day national mourning shall be observed on 9 July 2022.",
+   "refQuote": "@narendramodi: As a mark of our deepest respect for former Prime Minister Abe Shinzo, a one day national….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@narendramodi: As a mark of our deepest respect for former Prime Minister Abe Shinzo, a one day national…",
+   "url": "https://x.com/narendramodi/status/1545336004411678720",
+   "date": "",
+   "foundIn": "Business Today",
+   "words": 0,
+   "maxSim": 0.5383442758056576,
+   "allSents": [
+    {
+     "text": "As a mark of our deepest respect for former Prime Minister Abe Shinzo, a one day national mourning shall be observed on 9 July 2022.",
+     "entail": 0.0018150434889382355,
+     "contradict": 0.9254698562280438,
+     "sim": 0.5383442758056576
+    },
+    {
+     "text": "@narendramodi: As a mark of our deepest respect for former Prime Minister Abe Shinzo, a one day national….",
+     "entail": 0.000572389965757975,
+     "contradict": 0.988264866251402,
+     "sim": 0.5330544978610801
+    }
+   ]
+  },
+  {
+   "support": 0.042365508747214065,
+   "refute": 0.005791167907420232,
+   "stance": "neutral",
+   "quote": "@RahulGandhi: Deeply saddened by the demise of former PM of Japan, Shinzo Abe.",
+   "quoteProb": 0.04369467461664893,
+   "supQuote": "@RahulGandhi: Deeply saddened by the demise of former PM of Japan, Shinzo Abe.",
+   "refQuote": "@RahulGandhi: Deeply saddened by the demise of former PM of Japan, Shinzo Abe.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@RahulGandhi: Deeply saddened by the demise of former PM of Japan, Shinzo Abe. His role in strengthenin…",
+   "url": "https://x.com/RahulGandhi/status/1545336104974368769",
+   "date": "",
+   "foundIn": "Business Today",
+   "words": 0,
+   "maxSim": 0.6007778309670944,
+   "allSents": [
+    {
+     "text": "@RahulGandhi: Deeply saddened by the demise of former PM of Japan, Shinzo Abe.",
+     "entail": 0.05084529024846987,
+     "contradict": 0.01049210636254168,
+     "sim": 0.6007778309670944
+    },
+    {
+     "text": "Deeply saddened by the demise of former PM of Japan, Shinzo Abe.",
+     "entail": 0.046305711850727765,
+     "contradict": 0.007403515463177196,
+     "sim": 0.5900787691574426
+    }
+   ]
+  },
+  {
+   "support": 0.004948760174150952,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@rajnathsingh: Deeply saddened by the assassination of former Prime Minister of Japan, Mr.",
+   "quoteProb": 0.006598346898867936,
+   "supQuote": "@rajnathsingh: Deeply saddened by the assassination of former Prime Minister of Japan, Mr.",
+   "refQuote": "@rajnathsingh: Deeply saddened by the assassination of former Prime Minister of Japan, Mr.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@rajnathsingh: Deeply saddened by the assassination of former Prime Minister of Japan, Mr. Shinzo Abe. I…",
+   "url": "https://x.com/rajnathsingh/status/1545334025740398593",
+   "date": "",
+   "foundIn": "Business Today",
+   "words": 0,
+   "maxSim": 0.3343534294122396,
+   "allSents": [
+    {
+     "text": "@rajnathsingh: Deeply saddened by the assassination of former Prime Minister of Japan, Mr.",
+     "entail": 0.06722535287207643,
+     "contradict": 0.007146946740904212,
+     "sim": 0.3343534294122396
+    }
+   ]
+  },
+  {
+   "support": 0.010608789777462848,
+   "refute": 0.002196488442283425,
+   "stance": "neutral",
+   "quote": "@JPNadda: Deeply saddened by the death of Shinzo Abe, the former Japanese PM.",
+   "quoteProb": 0.011084907319204714,
+   "supQuote": "@JPNadda: Deeply saddened by the death of Shinzo Abe, the former Japanese PM.",
+   "refQuote": "@JPNadda: Deeply saddened by the death of Shinzo Abe, the former Japanese PM.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@JPNadda: Deeply saddened by the death of Shinzo Abe, the former Japanese PM. My sincerest condolen…",
+   "url": "https://x.com/JPNadda/status/1545335430299541505",
+   "date": "",
+   "foundIn": "Business Today",
+   "words": 0,
+   "maxSim": 0.6389956701810928,
+   "allSents": [
+    {
+     "text": "@JPNadda: Deeply saddened by the death of Shinzo Abe, the former Japanese PM.",
+     "entail": 0.01144474075332316,
+     "contradict": 0.00325150824716616,
+     "sim": 0.6389956701810928
+    },
+    {
+     "text": "Deeply saddened by the death of Shinzo Abe, the former Japanese PM.",
+     "entail": 0.010024314951838354,
+     "contradict": 0.0024912616687482263,
+     "sim": 0.6205359187855304
+    }
+   ]
+  },
+  {
+   "support": 0.001381257125395421,
+   "refute": 0.0413490997660254,
+   "stance": "neutral",
+   "quote": "Shinjo Abe was a noble statesman who inspired positive and institutional changes at t….",
+   "quoteProb": 0.04493410740947403,
+   "supQuote": "Shinjo Abe was a noble statesman who inspired positive and institutional changes at t….",
+   "refQuote": "Shinjo Abe was a noble statesman who inspired positive and institutional changes at t….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@ChouhanShivraj: Mr. Shinjo Abe was a noble statesman who inspired positive and institutional changes at t…",
+   "url": "https://x.com/ChouhanShivraj/status/1545335648122351616",
+   "date": "",
+   "foundIn": "Business Today",
+   "words": 0,
+   "maxSim": 0.44494344025795085,
+   "allSents": [
+    {
+     "text": "Shinjo Abe was a noble statesman who inspired positive and institutional changes at t….",
+     "entail": 0.0037522764034135414,
+     "contradict": 0.5404319565960958,
+     "sim": 0.44494344025795085
+    },
+    {
+     "text": "Shinjo Abe was a noble statesman who inspired positive and institutional changes at the global level.",
+     "entail": 0.0022727530927662432,
+     "contradict": 0.7088900208821479,
+     "sim": 0.4329473159169068
+    }
+   ]
+  },
+  {
+   "support": 0.0010235795052451787,
+   "refute": 0.0333478935570698,
+   "stance": "neutral",
+   "quote": "@BorisJohnson: Incredibly sad news about Shinzo Abe.",
+   "quoteProb": 0.04446385807609307,
+   "supQuote": "@BorisJohnson: Incredibly sad news about Shinzo Abe.",
+   "refQuote": "@BorisJohnson: Incredibly sad news about Shinzo Abe.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@BorisJohnson: Incredibly sad news about Shinzo Abe. His global leadership through unchartered times wil…",
+   "url": "https://x.com/BorisJohnson/status/1545337519314796544",
+   "date": "",
+   "foundIn": "Business Today",
+   "words": 0,
+   "maxSim": 0.5982166065629118,
+   "allSents": [
+    {
+     "text": "@BorisJohnson: Incredibly sad news about Shinzo Abe.",
+     "entail": 0.0016017566603230532,
+     "contradict": 0.07484800479645032,
+     "sim": 0.5982166065629118
+    }
+   ]
+  },
+  {
+   "support": 0.18159495355189853,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "This brutal and cowardly murder of @AbeShinzo shocks the whole world. pic.twitter.com/ztSJnlDsi6",
+   "quoteProb": 0.24212660473586473,
+   "supQuote": "This brutal and cowardly murder of @AbeShinzo shocks the whole world. pic.twitter.com/ztSJnlDsi6",
+   "refQuote": "This brutal and cowardly murder of @AbeShinzo shocks the whole world. pic.twitter.com/ztSJnlDsi6",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@vonderleyen: A wonderful person, great democrat and champion of the multilateral world order has passe…",
+   "url": "https://x.com/vonderleyen/status/1545339439458750464",
+   "date": "",
+   "foundIn": "Business Today",
+   "words": 0,
+   "maxSim": 0.4087336040835837,
+   "allSents": [
+    {
+     "text": "This brutal and cowardly murder of @AbeShinzo shocks the whole world. pic.twitter.com/ztSJnlDsi6",
+     "entail": 0.779375542379792,
+     "contradict": 0.02892769098782935,
+     "sim": 0.4087336040835837
+    }
+   ]
+  },
+  {
+   "support": 0.006211064533718225,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@nsitharaman: Express my profound grief on the tragic demise of former #PMAbe of Japan #ShinzoAbe .",
+   "quoteProb": 0.007361892768803693,
+   "supQuote": "@nsitharaman: Express my profound grief on the tragic demise of former #PMAbe of Japan #ShinzoAbe .",
+   "refQuote": "Express my profound grief on the tragic demise of former #PMAbe of Japan #ShinzoAbe .",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@nsitharaman: Express my profound grief on the tragic demise of former #PMAbe of Japan #ShinzoAbe . He …",
+   "url": "https://x.com/nsitharaman/status/1545339709525635077",
+   "date": "",
+   "foundIn": "Business Today",
+   "words": 0,
+   "maxSim": 0.3399744736459126,
+   "allSents": [
+    {
+     "text": "Express my profound grief on the tragic demise of former #PMAbe of Japan #ShinzoAbe .",
+     "entail": 0.02415298694146432,
+     "contradict": 0.023149491781395276,
+     "sim": 0.3399744736459126
+    },
+    {
+     "text": "@nsitharaman: Express my profound grief on the tragic demise of former #PMAbe of Japan #ShinzoAbe .",
+     "entail": 0.0730652687538964,
+     "contradict": 0.017770784846560354,
+     "sim": 0.3352652157861786
+    }
+   ]
+  },
+  {
+   "support": 0.7239144691188049,
+   "refute": 0.00038280751891616696,
+   "stance": "supports",
+   "quote": "@jensstoltenberg: Deeply saddened by the heinous killing of Shinzo Abe, a defender of democracy and my frie….",
+   "quoteProb": 0.7454456803785556,
+   "supQuote": "@jensstoltenberg: Deeply saddened by the heinous killing of Shinzo Abe, a defender of democracy and my frie….",
+   "refQuote": "@jensstoltenberg: Deeply saddened by the heinous killing of Shinzo Abe, a defender of democracy and my frie….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@jensstoltenberg: Deeply saddened by the heinous killing of Shinzo Abe, a defender of democracy and my frie…",
+   "url": "https://x.com/jensstoltenberg/status/1545335324456456193",
+   "date": "",
+   "foundIn": "Business Today",
+   "words": 0,
+   "maxSim": 0.6169305987295035,
+   "allSents": [
+    {
+     "text": "@jensstoltenberg: Deeply saddened by the heinous killing of Shinzo Abe, a defender of democracy and my frie….",
+     "entail": 0.8232275115700476,
+     "contradict": 0.0006668029106967936,
+     "sim": 0.6169305987295035
+    },
+    {
+     "text": "Deeply saddened by the heinous killing of Shinzo Abe, a defender of democracy and my friend & colleague over many years.",
+     "entail": 0.8298538433612619,
+     "contradict": 0.00041389841401777053,
+     "sim": 0.5780758252973289
+    }
+   ]
+  },
+  {
+   "support": 0.00006365353159471635,
+   "refute": 0.03484064021464412,
+   "stance": "neutral",
+   "quote": "@narendramodi: Sharing a picture from my most recent meeting with my dear friend, Shinzo Abe in Tokyo.",
+   "quoteProb": 0.04304444665919292,
+   "supQuote": "@narendramodi: Sharing a picture from my most recent meeting with my dear friend, Shinzo Abe in Tokyo.",
+   "refQuote": "@narendramodi: Sharing a picture from my most recent meeting with my dear friend, Shinzo Abe in Tokyo.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@narendramodi: Sharing a picture from my most recent meeting with my dear friend, Shinzo Abe in Tokyo. A…",
+   "url": "https://x.com/narendramodi/status/1545340131531321346",
+   "date": "",
+   "foundIn": "The Financial Express",
+   "words": 0,
+   "maxSim": 0.4329877596794749,
+   "allSents": [
+    {
+     "text": "@narendramodi: Sharing a picture from my most recent meeting with my dear friend, Shinzo Abe in Tokyo.",
+     "entail": 0.00017287368848170192,
+     "contradict": 0.9942695519817286,
+     "sim": 0.4329877596794749
+    },
+    {
+     "text": "Sharing a picture from my most recent meeting with my dear friend, Shinzo Abe in Tokyo.",
+     "entail": 0.00016366159977706515,
+     "contradict": 0.9939452695707934,
+     "sim": 0.42308746000232433
+    }
+   ]
+  },
+  {
+   "support": 0.0018114025180794736,
+   "refute": 0.47830763873951687,
+   "stance": "refutes",
+   "quote": "A quarter century of memories of Shinzo Abe.",
+   "quoteProb": 0.6377435183193558,
+   "supQuote": "A quarter century of memories of Shinzo Abe.",
+   "refQuote": "A quarter century of memories of Shinzo Abe.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@DrSJaishankar: A sad day for Japan, for India,the world and for me personally. A quarter century of memo…",
+   "url": "https://x.com/DrSJaishankar/status/1545350899933270018",
+   "date": "",
+   "foundIn": "The Financial Express",
+   "words": 0,
+   "maxSim": 0.6414688064518761,
+   "allSents": [
+    {
+     "text": "A quarter century of memories of Shinzo Abe.",
+     "entail": 0.0024755443517294955,
+     "contradict": 0.8638826323262826,
+     "sim": 0.6414688064518761
+    }
+   ]
+  }
+ ]
+}

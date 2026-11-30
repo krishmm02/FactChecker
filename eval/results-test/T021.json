@@ -1,0 +1,2448 @@
+{
+ "id": "T021",
+ "claim": "Did Japan's SLIM spacecraft land on the Moon?",
+ "label": true,
+ "cat": "science",
+ "type": "event",
+ "ms": 59190,
+ "verdict": "TRUE",
+ "truth_score": 90,
+ "confidence": 92,
+ "counts": {
+  "read": 34,
+  "words": 23450,
+  "sentences": 201,
+  "supports": 23,
+  "refutes": 0,
+  "neutral": 33
+ },
+ "statement": "Japan's SLIM spacecraft landed on the Moon",
+ "units": [
+  {
+   "support": 0.7422498963909878,
+   "refute": 0.00045596573706334137,
+   "stance": "supports",
+   "quote": "Japan's SLIM spacecraft landed on the moon – but it's having problems. https://www.newscientist.com/article/2413336-japans-slim-spacecraft-landed-on-the-moon-but-its-having-problems/",
+   "quoteProb": 0.9896665285213171,
+   "supQuote": "Japan's SLIM spacecraft landed on the moon – but it's having problems. https://www.newscientist.com/article/2413336-japans-slim-spacecraft-landed-on-the-moon-but-its-having-problems/",
+   "refQuote": "Japan's SLIM spacecraft landed on the moon – but it's having problems. https://www.newscientist.com/article/2413336-japans-slim-spacecraft-landed-on-the-moon-but-its-having-problems/",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Japan's SLIM spacecraft landed on the moon – but it's having problems",
+   "url": "https://news.ycombinator.com/item?id=39058783",
+   "date": "2024-01-19T18:01:10Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.821689201843928,
+   "allSents": [
+    {
+     "text": "Japan's SLIM spacecraft landed on the moon – but it's having problems. https://www.newscientist.com/article/2413336-japans-slim-spacecraft-landed-on-the-moon-but-its-having-problems/",
+     "entail": 0.9896665285213171,
+     "contradict": 0.0006079543160844551,
+     "sim": 0.821689201843928
+    }
+   ]
+  },
+  {
+   "support": 0.7818390965272652,
+   "refute": 0.14007299433825462,
+   "stance": "supports",
+   "quote": "A successful pinpoint landing by SLIM, especially on the moon, would raise Japan’s profile in the global space technology race.",
+   "quoteProb": 0.9517838696230889,
+   "supQuote": "A successful pinpoint landing by SLIM, especially on the moon, would raise Japan’s profile in the global space technology race.",
+   "refQuote": "SLIM, which was aiming to hit a very small target, is a lightweight spacecraft about the size of a passenger vehicle.",
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "朝日新聞社",
+   "title": "Japan becomes fifth country to land a spacecraft on the moon",
+   "url": "https://www.asahi.com/ajw/articles/15121319",
+   "date": "Sat, 20 Jan 2024 00:50:00 GMT",
+   "words": 838,
+   "maxSim": 0.6690707939041703,
+   "allSents": [
+    {
+     "text": "A successful pinpoint landing by SLIM, especially on the moon, would raise Japan’s profile in the global space technology race.",
+     "entail": 0.9517838696230889,
+     "contradict": 0.00048361664644482164,
+     "sim": 0.6690707939041703
+    },
+    {
+     "text": "Japan becomes fifth country to land a spacecraft on the moon",
+     "entail": 0.016821214781499543,
+     "contradict": 0.019636920378586224,
+     "sim": 0.6630741851079652
+    },
+    {
+     "text": "SLIM landed on the moon at about 12:20 a.m.",
+     "entail": 0.0017557491028511124,
+     "contradict": 0.002019453010383414,
+     "sim": 0.651656620639811
+    },
+    {
+     "text": "There was a tense wait for news after the Japan Aerospace Exploration Agency’s mission control initially said that SLIM was on the lunar surface, but that it was still “checking its status.”",
+     "entail": 0.3256657999440605,
+     "contradict": 0.16619019808023172,
+     "sim": 0.5923293512867507
+    },
+    {
+     "text": "Space officials believe the SLIM’s small rovers were launched as planned and that data was being transmitted back to Earth, said Hitoshi Kuninaka, head of the Institute of Space and Astronautical Science, a unit of Japan’s space agency.",
+     "entail": 0.10862775362681873,
+     "contradict": 0.10033782438249987,
+     "sim": 0.5575838534788806
+    },
+    {
+     "text": "SLIM, which was aiming to hit a very small target, is a lightweight spacecraft about the size of a passenger vehicle.",
+     "entail": 0.0032241224523299554,
+     "contradict": 0.36734125605922024,
+     "sim": 0.5465382364766217
+    },
+    {
+     "text": "SLIM, nicknamed “the Moon Sniper,” started its descent at midnight Saturday, and within 15 minutes it was down to about 10 km above the lunar surface.",
+     "entail": 0.0018513342200747413,
+     "contradict": 0.015172562878711111,
+     "sim": 0.5406054311867105
+    }
+   ]
+  },
+  {
+   "support": 0.0029002004917534152,
+   "refute": 0.004951038740231408,
+   "stance": "neutral",
+   "quote": "SLIM lunar lander: From Earth to the Moon - animated explainer.",
+   "quoteProb": 0.005835428722936297,
+   "supQuote": "An animated visualization of the SLIM lunar lander's mission to the Moon.",
+   "refQuote": "SLIM lunar lander: From Earth to the Moon - animated explainer.",
+   "read": false,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Space on MSN",
+   "title": "SLIM lunar lander: From Earth to the Moon - animated explainer",
+   "url": "https://www.msn.com/en-us/technology/space-exploration/slim-lunar-lander-from-earth-to-the-moon-animated-explainer/vi-AA2iuvSi",
+   "date": "Sun, 29 Nov 2026 10:35:00 GMT",
+   "words": 0,
+   "maxSim": 0.4976011884976368,
+   "allSents": [
+    {
+     "text": "An animated visualization of the SLIM lunar lander's mission to the Moon.",
+     "entail": 0.00567851869587133,
+     "contradict": 0.008883377316521581,
+     "sim": 0.4976011884976368
+    },
+    {
+     "text": "SLIM lunar lander: From Earth to the Moon - animated explainer.",
+     "entail": 0.003520574886496686,
+     "contradict": 0.022695141687861773,
+     "sim": 0.4971367123835667
+    },
+    {
+     "text": "This video showcases key stages of the journey, including Earth and lunar swing-bys, spacecraft separation, and the landing ...",
+     "entail": 0.0003581011636454165,
+     "contradict": 0.0024334789994668185,
+     "sim": 0.3376523810508027
+    }
+   ]
+  },
+  {
+   "support": 0.6623906205825199,
+   "refute": 0.1514071314331571,
+   "stance": "supports",
+   "quote": "Japan finally achieved its first successful soft landing on the moon on January 20, 2024, when JAXA's Smart Lander for Investigating Moon (SLIM) touched down near Shioli crater.",
+   "quoteProb": 0.8606517012067254,
+   "supQuote": "Japan finally achieved its first successful soft landing on the moon on January 20, 2024, when JAXA's Smart Lander for Investigating Moon (SLIM) touched down near Shioli crater.",
+   "refQuote": "TOKYO - The Japan Aerospace Exploration Agency (JAXA) unveiled a driving demonstration of its lunar exploration rover at the Chofu Aerospace Center in Tokyo on November 25, ahead of a planned mission to investigate water resources near the moon's south pole.",
+   "read": true,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NewsOnJapan",
+   "title": "Japan Unveils Lunar Rover Ahead of 2028 Moon Mission",
+   "url": "https://newsonjapan.com/article/151538.php",
+   "date": "Wed, 25 Nov 2026 16:00:00 GMT",
+   "words": 1897,
+   "maxSim": 0.6395775725076746,
+   "allSents": [
+    {
+     "text": "Japan finally achieved its first successful soft landing on the moon on January 20, 2024, when JAXA's Smart Lander for Investigating Moon (SLIM) touched down near Shioli crater.",
+     "entail": 0.887067108695896,
+     "contradict": 0.02377378624978975,
+     "sim": 0.6395775725076746
+    },
+    {
+     "text": "The achievement made Japan the fifth country to successfully land a spacecraft on the moon, following the Soviet Union, the United States, China and India.",
+     "entail": 0.030842253599023428,
+     "contradict": 0.02218848133409203,
+     "sim": 0.6204368293921306
+    },
+    {
+     "text": "The technologies developed through SLIM are expected to support subsequent Japanese missions by allowing spacecraft to land closer to specific scientific targets and reducing the distance that robotic vehicles must travel after reaching the surface.",
+     "entail": 0.06038880881839967,
+     "contradict": 0.0432031388281496,
+     "sim": 0.5714160218609321
+    },
+    {
+     "text": "Hiten entered lunar orbit in February 1992, making Japan the third country after the Soviet Union and the United States to place a spacecraft in orbit around the moon.",
+     "entail": 0.08769040837010758,
+     "contradict": 0.043735217157605234,
+     "sim": 0.5698423121556854
+    },
+    {
+     "text": "Nicknamed the \"Moon Sniper,\" SLIM was developed to demonstrate precision landing technology using onboard cameras, image recognition and autonomous navigation.",
+     "entail": 0.002684806107025158,
+     "contradict": 0.005750963669632003,
+     "sim": 0.5233026217539475
+    },
+    {
+     "text": "Japan's lunar exploration program dates back to January 1990, when the Institute of Space and Astronautical Science, a predecessor of JAXA, launched an experimental spacecraft named Hiten.",
+     "entail": 0.0018150691857582411,
+     "contradict": 0.009078867513453775,
+     "sim": 0.5025286899407152
+    },
+    {
+     "text": "TOKYO - The Japan Aerospace Exploration Agency (JAXA) unveiled a driving demonstration of its lunar exploration rover at the Chofu Aerospace Center in Tokyo on November 25, ahead of a planned mission to investigate water resources near the moon's south pole.",
+     "entail": 0.0031215074488378184,
+     "contradict": 0.8023251535215455,
+     "sim": 0.4927615110862734
+    }
+   ]
+  },
+  {
+   "support": 0.051560462212372045,
+   "refute": 0.015975666760008504,
+   "stance": "neutral",
+   "quote": "It carried the \"Ibuki GW\" satellite, which measures greenhouse gases and water, and quietly finished its duty.SLIM: Even when the engine stopped, it landed on the moonOn January 20, 2024, SLIM landed on the moon.",
+   "quoteProb": 0.06237038867973937,
+   "supQuote": "It carried the \"Ibuki GW\" satellite, which measures greenhouse gases and water, and quietly finished its duty.SLIM: Even when the engine stopped, it landed on the moonOn January 20, 2024, SLIM landed on the moon.",
+   "refQuote": "Additionally, Japan became the fifth country to land on the moon.MMX: Bringing back sand from a Martian moon in 2031The challenge to the moon is expanding to Mars.",
+   "read": true,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "note",
+   "title": "JAXA: The Speed of Recovering from Failure—A Record of H3 and Lunar Landings",
+   "url": "https://note.com/ai_mirailab/n/ne05dfa298a15?hl=en",
+   "date": "Fri, 20 Nov 2026 06:52:00 GMT",
+   "words": 793,
+   "maxSim": 0.7052248734348946,
+   "allSents": [
+    {
+     "text": "It carried the \"Ibuki GW\" satellite, which measures greenhouse gases and water, and quietly finished its duty.SLIM: Even when the engine stopped, it landed on the moonOn January 20, 2024, SLIM landed on the moon.",
+     "entail": 0.06237038867973937,
+     "contradict": 0.0018892785580321867,
+     "sim": 0.7052248734348946
+    },
+    {
+     "text": "Just before landing, one engine stopped.Even so, SLIM landed on the lunar surface.",
+     "entail": 0.004375535545037187,
+     "contradict": 0.0008412561653169152,
+     "sim": 0.5554981554995843
+    },
+    {
+     "text": "In exchange for Japan providing this vehicle, the U.S. promised to arrange for two Japanese astronauts to land on the moon.",
+     "entail": 0.004506413003530705,
+     "contradict": 0.031091466227379856,
+     "sim": 0.5416025214462923
+    },
+    {
+     "text": "The strength of Japan's space development lies in the speed at which it recovers from failure.The MMX probe headed to Mars on the 10th H3 rocket.In this article, we will organize the achievements and goals separately, covering the return of the H3, the retirement of the H-IIA, the SLIM moon landing, the MMX Mars exploration, and the work of transporting supplies to the moon.This article is Chapter 5 of \"Future Map of Space.\"",
+     "entail": 0.000551953968209163,
+     "contradict": 0.022454907584202457,
+     "sim": 0.53146861178557
+    },
+    {
+     "text": "Additionally, Japan became the fifth country to land on the moon.MMX: Bringing back sand from a Martian moon in 2031The challenge to the moon is expanding to Mars.",
+     "entail": 0.03805347049997018,
+     "contradict": 0.0916790642029241,
+     "sim": 0.47595606644076727
+    },
+    {
+     "text": "Japan plans to be responsible for the H3 rocket and the rover.Looking at achievements and goals separatelyRecovery from rocket failures, the 24-year history of the predecessor H-IIA rocket, successful lunar landings, and exploration of Mars.",
+     "entail": 0.009898238076764487,
+     "contradict": 0.12124807446706563,
+     "sim": 0.3378293655310329
+    }
+   ]
+  },
+  {
+   "support": 0.14615722599701272,
+   "refute": 0.09467436633494239,
+   "stance": "neutral",
+   "quote": "Adorable, ball-shaped robot 'crawled' across the moon during Japan's historic first lunar landing.",
+   "quoteProb": 0.1948763013293503,
+   "supQuote": "Adorable, ball-shaped robot 'crawled' across the moon during Japan's historic first lunar landing.",
+   "refQuote": "Adorable, ball-shaped robot 'crawled' across the moon during Japan's historic first lunar landing.",
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Live Science",
+   "title": "Adorable, ball-shaped robot 'crawled' across the moon during Japan's historic first lunar landing",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeEpYS1NieHVNcG1jQjRkNzlrWlBlc0pJM09WMXQzcEdnVHZSVm1RTE1SNm9GYTRXSHpZRHcySnF3dGtuS0JHTkJfMEY1V251Y2VscXBhemM1V1BMZWJuRlQ3dHpmTmxFQTEyOWR3VmdienVjMG5HNWhQWlc0V2s3bFV5b0k2UE9NRzlhV19nbU9lWEE2NzJTeDJlYmNWbFZOcE1oM1QwWGtSNGs0eHQ1SHllMGRkM3NBWG9Rc1pHRkhvdjJPY3l0d3pJMW10NnNfdVpwaVdpN2pMWFktUHVRZEEwOVRudw?oc=5",
+   "date": "Wed, 10 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5354678146832661,
+   "allSents": [
+    {
+     "text": "Adorable, ball-shaped robot 'crawled' across the moon during Japan's historic first lunar landing.",
+     "entail": 0.28966466417934533,
+     "contradict": 0.3279679851727993,
+     "sim": 0.5354678146832661
+    }
+   ]
+  },
+  {
+   "support": 0.025834049673470853,
+   "refute": 0.0020785136848956044,
+   "stance": "neutral",
+   "quote": "How Japanese scientists sent a real-life Transformer to the moon.",
+   "quoteProb": 0.034445399564627804,
+   "supQuote": "How Japanese scientists sent a real-life Transformer to the moon.",
+   "refQuote": "How Japanese scientists sent a real-life Transformer to the moon.",
+   "read": false,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Space",
+   "title": "How Japanese scientists sent a real-life Transformer to the moon",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUVWVy1HMC15Z0xwbF9NUWMzeElVbU9kRTI1Y29XX2RWeHVMdURrbi04ZG5McWlNbHYyYVNEazU4SkEyalhGbVpZLXdYRm5Ta1BhMHJQN2tILUFoVWM2cElUOFdwV2NFYTE3bHhNSkV3NlBpUjhxbER5MU81bmpiSE1HZktmSjBYU0tKalZISlNRZTlkd0ZqeGozeHJfODU0Mlgw?oc=5",
+   "date": "Sat, 13 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4218168440383163,
+   "allSents": [
+    {
+     "text": "How Japanese scientists sent a real-life Transformer to the moon.",
+     "entail": 0.09896734678028322,
+     "contradict": 0.45760971025818126,
+     "sim": 0.4218168440383163
+    }
+   ]
+  },
+  {
+   "support": 0.0012333421009737824,
+   "refute": 0.08477887922861847,
+   "stance": "neutral",
+   "quote": "This Japanese spacecraft is about to launch on a mission to Mars's moons – and it's bringing a sample back to Earth.",
+   "quoteProb": 0.11303850563815797,
+   "supQuote": "This Japanese spacecraft is about to launch on a mission to Mars's moons – and it's bringing a sample back to Earth.",
+   "refQuote": "This Japanese spacecraft is about to launch on a mission to Mars's moons – and it's bringing a sample back to Earth.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "BBC Sky at Night Magazine",
+   "title": "This Japanese spacecraft is about to launch on a mission to Mars's moons – and it's bringing a sample back to Earth",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbXh3bC1jellTSFdoLUpMSHd3NGNHYmdGNGp0QWlJdFUxRDctUnc4MEJZblRrVlB2MVMzcFhPZE5qSWhrVW5VTUpQSWd0Z282UEVkSlB1OEJqMXc5ZnppWUIxWHFMWWpVNFEyQVZkZWZLMENKclJIU0N5N3g5ZUJxZERB?oc=5",
+   "date": "Mon, 19 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45543696688181473,
+   "allSents": [
+    {
+     "text": "This Japanese spacecraft is about to launch on a mission to Mars's moons – and it's bringing a sample back to Earth.",
+     "entail": 0.0037028491913298884,
+     "contradict": 0.9569541265917384,
+     "sim": 0.45543696688181473
+    }
+   ]
+  },
+  {
+   "support": 0.13078408734235933,
+   "refute": 0.06299690376034858,
+   "stance": "neutral",
+   "quote": "A Tiny Ball-Shaped Robot Helped Japan Figure Out What Went Wrong With Its Moon Landing.",
+   "quoteProb": 0.17437878312314578,
+   "supQuote": "A Tiny Ball-Shaped Robot Helped Japan Figure Out What Went Wrong With Its Moon Landing.",
+   "refQuote": "A Tiny Ball-Shaped Robot Helped Japan Figure Out What Went Wrong With Its Moon Landing.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ZME Science",
+   "title": "A Tiny Ball-Shaped Robot Helped Japan Figure Out What Went Wrong With Its Moon Landing",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUWp5QzBmemo4X2prNHJOdXlHSHdMbWpkSnM2UXFBbnE2MGVnMGVqT0h6N1ZDckFSbHFSdXIzNjQ4OE13aFpaT2dtZDlBYkdkNGRieUNjdnBGaExkcHJEUlRDdUxwUnNEOXA2Y1Fiam5wSWNTSmJJbkp3a1ZtZ0VmLUVKN0VUclBpdXRDT1dsX3hUbGVyQzBtRlJhQVpZM2UyRlotZzRoSUJrdWo3VHRmTi0yR0EyNFg3Q01iQzdOaVlPSFhBYUpoMUJvalQ1S2p2VU1VWUFB?oc=5",
+   "date": "Mon, 15 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5318333954703207,
+   "allSents": [
+    {
+     "text": "A Tiny Ball-Shaped Robot Helped Japan Figure Out What Went Wrong With Its Moon Landing.",
+     "entail": 0.2632604934646458,
+     "contradict": 0.22532412074376199,
+     "sim": 0.5318333954703207
+    }
+   ]
+  },
+  {
+   "support": 0.105119923611463,
+   "refute": 0.07807776758761402,
+   "stance": "neutral",
+   "quote": "Tiny ‘crawling’ robot solves Japan’s moon lander mystery.",
+   "quoteProb": 0.14015989814861732,
+   "supQuote": "Tiny ‘crawling’ robot solves Japan’s moon lander mystery.",
+   "refQuote": "Tiny ‘crawling’ robot solves Japan’s moon lander mystery.",
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Indian Express",
+   "title": "Tiny ‘crawling’ robot solves Japan’s moon lander mystery",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNF9nMGM5QWhLWEQ3cnNlcVA0NzFOMnk0UXRZQjJsakNCZHJiM01hUVdsZjFXRWRYb2tpV1FaMkFoMWZsNnVfdlkxZm5aTjl3dkFody15UG8zZHVjb0lYLWZBX0M5emp3aTN0cmtMVE1UaGZLY0Jpdl84NmhoTTF5LWg3RGdBVjBVSXFaLW02QU42UEYxeXRUX0k4UW1XWHVWMjE5WVhScjd6UWRIYUlyb3FBY3Z4bkHSAb4BQVVfeXFMUHQzYVp3a3VXQ3FzbGFPbUMxb25KTDJLSmtGR0lRcUQyNWwxZ25FVGNHT3JtS2dZZnAtVzM2RW9VSGJ6U245N004TlVjbkdrMlBfOGlvQlRPck1QRlN3V2xMZnk1S3VnTXc5bHhHVjR5ek41ckpDbGJwYzlKMmRKUk5KcWVhZXVfampObFVqaHpQdG9JU2x6LUZFbndyWXBDaDBMN1gyM2hseHByLW9wbWFBUmtERWNlbTRSMG9BZw?oc=5",
+   "date": "Sat, 13 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5384228750776627,
+   "allSents": [
+    {
+     "text": "Tiny ‘crawling’ robot solves Japan’s moon lander mystery.",
+     "entail": 0.20575192013785085,
+     "contradict": 0.26372528968380454,
+     "sim": 0.5384228750776627
+    }
+   ]
+  },
+  {
+   "support": 0.006345289982895861,
+   "refute": 0.02164312694267627,
+   "stance": "neutral",
+   "quote": "How did Mars get its moons? Japan's MMX space mission aims to solve the puzzle",
+   "quoteProb": 0.028857502590235028,
+   "supQuote": "How did Mars get its moons? Japan's MMX space mission aims to solve the puzzle",
+   "refQuote": "How did Mars get its moons? Japan's MMX space mission aims to solve the puzzle",
+   "read": true,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Phys.org",
+   "title": "How did Mars get its moons? Japan's MMX space mission aims to solve the puzzle",
+   "url": "https://phys.org/news/2026-10-mars-moons-japan-mmx-space.html",
+   "date": "Sun, 16 Aug 2026 07:00:00 GMT",
+   "words": 989,
+   "maxSim": 0.433081888302941,
+   "allSents": [
+    {
+     "text": "How did Mars get its moons? Japan's MMX space mission aims to solve the puzzle",
+     "entail": 0.021887160661330216,
+     "contradict": 0.6617737880489498,
+     "sim": 0.433081888302941
+    },
+    {
+     "text": "But in the Martian impact theory, a single \"giant\" moon was created by the ejected material, along with a host of smaller satellites.",
+     "entail": 0.0007755063455199155,
+     "contradict": 0.04172128887137307,
+     "sim": 0.3611579737894477
+    },
+    {
+     "text": "Japan's MMX space mission aims to solve the puzzle (2026, October 15) retrieved 29 November 2026 from https://phys.org/news/2026-10-mars-moons-japan-mmx-space.html This document is subject to copyright.",
+     "entail": 0.003261530206822958,
+     "contradict": 0.07057718330011815,
+     "sim": 0.34447359234991837
+    }
+   ]
+  },
+  {
+   "support": 0.002044623708953812,
+   "refute": 0.15118538736970247,
+   "stance": "neutral",
+   "quote": "Japan launches historic MMX sample-return mission to Mars' moon Phobos (video)",
+   "quoteProb": 0.20158051649293662,
+   "supQuote": "Japan launches historic MMX sample-return mission to Mars' moon Phobos (video)",
+   "refQuote": "Japan launches historic MMX sample-return mission to Mars' moon Phobos (video)",
+   "read": true,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Space.com",
+   "title": "Japan launches historic MMX sample-return mission to Mars' moon Phobos (video)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/japan-launches-historic-mmx-sample-return-mission-to-mars-moon-phobos",
+   "date": "Sun, 18 Oct 2026 07:00:00 GMT",
+   "words": 1193,
+   "maxSim": 0.483753340895698,
+   "allSents": [
+    {
+     "text": "Japan launches historic MMX sample-return mission to Mars' moon Phobos (video)",
+     "entail": 0.004453975748790565,
+     "contradict": 0.9485644845941196,
+     "sim": 0.483753340895698
+    },
+    {
+     "text": "Japan's groundbreaking mission to Mars is officially underway, headed to the Red Planet's mysterious moons Phobos and Deimos for a historic sample-return attempt.The Martian Moons eXploration (MMX) mission launched today (Oct.",
+     "entail": 0.005874447689998535,
+     "contradict": 0.3767118314226596,
+     "sim": 0.36931280040207226
+    },
+    {
+     "text": "20).The JAXA (Japan Aerospace Exploration Agency)-led MMX mission is bound for Mars orbit, where it will study the planet's two moons, Phobos and Deimos.",
+     "entail": 0.0021342087307535647,
+     "contradict": 0.9792218829019912,
+     "sim": 0.3387974859796448
+    }
+   ]
+  },
+  {
+   "support": 0.7610927964276603,
+   "refute": 0.006824931338196108,
+   "stance": "supports",
+   "quote": "Japan's SLIM probe landed on the moon upside-down, but it's still communicating and taking photos.",
+   "quoteProb": 0.9805960449923139,
+   "supQuote": "Japan's SLIM probe landed on the moon upside-down, but it's still communicating and taking photos.",
+   "refQuote": "Japan's moon probe landed upside-down but somehow it still works.",
+   "read": false,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Japan's moon probe landed upside-down but somehow it still works",
+   "url": "https://uk.news.yahoo.com/japans-moon-probe-landed-upside-002736640.html",
+   "date": "Mon, 29 Jan 2024 16:27:00 GMT",
+   "words": 0,
+   "maxSim": 0.7036660021953411,
+   "allSents": [
+    {
+     "text": "Japan's SLIM probe landed on the moon upside-down, but it's still communicating and taking photos.",
+     "entail": 0.9805960449923139,
+     "contradict": 0.0007948442287433109,
+     "sim": 0.7036660021953411
+    },
+    {
+     "text": "Japan landed a probe on the moon just days after a US moon lander failed.",
+     "entail": 0.017367912185220515,
+     "contradict": 0.0027230578593063757,
+     "sim": 0.631389612575295
+    },
+    {
+     "text": "Japan's moon probe landed upside-down but somehow it still works.",
+     "entail": 0.1480274323751675,
+     "contradict": 0.020710691063003696,
+     "sim": 0.5425500948080891
+    }
+   ]
+  },
+  {
+   "support": 0.7317557920421653,
+   "refute": 0.3036304837001978,
+   "stance": "supports",
+   "quote": "Experts say a success of Slim’s pinpoint landing, especially on the Moon, would raise Japan’s profile in the global space technology race.",
+   "quoteProb": 0.9333686343651848,
+   "supQuote": "Experts say a success of Slim’s pinpoint landing, especially on the Moon, would raise Japan’s profile in the global space technology race.",
+   "refQuote": "There was a tense wait for news after the Japan space agency’s mission control initially said that Slim was on the lunar surface, but that it was still “checking its status”.",
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "LBC",
+   "title": "Japan becomes fifth country to reach Moon as spacecraft lands on lunar surface",
+   "url": "https://www.lbc.co.uk/article/f347357422c04499b751916ec8a698d8-5HjccXf_2/",
+   "date": "Fri, 19 Jan 2024 11:04:00 GMT",
+   "words": 870,
+   "maxSim": 0.7263539209185571,
+   "allSents": [
+    {
+     "text": "Slim landed on the Moon at about 12.20am Tokyo time on Saturday (1520 GMT Friday).",
+     "entail": 0.029165555871423356,
+     "contradict": 0.0017057610855164993,
+     "sim": 0.7263539209185571
+    },
+    {
+     "text": "Experts say a success of Slim’s pinpoint landing, especially on the Moon, would raise Japan’s profile in the global space technology race.",
+     "entail": 0.9434152835213321,
+     "contradict": 0.0005133929410756748,
+     "sim": 0.6462727684551317
+    },
+    {
+     "text": "Japan became the fifth country in history to reach the Moon when its spacecraft landed on the lunar surface, officials have said, but an issue with the power supply means that the mission could be in jeopardy.",
+     "entail": 0.029570356293767055,
+     "contradict": 0.01942271908691455,
+     "sim": 0.6319718653022777
+    },
+    {
+     "text": "Japan becomes fifth country to reach Moon as spacecraft lands on lunar surface",
+     "entail": 0.006188654358927544,
+     "contradict": 0.007549053224566677,
+     "sim": 0.618544966580291
+    },
+    {
+     "text": "As the spacecraft descended, JAXA’s mission control said that everything was going as planned and later said that Slim was on the lunar surface.",
+     "entail": 0.14364525072083176,
+     "contradict": 0.008943591270374494,
+     "sim": 0.60924129097674
+    },
+    {
+     "text": "There was a tense wait for news after the Japan space agency’s mission control initially said that Slim was on the lunar surface, but that it was still “checking its status”.",
+     "entail": 0.03508046323757741,
+     "contradict": 0.7384587678882565,
+     "sim": 0.5824187805300419
+    },
+    {
+     "text": "Slim, nicknamed the Moon Sniper, started its descent at midnight on Saturday, and within 15 minutes it was down to about 10 kilometres (six miles) above the lunar surface, according to the space agency.",
+     "entail": 0.0020402677223556073,
+     "contradict": 0.03560878302856243,
+     "sim": 0.5474366152927415
+    }
+   ]
+  },
+  {
+   "support": 0.8744968766857095,
+   "refute": 0.1591150105109166,
+   "stance": "supports",
+   "quote": "Japan lands on Moon but glitch threatens mission American lunar mission destroyed over Pacific OceanThe Slim mission - also nicknamed \"Moon Sniper\" for its use of precision-landing technologies - made Japan only the fifth nation in history to complete a soft lunar touchdown.But the joy of seeing the craft complete its controlled descent soon turned to worry as power levels drained away.",
+   "quoteProb": 0.9148568406559783,
+   "supQuote": "Japan lands on Moon but glitch threatens mission American lunar mission destroyed over Pacific OceanThe Slim mission - also nicknamed \"Moon Sniper\" for its use of precision-landing technologies - made Japan only the fifth nation in history to complete a soft lunar touchdown.But the joy of seeing the craft complete its controlled descent soon turned to worry as power levels drained away.",
+   "refQuote": "Prior to Slim's touchdown only the US, the former Soviet Union, China and India had made it to the surface intact.A private American mission gave up its landing bid earlier this month when it suffered a propulsion fault shortly after launch from Earth.",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Japan hopes sunlight can save stricken Slim Moon lander",
+   "url": "https://www.bbc.com/news/science-environment-68055186?at_bbc_team=editorial&at_campaign_type=owned&at_format=link&at_link_id=470C3114-B913-11EE-B1B5-CB8ED0B4AF07&at_link_origin=BBCWorld&at_link_type=web_link",
+   "date": "Mon, 22 Jan 2024 02:44:00 GMT",
+   "words": 508,
+   "maxSim": 0.7141477233555096,
+   "allSents": [
+    {
+     "text": "Japan lands on Moon but glitch threatens mission American lunar mission destroyed over Pacific OceanThe Slim mission - also nicknamed \"Moon Sniper\" for its use of precision-landing technologies - made Japan only the fifth nation in history to complete a soft lunar touchdown.But the joy of seeing the craft complete its controlled descent soon turned to worry as power levels drained away.",
+     "entail": 0.9148568406559783,
+     "contradict": 0.0016900613386873504,
+     "sim": 0.7141477233555096
+    },
+    {
+     "text": "Japan hopes sunlight can save stricken Slim Moon lander",
+     "entail": 0.7808740912387858,
+     "contradict": 0.044612101880452545,
+     "sim": 0.6376932947703341
+    },
+    {
+     "text": "If, as suspected, the spacecraft's solar cells are pointing westward, then it may have to wait until the \"lunar afternoon\" before those cells catch enough light to start charging the battery system.Slim was carrying two small rovers, which data indicates it managed to eject as planned just before touchdown.",
+     "entail": 0.004989984857963988,
+     "contradict": 0.011882616581046428,
+     "sim": 0.534774759743831
+    },
+    {
+     "text": "Prior to Slim's touchdown only the US, the former Soviet Union, China and India had made it to the surface intact.A private American mission gave up its landing bid earlier this month when it suffered a propulsion fault shortly after launch from Earth.",
+     "entail": 0.0007318211146719124,
+     "contradict": 0.9904302030935679,
+     "sim": 0.48099243763032185
+    },
+    {
+     "text": "This gives a spacecraft about two \"Earth weeks\" of illumination before the Sun then sets in the west for two weeks of darkness.It's currently \"morning\" at Slim's landing location on the slopes of Shioli Crater.",
+     "entail": 0.0009614067174767313,
+     "contradict": 0.01060366855187979,
+     "sim": 0.3403876665364106
+    }
+   ]
+  },
+  {
+   "support": 0.02007609364316835,
+   "refute": 0.33111569369089344,
+   "stance": "neutral",
+   "quote": "Japan launches historic mission for ‘precision landing’ on lunar surface along with ‘Moon sniper’ satellite",
+   "quoteProb": 0.4414875915878579,
+   "supQuote": "Japan launches historic mission for ‘precision landing’ on lunar surface along with ‘Moon sniper’ satellite",
+   "refQuote": "Japan launches historic mission for ‘precision landing’ on lunar surface along with ‘Moon sniper’ satellite",
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Independent",
+   "title": "Japan launches historic mission for ‘precision landing’ on lunar surface along with ‘Moon sniper’ satellite",
+   "url": "https://www.independent.co.uk/space/japan-slim-moon-lander-mission-b2406924.html?src=rss",
+   "date": "Thu, 07 Sep 2023 00:19:00 GMT",
+   "words": 378,
+   "maxSim": 0.5702340104187567,
+   "allSents": [
+    {
+     "text": "Japan launches historic mission for ‘precision landing’ on lunar surface along with ‘Moon sniper’ satellite",
+     "entail": 0.03466937298390828,
+     "contradict": 0.8815998262123306,
+     "sim": 0.5702340104187567
+    }
+   ]
+  },
+  {
+   "support": 0.45610087562164076,
+   "refute": 0.15267296244435474,
+   "stance": "supports",
+   "quote": "This surprised Japanese scientists who thought the spacecraft might not survive the harsh conditions on the Moon.‌SLIM, nicknamed the \"Moon Sniper\" because of its accurate landing technology, had a big problem when it landed on January 19.",
+   "quoteProb": 0.6054732244192154,
+   "supQuote": "This surprised Japanese scientists who thought the spacecraft might not survive the harsh conditions on the Moon.‌SLIM, nicknamed the \"Moon Sniper\" because of its accurate landing technology, had a big problem when it landed on January 19.",
+   "refQuote": "Japan's 'Moon Sniper' lander miraculously comes back to life after days of silence",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Japan's 'Moon Sniper' lander miraculously comes back to life after days of silence",
+   "url": "https://www.mirror.co.uk/news/world-news/japans-moon-sniper-lander-miraculously-32227749",
+   "date": "Mon, 26 Feb 2024 16:00:00 GMT",
+   "words": 486,
+   "maxSim": 0.7723685533327573,
+   "allSents": [
+    {
+     "text": "This surprised Japanese scientists who thought the spacecraft might not survive the harsh conditions on the Moon.‌SLIM, nicknamed the \"Moon Sniper\" because of its accurate landing technology, had a big problem when it landed on January 19.",
+     "entail": 0.6054732244192154,
+     "contradict": 0.029419810716466037,
+     "sim": 0.7723685533327573
+    },
+    {
+     "text": "This meant it had to shut down shortly after sending a mosaic image of where it had landed.‌READ MORE: Chaotic moment teen sprays car wash customer who threw lemonade at employeeDespite this problem, JAXA still hoped that SLIM might wake up again as the conditions on the Moon changed.",
+     "entail": 0.008067000506571914,
+     "contradict": 0.012493376699935981,
+     "sim": 0.5582143587439645
+    },
+    {
+     "text": "And they were right as SLIM turned on again 10 days later and took new pictures before going back to sleep to survive the freezing lunar night.‌The temperature on the Moon can drop to minus 208 degrees Fahrenheit during the lunar night, which is very hard for spacecraft to survive if they're not designed for such cold temperatures.But SLIM has shown how tough it is, impressing scientists.",
+     "entail": 0.0008748186696731541,
+     "contradict": 0.0019811994756770757,
+     "sim": 0.5141357461138754
+    },
+    {
+     "text": "Japan's 'Moon Sniper' lander miraculously comes back to life after days of silence",
+     "entail": 0.01551222711934181,
+     "contradict": 0.9665650224570702,
+     "sim": 0.48013791370013803
+    }
+   ]
+  },
+  {
+   "support": 0.02953965960154826,
+   "refute": 0.12892988042461345,
+   "stance": "neutral",
+   "quote": "Could Moon water fuel future rockets? Japan unveils new rover",
+   "quoteProb": 0.14876313411483438,
+   "supQuote": "By contrast, when rockets burn oxygen and hydrogen to fly, the water they generate is unrecoverable, Hoshino explained.In 2024 JAXA landed an unmanned probe on the Moon, achieving a space milestone.",
+   "refQuote": "Could Moon water fuel future rockets? Japan unveils new rover",
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The News International",
+   "title": "Could Moon water fuel future rockets? Japan unveils new rover",
+   "url": "https://www.thenews.com.pk/latest/1425046-could-moon-water-fuel-future-rockets-japan-unveils-new-rover",
+   "date": "Tue, 24 Nov 2026 16:53:00 GMT",
+   "words": 280,
+   "maxSim": 0.47261088142393404,
+   "allSents": [
+    {
+     "text": "Could Moon water fuel future rockets? Japan unveils new rover",
+     "entail": 0.005917037151915145,
+     "contradict": 0.8482834544214165,
+     "sim": 0.47261088142393404
+    },
+    {
+     "text": "The Japan Aerospace Exploration Agency (JAXA) is planning to send a Japanese rover to the Moon through the LUPEX mission, Lunar Polar Exploration, in 2028 in collaboration with India.",
+     "entail": 0.001222267537518926,
+     "contradict": 0.8246129958876646,
+     "sim": 0.4452591650993367
+    },
+    {
+     "text": "Japan unveils new rover Japan in a recent breakthrough has unveiled a prototype of a rover with an ambition of searching for Moon water and turning it into something useful for future space missions.",
+     "entail": 0.0008544637965329771,
+     "contradict": 0.9082428238597116,
+     "sim": 0.42828010975851616
+    },
+    {
+     "text": "By contrast, when rockets burn oxygen and hydrogen to fly, the water they generate is unrecoverable, Hoshino explained.In 2024 JAXA landed an unmanned probe on the Moon, achieving a space milestone.",
+     "entail": 0.12561481100112948,
+     "contradict": 0.06747292942609763,
+     "sim": 0.4070313766412854
+    },
+    {
+     "text": "India has already achieved the success of landing a spacecraft near the lunar south pole in 2025.",
+     "entail": 0.0007466751868085903,
+     "contradict": 0.9906277135076254,
+     "sim": 0.3394574851405993
+    }
+   ]
+  },
+  {
+   "support": 0.00847873908919347,
+   "refute": 0.013003826603796105,
+   "stance": "neutral",
+   "quote": "On X, Jaxa said: \"We plan to attempt to resume operation again in mid to late May, when SLIM's solar cells start generating electricity.\"Slim's mission is to send out small probes to investigate the Moon and the inner layer of its surface, which Jaxa believe they can access at the crater where it landed.Figure caption, WATCH: These basketball sized probes are being carried by Slim",
+   "quoteProb": 0.015339041066435903,
+   "supQuote": "Japan's Moon lander survives another lunar night, waking up to take photos",
+   "refQuote": "On X, Jaxa said: \"We plan to attempt to resume operation again in mid to late May, when SLIM's solar cells start generating electricity.\"Slim's mission is to send out small probes to investigate the Moon and the inner layer of its surface, which Jaxa believe they can access at the crater where it landed.Figure caption, WATCH: These basketball sized probes are being carried by Slim",
+   "read": true,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Japan's Moon lander survives another lunar night, waking up to take photos",
+   "url": "https://www.bbc.co.uk/newsround/68950141",
+   "date": "Fri, 03 May 2024 10:49:00 GMT",
+   "words": 393,
+   "maxSim": 0.6361071209090746,
+   "allSents": [
+    {
+     "text": "On X, Jaxa said: \"We plan to attempt to resume operation again in mid to late May, when SLIM's solar cells start generating electricity.\"Slim's mission is to send out small probes to investigate the Moon and the inner layer of its surface, which Jaxa believe they can access at the crater where it landed.Figure caption, WATCH: These basketball sized probes are being carried by Slim",
+     "entail": 0.002608025439108424,
+     "contradict": 0.02129366353396057,
+     "sim": 0.6361071209090746
+    },
+    {
+     "text": "Japan's Moon lander survives another lunar night, waking up to take photos",
+     "entail": 0.019512962389524435,
+     "contradict": 0.02438594714817563,
+     "sim": 0.4937906530277063
+    },
+    {
+     "text": "Slim has now returned to sleep away the long lunar nights.",
+     "entail": 0.0019510819716162264,
+     "contradict": 0.009252672124824349,
+     "sim": 0.413848350312028
+    }
+   ]
+  },
+  {
+   "support": 0.9739839477087108,
+   "refute": 0.0016448195830002011,
+   "stance": "supports",
+   "quote": "Japan says ‘Slim’ spacecraft’s ‘precision landing’ on Moon successful.",
+   "quoteProb": 0.9808924618083513,
+   "supQuote": "Japan says ‘Slim’ spacecraft’s ‘precision landing’ on Moon successful.",
+   "refQuote": "Japan's Jaxa space agency announced on Thursday the success of its Slim Moon spacecraft in its unprecedented \"pinpoint\" landing within 100m (328ft) of its intended target on the lunar surface.",
+   "read": false,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Japan says ‘Slim’ spacecraft’s ‘precision landing’ on Moon successful",
+   "url": "https://uk.news.yahoo.com/japan-says-slim-spacecraft-precision-054054167.html",
+   "date": "Wed, 24 Jan 2024 22:13:00 GMT",
+   "words": 0,
+   "maxSim": 0.7849811603871601,
+   "allSents": [
+    {
+     "text": "Japan says ‘Slim’ spacecraft’s ‘precision landing’ on Moon successful.",
+     "entail": 0.9808924618083513,
+     "contradict": 0.0012734057166552805,
+     "sim": 0.7849811603871601
+    },
+    {
+     "text": "Japan's Jaxa space agency announced on Thursday the success of its Slim Moon spacecraft in its unprecedented \"pinpoint\" landing within 100m (328ft) of its intended target on the lunar surface.",
+     "entail": 0.9532584054097893,
+     "contradict": 0.0017686242051151747,
+     "sim": 0.7562747678549959
+    }
+   ]
+  },
+  {
+   "support": 0.9810143828108098,
+   "refute": 0.0013444163600177805,
+   "stance": "supports",
+   "quote": "An image of Japan’s historic Smart Lander for Investigating Moon (SLIM) spacecraft, which successfully reached the moon last week, ...",
+   "quoteProb": 0.9864182538438271,
+   "supQuote": "An image of Japan’s historic Smart Lander for Investigating Moon (SLIM) spacecraft, which successfully reached the moon last week, ...",
+   "refQuote": "Image reveals Japan’s historic SLIM spacecraft landed upside down on the moon.",
+   "read": false,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Image reveals Japan’s historic SLIM spacecraft landed upside down on the moon",
+   "url": "https://uk.news.yahoo.com/image-reveals-japan-historic-slim-203918974.html",
+   "date": "Thu, 25 Jan 2024 12:39:00 GMT",
+   "words": 0,
+   "maxSim": 0.8400782761266243,
+   "allSents": [
+    {
+     "text": "Image reveals Japan’s historic SLIM spacecraft landed upside down on the moon.",
+     "entail": 0.9648027697117582,
+     "contradict": 0.001530441041220361,
+     "sim": 0.8400782761266243
+    },
+    {
+     "text": "An image of Japan’s historic Smart Lander for Investigating Moon (SLIM) spacecraft, which successfully reached the moon last week, ...",
+     "entail": 0.9864182538438271,
+     "contradict": 0.0007863423164100393,
+     "sim": 0.768200592330212
+    }
+   ]
+  },
+  {
+   "support": 0.35557109662961167,
+   "refute": 0.008215793124879451,
+   "stance": "neutral",
+   "quote": "Japan reveals first images of stricken Moon bot after landing on its NOSE – but there’s still hope for historic mission.",
+   "quoteProb": 0.45575683901681524,
+   "supQuote": "Japan reveals first images of stricken Moon bot after landing on its NOSE – but there’s still hope for historic mission.",
+   "refQuote": "The spacecraft had just enough power to beam these images back to Earth, thanks to its trusty robot sidekicks THE FIRST images of Japan’s troubled Moon lander have been beamed back to Earth, which ...",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Sun",
+   "title": "Japan reveals first images of stricken Moon bot after landing on its NOSE – but there’s still hope for historic mission",
+   "url": "https://www.thesun.co.uk/tech/25503641/japan-slim-moon-lander-images-mission-battery/",
+   "date": "Thu, 25 Jan 2024 08:36:00 GMT",
+   "words": 0,
+   "maxSim": 0.5647909540883063,
+   "allSents": [
+    {
+     "text": "The spacecraft had just enough power to beam these images back to Earth, thanks to its trusty robot sidekicks THE FIRST images of Japan’s troubled Moon lander have been beamed back to Earth, which ...",
+     "entail": 0.07271719073673082,
+     "contradict": 0.021430181085930988,
+     "sim": 0.5647909540883063
+    },
+    {
+     "text": "Japan reveals first images of stricken Moon bot after landing on its NOSE – but there’s still hope for historic mission.",
+     "entail": 0.9340691480949744,
+     "contradict": 0.010837450119581222,
+     "sim": 0.47077418088501743
+    }
+   ]
+  },
+  {
+   "support": 0.01647003365551872,
+   "refute": 0.11000058192921405,
+   "stance": "neutral",
+   "quote": "The lunar probe 'SLIM' is unveiled at the Tanegashima Space Center in Minamitane Town, Kagoshima Prefecture, south-western Japan, on June 4, 2023.",
+   "quoteProb": 0.14103676224874495,
+   "supQuote": "The lunar probe 'SLIM' is unveiled at the Tanegashima Space Center in Minamitane Town, Kagoshima Prefecture, south-western Japan, on June 4, 2023.",
+   "refQuote": "The lunar probe 'SLIM' is unveiled at the Tanegashima Space Center in Minamitane Town, Kagoshima Prefecture, south-western Japan, on June 4, 2023.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "LBC",
+   "title": "Japan becomes fifth country to land spacecraft on the moon, but vital solar cells aren't working",
+   "url": "https://www.lbc.co.uk/article/japan-land-spacecraft-slim-on-the-moon-solar-cells-fail-5HjccXx_2/",
+   "date": "Fri, 19 Jan 2024 10:46:00 GMT",
+   "words": 557,
+   "maxSim": 0.6219553536692746,
+   "allSents": [
+    {
+     "text": "It is unclear how close to the target SLIM landed.One official said: \"Landing on the moon itself is very difficult, so doing something like this is very challenging and making effort is very important.\"",
+     "entail": 0.0026538541898356595,
+     "contradict": 0.004504760074185427,
+     "sim": 0.6219553536692746
+    },
+    {
+     "text": "Japan becomes fifth country to land spacecraft on the moon, but vital solar cells aren't working",
+     "entail": 0.012001648268876805,
+     "contradict": 0.028959235977868945,
+     "sim": 0.5949912288797654
+    },
+    {
+     "text": "The lunar probe 'SLIM' is unveiled at the Tanegashima Space Center in Minamitane Town, Kagoshima Prefecture, south-western Japan, on June 4, 2023.",
+     "entail": 0.019998660111490468,
+     "contradict": 0.24857036518220946,
+     "sim": 0.5902175102152996
+    },
+    {
+     "text": "The unmanned spacecraft, called SLIM, touched down on the lunar surface on Friday, meaning the mission is technically a success.But the spacecraft's solar cells appear not to be working, meaning that it cannot generate electricity to power the activities planned for it.",
+     "entail": 0.002372650947480044,
+     "contradict": 0.008644169661352013,
+     "sim": 0.5890664825213054
+    },
+    {
+     "text": "Picture: JAXA/Alamy Japan has become the fifth country to land a spacecraft on the moon, but the mission has run into serious difficulties already.",
+     "entail": 0.02051440307316685,
+     "contradict": 0.02599291983558018,
+     "sim": 0.5752292163701858
+    },
+    {
+     "text": "Picture: Alamy The first photo of SLIM on the moon was originally due to be released at around 7.20 UK time.",
+     "entail": 0.0018209273643979194,
+     "contradict": 0.041883862110599086,
+     "sim": 0.5159299182464097
+    },
+    {
+     "text": "It is possible that when the moon changes position relative to the sun, the solar panels may start functioning properly.SLIM, which is relatively small at 200kg, was set to carry out some scientific activities during its stay on the moon, which was supposed to last about two weeks.",
+     "entail": 0.0016238124111549184,
+     "contradict": 0.0045359088203574755,
+     "sim": 0.5092795686528269
+    }
+   ]
+  },
+  {
+   "support": 0.8432051502785836,
+   "refute": 0.03667938271031284,
+   "stance": "supports",
+   "quote": "Japan is going to be an important partner in the return of astronauts to the Moon later this decade.Slim’s soft-landing augers well for the missions Japan will send in support of the astronauts.",
+   "quoteProb": 0.9324166471478512,
+   "supQuote": "Japan is going to be an important partner in the return of astronauts to the Moon later this decade.Slim’s soft-landing augers well for the missions Japan will send in support of the astronauts.",
+   "refQuote": "Japan makes contact with 'Moon Sniper' on lunar surface",
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Japan makes contact with 'Moon Sniper' on lunar surface",
+   "url": "https://www.bbc.com/news/live/science-environment-68019846",
+   "date": "Wed, 17 Jan 2024 16:00:00 GMT",
+   "words": 1932,
+   "maxSim": 0.7459596682498137,
+   "allSents": [
+    {
+     "text": "Key points from the Jaxa updatepublished at 19:02 GMT 19 January 2024 It's just after 04:00 in Tokyo, and after a long night's work for Japan's space agency, let's take a moment to recap today's events.The Slim spacecraft has made an historic landing on the Moon - making Japan only the fifth country to complete a lunar touchdown.",
+     "entail": 0.5755706596707808,
+     "contradict": 0.0013554161951321894,
+     "sim": 0.7459596682498137
+    },
+    {
+     "text": "Japan is going to be an important partner in the return of astronauts to the Moon later this decade.Slim’s soft-landing augers well for the missions Japan will send in support of the astronauts.",
+     "entail": 0.9324166471478512,
+     "contradict": 0.005402895149486417,
+     "sim": 0.6923167866766429
+    },
+    {
+     "text": "Japan's Moon landing success surpasses glitchespublished at 19:14 GMT 19 January 2024Jonathan AmosScience correspondent While Slim’s situation is concerning, don’t overlook the achievement of just getting down safely to the surface of the Moon.This is quite the feat.As we’ve been saying, historically only about a half of all attempts succeed.Japan is now in that “win column”, along with the US, the Soviet Union, China and India.",
+     "entail": 0.01115145994247843,
+     "contradict": 0.005961594155310075,
+     "sim": 0.6009404687659098
+    },
+    {
+     "text": "Japan makes contact with 'Moon Sniper' on lunar surface",
+     "entail": 0.026305402181141066,
+     "contradict": 0.15049139185652485,
+     "sim": 0.5142334301908708
+    },
+    {
+     "text": "He says they are currently prioritising downloading the navigation data of the Slim craft, especially the trajectory of its descent and the photographs taken as the craft landed.",
+     "entail": 0.0035323585061579773,
+     "contradict": 0.0030148032135410238,
+     "sim": 0.4182751351751425
+    },
+    {
+     "text": "Collaboration in space exploration essential, says Jaxapublished at 18:06 GMT 19 January 2024 Jaxa officials are next asked about what message they would give to children and young people.\"Landing on the Moon itself is very difficult, so doing something like this is very challenging and making effort is very important,\" one official says.",
+     "entail": 0.0004524653253385094,
+     "contradict": 0.0053226583736225045,
+     "sim": 0.3827774352197836
+    },
+    {
+     "text": "They've turned off heaters and are now pulling down pictures from the craft and data that will tell them how well the landing software worked.The agency won't immediately give up on Slim if it does fall silent.",
+     "entail": 0.0020680457540522214,
+     "contradict": 0.0014473243454514177,
+     "sim": 0.3567137257527205
+    }
+   ]
+  },
+  {
+   "support": 0.8339606485975127,
+   "refute": 0.22174904610741217,
+   "stance": "supports",
+   "quote": "Japan's SLIM spacecraft regains power nine days after historic lunar landing.",
+   "quoteProb": 0.9648041551495549,
+   "supQuote": "Japan's SLIM spacecraft regains power nine days after historic lunar landing.",
+   "refQuote": "Japan's SLIM spacecraft has regained power more than a week after it ran out of electricity after landing on the moon.",
+   "read": false,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sky",
+   "title": "Japan's SLIM spacecraft regains power nine days after historic lunar landing",
+   "url": "https://news.sky.com/story/japans-slim-spacecraft-regains-power-nine-days-after-historic-lunar-landing-13059163",
+   "date": "Sun, 28 Jan 2024 23:54:00 GMT",
+   "words": 0,
+   "maxSim": 0.6677463468239349,
+   "allSents": [
+    {
+     "text": "Japan's SLIM spacecraft regains power nine days after historic lunar landing.",
+     "entail": 0.9648041551495549,
+     "contradict": 0.0023877712311157857,
+     "sim": 0.6677463468239349
+    },
+    {
+     "text": "Japan's SLIM spacecraft has regained power more than a week after it ran out of electricity after landing on the moon.",
+     "entail": 0.4414301289413863,
+     "contradict": 0.3661242046199749,
+     "sim": 0.6617278894056571
+    },
+    {
+     "text": "The Japan Aerospace Exploration Agency (JAXA) said it re-established ...",
+     "entail": 0.007500931056637907,
+     "contradict": 0.0131318883669644,
+     "sim": 0.3423024655057694
+    }
+   ]
+  },
+  {
+   "support": 0.6845159728334919,
+   "refute": 0.030915475127064548,
+   "stance": "supports",
+   "quote": "JAPAN’S SLIM moon lander has successfully touched down on the lunar surface – but officials fear all is not well.",
+   "quoteProb": 0.9118974264998656,
+   "supQuote": "JAPAN’S SLIM moon lander has successfully touched down on the lunar surface – but officials fear all is not well.",
+   "refQuote": "Japan’s space agency gives update on Moon mission as spacecraft encounters problems following landing.",
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Sun",
+   "title": "Japan’s space agency gives update on Moon mission as spacecraft encounters problems following landing",
+   "url": "https://www.thesun.co.uk/tech/25418181/japan-moon-landing-slim-when-peregrine/",
+   "date": "Fri, 19 Jan 2024 05:04:00 GMT",
+   "words": 0,
+   "maxSim": 0.6248744935689311,
+   "allSents": [
+    {
+     "text": "JAPAN’S SLIM moon lander has successfully touched down on the lunar surface – but officials fear all is not well.",
+     "entail": 0.9824227681550305,
+     "contradict": 0.000851611933107362,
+     "sim": 0.6248744935689311
+    },
+    {
+     "text": "Japan’s space agency gives update on Moon mission as spacecraft encounters problems following landing.",
+     "entail": 0.0035106748180178046,
+     "contradict": 0.10570273560723809,
+     "sim": 0.536440053567344
+    }
+   ]
+  },
+  {
+   "support": 0.28124457854515805,
+   "refute": 0.24470754982092374,
+   "stance": "neutral",
+   "quote": "The most recent came last week when a private space company, Astrobotic Technology, launched its Peregrine mission – which failed due to a fuel leak in space and it fell back down to Earth to burn up in the atmosphere.As the Slim spacecraft descended, JAXA’s mission control said that everything was going as planned and later said that Slim was on the lunar surface.",
+   "quoteProb": 0.310750671974583,
+   "supQuote": "Japan is in contact with its newly arrived Moon lander, but it appears to be having technical problems, the country’s space agency has said.The country sent its “Slim” spacecraft to the lunar surface, with the hope of becoming only the fifth country to successfully land on the moon.",
+   "refQuote": "The most recent came last week when a private space company, Astrobotic Technology, launched its Peregrine mission – which failed due to a fuel leak in space and it fell back down to Earth to burn up in the atmosphere.As the Slim spacecraft descended, JAXA’s mission control said that everything was going as planned and later said that Slim was on the lunar surface.",
+   "read": true,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Independent",
+   "title": "Become an Independent member to bookmark this article",
+   "url": "https://www.independent.co.uk/space/japan-moon-landing-mission-sniper-fails-b2481710.html",
+   "date": "Fri, 19 Jan 2024 11:50:00 GMT",
+   "words": 835,
+   "maxSim": 0.7653702443642016,
+   "allSents": [
+    {
+     "text": "Japan has referred to the Slim spacecraft as the “moon sniper” because it aimed for a 100-metre-radius target, rather than the usual kilometres.JAXA said it considered itself to have successfully made a “soft landing” on the surface since most of the spacecraft’s instruments were still working.",
+     "entail": 0.20398774833240851,
+     "contradict": 0.04657818335994591,
+     "sim": 0.7653702443642016
+    },
+    {
+     "text": "Japan is in contact with its newly arrived Moon lander, but it appears to be having technical problems, the country’s space agency has said.The country sent its “Slim” spacecraft to the lunar surface, with the hope of becoming only the fifth country to successfully land on the moon.",
+     "entail": 0.3069968552827413,
+     "contradict": 0.009109594716492725,
+     "sim": 0.7312435267659867
+    },
+    {
+     "text": "The most recent came last week when a private space company, Astrobotic Technology, launched its Peregrine mission – which failed due to a fuel leak in space and it fell back down to Earth to burn up in the atmosphere.As the Slim spacecraft descended, JAXA’s mission control said that everything was going as planned and later said that Slim was on the lunar surface.",
+     "entail": 0.03743700936404816,
+     "contradict": 0.5920461491278476,
+     "sim": 0.57746272774463
+    },
+    {
+     "text": "It was aiming to land near the Shioli crater, close to a region covered in volcanic rock.Slim is a lightweight spacecraft about the size of a passenger vehicle.",
+     "entail": 0.002363759958085382,
+     "contradict": 0.010291206782273632,
+     "sim": 0.5737710734561255
+    },
+    {
+     "text": "If it had failed then its functions would have been lost completely, it argued.If Slim had landed successfully, Japan would have become the fifth country to accomplish the feat, after the United States, the Soviet Union, China and India.",
+     "entail": 0.09728176903308447,
+     "contradict": 0.07879498961356617,
+     "sim": 0.5378489285519541
+    },
+    {
+     "text": "The lander arrived early on Saturday morning Japanese time, it said.Since then, the spacecraft has been communicating with Earth but its solar panels are not generating electricity – and its batteries are rapidly running out, it said.The Japan Aerospace Exploration Agency (JAXA) did not know exactly why the solar panels were failing.",
+     "entail": 0.01279493227265058,
+     "contradict": 0.004135066124949812,
+     "sim": 0.3912765073613217
+    },
+    {
+     "text": "A spacecraft designed by a Japanese company crashed during a lunar landing attempt in April, and a new flagship rocket failed its debut launch in March.However, JAXA has a track record of achieving difficult landings.",
+     "entail": 0.0034138851632158048,
+     "contradict": 0.903227156564114,
+     "sim": 0.38723565950593175
+    }
+   ]
+  },
+  {
+   "support": 0.4499355854616294,
+   "refute": 0.010372621527564886,
+   "stance": "neutral",
+   "quote": "Stricken Japanese Moon mission landed on its nose",
+   "quoteProb": 0.5995419099787275,
+   "supQuote": "Stricken Japanese Moon mission landed on its nose",
+   "refQuote": "Stricken Japanese Moon mission landed on its nose",
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Stricken Japanese Moon mission landed on its nose",
+   "url": "https://www.bbc.com/news/science-environment-68091389",
+   "date": "Thu, 25 Jan 2024 00:35:00 GMT",
+   "words": 605,
+   "maxSim": 0.5676058490918102,
+   "allSents": [
+    {
+     "text": "This was achieved.\"Analysis of the data acquired before shutting down the power confirmed that Slim had reached the Moon's surface approximately 55m east of the original target landing site,\" said Jaxa, adding that the onboard computer had also taken a decision in the final moments of descent to move the craft to one side to avoid obstacles.This will delight officials, as will the success of the two rovers.",
+     "entail": 0.0014206525405351755,
+     "contradict": 0.000771843126138401,
+     "sim": 0.5676058490918102
+    },
+    {
+     "text": "Stricken Japanese Moon mission landed on its nose",
+     "entail": 0.8750272686192091,
+     "contradict": 0.03431346939589199,
+     "sim": 0.5398092905420891
+    },
+    {
+     "text": "This hopping robot has radio equipment that can contact mission control independently of Slim.The lander itself was shut down three hours after arrival because it could not get its solar cells to work.",
+     "entail": 0.003577474889427651,
+     "contradict": 0.014391029056507612,
+     "sim": 0.4092430221585069
+    }
+   ]
+  },
+  {
+   "support": 0.6969847509167191,
+   "refute": 0.3291096568960017,
+   "stance": "supports",
+   "quote": "Japan's SLIM spacecraft lands on moon, a first for the country",
+   "quoteProb": 0.917776990067905,
+   "supQuote": "Japan's SLIM spacecraft lands on moon, a first for the country",
+   "refQuote": "Tokyo time on Saturday (1520 GMT Friday).There was a tense wait for news after the Japan space agency’s mission control initially said that SLIM was on the lunar surface, but that it was still “checking its status.”",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Japan's SLIM spacecraft lands on moon, a first for the country",
+   "url": "https://www.thehindu.com/sci-tech/science/japans-slim-spacecraft-lands-on-moon-a-first-for-the-country/article67757174.ece",
+   "date": "Fri, 19 Jan 2024 07:57:00 GMT",
+   "words": 879,
+   "maxSim": 0.8977877374107619,
+   "allSents": [
+    {
+     "text": "Japan's SLIM spacecraft lands on moon, a first for the country",
+     "entail": 0.917776990067905,
+     "contradict": 0.0001846658811002593,
+     "sim": 0.8977877374107619
+    },
+    {
+     "text": "He said that the priority now was for the craft to gather as much moon data as possible on the remaining battery.Also read |Why is Japan’s ‘moon sniper’ landing mission important?Japan follows the United States, the Soviet Union, China and India in reaching the moon.Kuninaka said he believes that Japan’s space program at least achieved “minimum” success.SLIM landed on the moon at about 12:20 a.m.",
+     "entail": 0.013264214252653962,
+     "contradict": 0.022877193988079008,
+     "sim": 0.7382748772716801
+    },
+    {
+     "text": "Japan became the fifth country in history to reach the moon when its spacecraft landed on the lunar surface early Saturday, officials said.",
+     "entail": 0.016568203419772186,
+     "contradict": 0.007796226459721965,
+     "sim": 0.6467785166775063
+    },
+    {
+     "text": "Tokyo time on Saturday (1520 GMT Friday).There was a tense wait for news after the Japan space agency’s mission control initially said that SLIM was on the lunar surface, but that it was still “checking its status.”",
+     "entail": 0.03787410343411028,
+     "contradict": 0.647369662980273,
+     "sim": 0.6198177808533234
+    },
+    {
+     "text": "Kuninaka said while more time is needed, he personally thinks it was most likely achieved, based on his observation of data showing the spacecraft’s movement until the landing.SLIM, which was aiming to hit a very small target, is a lightweight spacecraft about the size of a passenger vehicle.",
+     "entail": 0.03475498296210008,
+     "contradict": 0.02311344603611933,
+     "sim": 0.568299864770461
+    },
+    {
+     "text": "The moon is important from the perspective of explorations of resources, and it can also be used as a base to go to other planets, like Mars, he said.SLIM is carrying two small autonomous probes — lunar excursion vehicles LEV-1 and LEV-2, which will be released just before landing.LEV-1, equipped with an antenna and a camera, is tasked with recording SLIM’s landing.",
+     "entail": 0.008910366155292155,
+     "contradict": 0.05448872363891896,
+     "sim": 0.5459651441872542
+    },
+    {
+     "text": "No further details were given until a news conference nearly two hours later.For the mission to be considered fully successful, space officials need to confirm whether SLIM made a pinpoint landing.",
+     "entail": 0.0019273707743745693,
+     "contradict": 0.0023825737286179696,
+     "sim": 0.45354258413837056
+    }
+   ]
+  },
+  {
+   "support": 0.023304935671912042,
+   "refute": 0.020041153476870726,
+   "stance": "neutral",
+   "quote": "Japan's moon lander comes back to life, says Jaxa",
+   "quoteProb": 0.03107324756254939,
+   "supQuote": "Japan's moon lander comes back to life, says Jaxa",
+   "refQuote": "Japan's moon lander comes back to life, says Jaxa",
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Japan's moon lander comes back to life, says Jaxa",
+   "url": "https://www.livemint.com/mint-lounge/business-of-life/japan-slim-moon-landing-jaxa-space-exploration-111706515628239.html",
+   "date": "Mon, 29 Jan 2024 00:30:00 GMT",
+   "words": 567,
+   "maxSim": 0.5028703824572264,
+   "allSents": [
+    {
+     "text": "Japan's moon lander comes back to life, says Jaxa",
+     "entail": 0.053608794517777024,
+     "contradict": 0.09673493898602427,
+     "sim": 0.5028703824572264
+    }
+   ]
+  },
+  {
+   "support": 0.6162300890283907,
+   "refute": 0.07771252392438027,
+   "stance": "supports",
+   "quote": "India's Chandrayaan-2 guides Japan's SLIM mission to land on Moon",
+   "quoteProb": 0.813208474560845,
+   "supQuote": "India's Chandrayaan-2 guides Japan's SLIM mission to land on Moon",
+   "refQuote": "However, before the collaboration between the two came into the picture, JAXA already benefited from ISRO's experiences.SLIM mission:After a months-long journey, SLIM entered lunar orbit on December 25.",
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "India's Chandrayaan-2 guides Japan's SLIM mission to land on Moon",
+   "url": "https://www.livemint.com/science/news/indias-chandrayaan-2-guides-japans-slim-mission-to-land-on-moon-11706187275448.html",
+   "date": "Thu, 25 Jan 2024 05:03:00 GMT",
+   "words": 316,
+   "maxSim": 0.7167363184189514,
+   "allSents": [
+    {
+     "text": "India's Chandrayaan-2 guides Japan's SLIM mission to land on Moon",
+     "entail": 0.813208474560845,
+     "contradict": 0.025278643030934175,
+     "sim": 0.7167363184189514
+    },
+    {
+     "text": "However, before the collaboration between the two came into the picture, JAXA already benefited from ISRO's experiences.SLIM mission:After a months-long journey, SLIM entered lunar orbit on December 25.",
+     "entail": 0.03529043433509903,
+     "contradict": 0.21842417122452687,
+     "sim": 0.5508675939432853
+    },
+    {
+     "text": "As per details, the SLIM's front is seen resting on the lunar terrain, its solar panels unfortunately obstructed and cutting off the potential for solar power generation.Meanwhile, JAXA's scientists said it would take a few months for them to assess what went wrong during the landing.",
+     "entail": 0.025491574151951545,
+     "contradict": 0.004691156765976338,
+     "sim": 0.5241937624157593
+    }
+   ]
+  },
+  {
+   "support": 0.9772210467460724,
+   "refute": 0.3586076558272116,
+   "stance": "supports",
+   "quote": "The Japan Aerospace Exploration Agency (JAXA) said its Smart Lander for Investigating Moon (SLIM) landed the moon's surface at around 12:20 a.m.",
+   "quoteProb": 0.9818631581271987,
+   "supQuote": "The Japan Aerospace Exploration Agency (JAXA) said its Smart Lander for Investigating Moon (SLIM) landed the moon's surface at around 12:20 a.m.",
+   "refQuote": "SLIM weighed 700 kg (1,540 lb) at launch, less than half of India's Chandrayaan-3.As the probe descended onto the surface, it was designed to recognise where it was flying by matching its camera's images with existing satellite photos of the moon.",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Japan's SLIM moon craft short on power after successful lunar landing",
+   "url": "https://www.moneycontrol.com/news/world/japans-slim-moon-craft-short-on-power-after-successful-lunar-landing-12089771.html",
+   "date": "Fri, 19 Jan 2024 16:01:00 GMT",
+   "words": 870,
+   "maxSim": 0.7352763048018356,
+   "allSents": [
+    {
+     "text": "Japan's SLIM moon craft short on power after successful lunar landing",
+     "entail": 0.9632947126026931,
+     "contradict": 0.0018462354415288422,
+     "sim": 0.7352763048018356
+    },
+    {
+     "text": "The Japan Aerospace Exploration Agency (JAXA) said its Smart Lander for Investigating Moon (SLIM) landed the moon's surface at around 12:20 a.m.",
+     "entail": 0.9818631581271987,
+     "contradict": 0.00051337899420925,
+     "sim": 0.6777051721113505
+    },
+    {
+     "text": "Tech giant Sony Group (6758.T), opens new tab, toymaker Tomy (7867.T), opens new tab and several Japanese universities jointly developed the robots.SLIM was launched on Japan's flagship H-IIA rocket in September and has taken a fuel-efficient four-month journey to the moon.",
+     "entail": 0.6737259177297847,
+     "contradict": 0.022020481153360978,
+     "sim": 0.5940817540402439
+    },
+    {
+     "text": "SLIM weighed 700 kg (1,540 lb) at launch, less than half of India's Chandrayaan-3.As the probe descended onto the surface, it was designed to recognise where it was flying by matching its camera's images with existing satellite photos of the moon.",
+     "entail": 0.001402582773930952,
+     "contradict": 0.8598507407435119,
+     "sim": 0.5853371539963925
+    },
+    {
+     "text": "\"So when the solar direction changes, and the light shines from a different direction, the light could end up hitting the solar cell.\"Signal from the SLIM was lost, data from NASA's Deep Space Network showed.",
+     "entail": 0.0009907793247882386,
+     "contradict": 0.6565259013770974,
+     "sim": 0.33838796968724705
+    }
+   ]
+  },
+  {
+   "support": 0.5523254437932839,
+   "refute": 0.19158442753856428,
+   "stance": "supports",
+   "quote": "Japan starts precision landing of 'moon sniper' SLIM spacecraft",
+   "quoteProb": 0.7245612888691635,
+   "supQuote": "Japan starts precision landing of 'moon sniper' SLIM spacecraft",
+   "refQuote": "A scale model of the Smart Lander for Investigating Moon (SLIM) spacecraft at the Japan Aerospace Exploration Agency (JAXA) Sagamihara Campus, in Sagamihara near Tokyo, Friday, Jan.",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Japan starts precision landing of 'moon sniper' SLIM spacecraft",
+   "url": "https://www.thehindu.com/sci-tech/science/japan-starts-precision-landing-of-moon-sniper-slim-spacecraft/article67756681.ece",
+   "date": "Thu, 18 Jan 2024 16:00:00 GMT",
+   "words": 535,
+   "maxSim": 0.784210604098059,
+   "allSents": [
+    {
+     "text": "Japan starts precision landing of 'moon sniper' SLIM spacecraft",
+     "entail": 0.7245612888691635,
+     "contradict": 0.016816632964401834,
+     "sim": 0.784210604098059
+    },
+    {
+     "text": "The failure caused widespread delays in Japan's space missions, including SLIM and a joint lunar exploration with India, which in August made a historic touchdown on the Moon's south pole.JAXA has twice landed on small asteroids, but a Moon landing is much more difficult due to its gravity.",
+     "entail": 0.0027830774370980705,
+     "contradict": 0.00416287571782143,
+     "sim": 0.6982627813514388
+    },
+    {
+     "text": "A scale model of the Smart Lander for Investigating Moon (SLIM) spacecraft at the Japan Aerospace Exploration Agency (JAXA) Sagamihara Campus, in Sagamihara near Tokyo, Friday, Jan.",
+     "entail": 0.009375664074890206,
+     "contradict": 0.23487252353774926,
+     "sim": 0.6799364412325355
+    },
+    {
+     "text": "19, 2024, prior to the pinpoint moon landing operation by the Smart Lander for Investigating Moon (SLIM) spacecraft. | Photo Credit: AP But the Japanese space agency has recently faced multiple setbacks in rocket development, including the launch failure in March of its new flagship rocket H3.",
+     "entail": 0.040378352211687694,
+     "contradict": 0.05555000568017071,
+     "sim": 0.6087364222447721
+    },
+    {
+     "text": "Japan is also home to several private-sector space start-ups and the JAXA aims to send an astronaut to the Moon as part of NASA's Artemis programme in the next few years.",
+     "entail": 0.0012331586906311903,
+     "contradict": 0.6907532003158392,
+     "sim": 0.48767327214666656
+    },
+    {
+     "text": "A real size model of the palm-sized Lunar Excursion Vehicle 2 (LEV-2) at the Japan Aerospace Exploration Agency (JAXA) Sagamihara Campus, in Sagamihara near Tokyo, Friday, Jan.",
+     "entail": 0.04473238174815326,
+     "contradict": 0.28293034853921123,
+     "sim": 0.34980144983186134
+    }
+   ]
+  },
+  {
+   "support": 0.8521859242193408,
+   "refute": 0.12189343767351019,
+   "stance": "supports",
+   "quote": "Japan's Moon Mission SLIM lands close to target: First image released | All details",
+   "quoteProb": 0.9311355663040026,
+   "supQuote": "Japan's Moon Mission SLIM lands close to target: First image released | All details",
+   "refQuote": "(Image Source : JAXA)First image released by JAXA (Japan's Space Agency) Mission Objectives and Challenges SLIM's mission is to investigate the Moon's origin by analysing minerals with a special camera.",
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "Japan's Moon Mission SLIM lands close to target: First image released | All details",
+   "url": "https://www.indiatvnews.com/science/japan-s-moon-mission-slim-lands-close-to-target-first-image-released-2024-01-25-913656",
+   "date": "Thu, 25 Jan 2024 00:45:00 GMT",
+   "words": 401,
+   "maxSim": 0.7231400663919264,
+   "allSents": [
+    {
+     "text": "Japan's Moon Mission SLIM lands close to target: First image released | All details",
+     "entail": 0.9311355663040026,
+     "contradict": 0.0011534371260129707,
+     "sim": 0.7231400663919264
+    },
+    {
+     "text": "Japan's Lunar Exploration History While SLIM's success is noteworthy, it's important to note that two previous Japanese lunar missions, one public and one private, had faced failures.",
+     "entail": 0.10614486847112713,
+     "contradict": 0.005686080118435162,
+     "sim": 0.5954294263802177
+    },
+    {
+     "text": "(Image Source : JAXA)First image released by JAXA (Japan's Space Agency) Mission Objectives and Challenges SLIM's mission is to investigate the Moon's origin by analysing minerals with a special camera.",
+     "entail": 0.009081413189186776,
+     "contradict": 0.27106690835916175,
+     "sim": 0.5905878661848166
+    },
+    {
+     "text": "New Delhi: Japan's space agency, JAXA, celebrated the successful landing of its Smart Lander for Investigating Moon (SLIM) mission.",
+     "entail": 0.7680727969247013,
+     "contradict": 0.011181795644229494,
+     "sim": 0.5804004387997979
+    },
+    {
+     "text": "The craft, nicknamed the \"Moon Sniper,\" touched down about 55 meters from its target on the lunar surface, making Japan the fifth nation to achieve a soft landing on the Moon after the United States, Soviet Union, China, and India.",
+     "entail": 0.6672851635940666,
+     "contradict": 0.05062972620650029,
+     "sim": 0.5691208683709801
+    },
+    {
+     "text": "SLIM, launched on a Mitsubishi Heavy H2A rocket in September, entered lunar orbit on December 25.",
+     "entail": 0.6952514510994977,
+     "contradict": 0.012450627692797813,
+     "sim": 0.558492048358255
+    },
+    {
+     "text": "Successful Landing, But Power Concerns The first images released by JAXA show the SLIM lander intact on the rocky lunar surface.",
+     "entail": 0.0694679674270154,
+     "contradict": 0.0029111081515464906,
+     "sim": 0.4680745900361925
+    }
+   ]
+  },
+  {
+   "support": 0.7346426042909724,
+   "refute": 0.0007937920314031392,
+   "stance": "supports",
+   "quote": "Japan says SLIM moon probe achieved 'pinpoint' landing",
+   "quoteProb": 0.9795234723879631,
+   "supQuote": "Japan says SLIM moon probe achieved 'pinpoint' landing",
+   "refQuote": "Japan says SLIM moon probe achieved 'pinpoint' landing",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Japan says SLIM moon probe achieved 'pinpoint' landing",
+   "url": "https://www.moneycontrol.com/news/world/japan-says-slim-moon-probe-achieved-pinpoint-landing-12124031.html",
+   "date": "Wed, 24 Jan 2024 16:00:00 GMT",
+   "words": 525,
+   "maxSim": 0.7006720063686541,
+   "allSents": [
+    {
+     "text": "Japan says SLIM moon probe achieved 'pinpoint' landing",
+     "entail": 0.9795234723879631,
+     "contradict": 0.0011312735340773777,
+     "sim": 0.7006720063686541
+    }
+   ]
+  },
+  {
+   "support": 0.52763562540712,
+   "refute": 0.6335894186844275,
+   "stance": "mixed",
+   "quote": "Japan's 'Moon Sniper' spacecraft attempts historic lunar landing",
+   "quoteProb": 0.6516641674710703,
+   "supQuote": "A rocket carrying the Japan’s Slim moon lander is launched at Tanegashima Space Center on 7 September 2023.",
+   "refQuote": "Japan's 'Moon Sniper' spacecraft attempts historic lunar landing",
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Japan's 'Moon Sniper' spacecraft attempts historic lunar landing",
+   "url": "https://timesofindia.indiatimes.com/science/japans-moon-sniper-spacecraft-attempts-historic-lunar-landing/articleshow/106971824.cms",
+   "date": "Fri, 19 Jan 2024 00:41:00 GMT",
+   "words": 609,
+   "maxSim": 0.6642586715333967,
+   "allSents": [
+    {
+     "text": "(Reuters)TOKYO: Japan's innovative \"Moon Sniper\" spacecraft, part of the Smart Lander for Investigating Moon (SLIM) mission, is gearing up for a historic lunar touchdown at midnight on Saturday.",
+     "entail": 0.24214143424014484,
+     "contradict": 0.3873055308862895,
+     "sim": 0.6642586715333967
+    },
+    {
+     "text": "Japan's 'Moon Sniper' spacecraft attempts historic lunar landing",
+     "entail": 0.006364753054477881,
+     "contradict": 0.9574303699231119,
+     "sim": 0.6241916116124674
+    },
+    {
+     "text": "Although JAXA has successfully landed on an asteroid, the Moon presents a greater challenge due to its stronger gravitational force.Additionally, SLIM aims to uncover insights into the Moon's potential water resources, which are vital for future lunar bases.",
+     "entail": 0.004424362175868466,
+     "contradict": 0.9320679284659495,
+     "sim": 0.60647734396721
+    },
+    {
+     "text": "A rocket carrying the Japan’s Slim moon lander is launched at Tanegashima Space Center on 7 September 2023.",
+     "entail": 0.7409390091274348,
+     "contradict": 0.021781174371668058,
+     "sim": 0.5941944233511782
+    },
+    {
+     "text": "\"This technological leap allows for more specific scientific questions to be addressed,\" she told AFP, while also cautioning about the high technological challenge and the risks involved.SLIM's primary objective is to land in a crater where the Moon's mantle, typically found deep beneath its crust, is believed to be accessible on the surface.",
+     "entail": 0.001601397814219044,
+     "contradict": 0.06144441397317752,
+     "sim": 0.5531955472183099
+    },
+    {
+     "text": "The mission's spherical metal probe, slightly larger than a tennis ball and equipped with a camera, was jointly developed by JAXA and Japanese toy giant Takara Tomy, adding a playful element to this ambitious project.In a nod to public engagement, JAXA has released an online video game, \"SLIM: The pinpoint moon landing game,\" coinciding with the mission.",
+     "entail": 0.011242485848207178,
+     "contradict": 0.005657220876375261,
+     "sim": 0.528571500120571
+    },
+    {
+     "text": "This mission is crucial for Japan, especially following two unsuccessful lunar missions and recent rocket failures, including post-launch explosions.The mission echoes India's triumph in August, when it became the first nation to land an uncrewed craft near the Moon's largely unexplored south pole.",
+     "entail": 0.0033944309179285603,
+     "contradict": 0.8575143895969809,
+     "sim": 0.525843791318552
+    }
+   ]
+  },
+  {
+   "support": 0.9677154811638198,
+   "refute": 0.20665580460699717,
+   "stance": "supports",
+   "quote": "Japan praises 'pinpoint' moon landing by its SLIM probe",
+   "quoteProb": 0.9800726688260417,
+   "supQuote": "Japan praises 'pinpoint' moon landing by its SLIM probe",
+   "refQuote": "Home to several private space startups, Japan aims to send an astronaut to the moon in NASA's Artemis programme in the next few years.",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Express Tribune",
+   "title": "Japan praises 'pinpoint' moon landing by its SLIM probe",
+   "url": "https://tribune.com.pk/story/2454367/japan-praises-pinpoint-moon-landing-by-its-slim-probe",
+   "date": "Thu, 25 Jan 2024 03:40:00 GMT",
+   "words": 643,
+   "maxSim": 0.699309037318696,
+   "allSents": [
+    {
+     "text": "Japan praises 'pinpoint' moon landing by its SLIM probe",
+     "entail": 0.9800726688260417,
+     "contradict": 0.000738877982091328,
+     "sim": 0.699309037318696
+    },
+    {
+     "text": "Read Japan's Slim makes soft moon landing, battles solar cell failure In the absence of engine trouble, it could have landed as close as 3 m to 4 m (10 ft to 13 ft) from the target, he said.",
+     "entail": 0.8091590958694723,
+     "contradict": 0.004486697810657709,
+     "sim": 0.6873296557444901
+    },
+    {
+     "text": "PHOTO: REUTERS TOKYO: Japan's moon lander achieved an unusually precise touchdown within 100 m (328 feet) of its target, the space agency said on Thursday, after the nation became the fifth to put a spacecraft on the moon with the weekend touchdown of its SLIM probe.",
+     "entail": 0.9306439181771538,
+     "contradict": 0.0034523081136308654,
+     "sim": 0.6837851431889141
+    },
+    {
+     "text": "That delayed many of Japan's space missions, including SLIM and LUPEX, a joint lunar exploration project with India, which made a historic touchdown on the moon's south pole in August.",
+     "entail": 0.926605237472668,
+     "contradict": 0.0032911643835059103,
+     "sim": 0.645005348563266
+    },
+    {
+     "text": "The Japan Aerospace Exploration Agency (JAXA) said it received all data about the touchdown of its Smart Lander for Investigating Moon (SLIM) within the 2 hours and 37 minutes before the lander lost power.",
+     "entail": 0.7416336875093787,
+     "contradict": 0.0182959757766202,
+     "sim": 0.5897329787804223
+    },
+    {
+     "text": "Japan hopes demonstration of what it called a \"pinpoint\" moon landing will revitalise a space programme Reuters January 25, 2024 3 min read Daichi Hirano, Hitoshi Kuninaka, Shinichiro Sakai and Masatsugu Otsuki from the Japan Aerospace Exploration Agency (JAXA), smile in front of a screen showing an image taken by LEV-2 on the moon, after their press conference on SLIM’s moon landing mission, in Tokyo, Japan January 25, 2024.",
+     "entail": 0.13381592932791095,
+     "contradict": 0.10778830951245755,
+     "sim": 0.5162264071694639
+    },
+    {
+     "text": "Home to several private space startups, Japan aims to send an astronaut to the moon in NASA's Artemis programme in the next few years.",
+     "entail": 0.0006377663196980976,
+     "contradict": 0.9027995078029447,
+     "sim": 0.5077326145747845
+    }
+   ]
+  },
+  {
+   "support": 0.038130947609237964,
+   "refute": 0.02022814182967712,
+   "stance": "neutral",
+   "quote": "Japan's SLIM mission exceeded expectations, while NASA’s Perseverance found evidence of ancient life on Mars.",
+   "quoteProb": 0.050841263478983954,
+   "supQuote": "Japan's SLIM mission exceeded expectations, while NASA’s Perseverance found evidence of ancient life on Mars.",
+   "refQuote": "Japan's SLIM mission exceeded expectations, while NASA’s Perseverance found evidence of ancient life on Mars.",
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Slim Moon Mission",
+   "url": "https://www.ndtv.com/topic/slim-moon-mission",
+   "date": "Mon, 09 Dec 2024 16:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5134627581290744,
+   "allSents": [
+    {
+     "text": "Japan's SLIM mission exceeded expectations, while NASA’s Perseverance found evidence of ancient life on Mars.",
+     "entail": 0.08336087462565545,
+     "contradict": 0.08657198753643265,
+     "sim": 0.5134627581290744
+    }
+   ]
+  },
+  {
+   "support": 0.7462642442157927,
+   "refute": 0.6432511709102142,
+   "stance": "mixed",
+   "quote": "Japan’s Moon lander SLIM powers up on lunar surface, captures image of ‘toy poodle’",
+   "quoteProb": 0.983384811441159,
+   "supQuote": "Japan’s Moon lander SLIM powers up on lunar surface, captures image of ‘toy poodle’",
+   "refQuote": "NASA’s Lunar Reconnaissance Orbiter spotted SLIM while flying about 50 miles (80 km) above the Moon’s surface on January 24.Earlier, the space agency shared a picture of the SLIM spacecraft on the surface of the Moon and wrote, “The Lunar Excursion Vehicle 2 (LEV-2 / SORA-Q) has successfully taken an image of the #SLIM spacecraft on the Moon.",
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Japan’s Moon lander SLIM powers up on lunar surface, captures image of ‘toy poodle’",
+   "url": "https://www.hindustantimes.com/trending/japan-s-moon-lander-slim-powers-up-on-lunar-surface-captures-image-of-toy-poodle-101706698492582.html",
+   "date": "Tue, 30 Jan 2024 16:00:00 GMT",
+   "words": 562,
+   "maxSim": 0.6619996008737055,
+   "allSents": [
+    {
+     "text": "NASA’s Lunar Reconnaissance Orbiter spotted SLIM while flying about 50 miles (80 km) above the Moon’s surface on January 24.Earlier, the space agency shared a picture of the SLIM spacecraft on the surface of the Moon and wrote, “The Lunar Excursion Vehicle 2 (LEV-2 / SORA-Q) has successfully taken an image of the #SLIM spacecraft on the Moon.",
+     "entail": 0.0007181413094702654,
+     "contradict": 0.9707937980963632,
+     "sim": 0.6619996008737055
+    },
+    {
+     "text": "Japan’s Moon lander SLIM powers up on lunar surface, captures image of ‘toy poodle’",
+     "entail": 0.983384811441159,
+     "contradict": 0.0009219814610740392,
+     "sim": 0.6519330437943268
+    },
+    {
+     "text": "Smart Lander for Investigating Moon (SLIM) is now taking pictures of the lunar surface and transmitting them to the Earth.Japan: The picture shared by JAXA shows the 'toy poodle' on the surface of the Moon.",
+     "entail": 0.04134378016171158,
+     "contradict": 0.3824350077237905,
+     "sim": 0.5954710440388297
+    },
+    {
+     "text": "Japan Moon mission aims to test new landing technology that would allow Moon missions to land “where we want to, rather than where it is easy to land.”Prefer HTon Google Japan Aerospace Exploration Agency (JAXA) took to X on January 29 to share that communication has been established with its Moon lander, and operations have been resumed.",
+     "entail": 0.024686397362955956,
+     "contradict": 0.09663071650351493,
+     "sim": 0.5136706422348202
+    },
+    {
+     "text": "After orbiting Earth, it entered lunar orbit on December 25, 2023, to land near the Shioli crater in a region covered in volcanic rock.Unlike most previous probes that landed in zones of about 10 kilometres (6 miles) wide, SLIM aimed at a target of just 100 meters (330 feet).",
+     "entail": 0.0012055950331903071,
+     "contradict": 0.0015647878334978504,
+     "sim": 0.4988074739731161
+    },
+    {
+     "text": "This figure shows the ‘toy poodle’ observed in the multi-band observation.”The space agency also recognised NASA’s role in spotting SLIM and wrote, “This is another great example of international collaboration on the lunar surface.”",
+     "entail": 0.002697706785226086,
+     "contradict": 0.22923433376226635,
+     "sim": 0.39437911957242183
+    },
+    {
+     "text": "SLIM is now analysing the composition of olivine rocks on the lunar surface using its multi-band spectral camera.",
+     "entail": 0.0011861690042221412,
+     "contradict": 0.044484113808706954,
+     "sim": 0.37056476668755184
+    }
+   ]
+  },
+  {
+   "support": 0.5396684369516943,
+   "refute": 0.1501864261287016,
+   "stance": "supports",
+   "quote": "Japan SLIM moon mission update: JAXA releases 1st image, says ‘landing was around 55 metres from target’",
+   "quoteProb": 0.6522128319915199,
+   "supQuote": "Japan SLIM moon mission update: JAXA releases 1st image, says ‘landing was around 55 metres from target’",
+   "refQuote": "In April, Japanese startup ispace tried in vain to become the first private company to land on the Moon, losing communication with its craft after what it described as a \"hard landing\".(With inputs from AFP, Reuters)",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Japan SLIM moon mission update: JAXA releases 1st image, says ‘landing was around 55 metres from target’",
+   "url": "https://www.livemint.com/science/japan-slim-moon-mission-update-jaxa-releases-1st-image-says-landing-was-around-55-metres-from-target-11706166245572.html",
+   "date": "Wed, 24 Jan 2024 23:44:00 GMT",
+   "words": 548,
+   "maxSim": 0.6487709609160945,
+   "allSents": [
+    {
+     "text": "Japan SLIM moon mission update: JAXA releases 1st image, says ‘landing was around 55 metres from target’",
+     "entail": 0.6545111743174885,
+     "contradict": 0.013870859754717883,
+     "sim": 0.6487709609160945
+    },
+    {
+     "text": "It initially orbited Earth and entered lunar orbit on 25 December.View full ImageHitoshi Kuninaka, Daichi Hirano, Masatsugu Otsuki and Shinichiro Sakai from JAXA, sit in front of a screen showing an image taken by LEV-2 on the moon, during a press conference on SLIM’s moon landing mission, in Tokyo, Japan January 25, 2024.",
+     "entail": 0.22786006093096917,
+     "contradict": 0.03757138150462741,
+     "sim": 0.6103323059441235
+    },
+    {
+     "text": "(Image: Reuters)SLIM is one of several recent lunar missions by governments and private firms, 50 years after the first human Moon landing.",
+     "entail": 0.002357063530553546,
+     "contradict": 0.04595701249930884,
+     "sim": 0.5740924875598817
+    },
+    {
+     "text": "However, the lack of electricity generated by the lightweight spacecraft's solar batteries put a dampener on the festivities.View full ImageHandout photo released on January 25, 2024 shows rocks given nicknames in this mosaic of monochrome images of the lunar surface scan captured by the multi-band spectroscopic camera (MBC) mounted on the private company's lunar module for the SLIM mission, after landing on the Moon on January 20.",
+     "entail": 0.00392956490086461,
+     "contradict": 0.007145578040891528,
+     "sim": 0.5350189324348502
+    },
+    {
+     "text": "In April, Japanese startup ispace tried in vain to become the first private company to land on the Moon, losing communication with its craft after what it described as a \"hard landing\".(With inputs from AFP, Reuters)",
+     "entail": 0.0035451412816296848,
+     "contradict": 0.9680379603713054,
+     "sim": 0.47959568762116694
+    },
+    {
+     "text": "The photo taken by a mini-rover showed the boxy yellow lander sitting intact at a slight angle on the rocky grey surface, lunar slopes rising in the distance.\"SLIM succeeded in a pin-point soft landing... the landing point is confirmed to be 55 metres away from the target point,\" space agency JAXA said.",
+     "entail": 0.022931871233543646,
+     "contradict": 0.010980111064586549,
+     "sim": 0.4753344655672028
+    },
+    {
+     "text": "The soft lunar landing made Japan only the fifth nation to achieve the feat, after the United States, Soviet Union, China and India.",
+     "entail": 0.0362893909945591,
+     "contradict": 0.025832040154446838,
+     "sim": 0.4452113883872418
+    }
+   ]
+  },
+  {
+   "support": 0.8562403521187476,
+   "refute": 0.03565439840181146,
+   "stance": "supports",
+   "quote": "It plans to release a comprehensive report detailing the mission's successes and ongoing analyses.Mission highlights:Historic Landing: Launched on September 7, 2023, aboard the H-IIA Launch Vehicle No.47 from Tanegashima Space Center, SLIM made history on January 20, 2024, with Japan's first successful soft landing on the Moon.",
+   "quoteProb": 0.9620695697638662,
+   "supQuote": "It plans to release a comprehensive report detailing the mission's successes and ongoing analyses.Mission highlights:Historic Landing: Launched on September 7, 2023, aboard the H-IIA Launch Vehicle No.47 from Tanegashima Space Center, SLIM made history on January 20, 2024, with Japan's first successful soft landing on the Moon.",
+   "refQuote": "Credit: https://global.jaxa.jp) Japan Aerospace Exploration Agency (JAXA) has officially concluded the operations of the Smart Lander for Investigating Moon (SLIM), marking the end of a mission that that achieved significant milestones in lunar exploration, and established Japan as the fifth country to land on the Moon.",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Japan’s SLIM Lunar Mission concludes: JAXA reflects on milestones and future analyses",
+   "url": "https://www.moneycontrol.com/news/space/japans-slim-lunar-mission-concludes-jaxa-reflects-on-milestones-and-future-analyses-12810637.html",
+   "date": "Fri, 30 Aug 2024 01:05:00 GMT",
+   "words": 621,
+   "maxSim": 0.6818736491578807,
+   "allSents": [
+    {
+     "text": "Credit: https://global.jaxa.jp) Japan Aerospace Exploration Agency (JAXA) has officially concluded the operations of the Smart Lander for Investigating Moon (SLIM), marking the end of a mission that that achieved significant milestones in lunar exploration, and established Japan as the fifth country to land on the Moon.",
+     "entail": 0.20517781722556064,
+     "contradict": 0.044524699281083685,
+     "sim": 0.6818736491578807
+    },
+    {
+     "text": "This achievement positioned Japan as the fifth nation to achieve a lunar landing and set a new standard for precision landing technology.Mission achievements:SLIM, launched on September 7, 2023, aboard the H-IIA Launch Vehicle No.47 from Tanegashima Space Center, achieved a significant milestone on January 20, 2024, with Japan's first successful soft landing on the Moon.",
+     "entail": 0.4696077422686958,
+     "contradict": 0.02997377645997139,
+     "sim": 0.6804190251907029
+    },
+    {
+     "text": "It plans to release a comprehensive report detailing the mission's successes and ongoing analyses.Mission highlights:Historic Landing: Launched on September 7, 2023, aboard the H-IIA Launch Vehicle No.47 from Tanegashima Space Center, SLIM made history on January 20, 2024, with Japan's first successful soft landing on the Moon.",
+     "entail": 0.9620695697638662,
+     "contradict": 0.0011709006977640706,
+     "sim": 0.6609900761687735
+    },
+    {
+     "text": "This achievement made Japan the fifth country to accomplish a lunar landing, setting a new standard in precision landing technology.Challenges and technical issues:Despite the above achievements, SLIM faced several hurdles, according to JAXA:Power generation: An update provided by the agency earlier on January 22 said SLIM, successfully established initial communication with Earth.",
+     "entail": 0.2958057710853249,
+     "contradict": 0.00887748297776326,
+     "sim": 0.6293162288547204
+    },
+    {
+     "text": "Japan’s SLIM Lunar Mission concludes: JAXA reflects on milestones and future analyses",
+     "entail": 0.6644469638536413,
+     "contradict": 0.015636461570701875,
+     "sim": 0.5837900614679039
+    },
+    {
+     "text": "August 30, 2024 / 13:34 IST (Image: The Lunar Excursion Vehicle 2 (LEV-2 / SORA-Q) has successfully taken an image of the #SLIM spacecraft on the Moon.",
+     "entail": 0.010228610761788501,
+     "contradict": 0.020060859116063375,
+     "sim": 0.5536939341127615
+    },
+    {
+     "text": "The agency confirmed the mission's closure at 22:40 JST on August 23, 2024, following unsuccessful attempts to re-establish communication with the spacecraft, which had been lost between May and July.JAXA said despite facing several obstacles, SLIM achieved notable milestones in lunar exploration.",
+     "entail": 0.048198434639445537,
+     "contradict": 0.025124530442090662,
+     "sim": 0.5504154624207177
+    }
+   ]
+  },
+  {
+   "support": 0.7598731635995557,
+   "refute": 0.01691794852107793,
+   "stance": "supports",
+   "quote": "Japan’s SLIM Lander (Photo: JAXA) Japan’s lunar lander has reacted to a signal from Earth, indicating its survival through the two-week lunar night, according to the country’s space agency.",
+   "quoteProb": 0.7844195287456501,
+   "supQuote": "Japan’s SLIM Lander (Photo: JAXA) Japan’s lunar lander has reacted to a signal from Earth, indicating its survival through the two-week lunar night, according to the country’s space agency.",
+   "refQuote": "Japan's SLIM Lander survives lunar night as it responded to Earth's signal.",
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "Japan’s SLIM Lander: Unmanned Lander survives two-week lunar night, responds to signals sent from Earth",
+   "url": "https://www.financialexpress.com/life/science/japans-slim-lander-unmanned-lander-survives-two-week-lunar-night-responds-to-signals-sent-from-earth-bkg/3406481/",
+   "date": "Mon, 26 Feb 2024 22:44:00 GMT",
+   "words": 449,
+   "maxSim": 0.625278829069076,
+   "allSents": [
+    {
+     "text": "Slim, affectionately dubbed the “Moon Sniper” for its precision landing technology, successfully landed within its designated landing zone on January 20th.",
+     "entail": 0.00406700121597424,
+     "contradict": 0.002440387756996678,
+     "sim": 0.625278829069076
+    },
+    {
+     "text": "Japan's SLIM Lander survives lunar night as it responded to Earth's signal.",
+     "entail": 0.7249105106109972,
+     "contradict": 0.032415670744022754,
+     "sim": 0.5888612834452127
+    },
+    {
+     "text": "Japan’s SLIM Lander (Photo: JAXA) Japan’s lunar lander has reacted to a signal from Earth, indicating its survival through the two-week lunar night, according to the country’s space agency.",
+     "entail": 0.9536616185548181,
+     "contradict": 0.0018876836420257698,
+     "sim": 0.58788705523981
+    },
+    {
+     "text": "Japan’s SLIM Lander: Unmanned Lander survives two-week lunar night, responds to signals sent from Earth",
+     "entail": 0.8985858752884848,
+     "contradict": 0.008765166956183694,
+     "sim": 0.5672887816975051
+    },
+    {
+     "text": "The unmanned Smart Lander for Investigating Moon (Slim) landed at an uneven angle, causing its solar panels to face in the wrong direction, last month.",
+     "entail": 0.007149928286755276,
+     "contradict": 0.0300971662583493,
+     "sim": 0.5317352963008471
+    },
+    {
+     "text": "This achievement marked a significant success for Japan’s space program following a series of recent setbacks, solidifying the country as the fifth to accomplish a “soft landing” on the moon, joining the ranks of the US, Soviet Union, China, and India.",
+     "entail": 0.014955604886051124,
+     "contradict": 0.037085958488726686,
+     "sim": 0.5246294362259422
+    },
+    {
+     "text": "“Slim succeeded in surviving a night on the moon’s surface while maintaining its communication function.”",
+     "entail": 0.0019570046705456234,
+     "contradict": 0.005744305999828607,
+     "sim": 0.5019343865552857
+    }
+   ]
+  },
+  {
+   "support": 0.4631407806391089,
+   "refute": 0.09009795471560361,
+   "stance": "supports",
+   "quote": "Japan's Moon Lander SLIM resumes mission after initial setback",
+   "quoteProb": 0.5504047643444219,
+   "supQuote": "Japan's Moon Lander SLIM resumes mission after initial setback",
+   "refQuote": "Japan's Moon Lander SLIM resumes mission after initial setback",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Japan's Moon Lander SLIM resumes mission after initial setback",
+   "url": "https://timesofindia.indiatimes.com/science/japans-moon-lander-slim-resumes-mission-after-initial-setback/articleshow/107218447.cms",
+   "date": "Mon, 29 Jan 2024 02:29:00 GMT",
+   "words": 187,
+   "maxSim": 0.7301027818360335,
+   "allSents": [
+    {
+     "text": "Notably, it landed within a precise 100-meter zone, showcasing Japan's technical prowess in lunar exploration.Future Endeavors and Global Space RaceAs SLIM prepares to delve into investigating the Moon's mantle, Japan's success adds momentum to global lunar exploration efforts.",
+     "entail": 0.2013488295231699,
+     "contradict": 0.004415801874623645,
+     "sim": 0.7301027818360335
+    },
+    {
+     "text": "Japan's Moon Lander SLIM resumes mission after initial setback",
+     "entail": 0.5504047643444219,
+     "contradict": 0.1288976529169826,
+     "sim": 0.6961695104076562
+    }
+   ]
+  },
+  {
+   "support": 0.7440322534181523,
+   "refute": 0.08415429514954839,
+   "stance": "supports",
+   "quote": "The landing made Japan only the fifth nation to achieve a soft touchdown on the moon, and SLIM is widely remembered for its pinpoint accuracy, settling close to Shioli crater inside the larger Cyrillus crater in the Mare Nectaris region.",
+   "quoteProb": 0.9476156404682933,
+   "supQuote": "The landing made Japan only the fifth nation to achieve a soft touchdown on the moon, and SLIM is widely remembered for its pinpoint accuracy, settling close to Shioli crater inside the larger Cyrillus crater in the Mare Nectaris region.",
+   "refQuote": "Real-life Transformer on the Moon: How Japan's tiny SORA-Q robot changed shape and explored the lunar surface",
+   "read": true,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Real-life Transformer on the Moon: How Japan's tiny SORA-Q robot changed shape and explored the lunar surface",
+   "url": "https://timesofindia.indiatimes.com/science/real-life-transformer-on-the-moon-how-japans-tiny-sora-q-robot-changed-shape-and-explored-the-lunar-surface/articleshow/131793177.cms",
+   "date": "Thu, 18 Jun 2026 07:00:00 GMT",
+   "words": 865,
+   "maxSim": 0.6959860718253784,
+   "allSents": [
+    {
+     "text": "The landing made Japan only the fifth nation to achieve a soft touchdown on the moon, and SLIM is widely remembered for its pinpoint accuracy, settling close to Shioli crater inside the larger Cyrillus crater in the Mare Nectaris region.",
+     "entail": 0.9476156404682933,
+     "contradict": 0.0022868766283439673,
+     "sim": 0.6959860718253784
+    },
+    {
+     "text": "Real-life Transformer on the Moon: How Japan's tiny SORA-Q robot changed shape and explored the lunar surface",
+     "entail": 0.05093713446679571,
+     "contradict": 0.7273511599018618,
+     "sim": 0.4659906271846245
+    },
+    {
+     "text": "The mission proved that miniature, autonomous machines can do meaningful science even where bulkier, expensive rovers cannot reach, opening a new chapter in moon exploration.What is SORA-Q: Japan's transforming lunar robotSORA-Q, officially named Lunar Excursion Vehicle 2 (LEV-2), weighs about 250 grams and measures roughly 8 centimetres across, no larger than a baseball.",
+     "entail": 0.006001907399588846,
+     "contradict": 0.007043051461355784,
+     "sim": 0.4091361939415922
+    },
+    {
+     "text": "In January 2024, Japan's space agency JAXA successfully deployed a transforming rover named SORA-Q onto the lunar surface, where it switched from a closed sphere into a two-wheeled vehicle and rolled across the regolith on its own.",
+     "entail": 0.7307280130155789,
+     "contradict": 0.029768447857451884,
+     "sim": 0.3638387080593703
+    },
+    {
+     "text": "A tiny robot no bigger than a baseball has quietly rewritten the rules of moon exploration.",
+     "entail": 0.005208661013059582,
+     "contradict": 0.044673173428256316,
+     "sim": 0.34981822068739615
+    },
+    {
+     "text": "It travelled around the SLIM lander, snapped colour images, and beamed them home through a companion hopping robot.",
+     "entail": 0.004101966686835982,
+     "contradict": 0.00270414117270318,
+     "sim": 0.3447994061274955
+    },
+    {
+     "text": "Moments before SLIM reached the surface, it released SORA-Q along with a second small robot called LEV-1, a hopping device built to relay communications back to Earth.",
+     "entail": 0.030740909896931217,
+     "contradict": 0.10589091950362475,
+     "sim": 0.33941540857284086
+    }
+   ]
+  },
+  {
+   "support": 0.001173165350736801,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Why scientists launched two little robots to the moon : Short Wave.",
+   "quoteProb": 0.001564220467649068,
+   "supQuote": "Why scientists launched two little robots to the moon : Short Wave.",
+   "refQuote": "Why scientists launched two little robots to the moon : Short Wave.",
+   "read": false,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NPR",
+   "title": "Why scientists launched two little robots to the moon : Short Wave",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQODdFU2ZnVDdybHp0Yk40ZmRpN3l2RUYtU29fTjhYem4yeTZ0NG5NWlg1SW5NRHZfTEp1c1B1N2YxbVp2VzU5cVR2X2hGTEVaS3JsbTdoMlgtSlJvWXFJVkFJM1dxNDExVWZ5bFZSb29oQWZNNTNiQmxVZTVPbG9pbA?oc=5",
+   "date": "Fri, 19 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3673446834374401,
+   "allSents": [
+    {
+     "text": "Why scientists launched two little robots to the moon : Short Wave.",
+     "entail": 0.008129478612602777,
+     "contradict": 0.19595212585019675,
+     "sim": 0.3673446834374401
+    }
+   ]
+  },
+  {
+   "support": 0.0003259358267618434,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "New Space Race | Map, Timeline, Infographic, Earth, Moon, Mars, India, China, & Japan.",
+   "quoteProb": 0.00043458110234912453,
+   "supQuote": "New Space Race | Map, Timeline, Infographic, Earth, Moon, Mars, India, China, & Japan.",
+   "refQuote": "New Space Race | Map, Timeline, Infographic, Earth, Moon, Mars, India, China, & Japan.",
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Britannica",
+   "title": "New Space Race | Map, Timeline, Infographic, Earth, Moon, Mars, India, China, & Japan",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdTAteWFuNFJsWGtGemhaOEJMLUVtQU1oaER3Y1pQQjFUVkhlVjdkYVg3MG5VZWFpdkFsMnlxdGU2bWlDSFZ1WFJXYXBqYnZhMDYyZkFRZU95OFhxTmt2dXpVM1ZjV1ozN01DWERIU1J3MjYxa2J0UlItT0FjdkhHZXNR?oc=5",
+   "date": "Thu, 26 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3968787157684035,
+   "allSents": [
+    {
+     "text": "New Space Race | Map, Timeline, Infographic, Earth, Moon, Mars, India, China, & Japan.",
+     "entail": 0.0015700392456255215,
+     "contradict": 0.35571727283794263,
+     "sim": 0.3968787157684035
+    }
+   ]
+  },
+  {
+   "support": 0.06936788602387603,
+   "refute": 0.00041103192255411336,
+   "stance": "neutral",
+   "quote": "How a shape-shifting tiny rover inspired by Japanese toys autonomously explored the moon.",
+   "quoteProb": 0.09249051469850136,
+   "supQuote": "How a shape-shifting tiny rover inspired by Japanese toys autonomously explored the moon.",
+   "refQuote": "How a shape-shifting tiny rover inspired by Japanese toys autonomously explored the moon.",
+   "read": false,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Phys.org",
+   "title": "How a shape-shifting tiny rover inspired by Japanese toys autonomously explored the moon",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWZjBYSEhnUFpBRFBlYlMyU2xvTmo5T2NESXdNMTZkY3d6REFDUkhDbjQ3Y09YUjNxakpQZVo0NmpRbk5ucmlrOTdOVWFWYWVEeWlQVXNtdmVjS1hUcE5zRDdLLVJkQWp2TklDRThOZUdUUkI0dWdj?oc=5",
+   "date": "Thu, 11 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4226700547677755,
+   "allSents": [
+    {
+     "text": "How a shape-shifting tiny rover inspired by Japanese toys autonomously explored the moon.",
+     "entail": 0.26389227758769424,
+     "contradict": 0.061576553037756505,
+     "sim": 0.4226700547677755
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "HowStuffWorks",
+   "title": "Which Countries Have Landed on the Moon? 1 of the 5 Doesn't Exist Anymore",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQnROc29fOWRZaExHdGZmb29UUl9EUmJwTldlOF9KTmtIaDVNeUREV09vZkdweDBYS21RMWlyVDR4ZHFiS1ExZzVsZF84MzV4WEpyVTlyTWJ5WnhtS1NkQzVjZ2dxWk8tblJaV2FEbG9maFl1bi1NOElqZDcwYmhZeUFCTQ?oc=5",
+   "date": "Tue, 12 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4396195363256562,
+   "allSents": [
+    {
+     "text": "Which Countries Have Landed on the Moon?",
+     "entail": 0.00097648750713077,
+     "contradict": 0.8971089422557745,
+     "sim": 0.4396195363256562
+    }
+   ]
+  },
+  {
+   "support": 0.00747384507198218,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "JAXA’s shape-shifting micro rover LEV-2 completes 108-minute autonomous drive on Moon - DongA Science.",
+   "quoteProb": 0.009965126762642907,
+   "supQuote": "JAXA’s shape-shifting micro rover LEV-2 completes 108-minute autonomous drive on Moon - DongA Science.",
+   "refQuote": "JAXA’s shape-shifting micro rover LEV-2 completes 108-minute autonomous drive on Moon - DongA Science.",
+   "read": false,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "DongA Science",
+   "title": "JAXA’s shape-shifting micro rover LEV-2 completes 108-minute autonomous drive on Moon - DongA Science",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tQVJJTEJJTVlmZVRvdVF2VGxwQ1FaVmNrTEtzb3FybEpYenVCMFNYYmNlZlpiLUV3dDR3SGdUaE85b2wtMkZuNlE2QnQwT0NvLXRrNg?oc=5",
+   "date": "Fri, 12 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3438137161963376,
+   "allSents": [
+    {
+     "text": "JAXA’s shape-shifting micro rover LEV-2 completes 108-minute autonomous drive on Moon - DongA Science.",
+     "entail": 0.07960507963523444,
+     "contradict": 0.8594851590832207,
+     "sim": 0.3438137161963376
+    }
+   ]
+  },
+  {
+   "support": 0.0010937042076230726,
+   "refute": 0.26924726834936336,
+   "stance": "neutral",
+   "quote": "Japan To Launch World’s First Mission To Bring Back Samples From Mars Moon Phobos",
+   "quoteProb": 0.3373236089346593,
+   "supQuote": "Japan To Launch World’s First Mission To Bring Back Samples From Mars Moon Phobos",
+   "refQuote": "Japan To Launch World’s First Mission To Bring Back Samples From Mars Moon Phobos",
+   "read": true,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Japan To Launch World’s First Mission To Bring Back Samples From Mars Moon Phobos",
+   "url": "https://www.freepressjournal.in/world/japan-to-launch-worlds-first-mission-to-bring-back-samples-from-mars-moon-phobos",
+   "date": "Wed, 14 Oct 2026 07:00:00 GMT",
+   "words": 826,
+   "maxSim": 0.5321161249245089,
+   "allSents": [
+    {
+     "text": "Japan To Launch World’s First Mission To Bring Back Samples From Mars Moon Phobos",
+     "entail": 0.0020856623978372972,
+     "contradict": 0.9026095287233372,
+     "sim": 0.5321161249245089
+    },
+    {
+     "text": "The Japan Aerospace Exploration Agency (JAXA) plans to launch the spacecraft aboard Japan’s H3 rocket on Tuesday as part of its Martian Moons eXploration (MMX) mission, The Guardian reports.Scientists believe samples from Phobos could help determine whether Martian moons could serve as bases for future human missions to Mars.",
+     "entail": 0.0004701890080549634,
+     "contradict": 0.9631314358301395,
+     "sim": 0.44025214135101975
+    },
+    {
+     "text": "Japan is preparing to launch the world’s first mission to collect and return samples from Phobos, one of the two small, irregularly shaped moons orbiting Mars.",
+     "entail": 0.0007117298383929542,
+     "contradict": 0.9634913158007131,
+     "sim": 0.41076993735439776
+    }
+   ]
+  },
+  {
+   "support": 0.0005142743011602067,
+   "refute": 0.03177342204423139,
+   "stance": "neutral",
+   "quote": "Japan's MMX Mission 2026: Is Mars's largest moon, \"Phobos\" hiding a secret? Know launch date, time and how to watch live",
+   "quoteProb": 0.04236456272564186,
+   "supQuote": "Japan's MMX Mission 2026: Is Mars's largest moon, \"Phobos\" hiding a secret? Know launch date, time and how to watch live",
+   "refQuote": "Japan's MMX Mission 2026: Is Mars's largest moon, \"Phobos\" hiding a secret? Know launch date, time and how to watch live",
+   "read": true,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Japan's MMX Mission 2026: Is Mars's largest moon, \"Phobos\" hiding a secret? Know launch date, time and how to watch live",
+   "url": "https://www.moneycontrol.com/science/japan-s-mmx-mission-2026-is-mars-s-largest-moon-phobos-hiding-a-secret-know-launch-date-time-and-how-to-watch-live-article-14052033.html",
+   "date": "Mon, 19 Oct 2026 07:00:00 GMT",
+   "words": 480,
+   "maxSim": 0.4504191354994703,
+   "allSents": [
+    {
+     "text": "October 14, 2026 / 16:47 IST Japan MMX at Mars and Phobos (Image: ESA) Japan plans MMX mission launch to Mars moon Phobos.The spacecraft will collect and return surface samples.Samples are expected to return to Earth in 2031.Did our AI summary help?",
+     "entail": 0.0009472140205727832,
+     "contradict": 0.35194648674523166,
+     "sim": 0.4504191354994703
+    },
+    {
+     "text": "Japan's MMX Mission 2026: Is Mars's largest moon, \"Phobos\" hiding a secret? Know launch date, time and how to watch live",
+     "entail": 0.0015063712630282793,
+     "contradict": 0.9846191905879533,
+     "sim": 0.43290790281073366
+    },
+    {
+     "text": "Japan’s MMX mission will explore Phobos, one of Mars’s two mysterious moons, and attempt to return surface samples to Earth.",
+     "entail": 0.0015425601920368906,
+     "contradict": 0.9573762237226603,
+     "sim": 0.3773766145205314
+    }
+   ]
+  },
+  {
+   "support": 0.00023338735437905263,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Japan shows a test model of the LUPEX rover it is building for a 2028 Moon mission with India.",
+   "quoteProb": 0.00031118313917207017,
+   "supQuote": "Japan shows a test model of the LUPEX rover it is building for a 2028 Moon mission with India.",
+   "refQuote": "Japan shows a test model of the LUPEX rover it is building for a 2028 Moon mission with India.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "MLQ.ai",
+   "title": "Japan shows a test model of the LUPEX rover it is building for a 2028 Moon mission with India",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX0FoTzVfaFVZRTJFOWJTa3Qza1lVeXAzeGU5UFM2OW5lMnN1ZTVRUk9ySjExYlg4eU5Ld256U00tUkJ4WTJJVDRXeGVBQ1M3ampVUEl5MVh6MnFJaDdveHRqal9hcVVtQnZaUkJtTU1GZ053Y2RyYS1qMHRZZkJKMkh4WVp3TVVqU1N5RHp2MG5IYk5Vb05PZkFlRHhTMWN0NUh6MDNvS0Jab1lTRjYydkg1Vmk?oc=5",
+   "date": "Thu, 26 Nov 2026 08:24:13 GMT",
+   "words": 0,
+   "maxSim": 0.40207811089136125,
+   "allSents": [
+    {
+     "text": "Japan shows a test model of the LUPEX rover it is building for a 2028 Moon mission with India.",
+     "entail": 0.0010669682046343769,
+     "contradict": 0.9775689467961904,
+     "sim": 0.40207811089136125
+    }
+   ]
+  },
+  {
+   "support": 0.004373181948919792,
+   "refute": 0.12554760581098692,
+   "stance": "neutral",
+   "quote": "Japan successfully launches probe in historic Mars moon mission",
+   "quoteProb": 0.16739680774798257,
+   "supQuote": "Japan successfully launches probe in historic Mars moon mission",
+   "refQuote": "Japan successfully launches probe in historic Mars moon mission",
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Japan successfully launches probe in historic Mars moon mission",
+   "url": "https://www.thehindu.com/news/international/japan-successfully-launches-probe-in-historic-mars-moon-mission/article71603095.ece",
+   "date": "Wed, 21 Oct 2026 07:00:00 GMT",
+   "words": 594,
+   "maxSim": 0.5222604958570165,
+   "allSents": [
+    {
+     "text": "Japan successfully launches probe in historic Mars moon mission",
+     "entail": 0.009182100647080915,
+     "contradict": 0.49108936841664097,
+     "sim": 0.5222604958570165
+    }
+   ]
+  },
+  {
+   "support": 0.005140182224867924,
+   "refute": 0.15136158573440275,
+   "stance": "neutral",
+   "quote": "Japan’s New Lunar Rover Could Help Turn Moon Water Into Rocket Fuel.",
+   "quoteProb": 0.20181544764587034,
+   "supQuote": "Japan’s New Lunar Rover Could Help Turn Moon Water Into Rocket Fuel.",
+   "refQuote": "Japan’s New Lunar Rover Could Help Turn Moon Water Into Rocket Fuel.",
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Daily Galaxy",
+   "title": "Japan’s New Lunar Rover Could Help Turn Moon Water Into Rocket Fuel",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByVzhYVS1SUlNmYzV0QVpiMWJTdzlkX2Rjb1ZGcG9rV3c0TjRNRmhkLTdfT053R3hNbUd2aVZXejZabUp6NWdmZ2d5VVBZS2ZfdF9DRUpkSlVKVGhZZ0RNeU91bzBSYTdINlBiREVSYWFqNEVpZmtfXzJHNVNqSnM?oc=5",
+   "date": "Wed, 25 Nov 2026 19:55:00 GMT",
+   "words": 0,
+   "maxSim": 0.4900267560327587,
+   "allSents": [
+    {
+     "text": "Japan’s New Lunar Rover Could Help Turn Moon Water Into Rocket Fuel.",
+     "entail": 0.01262323135445644,
+     "contradict": 0.86459287454981,
+     "sim": 0.4900267560327587
+    }
+   ]
+  },
+  {
+   "support": 0.002174463184477367,
+   "refute": 0.18294701624020202,
+   "stance": "neutral",
+   "quote": "Japan launches first-of-its-kind mission to bring back rocks from Mars’s moon Phobos",
+   "quoteProb": 0.24392935498693602,
+   "supQuote": "Japan launches first-of-its-kind mission to bring back rocks from Mars’s moon Phobos",
+   "refQuote": "Japan launches first-of-its-kind mission to bring back rocks from Mars’s moon Phobos",
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Japan launches first-of-its-kind mission to bring back rocks from Mars’s moon Phobos",
+   "url": "https://timesofindia.indiatimes.com/science/japan-launches-first-of-its-kind-mission-to-bring-back-rocks-from-marss-moon-phobos/articleshow/135069240.cms",
+   "date": "Sun, 18 Oct 2026 07:00:00 GMT",
+   "words": 419,
+   "maxSim": 0.5034693149523592,
+   "allSents": [
+    {
+     "text": "Japan launches first-of-its-kind mission to bring back rocks from Mars’s moon Phobos",
+     "entail": 0.004274080039361132,
+     "contradict": 0.8767150723334456,
+     "sim": 0.5034693149523592
+    },
+    {
+     "text": "It is scheduled to land on Phobos around late 2028 or early 2029 and operate on the moon's surface for approximately 100 days.The spacecraft is designed to study Phobos and Deimos, the two moons of Mars, before attempting a landing on Phobos to collect surface material.",
+     "entail": 0.0007248716399375852,
+     "contradict": 0.007326300782980559,
+     "sim": 0.3773626103959299
+    },
+    {
+     "text": "The sample-return capsule is scheduled to reach Earth in 2031, marking a major milestone in Japan's planetary exploration programme.Operating on Phobos presents technical challenges because its gravity is extremely weak, making it difficult for a lander or rover to maintain stable contact with the surface.",
+     "entail": 0.013176793974795405,
+     "contradict": 0.2888867271788435,
+     "sim": 0.33303656762941736
+    }
+   ]
+  },
+  {
+   "support": 0.05441331600205658,
+   "refute": 0.0030184416274353044,
+   "stance": "neutral",
+   "quote": "Japan's 250-gram moon rover just made the case for swarm robotics.",
+   "quoteProb": 0.07255108800274211,
+   "supQuote": "Japan's 250-gram moon rover just made the case for swarm robotics.",
+   "refQuote": "Japan's 250-gram moon rover just made the case for swarm robotics.",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Gagadget.com",
+   "title": "Japan's 250-gram moon rover just made the case for swarm robotics",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOFZ4b3VKTEtLUXFaX2F2dGo5SGlwNTFEbEJRRVZIajg3X3FBQ0xyRUFBaXJHdjlVeTI0TFVPQnp0QU5fQlNxSWRiQU5QRXlaZmNwc3V1elVQanBQSF95ZVBXUzk2NEN1UmFiaUxWaERTSUxLRkRvVHZHYXlHa1VyVWlaV25ETjFROE1IcXpOM1NtcU5nY00xWmNfVUPSAaIBQVVfeXFMTzZKeWNuVzQ2LXN2TS04NHdKYTEzTW5ZZG5hUVNwOUM2WlNna1NiVURQZUNwRWFta1R0S1RXVFkwcWpndVlrb191WGtGZ0lVRGZUNzBSZUVHT0Nrc0ExTVJWMmEtY1JaUG1kM3k2eTc0bWIzTTRrcV9ZNmZSdFFDaGxfRDIzY1NWbHl4T2lDLVNyMG5vNTNCbFlicUNRM3FoQmVB?oc=5",
+   "date": "Tue, 16 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.42414269117934866,
+   "allSents": [
+    {
+     "text": "Japan's 250-gram moon rover just made the case for swarm robotics.",
+     "entail": 0.20454591856942023,
+     "contradict": 0.291447418767997,
+     "sim": 0.42414269117934866
+    }
+   ]
+  },
+  {
+   "support": 0.0011498316210074105,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Japan Targets Mars’ Moons in Mission to Unlock Clues About the Origins of Life.",
+   "quoteProb": 0.0015331088280098808,
+   "supQuote": "Japan Targets Mars’ Moons in Mission to Unlock Clues About the Origins of Life.",
+   "refQuote": "Japan Targets Mars’ Moons in Mission to Unlock Clues About the Origins of Life.",
+   "read": false,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "https://newsalert.com.pk/",
+   "title": "Japan Targets Mars’ Moons in Mission to Unlock Clues About the Origins of Life",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ3A5MTg0azZNRnAyMTk5LVNncW82ZkxwNFVyS1F4WV9ZcjRhNWVhcTYyQTJMclNIZm5hRDJiUzNYYzBMSllzNFlvQ2hDdnJ5N0FTWEpEYmNqUVM1blhEeFgxRUFZZWtZOTZ3aEFHQ1FWRXpmalNXUVNubFlTX21lU2RyeG9iOEtxQWEtcE43cDhUM21NUkVQQmw2NzY3cFNBV3FzRWF3?oc=5",
+   "date": "Sun, 16 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.39352406513535637,
+   "allSents": [
+    {
+     "text": "Japan Targets Mars’ Moons in Mission to Unlock Clues About the Origins of Life.",
+     "entail": 0.00573743334431475,
+     "contradict": 0.5290673762595672,
+     "sim": 0.39352406513535637
+    }
+   ]
+  },
+  {
+   "support": 0.35595818894615433,
+   "refute": 0.020210719854297496,
+   "stance": "neutral",
+   "quote": "Japan Becomes 5th Country to Land Moon. * Japan's uncrewed lunar lander completed a successful touchdown on the moon's surface at 10:20 a.m.",
+   "quoteProb": 0.46523772715121026,
+   "supQuote": "Japan Becomes 5th Country to Land Moon. * Japan's uncrewed lunar lander completed a successful touchdown on the moon's surface at 10:20 a.m.",
+   "refQuote": "Saturday local time), making the country only the fifth to soft-land on Earth's natural satellite, after the US, the Soviet Union, China, and India. [CNN (LR: 2 CP: 5)](https://edition.cnn.com/2024/01/19/world/japan-moon-sniper-landing-mission-scn/index.html) * Though JAXA, J…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!ImproveTheNews",
+   "title": "Japan Becomes 5th Country to Land Moon",
+   "url": "https://fedinews.net/m/ImproveTheNews/t/5560",
+   "date": "2024-01-20T21:33:53Z",
+   "score": 16,
+   "numComments": 1,
+   "words": 0,
+   "maxSim": 0.5055753673313523,
+   "allSents": [
+    {
+     "text": "Japan Becomes 5th Country to Land Moon. * Japan's uncrewed lunar lander completed a successful touchdown on the moon's surface at 10:20 a.m.",
+     "entail": 0.7920851929719007,
+     "contradict": 0.0064059462141095634,
+     "sim": 0.5055753673313523
+    },
+    {
+     "text": "Saturday local time), making the country only the fifth to soft-land on Earth's natural satellite, after the US, the Soviet Union, China, and India. [CNN (LR: 2 CP: 5)](https://edition.cnn.com/2024/01/19/world/japan-moon-sniper-landing-mission-scn/index.html) * Though JAXA, J…",
+     "entail": 0.04991344036916954,
+     "contradict": 0.10238046133520941,
+     "sim": 0.4971783740622374
+    }
+   ]
+  }
+ ]
+}

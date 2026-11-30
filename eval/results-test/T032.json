@@ -1,0 +1,3152 @@
+{
+ "id": "T032",
+ "claim": "Did Paris host the 2024 Summer Olympics?",
+ "label": true,
+ "cat": "sports",
+ "type": "event",
+ "ms": 46834,
+ "verdict": "TRUE",
+ "truth_score": 96,
+ "confidence": 97,
+ "counts": {
+  "read": 33,
+  "words": 34898,
+  "sentences": 258,
+  "supports": 43,
+  "refutes": 0,
+  "neutral": 30
+ },
+ "statement": "Paris hosted the 2024 Summer Olympics",
+ "units": [
+  {
+   "support": 0.001626353024372616,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "No, Indonesia has not been chosen to host the 2032 Olympics.",
+   "quoteProb": 0.002168470699163488,
+   "supQuote": "No, Indonesia has not been chosen to host the 2032 Olympics.",
+   "refQuote": "No, Indonesia has not been chosen to host the 2032 Olympics.",
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "No, Indonesia has not been chosen to host the 2032 Olympics",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMDEwVkJZQjJXblFHMFJ4ZTNyaTV0UUtuNTRfU1hzQ2otaVVBdGZJQVVldFJSVXBBblpJTUtWYUVlZWY4T0lNUk5ZNk5QWjlCOVNqc1BkdzR6M0FfLTBWOWlpRERpWHFITWtSNVBadjFJc3BDTmdoa2lUdnNlSVRScl9WTQ?oc=5",
+   "date": "Thu, 06 Sep 2018 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.38381437231565835,
+   "allSents": [
+    {
+     "text": "No, Indonesia has not been chosen to host the 2032 Olympics.",
+     "entail": 0.009055305477309284,
+     "contradict": 0.03384239920428353,
+     "sim": 0.38381437231565835
+    }
+   ]
+  },
+  {
+   "support": 0.00027150735179908085,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "No, the Paris Olympics is not ‘cashless’.",
+   "quoteProb": 0.0003620098023987745,
+   "supQuote": "No, the Paris Olympics is not ‘cashless’.",
+   "refQuote": "No, the Paris Olympics is not ‘cashless’.",
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "No, the Paris Olympics is not ‘cashless’",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IRFVYU2w2alo4aFlCNmlYZkdVdWFWSEpXOG1Oc3JvUTk5XzlsWkgyUi1uaFRMUHpSME1EdXlCQ3h6VWE3THNMVEFWSDFNTnY5TEszdGpyN3RxdUtFelJSd0tldlQtNlZBTXc?oc=5",
+   "date": "Wed, 07 Aug 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4162518106732017,
+   "allSents": [
+    {
+     "text": "No, the Paris Olympics is not ‘cashless’.",
+     "entail": 0.0010899050097013124,
+     "contradict": 0.0019269372224972252,
+     "sim": 0.4162518106732017
+    }
+   ]
+  },
+  {
+   "support": 0.0000607942750783722,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Summer Olympics Events in 1900 Included Cannon Shooting, Firefighting and Lifesaving?.",
+   "quoteProb": 0.0000810590334378296,
+   "supQuote": "Summer Olympics Events in 1900 Included Cannon Shooting, Firefighting and Lifesaving?.",
+   "refQuote": "Summer Olympics Events in 1900 Included Cannon Shooting, Firefighting and Lifesaving?.",
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Summer Olympics Events in 1900 Included Cannon Shooting, Firefighting and Lifesaving?",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYkZyc3lWbGgzdTlFa2xnbDZzb2MxQXhwWWdMdTJ6NFVHZXFVZWFJY1FiV1ZwcXZQVHNvTmxxaHpsajZpcVRURFJEZmFTZUlPNGZxRVJlcWItMDc0MnlDb1RDVUkxd0g0Z3BoOU1rT2dzaXRzT29IUFlTS0Y0R29VX04zWjlZUQ?oc=5",
+   "date": "Tue, 23 Jul 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3863708330020953,
+   "allSents": [
+    {
+     "text": "Summer Olympics Events in 1900 Included Cannon Shooting, Firefighting and Lifesaving?.",
+     "entail": 0.00032847502701001044,
+     "contradict": 0.2980151070087457,
+     "sim": 0.3863708330020953
+    }
+   ]
+  },
+  {
+   "support": 0.9500650803976326,
+   "refute": 0.0006515354006504812,
+   "stance": "supports",
+   "quote": "The Paris 2024 Olympics runs from 26 July to 11 August.Paris 2024 Olympics BBC TV, BBC iPlayer and BBC Red Button schedule today - Sunday 11 August Events and times are subject to change.",
+   "quoteProb": 0.9618166442626775,
+   "supQuote": "The Paris 2024 Olympics runs from 26 July to 11 August.Paris 2024 Olympics BBC TV, BBC iPlayer and BBC Red Button schedule today - Sunday 11 August Events and times are subject to change.",
+   "refQuote": "Daily social media posts will let followers know how they can watch, listen and follow the next day’s events.Paris 2024 Olympics Schedule Events are subject to change.",
+   "read": true,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Olympic Games 2024 Paris - How to watch on TV and BBC iPlayer and follow all the Olympics action across Radio, BBC Sounds and BBC Sport Online",
+   "url": "https://www.bbc.co.uk/mediacentre/articles/2024/olympic-games-2024-paris-how-to-watch-and-follow-across-the-bbc?quot",
+   "date": "Sun, 04 Aug 2024 18:45:00 GMT",
+   "words": 1698,
+   "maxSim": 0.6957781685139299,
+   "allSents": [
+    {
+     "text": "The Paris 2024 Olympics runs from 26 July to 11 August.Paris 2024 Olympics BBC TV, BBC iPlayer and BBC Red Button schedule today - Sunday 11 August Events and times are subject to change.",
+     "entail": 0.9618166442626775,
+     "contradict": 0.0004564507317758193,
+     "sim": 0.6957781685139299
+    },
+    {
+     "text": "Watch the Paris 2024 Olympic Games on BBC iPlayer Hear more about the Olympics on BBC Sounds Follow all the latest Paris 2024 news on the BBC Sport website The BBC's Olympic TV deal and what it means for you When is the Paris 2024 Olympics?",
+     "entail": 0.5616959508468098,
+     "contradict": 0.028701416247288364,
+     "sim": 0.6752421659633129
+    },
+    {
+     "text": "Olympic Games 2024 Paris - How to watch on TV and BBC iPlayer and follow all the Olympics action across Radio, BBC Sounds and BBC Sport Online",
+     "entail": 0.9827282364905703,
+     "contradict": 0.0007881194488381306,
+     "sim": 0.6258109660350097
+    },
+    {
+     "text": "Prepare to be swept off your feet this summer with live coverage of the Paris 2024 Olympic Games across the BBC, as the world’s biggest sporting event takes centre stage in the city of love.",
+     "entail": 0.9896707246172995,
+     "contradict": 0.00037126118762041243,
+     "sim": 0.6049472742723719
+    },
+    {
+     "text": "Find out more about the Paris 2024 Olympic Games presenters Listen to Paris 2024 Olympics on Radio and BBC Sounds BBC Radio 5 Live and BBC Sounds have a special Olympics schedule for listeners, bringing all day coverage of the Games, along with the hustle and bustle of Parisian life.",
+     "entail": 0.9819136260193431,
+     "contradict": 0.0006137820124858028,
+     "sim": 0.589072780177587
+    },
+    {
+     "text": "Find out more about the Paris 2024 Olympic Games presenters Where can I watch the Olympics Opening Ceremony?",
+     "entail": 0.9625374238185954,
+     "contradict": 0.0034237496010037236,
+     "sim": 0.5459156098697115
+    },
+    {
+     "text": "Daily social media posts will let followers know how they can watch, listen and follow the next day’s events.Paris 2024 Olympics Schedule Events are subject to change.",
+     "entail": 0.9406997642641334,
+     "contradict": 0.0016416685388283307,
+     "sim": 0.5458148525943128
+    }
+   ]
+  },
+  {
+   "support": 0.9062109681028127,
+   "refute": 0.09468769652754412,
+   "stance": "supports",
+   "quote": "Paris 2024 Olympics HQ searched in third consecutive Summer Games scandal",
+   "quoteProb": 0.9844152465703943,
+   "supQuote": "Paris 2024 Olympics HQ searched in third consecutive Summer Games scandal",
+   "refQuote": "Paris was awarded its Olympics six years ago--and at the same time the IOC also rewarded its only remaining bid rival, Los Angeles, with the 2028 Summer Games.",
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Asahi Shimbun",
+   "title": "Paris 2024 Olympics HQ searched in third consecutive Summer Games scandal",
+   "url": "https://www.asahi.com/ajw/articles/14938147",
+   "date": "Wed, 21 Jun 2023 09:15:00 GMT",
+   "words": 978,
+   "maxSim": 0.7116002258115692,
+   "allSents": [
+    {
+     "text": "Paris 2024 Olympics HQ searched in third consecutive Summer Games scandal",
+     "entail": 0.9844152465703943,
+     "contradict": 0.0007761822125732434,
+     "sim": 0.7116002258115692
+    },
+    {
+     "text": "Paris was awarded its Olympics six years ago--and at the same time the IOC also rewarded its only remaining bid rival, Los Angeles, with the 2028 Summer Games.",
+     "entail": 0.34391161738176007,
+     "contradict": 0.1541893301195794,
+     "sim": 0.6651507741308488
+    },
+    {
+     "text": "One probe was opened in 2017--the year Paris was picked by the International Olympic Committee as the 2024 host--and the other began last year.",
+     "entail": 0.945588449848677,
+     "contradict": 0.0012330230492269426,
+     "sim": 0.5485852555439318
+    },
+    {
+     "text": "PARIS--French police searched the Paris Olympic organizers’ headquarters on Tuesday as part of corruption investigations into contracts linked to the Games, according to prosecutors, the third straight time graft allegations have dogged a Summer Olympics.",
+     "entail": 0.000811939427483009,
+     "contradict": 0.0016107948360314119,
+     "sim": 0.5139569494758236
+    },
+    {
+     "text": "But Paris 2024 had gone to lengths to prove it would be different.",
+     "entail": 0.5560505532051785,
+     "contradict": 0.0010005086955172772,
+     "sim": 0.47136517451068816
+    },
+    {
+     "text": "That event opens in France in September, and also will serve as a test of France’s security preparations for the Olympics.",
+     "entail": 0.0009014684593100092,
+     "contradict": 0.003254018615902873,
+     "sim": 0.4498358633296852
+    },
+    {
+     "text": "Paris 2024 organizers would not comment on the contracts mentioned by prosecutors or the alleged wrongdoing.",
+     "entail": 0.8913452575635936,
+     "contradict": 0.0016607102746353717,
+     "sim": 0.3962907636964218
+    }
+   ]
+  },
+  {
+   "support": 0.9811403433515797,
+   "refute": 0.5941105378962324,
+   "stance": "supports",
+   "quote": "Paris Summer Olympics 2024: Events schedule, locations, how to watch on TV and live stream online",
+   "quoteProb": 0.9852955163473509,
+   "supQuote": "Paris Summer Olympics 2024: Events schedule, locations, how to watch on TV and live stream online",
+   "refQuote": "Paris 2024 submitted a proposal based on sports more associated with youth, creativity, and athletic performance.Where will the 2028 Olympics be held?The 2028 Olympic Games will be held in Los Angeles and see the games return to the USA for the first time since 1996 when Atlanta held the event.",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Paris Summer Olympics 2024: Events schedule, locations, how to watch on TV and live stream online",
+   "url": "https://www.goal.com/en-ca/news/2024-paris-summer-olympics-schedule-watch-stream/blt1bc862a895d51e82",
+   "date": "Mon, 05 Aug 2024 02:00:00 GMT",
+   "words": 1759,
+   "maxSim": 0.7213661120847163,
+   "allSents": [
+    {
+     "text": "Paris Summer Olympics 2024: Events schedule, locations, how to watch on TV and live stream online",
+     "entail": 0.9852955163473509,
+     "contradict": 0.0005234167154366953,
+     "sim": 0.7213661120847163
+    },
+    {
+     "text": "To do this, you must head to the official Paris 2024 website.What new sports will feature in the 2024 Paris Olympics?The four sports added to the Olympics schedule are sport climbing, skateboarding, surfing, and breakdancing, which will be featured for the first time.",
+     "entail": 0.9686748243642661,
+     "contradict": 0.0020364128334875993,
+     "sim": 0.6807671404164218
+    },
+    {
+     "text": "Paris 2024 submitted a proposal based on sports more associated with youth, creativity, and athletic performance.Where will the 2028 Olympics be held?The 2028 Olympic Games will be held in Los Angeles and see the games return to the USA for the first time since 1996 when Atlanta held the event.",
+     "entail": 0.010144919711450713,
+     "contradict": 0.9649744588901098,
+     "sim": 0.6633991495070671
+    },
+    {
+     "text": "It's also exactly 100 years since the Games were last held in the French capital.How can I get tickets for the 2024 Olympics?If you want to attend the Games as a spectator, fans must create an account through the official ticketing website and apply for the events they wish to watch.",
+     "entail": 0.12127216084020803,
+     "contradict": 0.05044525327681718,
+     "sim": 0.5847480618283073
+    },
+    {
+     "text": "Events will then occur daily until the Olympics close at the Stade de France on August 11.As usual, the Games last for around two weeks, with events coming thick and fast.",
+     "entail": 0.002167690568057051,
+     "contradict": 0.015910108758361026,
+     "sim": 0.4356592177404243
+    },
+    {
+     "text": "Olympic Village and key locationsGetty ImagesEvents are being held right across the metropolitan region of Paris, with the Stade de France being the focal point.",
+     "entail": 0.0011104858044191017,
+     "contradict": 0.0010588371993717836,
+     "sim": 0.39399526776215216
+    },
+    {
+     "text": "There's nothing quite like an Olympic summer.",
+     "entail": 0.0009617485866189894,
+     "contradict": 0.015757794932030847,
+     "sim": 0.3914087286288393
+    }
+   ]
+  },
+  {
+   "support": 0.0690356462038667,
+   "refute": 0.0004491036022434415,
+   "stance": "neutral",
+   "quote": "This paved the way for Paris as the sole 2024 bidder to win the Games unopposed.Momentous day RECOMMENDED\"This is a momentous day for the people of Los Angeles and the United States,\" said LA mayor Eric Garcetti.",
+   "quoteProb": 0.09191912501756143,
+   "supQuote": "This paved the way for Paris as the sole 2024 bidder to win the Games unopposed.Momentous day RECOMMENDED\"This is a momentous day for the people of Los Angeles and the United States,\" said LA mayor Eric Garcetti.",
+   "refQuote": "Paris and Los Angeles win Olympic bids in unique double allocation",
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TRT World",
+   "title": "Paris and Los Angeles win Olympic bids in unique double allocation",
+   "url": "https://www.trtworld.com/article/13095316",
+   "date": "Thu, 14 Sep 2017 01:28:00 GMT",
+   "words": 538,
+   "maxSim": 0.44869766914318404,
+   "allSents": [
+    {
+     "text": "Paris and Los Angeles win Olympic bids in unique double allocation",
+     "entail": 0.0009066948913909721,
+     "contradict": 0.006259792040986818,
+     "sim": 0.44869766914318404
+    },
+    {
+     "text": "This paved the way for Paris as the sole 2024 bidder to win the Games unopposed.Momentous day RECOMMENDED\"This is a momentous day for the people of Los Angeles and the United States,\" said LA mayor Eric Garcetti.",
+     "entail": 0.3800809135598173,
+     "contradict": 0.0011370418481039888,
+     "sim": 0.3846443286373634
+    }
+   ]
+  },
+  {
+   "support": 0.00027835952422262494,
+   "refute": 0.0000526358657241422,
+   "stance": "neutral",
+   "quote": "The most remarkable photographs from the Paris Olympic Games",
+   "quoteProb": 0.00037114603229683327,
+   "supQuote": "The most remarkable photographs from the Paris Olympic Games",
+   "refQuote": "The most remarkable photographs from the Paris Olympic Games",
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "London Evening",
+   "title": "The most remarkable photographs from the Paris Olympic Games",
+   "url": "https://www.standard.co.uk/sport/sport-olympics/most-iconic-moments-best-photographs-paris-olympics-b1175605.html",
+   "date": "Sun, 11 Aug 2024 00:00:00 GMT",
+   "words": 510,
+   "maxSim": 0.4207834233183662,
+   "allSents": [
+    {
+     "text": "The most remarkable photographs from the Paris Olympic Games",
+     "entail": 0.001075487908315801,
+     "contradict": 0.026874801650739973,
+     "sim": 0.4207834233183662
+    }
+   ]
+  },
+  {
+   "support": 0.7443313005398939,
+   "refute": 0.00048079804747322603,
+   "stance": "supports",
+   "quote": "The 2024 Paris Summer Olympics ended its 19-day competition on Aug.",
+   "quoteProb": 0.992346261031735,
+   "supQuote": "The 2024 Paris Summer Olympics ended its 19-day competition on Aug.",
+   "refQuote": "The 2024 Paris Summer Olympics ended its 19-day competition on Aug.",
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Memorable Moments from the 2024 Olympics Closing Ceremony",
+   "url": "https://uk.news.yahoo.com/memorable-moments-2024-olympics-closing-224630815.html",
+   "date": "Mon, 12 Aug 2024 04:07:00 GMT",
+   "words": 0,
+   "maxSim": 0.7113717690584607,
+   "allSents": [
+    {
+     "text": "The 2024 Paris Summer Olympics ended its 19-day competition on Aug.",
+     "entail": 0.992346261031735,
+     "contradict": 0.0006600475386162191,
+     "sim": 0.7113717690584607
+    },
+    {
+     "text": "Memorable Moments from the 2024 Olympics Closing Ceremony.",
+     "entail": 0.0014577523267673678,
+     "contradict": 0.005379323758234369,
+     "sim": 0.3687679729190264
+    }
+   ]
+  },
+  {
+   "support": 0.7369216948301305,
+   "refute": 0.0020528555774121087,
+   "stance": "supports",
+   "quote": "Scroll down to see the best pics from the ceremony AFTER 16 days of the best athletes in the world competing for ultimate glory, Sunday marked the final day of the Paris 2024 Olympics.",
+   "quoteProb": 0.8256473894155532,
+   "supQuote": "Scroll down to see the best pics from the ceremony AFTER 16 days of the best athletes in the world competing for ultimate glory, Sunday marked the final day of the Paris 2024 Olympics.",
+   "refQuote": "Olympics 2024 closing ceremony brings end to incredible Paris Games as Tom Cruise steals show with Los Angeles handover.",
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Sun",
+   "title": "Olympics 2024 closing ceremony brings end to incredible Paris Games as Tom Cruise steals show with Los Angeles handover",
+   "url": "https://www.thesun.co.uk/sport/29817579/paris-2024-olympics-closing-ceremony/",
+   "date": "Sun, 11 Aug 2024 13:13:00 GMT",
+   "words": 0,
+   "maxSim": 0.5944151279681337,
+   "allSents": [
+    {
+     "text": "Scroll down to see the best pics from the ceremony AFTER 16 days of the best athletes in the world competing for ultimate glory, Sunday marked the final day of the Paris 2024 Olympics.",
+     "entail": 0.9815276419040575,
+     "contradict": 0.0013270502147327316,
+     "sim": 0.5944151279681337
+    },
+    {
+     "text": "Olympics 2024 closing ceremony brings end to incredible Paris Games as Tom Cruise steals show with Los Angeles handover.",
+     "entail": 0.9668099561284039,
+     "contradict": 0.014756794844702405,
+     "sim": 0.4704167533975723
+    }
+   ]
+  },
+  {
+   "support": 0.7557125708112528,
+   "refute": 0.023024882125804058,
+   "stance": "supports",
+   "quote": "The 2024 Summer Olympics, commonly known as Paris 2024, is an international multi-sport event which will take place from July 26 to August 11.",
+   "quoteProb": 0.9816297069288509,
+   "supQuote": "The 2024 Summer Olympics, commonly known as Paris 2024, is an international multi-sport event which will take place from July 26 to August 11.",
+   "refQuote": "More than 200 nations have taken part in the Olympics since the first modern Games in 1896.Our special edition Olympics 2024 preview is on sale now.",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "Olympic Games 2024",
+   "url": "https://www.express.co.uk/latest/olympic-games",
+   "date": "Mon, 09 Nov 2026 07:29:00 GMT",
+   "words": 115,
+   "maxSim": 0.8440393806365123,
+   "allSents": [
+    {
+     "text": "The 2024 Summer Olympics, commonly known as Paris 2024, is an international multi-sport event which will take place from July 26 to August 11.",
+     "entail": 0.9816297069288509,
+     "contradict": 0.0011566189099765207,
+     "sim": 0.8440393806365123
+    },
+    {
+     "text": "Olympic Games 2024",
+     "entail": 0.003888202327507524,
+     "contradict": 0.00102657216883353,
+     "sim": 0.5812599111080629
+    },
+    {
+     "text": "Paris is the host city among 16 others, plus Tahiti and French Polynesia.There are 329 events in 32 sports with 10,500 athletes expected to participate, while the 2024 Olympics will feature the debut of breaking (also known as breakdancing) as an official event.The Olympic Games take place every four years, allowing athletes in various sports to compete at the highest level.",
+     "entail": 0.10076970169558652,
+     "contradict": 0.0023395636557232546,
+     "sim": 0.5707798713435658
+    },
+    {
+     "text": "More than 200 nations have taken part in the Olympics since the first modern Games in 1896.Our special edition Olympics 2024 preview is on sale now.",
+     "entail": 0.0020813918578770655,
+     "contradict": 0.43736869230178665,
+     "sim": 0.4407887913363595
+    }
+   ]
+  },
+  {
+   "support": 0.4617667950695238,
+   "refute": 0.20006529762975037,
+   "stance": "supports",
+   "quote": "Illustration by Capucine Mattiussi Olympic Impact This article is part of Dezeen’s Olympic Impact series examining the sustainability measures taken by the Paris 2024 Olympic and Paralympic Games and exploring whether major sporting events compatible with the climate challenge are possible.",
+   "quoteProb": 0.6149872256853547,
+   "supQuote": "Illustration by Capucine Mattiussi Olympic Impact This article is part of Dezeen’s Olympic Impact series examining the sustainability measures taken by the Paris 2024 Olympic and Paralympic Games and exploring whether major sporting events compatible with the climate challenge are possible.",
+   "refQuote": "Paris, which hosted the Olympics in 1900 and 1924, has had more than 100 years to prepare to host the Summer Olympics again, utilising much of the existing infrastructure developed over time.",
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Dezeen",
+   "title": "“Paris has had more than 100 years to prepare to host the Olympics”",
+   "url": "https://www.dezeen.com/2024/08/05/christian-benimana-mass-design-group-opinion-olympic-impact/",
+   "date": "Mon, 05 Aug 2024 03:00:00 GMT",
+   "words": 1155,
+   "maxSim": 0.6896248792452588,
+   "allSents": [
+    {
+     "text": "Paris, which hosted the Olympics in 1900 and 1924, has had more than 100 years to prepare to host the Summer Olympics again, utilising much of the existing infrastructure developed over time.",
+     "entail": 0.0021055032220309126,
+     "contradict": 0.27930721057704627,
+     "sim": 0.6896248792452588
+    },
+    {
+     "text": "As a third-time host of the Summer Olympics, Paris has made exemplary use of its historical sporting and cultural spaces, with only one new major permanent venue constructed.",
+     "entail": 0.000841870320073365,
+     "contradict": 0.006692282548264641,
+     "sim": 0.5856510886446502
+    },
+    {
+     "text": "Each time Paris has hosted the Olympics, a legacy of sports infrastructure and public amenities has been left behind.",
+     "entail": 0.001111903259726281,
+     "contradict": 0.005964800519420661,
+     "sim": 0.5795758905476183
+    },
+    {
+     "text": "“Paris has had more than 100 years to prepare to host the Olympics”",
+     "entail": 0.0005397566236369664,
+     "contradict": 0.0015752495527772432,
+     "sim": 0.5652847272588651
+    },
+    {
+     "text": "Illustration by Capucine Mattiussi Olympic Impact This article is part of Dezeen’s Olympic Impact series examining the sustainability measures taken by the Paris 2024 Olympic and Paralympic Games and exploring whether major sporting events compatible with the climate challenge are possible.",
+     "entail": 0.971001168853642,
+     "contradict": 0.001692364539911591,
+     "sim": 0.5216738103868522
+    },
+    {
+     "text": "For instance, it was recently announced that Utah will host the Winter Olympics in 2034.",
+     "entail": 0.00008282393440427984,
+     "contradict": 0.2993103525775555,
+     "sim": 0.4672881684890416
+    },
+    {
+     "text": "The Paris Olympics are seen as environmentally successful for their adaptive reuse of current structures.",
+     "entail": 0.0006467564942952087,
+     "contradict": 0.00485627111278659,
+     "sim": 0.45296237481523927
+    }
+   ]
+  },
+  {
+   "support": 0.00688390953853929,
+   "refute": 0.018621815488269536,
+   "stance": "neutral",
+   "quote": "Paris Olympics were great, so why not hold summer Games every two years?.",
+   "quoteProb": 0.024829087317692712,
+   "supQuote": "Paris Olympics were great, so why not hold summer Games every two years?.",
+   "refQuote": "Paris Olympics were great, so why not hold summer Games every two years?.",
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Paris Olympics were great, so why not hold summer Games every two years?",
+   "url": "https://www.theguardian.com/sport/2024/dec/30/paris-olympics-were-great-so-why-not-hold-summer-games-every-two-years",
+   "date": "Mon, 30 Dec 2024 00:02:00 GMT",
+   "words": 0,
+   "maxSim": 0.5728033472737712,
+   "allSents": [
+    {
+     "text": "Paris Olympics were great, so why not hold summer Games every two years?.",
+     "entail": 0.011775849343817297,
+     "contradict": 0.04874714021782681,
+     "sim": 0.5728033472737712
+    }
+   ]
+  },
+  {
+   "support": 0.6182685767411575,
+   "refute": 0.000429806403267048,
+   "stance": "supports",
+   "quote": "The European summer of 2024 marked a significant moment in sporting history with the celebration of the Olympic and Paralympic Games in Paris, the first to achieve absolute gender parity among ...",
+   "quoteProb": 0.8240240747540175,
+   "supQuote": "The European summer of 2024 marked a significant moment in sporting history with the celebration of the Olympic and Paralympic Games in Paris, the first to achieve absolute gender parity among ...",
+   "refQuote": "Paris' Olympic summer marked by success and impressive numbers.",
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Inside The Games",
+   "title": "Paris' Olympic summer marked by success and impressive numbers",
+   "url": "https://www.insidethegames.biz/articles/paris-2024-success-aimpressive-numbers",
+   "date": "Sun, 13 Oct 2024 17:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5934219288881738,
+   "allSents": [
+    {
+     "text": "The European summer of 2024 marked a significant moment in sporting history with the celebration of the Olympic and Paralympic Games in Paris, the first to achieve absolute gender parity among ...",
+     "entail": 0.9829136740281658,
+     "contradict": 0.0006456049705246957,
+     "sim": 0.5934219288881738
+    },
+    {
+     "text": "Paris' Olympic summer marked by success and impressive numbers.",
+     "entail": 0.0015552134529524338,
+     "contradict": 0.0012756270371080815,
+     "sim": 0.5255182047431153
+    }
+   ]
+  },
+  {
+   "support": 0.745699347598535,
+   "refute": 0.0002278730677948624,
+   "stance": "supports",
+   "quote": "From Simone Biles to Katie Ledecky, the 2024 Paris Summer Olympics featured awe-inspiring athletic feats by many of the world's top competitors.",
+   "quoteProb": 0.9942147922339876,
+   "supQuote": "From Simone Biles to Katie Ledecky, the 2024 Paris Summer Olympics featured awe-inspiring athletic feats by many of the world's top competitors.",
+   "refQuote": "From Simone Biles to Katie Ledecky, the 2024 Paris Summer Olympics featured awe-inspiring athletic feats by many of the world's top competitors.",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "When is the Paralympics closing ceremony? Paris schedule, FAQ",
+   "url": "https://www.espn.co.uk/olympics/story/_/id/40992743/what-paralympics-schedule-events-history-mascot",
+   "date": "Sun, 08 Sep 2024 09:23:00 GMT",
+   "words": 0,
+   "maxSim": 0.6820830088225451,
+   "allSents": [
+    {
+     "text": "From Simone Biles to Katie Ledecky, the 2024 Paris Summer Olympics featured awe-inspiring athletic feats by many of the world's top competitors.",
+     "entail": 0.9942147922339876,
+     "contradict": 0.0003477876247203097,
+     "sim": 0.6820830088225451
+    },
+    {
+     "text": "Following the Summer Olympics, the Summer Paralympics ...",
+     "entail": 0.0005814609957028079,
+     "contradict": 0.9546356062338479,
+     "sim": 0.39210384300555645
+    }
+   ]
+  },
+  {
+   "support": 0.7372603049979516,
+   "refute": 0.056180284640708136,
+   "stance": "supports",
+   "quote": "Paris 2024 Olympics : Medals Table of Senegal.",
+   "quoteProb": 0.9828749544663765,
+   "supQuote": "Paris 2024 Olympics : Medals Table of Senegal.",
+   "refQuote": "The 2024 Paris Paralympic Games sparked a surge of public enthusiasm, increased enrollment in disabled sports, but brought little improvement to the everyday lives of people with disabilities.",
+   "read": false,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Le Monde",
+   "title": "Paris 2024 Olympics : Medals Table of Senegal",
+   "url": "https://www.lemonde.fr/en/sport/jo-2024/medals/senegal/",
+   "date": "Mon, 23 Nov 2026 16:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6979046025838817,
+   "allSents": [
+    {
+     "text": "Paris 2024 Olympics : Medals Table of Senegal.",
+     "entail": 0.9828749544663765,
+     "contradict": 0.0004967657248270211,
+     "sim": 0.6979046025838817
+    },
+    {
+     "text": "The 2024 Paris Paralympic Games sparked a surge of public enthusiasm, increased enrollment in disabled sports, but brought little improvement to the everyday lives of people with disabilities.",
+     "entail": 0.0010223471681793314,
+     "contradict": 0.9949706745631941,
+     "sim": 0.44253945427991315
+    }
+   ]
+  },
+  {
+   "support": 0.9387428919932905,
+   "refute": 0.0004137995990776679,
+   "stance": "supports",
+   "quote": "Paris, the city known as \"the city of light,\" hosted the Olympics for the third time in 2024.",
+   "quoteProb": 0.9647918157476069,
+   "supQuote": "Paris, the city known as \"the city of light,\" hosted the Olympics for the third time in 2024.",
+   "refQuote": "Paris, the city known as \"the city of light,\" hosted the Olympics for the third time in 2024.",
+   "read": false,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Why did Paris host the 2024 Olympics? French facts to know",
+   "url": "https://www.espn.co.uk/olympics/story/_/id/40676639/why-paris-hosting-2024-olympics-french-facts-know",
+   "date": "Sun, 11 Aug 2024 16:06:00 GMT",
+   "words": 0,
+   "maxSim": 0.7341302902900739,
+   "allSents": [
+    {
+     "text": "Paris, the city known as \"the city of light,\" hosted the Olympics for the third time in 2024.",
+     "entail": 0.9647918157476069,
+     "contradict": 0.00044494766281135816,
+     "sim": 0.7341302902900739
+    },
+    {
+     "text": "The 2024 Paris Summer Games was an opportunity to shine a light on athletic prowess and reinforce France's ...",
+     "entail": 0.9936602479551498,
+     "contradict": 0.000524798804891477,
+     "sim": 0.6031304139171068
+    }
+   ]
+  },
+  {
+   "support": 0.006303301798949763,
+   "refute": 0.03582906353789031,
+   "stance": "neutral",
+   "quote": "From Simone Biles to Steph Curry, some of the most notable athletes competed at the 2024 Summer Olympics.",
+   "quoteProb": 0.044490334148686715,
+   "supQuote": "From Simone Biles to Steph Curry, some of the most notable athletes competed at the 2024 Summer Olympics.",
+   "refQuote": "From Simone Biles to Steph Curry, some of the most notable athletes competed at the 2024 Summer Olympics.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "2024 Summer Olympics FAQ: Dates, locations, new sports, more",
+   "url": "https://www.espn.co.uk/olympics/story/_/id/40322251/2024-summer-olympics-paris-dates-locations-song-motto-opening-ceremony",
+   "date": "Sun, 11 Aug 2024 12:29:00 GMT",
+   "words": 0,
+   "maxSim": 0.6364321021426477,
+   "allSents": [
+    {
+     "text": "2024 Summer Olympics FAQ: Dates, locations, new sports, more.",
+     "entail": 0.0010325897008517733,
+     "contradict": 0.013646660926962073,
+     "sim": 0.6364321021426477
+    },
+    {
+     "text": "From Simone Biles to Steph Curry, some of the most notable athletes competed at the 2024 Summer Olympics.",
+     "entail": 0.010354473628057295,
+     "contradict": 0.08812614207899425,
+     "sim": 0.571454493862241
+    },
+    {
+     "text": "Here's a comprehensive guide about the 2024 Olympics cycle.",
+     "entail": 0.0018289504407833419,
+     "contradict": 0.004501674318529643,
+     "sim": 0.5145040762389337
+    }
+   ]
+  },
+  {
+   "support": 0.8927337917476196,
+   "refute": 0.001916435241801053,
+   "stance": "supports",
+   "quote": "GOAL brings you our guide to the Paris 2024 closing ceremony, including all you need to know ahead of the event.When and where are the Paris 2024 Olympics?Getty Images The Paris 2024 Olympics will take place in France between Friday, July 26, and Sunday, August 11, 2024.The games will take place predominantly around the French capital.",
+   "quoteProb": 0.9080439672466243,
+   "supQuote": "GOAL brings you our guide to the Paris 2024 closing ceremony, including all you need to know ahead of the event.When and where are the Paris 2024 Olympics?Getty Images The Paris 2024 Olympics will take place in France between Friday, July 26, and Sunday, August 11, 2024.The games will take place predominantly around the French capital.",
+   "refQuote": "GOAL brings you our guide to the Paris 2024 closing ceremony, including all you need to know ahead of the event.When and where are the Paris 2024 Olympics?Getty Images The Paris 2024 Olympics will take place in France between Friday, July 26, and Sunday, August 11, 2024.The games will take place predominantly around the French capital.",
+   "read": true,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Paris 2024 closing ceremony: Date, time, artists & how to watch end of Olympic Games",
+   "url": "https://www.goal.com/en-us/news/paris-2024-closing-ceremony-watch-live-stream/blt0778ac4be2a9f924",
+   "date": "Tue, 16 Jul 2024 06:49:00 GMT",
+   "words": 806,
+   "maxSim": 0.7216259931585269,
+   "allSents": [
+    {
+     "text": "GOAL brings you our guide to the Paris 2024 closing ceremony, including all you need to know ahead of the event.When and where are the Paris 2024 Olympics?Getty Images The Paris 2024 Olympics will take place in France between Friday, July 26, and Sunday, August 11, 2024.The games will take place predominantly around the French capital.",
+     "entail": 0.9080439672466243,
+     "contradict": 0.0024262867169067026,
+     "sim": 0.7216259931585269
+    },
+    {
+     "text": "Here’s all the information you’ll need to know about the final festivities in Paris this yearThe Paris 2024 Olympic Games are set to bring together thousands of the world’s brightest and best athletes across more than two weeks of thrilling action.",
+     "entail": 0.9920688014709178,
+     "contradict": 0.00046858208899035056,
+     "sim": 0.5987505931022872
+    },
+    {
+     "text": "Paris 2024 closing ceremony: Date, time, artists & how to watch end of Olympic Games",
+     "entail": 0.9782757870119138,
+     "contradict": 0.001150120993159391,
+     "sim": 0.5209148129940675
+    },
+    {
+     "text": "Sling TV offers NBC channels and provides an excellent option for watching the Paris 2024 Summer Olympics.Right now, you can get the Orange + Blue Plan at 50% off for $30 per month for the first month, granting access to NBC.",
+     "entail": 0.9688352105642429,
+     "contradict": 0.0004919937056490823,
+     "sim": 0.5044039363357211
+    }
+   ]
+  },
+  {
+   "support": 0.7422257680366084,
+   "refute": 0.000622193939216122,
+   "stance": "supports",
+   "quote": "Paris hosted the 2024 Summer Olympics and ParalympicsRobin Utrecht/picture alliance The 2024 Summer Olympics and Paralympics held ...",
+   "quoteProb": 0.9895771110647026,
+   "supQuote": "Paris hosted the 2024 Summer Olympics and ParalympicsRobin Utrecht/picture alliance The 2024 Summer Olympics and Paralympics held ...",
+   "refQuote": "Paris hosted the 2024 Summer Olympics and ParalympicsRobin Utrecht/picture alliance The 2024 Summer Olympics and Paralympics held ...",
+   "read": false,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Paris Olympics, Paralympics cost some €6 billion — auditors",
+   "url": "https://uk.news.yahoo.com/paris-olympics-paralympics-cost-6-124800727.html",
+   "date": "Mon, 23 Jun 2025 05:48:00 GMT",
+   "words": 0,
+   "maxSim": 0.8317358728581206,
+   "allSents": [
+    {
+     "text": "Paris hosted the 2024 Summer Olympics and ParalympicsRobin Utrecht/picture alliance The 2024 Summer Olympics and Paralympics held ...",
+     "entail": 0.9895771110647026,
+     "contradict": 0.0008295919189548293,
+     "sim": 0.8317358728581206
+    },
+    {
+     "text": "Paris Olympics, Paralympics cost some €6 billion — auditors.",
+     "entail": 0.0005793598445250707,
+     "contradict": 0.019198542353568552,
+     "sim": 0.40375008534346124
+    }
+   ]
+  },
+  {
+   "support": 0.977343954658249,
+   "refute": 0.0005844486528947479,
+   "stance": "supports",
+   "quote": "Millions of visitors will flock to Paris later this month to attend one of the world’s largest sporting events: the 2024 Summer Olympics.",
+   "quoteProb": 0.9777894432389107,
+   "supQuote": "Millions of visitors will flock to Paris later this month to attend one of the world’s largest sporting events: the 2024 Summer Olympics.",
+   "refQuote": "Millions of visitors will flock to Paris later this month to attend one of the world’s largest sporting events: the 2024 Summer Olympics.",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Politico Europe",
+   "title": "How the 2024 Olympics changed Paris",
+   "url": "https://www.politico.eu/article/2024-summer-olympics-games-change-paris-france/",
+   "date": "Wed, 17 Jul 2024 20:00:00 GMT",
+   "words": 1020,
+   "maxSim": 0.7587960778395346,
+   "allSents": [
+    {
+     "text": "How the 2024 Olympics changed Paris",
+     "entail": 0.9760074889162638,
+     "contradict": 0.0005371409149437846,
+     "sim": 0.7587960778395346
+    },
+    {
+     "text": "Millions of visitors will flock to Paris later this month to attend one of the world’s largest sporting events: the 2024 Summer Olympics.",
+     "entail": 0.9777894432389107,
+     "contradict": 0.0006140800564687235,
+     "sim": 0.7132278418208031
+    },
+    {
+     "text": "For Paris, costs included building the new venues, paying private security and ensuring transport and housing for athletes, the Paris 2024 committee specified.",
+     "entail": 0.042689864911651144,
+     "contradict": 0.0004463139629959333,
+     "sim": 0.49465781644438667
+    },
+    {
+     "text": "Keeping costs down GOLD MEDAL Even though the Paris 2024 Games have gone over budget, they will still cost less than past editions — a triumph by Olympic standards.",
+     "entail": 0.9892487818827158,
+     "contradict": 0.0012661950850396395,
+     "sim": 0.46753000213316454
+    },
+    {
+     "text": "Refurbished infrastructure GOLD MEDAL The Paris 2024 Games’ pledged to be the “greenest in history.”",
+     "entail": 0.9908418475473993,
+     "contradict": 0.0004571305605438852,
+     "sim": 0.45475814871876874
+    },
+    {
+     "text": "Seine swimming fiasco WOODEN SPOON The Olympics are supposed to help fulfill a decades-long promise: transform the Seine River, which snakes through Paris, into a body of water where people can swim for the first time in 100 years. €1.4 billion was invested to build a mega-basin in Paris designed to store wastewater and prevent the sewage system from spilling into the river.",
+     "entail": 0.0006701930171532033,
+     "contradict": 0.006196447200557425,
+     "sim": 0.4150061418452923
+    },
+    {
+     "text": "The Paris-Orly airport, one of the international airports in the Parisian region, will now be directly linked to the city center via a metro line which will be crucial to the Games, connecting various venues including the Aquatic Center, Stade de France, Place de la Concorde — which will host breakdancing and skateboard among other events — and the Bercy Arena, where the basketball finals will take place.",
+     "entail": 0.00149406763563477,
+     "contradict": 0.001090894597645663,
+     "sim": 0.37392828329601435
+    }
+   ]
+  },
+  {
+   "support": 0.6564186969832511,
+   "refute": 0.0002676014137944221,
+   "stance": "supports",
+   "quote": "Paris 2024 Olympics opening ceremony: flying cauldron and rainy boat parade – as it happened.",
+   "quoteProb": 0.8752249293110014,
+   "supQuote": "Paris 2024 Olympics opening ceremony: flying cauldron and rainy boat parade – as it happened.",
+   "refQuote": "Paris 2024 Olympics opening ceremony: flying cauldron and rainy boat parade – as it happened.",
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Paris 2024 Olympics opening ceremony: flying cauldron and rainy boat parade – as it happened",
+   "url": "https://www.theguardian.com/sport/live/2024/jul/26/paris-2024-olympics-opening-ceremony-takes-to-the-seine-live",
+   "date": "Fri, 26 Jul 2024 16:23:00 GMT",
+   "words": 0,
+   "maxSim": 0.6101730552868244,
+   "allSents": [
+    {
+     "text": "Paris 2024 Olympics opening ceremony: flying cauldron and rainy boat parade – as it happened.",
+     "entail": 0.9876058543369636,
+     "contradict": 0.000562858735988267,
+     "sim": 0.6101730552868244
+    }
+   ]
+  },
+  {
+   "support": 0.8193399069962712,
+   "refute": 0.4759819719482166,
+   "stance": "supports",
+   "quote": "Dezeen’s guide to the architecture of the Paris 2024 Olympics",
+   "quoteProb": 0.8872863904702538,
+   "supQuote": "Dezeen’s guide to the architecture of the Paris 2024 Olympics",
+   "refQuote": "Located near the Olympic Village, the building will not host competitions during Paris 2024 but will instead serve as a gymnastics training venue, having been made more thermally efficient.",
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Dezeen",
+   "title": "Dezeen’s guide to the architecture of the Paris 2024 Olympics",
+   "url": "https://www.dezeen.com/2024/07/24/paris-2024-olympics-venues-architecture-olympic-impact/",
+   "date": "Wed, 24 Jul 2024 03:15:00 GMT",
+   "words": 1815,
+   "maxSim": 0.6188792091485941,
+   "allSents": [
+    {
+     "text": "Dezeen’s guide to the architecture of the Paris 2024 Olympics",
+     "entail": 0.9738804781088,
+     "contradict": 0.0005321680796209895,
+     "sim": 0.6188792091485941
+    },
+    {
+     "text": "The city of Paris will be transformed into a giant festival of sport this summer after the Olympics begin on Friday, to be followed by the Paralympics at the end of August.",
+     "entail": 0.0023443558116310295,
+     "contradict": 0.005947579356806886,
+     "sim": 0.5730821887180565
+    },
+    {
+     "text": "Located near the Olympic Village, the building will not host competitions during Paris 2024 but will instead serve as a gymnastics training venue, having been made more thermally efficient.",
+     "entail": 0.01298252403003318,
+     "contradict": 0.9604157138365678,
+     "sim": 0.5730381861493586
+    },
+    {
+     "text": "Events: none Photo courtesy of Populous Yves-du-Manoir Stadium, renovated by Celnikier Grabli Architectes, OLGGA Architectes and Atelier Dutrevis Architectes The Yves-du-Manoir stadium was the main venue at the last Olympics hosted in Paris 100 years ago.",
+     "entail": 0.0003882654471872082,
+     "contradict": 0.9781291191055306,
+     "sim": 0.5531496296442832
+    },
+    {
+     "text": "Events: basketball, trampoline, gymnastics Photo via Shutterstock Pont Alexandre III by the Paris 2024 Organising Committee One of Paris’ best-known monuments, the Pont Alexandre III bridge spanning the Seine will provide the setting for the finish line of individually timed cycling events, the swimming marathon, triathlon and paratriathlon.",
+     "entail": 0.5087202479927609,
+     "contradict": 0.001485792052942535,
+     "sim": 0.5261081874732847
+    },
+    {
+     "text": "Illustration by Capucine Mattiussi Olympic Impact This article is part of Dezeen’s Olympic Impact series examining the sustainability measures taken by the Paris 2024 Olympic and Paralympic Games and exploring whether major sporting events compatible with the climate challenge are possible.",
+     "entail": 0.9718115073001445,
+     "contradict": 0.0015098455491371063,
+     "sim": 0.5216738103868522
+    },
+    {
+     "text": "Completed 40 years ago and renovated in 2015, it remains a frequently used venue for indoor sporting events and concerts and will host basketball, trampoline and artistic gymnastics competitions during Paris 2024.",
+     "entail": 0.9126716078634995,
+     "contradict": 0.0017014392528904385,
+     "sim": 0.5017505969361787
+    }
+   ]
+  },
+  {
+   "support": 0.08288482006853169,
+   "refute": 0.00003641337140486629,
+   "stance": "neutral",
+   "quote": "Paris 2024 cauldron rises into sky again.",
+   "quoteProb": 0.11044881837923563,
+   "supQuote": "Paris 2024 cauldron rises into sky again.",
+   "refQuote": "Paris 2024 cauldron rises into sky again.",
+   "read": false,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Inside The Games",
+   "title": "Paris 2024 cauldron rises into sky again",
+   "url": "https://www.insidethegames.biz/articles/paris-2024-cauldron-rises-into-sky-again",
+   "date": "Fri, 26 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4439000105585653,
+   "allSents": [
+    {
+     "text": "Paris 2024 cauldron rises into sky again.",
+     "entail": 0.26863852394923604,
+     "contradict": 0.0006094285408893494,
+     "sim": 0.4439000105585653
+    },
+    {
+     "text": "The large helium balloon that carried the Olympic flame at the last Summer Games held in France returns to the Tuileries Garden from 21 June to 14 September, where it can be seen free of charge during ...",
+     "entail": 0.001738626531432302,
+     "contradict": 0.6040734603276597,
+     "sim": 0.33881730580250996
+    }
+   ]
+  },
+  {
+   "support": 0.0004773951980365637,
+   "refute": 0.08177946571052122,
+   "stance": "neutral",
+   "quote": "Location of 2028, 2030, 2032 and 2034 Summer and Winter Olympics.",
+   "quoteProb": 0.1090392876140283,
+   "supQuote": "Location of 2028, 2030, 2032 and 2034 Summer and Winter Olympics.",
+   "refQuote": "Location of 2028, 2030, 2032 and 2034 Summer and Winter Olympics.",
+   "read": false,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Scotsman",
+   "title": "Who is hosting the next Olympics? Location of 2028, 2030, 2032 and 2034 Summer and Winter Olympics",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQlg0bGJzazdFT0cwU09VejZXZmFRWFhObGk5aXYyRW9jdTNxSHBlNk1TQVAzd2U5cVZoX1VYUVNYVDhBZHZyUHYySm1QT21kWWdxbnVEZlk3SnUxRElWU0xmSEJhWWVuSkZEeVU4TDFLWkNVVU1DNXhfUUgyQk5mWjJCUVZURy11WXBHc1lPQ3pmODBRbWNIQnZDR1I5V3ZnMHVIWnN3LVBzSUxUVjYybFM3eXkwQUJPNEI5bHF6aHlrVW1yZS1SQjl0X1JMMGRQQ05KUEVzRUJyelEzZ2pkWS1ZTTMwM3g1U2xBMkVIV2U2YnV3TGZMUGVYUlh0ZjJVb3dsYkxtdHVrR1NBQ0pJY0tiT1gzM3BQUExTaXRwV010TTRMcnVod0M4WWY?oc=5",
+   "date": "Tue, 24 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5458985867471909,
+   "allSents": [
+    {
+     "text": "Location of 2028, 2030, 2032 and 2034 Summer and Winter Olympics.",
+     "entail": 0.0009060012450557175,
+     "contradict": 0.2598264772415196,
+     "sim": 0.5458985867471909
+    }
+   ]
+  },
+  {
+   "support": 0.00013273501165475375,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "French Alps 2030: All your questions answered about the next Olympic Winter Games.",
+   "quoteProb": 0.00017698001553967168,
+   "supQuote": "French Alps 2030: All your questions answered about the next Olympic Winter Games.",
+   "refQuote": "French Alps 2030: All your questions answered about the next Olympic Winter Games.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "French Alps 2030: All your questions answered about the next Olympic Winter Games",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb1hnOXdfanRob3FWNkZWbTd6cVZBR29EQk5VbkRGUl9nNHB2OHg4TUZCMzRvUjVuZWNvMUZlS3ROUnBVY01hMFVmLUdwVm1yQVlROV9GR3NqTmpzZ2ZlMnNJb1JlSVBueHpQMnhGMWxmWDFMYnFGX0pWc2duN3RENEh1NGpaYzV0T3BBVW5RVURnUmdnZXpITw?oc=5",
+   "date": "Thu, 26 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3766480680453126,
+   "allSents": [
+    {
+     "text": "French Alps 2030: All your questions answered about the next Olympic Winter Games.",
+     "entail": 0.0008081482941261583,
+     "contradict": 0.2972638932961219,
+     "sim": 0.3766480680453126
+    }
+   ]
+  },
+  {
+   "support": 0.0002948698005262577,
+   "refute": 0.03246094092819473,
+   "stance": "neutral",
+   "quote": "2036 Olympics host set to be picked in 2029 as IOC confirms timetable for contest.",
+   "quoteProb": 0.04079011070902002,
+   "supQuote": "2036 Olympics host set to be picked in 2029 as IOC confirms timetable for contest.",
+   "refQuote": "2036 Olympics host set to be picked in 2029 as IOC confirms timetable for contest.",
+   "read": false,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "KREM",
+   "title": "2036 Olympics host set to be picked in 2029 as IOC confirms timetable for contest",
+   "url": "https://www.krem.com/article/syndication/associatedpress/2036-olympics-host-set-to-be-picked-in-2029-as-ioc-confirms-timetable-for-contest/616-145d8f20-9585-48ef-aa4b-d4896aeb9291",
+   "date": "Wed, 24 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4617667584428469,
+   "allSents": [
+    {
+     "text": "2036 Olympics host set to be picked in 2029 as IOC confirms timetable for contest.",
+     "entail": 0.0007293337574021951,
+     "contradict": 0.29298498779719745,
+     "sim": 0.4617667584428469
+    },
+    {
+     "text": "LAUSANNE, Switzerland(AP) — The IOC set a target of 2029 on Wednesday to pick a 2036 Olympics host in a currently stalled contest that has long been targeted by India and Qatar.",
+     "entail": 0.0004580857281160976,
+     "contradict": 0.26323872537514925,
+     "sim": 0.42851709592697834
+    }
+   ]
+  },
+  {
+   "support": 0.00043883257257105665,
+   "refute": 0.005757016181094782,
+   "stance": "neutral",
+   "quote": "Security Lessons from the Paris Olympics for the 2026 FIFA World Cup and Other Major Events.",
+   "quoteProb": 0.007676021574793043,
+   "supQuote": "Security Lessons from the Paris Olympics for the 2026 FIFA World Cup and Other Major Events.",
+   "refQuote": "Security Lessons from the Paris Olympics for the 2026 FIFA World Cup and Other Major Events.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Combating Terrorism Center at West Point",
+   "title": "Security Lessons from the Paris Olympics for the 2026 FIFA World Cup and Other Major Events",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMUN0ZXNmb2dsRm1ybGp6XzUzNHgwTDl6U2tLclg1aGFILTN6RTl4YXdocnhVUVRrSnJDelRSNDJTMWI2dEd0bE1nZ3V3Z1c2NkhENDI5VFpENVNFWklkbFhFNENTd0J6S0FUYUtFc1YwUzcyeklmd3h3NUJWLU0tLUlzdWpvWm04aHBxcXk1emhjZUV5NE9JOTkwQ3FNemFXWUR0TnJjV1RxemFBZnhHQmQ0QS0wUWUzeXc?oc=5",
+   "date": "Tue, 28 Apr 2026 09:08:27 GMT",
+   "words": 0,
+   "maxSim": 0.4279365827036148,
+   "allSents": [
+    {
+     "text": "Security Lessons from the Paris Olympics for the 2026 FIFA World Cup and Other Major Events.",
+     "entail": 0.001600703485577053,
+     "contradict": 0.2901508821156837,
+     "sim": 0.4279365827036148
+    }
+   ]
+  },
+  {
+   "support": 0.7442838782553559,
+   "refute": 0.039233187126153174,
+   "stance": "supports",
+   "quote": "It followed the 2024 Summer Olympics which were held in Paris - the sixth time that France has hosted an Olympics (three winter and three summer).",
+   "quoteProb": 0.9922176994598821,
+   "supQuote": "It followed the 2024 Summer Olympics which were held in Paris - the sixth time that France has hosted an Olympics (three winter and three summer).",
+   "refQuote": "Here's where the 2028, 2030, 2032 and 2034 Summer and Winter Olympics will be held - and the latest on the 2036 and 2038 bids.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Scotsman",
+   "title": "Who is hosting the next Olympics? Here's where the 2028, 2030, 2032 and 2034 Summer and Winter Olympics will be held - and the latest on the 2036 and 2038 bids",
+   "url": "https://www.scotsman.com/sport/other-sport/who-is-hosting-the-next-olympics-heres-where-the-2028-2030-2032-and-2034-summer-and-winter-olympics-will-be-held-and-the-latest-on-the-2036-and-2038-bids-5608791",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.8669036266352289,
+   "allSents": [
+    {
+     "text": "It followed the 2024 Summer Olympics which were held in Paris - the sixth time that France has hosted an Olympics (three winter and three summer).",
+     "entail": 0.9922176994598821,
+     "contradict": 0.0005843316180508769,
+     "sim": 0.8669036266352289
+    },
+    {
+     "text": "Here's where the 2028, 2030, 2032 and 2034 Summer and Winter Olympics will be held - and the latest on the 2036 and 2038 bids.",
+     "entail": 0.0008091700424033307,
+     "contradict": 0.1763369568437449,
+     "sim": 0.5086645770036197
+    }
+   ]
+  },
+  {
+   "support": 0.00036462229708352477,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Tar Heels at the Paris Olympics.",
+   "quoteProb": 0.000486163062778033,
+   "supQuote": "Tar Heels at the Paris Olympics.",
+   "refQuote": "Tar Heels at the Paris Olympics.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The University of North Carolina at Chapel Hill",
+   "title": "Tar Heels at the Paris Olympics",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YWkh0VzV4NzB3X1ZCZmxhZ3dKODRkMnluWFRGOE4zRHhHZTNTTkVqM0lrajFucnB3c3JjdkFMN1NzV1lqNmRrTmhIc09YNDA1RTZjSkcwQlBOU1hRNmZ0dFln?oc=5",
+   "date": "Sun, 11 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4036412395146224,
+   "allSents": [
+    {
+     "text": "Tar Heels at the Paris Olympics.",
+     "entail": 0.0016417892411283315,
+     "contradict": 0.0194170974548805,
+     "sim": 0.4036412395146224
+    }
+   ]
+  },
+  {
+   "support": 0.00010291200879845825,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Host locations for Winter, Summer Games beyond Milan.",
+   "quoteProb": 0.00013721601173127766,
+   "supQuote": "Host locations for Winter, Summer Games beyond Milan.",
+   "refQuote": "Host locations for Winter, Summer Games beyond Milan.",
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Where are future Olympics? Host locations for Winter, Summer Games beyond Milan",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeDBHMGhPWjdPd0JpNVh5WFlCNjBNZTVDblZ4c0hFcXpaNGpSUDRCT2hxRTFZbUJyYVFvZkoyQjhBa0QzVnpuS0dfRFRpdEUyakZzQlE1N0JNaFBqN2hSQWtSc1daYnFPeE5wZVVsamJ0YkxibmJGZUNueGxiWGlSbDhieE1pUzRramtUV3I2d0lrX281bDQ3bXJlRXNjOEk3NXMzbDZyWTNjTkg0QkktVlQwZEMxN25X?oc=5",
+   "date": "Fri, 06 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.34351769971728235,
+   "allSents": [
+    {
+     "text": "Host locations for Winter, Summer Games beyond Milan.",
+     "entail": 0.0011035878370858506,
+     "contradict": 0.052449137161329276,
+     "sim": 0.34351769971728235
+    }
+   ]
+  },
+  {
+   "support": 0.000031154619250205625,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "NBC Olympics Announces 84 Commentators for Coverage of the Milan Cortina 2026 Olympic Winter Games.",
+   "quoteProb": 0.0000415394923336075,
+   "supQuote": "NBC Olympics Announces 84 Commentators for Coverage of the Milan Cortina 2026 Olympic Winter Games.",
+   "refQuote": "NBC Olympics Announces 84 Commentators for Coverage of the Milan Cortina 2026 Olympic Winter Games.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "nbcuniversal media",
+   "title": "NBC Olympics Announces 84 Commentators for Coverage of the Milan Cortina 2026 Olympic Winter Games",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdVJxU1JnbjlVRmVFa2U3SWEtNlFZaEY5UWtUU3NsSU1Od3dGWVhGdWdwanpXcDdQdGlaWmVfaHVUYXpFZktKa0VRcWNZZUFRQ2swbnVWaXgyZ2dnUFhyMDFzanF2R0M0bFFvUkpPVURxUV9oRW03dzVxcHN4XzRCSnJWN21KUVhRZVBPXzh6RENkZGRXN0tuMlRvdzdzTnktQ1J6MUxUU0dWN3pZS00wV3ROclFyRy1yclhTczdmNWRFdw?oc=5",
+   "date": "Wed, 07 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3477832922195832,
+   "allSents": [
+    {
+     "text": "NBC Olympics Announces 84 Commentators for Coverage of the Milan Cortina 2026 Olympic Winter Games.",
+     "entail": 0.0003042658142923882,
+     "contradict": 0.2987861565189479,
+     "sim": 0.3477832922195832
+    }
+   ]
+  },
+  {
+   "support": 0.0006354642738395702,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Summer–Winter Olympians: Meet the athletes competing at Milano Cortina 2026.",
+   "quoteProb": 0.0008472856984527603,
+   "supQuote": "Summer–Winter Olympians: Meet the athletes competing at Milano Cortina 2026.",
+   "refQuote": "Summer–Winter Olympians: Meet the athletes competing at Milano Cortina 2026.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Summer–Winter Olympians: Meet the athletes competing at Milano Cortina 2026",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWh1d0VTakQxUUtZdXdQeGliM0p0TWxzXzdEZkw0aVlucnpKNFFkV25TMkNUOEtqR0pNRkoxUy1KbHRleVFMbmRKaDFGWXZaZGtDWm1lc1pKZXhuU3k4WlJhZEhGdUFHdGRUQjBBQmt1RzdQUlNXanNkc25fSEJlcDVR?oc=5",
+   "date": "Sun, 01 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.39420438941419234,
+   "allSents": [
+    {
+     "text": "Summer–Winter Olympians: Meet the athletes competing at Milano Cortina 2026.",
+     "entail": 0.003147942429249368,
+     "contradict": 0.29007937905336023,
+     "sim": 0.39420438941419234
+    }
+   ]
+  },
+  {
+   "support": 0.0003938829561274281,
+   "refute": 0.04788707330936226,
+   "stance": "neutral",
+   "quote": "Los Angeles 2028 Summer Olympic Games | Bidding, Host, Venues, Planning, Sports, Marketing, & Facts.",
+   "quoteProb": 0.06384943107914968,
+   "supQuote": "Los Angeles 2028 Summer Olympic Games | Bidding, Host, Venues, Planning, Sports, Marketing, & Facts.",
+   "refQuote": "Los Angeles 2028 Summer Olympic Games | Bidding, Host, Venues, Planning, Sports, Marketing, & Facts.",
+   "read": false,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Britannica",
+   "title": "Los Angeles 2028 Summer Olympic Games | Bidding, Host, Venues, Planning, Sports, Marketing, & Facts",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIVFBZek5iODV0Skp5N2RUSEJDOUlXRU1Fd1NzVU42aEJqckQyVDVybW1jWmRYTjRWVEo5Y2R2MTNET1VDWUJhMnZENm5ZU3VkamxjTWk1ZGpQcDJCYlZkNkVrdk5jWTR5TmpVbzVUQzF3X1V5Tlo5SFdR?oc=5",
+   "date": "Fri, 20 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.48433924215258733,
+   "allSents": [
+    {
+     "text": "Los Angeles 2028 Summer Olympic Games | Bidding, Host, Venues, Planning, Sports, Marketing, & Facts.",
+     "entail": 0.0009971400774266437,
+     "contradict": 0.2977161166791053,
+     "sim": 0.48433924215258733
+    }
+   ]
+  },
+  {
+   "support": 0.7442838782553559,
+   "refute": 0.039233187126153174,
+   "stance": "supports",
+   "quote": "It followed the 2024 Summer Olympics which were held in Paris - the sixth time that France has hosted an Olympics (three winter and three summer).",
+   "quoteProb": 0.9922176994598821,
+   "supQuote": "It followed the 2024 Summer Olympics which were held in Paris - the sixth time that France has hosted an Olympics (three winter and three summer).",
+   "refQuote": "Here's where the 2028, 2030, 2032 and 2034 Summer and Winter Olympics will be held - and the latest on the 2036 and 2038 bids.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Scotsman",
+   "title": "Who is hosting the next Olympics? Here's where the 2028, 2030, 2032 and 2034 Summer and Winter Olympics will be held - and the latest on the 2036 and 2038 bids",
+   "url": "https://www.scotsman.com/sport/other-sport/who-is-hosting-the-next-olympics-heres-where-the-2028-2030-2032-and-2034-summer-and-winter-olympics-will-be-held-and-the-latest-on-the-2036-and-2038-bids-5608791",
+   "date": "Sun, 22 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.8669036266352289,
+   "allSents": [
+    {
+     "text": "It followed the 2024 Summer Olympics which were held in Paris - the sixth time that France has hosted an Olympics (three winter and three summer).",
+     "entail": 0.9922176994598821,
+     "contradict": 0.0005843316180508769,
+     "sim": 0.8669036266352289
+    },
+    {
+     "text": "Here's where the 2028, 2030, 2032 and 2034 Summer and Winter Olympics will be held - and the latest on the 2036 and 2038 bids.",
+     "entail": 0.0008091700424033307,
+     "contradict": 0.1763369568437449,
+     "sim": 0.5086645770036197
+    }
+   ]
+  },
+  {
+   "support": 0.0011417086027086085,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "IOC sets course for 2036 Summer Games race.",
+   "quoteProb": 0.0015222781369448113,
+   "supQuote": "IOC sets course for 2036 Summer Games race.",
+   "refQuote": "IOC sets course for 2036 Summer Games race.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Inside The Games",
+   "title": "IOC sets course for 2036 Summer Games race",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVzR2eXAtdHdadmFiQk53cGlHbkdkdW5hb2JzOXRYRWdJVmxPX2pyRllpNXFGdmx1SERFQWlmZExYTFpKUmNhcU5qUC1KaDhTYjFscGdxRmFxR0VHb2hJckFjazFXNHRmYWpJY0h0dTVxYktWQ0dCRk1WZ2N5TG92bkJGY1Q1cV92TXc?oc=5",
+   "date": "Tue, 06 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3757946578434398,
+   "allSents": [
+    {
+     "text": "IOC sets course for 2036 Summer Games race.",
+     "entail": 0.007029484175932575,
+     "contradict": 0.04650961564496578,
+     "sim": 0.3757946578434398
+    }
+   ]
+  },
+  {
+   "support": 0.00009706627861457037,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Milano Cortina 2026 Winter Olympic Games | Sports, Host, Bid, Selection, & Venues.",
+   "quoteProb": 0.00012942170481942717,
+   "supQuote": "Milano Cortina 2026 Winter Olympic Games | Sports, Host, Bid, Selection, & Venues.",
+   "refQuote": "Milano Cortina 2026 Winter Olympic Games | Sports, Host, Bid, Selection, & Venues.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Britannica",
+   "title": "Milano Cortina 2026 Winter Olympic Games | Sports, Host, Bid, Selection, & Venues",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IVW05MXR6TkdUVWlCMVFKY1RWWTNlbjFIV19CelJ1Q3JleHZsUkVjZlJsemt1WEtSakJQaGlBbUtqcXpVR2t2N2dHeHlsX1JmejhZOVNabk5DQ05hRWFtb05MZ01pZlpMSF9CaGJHVzNGeGgzMHBJWFRIc1FWZw?oc=5",
+   "date": "Fri, 27 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3747096223549444,
+   "allSents": [
+    {
+     "text": "Milano Cortina 2026 Winter Olympic Games | Sports, Host, Bid, Selection, & Venues.",
+     "entail": 0.0006063154284409472,
+     "contradict": 0.2985192790872386,
+     "sim": 0.3747096223549444
+    }
+   ]
+  },
+  {
+   "support": 0.00000829042821649606,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Rio de Janeiro 2016 Olympic Games.",
+   "quoteProb": 0.000011053904288661414,
+   "supQuote": "Rio de Janeiro 2016 Olympic Games.",
+   "refQuote": "Rio de Janeiro 2016 Olympic Games.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Britannica",
+   "title": "Rio de Janeiro 2016 Olympic Games",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vWHVuRXg4Z0s0a016THVNZ2ZFeW9kRUJqbklqc2s0MWh1YmI1dW9Ha21BRXU3LS1OZ09raGhHRGhocEtjeS1RTlNHVzMtTDNjUHpVZGVJMkZzLVpDTUxCam5SdGRmbnl5TC1YRmczQ1VsS05R?oc=5",
+   "date": "Wed, 04 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.33651542939078916,
+   "allSents": [
+    {
+     "text": "Rio de Janeiro 2016 Olympic Games.",
+     "entail": 0.00010595155433136976,
+     "contradict": 0.2997924810311056,
+     "sim": 0.33651542939078916
+    }
+   ]
+  },
+  {
+   "support": 0.7441069029786038,
+   "refute": 0.10577643776812051,
+   "stance": "supports",
+   "quote": "The Adidas Arena in Paris was also built for the 2024 Olympics.",
+   "quoteProb": 0.9605883233449258,
+   "supQuote": "The Adidas Arena in Paris was also built for the 2024 Olympics.",
+   "refQuote": "The Yves-du-Manoir Stadium in Colombes was built 100 years ago when Paris hosted the 1924 Olympics.",
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Insider",
+   "title": "Photos show the incredible amenities of Olympic stadiums and events spaces in Paris",
+   "url": "https://www.businessinsider.com/olympics-paris-stadiums-venues-photos-2024-6",
+   "date": "Mon, 08 Jul 2024 08:49:00 GMT",
+   "words": 1174,
+   "maxSim": 0.668083078398647,
+   "allSents": [
+    {
+     "text": "The Adidas Arena in Paris was also built for the 2024 Olympics.",
+     "entail": 0.9605883233449258,
+     "contradict": 0.0005192967511538467,
+     "sim": 0.668083078398647
+    },
+    {
+     "text": "2024-07-08T14:49:53.105Z Preparations are underway at sporting venues across Paris ahead of the 2024 Olympic Games, which will be held from July 26 through August 11.France is expected to spend as much as 10 billion euros, or about $10.6 billion, to host the Paris Olympics, AFP reported.Athletes will compete at temporary arenas constructed at French landmarks such as the Eiffel Tower and the Palace of Versailles.",
+     "entail": 0.07892140774184563,
+     "contradict": 0.005027203795539029,
+     "sim": 0.6451499918350265
+    },
+    {
+     "text": "It was originally designed for the 2012 Olympics when Paris was in the running to host the Games.",
+     "entail": 0.0018393578676437858,
+     "contradict": 0.005548981170567532,
+     "sim": 0.5369872479389532
+    },
+    {
+     "text": "The Yves-du-Manoir Stadium in Colombes was built 100 years ago when Paris hosted the 1924 Olympics.",
+     "entail": 0.0004347632954991344,
+     "contradict": 0.296841227915177,
+     "sim": 0.531027531391166
+    },
+    {
+     "text": "At the 2024 Olympics, it will host 15,000 spectators for field-hockey tournaments.",
+     "entail": 0.002357963814640811,
+     "contradict": 0.04208649979588191,
+     "sim": 0.48945822606284084
+    },
+    {
+     "text": "STEPHANE DE SAKUTIN/AFP via Getty Images The Yves-du-Manoir Stadium was brought up to date for the 2024 Olympics with renovations totaling 100 million euros, according to the Olympics website.",
+     "entail": 0.18432803411358442,
+     "contradict": 0.4696523441445981,
+     "sim": 0.4797443607381888
+    },
+    {
+     "text": "The Roland Garros Stadium in Paris, home of the French Open, will host tennis, boxing, and sitting volleyball in the Olympics.",
+     "entail": 0.0021140598583266204,
+     "contradict": 0.005923417491333132,
+     "sim": 0.4644916078736082
+    }
+   ]
+  },
+  {
+   "support": 0.06909596824746139,
+   "refute": 0.0026504581466631743,
+   "stance": "neutral",
+   "quote": "Built for the 2024 Olympics, the building will be one of France’s largest urban solar farms and supply the Center with all its energy.",
+   "quoteProb": 0.09111601096029133,
+   "supQuote": "Built for the 2024 Olympics, the building will be one of France’s largest urban solar farms and supply the Center with all its energy.",
+   "refQuote": "Artistic swimming at the Paris Olympics will run from August 5 to August 10.",
+   "read": true,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NBC Olympics",
+   "title": "Where is artistic swimming being held at the Paris Olympics?",
+   "url": "https://www.nbcolympics.com/news/artistic-swimming-101-competition-venue-paris-olympics",
+   "date": "Thu, 21 Mar 2024 11:09:00 GMT",
+   "words": 152,
+   "maxSim": 0.5426235083010196,
+   "allSents": [
+    {
+     "text": "Where is artistic swimming being held at the Paris Olympics?",
+     "entail": 0.001922013261197567,
+     "contradict": 0.00807245518746822,
+     "sim": 0.5426235083010196
+    },
+    {
+     "text": "Where is artistic swimming being held at the Paris Olympics?",
+     "entail": 0.001922013261197567,
+     "contradict": 0.00807245518746822,
+     "sim": 0.5426235083010196
+    },
+    {
+     "text": "Built for the 2024 Olympics, the building will be one of France’s largest urban solar farms and supply the Center with all its energy.",
+     "entail": 0.13984907445567166,
+     "contradict": 0.006780358989296967,
+     "sim": 0.5280358590875796
+    },
+    {
+     "text": "Artistic swimming at the Paris Olympics will run from August 5 to August 10.",
+     "entail": 0.005928516986204134,
+     "contradict": 0.013777903221295483,
+     "sim": 0.4792259414306521
+    },
+    {
+     "text": "Artistic swimming at the Paris Olympics will take place at the Aquatics Center in Saint Denis, a suburb of Paris.",
+     "entail": 0.0025924858190636995,
+     "contradict": 0.001542418897866412,
+     "sim": 0.4672893618192423
+    },
+    {
+     "text": "Along with artistic swimming, the Aquatics Center will also host diving and water polo during the Olympics.",
+     "entail": 0.0013501862912131933,
+     "contradict": 0.4833531482103843,
+     "sim": 0.3365541122934728
+    }
+   ]
+  },
+  {
+   "support": 0.7421477295585827,
+   "refute": 0.0021898250657452663,
+   "stance": "supports",
+   "quote": "What we’ll always remember from the Paris 2024 Summer Olympics.",
+   "quoteProb": 0.9893808286220129,
+   "supQuote": "What we’ll always remember from the Paris 2024 Summer Olympics.",
+   "refQuote": "“Last time I played for Team France at Paris Olympics, …",
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo! Sports",
+   "title": "What we’ll always remember from the Paris 2024 Summer Olympics",
+   "url": "https://sports.yahoo.com/articles/ll-always-remember-paris-2024-101224626.html",
+   "date": "Mon, 12 Aug 2024 03:12:00 GMT",
+   "words": 0,
+   "maxSim": 0.6873757331921766,
+   "allSents": [
+    {
+     "text": "What we’ll always remember from the Paris 2024 Summer Olympics.",
+     "entail": 0.9893808286220129,
+     "contradict": 0.0003216067394017994,
+     "sim": 0.6873757331921766
+    },
+    {
+     "text": "“Last time I played for Team France at Paris Olympics, …",
+     "entail": 0.0009673656415321643,
+     "contradict": 0.02005548919334145,
+     "sim": 0.46224612717651237
+    }
+   ]
+  },
+  {
+   "support": 0.7149664515133185,
+   "refute": 0.0023300673330879105,
+   "stance": "supports",
+   "quote": "The 2024 Olympics get underway this week with opening ceremonies set for Friday in Paris.",
+   "quoteProb": 0.9525918786631402,
+   "supQuote": "The 2024 Olympics get underway this week with opening ceremonies set for Friday in Paris.",
+   "refQuote": "The 2024 Olympics get underway this week with opening ceremonies set for Friday in Paris.",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "KSHB",
+   "title": "Previewing the Paris Summer Olympics: When does it start, how to watch",
+   "url": "https://www.kshb.com/sports/paris-2024-olympics/previewing-the-paris-summer-olympics-when-does-it-start-how-to-watch",
+   "date": "Tue, 23 Jul 2024 09:22:00 GMT",
+   "words": 507,
+   "maxSim": 0.6477494357901876,
+   "allSents": [
+    {
+     "text": "The 2024 Olympics get underway this week with opening ceremonies set for Friday in Paris.",
+     "entail": 0.9587568611707485,
+     "contradict": 0.0035614772804594737,
+     "sim": 0.6477494357901876
+    },
+    {
+     "text": "Previewing the Paris Summer Olympics: When does it start, how to watch",
+     "entail": 0.0028499518146755773,
+     "contradict": 0.0026534673840665655,
+     "sim": 0.5566918916248274
+    },
+    {
+     "text": "Here is a look at what will transpire over the next few weeks in Paris.Competitions begin before the Opening CeremonyWhile Friday marks the official start of the Olympics, several sports will begin competing on Wednesday.",
+     "entail": 0.0008659926040710332,
+     "contradict": 0.002997604987238948,
+     "sim": 0.45789233431873966
+    },
+    {
+     "text": "Among them, there will be new competitions held in break dancing, sport climbing, skateboarding, and surfing.When is the Closing Ceremony?Stade de France will host the Olympics' Closing Ceremony on August 11, starting at 1 p.m.",
+     "entail": 0.0021293818226445077,
+     "contradict": 0.0017021839166285909,
+     "sim": 0.3955970457126567
+    },
+    {
+     "text": "2 with 38 golds and 89 overall.The U.S. has had the most gold medals at the last three Summer Olympics and has led the overall count at the last seven Summer Olympics.How to watchNBC once again has exclusive rights to this year's Olympics.",
+     "entail": 0.0013440881412285315,
+     "contradict": 0.23448911192883864,
+     "sim": 0.369690174950672
+    },
+    {
+     "text": "Michel Euler / AP The Olympic rings are set up at Trocadero plaza that overlooks the Eiffel Tower in Paris on Sept.",
+     "entail": 0.0020789138132608115,
+     "contradict": 0.00430807066173402,
+     "sim": 0.3577008649086411
+    },
+    {
+     "text": "According to IOC data, over 10,000 athletes will be invited to this year's Olympics.There are also 331 medal events for the Olympics – 151 male events, 146 female events and 20 mixed-gender competitions.",
+     "entail": 0.0009617471949846341,
+     "contradict": 0.03311787867660222,
+     "sim": 0.3448861233358024
+    }
+   ]
+  },
+  {
+   "support": 0.002005801968059107,
+   "refute": 0.17294653022634054,
+   "stance": "neutral",
+   "quote": "Celebrating its reputation as a cradle of revolution, Paris kicked off its first Summer Olympics in a century on Friday with a rain-soaked, rule-breaking opening ceremony studded with stars and fantasy along the Seine River.",
+   "quoteProb": 0.2301952288508077,
+   "supQuote": "Capture how Paris is also aiming to reboot the Olympics, with Summer Games it has worked to make more appealing and sustainable.",
+   "refQuote": "Celebrating its reputation as a cradle of revolution, Paris kicked off its first Summer Olympics in a century on Friday with a rain-soaked, rule-breaking opening ceremony studded with stars and fantasy along the Seine River.",
+   "read": true,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Spectrum News",
+   "title": "Paris Olympics kicks off with ambitious but rainy opening ceremony",
+   "url": "https://spectrumlocalnews.com/us/snplus/news/2024/07/26/paris-olympics-opening-ceremony-seine-river",
+   "date": "Fri, 27 Nov 2026 18:32:00 GMT",
+   "words": 1310,
+   "maxSim": 0.6072950255593833,
+   "allSents": [
+    {
+     "text": "Capture how Paris is also aiming to reboot the Olympics, with Summer Games it has worked to make more appealing and sustainable.",
+     "entail": 0.0023082278827848803,
+     "contradict": 0.0019227969606033448,
+     "sim": 0.6072950255593833
+    },
+    {
+     "text": "Celebrating its reputation as a cradle of revolution, Paris kicked off its first Summer Olympics in a century on Friday with a rain-soaked, rule-breaking opening ceremony studded with stars and fantasy along the Seine River.",
+     "entail": 0.002907824285968124,
+     "contradict": 0.6061956262035469,
+     "sim": 0.5339212585345411
+    },
+    {
+     "text": "Paris Olympics kicks off with ambitious but rainy opening ceremony",
+     "entail": 0.0011684187446205471,
+     "contradict": 0.0021454806428821056,
+     "sim": 0.43641899048402943
+    },
+    {
+     "text": "\"Paris has been great, anything to do with the Olympics and dissemination of information has been horrible,\" said Tony Gawne, a 54-year-old Texan who turned up six hours in advance with his wife.",
+     "entail": 0.000418561959206625,
+     "contradict": 0.0043921420963995775,
+     "sim": 0.41273303693447905
+    },
+    {
+     "text": "Paris organizers said 6,800 of the 10,500 athletes would attend before they embark on the next 16 days of competition.",
+     "entail": 0.0005430068336153043,
+     "contradict": 0.0021702288121389617,
+     "sim": 0.41025012269281047
+    },
+    {
+     "text": "\"Every Olympics is different, and this one was very French.",
+     "entail": 0.0011758123879539778,
+     "contradict": 0.0048671814579817835,
+     "sim": 0.35435733700102695
+    },
+    {
+     "text": "That's despite the soggy weather — no other Summer Olympics opening ceremony has had rain since Helsinki in 1952.",
+     "entail": 0.0006107961376645607,
+     "contradict": 0.0071493750884579505,
+     "sim": 0.3513945870405175
+    }
+   ]
+  },
+  {
+   "support": 0.2756372031917002,
+   "refute": 0.006921687872675268,
+   "stance": "neutral",
+   "quote": "Mayor Karen Bass and the 2028 Olympics delegation welcomed in Paris.",
+   "quoteProb": 0.3441890150677175,
+   "supQuote": "Mayor Karen Bass and the 2028 Olympics delegation welcomed in Paris.",
+   "refQuote": "Paris Mayor Anne Hidalgo welcomed Los Angeles Mayor Karen Bass and the rest of the 2028 Olympics delegation as the group from L.A. seeks to learn how the French capital is preparing to host the Summer ...",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "KTLA",
+   "title": "L.A. Mayor Karen Bass and the 2028 Olympics delegation welcomed in Paris",
+   "url": "https://ktla.com/video/l-a-mayor-karen-bass-and-the-2028-olympics-delegation-welcomed-in-paris/9496613/",
+   "date": "Thu, 07 Mar 2024 10:42:00 GMT",
+   "words": 0,
+   "maxSim": 0.5232273255775663,
+   "allSents": [
+    {
+     "text": "Paris Mayor Anne Hidalgo welcomed Los Angeles Mayor Karen Bass and the rest of the 2028 Olympics delegation as the group from L.A. seeks to learn how the French capital is preparing to host the Summer ...",
+     "entail": 0.10972500156019632,
+     "contradict": 0.026751834505180542,
+     "sim": 0.5232273255775663
+    },
+    {
+     "text": "Mayor Karen Bass and the 2028 Olympics delegation welcomed in Paris.",
+     "entail": 0.9188110470783084,
+     "contradict": 0.0019318355192509697,
+     "sim": 0.43111091301826066
+    }
+   ]
+  },
+  {
+   "support": 0.3615061064761398,
+   "refute": 0.14116137220410696,
+   "stance": "neutral",
+   "quote": "The Closing Ceremony of the 2024 Paris Paralympics will air on CNBC and stream on Peacock and NBC Olympics platforms on Sunday, Sept.",
+   "quoteProb": 0.4794579629755336,
+   "supQuote": "The Closing Ceremony of the 2024 Paris Paralympics will air on CNBC and stream on Peacock and NBC Olympics platforms on Sunday, Sept.",
+   "refQuote": "The 2024 Paris Paralympics wrap up on Sunday, Sept.",
+   "read": true,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NBC Olympics",
+   "title": "What time is the Closing Ceremony of the 2024 Paris Paralympics?",
+   "url": "https://www.nbcolympics.com/news/how-watch-closing-ceremony-2024-paris-paralympics-tv-and-stream-schedule-time-location",
+   "date": "Fri, 06 Sep 2024 10:35:00 GMT",
+   "words": 615,
+   "maxSim": 0.5322800181934343,
+   "allSents": [
+    {
+     "text": "When is competition over at the 2024 Paris Paralympics?",
+     "entail": 0.11736023835552326,
+     "contradict": 0.8391487666031705,
+     "sim": 0.5322800181934343
+    },
+    {
+     "text": "Where will the Closing Ceremony of the 2024 Paris Paralympics be held?",
+     "entail": 0.46538583694656066,
+     "contradict": 0.4368638721258132,
+     "sim": 0.5022612686641236
+    },
+    {
+     "text": "The 2024 Paris Paralympics wrap up on Sunday, Sept.",
+     "entail": 0.014988737057408223,
+     "contradict": 0.9593013677612593,
+     "sim": 0.4786466686305577
+    },
+    {
+     "text": "The Closing Ceremony of the 2024 Paris Paralympics will air on CNBC and stream on Peacock and NBC Olympics platforms on Sunday, Sept.",
+     "entail": 0.958131672441648,
+     "contradict": 0.011137508980550376,
+     "sim": 0.4751432416525785
+    },
+    {
+     "text": "Who is performing at the Closing Ceremony of the 2024 Paris Paralympics?",
+     "entail": 0.06825006018058509,
+     "contradict": 0.8883931616120844,
+     "sim": 0.464746380700652
+    },
+    {
+     "text": "What time is the Closing Ceremony of the 2024 Paris Paralympics?",
+     "entail": 0.3627425036478968,
+     "contradict": 0.5589871601545702,
+     "sim": 0.45749158773918375
+    },
+    {
+     "text": "How long is the Closing Ceremony of the 2024 Paris Paralympics?",
+     "entail": 0.07990646154273232,
+     "contradict": 0.8843163509435599,
+     "sim": 0.43842642572505663
+    }
+   ]
+  },
+  {
+   "support": 0.9852798768499086,
+   "refute": 0.0005816623123654314,
+   "stance": "supports",
+   "quote": "In 2024, Paris hosted the Olympic Games, celebrating 100 years since the last time the city held the event.",
+   "quoteProb": 0.9926083025116669,
+   "supQuote": "In 2024, Paris hosted the Olympic Games, celebrating 100 years since the last time the city held the event.",
+   "refQuote": "Paris 2024: Here is what the French capital will look like for the Olympics (throwback).",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Paris 2024: Here is what the French capital will look like for the Olympics (throwback)",
+   "url": "https://www.msn.com/en-us/sports/general/paris-2024-here-is-what-the-french-capital-will-look-like-for-the-olympics-throwback/vi-AA20NgNd",
+   "date": "Mon, 13 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7346100907744512,
+   "allSents": [
+    {
+     "text": "In 2024, Paris hosted the Olympic Games, celebrating 100 years since the last time the city held the event.",
+     "entail": 0.9926083025116669,
+     "contradict": 0.0003477873099709233,
+     "sim": 0.7346100907744512
+    },
+    {
+     "text": "Paris 2024: Here is what the French capital will look like for the Olympics (throwback).",
+     "entail": 0.9632945998646337,
+     "contradict": 0.0008429508729352313,
+     "sim": 0.6547541242350489
+    }
+   ]
+  },
+  {
+   "support": 0.8008315262774826,
+   "refute": 0.00030717845166030954,
+   "stance": "supports",
+   "quote": "Greetings from Paris, where the 2024 Olympics balloon rises again",
+   "quoteProb": 0.8706385569675171,
+   "supQuote": "Greetings from Paris, where the 2024 Olympics balloon rises again",
+   "refQuote": "Greetings from Paris, where the 2024 Olympics balloon rises again",
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NPR",
+   "title": "Greetings from Paris, where the 2024 Olympics balloon rises again",
+   "url": "https://www.npr.org/2026/09/09/g-s1-142424/paris-olympic-balloon-cauldron-tuileries",
+   "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+   "words": 242,
+   "maxSim": 0.6159755274713866,
+   "allSents": [
+    {
+     "text": "Greetings from Paris, where the 2024 Olympics balloon rises again",
+     "entail": 0.9643895442700873,
+     "contradict": 0.0005230166176494434,
+     "sim": 0.6159755274713866
+    },
+    {
+     "text": "Hannah Bloch/NPR One of the highlights of the 2024 Paris Olympics was, for me, the sight at the opening ceremony of the floating cauldron held aloft by a giant glowing balloon.",
+     "entail": 0.983521028999121,
+     "contradict": 0.000675630353590299,
+     "sim": 0.5104618466401571
+    }
+   ]
+  },
+  {
+   "support": 0.0005220382140721475,
+   "refute": 0.016867919629622447,
+   "stance": "neutral",
+   "quote": "When are the next Olympics? LA 2028 dates, events, venues, more.",
+   "quoteProb": 0.022490559506163264,
+   "supQuote": "When are the next Olympics? LA 2028 dates, events, venues, more.",
+   "refQuote": "When are the next Olympics? LA 2028 dates, events, venues, more.",
+   "read": false,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "When are the next Olympics? LA 2028 dates, events, venues, more",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbWdqTXRSdFk5SGJJV1gyYnhaWXZSZlVxVlBCbVhYaHNHWkwzckphYnkxdVJWVkJyY2Y4WDZfNmZRTEZVOTMxRmgzVEpBd1pCZld3eHBqRV9FTmUzSl90NTBvRTBmaU5rZU9WLUdIaGJGd2pqRUk0SmVrS2Z3OEM5M21zeFhWanJNWUp1SU9yZjdWRUdhZ1lWOWNUZUZuRlBrMTZQcQ?oc=5",
+   "date": "Sun, 22 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4435096192218439,
+   "allSents": [
+    {
+     "text": "When are the next Olympics? LA 2028 dates, events, venues, more.",
+     "entail": 0.001697571455869261,
+     "contradict": 0.2869960499224021,
+     "sim": 0.4435096192218439
+    }
+   ]
+  },
+  {
+   "support": 0.0009832800889227325,
+   "refute": 0.0022534203246450703,
+   "stance": "neutral",
+   "quote": "Paris’ Seine River still dangerously contaminated for swimmers as Summer Olympics near - The Athletic.",
+   "quoteProb": 0.0030045604328600936,
+   "supQuote": "Paris’ Seine River still dangerously contaminated for swimmers as Summer Olympics near - The Athletic.",
+   "refQuote": "Paris’ Seine River still dangerously contaminated for swimmers as Summer Olympics near - The Athletic.",
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Paris’ Seine River still dangerously contaminated for swimmers as Summer Olympics near - The Athletic",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGc0NHY2R2N1Vk44eDBmTFV4VjZhS1EwMUZtVHcyZVdmOGFQTVhpUDRMQi02NTBxWUFQM3NBVnljSm5ZRl9jckRzRjlhQXEzNmhMRlUyNkI5Z2JpU2dqLTUyazk3VVEtWGtVYThvVEVwWVl6Y0cwNHNxQndZS0NmLTVmNEtMSWFYR3NXREpWdHFwS1RBanFiWi1vdw?oc=5",
+   "date": "Wed, 14 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5031868883928348,
+   "allSents": [
+    {
+     "text": "Paris’ Seine River still dangerously contaminated for swimmers as Summer Olympics near - The Athletic.",
+     "entail": 0.0022583349010696138,
+     "contradict": 0.010835459136318247,
+     "sim": 0.5031868883928348
+    }
+   ]
+  },
+  {
+   "support": 0.00003728985124293533,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "When are the next Winter Olympics? Is the U.S. hosting? What to know.",
+   "quoteProb": 0.0000497198016572471,
+   "supQuote": "When are the next Winter Olympics? Is the U.S. hosting? What to know.",
+   "refQuote": "When are the next Winter Olympics? Is the U.S. hosting? What to know.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Cincinnati Enquirer",
+   "title": "When are the next Winter Olympics? Is the U.S. hosting? What to know",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSUFzMjhUbk55MDhmYUlsbkJLQzNnOVVaWWI0RkV0T3ZDNEMzQ3NEaXhsbjdaVEdBd014eFlQQThjUWpydkpYZFY4RFpNRmdhRGhMYWpHcFhUdlh0bmFxeTU2REZaV3Y1QVVEbk1UeTRYWHFESlJob0pNdkFJQ21iYmVKODJySFZlM0RHdnBzR3hSZk5Jc01Hbi1EMHdaNG90Z29lX3JQMjZFZ0NKYmpxbHpSUlk0N0N3QW14S3JQNUlHa2dmSWpVcFduQ1VQcXRXYmxKUA?oc=5",
+   "date": "Fri, 06 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4144872213754738,
+   "allSents": [
+    {
+     "text": "When are the next Winter Olympics? Is the U.S. hosting? What to know.",
+     "entail": 0.00015199889010289526,
+     "contradict": 0.9966140840343107,
+     "sim": 0.4144872213754738
+    }
+   ]
+  },
+  {
+   "support": 0.00014371633457327442,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "A Summer Olympics economic windfall is headed for SoCal, a new analysis says.",
+   "quoteProb": 0.00019162177943103257,
+   "supQuote": "A Summer Olympics economic windfall is headed for SoCal, a new analysis says.",
+   "refQuote": "A Summer Olympics economic windfall is headed for SoCal, a new analysis says.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Los Angeles Times",
+   "title": "A Summer Olympics economic windfall is headed for SoCal, a new analysis says",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbTJTYW8wOEJ2Z0p2SXR5Y3ZJbHRfblBMdnlDSG4tSlhqMGZtb25XaVRvWUphZmREVGthMWxQaDVuMUdvbjBuemZ4a3duVVEzVmcxZEdkLXdLaXVuZV8zeVpiN2llUk1PT3JIYnZBN0pLNld0dERUZ2JvZkRYcjJsQ2dhbldTYTl1QnlhRjRDQk9Qdmw3N1laVUpsdmk?oc=5",
+   "date": "Tue, 15 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3969023202034647,
+   "allSents": [
+    {
+     "text": "A Summer Olympics economic windfall is headed for SoCal, a new analysis says.",
+     "entail": 0.0006921157580132266,
+     "contradict": 0.9234553933055795,
+     "sim": 0.3969023202034647
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NBC TV",
+   "title": "Who Hosts the Olympics for the Next 8 Years? L.A. 2028 Is Coming!",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYW5DSEdrR3VObkNIdnozOFdGa3J5RmRTRnBGQ1FjaUFrT0cxQTRNbDVPbHphcnlCZDlDZnZ6S3ExdGJQWUNQVkZLOFFJRS14VW9ya2xUMUhZakVPY3N6NllFSTRRQ1FaQWhUOW8tMDlVdHdtbnNZUnhDRFc1N01fNg?oc=5",
+   "date": "Tue, 17 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4657765441059223,
+   "allSents": [
+    {
+     "text": "Who Hosts the Olympics for the Next 8 Years?",
+     "entail": 0.0011669906298947899,
+     "contradict": 0.05362210183300834,
+     "sim": 0.4657765441059223
+    }
+   ]
+  },
+  {
+   "support": 0.9449476268232997,
+   "refute": 0.0006953840900369674,
+   "stance": "supports",
+   "quote": "The Paris 2024 Olympics starts from July 26 and ends on August 11.",
+   "quoteProb": 0.9859483996123033,
+   "supQuote": "The Paris 2024 Olympics starts from July 26 and ends on August 11.",
+   "refQuote": "How to watch Paris 2024 Olympics in Australia: Live streaming and broadcast details for sports’ biggest spectacle.",
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "How to watch Paris 2024 Olympics in Australia: Live streaming and broadcast details for sports’ biggest spectacle",
+   "url": "https://www.olympics.com/en/news/paris-2024-olympics-australia-how-where-to-watch-live",
+   "date": "Mon, 22 Jul 2024 21:20:00 GMT",
+   "words": 0,
+   "maxSim": 0.6718810179544076,
+   "allSents": [
+    {
+     "text": "The Paris 2024 Olympics starts from July 26 and ends on August 11.",
+     "entail": 0.9859483996123033,
+     "contradict": 0.000693592618598051,
+     "sim": 0.6718810179544076
+    },
+    {
+     "text": "How to watch Paris 2024 Olympics in Australia: Live streaming and broadcast details for sports’ biggest spectacle.",
+     "entail": 0.9799780410068721,
+     "contradict": 0.001267119719039946,
+     "sim": 0.5935584736818441
+    }
+   ]
+  },
+  {
+   "support": 0.6152479589788248,
+   "refute": 0.0002301426986649299,
+   "stance": "supports",
+   "quote": "Paris 2024 Olympics: Fans share their favorite Opening Ceremony moments in history.",
+   "quoteProb": 0.8203306119717664,
+   "supQuote": "Paris 2024 Olympics: Fans share their favorite Opening Ceremony moments in history.",
+   "refQuote": "Paris 2024 Olympics: Fans share their favorite Opening Ceremony moments in history.",
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Paris 2024 Olympics: Fans share their favorite Opening Ceremony moments in history",
+   "url": "https://www.olympics.com/en/news/fans-paris-2024-favourite-olympic-opening-ceremony-moments-history?AnonymousID=2cee8a8d-6f0f-4c1f-81b7-fb3fe380d503",
+   "date": "Tue, 23 Jul 2024 11:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5919746222058643,
+   "allSents": [
+    {
+     "text": "Paris 2024 Olympics: Fans share their favorite Opening Ceremony moments in history.",
+     "entail": 0.9833584577350009,
+     "contradict": 0.0005352945584946476,
+     "sim": 0.5919746222058643
+    }
+   ]
+  },
+  {
+   "support": 0.9890109977331722,
+   "refute": 0.06477132887575544,
+   "stance": "supports",
+   "quote": "The most awaited athletic event in the world, the 2024 Summer Olympics, finally kicked underway in Paris today.",
+   "quoteProb": 0.9902635382111779,
+   "supQuote": "The most awaited athletic event in the world, the 2024 Summer Olympics, finally kicked underway in Paris today.",
+   "refQuote": "It was eliminated from the Olympics following the 1924 Summer Olympics in Paris following the founding of the International Hockey Federation (FIH) in 1928.",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Paris Olympics 2024: A comprehensive list of summer sports",
+   "url": "https://timesofindia.indiatimes.com/sports/paris-olympics-2024/paris-olympics-2024-a-comprehensive-list-of-summer-sports/articleshow/112170420.cms",
+   "date": "Wed, 31 Jul 2024 10:46:00 GMT",
+   "words": 2278,
+   "maxSim": 0.773057182607451,
+   "allSents": [
+    {
+     "text": "Paris Olympics 2024: A comprehensive list of summer sports",
+     "entail": 0.9852533762991555,
+     "contradict": 0.0005228421891448654,
+     "sim": 0.773057182607451
+    },
+    {
+     "text": "The most awaited athletic event in the world, the 2024 Summer Olympics, finally kicked underway in Paris today.",
+     "entail": 0.9902635382111779,
+     "contradict": 0.0004171957786596053,
+     "sim": 0.7285134008375982
+    },
+    {
+     "text": "The Olympic competition for 2024 in Paris will be the same as it was in previous editions.",
+     "entail": 0.9848239654382043,
+     "contradict": 0.0005471957253658379,
+     "sim": 0.6555427280419656
+    },
+    {
+     "text": "Games excluded from the Paris Olympics 2024KarateGiven that boxing, judo, taekwondo, fencing, and wrestling are already among the combat sports offered at the Olympics, it was thought that Karate would have a difficult time getting accepted.Also Read: |Paris Olympics 2024: know the dates, venues, news events and where to watch",
+     "entail": 0.8740690203753542,
+     "contradict": 0.01746007566324963,
+     "sim": 0.6094288907761908
+    },
+    {
+     "text": "SwimmingThere are 35 swimming events in the pool for the 2024 Games in Paris, including the 4 × 100m mixed medley relay and 17 events for men and women.",
+     "entail": 0.9900832606808158,
+     "contradict": 0.00030556016338976734,
+     "sim": 0.5051197331558742
+    },
+    {
+     "text": "It was eliminated from the Olympics following the 1924 Summer Olympics in Paris following the founding of the International Hockey Federation (FIH) in 1928.",
+     "entail": 0.0008719009042785666,
+     "contradict": 0.29569440656637114,
+     "sim": 0.48938768987811376
+    },
+    {
+     "text": "It made its Olympic debut at the 1900 Paris Olympics.",
+     "entail": 0.00030430504579855635,
+     "contradict": 0.29854360833859095,
+     "sim": 0.4741727870053857
+    }
+   ]
+  },
+  {
+   "support": 0.983755365512524,
+   "refute": 0.002955838105891797,
+   "stance": "supports",
+   "quote": "(Reuters Photo)The 33rd Summer Olympic Games are set to take place in Paris from July 26 to August 11, 2024, followed by the Paralympic Games from August 28 to September 8, 2024.",
+   "quoteProb": 0.9837766670546253,
+   "supQuote": "(Reuters Photo)The 33rd Summer Olympic Games are set to take place in Paris from July 26 to August 11, 2024, followed by the Paralympic Games from August 28 to September 8, 2024.",
+   "refQuote": "The first modern Olympic Games were held in Athens in 1896, with 13 countries participating.As the world eagerly anticipates the Paris 2024 Olympics, these details will help ensure a memorable and seamless experience for all attendees.",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Paris Olympics 2024: Your ultimate guide to the Summer Games",
+   "url": "https://timesofindia.indiatimes.com/sports/paris-olympics-2024/paris-olympics-2024-your-ultimate-guide-to-the-summer-games/articleshow/111622319.cms",
+   "date": "Wed, 10 Jul 2024 02:53:00 GMT",
+   "words": 375,
+   "maxSim": 0.7684866154734964,
+   "allSents": [
+    {
+     "text": "Paris Olympics 2024: Your ultimate guide to the Summer Games",
+     "entail": 0.9836914608862202,
+     "contradict": 0.0005477089355444719,
+     "sim": 0.7684866154734964
+    },
+    {
+     "text": "(Reuters Photo)The 33rd Summer Olympic Games are set to take place in Paris from July 26 to August 11, 2024, followed by the Paralympic Games from August 28 to September 8, 2024.",
+     "entail": 0.9837766670546253,
+     "contradict": 0.001678953753758959,
+     "sim": 0.658413143280905
+    },
+    {
+     "text": "The first modern Olympic Games were held in Athens in 1896, with 13 countries participating.As the world eagerly anticipates the Paris 2024 Olympics, these details will help ensure a memorable and seamless experience for all attendees.",
+     "entail": 0.9756393448891807,
+     "contradict": 0.004258259552591114,
+     "sim": 0.6293547939689553
+    },
+    {
+     "text": "Here’s everything you need to know about tickets, accommodations, transportation, and more…Where to buy tickets for Paris Olympics 2024?Tickets for the Paris Olympic Games are available on the official website [tickets.paris2024.org] and the Paris 2024 tickets application.Approximately 10 million tickets are on sale for the Olympic Games and around 3.4 million for the Paralympic Games.",
+     "entail": 0.9569548315279712,
+     "contradict": 0.0007953866864705617,
+     "sim": 0.5814616432216337
+    },
+    {
+     "text": "It has hosted significant sporting events such as the Rugby World Cups and the World Athletics Championships over the past three decades.Best ways to get around Paris during the Summer GamesPublic transport is the most efficient way to navigate Paris during the Summer Games.",
+     "entail": 0.000939123143159936,
+     "contradict": 0.005927545669301702,
+     "sim": 0.5672016618432568
+    },
+    {
+     "text": "The website [Paris je t’aime] offers a range of options, including hotels, youth hostels, and bed and breakfasts.New sports added to the Paris Olympics 2024The Paris Olympics will introduce Breaking (Breakdancing) for the first time, with events scheduled for August 9 and 10.",
+     "entail": 0.980311266343846,
+     "contradict": 0.0015234204591288618,
+     "sim": 0.5296084720051343
+    },
+    {
+     "text": "The Navigo Pass is valid for trains, buses, and trams.Accommodation for Paris Olympics 2024It’s advisable to book accommodation well in advance.",
+     "entail": 0.0878715187200741,
+     "contradict": 0.0070580017771756575,
+     "sim": 0.42308383458103704
+    }
+   ]
+  },
+  {
+   "support": 0.9868773787658769,
+   "refute": 0.0003365368328485843,
+   "stance": "supports",
+   "quote": "The 2024 Olympics in Paris began on July 26.",
+   "quoteProb": 0.98845557026231,
+   "supQuote": "The 2024 Olympics in Paris began on July 26.",
+   "refQuote": "Overview of the schedule of the 2024 Olympics in Paris The Paris Olympics 2024 began on July 26.",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "How long are the 2024 Olympics in Paris?",
+   "url": "https://www.sportskeeda.com/summer-olympics/news-how-long-2024-olympics-paris",
+   "date": "Sun, 28 Jul 2024 18:29:00 GMT",
+   "words": 349,
+   "maxSim": 0.7481455478392964,
+   "allSents": [
+    {
+     "text": "The 2024 Olympics in Paris began on July 26.",
+     "entail": 0.98845557026231,
+     "contradict": 0.0002695808753019167,
+     "sim": 0.7481455478392964
+    },
+    {
+     "text": "Overview of the schedule of the 2024 Olympics in Paris The Paris Olympics 2024 began on July 26.",
+     "entail": 0.9821428042765772,
+     "contradict": 0.0003588554853641401,
+     "sim": 0.7421455271353609
+    },
+    {
+     "text": "How long are the 2024 Olympics in Paris?",
+     "entail": 0.9818796477535623,
+     "contradict": 0.0005191595785625737,
+     "sim": 0.693345111604626
+    },
+    {
+     "text": "The Olympics in Paris are organized with some innovations for the spectators as well.",
+     "entail": 0.0010156951265038801,
+     "contradict": 0.0005598982582216677,
+     "sim": 0.4958594301508856
+    },
+    {
+     "text": "The closing ceremony of the Paris Olympics will take place on August 11 at Stade de France.",
+     "entail": 0.005120557147831925,
+     "contradict": 0.018404410659084366,
+     "sim": 0.4214690451721105
+    },
+    {
+     "text": "River Seine, located in the heart of the French capital, hosted the event.",
+     "entail": 0.0005942117994406538,
+     "contradict": 0.0012136166439423715,
+     "sim": 0.3674538718520197
+    }
+   ]
+  },
+  {
+   "support": 0.7828099930745376,
+   "refute": 0.0021479787084891415,
+   "stance": "supports",
+   "quote": "2024 Olympics Opening Ceremony: Paris Games Officially Open; PV Sindhu, Sharath Kamal Lead Indian Contingent",
+   "quoteProb": 0.788612381371898,
+   "supQuote": "2024 Olympics Opening Ceremony: Paris Games Officially Open; PV Sindhu, Sharath Kamal Lead Indian Contingent",
+   "refQuote": "Jul 26, 2024 22:04 (IST)Paris Olympics Live: Hello!The opening ceremony of the Paris Olympics 2024 will be starting in a few hours!",
+   "read": true,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "2024 Olympics Opening Ceremony: Paris Games Officially Open; PV Sindhu, Sharath Kamal Lead Indian Contingent",
+   "url": "https://sports.ndtv.com/olympics-2024/paris-2024-olympics-opening-ceremony-live-updates-summer-olympic-games-6195782",
+   "date": "Thu, 25 Jul 2024 17:19:00 GMT",
+   "words": 1041,
+   "maxSim": 0.593898037504997,
+   "allSents": [
+    {
+     "text": "Jul 26, 2024 22:04 (IST)Paris Olympics Live: Hello!The opening ceremony of the Paris Olympics 2024 will be starting in a few hours!",
+     "entail": 0.9115099649459376,
+     "contradict": 0.004114271570845538,
+     "sim": 0.593898037504997
+    },
+    {
+     "text": "2024 Olympics Opening Ceremony: Paris Games Officially Open; PV Sindhu, Sharath Kamal Lead Indian Contingent",
+     "entail": 0.988037502535714,
+     "contradict": 0.000901331522466131,
+     "sim": 0.5793561304826963
+    },
+    {
+     "text": "The French Met Department has predicted the risk of rain showers during the ceremony on Friday evening owing to disturbances approaching the Paris region.Jul 26, 2024 23:02 (IST)Olympics 2024 Live: Guests arrive!According to reports, guests have started to arrive at the venue.",
+     "entail": 0.6356130891368857,
+     "contradict": 0.0013230874317628925,
+     "sim": 0.5081095724320446
+    },
+    {
+     "text": "Jul 26, 2024 23:40 (IST)Opening Ceremony Live Updates: World leaders presentNot only athletes, World leaders began arriving at President Emmanuel Macron's Elysee Palace office Friday afternoon, an AFP journalist saw, ahead of the Paris Olympics opening ceremony in the evening.",
+     "entail": 0.9264125395925251,
+     "contradict": 0.0012143896389033464,
+     "sim": 0.4835763553146585
+    },
+    {
+     "text": "The Olympic flag is hoisted with Olympic anthem being sung in the backgroundJul 27, 2024 01:29 (IST)Olympics 2024 Live: The Athletes' parade ends!The athletes' parade finally comes to an end with hosts France sailing down the Sienne.",
+     "entail": 0.6645107115983082,
+     "contradict": 0.06028524858695723,
+     "sim": 0.42715238312017734
+    },
+    {
+     "text": "Follow this blog for the live updates of the Paris Olympics opening ceremony",
+     "entail": 0.0018746582122973869,
+     "contradict": 0.01025732601933766,
+     "sim": 0.42437640984938674
+    },
+    {
+     "text": "To honour this, Greece marches first in the parade.Jul 26, 2024 23:09 (IST)Paris Olympics Live: Ceremony startsThe opening ceremony has started!",
+     "entail": 0.9076998146027534,
+     "contradict": 0.0008422807360789366,
+     "sim": 0.41786923301483736
+    }
+   ]
+  },
+  {
+   "support": 0.7287150873289384,
+   "refute": 0.1354962624969374,
+   "stance": "supports",
+   "quote": "Paris Olympics, 100 years later: How the Games have changed between Paris 1924 and Paris 2024",
+   "quoteProb": 0.965681701535833,
+   "supQuote": "Paris Olympics, 100 years later: How the Games have changed between Paris 1924 and Paris 2024",
+   "refQuote": "The French capital was the venue for the second-ever Olympics in the year 1900 and then hosted the Games almost exactly 100 years ago in 1924.Paris will be just the second city after London to host the Olympics thrice.",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Paris Olympics, 100 years later: How the Games have changed between Paris 1924 and Paris 2024",
+   "url": "https://www.hindustantimes.com/sports/olympics/paris-olympics-100-years-later-how-the-games-have-changed-between-paris-1924-and-paris-2024-101721295785491.html",
+   "date": "Thu, 18 Jul 2024 03:25:00 GMT",
+   "words": 523,
+   "maxSim": 0.6820612483545504,
+   "allSents": [
+    {
+     "text": "Paris Olympics, 100 years later: How the Games have changed between Paris 1924 and Paris 2024",
+     "entail": 0.965681701535833,
+     "contradict": 0.0026152889643392577,
+     "sim": 0.6820612483545504
+    },
+    {
+     "text": "The French capital was the venue for the second-ever Olympics in the year 1900 and then hosted the Games almost exactly 100 years ago in 1924.Paris will be just the second city after London to host the Olympics thrice.",
+     "entail": 0.0009056809755628098,
+     "contradict": 0.2914027230816879,
+     "sim": 0.591482042304932
+    },
+    {
+     "text": "When it does, Paris will become just the second city after London to host the Olympics three times.",
+     "entail": 0.001071497291433863,
+     "contradict": 0.004390130405861814,
+     "sim": 0.512640944709364
+    },
+    {
+     "text": "(AFP)The 2024 Games will feature a celebration of the centenary of the 1924 Olympics.",
+     "entail": 0.030210658072564255,
+     "contradict": 0.012225782125821793,
+     "sim": 0.5063952275687662
+    },
+    {
+     "text": "In stark contrast, the 2024 Games will feature nearly double the number of sports (32) and 329 medal events over the course of about two weeks.The Games program: Most of the sports that were featured in 1924 have survived to the 2024 Olympics.",
+     "entail": 0.0034817379221001783,
+     "contradict": 0.008076224082193002,
+     "sim": 0.48423742269109027
+    },
+    {
+     "text": "Paris 1924 was the last time tennis featured on the Olympic programme until it returned at Seoul 1988.",
+     "entail": 0.0005920058274218889,
+     "contradict": 0.29729065336859123,
+     "sim": 0.46266704180167745
+    },
+    {
+     "text": "A whopping 10,500 athletes are expected to participate in the 2024 Games and represent over 200 countries.",
+     "entail": 0.0007756628304887177,
+     "contradict": 0.013505993229110433,
+     "sim": 0.4102368052531987
+    }
+   ]
+  },
+  {
+   "support": 0.883739064675058,
+   "refute": 0.002457556619672101,
+   "stance": "supports",
+   "quote": "The equestrian events for the 2024 Summer Olympics in Paris had 200 riders competing in three disciplines—dressage, eventing, and jumping—both individually and in teams.",
+   "quoteProb": 0.9926023697404023,
+   "supQuote": "The equestrian events for the 2024 Summer Olympics in Paris had 200 riders competing in three disciplines—dressage, eventing, and jumping—both individually and in teams.",
+   "refQuote": "3) Enjoy Sanne de Jong is a first-time Olympian who represented the Netherlands at the Paris Summer Olympics.",
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "5 most unique horse names in Equestrian at Paris 2024 Olympics ft. Breakdance",
+   "url": "https://www.sportskeeda.com/summer-olympics/5-unique-horse-names-equestrian-paris-2024-olympics-ft-breakdance",
+   "date": "Sat, 31 Aug 2024 09:17:00 GMT",
+   "words": 374,
+   "maxSim": 0.6686026297013958,
+   "allSents": [
+    {
+     "text": "The equestrian events for the 2024 Summer Olympics in Paris had 200 riders competing in three disciplines—dressage, eventing, and jumping—both individually and in teams.",
+     "entail": 0.9926023697404023,
+     "contradict": 0.0005098081743402121,
+     "sim": 0.6686026297013958
+    },
+    {
+     "text": "She is also the only female athlete qualified for Paris 2024 in eventing from the Middle East and North Africa.",
+     "entail": 0.9569906386352843,
+     "contradict": 0.00039574611189717126,
+     "sim": 0.5037660499957884
+    },
+    {
+     "text": "5 most unique horse names in Equestrian at Paris 2024 Olympics ft. Breakdance",
+     "entail": 0.985641919149686,
+     "contradict": 0.0015537608380594918,
+     "sim": 0.4887481219960784
+    },
+    {
+     "text": "3) Enjoy Sanne de Jong is a first-time Olympian who represented the Netherlands at the Paris Summer Olympics.",
+     "entail": 0.000878683879537085,
+     "contradict": 0.01642010477111524,
+     "sim": 0.4772941592063217
+    }
+   ]
+  },
+  {
+   "support": 0.9866643478382563,
+   "refute": 0.0009269261405966363,
+   "stance": "supports",
+   "quote": "From Lady Gaga' pre-recorded performance to a mysterious hooded torchbearer's appearance, there were a lot of moments that captured attention during the first Summer Olympics opening ceremony in France in over 100 years.Paris 2024 Olympics - Opening Ceremony - Paris, France - July 26, 2024.",
+   "quoteProb": 0.9875019767902123,
+   "supQuote": "From Lady Gaga' pre-recorded performance to a mysterious hooded torchbearer's appearance, there were a lot of moments that captured attention during the first Summer Olympics opening ceremony in France in over 100 years.Paris 2024 Olympics - Opening Ceremony - Paris, France - July 26, 2024.",
+   "refQuote": "Lady Gaga performs during the opening ceremony REUTERS/Amanda Perobelli(REUTERS)View full ImageCharles Coste passes the flame to Teddy Riner and Marie-Jose Perec in Paris, France, during the opening ceremony of the 2024 Summer Olympics, Friday, July 26, 2024.",
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Paris Olympics 2024: Lady Gaga's performance to mysterious hooded torchbearer's appearance; top moments in pics",
+   "url": "https://www.livemint.com/news/world/paris-olympics-2024-lady-gagas-assasins-creed-zinedine-zidane-raphale-nadal-macron-eiffel-tower-celine-dion-11722044777088.html",
+   "date": "Fri, 26 Jul 2024 19:37:00 GMT",
+   "words": 798,
+   "maxSim": 0.7085289379303277,
+   "allSents": [
+    {
+     "text": "(Photo by Peter Cziborra / POOL / AFP)(AFP)View full ImageZinedine Zidane carries the torch in Paris, France, during the opening ceremony of the 2024 Summer Olympics, Friday, July 26, 2024.",
+     "entail": 0.9841514609823879,
+     "contradict": 0.0006754843745599407,
+     "sim": 0.7085289379303277
+    },
+    {
+     "text": "From Lady Gaga' pre-recorded performance to a mysterious hooded torchbearer's appearance, there were a lot of moments that captured attention during the first Summer Olympics opening ceremony in France in over 100 years.Paris 2024 Olympics - Opening Ceremony - Paris, France - July 26, 2024.",
+     "entail": 0.9875019767902123,
+     "contradict": 0.0006163108351949712,
+     "sim": 0.656839346376247
+    },
+    {
+     "text": "Lady Gaga performs during the opening ceremony REUTERS/Amanda Perobelli(REUTERS)View full ImageCharles Coste passes the flame to Teddy Riner and Marie-Jose Perec in Paris, France, during the opening ceremony of the 2024 Summer Olympics, Friday, July 26, 2024.",
+     "entail": 0.9590937480068631,
+     "contradict": 0.0017135706969248323,
+     "sim": 0.5984606029935116
+    },
+    {
+     "text": "(AP Photo/Frank Franklin II)(AP)View full ImageParis 2024 Olympics - Opening Ceremony - Paris, France - July 26, 2024.",
+     "entail": 0.9856246554299782,
+     "contradict": 0.0005021404949618391,
+     "sim": 0.5978952104513998
+    },
+    {
+     "text": "Photographer: Nathan Laine/Bloomberg(Bloomberg)View full ImageOpening show by the Conciergerie during the opening ceremony of the Paris 2024 Olympic Games in Paris, France, on Friday, July 26, 2024.",
+     "entail": 0.9882053141046571,
+     "contradict": 0.0007143895852082117,
+     "sim": 0.5869087336484957
+    },
+    {
+     "text": "Photographer: Nathan Laine/Bloomberg(Bloomberg)View full ImageParis 2024 Olympics - Opening Ceremony - Paris, France - July 26, 2024.",
+     "entail": 0.9842538317653966,
+     "contradict": 0.0006049704512156074,
+     "sim": 0.5792228567778529
+    },
+    {
+     "text": "(Photo by Esa ALEXANDER / POOL / AFP)(AFP)View full ImageThe Olympic Cauldron attached to a hot air balloon takes off during the opening ceremony of the Paris 2024 Olympic Games in Paris, France, on Friday, July 26, 2024.",
+     "entail": 0.9887427453443399,
+     "contradict": 0.0007295284907133522,
+     "sim": 0.5783872549801325
+    }
+   ]
+  },
+  {
+   "support": 0.9889096869647411,
+   "refute": 0.0026679588649356923,
+   "stance": "supports",
+   "quote": "France (2024 Olympics host)Paris Olympic Games 2024 Opening Ceremony Live Updates: Notre-dame Bells Rung For The First TimeNotre-dame bells were rung for the first time at the opening ceremony since the fire.Paris Olympic Games 2024 Opening Ceremony Live Updates: A Scenic ViewAthletes from Canada travel by boat down the Seine River in Paris, France, during the opening ceremony of the 2024 Summer Olympics, Friday, July 26, 2024.",
+   "quoteProb": 0.9929339448695567,
+   "supQuote": "France (2024 Olympics host)Paris Olympic Games 2024 Opening Ceremony Live Updates: Notre-dame Bells Rung For The First TimeNotre-dame bells were rung for the first time at the opening ceremony since the fire.Paris Olympic Games 2024 Opening Ceremony Live Updates: A Scenic ViewAthletes from Canada travel by boat down the Seine River in Paris, France, during the opening ceremony of the 2024 Summer Olympics, Friday, July 26, 2024.",
+   "refQuote": "APLed by flag bearers LeBron James, Simone Biles, Team USA finally made their way out in the rainy weather in Paris.Paris Olympic Games 2024 Opening Ceremony Live Updates: And France At LastFinally the host nation is out on the River Seine!",
+   "read": true,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "Paris Olympic Games 2024 Opening Ceremony Highlights: France Prez Emmanuel Macron Declares The Games Open",
+   "url": "https://www.outlookindia.com/sports/others/paris-olympic-games-2024-opening-ceremony-live-updates-france-welcomes-global-athletes-amid-security-crisis-river-seine",
+   "date": "Fri, 26 Jul 2024 20:15:00 GMT",
+   "words": 2990,
+   "maxSim": 0.7591294484367923,
+   "allSents": [
+    {
+     "text": "France (2024 Olympics host)Paris Olympic Games 2024 Opening Ceremony Live Updates: Notre-dame Bells Rung For The First TimeNotre-dame bells were rung for the first time at the opening ceremony since the fire.Paris Olympic Games 2024 Opening Ceremony Live Updates: A Scenic ViewAthletes from Canada travel by boat down the Seine River in Paris, France, during the opening ceremony of the 2024 Summer Olympics, Friday, July 26, 2024.",
+     "entail": 0.9929339448695567,
+     "contradict": 0.00040335414235308177,
+     "sim": 0.7591294484367923
+    },
+    {
+     "text": "HomeSportsOthersParis Olympic Games 2024 Opening Ceremony Highlights: France Prez Emmanuel Macron Declares The Games OpenParis Olympic Games 2024 Opening Ceremony Highlights: Get all the Paris 2024 latest news and updates to the opening ceremonyIndian athletes wave from a boat on the Seine River in Paris, France, during the opening ceremony of the 2024 Summer Olympics, Friday, July 26, 2024.",
+     "entail": 0.9768369132502943,
+     "contradict": 0.0014163254167001006,
+     "sim": 0.7059128307859481
+    },
+    {
+     "text": "For all the highlights and updates regarding the Opening Ceremony, you can get it right hereLIVE UPDATESParis Olympic Games 2024 Opening Ceremony Live Updates: People Start Queuing UpPeople start queuing to enter the opening ceremony of the 2024 Summer Olympics, Friday, July 26, 2024, in Paris, France.",
+     "entail": 0.9753190476229089,
+     "contradict": 0.0007201869990634567,
+     "sim": 0.692459453609247
+    },
+    {
+     "text": "Paris Olympic Games 2024 Opening Ceremony Highlights: France Prez Emmanuel Macron Declares The Games Open",
+     "entail": 0.9877856461065623,
+     "contradict": 0.0006390360991596087,
+     "sim": 0.5981388015653337
+    },
+    {
+     "text": "APThe Paris Olympic Games 2024 got underway to a glittering opening ceremony on Friday, July 26.",
+     "entail": 0.9925265717077569,
+     "contradict": 0.0005179038622153096,
+     "sim": 0.5892915458148208
+    },
+    {
+     "text": "APLed by flag bearers LeBron James, Simone Biles, Team USA finally made their way out in the rainy weather in Paris.Paris Olympic Games 2024 Opening Ceremony Live Updates: And France At LastFinally the host nation is out on the River Seine!",
+     "entail": 0.9263623226972583,
+     "contradict": 0.005631807819815197,
+     "sim": 0.585524411710234
+    },
+    {
+     "text": "May they all shine and embody the true spirit of sportsmanship, inspiring us with their exceptional performances. #Paris2024.”Paris 2024 Olympics Opening Ceremony Live Updates: All You Need To Know About The MascotParis 2024 Olympics Opening Ceremony Live Updates: Flag Bearer Of Each CountryIndia: Two-time Olympic medallist and badminton star P.V.",
+     "entail": 0.9690737549933887,
+     "contradict": 0.0010943073472320865,
+     "sim": 0.5604649673681378
+    }
+   ]
+  },
+  {
+   "support": 0.9891184888504331,
+   "refute": 0.2628224283599369,
+   "stance": "supports",
+   "quote": "Paris Olympics 2024 officially open after glitzy opening ceremony: Highlights",
+   "quoteProb": 0.9902234936225838,
+   "supQuote": "Paris Olympics 2024 officially open after glitzy opening ceremony: Highlights",
+   "refQuote": "Paris Olympics: The radical transformation of Games villages over a centuryJuly 26, 2024 18:37 Paris Olympics 2024: Ten books for an Olympics deep-dive The Olympic Games have not attracted writers in the manner individual Olympic sports have.",
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Paris Olympics 2024 officially open after glitzy opening ceremony: Highlights",
+   "url": "https://www.thehindu.com/sport/olympics/olympics-2024-opening-ceremony-live-updates/article68449978.ece",
+   "date": "Fri, 26 Jul 2024 09:31:00 GMT",
+   "words": 5121,
+   "maxSim": 0.6894640641205723,
+   "allSents": [
+    {
+     "text": "Paris Olympics 2024 | The story behind The PhrygesJuly 26, 2024 18:42 Paris prepares warm Olympics welcome — except for rats While the Paris Olympics is set to be a festival of socialising and intermingling, city authorities are keen for visitors not to encounter any of the capital’s notorious furry inhabitants.",
+     "entail": 0.9858034745339811,
+     "contradict": 0.0007442103683507612,
+     "sim": 0.6894640641205723
+    },
+    {
+     "text": "Paris Olympics 2024 officially open after glitzy opening ceremony: Highlights",
+     "entail": 0.9902234936225838,
+     "contradict": 0.0006342476525583017,
+     "sim": 0.6600448044585435
+    },
+    {
+     "text": "Along with them is a team of coaches, doctors, physiotherapists, psychologists, and for the first time, a nutritionist as well.Olympics 2024 | What are the Indian participants eating in Paris?July 26, 2024 18:34 Paris Summer Olympics 2024: Weak public Wi-Fi networks pose security risk As visitors and athletes Paris for the Summer Olympics 2024, open Wi-Fi networks with weak to no encryption pose a potential security risk.",
+     "entail": 0.9441104430014143,
+     "contradict": 0.0007447117717544751,
+     "sim": 0.630921424242245
+    },
+    {
+     "text": "Paris Olympics 2024: Ten books for an Olympics deep-diveJuly 26, 2024 18:36 Kerala girl Tilotama Ikareth becomes torchbearer at 2024 Paris Olympics Tilotama Ikareth is thrilled to be one among the athletes who carried the torch at the Olympic torch relay, ahead of the opening ceremony of the 2024 games in Paris today.",
+     "entail": 0.9398606907001811,
+     "contradict": 0.0015882042469442885,
+     "sim": 0.6253331181752061
+    },
+    {
+     "text": "Paris Olympics: The radical transformation of Games villages over a centuryJuly 26, 2024 18:37 Paris Olympics 2024: Ten books for an Olympics deep-dive The Olympic Games have not attracted writers in the manner individual Olympic sports have.",
+     "entail": 0.28724197551399716,
+     "contradict": 0.5156055504634843,
+     "sim": 0.623683353691847
+    },
+    {
+     "text": "Here’s an in-depth look at the various sports that will be contested at this prestigious event.The 2024 Paris Olympics will feature a total of 329 medal events across 32 diverse sports.",
+     "entail": 0.986539462031087,
+     "contradict": 0.00045415390702863525,
+     "sim": 0.6223917164297793
+    },
+    {
+     "text": "Paris Olympics 2024: Full list of Olympics sports disciplinesJuly 26, 2024 18:44 Uniforms take the spotlight as Olympics arrives to capital of fashion Sure, they call it the City of Light.",
+     "entail": 0.9875845679371577,
+     "contradict": 0.0010328387624422492,
+     "sim": 0.6211822723291869
+    }
+   ]
+  },
+  {
+   "support": 0.9383476691462689,
+   "refute": 0.001055289761772317,
+   "stance": "supports",
+   "quote": "Paris is set to host the 2024 Summer Olympic Games from 26 July.",
+   "quoteProb": 0.9719324665428944,
+   "supQuote": "Paris is set to host the 2024 Summer Olympic Games from 26 July.",
+   "refQuote": "Paris is set to host the 2024 Summer Olympic Games from 26 July.",
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Why India shouldn't host the Olympics—a costly affair with no returns",
+   "url": "https://www.livemint.com/economy/paris-olympics-cost-of-organising-olympics-olympics-in-india-beijing-rio-tokyo-ioc-summer-olympics-winter-olympics-11721886495940.html",
+   "date": "Thu, 25 Jul 2024 00:03:00 GMT",
+   "words": 1317,
+   "maxSim": 0.794415774210279,
+   "allSents": [
+    {
+     "text": "Paris is set to host the 2024 Summer Olympic Games from 26 July.",
+     "entail": 0.9719324665428944,
+     "contradict": 0.0013182655761617684,
+     "sim": 0.794415774210279
+    },
+    {
+     "text": "But will it be worth it?The 2024 Summer Olympic Games are set to open on 26 July in Paris.",
+     "entail": 0.9857693081221887,
+     "contradict": 0.0004504697390500464,
+     "sim": 0.5973897082403377
+    },
+    {
+     "text": "Held two years after Brazil hosted the FIFA World Cup, the 2016 Olympics were supposed to be a display of the South American nation’s arrival on the world stage.",
+     "entail": 0.0006960648845915598,
+     "contradict": 0.2702959621794233,
+     "sim": 0.412860353356466
+    },
+    {
+     "text": "(AFP)SummaryThe Indian government wants to host the 2036 Summer Olympic Games.",
+     "entail": 0.0006343472272442466,
+     "contradict": 0.2967808664077603,
+     "sim": 0.3852382950691814
+    },
+    {
+     "text": "Instead, it left behind a trail of corruption scandals, crumbling stadiums, and exacerbated an economic crisis.Also Read: Corporates open purses for IOA, athletes ahead of Paris OlympicsFor a country such as India, even a multi-city games would require a tremendous amount of new infrastructure to be built.",
+     "entail": 0.0013874877169787576,
+     "contradict": 0.002339948085312873,
+     "sim": 0.3597619528499734
+    },
+    {
+     "text": "The moon rises behind the Olympic rings displayed on the Eiffel Tower in Paris on 22 July.",
+     "entail": 0.0033517654282207167,
+     "contradict": 0.0041067657803138995,
+     "sim": 0.34141295925354553
+    },
+    {
+     "text": "Considering it can take that much money to host the Olympics, it is worth asking if the country really needs such a spectacle.",
+     "entail": 0.0004503838952496855,
+     "contradict": 0.004238293058610709,
+     "sim": 0.3405174610788773
+    }
+   ]
+  },
+  {
+   "support": 0.8853074672838743,
+   "refute": 0.0032635548555204324,
+   "stance": "supports",
+   "quote": "Adorning every board surrounding Olympic venues, festooning every corner of Paris and flashing across the screen of sports broacasting channels— the Olympic symbol is ubiquitous now that the Paris Olympics 2024 are well and truly underway.The Olympic Games, the flagship sporting event, also has its flagship symbols.",
+   "quoteProb": 0.8928269617497548,
+   "supQuote": "Adorning every board surrounding Olympic venues, festooning every corner of Paris and flashing across the screen of sports broacasting channels— the Olympic symbol is ubiquitous now that the Paris Olympics 2024 are well and truly underway.The Olympic Games, the flagship sporting event, also has its flagship symbols.",
+   "refQuote": "4, 2024, in Colombes, France. | Photo Credit: AP We take a look the many symbols proliferating the Olympics scene, as we take a breather between the remaining sporting events.See the live updates from day 10 of the Olympics here.The Olympic ringsPerhaps one of the most widely-known sporting logos in the world, the Olympic symbol has five interlinked rings, usually in five different colours— blue, yellow, black, green and red.",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Paris Olympics 2024 | The symbols of the moment: what do they mean?",
+   "url": "https://www.thehindu.com/sport/olympics/paris-olympics-2024-the-symbols-of-the-moment-what-do-they-mean/article68410370.ece",
+   "date": "Mon, 05 Aug 2024 00:56:00 GMT",
+   "words": 1753,
+   "maxSim": 0.6193924831885811,
+   "allSents": [
+    {
+     "text": "Adorning every board surrounding Olympic venues, festooning every corner of Paris and flashing across the screen of sports broacasting channels— the Olympic symbol is ubiquitous now that the Paris Olympics 2024 are well and truly underway.The Olympic Games, the flagship sporting event, also has its flagship symbols.",
+     "entail": 0.9783869472842568,
+     "contradict": 0.0010290886723176367,
+     "sim": 0.6193924831885811
+    },
+    {
+     "text": "The Olympic rings are seen at the Paris La Defense Arena where swimming and some water polo events will be held during the Paris 2024 Olympic Games, in Nanterre, outside Paris, France, June 26, 2024. | Photo Credit: Reuters According to the Paris Olympics website, the symbol “expresses the activity of the Olympic Movement” and represents “the union of the five continents” and the meeting of athletes from across the world at the Olympic Games.",
+     "entail": 0.951218098553873,
+     "contradict": 0.0036639337428297906,
+     "sim": 0.6174478543030788
+    },
+    {
+     "text": "The Olympic Flag is presented by the The Horsewoman at Place du Trocadero during the opening ceremony of the Olympic Games Paris 2024 on July 26, 2024 in Paris, France. | Photo Credit: Getty Images During the opening ceremony of the Paris Olympics, the Olympic flag was carried from Pont d’Iena to the Place du Trocadero by Floriane Issert of the Gendarmerie Nationale.",
+     "entail": 0.9844940710765979,
+     "contradict": 0.0008883285965628691,
+     "sim": 0.5831502792896515
+    },
+    {
+     "text": "Paris Olympics 2024 | The symbols of the moment: what do they mean?",
+     "entail": 0.9835962549173801,
+     "contradict": 0.0006282389130262686,
+     "sim": 0.5804530707031924
+    },
+    {
+     "text": "The Opening Ceremony of the Paris Olympics not only brought stars from various sports, like Nadal and Zidane together, but also pulled off a show that paid tribute to France’s historical richness and global importance. | Photo Credit: RITU RAJ KONWAR This year, the torch was lit by the sun’s rays in Olympia on April 16, 2024.",
+     "entail": 0.895621125814044,
+     "contradict": 0.001728858226790279,
+     "sim": 0.5407399864042775
+    },
+    {
+     "text": "Torch bearers French Athlete Marie-Jose Perec and French Judo Practitioner Teddy Riner light the Olympic Cauldron at the Gardens of the Tuileries during the opening ceremony of the Olympic Games Paris 2024 on July 26, 2024 in Paris, France. | Photo Credit: AL BELLO It was designed by Mathieu Lehanneur in the form of a hot air balloon, in a nod to Joseph-Michel Montgolfier and Jacques-Étienne Montgolfier, who designed the first hot air balloon.",
+     "entail": 0.9802571470785171,
+     "contradict": 0.0012153899297140242,
+     "sim": 0.521533361291955
+    },
+    {
+     "text": "4, 2024, in Colombes, France. | Photo Credit: AP We take a look the many symbols proliferating the Olympics scene, as we take a breather between the remaining sporting events.See the live updates from day 10 of the Olympics here.The Olympic ringsPerhaps one of the most widely-known sporting logos in the world, the Olympic symbol has five interlinked rings, usually in five different colours— blue, yellow, black, green and red.",
+     "entail": 0.0122163626163226,
+     "contradict": 0.013169923165711332,
+     "sim": 0.5008111515564709
+    }
+   ]
+  },
+  {
+   "support": 0.9949476918882333,
+   "refute": 0.2892610382790694,
+   "stance": "supports",
+   "quote": "Paris will host the 2024 Summer Olympics and Los Angeles will stage the 2028 Games - a pre-determined conclusion that the International Olympic Committee has officially ratified in a history-making vote.",
+   "quoteProb": 0.9955015979619627,
+   "supQuote": "Paris will host the 2024 Summer Olympics and Los Angeles will stage the 2028 Games - a pre-determined conclusion that the International Olympic Committee has officially ratified in a history-making vote.",
+   "refQuote": "Los Angeles then dropped its bid for the 2024 Olympics, for which it had been campaigning for over two years, in return for receiving the 2028 edition.",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "Paris to host 2024 Summer Olympics, Los Angeles in 2028",
+   "url": "https://www.financialexpress.com/sports/paris-to-host-2024-summer-olympics-los-angeles-in-2028/853859/",
+   "date": "Wed, 13 Sep 2017 13:46:00 GMT",
+   "words": 649,
+   "maxSim": 0.8516380865069648,
+   "allSents": [
+    {
+     "text": "Paris to host 2024 Summer Olympics, Los Angeles in 2028",
+     "entail": 0.9862907546764683,
+     "contradict": 0.002168803559640754,
+     "sim": 0.8516380865069648
+    },
+    {
+     "text": "(Reuters) Paris was awarded the 2024 summer Olympics and Los Angeles the 2028 Games on Wednesday, as the International Olympic Committee (IOC) broke with decades of tradition to vote on a unique double allocation.",
+     "entail": 0.9932859736670451,
+     "contradict": 0.0006591390455964389,
+     "sim": 0.8212736026734082
+    },
+    {
+     "text": "Paris will host the 2024 Summer Olympics and Los Angeles will stage the 2028 Games - a pre-determined conclusion that the International Olympic Committee has officially ratified in a history-making vote.",
+     "entail": 0.9955015979619627,
+     "contradict": 0.0006491300851464239,
+     "sim": 0.7949002081048491
+    },
+    {
+     "text": "Paris, which has hosted two previous Olympics, will stage the event 100 years after its last Games in 1924 while Los Angeles will also organise its third Games after 1932 and 1984.",
+     "entail": 0.0008090591257491533,
+     "contradict": 0.29130284012345675,
+     "sim": 0.6160231191404699
+    },
+    {
+     "text": "Los Angeles then dropped its bid for the 2024 Olympics, for which it had been campaigning for over two years, in return for receiving the 2028 edition.",
+     "entail": 0.0008342445584336277,
+     "contradict": 0.9840984773151217,
+     "sim": 0.5182324300818051
+    },
+    {
+     "text": "This paved the way for Paris as the sole 2024 bidder to win the Games unopposed.",
+     "entail": 0.9080957931166601,
+     "contradict": 0.0006259515840499804,
+     "sim": 0.49278521573144485
+    },
+    {
+     "text": "The Paris Games will come on the 100th anniversary of its last games - a milestone that would have made the French capital the sentimental favorite had only 2024 been up for grabs.",
+     "entail": 0.7419913739850806,
+     "contradict": 0.0924601438663495,
+     "sim": 0.48753398751146815
+    }
+   ]
+  },
+  {
+   "support": 0.9859255556579444,
+   "refute": 0.004184815175920004,
+   "stance": "supports",
+   "quote": "Paris to host 2024 Summer Olympics, LA gets 2028",
+   "quoteProb": 0.9878842569720985,
+   "supQuote": "Paris to host 2024 Summer Olympics, LA gets 2028",
+   "refQuote": "Los Angeles had been in a race with Paris to host the 2024 Games, with the winner to be named by the IOC on September 13 in Lima.",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Asian News International",
+   "title": "Paris to host 2024 Summer Olympics, LA gets 2028",
+   "url": "https://www.aninews.in/news/sports/space/paris-to-host-2024-summer-olympics-la-gets-2028/",
+   "date": "Tue, 01 Aug 2017 02:25:00 GMT",
+   "words": 185,
+   "maxSim": 0.8400576679679117,
+   "allSents": [
+    {
+     "text": "Paris to host 2024 Summer Olympics, LA gets 2028",
+     "entail": 0.9878842569720985,
+     "contradict": 0.0019228306054300823,
+     "sim": 0.8400576679679117
+    },
+    {
+     "text": "Updated: Aug 01, 2017 14:55 IST New Delhi [India], August 1 (ANI): Paris will host the 2024 Summer Olympics Games after Los Angeles agreed to formally announce its bid for the 2028 Games.",
+     "entail": 0.9800494517154822,
+     "contradict": 0.002896831213844988,
+     "sim": 0.8232010703730424
+    },
+    {
+     "text": "Los Angeles had been in a race with Paris to host the 2024 Games, with the winner to be named by the IOC on September 13 in Lima.",
+     "entail": 0.9113510720547431,
+     "contradict": 0.008105739171037392,
+     "sim": 0.590773191657775
+    }
+   ]
+  },
+  {
+   "support": 0.570507713153467,
+   "refute": 0.6871874615133599,
+   "stance": "mixed",
+   "quote": "According to a previous Tripartite Agreement reached by the two cities and the IOC in July, Paris would be candidate for hosting the 2024 Olympics Games and Los Angeles for hosting the 2028 edition.",
+   "quoteProb": 0.8170836963635385,
+   "supQuote": "(Reuters) The International Olympic Committee (IOC) has confirmed Paris and Los Angeles as the Summer Olympics host cities for 2024 and 2028 respectively, through a vote by a show of hands here.",
+   "refQuote": "According to a previous Tripartite Agreement reached by the two cities and the IOC in July, Paris would be candidate for hosting the 2024 Olympics Games and Los Angeles for hosting the 2028 edition.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "International Olympic Committee confirms Paris, Los Angeles as hosts for 2024, 2028 Summer Olympics",
+   "url": "https://www.financialexpress.com/sports/international-olympic-committee-confirms-paris-los-angeles-as-hosts-for-2024-2028-summer-olympics/854523/",
+   "date": "Wed, 13 Sep 2017 23:24:00 GMT",
+   "words": 427,
+   "maxSim": 0.8252154897371085,
+   "allSents": [
+    {
+     "text": "International Olympic Committee confirms Paris, Los Angeles as hosts for 2024, 2028 Summer Olympics",
+     "entail": 0.5531305095614907,
+     "contradict": 0.29749875696282413,
+     "sim": 0.8252154897371085
+    },
+    {
+     "text": "The International Olympic Committee (IOC) has confirmed Paris and Los Angeles as the Summer Olympics host cities for 2024 and 2028 respectively, through a vote by a show of hands here.",
+     "entail": 0.4439205176038344,
+     "contradict": 0.163928887621539,
+     "sim": 0.7749553134789535
+    },
+    {
+     "text": "(Reuters) The International Olympic Committee (IOC) has confirmed Paris and Los Angeles as the Summer Olympics host cities for 2024 and 2028 respectively, through a vote by a show of hands here.",
+     "entail": 0.5763001143507925,
+     "contradict": 0.16077189069413217,
+     "sim": 0.7698152235819764
+    },
+    {
+     "text": "According to a previous Tripartite Agreement reached by the two cities and the IOC in July, Paris would be candidate for hosting the 2024 Olympics Games and Los Angeles for hosting the 2028 edition.",
+     "entail": 0.023585998261864104,
+     "contradict": 0.8170836963635385,
+     "sim": 0.7260542430241815
+    },
+    {
+     "text": "The IOC decision in Lima has made both the two cities three-time Summer Olympics hosts as Paris hosted the games in 1900 and 1924 and Los Angeles hosted the games in 1932 and 1984.",
+     "entail": 0.0006400152644771253,
+     "contradict": 0.2970691771738548,
+     "sim": 0.6234007141053013
+    },
+    {
+     "text": "“Congratulations to Paris 2024 and Los Angeles 2028!",
+     "entail": 0.8007715761537403,
+     "contradict": 0.0004615311418281323,
+     "sim": 0.49757930538992434
+    },
+    {
+     "text": "Celebrating the decision in jubilance, Paris and Los Angeles both expressed their excitement in bringing home the Olympic Games.",
+     "entail": 0.0006244110015981175,
+     "contradict": 0.0019251442215126185,
+     "sim": 0.36648810169067425
+    }
+   ]
+  },
+  {
+   "support": 0.6087319539756708,
+   "refute": 0.0012761369197700474,
+   "stance": "supports",
+   "quote": "Paris 2024 cauldron to return to skies of French capital every year until LA 2028 Olympic Games.",
+   "quoteProb": 0.8116426053008944,
+   "supQuote": "Paris 2024 cauldron to return to skies of French capital every year until LA 2028 Olympic Games.",
+   "refQuote": "Paris 2024 cauldron to return to skies of French capital every year until LA 2028 Olympic Games.",
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "Paris 2024 cauldron to return to skies of French capital every year until LA 2028 Olympic Games",
+   "url": "https://www.olympics.com/en/news/paris-2024-cauldron-to-return-to-skies-of-french-capital-every-year-until-la-2028-olympic-games",
+   "date": "Sun, 02 Feb 2025 19:44:00 GMT",
+   "words": 0,
+   "maxSim": 0.595549216497237,
+   "allSents": [
+    {
+     "text": "Paris 2024 cauldron to return to skies of French capital every year until LA 2028 Olympic Games.",
+     "entail": 0.9611763320576041,
+     "contradict": 0.0029077587362291244,
+     "sim": 0.595549216497237
+    }
+   ]
+  },
+  {
+   "support": 0.6997486238147587,
+   "refute": 0.03137431907073047,
+   "stance": "supports",
+   "quote": "‘Win-win-win’: Paris 2024 is a go as Los Angeles agrees to host 2028 Olympics",
+   "quoteProb": 0.9318703281149618,
+   "supQuote": "‘Win-win-win’: Paris 2024 is a go as Los Angeles agrees to host 2028 Olympics",
+   "refQuote": "Paris Los Angeles Olympics Olympic Games",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Scroll",
+   "title": "‘Win-win-win’: Paris 2024 is a go as Los Angeles agrees to host 2028 Olympics",
+   "url": "https://scroll.in/field/845691/win-win-win-paris-2024-is-a-go-as-los-angeles-agrees-to-host-2028-olympics",
+   "date": "Tue, 01 Aug 2017 04:10:00 GMT",
+   "words": 820,
+   "maxSim": 0.6952766080357533,
+   "allSents": [
+    {
+     "text": "‘Win-win-win’: Paris 2024 is a go as Los Angeles agrees to host 2028 Olympics",
+     "entail": 0.9318703281149618,
+     "contradict": 0.009922765844110946,
+     "sim": 0.6952766080357533
+    },
+    {
+     "text": "Paris Los Angeles Olympics Olympic Games",
+     "entail": 0.0037428839276994314,
+     "contradict": 0.059264445342814644,
+     "sim": 0.6163947487626332
+    }
+   ]
+  },
+  {
+   "support": 0.9492810680652435,
+   "refute": 0.003004683890445765,
+   "stance": "supports",
+   "quote": "2024 Olympics' impact on Paris economy: Estimated cost of hosting; Team USA's medal count predictions and more",
+   "quoteProb": 0.9780167985169211,
+   "supQuote": "2024 Olympics' impact on Paris economy: Estimated cost of hosting; Team USA's medal count predictions and more",
+   "refQuote": "100 years after hosting the Olympics, the French capital is again taking back the reins for the 2024 Summer Games, set to kick off on July 26.",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "2024 Olympics' impact on Paris economy: Estimated cost of hosting; Team USA's medal count predictions and more",
+   "url": "https://www.hindustantimes.com/world-news/us-news/2024-olympics-impact-on-paris-economy-estimated-cost-of-hosting-team-usas-medal-count-predictions-and-more-101720722750891.html",
+   "date": "Thu, 11 Jul 2024 13:48:00 GMT",
+   "words": 1011,
+   "maxSim": 0.6564050199005654,
+   "allSents": [
+    {
+     "text": "2024 Olympics' impact on Paris economy: Estimated cost of hosting; Team USA's medal count predictions and more",
+     "entail": 0.9780167985169211,
+     "contradict": 0.0018294093005756418,
+     "sim": 0.6564050199005654
+    },
+    {
+     "text": "100 years after hosting the Olympics, the French capital is again taking back the reins for the 2024 Summer Games, set to kick off on July 26.",
+     "entail": 0.8605329972698006,
+     "contradict": 0.005039368490413935,
+     "sim": 0.6233566368886863
+    },
+    {
+     "text": "Be aware of your surroundings at all times and travel in groups whenever possible.”Boost to Paris' visibility as the 2024 Summer Olympics hostAs for the Olympics' impact on Paris’ economy, Deninger also remarked that “An estimated 3 billion euros in public funding and 7 billion more in private funding, including media rights and sponsorship, are being spent on the Paris Games.”",
+     "entail": 0.9766466653576545,
+     "contradict": 0.0009104519131359392,
+     "sim": 0.6092990203759632
+    },
+    {
+     "text": "With larger-than-life responsibilities to shoulder, Paris is likely to spend more to bear its banner as the host nation than its tourism revenue returns.An aerial view shows the Eiffel Tower, the Seine River and the Paris skyline ahead of the Paris 2024 Olympics and Paralympics Games, in Paris, France, July 10, 2024.",
+     "entail": 0.8911311598889138,
+     "contradict": 0.002884971285466926,
+     "sim": 0.6041451893996077
+    },
+    {
+     "text": "Moreover, as the first Summer Games “with a full capacity of spectators since the pandemic,” “this Olympics also presents a unique opportunity to highlight French global brands like Louis Vuitton as domestic sponsors of the event and will likely showcase blending luxury fashion with elite sport during the Games using competing athletes as brand ambassadors.”",
+     "entail": 0.0025871395708670125,
+     "contradict": 0.013383401861405728,
+     "sim": 0.4503468534235304
+    },
+    {
+     "text": "The impact on the Paris region is huge and will be felt well into the next decade.”On the other hand, John Grady, a professor at the University of South Carolina, pointed out that more than anything else, such a mega sporting event will inevitably add “visibility to the host city as a tourism destination, enhancing its tourism prospects and destination image among potential tourists for quite some time after the Games have ended.”",
+     "entail": 0.000719751294234725,
+     "contradict": 0.0018065746145949052,
+     "sim": 0.37697068959012003
+    },
+    {
+     "text": "Moreover, if these projections bear any fruit in reality, the American team would pick up more medals than any other nation in the Summer Games tally for the eighth consecutive time.On Wednesday, July 10, the US and Paralympic Committee unveiled the complete final roster for the upcoming Olympic showdown.",
+     "entail": 0.0004222443836848505,
+     "contradict": 0.013869635329984377,
+     "sim": 0.3532235316100419
+    }
+   ]
+  },
+  {
+   "support": 0.9857717022240551,
+   "refute": 0.08703157444134665,
+   "stance": "supports",
+   "quote": "Paris Olympics(Source: Getty Images)ContentsParis Hosted Olympics1900 Paris Olympics1924 Paris Olympics The Summer Olympics of 2024 are scheduled to take place in Paris, France, from July 26 to August 11; between these dates, 329 events, including 32 sports, will be held in 16 cities, including Tahiti, as a subsite.",
+   "quoteProb": 0.990181750539175,
+   "supQuote": "Paris Olympics(Source: Getty Images)ContentsParis Hosted Olympics1900 Paris Olympics1924 Paris Olympics The Summer Olympics of 2024 are scheduled to take place in Paris, France, from July 26 to August 11; between these dates, 329 events, including 32 sports, will be held in 16 cities, including Tahiti, as a subsite.",
+   "refQuote": "1924 Paris OlympicsThe official name for the 1924 Paris Games was \"Olympics,\" and the population of Paris saw a great deal of interest in them, in contrast to the, four years earlier, 1900 Paris Games.",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "How many times has Paris hosted the Olympics?",
+   "url": "https://www.sportskeeda.com/us/olympics/how-many-times-has-paris-hosted-the-olympics",
+   "date": "Wed, 17 Jul 2024 05:18:00 GMT",
+   "words": 493,
+   "maxSim": 0.8491374390312773,
+   "allSents": [
+    {
+     "text": "Paris Olympics(Source: Getty Images)ContentsParis Hosted Olympics1900 Paris Olympics1924 Paris Olympics The Summer Olympics of 2024 are scheduled to take place in Paris, France, from July 26 to August 11; between these dates, 329 events, including 32 sports, will be held in 16 cities, including Tahiti, as a subsite.",
+     "entail": 0.990181750539175,
+     "contradict": 0.0015912381738025976,
+     "sim": 0.8491374390312773
+    },
+    {
+     "text": "This will be Paris's third hosting of the Summer Olympics, following 1900 and 1924, and the sixth Olympic Games to be hosted in France, three of which will be the Winter Olympics.Read more about paris 2024 olympics logoParis has hosted the Olympics three times: in 1900, 1924, and 2024.",
+     "entail": 0.9725415572786953,
+     "contradict": 0.008176082881179221,
+     "sim": 0.8055034090983253
+    },
+    {
+     "text": "How many times has Paris hosted the Olympics?",
+     "entail": 0.0009759322893518812,
+     "contradict": 0.02734300904765848,
+     "sim": 0.6353218404042911
+    },
+    {
+     "text": "After this, it took a century for the Olympic Games to return to Paris in 2024.1900 Paris OlympicsThe first modern Olympic Games took place in 1896 in Athens, Greece, and the second edition took place in Paris over the course of five months, from May to October 1900.",
+     "entail": 0.9076145242503385,
+     "contradict": 0.014176909611625526,
+     "sim": 0.5875483599087294
+    },
+    {
+     "text": "They were again held in 1924 as a tribute to the father of the Modern Olympic Games, Pierre de Coubertin, and made Paris the then-only city to host the Olympics twice.",
+     "entail": 0.0030122596535731927,
+     "contradict": 0.17355498150614188,
+     "sim": 0.543598791222261
+    },
+    {
+     "text": "1924 Paris OlympicsThe official name for the 1924 Paris Games was \"Olympics,\" and the population of Paris saw a great deal of interest in them, in contrast to the, four years earlier, 1900 Paris Games.",
+     "entail": 0.00036359386172011475,
+     "contradict": 0.29402521344548177,
+     "sim": 0.5140811644829029
+    },
+    {
+     "text": "In order to attract some of the same audience that the 1900 Exposition Universelle (1900 Paris Exposition) did, which was considerably more well-known at the time than the recently resurrected Olympics, the Paris 1900 Games were also added to the Exposition.",
+     "entail": 0.0005497978632308974,
+     "contradict": 0.2955108985586711,
+     "sim": 0.38722262653465644
+    }
+   ]
+  },
+  {
+   "support": 0.6452188415512218,
+   "refute": 0.013796355443299848,
+   "stance": "supports",
+   "quote": "With 500 days to go until the next Games, Olympics.com looks at the key facts and figures for Paris 2024 and compare them to the last time France hosted the Olympics almost a century ago in 1924.",
+   "quoteProb": 0.8464831285637856,
+   "supQuote": "With 500 days to go until the next Games, Olympics.com looks at the key facts and figures for Paris 2024 and compare them to the last time France hosted the Olympics almost a century ago in 1924.",
+   "refQuote": "With 500 days to go until the next Games, Olympics.com looks at the key facts and figures for Paris 2024 and compare them to the last time France hosted the Olympics almost a century ago in 1924.",
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "500 days to go: From Paris 1924 to Paris 2024 in facts and figures",
+   "url": "https://www.olympics.com/en/news/paris-1924-to-paris-2024-facts-and-figures",
+   "date": "Mon, 13 Mar 2023 20:56:00 GMT",
+   "words": 0,
+   "maxSim": 0.7414971223685707,
+   "allSents": [
+    {
+     "text": "With 500 days to go until the next Games, Olympics.com looks at the key facts and figures for Paris 2024 and compare them to the last time France hosted the Olympics almost a century ago in 1924.",
+     "entail": 0.8464831285637856,
+     "contradict": 0.01832558602636647,
+     "sim": 0.7414971223685707
+    },
+    {
+     "text": "500 days to go: From Paris 1924 to Paris 2024 in facts and figures.",
+     "entail": 0.08573525754325792,
+     "contradict": 0.0012745490866611882,
+     "sim": 0.46911470957464674
+    }
+   ]
+  },
+  {
+   "support": 0.014837433697321887,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Ces trois dernières années, elle a été invitée par des médias #Français comme #CNews et a organisé un gala à #Paris en nov 2024, sous protection policière.",
+   "quoteProb": 0.019783244929762515,
+   "supQuote": "Ces trois dernières années, elle a été invitée par des médias #Français comme #CNews et a organisé un gala à #Paris en nov 2024, sous protection policière.",
+   "refQuote": "Ces trois dernières années, elle a été invitée par des médias #Français comme #CNews et a organisé un gala à #Paris en nov 2024, sous protection policière.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@antyfaszysta.bsky.social@bsky.brid.gy: Ces trois dernières années, elle a été invitée par des médias #Français comme #CNews et a…",
+   "url": "https://bsky.brid.gy/r/https://bsky.app/profile/did:plc:2cte4wipyk47qjujtxrskqcx/post/3n3hvrkcj5d2n",
+   "date": "2026-11-29T19:02:24.580Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.39873202180911826,
+   "allSents": [
+    {
+     "text": "Ces trois dernières années, elle a été invitée par des médias #Français comme #CNews et a organisé un gala à #Paris en nov 2024, sous protection policière.",
+     "entail": 0.07013059794119815,
+     "contradict": 0.011326436278627193,
+     "sim": 0.39873202180911826
+    }
+   ]
+  },
+  {
+   "support": 0.6570718183766802,
+   "refute": 0.0001817658223620287,
+   "stance": "supports",
+   "quote": "At Paris 2024, Francisca Crovetto Chadid secured gold in a tense shoot-off, becoming the first female Olympic champion in Team Chile's history. 🥇🤩#Olympics #Paris2024 #SummerOlympics #Skeet",
+   "quoteProb": 0.6654689415263734,
+   "supQuote": "At Paris 2024, Francisca Crovetto Chadid secured gold in a tense shoot-off, becoming the first female Olympic champion in Team Chile's history. 🥇🤩#Olympics #Paris2024 #SummerOlympics #Skeet",
+   "refQuote": "At Paris 2024, Francisca Crovetto Chadid secured gold in a tense shoot-off, becoming the first female Olympic champion in Team Chile's history. 🥇🤩#Olympics #Paris2024 #SummerOlympics #Skeet",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@olympics.xmirror.bot@bsky.brid.gy: At Paris 2024, Francisca Crovetto Chadid secured gold in a tense shoot-off, becoming the …",
+   "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:xim7kpugdtxdaf32us4vpmky/post/3msof2lmlna2x",
+   "date": "2026-08-09T15:53:34.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.5347336097974072,
+   "allSents": [
+    {
+     "text": "At Paris 2024, Francisca Crovetto Chadid secured gold in a tense shoot-off, becoming the first female Olympic champion in Team Chile's history. 🥇🤩#Olympics #Paris2024 #SummerOlympics #Skeet",
+     "entail": 0.9922487441625979,
+     "contradict": 0.000488618870149955,
+     "sim": 0.5347336097974072
+    },
+    {
+     "text": "@olympics.xmirror.bot@bsky.brid.gy: At Paris 2024, Francisca Crovetto Chadid secured gold in a tense shoot-off, becoming the ….",
+     "entail": 0.9924881517146634,
+     "contradict": 0.0004856070894373542,
+     "sim": 0.5228320375841043
+    }
+   ]
+  },
+  {
+   "support": 0.22445509950110396,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@ddsportschannel: With the tricolor held high, Team India strides into the Paris 2024 Opening Ceremony.",
+   "quoteProb": 0.2343555793057564,
+   "supQuote": "@ddsportschannel: With the tricolor held high, Team India strides into the Paris 2024 Opening Ceremony.",
+   "refQuote": "@ddsportschannel: With the tricolor held high, Team India strides into the Paris 2024 Opening Ceremony.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@ddsportschannel: With the tricolor held high, Team India strides into the Paris 2024 Opening Ceremony. Uni…",
+   "url": "https://x.com/ddsportschannel/status/1816907944002465882",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.39573022831807714,
+   "allSents": [
+    {
+     "text": "@ddsportschannel: With the tricolor held high, Team India strides into the Paris 2024 Opening Ceremony.",
+     "entail": 0.85682917713804,
+     "contradict": 0.0012785842624847721,
+     "sim": 0.39573022831807714
+    },
+    {
+     "text": "With the tricolor held high, Team India strides into the Paris 2024 Opening Ceremony.",
+     "entail": 0.7962529158867079,
+     "contradict": 0.0009709533347587285,
+     "sim": 0.38560569094380526
+    }
+   ]
+  }
+ ]
+}

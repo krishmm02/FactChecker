@@ -1,0 +1,2606 @@
+{
+ "id": "T020",
+ "claim": "Did NASA's DART spacecraft crash into an asteroid and change its orbit?",
+ "label": true,
+ "cat": "science",
+ "type": "event",
+ "ms": 33704,
+ "verdict": "TRUE",
+ "truth_score": 86,
+ "confidence": 69,
+ "counts": {
+  "read": 30,
+  "words": 21417,
+  "sentences": 208,
+  "supports": 9,
+  "refutes": 0,
+  "neutral": 52
+ },
+ "statement": "NASA's DART spacecraft crashed into an asteroid and change its orbit",
+ "units": [
+  {
+   "support": 0.6106947952765976,
+   "refute": 0.19522384522867356,
+   "stance": "supports",
+   "quote": "Put simply, NASA wanted to know that if Earth was facing an incoming asteroid, like in the movie Armageddon, would it be able to save the world?AdvertOn 26 September 2022, DART reached its destination and hurtled into the asteroid and hit it so hard that a huge plume of debris was scattered 6,200 miles across space and Dimorphos’ orbit around its companion Didymos was shortened by around 33 minutes.",
+   "quoteProb": 0.7709131463507586,
+   "supQuote": "Put simply, NASA wanted to know that if Earth was facing an incoming asteroid, like in the movie Armageddon, would it be able to save the world?AdvertOn 26 September 2022, DART reached its destination and hurtled into the asteroid and hit it so hard that a huge plume of debris was scattered 6,200 miles across space and Dimorphos’ orbit around its companion Didymos was shortened by around 33 minutes.",
+   "refQuote": "The US space agency sent up its Double Asteroid Redirection Test (DART) spacecraft to hit the Dimorphos space rock back in 2022.",
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "LADbible",
+   "title": "Incredible images show aftermath of NASA spacecraft deliberately crashing into asteroid at 14,000mph in Armageddon-style mission",
+   "url": "https://www.ladbible.com/news/esa-new-images-impact-nasa-dart-mission-855044-20261127",
+   "date": "Thu, 26 Nov 2026 18:01:00 GMT",
+   "words": 560,
+   "maxSim": 0.6980810940173339,
+   "allSents": [
+    {
+     "text": "Published 02:01 27 Nov 2026 GMTIncredible images show aftermath of NASA spacecraft deliberately crashing into asteroid at 14,000mph in Armageddon-style missionNASA's DART spacecraft crashed into the asteroid in 2022 in an attempt to change its trajectoryIncredible footage and images have shown the ‘stadium-sized’ crater left in an asteroid after a NASA spacecraft whacked into it at 14,000mph.",
+     "entail": 0.13003974205411464,
+     "contradict": 0.03099690922762692,
+     "sim": 0.6980810940173339
+    },
+    {
+     "text": "Put simply, NASA wanted to know that if Earth was facing an incoming asteroid, like in the movie Armageddon, would it be able to save the world?AdvertOn 26 September 2022, DART reached its destination and hurtled into the asteroid and hit it so hard that a huge plume of debris was scattered 6,200 miles across space and Dimorphos’ orbit around its companion Didymos was shortened by around 33 minutes.",
+     "entail": 0.9750240829818207,
+     "contradict": 0.001576927882776521,
+     "sim": 0.5767312171383527
+    },
+    {
+     "text": "The US space agency sent up its Double Asteroid Redirection Test (DART) spacecraft to hit the Dimorphos space rock back in 2022.",
+     "entail": 0.002073146805164378,
+     "contradict": 0.705928790297112,
+     "sim": 0.5222294730521821
+    },
+    {
+     "text": "Incredible images show aftermath of NASA spacecraft deliberately crashing into asteroid at 14,000mph in Armageddon-style mission",
+     "entail": 0.0012091678194860666,
+     "contradict": 0.0012797988711016474,
+     "sim": 0.49845219726045653
+    },
+    {
+     "text": "All the data gathered will be used to determine how effective the DART mission was and if it shows that humans really would be able to deflect an approaching asteroid, if the situation arose.",
+     "entail": 0.0011298339255396727,
+     "contradict": 0.9744249323813552,
+     "sim": 0.43823478541099137
+    },
+    {
+     "text": "The mission was designed to test whether a method of planetary defence against near-Earth objects - or NEOs - and to discover whether NASA was able to send a spacecraft smashing into an asteroid to change its trajectory and avoid a potential impact with Earth.",
+     "entail": 0.005443932518973913,
+     "contradict": 0.001963315033667101,
+     "sim": 0.43090453091167197
+    },
+    {
+     "text": "There are hundreds of boulders floating around in the system.\"The side impacted is now completely covered ⁠by a crater, with the visual impression that a piece of the asteroid was cut off by the impact,\" he added.\"We do not see evidence for major changes on the site opposite to the DART impact.",
+     "entail": 0.025750389260366557,
+     "contradict": 0.2761915824948451,
+     "sim": 0.4271717737304963
+    }
+   ]
+  },
+  {
+   "support": 0.0006142384179810243,
+   "refute": 0.05525941456668347,
+   "stance": "neutral",
+   "quote": "In 2022, the Dart spacecraft, which weighs half a ton, was deliberately propelled at ...",
+   "quoteProb": 0.07367921942224463,
+   "supQuote": "In 2022, the Dart spacecraft, which weighs half a ton, was deliberately propelled at ...",
+   "refQuote": "In 2022, the Dart spacecraft, which weighs half a ton, was deliberately propelled at ...",
+   "read": false,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Telegraph",
+   "title": "Pictured: Stadium-sized impact crater on Nasa-crash asteroid",
+   "url": "https://www.telegraph.co.uk/us/news/2026/11/25/stadium-size-impact-crater-nasa-crash-asteroid/",
+   "date": "Wed, 25 Nov 2026 12:32:00 GMT",
+   "words": 0,
+   "maxSim": 0.44362825041702847,
+   "allSents": [
+    {
+     "text": "In 2022, the Dart spacecraft, which weighs half a ton, was deliberately propelled at ...",
+     "entail": 0.0016107573478224026,
+     "contradict": 0.9354804285781385,
+     "sim": 0.44362825041702847
+    },
+    {
+     "text": "Pictured: Stadium-sized impact crater on Nasa-crash asteroid.",
+     "entail": 0.0018162760877631309,
+     "contradict": 0.0019904530038555085,
+     "sim": 0.39133138246367394
+    },
+    {
+     "text": "The first images of an asteroid hit by a Nasa spacecraft have been revealed, exposing a stadium-sized crater.",
+     "entail": 0.0021689690569974694,
+     "contradict": 0.008140026544600974,
+     "sim": 0.3579236374802646
+    }
+   ]
+  },
+  {
+   "support": 0.10959925384172328,
+   "refute": 0.0060389296706461005,
+   "stance": "neutral",
+   "quote": "The findings could sharpen future asteroid-deflection calculations and planetary defence missions.This Hera Asteroid Framing Camera image shows Dimorphos in orbit around Didymos, with the crater caused by the 2022 DART impact clearly visible.",
+   "quoteProb": 0.12193549494234232,
+   "supQuote": "The findings could sharpen future asteroid-deflection calculations and planetary defence missions.This Hera Asteroid Framing Camera image shows Dimorphos in orbit around Didymos, with the crater caused by the 2022 DART impact clearly visible.",
+   "refQuote": "The observations offer the first detailed look at what happened to an asteroid after a spacecraft deliberately slammed into it, providing crucial information for future planetary defence missions.On September 26, 2022, Nasa's Double Asteroid Redirection Test (DART) spacecraft crashed into Dimorphos in a historic experiment to test whether humans could alter the trajectory of an asteroid.",
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India Today",
+   "title": "Nasa crashed Dart spacecraft into an asteroid in 2022. First pics show giant crater",
+   "url": "https://www.indiatoday.in/science/story/nasa-dart-asteroid-impact-created-stadium-sized-crater-on-dimorphos-hera-finds-3047183-2026-11-26",
+   "date": "Wed, 25 Nov 2026 22:18:00 GMT",
+   "words": 509,
+   "maxSim": 0.6735337904212306,
+   "allSents": [
+    {
+     "text": "Nasa crashed Dart spacecraft into an asteroid in 2022. First pics show giant crater",
+     "entail": 0.0019109670391461498,
+     "contradict": 0.0031385420005473593,
+     "sim": 0.6735337904212306
+    },
+    {
+     "text": "The observations offer the first detailed look at what happened to an asteroid after a spacecraft deliberately slammed into it, providing crucial information for future planetary defence missions.On September 26, 2022, Nasa's Double Asteroid Redirection Test (DART) spacecraft crashed into Dimorphos in a historic experiment to test whether humans could alter the trajectory of an asteroid.",
+     "entail": 0.042415994037700064,
+     "contradict": 0.013995023362874108,
+     "sim": 0.5736495983301572
+    },
+    {
+     "text": "The findings could sharpen future asteroid-deflection calculations and planetary defence missions.This Hera Asteroid Framing Camera image shows Dimorphos in orbit around Didymos, with the crater caused by the 2022 DART impact clearly visible.",
+     "entail": 0.3317023632999967,
+     "contradict": 0.03349486575069603,
+     "sim": 0.42866180031168993
+    },
+    {
+     "text": "Europe's Hera spacecraft has revealed that Nasa's deliberate collision with an asteroid in 2022 flattened an entire face of the space rock, creating a stadium-sized impact crater and sending it into a chaotic tumble.The findings come from Hera's first close-up observations of Dimorphos, a 151-metre-wide asteroid that orbits the larger, 730-metre-wide Didymos.The binary asteroid system is currently around 193.5 million kilometres from Earth.",
+     "entail": 0.007837654542346398,
+     "contradict": 0.015412648941552509,
+     "sim": 0.39739685269366315
+    },
+    {
+     "text": "Hera has captured the first close-up views of Dimorphos after Nasa's DART collision.",
+     "entail": 0.7921430591812947,
+     "contradict": 0.004574696920247732,
+     "sim": 0.3320733551780556
+    }
+   ]
+  },
+  {
+   "support": 0.0021665747326391873,
+   "refute": 0.0015929329544798585,
+   "stance": "neutral",
+   "quote": "The first images of an asteroid that Nasa deliberately crashed into have revealed a stadium-sized crater on its surface.The extensive damage was caused when a Nasa spacecraft hit the asteroid Dimorphos in 2022.",
+   "quoteProb": 0.0026513128584219345,
+   "supQuote": "The first images of an asteroid that Nasa deliberately crashed into have revealed a stadium-sized crater on its surface.The extensive damage was caused when a Nasa spacecraft hit the asteroid Dimorphos in 2022.",
+   "refQuote": "The first images of an asteroid that Nasa deliberately crashed into have revealed a stadium-sized crater on its surface.The extensive damage was caused when a Nasa spacecraft hit the asteroid Dimorphos in 2022.",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Four years after huge asteroid crash, a spacecraft has now returned to assess the damage",
+   "url": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?amp%3Bat_campaign=rss",
+   "date": "Mon, 10 Oct 2022 17:01:00 GMT",
+   "words": 906,
+   "maxSim": 0.5007011962903423,
+   "allSents": [
+    {
+     "text": "Four years after huge asteroid crash, a spacecraft has now returned to assess the damage",
+     "entail": 0.0008786321194454276,
+     "contradict": 0.0035355388467181205,
+     "sim": 0.5007011962903423
+    },
+    {
+     "text": "The first images of an asteroid that Nasa deliberately crashed into have revealed a stadium-sized crater on its surface.The extensive damage was caused when a Nasa spacecraft hit the asteroid Dimorphos in 2022.",
+     "entail": 0.005164784521902429,
+     "contradict": 0.0090843152139516,
+     "sim": 0.47967051607137845
+    },
+    {
+     "text": "Instead of a crash in 2029, it will fly just 32,000km (20,000 miles) above our surface.This will give scientists the rare chance to study a space rock up-close.Two spacecraft will head to Apophis, including Nasa's Osiris-Apex (which previously grabbed a sample from another asteroid called Bennu) and Ramses, a joint mission between ESA and the Japanese Space Agency (JAXA).",
+     "entail": 0.002925446589758818,
+     "contradict": 0.5551173077475761,
+     "sim": 0.3852266882002401
+    },
+    {
+     "text": "And we don't want that to happen to us,\" said Carolyn Ernst at Johns Hopkins Applied Physics Laboratory, who has worked on both the Dart and Hera missions.\"The good news for us is that there are far fewer potential threats out there in the Solar System than there were millions of years ago.",
+     "entail": 0.00032183666007133823,
+     "contradict": 0.013553839357495606,
+     "sim": 0.3582827043125898
+    }
+   ]
+  },
+  {
+   "support": 0.019955144436477147,
+   "refute": 0.007049969883793236,
+   "stance": "neutral",
+   "quote": "New images reveal stadium-sized crater left by NASA’s asteroid-smashing DART mission",
+   "quoteProb": 0.02566682039965454,
+   "supQuote": "New images reveal stadium-sized crater left by NASA’s asteroid-smashing DART mission",
+   "refQuote": "New images reveal stadium-sized crater left by NASA’s asteroid-smashing DART mission",
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "news.com.au",
+   "title": "New images reveal stadium-sized crater left by NASA’s asteroid-smashing DART mission",
+   "url": "https://www.news.com.au/technology/science/space/new-images-reveal-stadiumsized-crater-left-by-nasas-asteroidsmashing-dart-mission/news-story/02e7ffffc10e3728b30e9633d5284495",
+   "date": "Thu, 26 Nov 2026 06:16:00 GMT",
+   "words": 403,
+   "maxSim": 0.526223988644333,
+   "allSents": [
+    {
+     "text": "For about four years, researchers were mostly in the dark about how humanity’s first full-scale asteroid-deflection experiment went.Now, a European spacecraft has finally arrived to inspect the damage.There was plenty to inspect, to say the least.The European Space Agency released the images from its Hera probe on Wednesday, revealing what happened when NASA’s DART spacecraft slammed into the approximately 151m-wide Dimorphos in September 2022.",
+     "entail": 0.0013737321215450842,
+     "contradict": 0.005482264696846764,
+     "sim": 0.526223988644333
+    },
+    {
+     "text": "New images reveal stadium-sized crater left by NASA’s asteroid-smashing DART mission",
+     "entail": 0.04116766544819927,
+     "contradict": 0.02673605530598504,
+     "sim": 0.5182146362217883
+    },
+    {
+     "text": "That has been settled.What scientists wanted to gather was how to use a collision to impact trajectory, sort of like a cue ball in pool.“We knew that the DART mission impacted Dimorphos successfully and that it changed its orbit,” Dr Küppers said.“But we did not know what happened to Dimorphos itself.”Hera is currently observing from about 25–30km away.",
+     "entail": 0.004624509737816136,
+     "contradict": 0.029258651429697986,
+     "sim": 0.42711056544191106
+    },
+    {
+     "text": "The pair were chosen as a testing ground for DART, which reportedly made contact at an incredible 22,000km/h.The collision shortened Dimorphos’ roughly 12-hour orbit around Didymos by 33 minutes, comfortably exceeding NASA’s minimum target of 73 seconds.",
+     "entail": 0.008288036183422508,
+     "contradict": 0.9211468050944179,
+     "sim": 0.4190922396556368
+    },
+    {
+     "text": "An asteroid struck by NASA has been left with a gargantuan stadium-sized crater, new images have revealed.The battered rock is now tumbling chaotically through space after its midair encounter with mankind, with hundreds of boulders orbiting in the surrounding system.",
+     "entail": 0.0018339739676299085,
+     "contradict": 0.009295094193377424,
+     "sim": 0.39990766161833013
+    }
+   ]
+  },
+  {
+   "support": 0.0007480444495204594,
+   "refute": 0.00027526549883083256,
+   "stance": "neutral",
+   "quote": "Moment Nasa spacecraft hit asteroid - and what happened next",
+   "quoteProb": 0.0009973925993606125,
+   "supQuote": "Moment Nasa spacecraft hit asteroid - and what happened next",
+   "refQuote": "Moment Nasa spacecraft hit asteroid - and what happened next",
+   "read": true,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Moment Nasa spacecraft hit asteroid - and what happened next",
+   "url": "https://www.bbc.com/news/videos/cwe9kxpgz2kpo",
+   "date": "Wed, 25 Nov 2026 11:17:00 GMT",
+   "words": 106,
+   "maxSim": 0.5204034197919398,
+   "allSents": [
+    {
+     "text": "Moment Nasa spacecraft hit asteroid - and what happened next",
+     "entail": 0.0015838565939936496,
+     "contradict": 0.0010966379408241243,
+     "sim": 0.5204034197919398
+    }
+   ]
+  },
+  {
+   "support": 0.00785781736951583,
+   "refute": 0.009135076485383871,
+   "stance": "neutral",
+   "quote": "NASA's DART Earth-defence mission punched a stadium-sized hole in a distant asteroid, and we have seen it for the first time thanks to the Hera spacecraft.",
+   "quoteProb": 0.011094043504435604,
+   "supQuote": "Hera probe gets 1st up-close look at stadium-sized hole punched in asteroid by NASA's DART mission.",
+   "refQuote": "NASA's DART Earth-defence mission punched a stadium-sized hole in a distant asteroid, and we have seen it for the first time thanks to the Hera spacecraft.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Space on MSN",
+   "title": "Hera probe gets 1st up-close look at stadium-sized hole punched in asteroid by NASA's DART mission",
+   "url": "https://www.msn.com/en-us/news/other/hera-probe-gets-1st-up-close-look-at-stadium-sized-hole-punched-in-asteroid-by-nasas-dart-mission/ar-AA2idVbM",
+   "date": "Wed, 25 Nov 2026 09:30:00 GMT",
+   "words": 0,
+   "maxSim": 0.5092248090120473,
+   "allSents": [
+    {
+     "text": "NASA's DART Earth-defence mission punched a stadium-sized hole in a distant asteroid, and we have seen it for the first time thanks to the Hera spacecraft.",
+     "entail": 0.00894094248603714,
+     "contradict": 0.03730143093812956,
+     "sim": 0.5092248090120473
+    },
+    {
+     "text": "Hera probe gets 1st up-close look at stadium-sized hole punched in asteroid by NASA's DART mission.",
+     "entail": 0.02400391290852248,
+     "contradict": 0.1439815338580882,
+     "sim": 0.4267887360432762
+    }
+   ]
+  },
+  {
+   "support": 0.025550426410635745,
+   "refute": 0.07867880620234625,
+   "stance": "neutral",
+   "quote": "But the Double Asteroid Redirection Test (DART) was ...",
+   "quoteProb": 0.09961161183232695,
+   "supQuote": "See video of the moment NASA's DART spacecraft crashed itself into an asteroid and its livestream cut out.",
+   "refQuote": "But the Double Asteroid Redirection Test (DART) was ...",
+   "read": false,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo UK & Ireland",
+   "title": "See video of the moment NASA's DART spacecraft crashed itself into an asteroid and its livestream cut out",
+   "url": "https://uk.sports.yahoo.com/news/see-video-moment-nasas-dart-003620705.html",
+   "date": "Mon, 26 Sep 2022 16:59:00 GMT",
+   "words": 0,
+   "maxSim": 0.6352016382004261,
+   "allSents": [
+    {
+     "text": "See video of the moment NASA's DART spacecraft crashed itself into an asteroid and its livestream cut out.",
+     "entail": 0.034188894942660475,
+     "contradict": 0.02213792066621831,
+     "sim": 0.6352016382004261
+    },
+    {
+     "text": "NASA just slammed a spacecraft into a distant asteroid in the name of planetary defense.",
+     "entail": 0.003135879041044477,
+     "contradict": 0.0023354868073161114,
+     "sim": 0.5046077936860435
+    },
+    {
+     "text": "But the Double Asteroid Redirection Test (DART) was ...",
+     "entail": 0.008492462312046143,
+     "contradict": 0.6840904264482195,
+     "sim": 0.4636835283675177
+    }
+   ]
+  },
+  {
+   "support": 0.016392487747333137,
+   "refute": 0.01722194191592353,
+   "stance": "neutral",
+   "quote": "Four years after Nasa deliberately crashed its DART spacecraft into asteroid moonlet Dimorphos, Europe's Hera mission has revealed the impact's aftermath.",
+   "quoteProb": 0.020633496808294734,
+   "supQuote": "Four years after Nasa deliberately crashed its DART spacecraft into asteroid moonlet Dimorphos, Europe's Hera mission has revealed the impact's aftermath.",
+   "refQuote": "The first close-up images show a massive crater, offering scientists crucial insights into asteroid deflection and humanity's ability to protect Earth from future space threats Comparing images of the Didymos system before and after the 2022 impact of NASA’s DART mission with the smaller Dimorphos moonlet.",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Firstpost",
+   "title": "Nasa hit an asteroid to save Earth from future threats. What Hera has discovered four years later",
+   "url": "https://www.firstpost.com/explainers/nasa-hit-an-asteroid-to-save-earth-from-future-threats-what-hera-discovered-four-years-later-14062805.html",
+   "date": "Thu, 26 Nov 2026 03:25:00 GMT",
+   "words": 2004,
+   "maxSim": 0.6245502976635308,
+   "allSents": [
+    {
+     "text": "Four years after Nasa deliberately crashed its DART spacecraft into asteroid moonlet Dimorphos, Europe's Hera mission has revealed the impact's aftermath.",
+     "entail": 0.022251478229701378,
+     "contradict": 0.021281341989774303,
+     "sim": 0.6245502976635308
+    },
+    {
+     "text": "Why Nasa hit an asteroid: The DART mission explainedAsteroid impacts are rare, but they are real.",
+     "entail": 0.00493718910135564,
+     "contradict": 0.006748172473274097,
+     "sim": 0.560130039824539
+    },
+    {
+     "text": "In simple terms, a spacecraft crashes into an asteroid at high speed and nudges it.",
+     "entail": 0.0036099726014886956,
+     "contradict": 0.0009698491076269691,
+     "sim": 0.4431865907511777
+    },
+    {
+     "text": "The first close-up images show a massive crater, offering scientists crucial insights into asteroid deflection and humanity's ability to protect Earth from future space threats Comparing images of the Didymos system before and after the 2022 impact of NASA’s DART mission with the smaller Dimorphos moonlet.",
+     "entail": 0.0019435745828535347,
+     "contradict": 0.9187241250285385,
+     "sim": 0.42591879724500675
+    },
+    {
+     "text": "Observations published in Nature in 2023 showed that the period had dropped by 33 minutes, give or take one minute.If the spacecraft's momentum had simply transferred to the asteroid without any extra push from escaping debris, scientists expected a change of only about seven minutes.",
+     "entail": 0.0018718730306102327,
+     "contradict": 0.015752590257515464,
+     "sim": 0.3994003868611409
+    },
+    {
+     "text": "Nasa hit an asteroid to save Earth from future threats. What Hera has discovered four years later",
+     "entail": 0.0019241778958351164,
+     "contradict": 0.012518720082857041,
+     "sim": 0.3985764784564171
+    },
+    {
+     "text": "For the first time, scientists can compare a before and an after for an object whose path we altered ourselves.The test showed that a spacecraft weighing about as much as a large motorcycle and a half can measurably change an asteroid's motion.Planetary defence is not about a looming danger today.",
+     "entail": 0.0009098633766062139,
+     "contradict": 0.04222781195913829,
+     "sim": 0.38005413502439744
+    }
+   ]
+  },
+  {
+   "support": 0.002488464128324698,
+   "refute": 0.00038115078331300747,
+   "stance": "neutral",
+   "quote": "NASA Crashed a Spacecraft Into an Asteroid.",
+   "quoteProb": 0.003317952171099597,
+   "supQuote": "NASA Crashed a Spacecraft Into an Asteroid.",
+   "refQuote": "NASA Crashed a Spacecraft Into an Asteroid.",
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "YAHOO!",
+   "title": "NASA Crashed a Spacecraft Into an Asteroid. 4 Years Later, We Can Finally See The Carnage.",
+   "url": "https://tech.yahoo.com/science/articles/nasa-crashed-spacecraft-asteroid-4-022127360.html",
+   "date": "Wed, 25 Nov 2026 16:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6873757704868584,
+   "allSents": [
+    {
+     "text": "NASA Crashed a Spacecraft Into an Asteroid.",
+     "entail": 0.003317952171099597,
+     "contradict": 0.0005702099073808801,
+     "sim": 0.6873757704868584
+    }
+   ]
+  },
+  {
+   "support": 0.00023981829582823342,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The first images of an asteroid that Nasa deliberately crashed into in order to test the Earth's defences have been revealed.",
+   "quoteProb": 0.0003197577277709779,
+   "supQuote": "The first images of an asteroid that Nasa deliberately crashed into in order to test the Earth's defences have been revealed.",
+   "refQuote": "The first images of an asteroid that Nasa deliberately crashed into in order to test the Earth's defences have been revealed.",
+   "read": false,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Images reveal stadium-sized crater after Nasa collision with asteroid to test Earth’s defences",
+   "url": "https://uk.news.yahoo.com/images-reveal-stadium-sized-crater-211437544.html",
+   "date": "Wed, 25 Nov 2026 20:46:00 GMT",
+   "words": 0,
+   "maxSim": 0.40140297529319163,
+   "allSents": [
+    {
+     "text": "The first images of an asteroid that Nasa deliberately crashed into in order to test the Earth's defences have been revealed.",
+     "entail": 0.0011036678598064413,
+     "contradict": 0.0033729458319592567,
+     "sim": 0.40140297529319163
+    }
+   ]
+  },
+  {
+   "support": 0.2933816871068705,
+   "refute": 0.06732191090031721,
+   "stance": "neutral",
+   "quote": "The crater left by DART’s impact into Dimorphos moves in and out of visibility as it rotates along its orbit.",
+   "quoteProb": 0.3251728856996577,
+   "supQuote": "The crater left by DART’s impact into Dimorphos moves in and out of visibility as it rotates along its orbit.",
+   "refQuote": "Credit: ESA The European Space Agency’s Hera spacecraft has revealed that NASA’s DART impact gouged out a stadium-sized crater in asteroid Dimorphos, almost as wide as the asteroid itself, giving the impression that one side of the asteroid has been completely flattened.",
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Astronomy Now",
+   "title": "NASA’s spacecraft impact left stadium-sized crater in asteroid, ESA’s Hera reveals",
+   "url": "https://astronomynow.com/2026/11/25/nasas-spacecraft-impact-left-stadium-sized-crater-in-asteroid-esas-hera-reveals/",
+   "date": "Wed, 25 Nov 2026 12:01:08 GMT",
+   "words": 1331,
+   "maxSim": 0.5332862699010341,
+   "allSents": [
+    {
+     "text": "Credit: ESA The European Space Agency’s Hera spacecraft has revealed that NASA’s DART impact gouged out a stadium-sized crater in asteroid Dimorphos, almost as wide as the asteroid itself, giving the impression that one side of the asteroid has been completely flattened.",
+     "entail": 0.05759004151238846,
+     "contradict": 0.23138889363068174,
+     "sim": 0.5332862699010341
+    },
+    {
+     "text": "On 26 September 2022, NASA’s 580 kg DART spacecraft deliberately struck Dimorphos, at a speed of 6.1 km/s.",
+     "entail": 0.41731222182516325,
+     "contradict": 0.04659783846038121,
+     "sim": 0.46606949986241525
+    },
+    {
+     "text": "The crater left by DART’s impact into Dimorphos moves in and out of visibility as it rotates along its orbit.",
+     "entail": 0.8076554081932522,
+     "contradict": 0.002273470967448689,
+     "sim": 0.4409146881706364
+    },
+    {
+     "text": "Even the DART spacecraft was travelling too fast on its collision course to know if the boulders were already there in 2022.",
+     "entail": 0.07196933113065375,
+     "contradict": 0.06832026443029098,
+     "sim": 0.4265523496662226
+    },
+    {
+     "text": "That combination should reveal how loosely packed the asteroid is – a crucial clue to how it responded to DART’s high-speed impact.",
+     "entail": 0.07514561444738745,
+     "contradict": 0.006698108240034744,
+     "sim": 0.41720944233956725
+    },
+    {
+     "text": "NASA’s spacecraft impact left stadium-sized crater in asteroid, ESA’s Hera reveals",
+     "entail": 0.0024452237074222027,
+     "contradict": 0.002417577379127169,
+     "sim": 0.4163071602052744
+    },
+    {
+     "text": "This Hera Asteroid Framing Camera image shows Dimorphos (top left) in orbit around Didymos (centre), with the crater caused by the 2022 DART impact clearly visible.",
+     "entail": 0.29521231589641533,
+     "contradict": 0.06864935821757304,
+     "sim": 0.4137508993742867
+    }
+   ]
+  },
+  {
+   "support": 0.00040944113023300344,
+   "refute": 0.00039781613822983237,
+   "stance": "neutral",
+   "quote": "What happens when you deliberately crash into an asteroid",
+   "quoteProb": 0.0005459215069773379,
+   "supQuote": "What happens when you deliberately crash into an asteroid",
+   "refQuote": "What happens when you deliberately crash into an asteroid",
+   "read": true,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "What happens when you deliberately crash into an asteroid",
+   "url": "https://www.bbc.co.uk/newsround/articles/cqm2jkrj1x4do",
+   "date": "Fri, 27 Nov 2026 08:22:00 GMT",
+   "words": 147,
+   "maxSim": 0.4539504136752369,
+   "allSents": [
+    {
+     "text": "What happens when you deliberately crash into an asteroid",
+     "entail": 0.0012411303281402125,
+     "contradict": 0.004687025519456279,
+     "sim": 0.4539504136752369
+    }
+   ]
+  },
+  {
+   "support": 0.7374628654138667,
+   "refute": 0.16014492148919118,
+   "stance": "supports",
+   "quote": "NASA deliberately crashed its DART spacecraft into the asteroid Dimorphos in September 2022 the collision shortened the asteroid's orbital period by 32 minutes demonstrating a ...",
+   "quoteProb": 0.9767461230241238,
+   "supQuote": "NASA deliberately crashed its DART spacecraft into the asteroid Dimorphos in September 2022 the collision shortened the asteroid's orbital period by 32 minutes demonstrating a ...",
+   "refQuote": "The DART mission has offered scientists a valuable area of research which could be explored should a potentially hazardous asteroid ever be identified.Experts emphasise though, that in order to effectively deflect an asteroid, it will be essential to identify it, and then to plan ahead.",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Economic Times",
+   "title": "NASA deliberately crashed its DART spacecraft into the asteroid Dimorphos in September 2022 the collision shortened the asteroid's orbital period by 32 minutes demonstrating a ...",
+   "url": "https://economictimes.indiatimes.com/us/news/nasa-deliberately-crashed-its-dart-spacecraft-into-the-asteroid-dimorphos-in-september-2022-the-collision-shortened-the-asteroids-orbital-period-by-32-minutes-demonstrating-a-way-to-deflect-asteroids/articleshow/136203124.cms",
+   "date": "Thu, 26 Nov 2026 13:40:00 GMT",
+   "words": 805,
+   "maxSim": 0.6950537252536281,
+   "allSents": [
+    {
+     "text": "NASA deliberately crashed its DART spacecraft into the asteroid Dimorphos in September 2022 the collision shortened the asteroid's orbital period by 32 minutes demonstrating a ...",
+     "entail": 0.9767461230241238,
+     "contradict": 0.0006308164399428134,
+     "sim": 0.6950537252536281
+    },
+    {
+     "text": "NASA successfully changed an asteroid’s trajectory by deliberately crashing a spacecraft into it.This ‘Double Asteroid Redirection Test’ (DART) illustrated that it could be possible to divert harmful asteroids so that they do not come too close to our planet.NASA has stated that it reduced the time taken for Dimorphos to orbit around the asteroid Didymos by 32 minutes.",
+     "entail": 0.011946835643335213,
+     "contradict": 0.0006397512318204733,
+     "sim": 0.5964421137768374
+    },
+    {
+     "text": "One popular fund that does it lost investors $11.5 billion over 10 yearsA landmark development in space explorationBeyond simply being a probe which was sent to and crashed into an asteroid, the DART mission was historically significant as it was the first time that people had actually been able to intentionally alter an asteroid’s behaviour.",
+     "entail": 0.029665428504436122,
+     "contradict": 0.004152620389613548,
+     "sim": 0.5314000757837339
+    },
+    {
+     "text": "As well as physically impacting Dimorphos, DART’s collision caused the asteroid to expel a great deal of rock and dust from its surface.",
+     "entail": 0.03583099085320563,
+     "contradict": 0.0018557295318431817,
+     "sim": 0.49139595846087336
+    },
+    {
+     "text": "They announced on October 11, 2022 that the time had reduced to 11 hours and 23 minutes – a reduction of 32 minutes.While NASA had thought that a shift of 73 seconds or more in an asteroid’s movement would constitute a successful mission, DART achieved over 25 times this figure.",
+     "entail": 0.005183529444779478,
+     "contradict": 0.4448078407430945,
+     "sim": 0.4812176609075915
+    },
+    {
+     "text": "The DART mission has offered scientists a valuable area of research which could be explored should a potentially hazardous asteroid ever be identified.Experts emphasise though, that in order to effectively deflect an asteroid, it will be essential to identify it, and then to plan ahead.",
+     "entail": 0.00045522857741449123,
+     "contradict": 0.9620493400183762,
+     "sim": 0.477150156221104
+    },
+    {
+     "text": "NASA worked alongside the Johns Hopkins Applied Physics Laboratory which designed and ran the DART probe.Scientists are now analyzing the results in an effort to understand better the effects on Dimorphos from the collision of the probe, as well as how much force was generated during the collision.",
+     "entail": 0.0059257838859568465,
+     "contradict": 0.03547244033312474,
+     "sim": 0.42902519146829055
+    }
+   ]
+  },
+  {
+   "support": 0.0001318295881369809,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "NASA hit an asteroid to test planetary defense – New close-up photos reveal a stadium-sized crater",
+   "quoteProb": 0.0001757727841826412,
+   "supQuote": "NASA hit an asteroid to test planetary defense – New close-up photos reveal a stadium-sized crater",
+   "refQuote": "NASA hit an asteroid to test planetary defense – New close-up photos reveal a stadium-sized crater",
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Daily Jang",
+   "title": "NASA hit an asteroid to test planetary defense – New close-up photos reveal a stadium-sized crater",
+   "url": "https://jang.com.pk/en/76918-nasa-hit-an-asteroid-to-test-planetary-defense-new-close-up-photos-reveal-a-stadium-sized-crater-news",
+   "date": "Thu, 26 Nov 2026 08:40:00 GMT",
+   "words": 259,
+   "maxSim": 0.37706694514149186,
+   "allSents": [
+    {
+     "text": "NASA hit an asteroid to test planetary defense – New close-up photos reveal a stadium-sized crater",
+     "entail": 0.0007982731682302348,
+     "contradict": 0.005029710692788209,
+     "sim": 0.37706694514149186
+    }
+   ]
+  },
+  {
+   "support": 0.00010096083610679611,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "A crater as big as a stadium has been spotted on an asteroid after a spacecraft collision.",
+   "quoteProb": 0.00013461444814239483,
+   "supQuote": "A crater as big as a stadium has been spotted on an asteroid after a spacecraft collision.",
+   "refQuote": "A crater as big as a stadium has been spotted on an asteroid after a spacecraft collision.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "BBC Sky at Night Magazine on MSN",
+   "title": "A crater as big as a stadium has been spotted on an asteroid after a spacecraft collision",
+   "url": "https://www.msn.com/en-us/news/other/a-crater-as-big-as-a-stadium-has-been-spotted-on-an-asteroid-after-a-spacecraft-collision/ar-AA2iprY8",
+   "date": "Sat, 28 Nov 2026 00:20:00 GMT",
+   "words": 0,
+   "maxSim": 0.35084126814508054,
+   "allSents": [
+    {
+     "text": "A crater as big as a stadium has been spotted on an asteroid after a spacecraft collision.",
+     "entail": 0.000926708923062083,
+     "contradict": 0.0016770599743631295,
+     "sim": 0.35084126814508054
+    }
+   ]
+  },
+  {
+   "support": 0.2786723325377425,
+   "refute": 0.3454550560419266,
+   "stance": "neutral",
+   "quote": "The spacecraft launched on October 7, 2024, as a crucial follow-up to NASA’s DART (Double Asteroid Redirection Test).",
+   "quoteProb": 0.40323907228655415,
+   "supQuote": "Europe’s Hera Probe Sends Back Its Closest View Yet of NASA’s DART Crash Site",
+   "refQuote": "The spacecraft launched on October 7, 2024, as a crucial follow-up to NASA’s DART (Double Asteroid Redirection Test).",
+   "read": true,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Gizmodo",
+   "title": "Europe’s Hera Probe Sends Back Its Closest View Yet of NASA’s DART Crash Site",
+   "url": "https://gizmodo.com/europes-hera-probe-sends-back-its-closest-view-yet-of-nasas-dart-crash-site-2000836333",
+   "date": "Fri, 06 Nov 2026 12:45:00 GMT",
+   "words": 475,
+   "maxSim": 0.5426313664017406,
+   "allSents": [
+    {
+     "text": "The spacecraft launched on October 7, 2024, as a crucial follow-up to NASA’s DART (Double Asteroid Redirection Test).",
+     "entail": 0.0002446821035489923,
+     "contradict": 0.9864663930242988,
+     "sim": 0.5426313664017406
+    },
+    {
+     "text": "The black-and-white photo shows the side of Didymos that NASA’s DART spacecraft never got to see before it crashed into its smaller companion, Dimorphos.",
+     "entail": 0.00337181943840967,
+     "contradict": 0.9445587070122998,
+     "sim": 0.47466140093687254
+    },
+    {
+     "text": "As Hera gets closer, the spacecraft will have a chance to study both bodies, offering a much more detailed look at the asteroid pair and the aftermath of NASA’s DART impact.",
+     "entail": 0.011086259837556747,
+     "contradict": 0.011362006734009906,
+     "sim": 0.46503689783481844
+    },
+    {
+     "text": "Europe’s Hera Probe Sends Back Its Closest View Yet of NASA’s DART Crash Site",
+     "entail": 0.8318605025914302,
+     "contradict": 0.0007965907829680302,
+     "sim": 0.44742409162572083
+    },
+    {
+     "text": "Crash site In September 2022, NASA crashed a 1,260-pound (570 kilogram) spacecraft into Dimorphos, a 558-foot-wide (170-meter) space rock that orbits its larger 2,625-foot-wide (800-meter) companion, Didymos.",
+     "entail": 0.1635061727631759,
+     "contradict": 0.2210768980105027,
+     "sim": 0.4359730236207628
+    }
+   ]
+  },
+  {
+   "support": 0.00097215299629055,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Europe’s Hera Mission Releases Close-Up Images of the Asteroid Hit by a NASA Spacecraft.",
+   "quoteProb": 0.0012962039950540666,
+   "supQuote": "Europe’s Hera Mission Releases Close-Up Images of the Asteroid Hit by a NASA Spacecraft.",
+   "refQuote": "Europe’s Hera Mission Releases Close-Up Images of the Asteroid Hit by a NASA Spacecraft.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Europe’s Hera Mission Releases Close-Up Images of the Asteroid Hit by a NASA Spacecraft",
+   "url": "https://www.nytimes.com/2026/11/25/science/hera-nasa-photos-dart-asteroid.html",
+   "date": "Wed, 25 Nov 2026 09:30:00 GMT",
+   "words": 0,
+   "maxSim": 0.3919926339213697,
+   "allSents": [
+    {
+     "text": "Europe’s Hera Mission Releases Close-Up Images of the Asteroid Hit by a NASA Spacecraft.",
+     "entail": 0.0049316057050469595,
+     "contradict": 0.08026316627865564,
+     "sim": 0.3919926339213697
+    }
+   ]
+  },
+  {
+   "support": 0.02370789398214701,
+   "refute": 0.0037513724523083867,
+   "stance": "neutral",
+   "quote": "Hera Shows Asteroid Dimorphos Has A Stadium-Sized Crater From NASA's DART Strike: Check New Images",
+   "quoteProb": 0.028197225223892335,
+   "supQuote": "Hera Shows Asteroid Dimorphos Has A Stadium-Sized Crater From NASA's DART Strike: Check New Images",
+   "refQuote": "Hera Shows Asteroid Dimorphos Has A Stadium-Sized Crater From NASA's DART Strike: Check New Images",
+   "read": true,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Mashable India",
+   "title": "Hera Shows Asteroid Dimorphos Has A Stadium-Sized Crater From NASA's DART Strike: Check New Images",
+   "url": "https://in.mashable.com/science/116609/hera-shows-asteroid-dimorphos-has-a-stadium-sized-crater-from-nasas-dart-strike-check-new-images",
+   "date": "Tue, 10 Mar 2026 07:00:00 GMT",
+   "words": 610,
+   "maxSim": 0.5654198984336183,
+   "allSents": [
+    {
+     "text": "When NASA deliberately crashed into a small asteroid in 2022 during its DART mission, there was no comprehensive data of the damage.",
+     "entail": 0.013503000758683568,
+     "contradict": 0.0045274177049278545,
+     "sim": 0.5654198984336183
+    },
+    {
+     "text": "NASA - animation showing the DART mission impact on asteroid Dimporphos Dimorphus Dimorphed In its first detailed images, published on November 25, Hera shows that one face of Dimorphos has been flattened by a stadium-sized crater.",
+     "entail": 0.018478136970844553,
+     "contradict": 0.018202842655575827,
+     "sim": 0.4801811113084849
+    },
+    {
+     "text": "Hera Shows Asteroid Dimorphos Has A Stadium-Sized Crater From NASA's DART Strike: Check New Images",
+     "entail": 0.06930099430717125,
+     "contradict": 0.050668682299352674,
+     "sim": 0.4424081851498207
+    },
+    {
+     "text": "Look closely and you will see the impact site come into view, and Dimorphos… pic.twitter.com/jWsuwz3H98 — European Space Agency (@esa) November 25, 2026 New images from @esa’s Hera mission reveal the impact crater on Dimorphos, the asteroid impacted by @NASA’s DART mission in 2022.",
+     "entail": 0.005413203895400521,
+     "contradict": 0.006945813551047527,
+     "sim": 0.42973582280308265
+    },
+    {
+     "text": "The moonlet circles a bigger asteroid called Didymos, and the collision shortened its orbit by 33 minutes, far more than predicted.",
+     "entail": 0.002638356634683492,
+     "contradict": 0.010312211418394926,
+     "sim": 0.36585812236561444
+    },
+    {
+     "text": "Per mission scientist Michael Kueppers, the impact left it tumbling wildly in its orbit.",
+     "entail": 0.0019123371695796481,
+     "contradict": 0.003190504336305099,
+     "sim": 0.3649960397791854
+    },
+    {
+     "text": "ESA’s Hera probe, in its latest maneuver around the impacted asteroid and its moonlet (Didymos and Dimorphos), has sent back the details of the crash site.",
+     "entail": 0.00009179038430478653,
+     "contradict": 0.9985708404634361,
+     "sim": 0.35586943625854595
+    }
+   ]
+  },
+  {
+   "support": 0.016649303994213483,
+   "refute": 0.006226127979340695,
+   "stance": "neutral",
+   "quote": "NASA’s DART Mission Changed Orbit of Asteroid Didymos Around Sun.",
+   "quoteProb": 0.022199071992284644,
+   "supQuote": "NASA’s DART Mission Changed Orbit of Asteroid Didymos Around Sun.",
+   "refQuote": "NASA’s DART Mission Changed Orbit of Asteroid Didymos Around Sun.",
+   "read": false,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NASA (.gov)",
+   "title": "NASA’s DART Mission Changed Orbit of Asteroid Didymos Around Sun",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUEpFLXZJTHk1THZFNHNDbGNhVmV6ODY2SzViVm92U2RnTEVrdl9yTFZpNjlPcUpyR3lMd3BlWThNSXB3SndmMEhEZG9QSVJieUtKVXEzVlhaWWJqQ1ktQjJwNFgtSi1qZWtjX2VTbllWVzktbDRSRWp0cGJ0WnJlNno1U1FVTGJTMkEwRE1yMVBRQkI3WWkxeEktcWx0Nmcy?oc=5",
+   "date": "Fri, 06 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.646164332969799,
+   "allSents": [
+    {
+     "text": "NASA’s DART Mission Changed Orbit of Asteroid Didymos Around Sun.",
+     "entail": 0.022445048369490704,
+     "contradict": 0.01101168853211192,
+     "sim": 0.646164332969799
+    }
+   ]
+  },
+  {
+   "support": 0.018996162544771954,
+   "refute": 0.0009630569341758732,
+   "stance": "neutral",
+   "quote": "NASA’s DART asteroid smash shows we could deflect a future threat.",
+   "quoteProb": 0.025328216726362603,
+   "supQuote": "NASA’s DART asteroid smash shows we could deflect a future threat.",
+   "refQuote": "NASA’s DART asteroid smash shows we could deflect a future threat.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ScienceDaily",
+   "title": "NASA’s DART asteroid smash shows we could deflect a future threat",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmdzB4S1Z0V2ZVSXhmWVpfZS00anNMWFpNRzV3MUQ5d0lacW9yVVdzaDhpRENWZVZzQXhYQmZZcHJXWVNnZWY3b2MzWGh2d253NFpBT19JbE1EbXpCRmRxc3BVODRHM2VjdnBMbmN2aw?oc=5",
+   "date": "Mon, 09 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5167394926612512,
+   "allSents": [
+    {
+     "text": "NASA’s DART asteroid smash shows we could deflect a future threat.",
+     "entail": 0.04090106397029404,
+     "contradict": 0.0039820631995587195,
+     "sim": 0.5167394926612512
+    }
+   ]
+  },
+  {
+   "support": 0.0006943648012218649,
+   "refute": 0.00011917399679720948,
+   "stance": "neutral",
+   "quote": "Nasa pulls off a real-life Armageddon with asteroid smash.",
+   "quoteProb": 0.0009258197349624866,
+   "supQuote": "Nasa pulls off a real-life Armageddon with asteroid smash.",
+   "refQuote": "Nasa pulls off a real-life Armageddon with asteroid smash.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Times",
+   "title": "Nasa pulls off a real-life Armageddon with asteroid smash",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQzh6NzhWRFFfa2tkMWMtTFlzOGh4SVVPT1hOdl9TZVRVRGdERHhwdnU2WkdCRVJsS201SzRDTXRjMXpRZENaaU9yemo4ckN3OFJJVjJXdmJVdjluZ2JlY21QeTNFa2c1TWlTbnRZU1FQNzl6WDZQcERkbEplSmh6Y3V4czJyZHZqZWNjZ08tdkk5N3FkdEw0SVlNQWVtZUlCZjhuVDdxb0tLTXpDSExZdlMyMkdVQQ?oc=5",
+   "date": "Fri, 06 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44817409763995675,
+   "allSents": [
+    {
+     "text": "Nasa pulls off a real-life Armageddon with asteroid smash.",
+     "entail": 0.0021868660744217027,
+     "contradict": 0.0016919654119207114,
+     "sim": 0.44817409763995675
+    }
+   ]
+  },
+  {
+   "support": 0.0009242995018474367,
+   "refute": 0.0057287251944968375,
+   "stance": "neutral",
+   "quote": "NASA’s DART spacecraft changed 2 asteroids’ orbit around the sun.",
+   "quoteProb": 0.007638300259329117,
+   "supQuote": "NASA’s DART spacecraft changed 2 asteroids’ orbit around the sun.",
+   "refQuote": "NASA’s DART spacecraft changed 2 asteroids’ orbit around the sun.",
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Science News Explores",
+   "title": "NASA’s DART spacecraft changed 2 asteroids’ orbit around the sun",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aOFowOTNJX3NwWlBMaEw1T0JXS1pIWXNxOTZMREV3bWhldS1kS0VPQ1ZXRDA5dl9aOWlkQTZlREpfTkVqNzlxamluMFM4V1hNNGdfeUVKa0xJQzJTU1ktMDcwRTBKWFl1MGxPU1hBQQ?oc=5",
+   "date": "Mon, 08 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6894532133035121,
+   "allSents": [
+    {
+     "text": "NASA’s DART spacecraft changed 2 asteroids’ orbit around the sun.",
+     "entail": 0.0012323993357965823,
+     "contradict": 0.00850422249452858,
+     "sim": 0.6894532133035121
+    }
+   ]
+  },
+  {
+   "support": 0.0007760700214174664,
+   "refute": 0.015727995115194494,
+   "stance": "neutral",
+   "quote": "NASA’s Planetary Defense Test Changed Binary Asteroid’s Orbit around the Sun.",
+   "quoteProb": 0.020970660153592658,
+   "supQuote": "NASA’s Planetary Defense Test Changed Binary Asteroid’s Orbit around the Sun.",
+   "refQuote": "NASA’s Planetary Defense Test Changed Binary Asteroid’s Orbit around the Sun.",
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sci.News",
+   "title": "NASA’s Planetary Defense Test Changed Binary Asteroid’s Orbit around the Sun",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY3pjaE9RV2NlQ0lmTWNVRzRuNUlFWUFUd1NTbDRnWHZ1R1k0aGR5bEN3MTRPWWpjVVpNZUItYmtCVEMyZVNJYmZRN2RROVNkVjMzb0pQVjRKaGtnWktpM2YtalJVeEdGTDd3RHFmdmtRZElQNHhmWEZod3Zsc0t5NE9R?oc=5",
+   "date": "Mon, 09 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44333754148881627,
+   "allSents": [
+    {
+     "text": "NASA’s Planetary Defense Test Changed Binary Asteroid’s Orbit around the Sun.",
+     "entail": 0.002526665423678103,
+     "contradict": 0.26957415583353705,
+     "sim": 0.44333754148881627
+    }
+   ]
+  },
+  {
+   "support": 0.00019305478509017206,
+   "refute": 0.00014731124454425094,
+   "stance": "neutral",
+   "quote": "NASA changed an asteroid’s orbital path around the sun, a first for humankind.",
+   "quoteProb": 0.0002574063801202294,
+   "supQuote": "NASA changed an asteroid’s orbital path around the sun, a first for humankind.",
+   "refQuote": "NASA changed an asteroid’s orbital path around the sun, a first for humankind.",
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Scientific American",
+   "title": "NASA changed an asteroid’s orbital path around the sun, a first for humankind",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRThyT1hISWV0eVlnTU1zbllzeldtWXFUaVRVY0tjaXl4YTd3TGxHX1JGcGloSTN0RkNWSDluV2VqNlRPdGI2eVhBRWR6UjROaGRVRi1TSnZKbzY4YTAzWi1aenZTRDlGTWRNcTEwQkxJc2xoallCTEM3V0NkUmdybWxhM3JqNndRU1RGSlplLTVQRzZha0ZLNUhoWlp5dzdLeDdFdlNuOW1ManZFanB3WjFXd0dTLURKc25J?oc=5",
+   "date": "Fri, 06 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4543549040922782,
+   "allSents": [
+    {
+     "text": "NASA changed an asteroid’s orbital path around the sun, a first for humankind.",
+     "entail": 0.0005836693921187001,
+     "contradict": 0.0017151699116792051,
+     "sim": 0.4543549040922782
+    }
+   ]
+  },
+  {
+   "support": 0.00024279160898941522,
+   "refute": 0.000658429923375293,
+   "stance": "neutral",
+   "quote": "NASA changed an asteroid’s orbit around the sun for the first time.",
+   "quoteProb": 0.0008779065645003906,
+   "supQuote": "NASA changed an asteroid’s orbit around the sun for the first time.",
+   "refQuote": "NASA changed an asteroid’s orbit around the sun for the first time.",
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "New Scientist",
+   "title": "NASA changed an asteroid’s orbit around the sun for the first time",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSDhEcnoxdXVPa3ZsZHQwWTdmMG5wZXkyS1BTMkR0ajNJTXJQU2lxUGU2cnhoYlVJZ0E4alFKcjc0c0s5aUdBblM0T09zVUd1Z1JUY0p5Z1BCRFM2MUM4LXNGTE1WZEJ5NExGU1lsb0ZiNVhJdUJkQ3dLZXBQeUZ0VDNQeXF2MkVyU05YZTdaSnZnaGFyWnBLb3FSTTVDV0VDNnhGQkFRbWUyUWJNTkcyTA?oc=5",
+   "date": "Fri, 06 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5254590920582833,
+   "allSents": [
+    {
+     "text": "NASA changed an asteroid’s orbit around the sun for the first time.",
+     "entail": 0.000502542389518881,
+     "contradict": 0.002497385139676351,
+     "sim": 0.5254590920582833
+    }
+   ]
+  },
+  {
+   "support": 0.7367381391911308,
+   "refute": 0.0006677878910141574,
+   "stance": "supports",
+   "quote": "NASA's asteroid-smashing DART spacecraft hit so hard, it changed its target space rocks' orbit around the sun.",
+   "quoteProb": 0.9823175189215078,
+   "supQuote": "NASA's asteroid-smashing DART spacecraft hit so hard, it changed its target space rocks' orbit around the sun.",
+   "refQuote": "NASA's asteroid-smashing DART spacecraft hit so hard, it changed its target space rocks' orbit around the sun.",
+   "read": false,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Space",
+   "title": "NASA's asteroid-smashing DART spacecraft hit so hard, it changed its target space rocks' orbit around the sun",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWVJZTmVmTlZfT21EOHhXNUdodldxZ2s1VDY1WVFrekhKNzJjVmpUNEhfMmQ0NGExZDQwYWRxMk5zZTgxc3BZQWRPTmtCVldpdkJLLTRjd3RMZGN5VWZUdmZ0SWQyQmdCUVZOYm1YRjBJRGJYa2NYRTk0ZlFNNjdtU183Q0JGNXB2NkVQeXBkTDdmUEwxM3VmcGNEWnc4NmQxU3VTNUY4Njc1dV8yVXZCek1aU0s0NXFJZElEeXpFdzlKY0I4SE1FdzQxVUF3Z09fcW9LYjAzQ1VWYkFJZ1Q4SU5weTFIengtS2M4?oc=5",
+   "date": "Tue, 10 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7161402054073978,
+   "allSents": [
+    {
+     "text": "NASA's asteroid-smashing DART spacecraft hit so hard, it changed its target space rocks' orbit around the sun.",
+     "entail": 0.9823175189215078,
+     "contradict": 0.0009019888266714568,
+     "sim": 0.7161402054073978
+    }
+   ]
+  },
+  {
+   "support": 0.0014004694038430867,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Asteroid-Smashing NASA Mission Sped Up Space Rocks’ Journey Around the Sun.",
+   "quoteProb": 0.001867292538457449,
+   "supQuote": "Asteroid-Smashing NASA Mission Sped Up Space Rocks’ Journey Around the Sun.",
+   "refQuote": "Asteroid-Smashing NASA Mission Sped Up Space Rocks’ Journey Around the Sun.",
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Asteroid-Smashing NASA Mission Sped Up Space Rocks’ Journey Around the Sun",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOakZYZFpveUFpQ25qd2lrUTZaZmx0Sl9EZjUwQi1rM0RkQlVJY2Ryb3U5aTVGRDJVRUZ6VXowU2FvNE1oa1pBTnhsczZ5Y1FVeUtBZXZ5a3BnaHpMb0xTMkl2OTBGWE9La0UwUzFVZ0taS2RyOHFFS0lfSGpCVFM1V1JB?oc=5",
+   "date": "Fri, 06 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4129984146072292,
+   "allSents": [
+    {
+     "text": "Asteroid-Smashing NASA Mission Sped Up Space Rocks’ Journey Around the Sun.",
+     "entail": 0.005783730601281333,
+     "contradict": 0.0036452041202303114,
+     "sim": 0.4129984146072292
+    }
+   ]
+  },
+  {
+   "support": 0.00623190018600584,
+   "refute": 0.0009792520036412762,
+   "stance": "neutral",
+   "quote": "Remember when DART struck an asteroid? New surprises!.",
+   "quoteProb": 0.008309200248007787,
+   "supQuote": "Remember when DART struck an asteroid? New surprises!.",
+   "refQuote": "Remember when DART struck an asteroid? New surprises!.",
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "EarthSky",
+   "title": "Remember when DART struck an asteroid? New surprises!",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdkd1c2dJajE4SUk0X3RSVmZNOFJBRnV2bmd5eEpubWlja3Q0MnByMEVzSm50dVhLMHlYRjhJMl9zeC1QYXZwa2NXSnFUWjh2WUx2eG1vY096eGUzWURaNkY2alpXdnI2SXFWTXY1Mi0yMG1RMUh0UnplUzJCNDdGUnM0OA?oc=5",
+   "date": "Tue, 10 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4873599832967034,
+   "allSents": [
+    {
+     "text": "Remember when DART struck an asteroid? New surprises!.",
+     "entail": 0.015522098345820547,
+     "contradict": 0.005815037093034439,
+     "sim": 0.4873599832967034
+    }
+   ]
+  },
+  {
+   "support": 0.0020651498973064315,
+   "refute": 0.0001130125213267878,
+   "stance": "neutral",
+   "quote": "NASA craft that crashed into asteroid also altered orbit of 2nd space rock.",
+   "quoteProb": 0.0027535331964085755,
+   "supQuote": "NASA craft that crashed into asteroid also altered orbit of 2nd space rock.",
+   "refQuote": "NASA craft that crashed into asteroid also altered orbit of 2nd space rock.",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Florida Today",
+   "title": "NASA craft that crashed into asteroid also altered orbit of 2nd space rock",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT3VqWENMR19lb2V4bTBGM09hTmxDYXU5TDJxVzBWX0EyTTdkSjlFdWJhZVp0REE2a2FRNGRJOTVIOUJhMnRqakk2RERiNy03YlpuMGJEdzF1T0pKdUhMOXd0YUlwLXUtN2w0b00yanlZaVlhSDBqQW9WOUZQMFlHVWxKdVVSLS16ZDIyRlcxN1M0WG41b3VQX19vVm82Q3BoTy1tLWNEQ2N1UQ?oc=5",
+   "date": "Tue, 10 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5584865748754675,
+   "allSents": [
+    {
+     "text": "NASA craft that crashed into asteroid also altered orbit of 2nd space rock.",
+     "entail": 0.0037283817126955473,
+     "contradict": 0.0003264215940885621,
+     "sim": 0.5584865748754675
+    }
+   ]
+  },
+  {
+   "support": 0.6579107451613012,
+   "refute": 0.14537764415346108,
+   "stance": "supports",
+   "quote": "\"During this phase, our images will reveal for the first time what a small asteroid looks like globally, having experienced a hypervelocity impact in the context of the first asteroid deflection test, when NASA's DART spacecraft impacted it to change its orbit in 2022.\"",
+   "quoteProb": 0.7068854368090121,
+   "supQuote": "\"During this phase, our images will reveal for the first time what a small asteroid looks like globally, having experienced a hypervelocity impact in the context of the first asteroid deflection test, when NASA's DART spacecraft impacted it to change its orbit in 2022.\"",
+   "refQuote": "ESA’s Hera spacecraft is flying rectangles around NASA’s asteroid crash site",
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Science Daily",
+   "title": "ESA’s Hera spacecraft is flying rectangles around NASA’s asteroid crash site",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261115085545.htm",
+   "date": "Tue, 17 Nov 2026 08:00:00 GMT",
+   "words": 915,
+   "maxSim": 0.5787666584426362,
+   "allSents": [
+    {
+     "text": "Of particular interest is Dimorphos, the smaller asteroid that NASA deliberately struck with its DART spacecraft in 2022 to test whether a collision could change an asteroid's path.",
+     "entail": 0.37843271501309583,
+     "contradict": 0.08402008252459485,
+     "sim": 0.5787666584426362
+    },
+    {
+     "text": "\"During this phase, our images will reveal for the first time what a small asteroid looks like globally, having experienced a hypervelocity impact in the context of the first asteroid deflection test, when NASA's DART spacecraft impacted it to change its orbit in 2022.\"",
+     "entail": 0.9466200093484213,
+     "contradict": 0.0025645904527001845,
+     "sim": 0.561361370391327
+    },
+    {
+     "text": "On September 26, 2022, NASA's DART spacecraft deliberately collided with Dimorphos.",
+     "entail": 0.8031025661176204,
+     "contradict": 0.003301228897633232,
+     "sim": 0.5226930184533437
+    },
+    {
+     "text": "ESA’s Hera spacecraft is flying rectangles around NASA’s asteroid crash site",
+     "entail": 0.004734665689630603,
+     "contradict": 0.8728361141027577,
+     "sim": 0.4815287653036933
+    },
+    {
+     "text": "This was a major achievement for planetary defense, demonstrating that deliberately crashing a spacecraft into an asteroid could alter its trajectory.",
+     "entail": 0.0010130082288401674,
+     "contradict": 0.0007532921439937359,
+     "sim": 0.4350241182362484
+    },
+    {
+     "text": "The 580-kilogram spacecraft struck the asteroid at approximately 6.1 kilometers per second, producing a massive cloud of debris that spread across 10,000 kilometers of space.",
+     "entail": 0.003694055792031268,
+     "contradict": 0.0065557791484524165,
+     "sim": 0.3958969933500418
+    },
+    {
+     "text": "The spacecraft, which is roughly the size of a small car, is now traveling about 25 to 30 kilometers from the Didymos asteroid system as it begins its first scientific observations.",
+     "entail": 0.0003096192469818521,
+     "contradict": 0.9636348777926668,
+     "sim": 0.3750357212415427
+    }
+   ]
+  },
+  {
+   "support": 0.00048819307445497283,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "NASA DART mission reveals asteroids throw “cosmic snowballs” at each other.",
+   "quoteProb": 0.0006509240992732971,
+   "supQuote": "NASA DART mission reveals asteroids throw “cosmic snowballs” at each other.",
+   "refQuote": "NASA DART mission reveals asteroids throw “cosmic snowballs” at each other.",
+   "read": false,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Science Daily",
+   "title": "NASA DART mission reveals asteroids throw “cosmic snowballs” at each other",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wOFFiTTg2QWdPLVo1VTJIV3BlTG5ZOEtBeDZhck1EVzl4aGJCUnZFZzU3V19QUnFpR2kwY3lIQ0VES3poR0Mtb1BrWEhHY3pINklyQ3U3dkhVTHREc2QwVnpqUkJrVDRGekhrQV9UUQ?oc=5",
+   "date": "Sun, 08 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3821080839058837,
+   "allSents": [
+    {
+     "text": "NASA DART mission reveals asteroids throw “cosmic snowballs” at each other.",
+     "entail": 0.002774677277901118,
+     "contradict": 0.8168107047133751,
+     "sim": 0.3821080839058837
+    }
+   ]
+  },
+  {
+   "support": 0.7194200035723348,
+   "refute": 0.0007201585317386249,
+   "stance": "supports",
+   "quote": "NASA’s DART Impact Actually Changed an Asteroid System’s Orbit Around the Sun.",
+   "quoteProb": 0.9592266714297798,
+   "supQuote": "NASA’s DART Impact Actually Changed an Asteroid System’s Orbit Around the Sun.",
+   "refQuote": "NASA’s DART Impact Actually Changed an Asteroid System’s Orbit Around the Sun.",
+   "read": false,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "SciTechDaily",
+   "title": "NASA’s DART Impact Actually Changed an Asteroid System’s Orbit Around the Sun",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2tsS2ZCSjFnLUp4bFlqcVg3em91aTlRVmdXR3BPQktsWkY4MEg2elREaHlVY2VGZTVEQlJMbUZBbDAyZU9FNnJHUDJVQnlhbnljYjdfbDVTMHNTUjRJWDRLdW1obDhrRklFblZDSWtVNUFuaW12ei1MNDNZX19VbzR6Q0xzVTlqM1lEVDJoYzRrczFhMi1LaFpVV0FqbUMwN2hB?oc=5",
+   "date": "Fri, 13 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6802780656879046,
+   "allSents": [
+    {
+     "text": "NASA’s DART Impact Actually Changed an Asteroid System’s Orbit Around the Sun.",
+     "entail": 0.9592266714297798,
+     "contradict": 0.0011067525491789318,
+     "sim": 0.6802780656879046
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Nacionale",
+   "title": "Could NASA stop an asteroid from hitting Earth? DART showed it can, given years of warning",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTm9ic3EzNnFGdm1XV3ZpZWRkVFpwR0hhUUN2U2RINU9BUV9TYUtlOHVZNXQxRUxwMDR6WWNXLWlGZ3ZXemx4a0p0c3FmUDFyS2hvcU9iMEh3b3ZCUnZCZ0lyN3BvR2I4b0tiWEhPcnpOcjlEZTM5TjJHa2pNUHBHZzhCbl80SFc0SFljaXRSU1docmttSzdGN3NSdl9fTkFvOEZGOVdvMA?oc=5",
+   "date": "Wed, 25 Nov 2026 11:40:46 GMT",
+   "words": 0,
+   "maxSim": 0.43811177418529623,
+   "allSents": [
+    {
+     "text": "Could NASA stop an asteroid from hitting Earth?",
+     "entail": 0.00045355891533911273,
+     "contradict": 0.7465269979905691,
+     "sim": 0.43811177418529623
+    }
+   ]
+  },
+  {
+   "support": 0.0030700357814532632,
+   "refute": 0.00022638886879216787,
+   "stance": "neutral",
+   "quote": "NASA blasted an asteroid with a spacecraft to change its course 4 years ago.",
+   "quoteProb": 0.004093381041937684,
+   "supQuote": "NASA blasted an asteroid with a spacecraft to change its course 4 years ago.",
+   "refQuote": "NASA blasted an asteroid with a spacecraft to change its course 4 years ago.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "NASA blasted an asteroid with a spacecraft to change its course 4 years ago. We just got our first glimpse at the aftermath.",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYWpUTUFVM3JTR1pvMEFMdkNpNlQ1bFYtc1VqSlpwdDJFeG9zRnlNSmxUdXpMRVR0clZMbkFSbE9QeEttY29YaF9HRURUSEVPVEFvMXNBRnpNUVJwckNnenVDWVpVTVFBZk04WXo5LU80dGNBM2E2VkFrY3FLdnE2NlZQVlZETFF1Zi03dE8zYVFaam9wbXduTVdqeGljT1R3TGRwVFBKNjd3SldLQ3JMRDcxT005ZmI2WldISWtMZVlfNkNlZGUtSGdGQVlhT3Z5WkFlcTROUTN1a05vSWlTa3BKYmNXRzMyNTR6ZTlOTW5mZTVDeldsb25Zd18yWFZMQVRIT2ZacTFfMzBC?oc=5",
+   "date": "Wed, 25 Nov 2026 22:12:28 GMT",
+   "words": 0,
+   "maxSim": 0.5645854986077791,
+   "allSents": [
+    {
+     "text": "NASA blasted an asteroid with a spacecraft to change its course 4 years ago.",
+     "entail": 0.005414821946844471,
+     "contradict": 0.0006263114101264026,
+     "sim": 0.5645854986077791
+    }
+   ]
+  },
+  {
+   "support": 0.0003564106397911268,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Yes, NASA Is Launching 'Armageddon' Mission to Destroy an Asteroid.",
+   "quoteProb": 0.00047521418638816907,
+   "supQuote": "Yes, NASA Is Launching 'Armageddon' Mission to Destroy an Asteroid.",
+   "refQuote": "Yes, NASA Is Launching 'Armageddon' Mission to Destroy an Asteroid.",
+   "read": false,
+   "aid": "A58",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Yes, NASA Is Launching 'Armageddon' Mission to Destroy an Asteroid",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xUzFfaEFaMHRsVy1leHBJXzJaYjJzZVBpTUNBTllremEwdDg1Z3dwcE01d0w3akhjMTRuNG5uNzhwOVVPQ1M0TzJoWFVFd2Q3aDlaWlRrT2IxUzctckJPenNGLWs1dkIwaDk2eTNoaGV5N0YxVmc?oc=5",
+   "date": "Fri, 08 Oct 2021 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.39826887799349,
+   "allSents": [
+    {
+     "text": "Yes, NASA Is Launching 'Armageddon' Mission to Destroy an Asteroid.",
+     "entail": 0.0016925497536145438,
+     "contradict": 0.9081304905729299,
+     "sim": 0.39826887799349
+    }
+   ]
+  },
+  {
+   "support": 0.5137854947217331,
+   "refute": 0.02074347480465759,
+   "stance": "supports",
+   "quote": "Stadium-sized crater On September 26, 2022, NASA deliberately crashed its Double Asteroid Redirection Test (DART) spacecraft into Dimorphos to test whether a spacecraft could alter an asteroid’s orbit.",
+   "quoteProb": 0.6825364132551638,
+   "supQuote": "Stadium-sized crater On September 26, 2022, NASA deliberately crashed its Double Asteroid Redirection Test (DART) spacecraft into Dimorphos to test whether a spacecraft could alter an asteroid’s orbit.",
+   "refQuote": "Stadium-sized crater On September 26, 2022, NASA deliberately crashed its Double Asteroid Redirection Test (DART) spacecraft into Dimorphos to test whether a spacecraft could alter an asteroid’s orbit.",
+   "read": true,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "CNBCTV18",
+   "title": "Europe's Hera finds stadium-sized crater on asteroid hit by NASA's DART in 2022",
+   "url": "https://www.cnbctv18.com/world/europes-hera-finds-stadium-sized-crater-on-asteroid-hit-by-nasas-dart-in-2022-20042786.htm",
+   "date": "Thu, 26 Nov 2026 21:38:00 GMT",
+   "words": 736,
+   "maxSim": 0.6669982358278175,
+   "allSents": [
+    {
+     "text": "Stadium-sized crater On September 26, 2022, NASA deliberately crashed its Double Asteroid Redirection Test (DART) spacecraft into Dimorphos to test whether a spacecraft could alter an asteroid’s orbit.",
+     "entail": 0.6825364132551638,
+     "contradict": 0.03125101332816041,
+     "sim": 0.6669982358278175
+    },
+    {
+     "text": "Europe's Hera finds stadium-sized crater on asteroid hit by NASA's DART in 2022",
+     "entail": 0.01412814235133778,
+     "contradict": 0.026051991186803822,
+     "sim": 0.4866104281044901
+    },
+    {
+     "text": "The collision reduced the time taken by Dimorphos to orbit Didymos by 33 minutes, exceeding scientists’ predictions.While observations from Earth confirmed the change in its orbit, scientists could not immediately determine how the collision had affected the asteroid's physical structure.Hera’s latest observations have now provided that information.",
+     "entail": 0.0012534576957606688,
+     "contradict": 0.005487327422167448,
+     "sim": 0.3871674906151425
+    },
+    {
+     "text": "Hundreds of boulders The observations have also revealed that Dimorphos is tumbling irregularly in its orbit following the DART impact.Another unexpected finding is the presence of hundreds of orbiting boulders around the Didymos-Dimorphos system.",
+     "entail": 0.03544967294578861,
+     "contradict": 0.009865030236519438,
+     "sim": 0.3699857184175739
+    }
+   ]
+  },
+  {
+   "support": 0.0752825617219238,
+   "refute": 0.13632134163589835,
+   "stance": "neutral",
+   "quote": "Together, NASA's DART experiment and ESA's Hera investigation could make asteroid deflection a more reliable method of protecting Earth.",
+   "quoteProb": 0.16856512873766016,
+   "supQuote": "The findings could help researchers understand how to divert potentially dangerous asteroids away from Earth.What happened during NASA's 2022 asteroid crash test?On September 26, 2022, NASA deliberately crashed its Double Asteroid Redirection Test (DART) spacecraft into Dimorphos.",
+   "refQuote": "Together, NASA's DART experiment and ESA's Hera investigation could make asteroid deflection a more reliable method of protecting Earth.",
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Moneycontrol",
+   "title": "ESA's Hera spacecraft reveals stadium-sized crater on asteroid after NASA's 2022 crash test",
+   "url": "https://www.moneycontrol.com/science/esa-s-hera-spacecraft-reveals-stadium-sized-crater-on-asteroid-after-nasa-s-2022-crash-test-article-14089500.html",
+   "date": "Wed, 25 Nov 2026 23:05:00 GMT",
+   "words": 686,
+   "maxSim": 0.6101447279324752,
+   "allSents": [
+    {
+     "text": "In 2022, @NASA's DART changed Dimorphos’s orbit by 33 minutes but couldn’t show us exactly what happened to the asteroid itself.",
+     "entail": 0.03817948926105124,
+     "contradict": 0.030153250177093298,
+     "sim": 0.6101447279324752
+    },
+    {
+     "text": "ESA's Hera spacecraft has revealed a stadium-sized crater on Dimorphos, showing the massive damage caused when NASA deliberately crashed its DART spacecraft into the asteroid in 2022.",
+     "entail": 0.011725817263195458,
+     "contradict": 0.007406726293842846,
+     "sim": 0.5718566365759419
+    },
+    {
+     "text": "The findings could help researchers understand how to divert potentially dangerous asteroids away from Earth.What happened during NASA's 2022 asteroid crash test?On September 26, 2022, NASA deliberately crashed its Double Asteroid Redirection Test (DART) spacecraft into Dimorphos.",
+     "entail": 0.11704121416791816,
+     "contradict": 0.02510788010690955,
+     "sim": 0.5664429499367117
+    },
+    {
+     "text": "The experiment aimed to determine whether a spacecraft could change an asteroid's trajectory through a deliberate collision.",
+     "entail": 0.001151731572250339,
+     "contradict": 0.0147326760501222,
+     "sim": 0.4813203688201387
+    },
+    {
+     "text": "Together, NASA's DART experiment and ESA's Hera investigation could make asteroid deflection a more reliable method of protecting Earth.",
+     "entail": 0.0003518086222338285,
+     "contradict": 0.9708499664844401,
+     "sim": 0.4720879027316818
+    },
+    {
+     "text": "The spacecraft struck the asteroid at approximately 22,500 kmph.",
+     "entail": 0.0021339193932335817,
+     "contradict": 0.0018100339154318835,
+     "sim": 0.4556443133560274
+    },
+    {
+     "text": "ESA's Hera spacecraft reveals stadium-sized crater on asteroid after NASA's 2022 crash test",
+     "entail": 0.0013827645941340402,
+     "contradict": 0.928976445877037,
+     "sim": 0.432785032550498
+    }
+   ]
+  },
+  {
+   "support": 0.05838040655874039,
+   "refute": 0.39946251367028657,
+   "stance": "neutral",
+   "quote": "Launched aboard a SpaceX Falcon 9 rocket in November 2021, DART was the first space mission specifically designed to test whether an asteroid could be deflected by deliberately striking it with a spacecraft.",
+   "quoteProb": 0.4367752288813734,
+   "supQuote": "More than four years after NASA deliberately crashed a spacecraft into an asteroid to change its course, the European Space Agency’s (ESA) Hera spacecraft has has arrived at the Didymos asteroid system to investigate the full extent of the damage caused by the collision.",
+   "refQuote": "Launched aboard a SpaceX Falcon 9 rocket in November 2021, DART was the first space mission specifically designed to test whether an asteroid could be deflected by deliberately striking it with a spacecraft.",
+   "read": true,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Aerospace Global News",
+   "title": "ESA’s Hera reaches asteroid struck by NASA in historic planetary defence test",
+   "url": "https://aerospaceglobalnews.com/news/esa-hera-reaches-dimorphos-dart-impact-damage/",
+   "date": "Wed, 25 Nov 2026 06:05:00 GMT",
+   "words": 1674,
+   "maxSim": 0.7513362326834561,
+   "allSents": [
+    {
+     "text": "What happened when NASA crashed DART into an asteroid?",
+     "entail": 0.006057072628640114,
+     "contradict": 0.0023738082420008658,
+     "sim": 0.7513362326834561
+    },
+    {
+     "text": "NASA’s Double Asteroid Redirection Test (DART) demonstrated in September 2022 that a spacecraft could deliberately change the motion of a celestial body.",
+     "entail": 0.012110406793527952,
+     "contradict": 0.07506810114846439,
+     "sim": 0.6359126610948458
+    },
+    {
+     "text": "NASA also changed an asteroid’s orbit around the Sun Another discovery, announced by NASA in March 2026, revealed that DART had altered the path of the entire Didymos-Dimorphos system around the Sun.",
+     "entail": 0.011881278683035162,
+     "contradict": 0.001953742792584296,
+     "sim": 0.5976585331496809
+    },
+    {
+     "text": "More than four years after NASA deliberately crashed a spacecraft into an asteroid to change its course, the European Space Agency’s (ESA) Hera spacecraft has has arrived at the Didymos asteroid system to investigate the full extent of the damage caused by the collision.",
+     "entail": 0.08840235977999907,
+     "contradict": 0.4990446927698938,
+     "sim": 0.5928448607124662
+    },
+    {
+     "text": "Launched aboard a SpaceX Falcon 9 rocket in November 2021, DART was the first space mission specifically designed to test whether an asteroid could be deflected by deliberately striking it with a spacecraft.",
+     "entail": 0.0005951095883418679,
+     "contradict": 0.9750789204098118,
+     "sim": 0.5543815007397974
+    },
+    {
+     "text": "DART demonstrated that humans could deliberately alter an asteroid’s motion.",
+     "entail": 0.014994807415296114,
+     "contradict": 0.02840906089131381,
+     "sim": 0.4897051404590552
+    },
+    {
+     "text": "How flying debris helped move an asteroid In August 2025, NASA published further research based on images captured by LICIACube, which had separated from DART 15 days before the collision.",
+     "entail": 0.02486652099069002,
+     "contradict": 0.21987549942910828,
+     "sim": 0.4455685842510864
+    }
+   ]
+  },
+  {
+   "support": 0.0006326967432851107,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "NASA's asteroid crash test left a crater almost as big as the space rock itself.",
+   "quoteProb": 0.0008435956577134809,
+   "supQuote": "NASA's asteroid crash test left a crater almost as big as the space rock itself.",
+   "refQuote": "NASA's asteroid crash test left a crater almost as big as the space rock itself.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Business Today on MSN",
+   "title": "NASA's asteroid crash test left a crater almost as big as the space rock itself. Here's what new images show",
+   "url": "https://www.msn.com/en-in/money/topstories/nasas-asteroid-crash-test-left-a-crater-almost-as-big-as-the-space-rock-itself-heres-what-new-images-show/ar-AA2ih10p",
+   "date": "Thu, 26 Nov 2026 01:58:20 GMT",
+   "words": 0,
+   "maxSim": 0.3906260476721055,
+   "allSents": [
+    {
+     "text": "NASA's asteroid crash test left a crater almost as big as the space rock itself.",
+     "entail": 0.0032579869450778016,
+     "contradict": 0.005187007091844749,
+     "sim": 0.3906260476721055
+    }
+   ]
+  },
+  {
+   "support": 0.031259716427716994,
+   "refute": 0.02768648497919136,
+   "stance": "neutral",
+   "quote": "Hera is now getting ​a close-up look at how DART physically ‌changed Dimorphos.“The side impacted is now completely covered by a crater, with the visual impression that a piece of the asteroid was cut off by the impact.",
+   "quoteProb": 0.03676535237771794,
+   "supQuote": "Hera is now getting ​a close-up look at how DART physically ‌changed Dimorphos.“The side impacted is now completely covered by a crater, with the visual impression that a piece of the asteroid was cut off by the impact.",
+   "refQuote": "Previous data showed how DART succeeded in changing the path of Dimorphos — demonstrating that a spacecraft could alter the trajectory of an object headed toward a collision with Earth.",
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Hindu",
+   "title": "New images reveal crater on asteroid hit by NASA’s DART planetary defence mission",
+   "url": "https://www.thehindu.com/sci-tech/science/new-images-reveal-crater-on-asteroid-struck-by-dart-spacecraft/article71745339.ece",
+   "date": "Wed, 25 Nov 2026 21:45:00 GMT",
+   "words": 522,
+   "maxSim": 0.5066046994976504,
+   "allSents": [
+    {
+     "text": "New images reveal crater on asteroid hit by NASA’s DART planetary defence mission",
+     "entail": 0.02290523070349868,
+     "contradict": 0.04183863522080247,
+     "sim": 0.5066046994976504
+    },
+    {
+     "text": "Previous data showed how DART succeeded in changing the path of Dimorphos — demonstrating that a spacecraft could alter the trajectory of an object headed toward a collision with Earth.",
+     "entail": 0.025403007484393805,
+     "contradict": 0.11869834626112885,
+     "sim": 0.5031248861131878
+    },
+    {
+     "text": "Hera is now getting ​a close-up look at how DART physically ‌changed Dimorphos.“The side impacted is now completely covered by a crater, with the visual impression that a piece of the asteroid was cut off by the impact.",
+     "entail": 0.09301957729989668,
+     "contradict": 0.009692616298510603,
+     "sim": 0.43833510864831216
+    }
+   ]
+  },
+  {
+   "support": 0.0009378818199096716,
+   "refute": 0.0010558935695413117,
+   "stance": "neutral",
+   "quote": "Four years after NASA deliberately crashed a spacecraft into an asteroid, the European Space Agency’s (ESA) Hera mission has revealed the first close-up images of the aftermath.",
+   "quoteProb": 0.0014078580927217488,
+   "supQuote": "Four years after NASA deliberately crashed a spacecraft into an asteroid, the European Space Agency’s (ESA) Hera mission has revealed the first close-up images of the aftermath.",
+   "refQuote": "Four years after NASA deliberately crashed a spacecraft into an asteroid, the European Space Agency’s (ESA) Hera mission has revealed the first close-up images of the aftermath.",
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Indian Defence Review on MSN",
+   "title": "NASA Punched a Stadium-Sized Hole in an Asteroid, and the First Close-Up Images Are Astonishing",
+   "url": "https://www.msn.com/en-xl/news/other/nasa-punched-a-stadium-sized-hole-in-an-asteroid-and-the-first-close-up-images-are-astonishing/ar-AA2iq2sN",
+   "date": "Sat, 28 Nov 2026 04:25:00 GMT",
+   "words": 0,
+   "maxSim": 0.4665082324744658,
+   "allSents": [
+    {
+     "text": "Four years after NASA deliberately crashed a spacecraft into an asteroid, the European Space Agency’s (ESA) Hera mission has revealed the first close-up images of the aftermath.",
+     "entail": 0.0023261038905110724,
+     "contradict": 0.009081347652771136,
+     "sim": 0.4665082324744658
+    },
+    {
+     "text": "NASA Punched a Stadium-Sized Hole in an Asteroid, and the First Close-Up Images Are Astonishing.",
+     "entail": 0.003889230138498678,
+     "contradict": 0.007352154500166433,
+     "sim": 0.33884784402317014
+    }
+   ]
+  },
+  {
+   "support": 0.020764574688364103,
+   "refute": 0.014810852414022368,
+   "stance": "neutral",
+   "quote": "Collision DART's collision with Dimorphos The DART spacecraft collided with Dimorphos, a smaller asteroid orbiting the larger one Didymos, at a speed of 22,000km/h.",
+   "quoteProb": 0.02104250484408266,
+   "supQuote": "Collision DART's collision with Dimorphos The DART spacecraft collided with Dimorphos, a smaller asteroid orbiting the larger one Didymos, at a speed of 22,000km/h.",
+   "refQuote": "Hera will spend a year studying the asteroids Nov 25, 2026 07:45 pm What's the storyFour years after NASA's DART spacecraft intentionally crashed into an asteroid, a European Space Agency (ESA) mission has arrived at the site.",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NewsBytes",
+   "title": "We will finally know if NASA succeeded in deflecting asteroids",
+   "url": "https://www.newsbytesapp.com/news/science/esa-s-hera-spacecraft-arrives-at-asteroid-impact-site-after-4-years/story",
+   "date": "Wed, 25 Nov 2026 11:45:00 GMT",
+   "words": 331,
+   "maxSim": 0.5253851866927358,
+   "allSents": [
+    {
+     "text": "Collision DART's collision with Dimorphos The DART spacecraft collided with Dimorphos, a smaller asteroid orbiting the larger one Didymos, at a speed of 22,000km/h.",
+     "entail": 0.032676844487873793,
+     "contradict": 0.018951309689111077,
+     "sim": 0.5253851866927358
+    },
+    {
+     "text": "Hera will spend a year studying the asteroids Nov 25, 2026 07:45 pm What's the storyFour years after NASA's DART spacecraft intentionally crashed into an asteroid, a European Space Agency (ESA) mission has arrived at the site.",
+     "entail": 0.012041442305915985,
+     "contradict": 0.06012873992741998,
+     "sim": 0.5074558799791395
+    },
+    {
+     "text": "A major objective of this mission is to measure Dimorphos's mass, which will help determine how effective DART's collision was in altering its trajectory.",
+     "entail": 0.0779992489462632,
+     "contradict": 0.01582695158130404,
+     "sim": 0.3894338672700405
+    },
+    {
+     "text": "He said this is an effort to investigate what happened after DART crashed into Dimorphos.",
+     "entail": 0.02468049611241171,
+     "contradict": 0.019288061783373358,
+     "sim": 0.3577395633791429
+    },
+    {
+     "text": "We will finally know if NASA succeeded in deflecting asteroids",
+     "entail": 0.0020765374793375643,
+     "contradict": 0.37579510937001587,
+     "sim": 0.34343868261371413
+    }
+   ]
+  },
+  {
+   "support": 0.0013448541059573615,
+   "refute": 0.09866368406956132,
+   "stance": "neutral",
+   "quote": "European spacecraft reaches asteroid struck by NASA four years ago to assess damage.",
+   "quoteProb": 0.12729000268620091,
+   "supQuote": "A European spacecraft has arrived at an asteroid that NASA hit four years ago in a bold experiment to learn more about the space rocks and defend the planet from hazardous ones.",
+   "refQuote": "European spacecraft reaches asteroid struck by NASA four years ago to assess damage.",
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Free Press Kashmir",
+   "title": "European spacecraft reaches asteroid struck by NASA four years ago to assess damage",
+   "url": "https://freepresskashmir.news/2026/11/25/european-spacecraft-reaches-asteroid-struck-by-nasa-four-years-ago-to-assess-damage/",
+   "date": "Wed, 25 Nov 2026 00:22:00 GMT",
+   "words": 0,
+   "maxSim": 0.47105121636606284,
+   "allSents": [
+    {
+     "text": "European spacecraft reaches asteroid struck by NASA four years ago to assess damage.",
+     "entail": 0.001183313073620981,
+     "contradict": 0.7480135347224697,
+     "sim": 0.47105121636606284
+    },
+    {
+     "text": "A European spacecraft has arrived at an asteroid that NASA hit four years ago in a bold experiment to learn more about the space rocks and defend the planet from hazardous ones.",
+     "entail": 0.0040227763370576,
+     "contradict": 0.19935081653747858,
+     "sim": 0.4392395422928789
+    }
+   ]
+  },
+  {
+   "support": 0.2730575260717174,
+   "refute": 0.1842205684275649,
+   "stance": "neutral",
+   "quote": "Share the newsBy Mayank Chhaya- On 26 September 2022 NASA with the participation of leading space agencies around the world deliberately crashed the Double Asteroid Redirection Test craft or DART into the Dimorphos, a 500-feet wide space rock orbiting its parent asteroid, the much larger Didymos, seven million miles from earth.",
+   "quoteProb": 0.3506013926689308,
+   "supQuote": "Share the newsBy Mayank Chhaya- On 26 September 2022 NASA with the participation of leading space agencies around the world deliberately crashed the Double Asteroid Redirection Test craft or DART into the Dimorphos, a 500-feet wide space rock orbiting its parent asteroid, the much larger Didymos, seven million miles from earth.",
+   "refQuote": "Apart from causing it considerable damage and splintering it, the European Space Agency says the DART impact has left Dimorphos tumbling wildly in its orbit.",
+   "read": true,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "indica News",
+   "title": "What happened when NASA deliberately crashed a craft into an asteroid four years ago?",
+   "url": "https://indicanews.com/what-happened-when-nasa-deliberately-crashed-a-craft-into-an-asteroid-four-years-ago/",
+   "date": "Thu, 26 Nov 2026 09:28:00 GMT",
+   "words": 610,
+   "maxSim": 0.7298529708690075,
+   "allSents": [
+    {
+     "text": "“NASA’s DART mission demonstrated that we can change an asteroid’s orbit.",
+     "entail": 0.002730363553236565,
+     "contradict": 0.0074826723686835205,
+     "sim": 0.7298529708690075
+    },
+    {
+     "text": "What happened when NASA deliberately crashed a craft into an asteroid four years ago?",
+     "entail": 0.0014229576715098953,
+     "contradict": 0.001034731943864794,
+     "sim": 0.5432781852113756
+    },
+    {
+     "text": "Share the newsBy Mayank Chhaya- On 26 September 2022 NASA with the participation of leading space agencies around the world deliberately crashed the Double Asteroid Redirection Test craft or DART into the Dimorphos, a 500-feet wide space rock orbiting its parent asteroid, the much larger Didymos, seven million miles from earth.",
+     "entail": 0.5229519355900961,
+     "contradict": 0.011277689928666,
+     "sim": 0.5346496476691686
+    },
+    {
+     "text": "Apart from causing it considerable damage and splintering it, the European Space Agency says the DART impact has left Dimorphos tumbling wildly in its orbit.",
+     "entail": 0.01288935039506144,
+     "contradict": 0.9378301441064119,
+     "sim": 0.4834052275150571
+    },
+    {
+     "text": "The DART mission established that humanity can deflect a potentially dangerous asteroid while the Hera mission shows what precautions to take while do it. [Caption: Binary asteroids Dimorphos (top left) and Didymos (Image: The European Space Agency)]",
+     "entail": 0.0007125979415635496,
+     "contradict": 0.9782418374508897,
+     "sim": 0.46362385609231593
+    },
+    {
+     "text": "“In addition, as Hera returned more images, it became clear that the DART impact has left Dimorphos tumbling wildly in its orbit,” says Michael Kueppers, ESA’s Hera mission scientist.",
+     "entail": 0.10236898286196316,
+     "contradict": 0.05881700641638973,
+     "sim": 0.43821641870864336
+    },
+    {
+     "text": "The face struck by DART has been flattened into an impact crater the size of a sports stadium, which extends across the asteroid’s entire width,” he said.",
+     "entail": 0.03743493270189028,
+     "contradict": 0.02461467727010729,
+     "sim": 0.3955046198287657
+    }
+   ]
+  },
+  {
+   "support": 0.0068338637027046826,
+   "refute": 0.0060023546521981745,
+   "stance": "neutral",
+   "quote": "Mankind’s first planetary defence experiment, NASA's DART mission, punched a stadium-sized hole in a distant asteroid, and for the first time we have seen it up close in the shared images from the European Space Agency’s (ESA) Hera spacecraft.On September 26, 2022, the DART (Double Asteroid Redirection Test) mission made history when it slammed into Dimorphos, the small moonlet of the large asteroid Didymos.",
+   "quoteProb": 0.007964468374953399,
+   "supQuote": "Mankind’s first planetary defence experiment, NASA's DART mission, punched a stadium-sized hole in a distant asteroid, and for the first time we have seen it up close in the shared images from the European Space Agency’s (ESA) Hera spacecraft.On September 26, 2022, the DART (Double Asteroid Redirection Test) mission made history when it slammed into Dimorphos, the small moonlet of the large asteroid Didymos.",
+   "refQuote": "“NASA's DART mission demonstrated that we can change an asteroid's orbit.",
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Economic Times",
+   "title": "‘A miniature world of surprises’: ESA details aftermath of mankind’s first planetary defence experiment when NASA crash-landed a spacecraft into an asteroid",
+   "url": "https://economictimes.indiatimes.com/science/a-miniature-world-of-surprises-esa-details-aftermath-of-mankinds-first-planetary-defence-experiment-when-nasa-crash-landed-a-spacecraft-into-an-asteroid/articleshow/136180809.cms",
+   "date": "Wed, 25 Nov 2026 22:17:00 GMT",
+   "words": 512,
+   "maxSim": 0.7152304152234195,
+   "allSents": [
+    {
+     "text": "“NASA's DART mission demonstrated that we can change an asteroid's orbit.",
+     "entail": 0.0034420496859585334,
+     "contradict": 0.00734248057605685,
+     "sim": 0.7152304152234195
+    },
+    {
+     "text": "Mankind’s first planetary defence experiment, NASA's DART mission, punched a stadium-sized hole in a distant asteroid, and for the first time we have seen it up close in the shared images from the European Space Agency’s (ESA) Hera spacecraft.On September 26, 2022, the DART (Double Asteroid Redirection Test) mission made history when it slammed into Dimorphos, the small moonlet of the large asteroid Didymos.",
+     "entail": 0.011060257612034125,
+     "contradict": 0.0052990396014136985,
+     "sim": 0.5520342680084303
+    },
+    {
+     "text": "‘A miniature world of surprises’: ESA details aftermath of mankind’s first planetary defence experiment when NASA crash-landed a spacecraft into an asteroid",
+     "entail": 0.0013393429378900502,
+     "contradict": 0.0012161956024995043,
+     "sim": 0.4427081280866075
+    },
+    {
+     "text": "(Image courtesy: ESA)As per it, DART flattened one face of Dimorphos with a sports stadium-sized crater and made it tumbling chaotically.",
+     "entail": 0.0021335691189647856,
+     "contradict": 0.9644864140992907,
+     "sim": 0.34529378147381523
+    }
+   ]
+  },
+  {
+   "support": 0.07983548990258511,
+   "refute": 0.0004257067722390803,
+   "stance": "neutral",
+   "quote": "ESA's Hera reaches Dimorphos following NASA's DART impact, images today",
+   "quoteProb": 0.09860639875897954,
+   "supQuote": "ESA's Hera reaches Dimorphos following NASA's DART impact, images today",
+   "refQuote": "Hera will reveal its first images today ESA's Hera spacecraft has just arrived at the asteroid Dimorphos, the same rock Nasa's Dart spacecraft crashed into back in 2022 to test if we could nudge an asteroid off course.Now, Hera is gearing up to drop its first images later today.",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NewsBytes",
+   "title": "ESA's Hera reaches Dimorphos following NASA's DART impact, images today",
+   "url": "https://www.newsbytesapp.com/news/science/esas-hera-reaches-dimorphos-following-nasas-dart-impact-images-today/tldr",
+   "date": "Wed, 25 Nov 2026 03:45:00 GMT",
+   "words": 115,
+   "maxSim": 0.4235592587155055,
+   "allSents": [
+    {
+     "text": "Hera will reveal its first images today ESA's Hera spacecraft has just arrived at the asteroid Dimorphos, the same rock Nasa's Dart spacecraft crashed into back in 2022 to test if we could nudge an asteroid off course.Now, Hera is gearing up to drop its first images later today.",
+     "entail": 0.06663173000776079,
+     "contradict": 0.04784218358553572,
+     "sim": 0.4235592587155055
+    },
+    {
+     "text": "With its instruments and two mini-satellites, it will look for a crater and see if the asteroid's orbit really shifted as planned.All this helps scientists figure out how we might protect Earth from future space threats, turns out, real-life asteroid defense is not just a movie plot!",
+     "entail": 0.001512607105430983,
+     "contradict": 0.057104877912577845,
+     "sim": 0.3608701666891099
+    },
+    {
+     "text": "ESA's Hera reaches Dimorphos following NASA's DART impact, images today",
+     "entail": 0.6437617227202486,
+     "contradict": 0.016034938007121177,
+     "sim": 0.353610269681474
+    }
+   ]
+  },
+  {
+   "support": 0.004164659608200982,
+   "refute": 0.015429549341763975,
+   "stance": "neutral",
+   "quote": "26.11.2026 08:13 The first images sent by the European Space Agency's (ESA) Hera spacecraft have revealed that a stadium-sized crater formed on the surface of the asteroid Dimorphos, which NASA's Dart spacecraft intentionally impacted in 2022.",
+   "quoteProb": 0.019556923014417193,
+   "supQuote": "26.11.2026 08:13 The first images sent by the European Space Agency's (ESA) Hera spacecraft have revealed that a stadium-sized crater formed on the surface of the asteroid Dimorphos, which NASA's Dart spacecraft intentionally impacted in 2022.",
+   "refQuote": "26.11.2026 08:13 The first images sent by the European Space Agency's (ESA) Hera spacecraft have revealed that a stadium-sized crater formed on the surface of the asteroid Dimorphos, which NASA's Dart spacecraft intentionally impacted in 2022.",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "en.haberler",
+   "title": "The impact mark of the spacecraft NASA crashed into the asteroid has been captured! The crater is almost as big as the asteroid",
+   "url": "https://en.haberler.com/the-impact-mark-of-the-spacecraft-nasa-crashed-2345039/",
+   "date": "Thu, 26 Nov 2026 00:13:00 GMT",
+   "words": 1148,
+   "maxSim": 0.5389050497113854,
+   "allSents": [
+    {
+     "text": "The impact mark of the spacecraft NASA crashed into the asteroid has been captured! The crater is almost as big as the asteroid",
+     "entail": 0.003270058454491504,
+     "contradict": 0.0038850898386344206,
+     "sim": 0.5389050497113854
+    },
+    {
+     "text": "26.11.2026 08:13 The first images sent by the European Space Agency's (ESA) Hera spacecraft have revealed that a stadium-sized crater formed on the surface of the asteroid Dimorphos, which NASA's Dart spacecraft intentionally impacted in 2022.",
+     "entail": 0.007951476068842079,
+     "contradict": 0.06400147025648177,
+     "sim": 0.5116709706950985
+    },
+    {
+     "text": "Now we have photographs of the effect created on an asteroid by a spacecraft deliberately crashing into it.The first images of an asteroid deliberately struck by a spacecraft revealed that a stadium-sized crater had formed on its surface.This major damage was caused when a NASA spacecraft crashed into the asteroid Dimorphos in 2022.",
+     "entail": 0.0014889606644416032,
+     "contradict": 0.0027542166442571835,
+     "sim": 0.470751750903811
+    },
+    {
+     "text": "And as a crater fan, I can also say that it is very beautiful.\"The original impact test in 2022 was carried out by a NASA spacecraft called Dart, and the vehicle struck Dimorphos at a speed of 22,000 km per hour.It was such a large collision that the debris trail, about 10,000 km long, was detected by telescopes on Earth and in space.Dimorphos was about 150 meters wide and was chosen as a target because it is part of an asteroid pair.",
+     "entail": 0.004426347656257822,
+     "contradict": 0.03622891473933694,
+     "sim": 0.44523477459148497
+    },
+    {
+     "text": "It was orbiting around a larger asteroid named Didymos, about 730 meters wide.Ultimately, the collision showed that it was possible to change the orbit of the smaller asteroid.",
+     "entail": 0.0022952583222117548,
+     "contradict": 0.008311463010704734,
+     "sim": 0.4218099855081245
+    },
+    {
+     "text": "The asteroid posed no threat, but this was a test of the defenses we have to see whether it is possible to knock an asteroid off its orbit.Four years after the impact, a spacecraft named Hera belonging to the European Space Agency (ESA) is examining the site to fully assess what happened after the collision.Dr.",
+     "entail": 0.00044679058779226286,
+     "contradict": 0.9763126179298313,
+     "sim": 0.3997363300044349
+    },
+    {
+     "text": "Can we change the direction of an asteroid threatening the world?",
+     "entail": 0.0007323138052693141,
+     "contradict": 0.030115537181270604,
+     "sim": 0.36972064221926326
+    }
+   ]
+  },
+  {
+   "support": 0.5187847061962516,
+   "refute": 0.005268782482364413,
+   "stance": "supports",
+   "quote": "How Nasa DART used kinetic impact to change Dimorphos’ orbitDART was built to test a method called kinetic impact, in which a spacecraft transfers its momentum directly into an asteroid to alter its trajectory.",
+   "quoteProb": 0.6850211843194691,
+   "supQuote": "How Nasa DART used kinetic impact to change Dimorphos’ orbitDART was built to test a method called kinetic impact, in which a spacecraft transfers its momentum directly into an asteroid to alter its trajectory.",
+   "refQuote": "The spacecraft, known as the Double Asteroid Redirection Test, or DART, struck Dimorphos at a speed of roughly 14,000 miles per hour.",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "In 2022, Nasa crashed a spacecraft into an asteroid at 14,000 mph and changed its orbit by 32 minutes",
+   "url": "https://timesofindia.indiatimes.com/science/in-2022-nasa-crashed-a-spacecraft-into-an-asteroid-at-14000-mph-and-changed-its-orbit-by-32-minutes/articleshow/133092432.cms",
+   "date": "Tue, 11 Aug 2026 07:00:00 GMT",
+   "words": 660,
+   "maxSim": 0.6497964284805519,
+   "allSents": [
+    {
+     "text": "In 2022, Nasa crashed a spacecraft into an asteroid at 14,000 mph and changed its orbit by 32 minutes",
+     "entail": 0.004759877898920725,
+     "contradict": 0.0007768277278067295,
+     "sim": 0.6497964284805519
+    },
+    {
+     "text": "How Nasa DART used kinetic impact to change Dimorphos’ orbitDART was built to test a method called kinetic impact, in which a spacecraft transfers its momentum directly into an asteroid to alter its trajectory.",
+     "entail": 0.7447383973374103,
+     "contradict": 0.0019341162815783445,
+     "sim": 0.621935078638345
+    },
+    {
+     "text": "Image AI generatedIn September 2022, Nasa carried out a mission that had never been attempted before: deliberately crashing a spacecraft into an asteroid to change its path through space.",
+     "entail": 0.00657020023892208,
+     "contradict": 0.002830635227285822,
+     "sim": 0.49135570334518036
+    },
+    {
+     "text": "The spacecraft, known as the Double Asteroid Redirection Test, or DART, struck Dimorphos at a speed of roughly 14,000 miles per hour.",
+     "entail": 0.041303579252380124,
+     "contradict": 0.039455991310636686,
+     "sim": 0.47011467932055145
+    },
+    {
+     "text": "This distance allowed scientists to experiment safely while still gathering data that could inform future planetary defence strategies, should a genuinely hazardous object ever be detected.Nasa DART impact shortened Dimorphos’ orbit by 32 minutesFollowing the collision on 26 September, astronomers turned to ground-based telescopes to track how much Dimorphos' orbit had shifted.",
+     "entail": 0.0028131422337661326,
+     "contradict": 0.003865732751500853,
+     "sim": 0.45588189730952766
+    },
+    {
+     "text": "Investigating the asteroid's physical properties, including the strength and composition of its surface, remains central to fully understanding this effect.Around four years after the DART mission, the European Space Agency's Hera project is expected to carry out a detailed survey of both Dimorphos and Didymos, focusing on the crater left behind and taking a precise measurement of Dimorphos' mass.",
+     "entail": 0.00119371380252494,
+     "contradict": 0.695835103885551,
+     "sim": 0.4099508833758464
+    },
+    {
+     "text": "This came with a margin of uncertainty of approximately plus or minus two minutes, and it surpassed the mission's original success benchmark by more than 25 times.Nasa’s DART mission shows readiness to respond to future space threatsThe scale of the result drew strong reactions from those involved in the mission.",
+     "entail": 0.0006419704217529385,
+     "contradict": 0.5114786704986933,
+     "sim": 0.3763729410707596
+    }
+   ]
+  },
+  {
+   "support": 0.5014168332945586,
+   "refute": 0.3493587099728764,
+   "stance": "supports",
+   "quote": "The change is extremely small, almost difficult to imagine, but experts say it represents the first time a human-made spacecraft has measurably shifted the solar orbit of a natural celestial body.How NASA’s DART impact changed the motion of a binary asteroid systemThe DART spacecraft intentionally collided with Dimorphos in September 2022 at a speed of about 22,500 kilometres per hour.",
+   "quoteProb": 0.6678793790697747,
+   "supQuote": "The change is extremely small, almost difficult to imagine, but experts say it represents the first time a human-made spacecraft has measurably shifted the solar orbit of a natural celestial body.How NASA’s DART impact changed the motion of a binary asteroid systemThe DART spacecraft intentionally collided with Dimorphos in September 2022 at a speed of about 22,500 kilometres per hour.",
+   "refQuote": "Did NASA just move an asteroid around the Sun? New findings from the DART mission surprise scientists",
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Did NASA just move an asteroid around the Sun? New findings from the DART mission surprise scientists",
+   "url": "https://timesofindia.indiatimes.com/science/did-nasa-just-move-an-asteroid-around-the-sun-new-findings-from-the-dart-mission-surprise-scientists/articleshow/129261059.cms",
+   "date": "Mon, 09 Mar 2026 07:00:00 GMT",
+   "words": 612,
+   "maxSim": 0.663710329324094,
+   "allSents": [
+    {
+     "text": "The change is extremely small, almost difficult to imagine, but experts say it represents the first time a human-made spacecraft has measurably shifted the solar orbit of a natural celestial body.How NASA’s DART impact changed the motion of a binary asteroid systemThe DART spacecraft intentionally collided with Dimorphos in September 2022 at a speed of about 22,500 kilometres per hour.",
+     "entail": 0.6678793790697747,
+     "contradict": 0.003445239504953699,
+     "sim": 0.663710329324094
+    },
+    {
+     "text": "Did NASA just move an asteroid around the Sun? New findings from the DART mission surprise scientists",
+     "entail": 0.002041622364772002,
+     "contradict": 0.9451003095459365,
+     "sim": 0.5675648694948618
+    },
+    {
+     "text": "PC: NASA JPLWhen NASA deliberately crashed a spacecraft into an asteroid in 2022, the event sounded like something out of a science fiction film.",
+     "entail": 0.003425959779002936,
+     "contradict": 0.004827478373163507,
+     "sim": 0.507304999162959
+    },
+    {
+     "text": "New observations suggest the crash slightly altered the entire asteroid system’s orbit around the Sun.",
+     "entail": 0.0010700074739553058,
+     "contradict": 0.0012155656933746516,
+     "sim": 0.4644898749832921
+    },
+    {
+     "text": "The mission, called the Double Asteroid Redirection Test or DART, was designed to answer a serious question: could humanity push an asteroid off course if one ever threatened Earth?",
+     "entail": 0.002215353025737205,
+     "contradict": 0.06716277241023567,
+     "sim": 0.413514995281141
+    },
+    {
+     "text": "After the crash, that orbital period became about 33 minutes shorter.Scientists were pleased with that result because it showed that a spacecraft could successfully alter the motion of an asteroid.New research now indicates that the event had a second, much subtler effect.",
+     "entail": 0.000908274525497015,
+     "contradict": 0.0005992377100885997,
+     "sim": 0.3956552211585067
+    },
+    {
+     "text": "In simple terms, the debris acted like a natural rocket exhaust that strengthened the impact delivered by the spacecraft.When the asteroid’s 12-hour orbit suddenly got shorterEarlier studies confirmed that the impact dramatically changed Dimorphos’ orbit around Didymos.",
+     "entail": 0.0018281239783319212,
+     "contradict": 0.0017188918884327678,
+     "sim": 0.37441991896024956
+    }
+   ]
+  },
+  {
+   "support": 0.002899837729020578,
+   "refute": 0.017623649475060416,
+   "stance": "neutral",
+   "quote": "NASA deliberately crashed a spacecraft into an asteroid in 2022; Europe's Hera probe has now reached the.",
+   "quoteProb": 0.023498199300080555,
+   "supQuote": "NASA deliberately crashed a spacecraft into an asteroid in 2022; Europe's Hera probe has now reached the.",
+   "refQuote": "NASA deliberately crashed a spacecraft into an asteroid in 2022; Europe's Hera probe has now reached the.",
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Times of India",
+   "title": "NASA deliberately crashed a spacecraft into an asteroid in 2022; Europe's Hera probe has now reached the",
+   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQeDRpdlNmZzZBc3AwWUNRb25CaGg3aHBZWXYyVHQxMlhSd01LcFRQSUV6NWxFeFJFazNpRXppdFpuVGhBOEJvSkxqQkNfNmFCeDJEaG1SZ1dpcEh4OFM3UTlyRzVBRE9jamFQWFFzaDhrNVpvZGxHWUpNamRWQ3VpVUVfbVV3R2tCRWV2MzFEeFE1RHo5YW5qaXIzQV8zdHN1RGRVNUdPclNLTTUwLXNqV0VfUUhKc0hMc19lSkltaXFsM2tJSXN6VDZwTVkySk9NcTZYaXNqU3JXT3VsTmdkZktBNDFKM2dMaEd3Y2d3aDZwbDlMSmlxX0dtYm1Cd1lScE1OdjJoUFdRN0d1NTV6Q1FDRUROeWdIVEhRUmN4eHpaVlBTYWpCNzZkdXZxVTNXbkREZEtITGpiN1JjWlc2ejl6UVdoRlotYU15S20zT01CM1F1S2tHcGl4MS1WWlhBQTN4Y1BJOE5ndWdP0gHyAkFVX3lxTFBxbElIVGRkcW8ydFFBX0FfekhCZU1Velh4VWItMDMxeWxOWTl5R3pRRVo5MkxZUTVJMzk4Y1JORlFBeTVmeDFib2w5V3RYWGxOODNGYno5TGpMNUtvZnlOdjhvWFpIVkdpUEtUVEhZeDRSVy1tUUJOODdvRlU3NFk1b1EzaVo0Vm5JS2hya1k5cjVDamxqRUI2ejZQRHFpOHFQbWJ0a1M2TUIycmRGOVY0WTI2dXpqQjVuOWtTNDVkRnljYnUyVmhFYnVsNEFQZ1FWZlk2WWpGU0pqQjYyUmhCNmtOelpVdC1IWGVHUWNpTjNVWGl2aURzSzFEOUQxMlJrVGkxdk5fc1JLNDcyVDJMTHhzNnM1N0pXTTZUd3pvQjVtTC01d1IzLVlFalh2Mlh5QVRuZE9LVHJHYUR1R1dhX3NNUzhObk1iRy1GVUxadlVKV1lPWHplcnlOWVZXTmpqZmp3c1JoWHhHRm1RdTl5NGc?oc=5",
+   "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5933778827155011,
+   "allSents": [
+    {
+     "text": "NASA deliberately crashed a spacecraft into an asteroid in 2022; Europe's Hera probe has now reached the.",
+     "entail": 0.004612677664555142,
+     "contradict": 0.04065951019595592,
+     "sim": 0.5933778827155011
+    }
+   ]
+  },
+  {
+   "support": 0.016168272257481534,
+   "refute": 0.3417142995910213,
+   "stance": "neutral",
+   "quote": "If scientists detect a potentially hazardous asteroid years or decades in advance, even a tiny push from a spacecraft could shift its path enough to make it safely miss Earth.The DART experiment marks a historic milestone.",
+   "quoteProb": 0.3879086515424172,
+   "supQuote": "(Image: NASA/ASI)A historic collision in spaceIn September 2022, DART intentionally smashed into Dimorphos at a speed of about 22,500 km per hour.",
+   "refQuote": "If scientists detect a potentially hazardous asteroid years or decades in advance, even a tiny push from a spacecraft could shift its path enough to make it safely miss Earth.The DART experiment marks a historic milestone.",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "NASA’s DART mission changed an asteroid system’s orbit around the Sun — Scientists revealed how!",
+   "url": "https://www.moneycontrol.com/science/nasa-s-dart-mission-changed-an-asteroid-system-s-orbit-around-the-sun-scientists-revealed-how-article-13853985.html",
+   "date": "Thu, 23 Apr 2026 07:00:00 GMT",
+   "words": 596,
+   "maxSim": 0.6913410161349729,
+   "allSents": [
+    {
+     "text": "NASA’s DART mission changed an asteroid system’s orbit around the Sun — Scientists revealed how!",
+     "entail": 0.00414498841147117,
+     "contradict": 0.004543115201406482,
+     "sim": 0.6913410161349729
+    },
+    {
+     "text": "NASA’s DART mission not only altered Dimorphos’ orbit around Didymos but also slightly shifted the asteroid system’s path around the Sun, marking a milestone in planetary defence technology.",
+     "entail": 0.002139490406217642,
+     "contradict": 0.035140685941660435,
+     "sim": 0.5663989898714439
+    },
+    {
+     "text": "If scientists detect a potentially hazardous asteroid years or decades in advance, even a tiny push from a spacecraft could shift its path enough to make it safely miss Earth.The DART experiment marks a historic milestone.",
+     "entail": 0.0029795681872505624,
+     "contradict": 0.8116077491858146,
+     "sim": 0.5633852690286254
+    },
+    {
+     "text": "(Image: NASA/ESA/ Jian-Yang Li) NASA's DART mission changed Dimorphos' orbit by 33 minutes.The impact also slightly altered the asteroid pair's solar orbit.Debris from Dimorphos amplified the deflection effect.Did our AI summary help?",
+     "entail": 0.006785620722419069,
+     "contradict": 0.002853515667375903,
+     "sim": 0.5290391365410883
+    },
+    {
+     "text": "March 08, 2026 / 11:53 IST NASA's DART spacecraft identified two tails of dust ejected from the Didymos-Dimorphos asteroid system.",
+     "entail": 0.0005622894588138618,
+     "contradict": 0.981661810184022,
+     "sim": 0.4820777669955668
+    },
+    {
+     "text": "(Image: NASA/ASI)A historic collision in spaceIn September 2022, DART intentionally smashed into Dimorphos at a speed of about 22,500 km per hour.",
+     "entail": 0.04495151817603135,
+     "contradict": 0.14436727614422556,
+     "sim": 0.45709395422789245
+    },
+    {
+     "text": "Its collision resulted in a period of orbit of 11 hours and 23 minutes, that is, the orbit was reduced by 33 minutes.This was so much more than was projected by the scientists and proved that the influence had indeed worked to change the movement of the asteroid.The entire asteroid system shiftedNew analysis has now revealed another surprising effect: the collision also slightly altered the orbit of the Didymos system around the Sun.",
+     "entail": 0.002754171271253259,
+     "contradict": 0.002691480872905095,
+     "sim": 0.4004039406504026
+    }
+   ]
+  },
+  {
+   "support": 0.05500139355300932,
+   "refute": 0.0003995836370502861,
+   "stance": "neutral",
+   "quote": "Hera has captured the first close-up views of Dimorphos after Nasa's DART collision.",
+   "quoteProb": 0.07259053053986622,
+   "supQuote": "Hera has captured the first close-up views of Dimorphos after Nasa's DART collision.",
+   "refQuote": "Nasa crashed a spacecraft into an asteroid.",
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India Today",
+   "title": "Nasa crashed a spacecraft into an asteroid. Europe's Hera is flying out to inspect it",
+   "url": "https://www.indiatoday.in/science/story/nasa-dart-asteroid-impact-created-stadium-sized-crater-on-dimorphos-hera-finds-3047183-2026-11-26",
+   "date": "Wed, 18 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6873757704868584,
+   "allSents": [
+    {
+     "text": "Nasa crashed a spacecraft into an asteroid.",
+     "entail": 0.002233982592438623,
+     "contradict": 0.0005977858596875751,
+     "sim": 0.6873757704868584
+    },
+    {
+     "text": "Hera has captured the first close-up views of Dimorphos after Nasa's DART collision.",
+     "entail": 0.7921430591812947,
+     "contradict": 0.004574696920247732,
+     "sim": 0.3320733551780556
+    }
+   ]
+  },
+  {
+   "support": 0.34272904955287264,
+   "refute": 0.06955033936601854,
+   "stance": "neutral",
+   "quote": "Raducan)The DART mission succeeded, shortening Dimorphos' orbit by just over 30 minutes, showing that kinetic impacts can indeed alter the trajectories of asteroids.Hera will now show up to the crash scene and study the impact crater left by DART and inspect any changes the collision caused.",
+   "quoteProb": 0.3772822213505395,
+   "supQuote": "Raducan)The DART mission succeeded, shortening Dimorphos' orbit by just over 30 minutes, showing that kinetic impacts can indeed alter the trajectories of asteroids.Hera will now show up to the crash scene and study the impact crater left by DART and inspect any changes the collision caused.",
+   "refQuote": "Scientists are thrilled by the prospects.A series of images captured by the DART spacecraft as it sped to impact the asteroid Dimorphos on Sept.",
+   "read": true,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Space.com",
+   "title": "Watch live: Europe unveils 1st close-up views of asteroid Dimorphos after NASA's DART impact",
+   "url": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-live-europe-unveils-1st-close-up-views-of-asteroid-dimorphos-after-nasas-dart-impact",
+   "date": "Wed, 25 Nov 2026 10:45:00 GMT",
+   "words": 632,
+   "maxSim": 0.518438288682071,
+   "allSents": [
+    {
+     "text": "Raducan)The DART mission succeeded, shortening Dimorphos' orbit by just over 30 minutes, showing that kinetic impacts can indeed alter the trajectories of asteroids.Hera will now show up to the crash scene and study the impact crater left by DART and inspect any changes the collision caused.",
+     "entail": 0.6045129645969761,
+     "contradict": 0.01493416507860376,
+     "sim": 0.518438288682071
+    },
+    {
+     "text": "The test was designed to see if the orbit of a threatening asteroid could be altered, taking it off a potential crash course with Earth.A simulation of the impact of DART on Didymos (Image credit: S.D.",
+     "entail": 0.4151847639112555,
+     "contradict": 0.0021249567197713765,
+     "sim": 0.5015351819939143
+    },
+    {
+     "text": "NASA slammed a kinetic impactor into Dimorphos in 2022 in the historic DART test, which confirmed that such an impact can alter the trajectory of an asteroid.Hera arrives at Didymos today, and ESA is sharing the first close-up images from the mission in a free online livestream.",
+     "entail": 0.036598410721449356,
+     "contradict": 0.022394274491817245,
+     "sim": 0.48697308366339964
+    },
+    {
+     "text": "Scientists are thrilled by the prospects.A series of images captured by the DART spacecraft as it sped to impact the asteroid Dimorphos on Sept.",
+     "entail": 0.02904627367520602,
+     "contradict": 0.5076270545346909,
+     "sim": 0.4738194283171324
+    },
+    {
+     "text": "Watch live: Europe unveils 1st close-up views of asteroid Dimorphos after NASA's DART impact",
+     "entail": 0.05631095341021291,
+     "contradict": 0.00633045662641838,
+     "sim": 0.44907850957189616
+    },
+    {
+     "text": "What is the mass of the asteroid and which of its properties explain its response to DART impact?\"Hera is carrying out a thorough investigation ever of a deflected asteroid, packed with scientific firsts, to give us a complete and unbiased picture of humankind's first planetary defense test.\"",
+     "entail": 0.0560135425939433,
+     "contradict": 0.032253960227330174,
+     "sim": 0.4226008264461819
+    },
+    {
+     "text": "Revealing Hera's first images of asteroid Dimorphos - YouTube Watch On At Dimorphos, Hera will inspect the wreckage caused by DART (Double Asteroid Redirect Test), humanity's first test of planetary defense.",
+     "entail": 0.01573381973100662,
+     "contradict": 0.04383384994336875,
+     "sim": 0.3408121149023846
+    }
+   ]
+  },
+  {
+   "support": 0.39863082705608704,
+   "refute": 0.3536744734507878,
+   "stance": "neutral",
+   "quote": "As that material was blasted away, it gave the asteroid an additional push, increasing the effect of the collision.Hera will now help scientists understand exactly how DART changed Dimorphos, so they can better predict how the same approach might work on other asteroids.\"NASA's DART mission demonstrated that we can change an asteroid's orbit.",
+   "quoteProb": 0.5196387177249792,
+   "supQuote": "As that material was blasted away, it gave the asteroid an additional push, increasing the effect of the collision.Hera will now help scientists understand exactly how DART changed Dimorphos, so they can better predict how the same approach might work on other asteroids.\"NASA's DART mission demonstrated that we can change an asteroid's orbit.",
+   "refQuote": "The idea is that a relatively small change to an asteroid's speed, made far enough in advance, could eventually cause it to miss the planet.NASA Administrator Bill Nelson said, \"At its core, DART represents an unprecedented success for planetary defense, but it is also a mission of unity with a real benefit for all humanity.\"",
+   "read": true,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Newsweek",
+   "title": "First Images Reveal Results of NASA’s Dimorphos Asteroid-Smashing Mission",
+   "url": "https://www.newsweek.com/first-images-reveal-results-of-nasas-asteroid-smashing-mission-12770108",
+   "date": "Thu, 26 Nov 2026 03:35:35 GMT",
+   "words": 1110,
+   "maxSim": 0.5933105682268495,
+   "allSents": [
+    {
+     "text": "As that material was blasted away, it gave the asteroid an additional push, increasing the effect of the collision.Hera will now help scientists understand exactly how DART changed Dimorphos, so they can better predict how the same approach might work on other asteroids.\"NASA's DART mission demonstrated that we can change an asteroid's orbit.",
+     "entail": 0.6200715927258366,
+     "contradict": 0.005115008204731292,
+     "sim": 0.5933105682268495
+    },
+    {
+     "text": "The idea is that a relatively small change to an asteroid's speed, made far enough in advance, could eventually cause it to miss the planet.NASA Administrator Bill Nelson said, \"At its core, DART represents an unprecedented success for planetary defense, but it is also a mission of unity with a real benefit for all humanity.\"",
+     "entail": 0.0010996257296059507,
+     "contradict": 0.9764847972576931,
+     "sim": 0.5608768040755554
+    },
+    {
+     "text": "Researchers also need to understand why the impact produced the amount of movement that it did, and how factors such as an asteroid's structure and the material thrown off during a collision affect the result.NASA previously found that DART's collision threw large amounts of rock and dust from Dimorphos into space.",
+     "entail": 0.07132675341171456,
+     "contradict": 0.014350882898500918,
+     "sim": 0.47472412063054725
+    },
+    {
+     "text": "Do they need to reproduce a shape change and other characteristics?\"Proving that DART was capable of changing the path of an asteroid was only part of the experiment.",
+     "entail": 0.008636094078634443,
+     "contradict": 0.32430345572127883,
+     "sim": 0.4561303450091022
+    },
+    {
+     "text": "The face struck by DART has been flattened into an impact crater the size of a sports stadium, which extends across the asteroid's entire width.\"Michel told Newsweek that scientists had expected DART to either produce a relatively small crater or to extensively reshape Dimorphos.",
+     "entail": 0.01982998300193934,
+     "contradict": 0.4557702495024429,
+     "sim": 0.43592971910267686
+    },
+    {
+     "text": "Read More on NewsTo make it clear, neither Dimorphos nor the larger asteroid it orbits, Didymos, pose a threat to Earth; NASA’s mission was to establish whether deliberately hitting an asteroid with a spacecraft could change its path, a technique that might be used one day if scientists do discover a dangerous asteroid heading toward Earth.",
+     "entail": 0.005542434391530811,
+     "contradict": 0.03730741512109057,
+     "sim": 0.41671950650239237
+    },
+    {
+     "text": "Among the biggest questions Michel said scientists now hope to answer are why DART produced such a large crater without substantially changing the rest of the asteroid, what Dimorphos is like inside, and why so many boulders are still moving through the system.",
+     "entail": 0.01347772332013608,
+     "contradict": 0.7831619256208032,
+     "sim": 0.4047333730868461
+    }
+   ]
+  },
+  {
+   "support": 0.0006514844840003414,
+   "refute": 0.00017310150398502656,
+   "stance": "neutral",
+   "quote": "NASA Smashed Into an Asteroid to Test Earth Defense.",
+   "quoteProb": 0.0008686459786671218,
+   "supQuote": "NASA Smashed Into an Asteroid to Test Earth Defense.",
+   "refQuote": "NASA Smashed Into an Asteroid to Test Earth Defense.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ZME Science",
+   "title": "NASA Smashed Into an Asteroid to Test Earth Defense. Now We Can See the Craters",
+   "url": "https://www.zmescience.com/space/astronomy-space/dart-dimorphos-damage-crater/",
+   "date": "Fri, 27 Nov 2026 03:52:00 GMT",
+   "words": 0,
+   "maxSim": 0.4657419395887461,
+   "allSents": [
+    {
+     "text": "NASA Smashed Into an Asteroid to Test Earth Defense.",
+     "entail": 0.0018343341057059524,
+     "contradict": 0.0015137224660024225,
+     "sim": 0.4657419395887461
+    }
+   ]
+  },
+  {
+   "support": 0.10541378102023022,
+   "refute": 0.008375462716248333,
+   "stance": "neutral",
+   "quote": "NASA's DART mission didn't just change the orbit of asteroid it hit.",
+   "quoteProb": 0.14055170802697362,
+   "supQuote": "NASA's DART mission didn't just change the orbit of asteroid it hit.",
+   "refQuote": "NASA's DART mission didn't just change the orbit of asteroid it hit.",
+   "read": false,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "NASA's DART mission didn't just change the orbit of asteroid it hit",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeExtd29aVERuanZzamxaMjY5QmhteGdqSHBHVUZBb1RibjV4Z0tKTFliTVRWd19XUGJNdnJUR0VETUprZUlVQ1ZrUUt1Smh6ZUxrWnNhdjZlSEtrcTF0M09wS01yT0lTUV9YbHFQZ0NlV2oyMkJVTktVbnBHUzlUY1I3aGhrLTRVd240dEw0S0RsdEtOTDdvcGsxYU04N0tDV09UekQ0Yw?oc=5",
+   "date": "Tue, 10 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.759274147149623,
+   "allSents": [
+    {
+     "text": "NASA's DART mission didn't just change the orbit of asteroid it hit.",
+     "entail": 0.14055170802697362,
+     "contradict": 0.011167283621664444,
+     "sim": 0.759274147149623
+    }
+   ]
+  },
+  {
+   "support": 0.7635534006731585,
+   "refute": 0.2863525471509671,
+   "stance": "supports",
+   "quote": "Jet Propulsion Laboratory New research reveals that when NASA’s DART, or Double Asteroid Redirection Test, spacecraft intentionally impacted the asteroid moonlet Dimorphos in September 2022, it didn’t just change the motion of Dimorphos around its larger companion, Didymos; the crash also shifted the orbit of both asteroids around the Sun.",
+   "quoteProb": 0.9055103736971873,
+   "supQuote": "Jet Propulsion Laboratory New research reveals that when NASA’s DART, or Double Asteroid Redirection Test, spacecraft intentionally impacted the asteroid moonlet Dimorphos in September 2022, it didn’t just change the motion of Dimorphos around its larger companion, Didymos; the crash also shifted the orbit of both asteroids around the Sun.",
+   "refQuote": "Although Didymos was not on an impact trajectory with Earth and it was impossible for the DART mission to put it on one, that change in orbital speed underscores the role spacecraft — aka kinetic impactors in this context — could play if a potentially hazardous asteroid is found to be on a collision course in the future.",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Lake County News",
+   "title": "Space News: NASA’s DART Mission changed orbit of asteroid Didymos around Sun",
+   "url": "https://lakeconews.com/en/83932-space-news-nasas-dart-mission-changed-orbit-of-asteroid-didymos-around-sun",
+   "date": "Mon, 09 Mar 2026 07:00:00 GMT",
+   "words": 942,
+   "maxSim": 0.6573952291278518,
+   "allSents": [
+    {
+     "text": "Space News: NASA’s DART Mission changed orbit of asteroid Didymos around Sun",
+     "entail": 0.01826458264941535,
+     "contradict": 0.008250025889247113,
+     "sim": 0.6573952291278518
+    },
+    {
+     "text": "Jet Propulsion Laboratory New research reveals that when NASA’s DART, or Double Asteroid Redirection Test, spacecraft intentionally impacted the asteroid moonlet Dimorphos in September 2022, it didn’t just change the motion of Dimorphos around its larger companion, Didymos; the crash also shifted the orbit of both asteroids around the Sun.",
+     "entail": 0.9725823655092755,
+     "contradict": 0.002340933749214587,
+     "sim": 0.6258630240823475
+    },
+    {
+     "text": "Although Didymos was not on an impact trajectory with Earth and it was impossible for the DART mission to put it on one, that change in orbital speed underscores the role spacecraft — aka kinetic impactors in this context — could play if a potentially hazardous asteroid is found to be on a collision course in the future.",
+     "entail": 0.0064263252049522,
+     "contradict": 0.8239993864219144,
+     "sim": 0.5579334219922543
+    },
+    {
+     "text": "More about DART The DART spacecraft was designed, built, and operated by the Johns Hopkins Applied Physics Laboratory in Laurel, Maryland, for NASA’s Planetary Defense Coordination Office, which oversees the agency’s ongoing efforts in planetary defense.",
+     "entail": 0.0002393067178706718,
+     "contradict": 0.023370104924425743,
+     "sim": 0.5129190397800176
+    },
+    {
+     "text": "This image of asteroids Didymos, left, and Dimorphos was captured by NASA’s DART mission a few seconds before the spacecraft smashed into Dimorphos on Sept.",
+     "entail": 0.012714385451025326,
+     "contradict": 0.0248222274199073,
+     "sim": 0.4989593079288504
+    },
+    {
+     "text": "High impact When DART struck Dimorphos, the impact blasted a huge cloud of rocky debris into space, altering the shape of the asteroid, which measures 560 feet (170 meters) wide.",
+     "entail": 0.7085151621026395,
+     "contradict": 0.0012776115121412217,
+     "sim": 0.46681205270135573
+    },
+    {
+     "text": "The Hubble Space Telescope observed two tails of dust ejected from the Didymos-Dimorphos asteroid system several days after NASA’s DART spacecraft impacted the smaller asteroid.",
+     "entail": 0.04128995276836008,
+     "contradict": 0.060589081624015,
+     "sim": 0.46376846857556253
+    }
+   ]
+  },
+  {
+   "support": 0.0002895865510010357,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "First Close-Up Look at Asteroid NASA Knocked Off Course – This Week.",
+   "quoteProb": 0.00038611540133471424,
+   "supQuote": "First Close-Up Look at Asteroid NASA Knocked Off Course – This Week.",
+   "refQuote": "First Close-Up Look at Asteroid NASA Knocked Off Course – This Week.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Newsweek",
+   "title": "First Close-Up Look at Asteroid NASA Knocked Off Course – This Week",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUGVSd3A5RzNONG1tekJsVy1qN0xKc0RES2c1RDhkVjdZSHRFWFVEaG1wejhlSGVuMUxDS3lPd1YtU0lxYV8xd3gxM21JZVVMQUlhbG51NHhGWTJ0M3Zmbk9TYjk4dUh2M1FnYnBCNm1FTlo2UDZ1X0tWWnhvTjltNEZJRUhrTkpiMDRnQ0FRQ2UyWHhsV2hmemZxTUxEMGlO?oc=5",
+   "date": "Sun, 22 Nov 2026 15:06:00 GMT",
+   "words": 0,
+   "maxSim": 0.37664388983984654,
+   "allSents": [
+    {
+     "text": "First Close-Up Look at Asteroid NASA Knocked Off Course – This Week.",
+     "entail": 0.0017632245799311136,
+     "contradict": 0.025168095769209146,
+     "sim": 0.37664388983984654
+    }
+   ]
+  },
+  {
+   "support": 0.2722321261094722,
+   "refute": 0.34698864801668244,
+   "stance": "neutral",
+   "quote": "“DART is our first full-scale attempt to demonstrate that we can change the motion of an asteroid in space, potentially as a way of defending Earth against the hazard of asteroid impacts,” said Tom Statler, a DART scientist, in a podcast interview.",
+   "quoteProb": 0.3568660062944435,
+   "supQuote": "DART is expected to run into the side of this small moon at a high velocity of 4 miles per second to change the motion of the binary asteroid, eventually slowing down and tightening up its orbit around the larger asteroid.",
+   "refQuote": "“DART is our first full-scale attempt to demonstrate that we can change the motion of an asteroid in space, potentially as a way of defending Earth against the hazard of asteroid impacts,” said Tom Statler, a DART scientist, in a podcast interview.",
+   "read": true,
+   "aid": "A52",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Yes, NASA Is Launching 'Armageddon' Mission to Destroy an Asteroid",
+   "url": "https://www.snopes.com/fact-check/nasa-mission-to-destroy-asteroid/",
+   "date": "2021-10-08T03:58:00Z",
+   "words": 944,
+   "maxSim": 0.5701181582759483,
+   "rating": "True",
+   "claimText": "In November 2021, NASA will be launching a spacecraft to crash into an asteroid’s moon to test the agency’s \"planetary defense.\"",
+   "fcValue": 1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "DART is expected to run into the side of this small moon at a high velocity of 4 miles per second to change the motion of the binary asteroid, eventually slowing down and tightening up its orbit around the larger asteroid.",
+     "entail": 0.46118214614312303,
+     "contradict": 0.016306638464570342,
+     "sim": 0.5701181582759483
+    },
+    {
+     "text": "“DART is our first full-scale attempt to demonstrate that we can change the motion of an asteroid in space, potentially as a way of defending Earth against the hazard of asteroid impacts,” said Tom Statler, a DART scientist, in a podcast interview.",
+     "entail": 0.0009113557112936681,
+     "contradict": 0.7211558056623513,
+     "sim": 0.5684558552364466
+    },
+    {
+     "text": "NASA announced the upcoming Double Asteroid Reduction Test (DART) mission on Oct.",
+     "entail": 0.00017550497246020868,
+     "contradict": 0.9949821780701033,
+     "sim": 0.5156871128482784
+    },
+    {
+     "text": "“Double Asteroid Redirection Test (DART) Mission.”",
+     "entail": 0.0018893283825990829,
+     "contradict": 0.7969142134074954,
+     "sim": 0.4840312023886395
+    },
+    {
+     "text": "Schematic of the DART mission shows the impact on the moonlet of asteroid Didymos.",
+     "entail": 0.04060182425762976,
+     "contradict": 0.12857000561118234,
+     "sim": 0.48235537074620305
+    },
+    {
+     "text": "NASA to Launch “Armageddon”-Style Mission to Deliberately Crash into an Asteroid’s Moon and Test “Planetary Defense.” https://www.cbsnews.com/news/nasa-dart-mission-crash-asteroid-moon-planetary-defense/.",
+     "entail": 0.0129834903442157,
+     "contradict": 0.034267414939938366,
+     "sim": 0.4704962985133114
+    },
+    {
+     "text": "This branch is responsible for finding, tracking, and characterizing near-Earth asteroids and objects, and this marks its first attempt at what is called the kinetic impactor technique, which sends a spacecraft like DART to the path of an asteroid to change its motion.",
+     "entail": 0.021304892412559565,
+     "contradict": 0.004904573808396664,
+     "sim": 0.45969710966044003
+    }
+   ],
+   "fcSim": 0.473478123258718,
+   "fcLink": {
+    "fwd": 0.0016425004979396533,
+    "back": 0.0007275700508531075
+   }
+  },
+  {
+   "support": 0.011919827844154813,
+   "refute": 0.31016365755953557,
+   "stance": "neutral",
+   "quote": "The Double Asteroid Redirection Test spacecraft, aka DART, is part of the agency’s strategy to protect Earth from objects such as asteroids or comets.",
+   "quoteProb": 0.38658360696196287,
+   "supQuote": "The spacecraft’s intentional collision with the asteroid Dimorphos was NASA’s “first attempt to move an asteroid in space.”",
+   "refQuote": "The Double Asteroid Redirection Test spacecraft, aka DART, is part of the agency’s strategy to protect Earth from objects such as asteroids or comets.",
+   "read": true,
+   "aid": "A15",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "NASA footage of spacecraft crashing into asteroid is real",
+   "url": "https://politifact.com/factchecks/2022/sep/29/instagram-posts/nasas-footage-dart-spacecraft-crashing-itself-aste/",
+   "date": "2022-09-26T00:00:00Z",
+   "words": 557,
+   "maxSim": 0.5869196984743354,
+   "rating": "False",
+   "claimText": "Footage NASA shared from the DART spacecraft just before it crashed itself into an asteroid isn’t real.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "But, for now, NASA has confirmed that DART hit the asteroid — and also released a number of images the spacecraft transmitted back to researchers on earth.",
+     "entail": 0.0076999140271762434,
+     "contradict": 0.04486988195966792,
+     "sim": 0.5869196984743354
+    },
+    {
+     "text": "A NASA spacecraft smashed into an asteroid on Sept.",
+     "entail": 0.001669910589018812,
+     "contradict": 0.0011652648593709226,
+     "sim": 0.5855411832327304
+    },
+    {
+     "text": "Our ruling An Instagram post suggested the footage NASA shared from the DART spacecraft just before it crashed itself into an asteroid wasn’t real.",
+     "entail": 0.012538738801851183,
+     "contradict": 0.014052015222332416,
+     "sim": 0.555861244925813
+    },
+    {
+     "text": "The Double Asteroid Redirection Test spacecraft, aka DART, is part of the agency’s strategy to protect Earth from objects such as asteroids or comets.",
+     "entail": 0.0004565196637472526,
+     "contradict": 0.9792732309131084,
+     "sim": 0.5384297481311213
+    },
+    {
+     "text": "NASA footage of spacecraft crashing into asteroid is real",
+     "entail": 0.001250361969808515,
+     "contradict": 0.0028333300436614115,
+     "sim": 0.48073100530643254
+    },
+    {
+     "text": "The spacecraft’s intentional collision with the asteroid Dimorphos was NASA’s “first attempt to move an asteroid in space.”",
+     "entail": 0.026975464109685883,
+     "contradict": 0.016536751457552745,
+     "sim": 0.4665659530127785
+    },
+    {
+     "text": "The last complete image of asteroid moonlet Dimorphos, taken by NASA’s DART spacecraft about 7 miles from the asteroid and two seconds before impact.",
+     "entail": 0.0014106573789371627,
+     "contradict": 0.9639983931806936,
+     "sim": 0.44517757599739755
+    }
+   ],
+   "fcSim": 0.6272621835570704,
+   "fcLink": {
+    "fwd": 0.01569430989351455,
+    "back": 0.011309716936957525
+   }
+  },
+  {
+   "support": 0.006921558304682613,
+   "refute": 0.0004994164604679552,
+   "stance": "neutral",
+   "quote": "Watch the final moments from the #DARTMission on its collision course with asteroid Dimporphos. pic.twitter.com/2qbVMnqQrD",
+   "quoteProb": 0.009228744406243484,
+   "supQuote": "Watch the final moments from the #DARTMission on its collision course with asteroid Dimporphos. pic.twitter.com/2qbVMnqQrD",
+   "refQuote": "Watch the final moments from the #DARTMission on its collision course with asteroid Dimporphos. pic.twitter.com/2qbVMnqQrD",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@NASA: Don’t want to miss a thing? Watch the final moments from the #DARTMission on its collisio…",
+   "url": "https://x.com/NASA/status/1574546758822084608",
+   "date": "",
+   "foundIn": "PolitiFact",
+   "words": 0,
+   "maxSim": 0.42366873467393396,
+   "allSents": [
+    {
+     "text": "Watch the final moments from the #DARTMission on its collision course with asteroid Dimporphos. pic.twitter.com/2qbVMnqQrD",
+     "entail": 0.02611865117486343,
+     "contradict": 0.05445108516745724,
+     "sim": 0.42366873467393396
+    }
+   ]
+  },
+  {
+   "support": 0.004783645978427774,
+   "refute": 0.002177418843695121,
+   "stance": "neutral",
+   "quote": "New images from @esa’s Hera mission reveal the impact crater on Dimorphos, the asteroid impacted by @NASA’s DART mission in 2022.",
+   "quoteProb": 0.006378194637903699,
+   "supQuote": "New images from @esa’s Hera mission reveal the impact crater on Dimorphos, the asteroid impacted by @NASA’s DART mission in 2022.",
+   "refQuote": "New images from @esa’s Hera mission reveal the impact crater on Dimorphos, the asteroid impacted by @NASA’s DART mission in 2022.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@JHUAPL: New images from @esa’s Hera mission reveal the impact crater on Dimorphos, the asteroid i…",
+   "url": "https://x.com/JHUAPL/status/2125646973998936285",
+   "date": "",
+   "foundIn": "Mashable India",
+   "words": 0,
+   "maxSim": 0.4900302328997718,
+   "allSents": [
+    {
+     "text": "New images from @esa’s Hera mission reveal the impact crater on Dimorphos, the asteroid impacted by @NASA’s DART mission in 2022.",
+     "entail": 0.011747436653638784,
+     "contradict": 0.012437021860609663,
+     "sim": 0.4900302328997718
+    }
+   ]
+  }
+ ]
+}

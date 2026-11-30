@@ -1,0 +1,1107 @@
+{
+ "id": "t01",
+ "claim": "Did the UK officially leave the European Union in 2020?",
+ "label": true,
+ "ms": 43762,
+ "verdict": "MOSTLY_FALSE",
+ "truth_score": 32,
+ "confidence": 24,
+ "counts": {
+  "read": 11,
+  "words": 6089,
+  "sentences": 64,
+  "supports": 0,
+  "refutes": 2,
+  "neutral": 31
+ },
+ "statement": "the UK officially left the European Union in 2020",
+ "units": [
+  {
+   "support": 0.0006176998842498629,
+   "refute": 0.03646357734589255,
+   "stance": "neutral",
+   "quote": "Prime Minister announces new agreement with European Union",
+   "quoteProb": 0.037797969197323915,
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Prime Minister announces new agreement with European Union",
+   "url": "https://www.bbc.co.uk/newsround/articles/crd912ee30ddo",
+   "date": "Fri, 20 Nov 2026 08:20:00 GMT",
+   "words": 867,
+   "maxSim": 0.5053293076022353,
+   "allSents": [
+    {
+     "text": "To be part of the club, countries have to follow EU rules.In a referendum, held on 23 June 2016, the majority of adult Britons voted to leave the EU, which the UK originally joined in 1973.",
+     "entail": 0.0008431301276370398,
+     "contradict": 0.11412398402286389,
+     "sim": 0.5053293076022353
+    },
+    {
+     "text": "Prime Minister announces new agreement with European Union",
+     "entail": 0.0007025257056956491,
+     "contradict": 0.9897535313671209,
+     "sim": 0.43145678231987145
+    },
+    {
+     "text": "Conservative leader Kemi Badenoch has said the new deal between the UK and EU \"isn't fair\" and \"doesn't deal with any of the problems which the country has right now\".\"I want Britain to be closer to European countries...",
+     "entail": 0.0005984339764984894,
+     "contradict": 0.5187870436133932,
+     "sim": 0.42641624706898
+    },
+    {
+     "text": "What's in the deal?Image source, ReutersImage caption, A photograph of the two teams in the discussion, the EU on the left and the UK on the right.BBC political editor Chris Mason explained that the talks the Prime Minister has been having this week aren't about the UK re-joining the EU, \"it is instead about trying to tweak the existing arrangement between the UK and the EU that was arranged after Brexit.\"",
+     "entail": 0.0018904363567012774,
+     "contradict": 0.6624131586665819,
+     "sim": 0.4219578238593241
+    }
+   ]
+  },
+  {
+   "support": 0.04093463949746819,
+   "refute": 0.04953788490899476,
+   "stance": "neutral",
+   "quote": "A decade on from the referendum that led to the UK leaving the European Union, Euronews' fact-checking team looks at the campaign promises that were made on both the Leave and Remain sides to see ...",
+   "quoteProb": 0.06605051321199301,
+   "read": false,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Euronews (Spain)",
+   "title": "10 years of Brexit: Which campaign claims have come true?",
+   "url": "https://www.euronews.com/2026/06/22/10-years-of-brexit-which-campaign-claims-have-come-true",
+   "date": "Mon, 22 Jun 2026 08:02:00 GMT",
+   "words": 0,
+   "maxSim": 0.5229111760048635,
+   "allSents": [
+    {
+     "text": "A decade on from the referendum that led to the UK leaving the European Union, Euronews' fact-checking team looks at the campaign promises that were made on both the Leave and Remain sides to see ...",
+     "entail": 0.08569705704243544,
+     "contradict": 0.19254618140464605,
+     "sim": 0.5229111760048635
+    }
+   ]
+  },
+  {
+   "support": 0.06210229163149108,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Brexit tore apart European science — now the research rifts are healing.",
+   "quoteProb": 0.08280305550865477,
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Nature",
+   "title": "Brexit tore apart European science — now the research rifts are healing",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxY0F6Z200UTUxUm1ncV8xVGJEYVdYQXNpRnpTX0lIRDJkeklEX3VUVFQzZmRXM2MwRFVBRV9DMHdad3dyNllUeHdaOHRvcUJjMW9SYWgtczlIZEIzRU1j?oc=5",
+   "date": "Thu, 18 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4017428202264386,
+   "allSents": [
+    {
+     "text": "Brexit tore apart European science — now the research rifts are healing.",
+     "entail": 0.2848463347441025,
+     "contradict": 0.05586941348917991,
+     "sim": 0.4017428202264386
+    }
+   ]
+  },
+  {
+   "support": 0.0018183057820434295,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "In several European countries, EU gets more positive ratings today than during Brexit vote.",
+   "quoteProb": 0.0024244077093912393,
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Pew Research Center",
+   "title": "In several European countries, EU gets more positive ratings today than during Brexit vote",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYm5ReGtEeHdXYXVrVzh2QXVkVnhnX2d3aVBDTkFPbFhXbVJQWlJyXzhmamxhbnVnMkoyb2JKaWd3RzdNSVFKV1JTSU1QZklSblhXRUlNYU5BYlFqZEJEcVYzUERCQjNMVDk4enk1WEVNQV9qV0Z1WHphcUZTMHZYQ3lHOHZBR0tlZmk5SVJFSjUwTUxuUE5Pcjk5cWpxLWF1RmoybUY2OVZOSXVnRy1qVzVuVE1IV3dlVExLZGs3c0JNTGxuUWxLdVZMUUxEMXhKWDJCREx0eTA?oc=5",
+   "date": "Thu, 28 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.35981056651946863,
+   "allSents": [
+    {
+     "text": "In several European countries, EU gets more positive ratings today than during Brexit vote.",
+     "entail": 0.01418717038921089,
+     "contradict": 0.3443816465637505,
+     "sim": 0.35981056651946863
+    }
+   ]
+  },
+  {
+   "support": 0.00009173495733972343,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Could the United Kingdom Rejoin the E.U.? Here’s Everything You Need to Know",
+   "quoteProb": 0.00011189028595362288,
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Time",
+   "title": "Could the United Kingdom Rejoin the E.U.? Here’s Everything You Need to Know",
+   "url": "https://time.com/article/2026/05/18/united-kingdom-rejoins-eu-possibility-starmer-streeting-debate/",
+   "date": "Mon, 18 May 2026 07:00:00 GMT",
+   "words": 75,
+   "maxSim": 0.3847982911451098,
+   "allSents": [
+    {
+     "text": "Could the United Kingdom Rejoin the E.U.? Here’s Everything You Need to Know",
+     "entail": 0.0004618206281628163,
+     "contradict": 0.983928539022487,
+     "sim": 0.3847982911451098
+    },
+    {
+     "text": "2, 2024.Prime Minister of the United Kingdom Sir Keir Starmer is welcomed by the president of the European Commission Ursula von der Leyen at the E.U.",
+     "entail": 0.00022787750740028672,
+     "contradict": 0.9965935459645882,
+     "sim": 0.34802641624951797
+    }
+   ]
+  },
+  {
+   "support": 0.00030033505871836415,
+   "refute": 0.11243908309684918,
+   "stance": "neutral",
+   "quote": "20:45, Thu, Sep 3, 2026 Updated: 20:47, Thu, Sep 3, 2026 It is 10 years since the Brexit referendum (Image: Getty)Brexit has had little overall impact on the UK economy and claims that leaving the EU caused a major hit to growth are not supported by the evidence, according to a bombshell new report.",
+   "quoteProb": 0.14991877746246557,
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "Bombshell report gives huge update on Brexit’s effect on UK economy",
+   "url": "https://www.express.co.uk/finance/city/2245321/bombshell-report-gives-huge-update-brexit-uk-economy",
+   "date": "Wed, 17 Jun 2026 07:00:00 GMT",
+   "words": 815,
+   "maxSim": 0.4792988019234229,
+   "allSents": [
+    {
+     "text": "20:45, Thu, Sep 3, 2026 Updated: 20:47, Thu, Sep 3, 2026 It is 10 years since the Brexit referendum (Image: Getty)Brexit has had little overall impact on the UK economy and claims that leaving the EU caused a major hit to growth are not supported by the evidence, according to a bombshell new report.",
+     "entail": 0.0007816915630875005,
+     "contradict": 0.7584577053819764,
+     "sim": 0.4792988019234229
+    }
+   ]
+  },
+  {
+   "support": 0.0005967525400262361,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Report shows UK-EU couples face 'arduous' system post-Brexit.",
+   "quoteProb": 0.0007956700533683147,
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Report shows UK-EU couples face 'arduous' system post-Brexit",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1bUVvUF9RNGxHUkh0RW93SjFsY3JJYm9vZ2M5M0RxeVBEYXJZUXFGYzdkSmtQMEExM0sxdXlvd04zOXBpQ1p5NDh5MFpwandFNTdfekxtMU9hUQ?oc=5",
+   "date": "Thu, 05 Mar 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.352269238781017,
+   "allSents": [
+    {
+     "text": "Report shows UK-EU couples face 'arduous' system post-Brexit.",
+     "entail": 0.005327885486253709,
+     "contradict": 0.1864994564806031,
+     "sim": 0.352269238781017
+    }
+   ]
+  },
+  {
+   "support": 0.001676538456850571,
+   "refute": 0.0012250787452601573,
+   "stance": "neutral",
+   "quote": "From Brexit to ‘Bregret’: ten years later, bitterness still prevails over the UK’s vote to leave the EU.",
+   "quoteProb": 0.0022353846091340947,
+   "read": false,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Conversation",
+   "title": "From Brexit to ‘Bregret’: ten years later, bitterness still prevails over the UK’s vote to leave the EU",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcGdDUDQtXzMwRS1RS0IxQzVwaVpNRXhhak4xTHFVcTJJT2dmYjhGUXp2dUpUWnFnZWtJR0tTTnh1TG05UDJ0MjlKcFBRblc5Q3ZKYWRmMkNUaEI2eDJMU3o2aXlnZjE5cDRIZ3BxN0ZkNjZZcDFaanJTRkNvSVlUTFQ1UlZHSDlKT0xOUjdWcmxUaU5BeXhfam1LTGFDUU1CWEpMbGNhMTB2S2Q2RTlKTFkxVzdhUGNKSFlDS0NpRXdEQ2JoWjdYbkFvdko3QQ?oc=5",
+   "date": "Wed, 03 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.420614436182476,
+   "allSents": [
+    {
+     "text": "From Brexit to ‘Bregret’: ten years later, bitterness still prevails over the UK’s vote to leave the EU.",
+     "entail": 0.006486658131148361,
+     "contradict": 0.7975303409531542,
+     "sim": 0.420614436182476
+    }
+   ]
+  },
+  {
+   "support": 0.0014868035103248246,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "What do Britons think of Brexit, 10 years since the referendum?.",
+   "quoteProb": 0.0019824046804330993,
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "YouGov",
+   "title": "What do Britons think of Brexit, 10 years since the referendum?",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHctclNUMnYtaVUtZ1IxMm10SXpIZ04teFRlN1V2SXh0NUlFekNMc0xueUk0Q01VY1JzQlZJbFdxdmxqVWlxUjk2OFlLSzZvNUJqV0taNFN4OUdjTXVqOF96OVU0eVlRLWxvemNIdGpseFBHalNvNE4yQ19nd3dOLTNaeUxURklJMDRVVGNJRGVJTHh2SEhTVkJfbEVGU0VXTy13?oc=5",
+   "date": "Tue, 09 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3515289344212801,
+   "allSents": [
+    {
+     "text": "What do Britons think of Brexit, 10 years since the referendum?.",
+     "entail": 0.013465088031493357,
+     "contradict": 0.9108042596699951,
+     "sim": 0.3515289344212801
+    }
+   ]
+  },
+  {
+   "support": 0.000391118848085397,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Andy Burnham says it'd be 'unthinkable' to take UK back into EU without referendum",
+   "quoteProb": 0.00048230427495828896,
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Andy Burnham says it'd be 'unthinkable' to take UK back into EU without referendum",
+   "url": "https://www.mirror.co.uk/news/politics/andy-burnham-brexit-deal-referendum-37907465",
+   "date": "Tue, 24 Nov 2026 13:37:41 GMT",
+   "words": 563,
+   "maxSim": 0.3503905479305553,
+   "allSents": [
+    {
+     "text": "Andy Burnham says it'd be 'unthinkable' to take UK back into EU without referendum",
+     "entail": 0.003349963498472736,
+     "contradict": 0.83116718408829,
+     "sim": 0.3503905479305553
+    },
+    {
+     "text": "But where Britain can make progress, surely we should make progress.”Mr Burnham has reopened debates over the UK's relationship with the EU after facing up to the damage caused by the botched Tory Brexit deal.",
+     "entail": 0.00092829941515914,
+     "contradict": 0.8247869607130937,
+     "sim": 0.34432502912468016
+    },
+    {
+     "text": "Free and easy-to-do, just click on the link here to find more from The Mirror at the top of your feed.‌Tory MP Sir Bernard Jenkin asked the PM if he could \"at least give a clear and unequivocal statement that it would be unthinkable for any Prime Minister\" to try and take the UK back into the EU without a referendum.",
+     "entail": 0.0011548657327893595,
+     "contradict": 0.8121125109211225,
+     "sim": 0.3327004681183403
+    }
+   ]
+  },
+  {
+   "support": 0.00009855291937128378,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "A Brexit reversal is on the table 10 years on from the vote that changed Britain.",
+   "quoteProb": 0.00013140389249504503,
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNBC",
+   "title": "A Brexit reversal is on the table 10 years on from the vote that changed Britain. Here’s what’s at stake",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvQk83cmNvQUFMQUhCRElpUEZqUGcwNlVpTV95U1QycFZfcEc5RGx0blp4YTAxT2ZRY2dJTjhRU3ljVHR3a2JPcVc2ei1KQk04Vzhwc0V4eTF4YWt0Z3VscDRzcUd0bWJzVzluNnBpZ3NoNWgwZXfSAXtBVV95cUxNVW1ueUNweUlacl9FcE5IQ1BoNVkwLWQySkZxOVkyUnpRdmlycUh0UEVYSFFqV0h0ekIzTlRNWmR6MS1NYnk4MDBVNEt2dURlSHd1Snh6T1B2Y3RjZFhISGsxX2dQNDJsWEpuLTdteXVNYW44MGNZWXFXX1U?oc=5",
+   "date": "Fri, 02 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3452458368721676,
+   "allSents": [
+    {
+     "text": "A Brexit reversal is on the table 10 years on from the vote that changed Britain.",
+     "entail": 0.001016477217632298,
+     "contradict": 0.9814747669248163,
+     "sim": 0.3452458368721676
+    }
+   ]
+  },
+  {
+   "support": 0.0024606256502716166,
+   "refute": 0.2513644300058421,
+   "stance": "neutral",
+   "quote": "EU deal explained: Prime Minister announces UK agreement with European Union.",
+   "quoteProb": 0.2592258586383166,
+   "read": false,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "EU deal explained: Prime Minister announces UK agreement with European Union",
+   "url": "https://www.bbc.co.uk/newsround/articles/crd912ee30ddo",
+   "date": "Fri, 20 Nov 2026 16:20:00 GMT",
+   "words": 0,
+   "maxSim": 0.5020876344225333,
+   "allSents": [
+    {
+     "text": "EU deal explained: Prime Minister announces UK agreement with European Union.",
+     "entail": 0.004994801459435341,
+     "contradict": 0.9473748164211615,
+     "sim": 0.5020876344225333
+    },
+    {
+     "text": "Prime Minister Andy Burnham has announced a new deal between the UK and the club of countries called the European Union, ten years after Brexit.",
+     "entail": 0.0021950743083393566,
+     "contradict": 0.9784359624249408,
+     "sim": 0.4898400772833078
+    }
+   ]
+  },
+  {
+   "support": 0.0002235868772632563,
+   "refute": 0.48037922655924215,
+   "stance": "refutes",
+   "quote": "The UK and the European Union: What is the current relationship?.",
+   "quoteProb": 0.6405056354123229,
+   "read": false,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Institute for Government",
+   "title": "The UK and the European Union: What is the current relationship?",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qTEFHUk1YbDFtQndwUGlRMzU0Vkc1UVZxVkVFUHVSSTItSm5tc0p1cTJpbGhZS3hGZUtRbHI5QlJOWmVyRlVLRVprVEZFUWlxSTZ1NmdqX05PYU9RTkxOZXJXbHJvQzJRYUY3OUEzNml3eHo1QVY0T080YUY3QQ?oc=5",
+   "date": "Fri, 20 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6147641075710146,
+   "allSents": [
+    {
+     "text": "The UK and the European Union: What is the current relationship?.",
+     "entail": 0.0003314880579238611,
+     "contradict": 0.9865867639582141,
+     "sim": 0.6147641075710146
+    }
+   ]
+  },
+  {
+   "support": 0.00014215627096112008,
+   "refute": 0.055538566121817595,
+   "stance": "neutral",
+   "quote": "In particular, don’t suggest that voters’ 2016 decision to leave the European Union should be reversed.Prime Minister Andy Burnham, who marked his 100th day in office on Tuesday, has broken that code of silence and reignited a debate that bitterly divided the country.",
+   "quoteProb": 0.07405142149575679,
+   "read": true,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Idaho Press-Tribune",
+   "title": "Burnham reignites Britain's divisive Brexit debate with his push for closer EU ties",
+   "url": "https://www.idahopress.com/news/world/burnham-reignites-britains-divisive-brexit-debate-with-his-push-for-closer-eu-ties/article_70bcaa60-0567-56ea-a0bd-cbc29b1dafe6.html",
+   "date": "Sat, 17 Jan 2026 08:00:00 GMT",
+   "words": 783,
+   "maxSim": 0.44309150845016904,
+   "allSents": [
+    {
+     "text": "In particular, don’t suggest that voters’ 2016 decision to leave the European Union should be reversed.Prime Minister Andy Burnham, who marked his 100th day in office on Tuesday, has broken that code of silence and reignited a debate that bitterly divided the country.",
+     "entail": 0.0004636165614138578,
+     "contradict": 0.962060425661122,
+     "sim": 0.44309150845016904
+    }
+   ]
+  },
+  {
+   "support": 0.00001946851740972819,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "What is the EU and can you name the following European countries?.",
+   "quoteProb": 0.00002595802321297092,
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "What is the EU and can you name the following European countries?",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5ajRUM3kzSlVlaVFQWmdEdmFwdU9ueUdqdDBVOW91djBSSlViMlVjR2NNNjFpem9fN0hNQ2pqa0c1UTZhX3E3LUViTUUwRVFzRldmZ3VidmxBR3c?oc=5",
+   "date": "Wed, 07 Jan 2026 15:10:50 GMT",
+   "words": 0,
+   "maxSim": 0.3740454062793691,
+   "allSents": [
+    {
+     "text": "What is the EU and can you name the following European countries?.",
+     "entail": 0.00012269914611936182,
+     "contradict": 0.9736252386250988,
+     "sim": 0.3740454062793691
+    }
+   ]
+  },
+  {
+   "support": 0.00005386241283815146,
+   "refute": 0.04333558605174314,
+   "stance": "neutral",
+   "quote": "UK-EU relations: Proposals for customs union and connections with the EU single market.",
+   "quoteProb": 0.057780781402324184,
+   "read": false,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "House of Lords Library",
+   "title": "UK-EU relations: Proposals for customs union and connections with the EU single market",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQTNYZmFweTF4ZjR3YlZ1T3V2Y2loNWliaVNRcTJFbEszV3ZGMDRiS1g2WjlxS3J1bUdkVXFmNGFDREJYWXVJcFduazZJX3pXMDg5SnRrZWNVZkxWVWFudE9xajVnSGxoT0dRWUtCd3hjSkY0Z3F0d01qcG9Lb2FDVUllYnh5V2p2Y0VNMUloelRLTDdrbFNuVnBsMlpKMmE1dzB4RTF2X0ZzQktBbzktTVMzYmtOMVRfbzl5dEF3?oc=5",
+   "date": "Thu, 22 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.43752551758459846,
+   "allSents": [
+    {
+     "text": "UK-EU relations: Proposals for customs union and connections with the EU single market.",
+     "entail": 0.00018277184554016894,
+     "contradict": 0.9890854485194025,
+     "sim": 0.43752551758459846
+    }
+   ]
+  },
+  {
+   "support": 0.00011233127769192161,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "UK will rejoin Erasmus student scheme in 2027.",
+   "quoteProb": 0.00014977503692256214,
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "UK will rejoin Erasmus student scheme in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YeHBwLWxNcGNIRW94OWszd3RXM3l6RTJSenEwYk9qLXdRd2xhdndYWDdnOHItNWtJQlF2N0NGM0l4UjJuakNkSkdNNGtxLWJGMm9RZVZvdDVPZw?oc=5",
+   "date": "Wed, 17 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3849592597456167,
+   "allSents": [
+    {
+     "text": "UK will rejoin Erasmus student scheme in 2027.",
+     "entail": 0.0006170164744826572,
+     "contradict": 0.972619801710048,
+     "sim": 0.3849592597456167
+    }
+   ]
+  },
+  {
+   "support": 0.00002816540965781163,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The UK and EU Are Linking Carbon Markets.",
+   "quoteProb": 0.00003755387954374884,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Energy News Beat",
+   "title": "The UK and EU Are Linking Carbon Markets. The Factory Power Bill Came First",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaTFXS0EwZWZCdzlxNkk0VXJCOXczSTR5MkU4b2hjcVFJQWVLbm85NTUzTk1PWlZkbVBIbE5BalB5aWdtcDlHdTNheVFHWDdLYW1sa1J4ZXlsbTZ2N2d6SEMwaEdqN2xkVEctRkdjVU5QZlZsaDAxUHFjdHU2c3VEVW4tVWplYThxc3drMmUyV1JzUUtqSklJWnMxU0liYkN1ZGdIOENJclBCdFBrSFJ4SlJVVFhyZw?oc=5",
+   "date": "Sun, 22 Nov 2026 03:14:59 GMT",
+   "words": 0,
+   "maxSim": 0.3513626052009093,
+   "allSents": [
+    {
+     "text": "The UK and EU Are Linking Carbon Markets.",
+     "entail": 0.0002559032546908154,
+     "contradict": 0.979616116488273,
+     "sim": 0.3513626052009093
+    }
+   ]
+  },
+  {
+   "support": 0.09619281372506046,
+   "refute": 0.003314151291102585,
+   "stance": "neutral",
+   "quote": "Ministers promised a regulatory bonanza when the UK left the European Union, a chance to outstrip Brussels on environmental ambition.",
+   "quoteProb": 0.12818965476914165,
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Edie",
+   "title": "A decade after Brexit: Has the UK’s environment improved or declined?",
+   "url": "https://www.edie.net/a-decade-after-brexit-has-the-uks-environment-improved-or-declined/",
+   "date": "Tue, 23 Jun 2026 07:00:00 GMT",
+   "words": 106,
+   "maxSim": 0.5507375490932738,
+   "allSents": [
+    {
+     "text": "Ministers promised a regulatory bonanza when the UK left the European Union, a chance to outstrip Brussels on environmental ambition.",
+     "entail": 0.17893761557232654,
+     "contradict": 0.010139860549896426,
+     "sim": 0.5507375490932738
+    },
+    {
+     "text": "A decade after Brexit: Has the UK’s environment improved or declined?",
+     "entail": 0.056637694578697974,
+     "contradict": 0.3397612971936287,
+     "sim": 0.41761075085497856
+    },
+    {
+     "text": "While new domestic frameworks were established, campaigners argue the EU’s accelerated green agenda has left Britain playing catch-up.",
+     "entail": 0.000703567752933116,
+     "contradict": 0.3659640898290534,
+     "sim": 0.4006323942374513
+    }
+   ]
+  },
+  {
+   "support": 0.00004213893073266689,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Cheese, pet passports and youth mobility: what’s in the UK-EU ‘relationship reset’ draft?.",
+   "quoteProb": 0.00005618524097688919,
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Cheese, pet passports and youth mobility: what’s in the UK-EU ‘relationship reset’ draft?",
+   "url": "https://www.theguardian.com/politics/2026/nov/18/uk-eu-relationship-reset-draft-explainer?utm",
+   "date": "Tue, 12 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37208016134722655,
+   "allSents": [
+    {
+     "text": "Cheese, pet passports and youth mobility: what’s in the UK-EU ‘relationship reset’ draft?.",
+     "entail": 0.0002728189556510734,
+     "contradict": 0.9673094714443808,
+     "sim": 0.37208016134722655
+    }
+   ]
+  },
+  {
+   "support": 0.004508933301019104,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Brexit 10 years later: How the UK economy and politics changed, in charts.",
+   "quoteProb": 0.006011911068025472,
+   "read": false,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNBC",
+   "title": "Brexit 10 years later: How the UK economy and politics changed, in charts",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcjBPSVhKdlF6LUVJRkp6M0VSNng3UkNUUHQ0UFF6OGg4YWgyczFXaGNIcW9jaWtSd1M4cmc3TUc0SXVCQldIby1rT2p2ZmJwUkdWZmpFVTI3TzhQWUY2M01OSjFyRE1sYkJMYlVUVWY5UHFpdldENVhlNXF0YXNQa0I3alRZd9IBiwFBVV95cUxQS3hSRnowT2hqTTc4QWRoOC1tR3N5MFRIRHVaUHQxa3dUX3NzUHpJNEdvMjRUdHlneE5JS0xlVHJSY01hRFVZNW9uWEpGTWtFSVFySlRSNHE3YmxNeDNIeUx6U1k2N2NaN0R4Y1Q5bS13X0pwLW9YTWJNcmpZbDhHVHlub3VRR19tNlpr?oc=5",
+   "date": "Tue, 23 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37452329709339066,
+   "allSents": [
+    {
+     "text": "Brexit 10 years later: How the UK economy and politics changed, in charts.",
+     "entail": 0.028235048043728193,
+     "contradict": 0.1592957817763841,
+     "sim": 0.37452329709339066
+    }
+   ]
+  },
+  {
+   "support": 0.00016028405542746108,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "United Kingdom should hold a referendum on whether to rejoin EU.",
+   "quoteProb": 0.00021371207390328143,
+   "read": false,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Daily Nation",
+   "title": "United Kingdom should hold a referendum on whether to rejoin EU",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd1A5YWV4dEhFUlJNUTlFVXhFNDRLY1BSbE52bE9WQWlmaVhMREYzWVI0clR3QlJOTktmMk8tSlZtckdaVnYyLW5tcFI4dnpFNzE4TzRlRWhZQzRZSVp4T245TUl0Y1VndnpHT0tnVTlEeHJrRzJZamNNd2NwQmNrQUdJRDRxdEFGNlFqMTEydll0dmU5dzZ2NXdxcmVmRzRrUkNaTnJyVVJzZFV4bmpITUFpbHdvams3WktfWFlpdko4WXVp?oc=5",
+   "date": "Sun, 22 Nov 2026 21:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41114251152320047,
+   "allSents": [
+    {
+     "text": "United Kingdom should hold a referendum on whether to rejoin EU.",
+     "entail": 0.0006730028396968022,
+     "contradict": 0.9910287617250612,
+     "sim": 0.41114251152320047
+    }
+   ]
+  },
+  {
+   "support": 0.6521942402030602,
+   "refute": 0.0007727812101726941,
+   "stance": "supports",
+   "quote": "That was true for a long time, but to quote the Government of the Netherlands (the closest thing I can find to an official source) [0]:>The United Kingdom (UK) left the European Union (EU) on 31 January 2020.",
+   "quoteProb": 0.8682707680792753,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “A preview of x64 emulation on Windows for ARM”",
+   "url": "https://news.ycombinator.com/item?id=25388188",
+   "date": "2020-12-11T17:24:01Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7710269217963184,
+   "allSents": [
+    {
+     "text": "That was true for a long time, but to quote the Government of the Netherlands (the closest thing I can find to an official source) [0]:>The United Kingdom (UK) left the European Union (EU) on 31 January 2020.",
+     "entail": 0.8682707680792753,
+     "contradict": 0.0010303749468969254,
+     "sim": 0.7710269217963184
+    },
+    {
+     "text": "Brexit has already happened and most of the fallout will be settled by the end of this month.",
+     "entail": 0.03812538442949475,
+     "contradict": 0.012157157029914864,
+     "sim": 0.336396480240385
+    }
+   ]
+  },
+  {
+   "support": 0.008465123705127515,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Fact Check: Britain has not escaped 94,000 new EU laws and rules since Brexit.",
+   "quoteProb": 0.011286831606836687,
+   "read": false,
+   "aid": "A33",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: Britain has not escaped 94,000 new EU laws and rules since Brexit",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVXE4c0xqS0JadnBwc20xY2Y3NnIxQnRFMUtMWG5NY2JnQzVUN3hTb1lwUDZNYU9pREpUVFhHUzhueVJidF9EMDEzb2Z5dFRsM3lXOEtUMGxoa3J5Zl9ka2lxNGRQYkkxeGdXUXM1QTNQbWhLQ0djQkJZLUlHWHVOWG0temNVZnZPbmM5ZGpfbHVQdFJsUTNxVThkNms0Y0RHUGd2OXQxdndXa1k?oc=5",
+   "date": "Wed, 13 Mar 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.33124910964318005,
+   "allSents": [
+    {
+     "text": "Fact Check: Britain has not escaped 94,000 new EU laws and rules since Brexit.",
+     "entail": 0.12641611577099734,
+     "contradict": 0.26647478149387904,
+     "sim": 0.33124910964318005
+    }
+   ]
+  },
+  {
+   "support": 0.0002836542718025794,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The United Kingdom of Great Britain and Northern Ireland, commonly known as the United Kingdom (UK) or Britain, is a country in Northwestern Europe, off the coast of the continental mainland.",
+   "quoteProb": 0.0003000517155160436,
+   "read": true,
+   "aid": "A19",
+   "kind": "reference",
+   "credibility": "high",
+   "outlet": "Wikipedia",
+   "title": "United Kingdom",
+   "url": "https://en.wikipedia.org/wiki/United_Kingdom",
+   "date": "",
+   "words": 243,
+   "maxSim": 0.40228617099542807,
+   "allSents": [
+    {
+     "text": "The United Kingdom of Great Britain and Northern Ireland, commonly known as the United Kingdom (UK) or Britain, is a country in Northwestern Europe, off the coast of the continental mainland.",
+     "entail": 0.0010267086880719123,
+     "contradict": 0.8503225787935235,
+     "sim": 0.40228617099542807
+    },
+    {
+     "text": "United Kingdom",
+     "entail": 0.0025202402390515147,
+     "contradict": 0.12808782143525022,
+     "sim": 0.3325610542837174
+    }
+   ]
+  },
+  {
+   "support": 0.30193580977706985,
+   "refute": 0.00402422375087692,
+   "stance": "neutral",
+   "quote": "Photo credit: APA decade has passed since the United Kingdom voted to leave the European Union, a decision that continues to define political loyalties and the end of deep ties within the region.",
+   "quoteProb": 0.38549918040434383,
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Ten years after Brexit vote, Britain is still wrestling with the fallout",
+   "url": "https://timesofindia.indiatimes.com/world/uk/ten-years-after-brexit-vote-britain-is-still-wrestling-with-the-fallout/articleshow/131890774.cms",
+   "date": "Sun, 21 Jun 2026 07:00:00 GMT",
+   "words": 770,
+   "maxSim": 0.495980687291715,
+   "allSents": [
+    {
+     "text": "Photo credit: APA decade has passed since the United Kingdom voted to leave the European Union, a decision that continues to define political loyalties and the end of deep ties within the region.",
+     "entail": 0.6884592303765443,
+     "contradict": 0.019866713802041355,
+     "sim": 0.495980687291715
+    },
+    {
+     "text": "A decade later, that revival hasn't materialized, though the pandemic, the war in Ukraine, and more recently, the conflict between the US, Israel, and Iran have all complicated the picture, as reported by AP.Businesses still report friction in trading with the European neighbours, the EU, which remains the UK's largest trading partner by far.",
+     "entail": 0.00039848052226049683,
+     "contradict": 0.5145234065055156,
+     "sim": 0.4205842470731764
+    },
+    {
+     "text": "Despite the decisive vote, untangling the UK from the EU took nearly five years to finalize.The push for Brexit grew out of public anger toward both Brussels and the lingering effects of the 2008 financial crash.",
+     "entail": 0.0004416555468828585,
+     "contradict": 0.40586255121595,
+     "sim": 0.40752983366298084
+    },
+    {
+     "text": "Ten years after Brexit vote, Britain is still wrestling with the fallout",
+     "entail": 0.1670989006014837,
+     "contradict": 0.08227819073320083,
+     "sim": 0.4073375958715163
+    },
+    {
+     "text": "He has been careful to stress that he isn't pushing for EU membership, framing it as a matter of respecting the original referendum result.\"I am not proposing that the UK considers rejoining the EU,\" Burnham said.",
+     "entail": 0.00911291101383608,
+     "contradict": 0.004344131815418201,
+     "sim": 0.3750745827226412
+    },
+    {
+     "text": "Promised trade agreements, particularly with the United States, never came through.Economists estimate the UK economy is somewhere between 4% and 8% smaller than it would have been had the country stayed in the EU, a gap that translates into lower living standards and less funding for public services like the National Health Service.",
+     "entail": 0.06436542830496479,
+     "contradict": 0.01074832881936225,
+     "sim": 0.3478176423562074
+    }
+   ]
+  },
+  {
+   "support": 0.0451334649768586,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "After Brexit: British-European disagreements over future of common trade.",
+   "quoteProb": 0.06017795330247813,
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "سانا",
+   "title": "After Brexit: British-European disagreements over future of common trade",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VUjhXc1d3ODgyMF9QSkU5NmhqOS1Zb3JuUEUxU3JDWU1qYzZ5SmpJajY4OUlxTk05bGNWNkJEcG1YUFpqZDN1Tzg5eGc?oc=5",
+   "date": "Sat, 23 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4155751352024491,
+   "allSents": [
+    {
+     "text": "After Brexit: British-European disagreements over future of common trade.",
+     "entail": 0.182238883986363,
+     "contradict": 0.11851114052156221,
+     "sim": 0.4155751352024491
+    }
+   ]
+  },
+  {
+   "support": 0.060540223872589095,
+   "refute": 0.8494807114353813,
+   "stance": "refutes",
+   "quote": "Britain officially leaves the European Union on Friday after a debilitating political period that has bitterly divided the nation since the 2016 Brexit referendum.",
+   "quoteProb": 0.9422651537552036,
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Brexit at 10: Why Britain is still divided over leaving European Union",
+   "url": "https://timesofindia.indiatimes.com/business/international-business/brexit-at-10-why-britain-is-still-divided-over-leaving-european-union/articleshow/131892528.cms",
+   "date": "Sat, 13 Jun 2026 07:00:00 GMT",
+   "words": 631,
+   "maxSim": 0.7043423610120991,
+   "allSents": [
+    {
+     "text": "Britain officially leaves the European Union on Friday after a debilitating political period that has bitterly divided the nation since the 2016 Brexit referendum.",
+     "entail": 0.0003144205040748331,
+     "contradict": 0.9941520676707495,
+     "sim": 0.7043423610120991
+    },
+    {
+     "text": "(AP/PTI)Ten years after Britain voted to leave the European Union, the debate over Brexit remains as intense as ever with questions over economic growth, immigration and Britain's global standing continuing to divide the country.On June 23, 2016, 52% of voters backed leaving the EU, triggering the biggest political and economic shift in Britain since World War II, according to AP.",
+     "entail": 0.000321668809672742,
+     "contradict": 0.015929150319553016,
+     "sim": 0.5965484233550851
+    },
+    {
+     "text": "Brexit at 10: Why Britain is still divided over leaving European Union",
+     "entail": 0.0010825115031131243,
+     "contradict": 0.9803225291095392,
+     "sim": 0.5947773923939162
+    },
+    {
+     "text": "Glasgow: Brexit supporters celebrate at George Square in Glasgow, England, as Britain left the European Union on Friday, Jan.",
+     "entail": 0.17246300609704457,
+     "contradict": 0.014568619795718446,
+     "sim": 0.4631986967608732
+    },
+    {
+     "text": "Prime Minister Keir Starmer's Labour government has also struggled to win over voters, while support for Reform UK, led by Brexit campaigner Nigel Farage, has surged.At the same time, public opinion appears to be shifting.According to Ipsos surveys, 52% of Britons would support rejoining the EU, while 33% oppose the idea.",
+     "entail": 0.0019767959624418545,
+     "contradict": 0.03972012999509032,
+     "sim": 0.35186540182372295
+    }
+   ]
+  },
+  {
+   "support": 0.27843199352752623,
+   "refute": 0.00678420164803275,
+   "stance": "neutral",
+   "quote": "Britain left the EU 10 years ago. Its politics has been an unruly mess.",
+   "quoteProb": 0.37124265803670164,
+   "read": false,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NPR",
+   "title": "Britain left the EU 10 years ago. Its politics has been an unruly mess",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uS2h5ejFETXl3MF94ZUFoZlFPanA5VlJpRmlDQXNzZmtEZXllMndtb3VpRm0tUEdDbTV4ejFieU5NV1oxaVJrWlFSckE1VEdzVlJFcUd6dnhhREhoX21IaUhnSS1xZnpRVjVRVmtwSF8wOWst?oc=5",
+   "date": "Tue, 23 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.576515872377158,
+   "allSents": [
+    {
+     "text": "Britain left the EU 10 years ago. Its politics has been an unruly mess.",
+     "entail": 0.4699004407805526,
+     "contradict": 0.01733805407718595,
+     "sim": 0.576515872377158
+    }
+   ]
+  },
+  {
+   "support": 0.0019410361810969848,
+   "refute": 0.08771539413326226,
+   "stance": "neutral",
+   "quote": "Britain is set to rejoin the Erasmus student exchange scheme, six years after ditching the programme as part of the deal to leave the European Union.",
+   "quoteProb": 0.11695385884434968,
+   "read": false,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL.co.uk",
+   "title": "UK to rejoin EU student exchange scheme in 2027 as part of Starmer’s Brexit reset",
+   "url": "https://www.aol.co.uk/articles/uk-set-rejoin-eu-erasmus-212522277.html",
+   "date": "Thu, 16 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4630062128823943,
+   "allSents": [
+    {
+     "text": "Britain is set to rejoin the Erasmus student exchange scheme, six years after ditching the programme as part of the deal to leave the European Union.",
+     "entail": 0.005484454743598365,
+     "contradict": 0.8158392776702343,
+     "sim": 0.4630062128823943
+    },
+    {
+     "text": "UK to rejoin EU student exchange scheme in 2027 as part of Starmer’s Brexit reset.",
+     "entail": 0.00034737856042216204,
+     "contradict": 0.9820736666917748,
+     "sim": 0.4020502274410382
+    }
+   ]
+  },
+  {
+   "support": 0.0003045853012526422,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Prime Minister Andy Burnham has said he would lay out options the country had in terms of its long-term future with the bloc, in the coming weeks, as he argued that Britain’s exit from the European Union (‘Brexit’) in 2016 had caused more harm than good.",
+   "quoteProb": 0.00040611373500352294,
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Burnham questions Brexit, says Britain should consider options for EU ties",
+   "url": "https://www.thehindu.com/news/international/burnham-questions-brexit-says-britain-should-consider-options-for-eu-ties/article71525224.ece",
+   "date": "Wed, 30 Sep 2026 07:00:00 GMT",
+   "words": 218,
+   "maxSim": 0.39661210364284377,
+   "allSents": [
+    {
+     "text": "Prime Minister Andy Burnham has said he would lay out options the country had in terms of its long-term future with the bloc, in the coming weeks, as he argued that Britain’s exit from the European Union (‘Brexit’) in 2016 had caused more harm than good.",
+     "entail": 0.0014712422345827011,
+     "contradict": 0.36511092655201877,
+     "sim": 0.39661210364284377
+    }
+   ]
+  },
+  {
+   "support": 0.00012071531857439625,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The United Kingdom may rejoin the EU – Andy Burnham’s government has begun negotiations with Brussels.",
+   "quoteProb": 0.000160953758099195,
+   "read": false,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Українські Національні Новини (УНН)",
+   "title": "The United Kingdom may rejoin the EU – Andy Burnham’s government has begun negotiations with Brussels",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTNDTExLa0E2cDhiMHZmTFhwT3hpLVhlM0JIT01FQ2NSMzFzV05WaUwzdktXeHZicnhSZzMxMWZQNVFKUlZYNkFhTmZCa01vXzhZTVZyNzRqamphWVRIU2VVN3V1R3lmNzBnVlpuMTI2VWVkNnZCUG5BZS1Xc0tXYXBaOTdhcHNGV0FlLUlZZU9BSHM2VlgwTmx6YmU0TlFKcHg3QThMa1FQR0JwdDhRMkNYSkJXQ1JYbkxUZlpB0gG8AUFVX3lxTE5MNkhRMWJPMkhJMFRkZWpxd3B2RXRTTlVVdE1WVWRTZWw1bmpCR0d3aFZYc2NOandjNmxhdms2V1pWT2lFc2Yxb3huNDBiRDRiZ3VqSldBQ3owRlVYb0FMekc4UUJlN2ZESDI5S1VCQ3QxbHMtT3Etam16Y0RJVWlyU3dtQ3Noc0hlelU4eHQ4aWx5X2lhXzAyMGo5VmxhU1VaX3hxZDdINzdhZ0VwUS1iUW9DMGM0cEZlOFFp?oc=5",
+   "date": "Mon, 26 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41979094279209056,
+   "allSents": [
+    {
+     "text": "The United Kingdom may rejoin the EU – Andy Burnham’s government has begun negotiations with Brussels.",
+     "entail": 0.0004702677349529784,
+     "contradict": 0.9861749786948462,
+     "sim": 0.41979094279209056
+    }
+   ]
+  },
+  {
+   "support": 0.005617957831400734,
+   "refute": 0.02820981304851282,
+   "stance": "neutral",
+   "quote": "After Brexit, European Union signals that the United Kingdom could return without adopting the euro.",
+   "quoteProb": 0.037613084064683756,
+   "read": false,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Italianismo",
+   "title": "After Brexit, European Union signals that the United Kingdom could return without adopting the euro",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWXh6dDcyLUlQejFFMml6ekstTEo5UTVyUW1BQ1plcV9YN01nQ29aaGxEaWxVVnRraHllaU1kZjVxbTV5SnQyelUtejhDZ3JZemRoWm1lMFN5S19FT05kUjFOUjZfbEJ0djc0YUVOYXp2Q21iVW5mbUxfTFB0OVhEYXhScG1lV1E3eE1lX2Eyb1k?oc=5",
+   "date": "Tue, 03 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5551909031257096,
+   "allSents": [
+    {
+     "text": "After Brexit, European Union signals that the United Kingdom could return without adopting the euro.",
+     "entail": 0.010273538839126224,
+     "contradict": 0.08346660136527508,
+     "sim": 0.5551909031257096
+    }
+   ]
+  },
+  {
+   "support": 0.026062936394404972,
+   "refute": 0.04059782724894756,
+   "stance": "neutral",
+   "quote": "“What the EU will be looking for, I think, is a UK that has a stable and durable national consensus.",
+   "quoteProb": 0.041778420382374025,
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL.co.uk",
+   "title": "A decade after the Brexit vote, Europe has moved on even if Britain hasn’t",
+   "url": "https://www.aol.co.uk/articles/decade-brexit-vote-europe-moved-143047000.html",
+   "date": "Thu, 18 Jun 2026 07:00:00 GMT",
+   "words": 898,
+   "maxSim": 0.46590310011238795,
+   "allSents": [
+    {
+     "text": "A decade after the Brexit vote, Europe has moved on even if Britain hasn’t",
+     "entail": 0.06830942687559882,
+     "contradict": 0.24218003418902712,
+     "sim": 0.46590310011238795
+    },
+    {
+     "text": "For the EU, by contrast, Brexit is a historical episode viewed with detachment.Jonathan Faull, the former head of the European Commission’s UK taskforce, said the EU has got used to Brexit.",
+     "entail": 0.015099304527231098,
+     "contradict": 0.09544853982123606,
+     "sim": 0.4648999058857055
+    },
+    {
+     "text": "During its 47 years inside the European project, the UK was often a sceptical voice on deeper EU integration, negotiating opt outs or seeking to block decisions perceived as too federalist.A decade later Britain is heading for its seventh prime minister in 10 years, while its relationship with the EU remains contested.",
+     "entail": 0.0003131980258140898,
+     "contradict": 0.07240761171415472,
+     "sim": 0.4600093144499514
+    },
+    {
+     "text": "Britain’s most-likely next prime minister, Andy Burnham, has said he sees a “long-term case” for rejoining, but would not be advocating for it immediately.The former president of the European Council, Charles Michel, told the Guardian this month he expected the EU would react with “a positive spirit” if the UK ever requested to rejoin.",
+     "entail": 0.0008604820014080048,
+     "contradict": 0.13666878259880497,
+     "sim": 0.44676377134658907
+    },
+    {
+     "text": "“What the EU will be looking for, I think, is a UK that has a stable and durable national consensus.",
+     "entail": 0.00046986988933440916,
+     "contradict": 0.9097855448963411,
+     "sim": 0.43377635222390815
+    },
+    {
+     "text": "The EU would need to see a durable national consensus that the UK has really changed its mind.”Riekeles, now an associate director at the European Policy Centre, said Starmer’s departure “raises the question of stability” in the UK system.",
+     "entail": 0.014781017096763592,
+     "contradict": 0.01321841311101806,
+     "sim": 0.4287528374110343
+    },
+    {
+     "text": "Two-thirds of EU citizens would also support Britain rejoining the bloc: a poll for the European Council on Foreign Relations found 66% of respondents across 15 countries either “strongly supported” or “tended to support” UK membership.",
+     "entail": 0.0016266647063890932,
+     "contradict": 0.09055286714418068,
+     "sim": 0.40440841887541634
+    }
+   ]
+  },
+  {
+   "support": 0.0006898539340889264,
+   "refute": 0.022668150082134887,
+   "stance": "neutral",
+   "quote": "Farage, today: Burnham \"had no mandate to do what he did whatsoever\" with the EU.Farage, last week: \"I am part of that 73%\", the Britons who want to be closer to Europe.The deal left free movement, the single market and the customs union off the table, the very things Labour's 2024 manifesto ruled out.#Brexit #UK #Farage",
+   "quoteProb": 0.030224200109513183,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@AutokratDaily: Farage, today: Burnham \"had no mandate to do what he did whatsoever\" with the EU.Farage, …",
+   "url": "https://mastodon.social/@AutokratDaily/117671003668346484",
+   "date": "2026-11-24T10:43:43.748Z",
+   "score": 3,
+   "words": 0,
+   "maxSim": 0.44152080728542675,
+   "allSents": [
+    {
+     "text": "Farage, today: Burnham \"had no mandate to do what he did whatsoever\" with the EU.Farage, last week: \"I am part of that 73%\", the Britons who want to be closer to Europe.The deal left free movement, the single market and the customs union off the table, the very things Labour's 2024 manifesto ruled out.#Brexit #UK #Farage",
+     "entail": 0.002274802144527597,
+     "contradict": 0.4213252743076244,
+     "sim": 0.44152080728542675
+    }
+   ]
+  },
+  {
+   "support": 0.00020219282712870645,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@guardianfeeds@rssfeed.media: Burnham: I won’t listen to ex-Tory PMs who left UK with ‘bad Brexit deal’By Jessica Elgot….",
+   "quoteProb": 0.0002695904361716086,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@guardianfeeds@rssfeed.media: Burnham: I won’t listen to ex-Tory PMs who left UK with ‘bad Brexit deal’By Jessica Elgot…",
+   "url": "https://rssfeed.media/@guardianfeeds/117666783886064211",
+   "date": "2026-11-23T16:50:34.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.3422614638925749,
+   "allSents": [
+    {
+     "text": "@guardianfeeds@rssfeed.media: Burnham: I won’t listen to ex-Tory PMs who left UK with ‘bad Brexit deal’By Jessica Elgot….",
+     "entail": 0.002232687748344679,
+     "contradict": 0.6871290581076165,
+     "sim": 0.3422614638925749
+    }
+   ]
+  },
+  {
+   "support": 0.0001464101545752932,
+   "refute": 0.32980237859218414,
+   "stance": "neutral",
+   "quote": "'Get In' Campaign Calls For UK To Rejoin European Union.",
+   "quoteProb": 0.4397365047895789,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/worldnews",
+   "title": "'Get In' Campaign Calls For UK To Rejoin European Union",
+   "url": "https://www.reddit.com/r/worldnews/comments/1y3eb84/get_in_campaign_calls_for_uk_to_rejoin_european/",
+   "date": "2026-11-23T09:50:03.000Z",
+   "score": 2253,
+   "numComments": 210,
+   "words": 0,
+   "maxSim": 0.5557094649713723,
+   "allSents": [
+    {
+     "text": "'Get In' Campaign Calls For UK To Rejoin European Union.",
+     "entail": 0.000267196753195869,
+     "contradict": 0.9720836454900339,
+     "sim": 0.5557094649713723
+    }
+   ]
+  }
+ ]
+}

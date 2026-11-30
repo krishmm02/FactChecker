@@ -1,0 +1,2131 @@
+{
+ "id": "T001",
+ "claim": "Did Rishi Sunak become UK prime minister in October 2022?",
+ "label": true,
+ "cat": "politics",
+ "type": "event",
+ "region": "GB",
+ "ms": 49259,
+ "verdict": "MOSTLY_TRUE",
+ "truth_score": 68,
+ "confidence": 54,
+ "counts": {
+  "read": 28,
+  "words": 21501,
+  "sentences": 160,
+  "supports": 9,
+  "refutes": 4,
+  "neutral": 32
+ },
+ "statement": "Rishi Sunak became UK prime minister in October 2022",
+ "units": [
+  {
+   "support": 0.3560576759258459,
+   "refute": 0.00018540427755052685,
+   "stance": "neutral",
+   "quote": "Sterling see-sawed after Sunak, the country’s former chancellor, was appointed leader of Britain’s Conservative Party, clearing the way for him to become the next prime minister.",
+   "quoteProb": 0.4747435679011279,
+   "supQuote": "Sterling see-sawed after Sunak, the country’s former chancellor, was appointed leader of Britain’s Conservative Party, clearing the way for him to become the next prime minister.",
+   "refQuote": "Sterling see-sawed after Sunak, the country’s former chancellor, was appointed leader of Britain’s Conservative Party, clearing the way for him to become the next prime minister.",
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Asahi Shimbun",
+   "title": "BOJ likely spent more than 5 trillion yen in Oct. 21 intervention",
+   "url": "https://www.asahi.com/ajw/articles/14751349",
+   "date": "Tue, 25 Oct 2022 03:10:00 GMT",
+   "words": 972,
+   "maxSim": 0.5004309566297496,
+   "allSents": [
+    {
+     "text": "Sterling see-sawed after Sunak, the country’s former chancellor, was appointed leader of Britain’s Conservative Party, clearing the way for him to become the next prime minister.",
+     "entail": 0.8290148964979391,
+     "contradict": 0.0009220543199753514,
+     "sim": 0.5004309566297496
+    }
+   ]
+  },
+  {
+   "support": 0.2066243078204433,
+   "refute": 0.09389898691754986,
+   "stance": "neutral",
+   "quote": "Sunak, who served as prime minister from October 2022 to July 2024, supported Brexit in the 2016 referendum.",
+   "quoteProb": 0.2529537717807692,
+   "supQuote": "Sunak, who served as prime minister from October 2022 to July 2024, supported Brexit in the 2016 referendum.",
+   "refQuote": "Rishi Sunak declared Conservative leader after rivals withdraw Burnham has ruled out major changes to the UK-EU relationship before the next general election, vowing to stick to the so-called “red lines” set out in Labour’s 2024 manifesto.",
+   "read": true,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Politics.co.uk",
+   "title": "Rishi Sunak warns Burnham against reopening ‘divisive’ Brexit debate",
+   "url": "https://www.politics.co.uk/2026/11/rishi-sunak-warns-burnham-against-reopening-divisive-brexit-debate/",
+   "date": "Sun, 22 Nov 2026 22:00:00 GMT",
+   "words": 729,
+   "maxSim": 0.6708338585219905,
+   "allSents": [
+    {
+     "text": "Sunak, who served as prime minister from October 2022 to July 2024, supported Brexit in the 2016 referendum.",
+     "entail": 0.2529537717807692,
+     "contradict": 0.0012566662597267813,
+     "sim": 0.6708338585219905
+    },
+    {
+     "text": "Rishi Sunak has warned the prime minister against reopening a “divisive” debate about Britain rejoining the European Union.",
+     "entail": 0.020913888615813073,
+     "contradict": 0.18571820398551633,
+     "sim": 0.5312615927818135
+    },
+    {
+     "text": "Rishi Sunak declared Conservative leader after rivals withdraw Burnham has ruled out major changes to the UK-EU relationship before the next general election, vowing to stick to the so-called “red lines” set out in Labour’s 2024 manifesto.",
+     "entail": 0.001902600479337695,
+     "contradict": 0.6043231117598368,
+     "sim": 0.4707540195669483
+    },
+    {
+     "text": "Sunak is the latest former prime minister to warn Burnham not to rejoin the EU.",
+     "entail": 0.018870193906589654,
+     "contradict": 0.6586823455024026,
+     "sim": 0.45072087086196616
+    },
+    {
+     "text": "Asked whether the UK could be back in the EU, Sunak suggested he did not see that happening.",
+     "entail": 0.0006683475189633516,
+     "contradict": 0.564108423611042,
+     "sim": 0.37157405872079063
+    },
+    {
+     "text": "Rishi Sunak warns Burnham against reopening ‘divisive’ Brexit debate",
+     "entail": 0.00303840933718374,
+     "contradict": 0.14315902008822898,
+     "sim": 0.3611037221979719
+    },
+    {
+     "text": "A notable achievement of Sunak’s tenure in Downing Street was the Windsor framework, which he negotiated to address post-Brexit issues in Northern Ireland.",
+     "entail": 0.4348592392765647,
+     "contradict": 0.028505102750562762,
+     "sim": 0.35443731773572257
+    }
+   ]
+  },
+  {
+   "support": 0.9596882205197623,
+   "refute": 0.5653564290131138,
+   "stance": "supports",
+   "quote": "Recap of this afternoon's eventspublished at 16:32 BST 24 October 2022 Image source, PA MediaIn the last half an hour, we heard from Rishi Sunak - the UK's next prime minister.",
+   "quoteProb": 0.974171197365512,
+   "supQuote": "Recap of this afternoon's eventspublished at 16:32 BST 24 October 2022 Image source, PA MediaIn the last half an hour, we heard from Rishi Sunak - the UK's next prime minister.",
+   "refQuote": "In pictures: Sunak's political lifepublished at 17:57 BST 24 October 2022 Image source, AFPImage caption, Rishi Sunak first rose to prominence when he was appointed to former Prime Minister Boris Johnson's cabinet in 2019.",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Sunak warns of economic challenge as he prepares to become PM",
+   "url": "https://www.bbc.co.uk/news/live/uk-politics-63327087?pinned_post_locator=urn%3Aasset%3A8c7664b3-4e6c-492d-921e-afd114a6228a&pinned_post_asset_id=6356536592171f0e39be952f&pinned_post_type=share&page=2",
+   "date": "Sat, 22 Oct 2022 19:32:00 GMT",
+   "words": 2795,
+   "maxSim": 0.7303231854663352,
+   "allSents": [
+    {
+     "text": "In pictures: Sunak's political lifepublished at 17:57 BST 24 October 2022 Image source, AFPImage caption, Rishi Sunak first rose to prominence when he was appointed to former Prime Minister Boris Johnson's cabinet in 2019.",
+     "entail": 0.04154204259646772,
+     "contradict": 0.7435707098646218,
+     "sim": 0.7303231854663352
+    },
+    {
+     "text": "Recap of this afternoon's eventspublished at 16:32 BST 24 October 2022 Image source, PA MediaIn the last half an hour, we heard from Rishi Sunak - the UK's next prime minister.",
+     "entail": 0.974171197365512,
+     "contradict": 0.0020036053314251654,
+     "sim": 0.7157633607328254
+    },
+    {
+     "text": "WATCH: 'I will serve with integrity and humility' - Sunak's speech in fullpublished at 16:35 BST 24 October 2022 Media caption, WATCH: Rishi Sunak makes first public address since winning Tory leadership contestA short while ago, Rishi Sunak gave a short speech - his first as the new Conservative leader and the next prime minister of the UK.He paid tribute to his predecessor Liz Truss, and said the country faced a \"profound economic challenge\".",
+     "entail": 0.8768634447644678,
+     "contradict": 0.005242330942581049,
+     "sim": 0.6500972318236891
+    },
+    {
+     "text": "Indian PM Modi congratulates Sunakpublished at 18:16 BST 24 October 2022 Image source, PIB HANDOUT/EPA-EFE/REX/ShutterstockIndian Prime Minister Narendra Modi has sent his \"warmest congratulations\" to Rishi Sunak following the news of his victory in the Tory leadership contest.",
+     "entail": 0.01621369101667099,
+     "contradict": 0.0035695268207661572,
+     "sim": 0.6453677772110936
+    },
+    {
+     "text": "Sturgeon congratulates Sunak but says Scotland would never have voted for himpublished at 16:59 BST 24 October 2022 Scotland's first minister earlier tweeted her congratulations, external to Rishi Sunak.Nicola Sturgeon pledges to build a \"constructive working relationship\" with the new PM.She says the fact he will become the first British Asian to become PM is a genuinely significant moment.",
+     "entail": 0.5780546308673022,
+     "contradict": 0.04188594425106311,
+     "sim": 0.6399801413655156
+    },
+    {
+     "text": "Your views: 'I'm no Tory but I'm relieved'published at 17:17 BST 24 October 2022 Many of you have been sending in comments reacting to the news that Rishi Sunak will be the next UK prime minister.",
+     "entail": 0.9448733851963746,
+     "contradict": 0.004005030316394735,
+     "sim": 0.639393358431015
+    },
+    {
+     "text": "LISTEN: Economy is the priority - Kuenssberg on Sunakpublished at 16:55 BST 24 October 2022 Unsurprisingly, there's been a lot of reaction to the news former chancellor Rishi Sunak is set to replace Liz Truss as prime minister of the UK from as early as tomorrow.",
+     "entail": 0.9311637027710925,
+     "contradict": 0.015092893419440577,
+     "sim": 0.6145849702482412
+    }
+   ]
+  },
+  {
+   "support": 0.06687785990664313,
+   "refute": 0.2626985683052535,
+   "stance": "neutral",
+   "quote": "Keir Starmer To Become UK Prime Minister As Labour Wins Big Over Rishi Sunak's Conservatives — Mohamed El-Erian Shares Two Key Takeaways.",
+   "quoteProb": 0.2637470067262656,
+   "supQuote": "General Elections over the outgoing Prime Minister Rishi Sunak-led Conservative Party.",
+   "refQuote": "Keir Starmer To Become UK Prime Minister As Labour Wins Big Over Rishi Sunak's Conservatives — Mohamed El-Erian Shares Two Key Takeaways.",
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Benzinga.com",
+   "title": "Keir Starmer To Become UK Prime Minister As Labour Wins Big Over Rishi Sunak's Conservatives — Mohamed El-Erian Shares Two Key Takeaways",
+   "url": "https://www.benzinga.com/news/24/07/39640147/keir-starmer-to-become-uk-prime-minister-as-labour-wins-big-over-rishi-sunaks-conservatives-mohamed",
+   "date": "Thu, 04 Jul 2024 20:39:00 GMT",
+   "words": 0,
+   "maxSim": 0.5623440061952176,
+   "allSents": [
+    {
+     "text": "General Elections over the outgoing Prime Minister Rishi Sunak-led Conservative Party.",
+     "entail": 0.11882935787890933,
+     "contradict": 0.5470267276718056,
+     "sim": 0.5623440061952176
+    },
+    {
+     "text": "Keir Starmer To Become UK Prime Minister As Labour Wins Big Over Rishi Sunak's Conservatives — Mohamed El-Erian Shares Two Key Takeaways.",
+     "entail": 0.0005288917318011406,
+     "contradict": 0.972590076457652,
+     "sim": 0.5013540091896309
+    }
+   ]
+  },
+  {
+   "support": 0.01916506395324224,
+   "refute": 0.173909974598452,
+   "stance": "neutral",
+   "quote": "Sky's political correspondent Ali Fortescue spends the day with Rishi Sunak to discover what is next in store for the former prime minister.",
+   "quoteProb": 0.23175145814790257,
+   "supQuote": "Sky's political correspondent Ali Fortescue spends the day with Rishi Sunak to discover what is next in store for the former prime minister.",
+   "refQuote": "Sky's political correspondent Ali Fortescue spends the day with Rishi Sunak to discover what is next in store for the former prime minister.",
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sky News",
+   "title": "'I don't think the country saw the best side of me': Rishi Sunak on what's next for him",
+   "url": "https://news.sky.com/video/its-about-experience-rishi-sunak-on-why-he-feels-more-at-ease-now-13615003",
+   "date": "Sun, 08 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.538506913358342,
+   "allSents": [
+    {
+     "text": "Sky's political correspondent Ali Fortescue spends the day with Rishi Sunak to discover what is next in store for the former prime minister.",
+     "entail": 0.03657310659025847,
+     "contradict": 0.5866783251213309,
+     "sim": 0.538506913358342
+    },
+    {
+     "text": "'I don't think the country saw the best side of me': Rishi Sunak on what's next for him.",
+     "entail": 0.004810456222466743,
+     "contradict": 0.0065440329773496075,
+     "sim": 0.43767368615506874
+    }
+   ]
+  },
+  {
+   "support": 0.04234453997163366,
+   "refute": 0.5494427700575887,
+   "stance": "refutes",
+   "quote": "Former UK Prime Minister Rishi Sunak meets PM at Bloomberg New Economy Forum.",
+   "quoteProb": 0.7325903600767849,
+   "supQuote": "Former UK Prime Minister Rishi Sunak meets PM at Bloomberg New Economy Forum.",
+   "refQuote": "Former UK Prime Minister Rishi Sunak meets PM at Bloomberg New Economy Forum.",
+   "read": false,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "PM India",
+   "title": "Former UK Prime Minister Rishi Sunak meets PM at Bloomberg New Economy Forum",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeEhMUmlJZzNSUV94UjBBVndKajlrcGU0V0VNdVNJOWhpN3pxZjlRZXl6N3BEUy1LMm0xbE0tUlNyRHBvQXNkdXVZN2YxbEVoRDBiX2R6eGUtbWRGOEcwUkFNemdSaGdjUVBZMTFiaHoteTNkTlg5TzBxWEdMM1V1THpYbFhsSUVHTDFfWGhvWnNYb2ZibE5XTjdjQnpVbTQ1bE9tRi1jTWVETEhPMzlUWE00aEgzSGROc3JDUw?oc=5",
+   "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6738470409871982,
+   "allSents": [
+    {
+     "text": "Former UK Prime Minister Rishi Sunak meets PM at Bloomberg New Economy Forum.",
+     "entail": 0.056459386628844886,
+     "contradict": 0.8657855816177077,
+     "sim": 0.6738470409871982
+    }
+   ]
+  },
+  {
+   "support": 0.01044271517077056,
+   "refute": 0.047329381403899536,
+   "stance": "neutral",
+   "quote": "Rishi Sunak has warned the prime minister against reopening a “divisive” debate about Britain rejoining the European Union.",
+   "quoteProb": 0.06310584187186605,
+   "supQuote": "Rishi Sunak has warned the prime minister against reopening a “divisive” debate about Britain rejoining the European Union.",
+   "refQuote": "Rishi Sunak has warned the prime minister against reopening a “divisive” debate about Britain rejoining the European Union.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Politics.co.uk",
+   "title": "Rishi Sunak warns Burnham against reopening ‘divisive’ Brexit debate",
+   "url": "https://www.politics.co.uk/2026/11/rishi-sunak-warns-burnham-against-reopening-divisive-brexit-debate/",
+   "date": "Mon, 23 Nov 2026 08:32:00 GMT",
+   "words": 0,
+   "maxSim": 0.5312615927818135,
+   "allSents": [
+    {
+     "text": "Rishi Sunak has warned the prime minister against reopening a “divisive” debate about Britain rejoining the European Union.",
+     "entail": 0.020913888615813073,
+     "contradict": 0.17015532573477898,
+     "sim": 0.5312615927818135
+    },
+    {
+     "text": "Rishi Sunak warns Burnham against reopening ‘divisive’ Brexit debate.",
+     "entail": 0.00228372656778823,
+     "contradict": 0.560346867251228,
+     "sim": 0.34819476331716537
+    }
+   ]
+  },
+  {
+   "support": 0.024435476895152318,
+   "refute": 0.03540524510492302,
+   "stance": "neutral",
+   "quote": "Rishi Sunak DID plot to oust Boris Johnson as prime minister, new book claims.",
+   "quoteProb": 0.047206993473230686,
+   "supQuote": "Rishi Sunak DID plot to oust Boris Johnson as prime minister, new book claims.",
+   "refQuote": "Rishi Sunak DID plot to oust Boris Johnson as prime minister, new book claims.",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Independent",
+   "title": "Rishi Sunak DID plot to oust Boris Johnson as prime minister, new book claims",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ2N4S0tzWWlvcmJNVnJuanhJMC11QnRpMTdPdzdIa3RtZ1RyeDVXT3l6Qzk0U3pUdUE2MGFkMk53R1VNbklpR2lnWi1EUy1Scy1vLVN1SF9pUzUxU1lJM05QaFBRVzBkUFBVb3g1YU5KZjB2cklyMXU1LW5pc0JSQW1sRTBJMFRrZkRGd0ZRcmNGNzlDUjhSaW9rRmx5cU5VVTIybU54S1ZITW5wUzYtMTVUM0dSWUpONkxoTndB?oc=5",
+   "date": "Wed, 26 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5581419385707976,
+   "allSents": [
+    {
+     "text": "Rishi Sunak DID plot to oust Boris Johnson as prime minister, new book claims.",
+     "entail": 0.04417423458661929,
+     "contradict": 0.10251845448593541,
+     "sim": 0.5581419385707976
+    }
+   ]
+  },
+  {
+   "support": 0.0069333130541159305,
+   "refute": 0.5518998283195841,
+   "stance": "refutes",
+   "quote": "Former UK Prime Minister Rishi Sunak meets Prime Minister Shri Narendra Modi at Bloomberg New Economy Forum.",
+   "quoteProb": 0.7358664377594454,
+   "supQuote": "Former UK Prime Minister Rishi Sunak meets Prime Minister Shri Narendra Modi at Bloomberg New Economy Forum.",
+   "refQuote": "Former UK Prime Minister Rishi Sunak meets Prime Minister Shri Narendra Modi at Bloomberg New Economy Forum.",
+   "read": false,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NarendraModi.in",
+   "title": "Former UK Prime Minister Rishi Sunak meets Prime Minister Shri Narendra Modi at Bloomberg New Economy Forum",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMkFTTldpemNPZU9pYmFoU2RiTEFFZDBPMXJfM2d0NXdiQ2oyQUJDdS1PMDZGZGJRRmxDTlpuNjdTdlNtSUdSelRmZmYtN0EtRnl3cl9fMGZaSkVnNlRlZElHbU1ESXFVS1lidHNpUmtsVFFfZ1FFMjhyQ2RHa0N4bkFRcWg3eHM0ZDllZmJPTFU3WVRSZnhBRWNsU0ZxYk9PR0dKRUVmbFBfM0RWT245RXFpamZUWTlZNnFyM0d6TVhrWFlrQUxCc0RZYlVveDVPUVVqeE9OYjlHeGdFUVc0eWZLcVJmdlVxdTVra0hodG9SeDQtWG9ERWVB?oc=5",
+   "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6561238050600819,
+   "allSents": [
+    {
+     "text": "Former UK Prime Minister Rishi Sunak meets Prime Minister Shri Narendra Modi at Bloomberg New Economy Forum.",
+     "entail": 0.009244417405487907,
+     "contradict": 0.9349329741305032,
+     "sim": 0.6561238050600819
+    }
+   ]
+  },
+  {
+   "support": 0.5323900545292114,
+   "refute": 0.0024517367453160727,
+   "stance": "supports",
+   "quote": "Rishi Sunak to become PM after meeting King Charles as he warns of ‘profound economic challenge’ facing UK",
+   "quoteProb": 0.7098534060389485,
+   "supQuote": "Rishi Sunak to become PM after meeting King Charles as he warns of ‘profound economic challenge’ facing UK",
+   "refQuote": "Rishi Sunak to become PM after meeting King Charles as he warns of ‘profound economic challenge’ facing UK",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "London Evening",
+   "title": "Rishi Sunak to become PM after meeting King Charles as he warns of ‘profound economic challenge’ facing UK",
+   "url": "https://www.standard.co.uk/news/politics/rishi-sunak-new-tory-prime-minister-speech-no-10-king-charles-b1034836.html?itm_source=Internal&itm_channel=homepage_banner&itm_campaign=breaking-news-ticker",
+   "date": "Sun, 23 Oct 2022 17:00:00 GMT",
+   "words": 1205,
+   "maxSim": 0.6076721627217603,
+   "allSents": [
+    {
+     "text": "Rishi Sunak to become PM after meeting King Charles as he warns of ‘profound economic challenge’ facing UK",
+     "entail": 0.8075111180542961,
+     "contradict": 0.005225573595485182,
+     "sim": 0.6076721627217603
+    }
+   ]
+  },
+  {
+   "support": 0.8797344205761568,
+   "refute": 0.20622369497080284,
+   "stance": "supports",
+   "quote": "News buzz 'Is Rishi Sunak Pakistani?': What Indians Googled after 'Desi' Man Took Over as UK PMLast Updated:October 26, 2022, 11:30 ISTFrom what Rishi Sunak eats to how much he's worth to which religion he follows, Indians are really curious to know about the new UK PM.",
+   "quoteProb": 0.8918769344334903,
+   "supQuote": "News buzz 'Is Rishi Sunak Pakistani?': What Indians Googled after 'Desi' Man Took Over as UK PMLast Updated:October 26, 2022, 11:30 ISTFrom what Rishi Sunak eats to how much he's worth to which religion he follows, Indians are really curious to know about the new UK PM.",
+   "refQuote": "Sunak was the Junior minister for local government in the year 2018-19.",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "'Is Rishi Sunak Pakistani?': What Indians Googled after 'Desi' Man Took Over as UK PM",
+   "url": "https://www.news18.com/news/buzz/is-rishi-sunak-pakistani-what-indians-googled-after-desi-man-took-over-as-uk-pm-6242983.html",
+   "date": "Tue, 25 Oct 2022 23:00:00 GMT",
+   "words": 550,
+   "maxSim": 0.7510738256938648,
+   "allSents": [
+    {
+     "text": "(Twitter / Rishi Sunak) Rishi Sunak has become the third UK prime minister in 2022 and entered Downing Street as the youngest PM in 200 years.",
+     "entail": 0.0020044415479531686,
+     "contradict": 0.0014615875696271402,
+     "sim": 0.7510738256938648
+    },
+    {
+     "text": "Rapid ReadRapid ReadSummarized by AI.+Got Question about the News?Rishi Sunak is the new UK PM and Google Trends in India show the curiosity and spiked interest to know more about the 42-year-old non-White Prime Minister of Britain.",
+     "entail": 0.8433068790041567,
+     "contradict": 0.0008340025396540961,
+     "sim": 0.6658243172788635
+    },
+    {
+     "text": "News buzz 'Is Rishi Sunak Pakistani?': What Indians Googled after 'Desi' Man Took Over as UK PMLast Updated:October 26, 2022, 11:30 ISTFrom what Rishi Sunak eats to how much he's worth to which religion he follows, Indians are really curious to know about the new UK PM.",
+     "entail": 0.9020148608520884,
+     "contradict": 0.026574406547914448,
+     "sim": 0.6460662796141102
+    },
+    {
+     "text": "'Is Rishi Sunak Pakistani?': What Indians Googled after 'Desi' Man Took Over as UK PM",
+     "entail": 0.8031658693119758,
+     "contradict": 0.012986366642132369,
+     "sim": 0.5267956115781591
+    },
+    {
+     "text": "Sunak was the Junior minister for local government in the year 2018-19.",
+     "entail": 0.0001675876120613618,
+     "contradict": 0.973126940523582,
+     "sim": 0.5027096125862085
+    },
+    {
+     "text": "The non-White Prime Minister of Britain is not an “Indian\" but Sunak is also a devout Hindu.",
+     "entail": 0.09721047112638594,
+     "contradict": 0.013171966364042506,
+     "sim": 0.4513385303110031
+    },
+    {
+     "text": "Credits: Google Trends(Note: These results are dynamic and subject to change)Sunak was elected from the Richmond (Yorkshire) constituency in 2015.",
+     "entail": 0.0007484834072355219,
+     "contradict": 0.04369724497223695,
+     "sim": 0.4188390903625134
+    }
+   ]
+  },
+  {
+   "support": 0.8416253118865866,
+   "refute": 0.05473007988219318,
+   "stance": "supports",
+   "quote": "On 24 October 2022, Rishi Sunak was formally announced as the next prime minister, following the rapid Conservative leadership contest triggered by the resignation of Liz Truss.",
+   "quoteProb": 0.914117242122951,
+   "supQuote": "On 24 October 2022, Rishi Sunak was formally announced as the next prime minister, following the rapid Conservative leadership contest triggered by the resignation of Liz Truss.",
+   "refQuote": "Rishi Sunak declared Conservative leader after rivals withdraw",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Politics",
+   "title": "Rishi Sunak declared Conservative leader after rivals withdraw",
+   "url": "https://www.politics.co.uk/history/rishi-sunak-declared-conservative-leader-after-rivals-withdraw/",
+   "date": "Mon, 05 Oct 2026 17:00:00 GMT",
+   "words": 892,
+   "maxSim": 0.812967673570838,
+   "allSents": [
+    {
+     "text": "On 24 October 2022, Rishi Sunak was formally announced as the next prime minister, following the rapid Conservative leadership contest triggered by the resignation of Liz Truss.",
+     "entail": 0.914117242122951,
+     "contradict": 0.00035570315230606275,
+     "sim": 0.812967673570838
+    },
+    {
+     "text": "British monarchy In his first speech as prime minister in October 2022, Sunak vowed to lead a government with “integrity, professionalism and accountability at every level”.",
+     "entail": 0.7895982455672004,
+     "contradict": 0.0016447687882524132,
+     "sim": 0.5766626365224503
+    },
+    {
+     "text": "At 2:00 pm on 24 October, Sir Graham declared Sunak as the next leader of the Conservative Party, and therefore prime minister.",
+     "entail": 0.026984192717129204,
+     "contradict": 0.0010626817543953695,
+     "sim": 0.5508161077580382
+    },
+    {
+     "text": "Rishi Sunak declared Conservative leader after rivals withdraw",
+     "entail": 0.019735646611970258,
+     "contradict": 0.1999942395780761,
+     "sim": 0.5231262916236148
+    },
+    {
+     "text": "Both Sunak and Mordaunt had stood in the first Tory leadership contest of 2022, which ran from July to September following Johnson’s resignation as prime minister.",
+     "entail": 0.012410754504262154,
+     "contradict": 0.0378737754363081,
+     "sim": 0.5203888044832097
+    },
+    {
+     "text": "I pledge that I will service you with integrity and humility.” *** Sunak formally accepted King Charles III’s invitation to become prime minister the following day, on 25 October.",
+     "entail": 0.011617843651488474,
+     "contradict": 0.0032633237095289454,
+     "sim": 0.49552899940228207
+    },
+    {
+     "text": "He became the youngest prime minister in more than 200 years and the first British PM of Asian heritage.",
+     "entail": 0.005318974288054252,
+     "contradict": 0.032782324797011174,
+     "sim": 0.44043916066143024
+    }
+   ]
+  },
+  {
+   "support": 0.00012991599243043338,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Last year, Mr Sunak set out five promises he said voters could judge him on:Halving inflationGrowing the economyReducing debtCutting NHS waiting timesStopping small boat crossingsImmediately before his decision to call a July general election, inflation dropped to its lowest level in three years at 2.3%.Mr Sunak claimed this was a clear sign that his plans for the economy were working, with the UK emerging from recession in the spring.",
+   "quoteProb": 0.00017322132324057785,
+   "supQuote": "Last year, Mr Sunak set out five promises he said voters could judge him on:Halving inflationGrowing the economyReducing debtCutting NHS waiting timesStopping small boat crossingsImmediately before his decision to call a July general election, inflation dropped to its lowest level in three years at 2.3%.Mr Sunak claimed this was a clear sign that his plans for the economy were working, with the UK emerging from recession in the spring.",
+   "refQuote": "Last year, Mr Sunak set out five promises he said voters could judge him on:Halving inflationGrowing the economyReducing debtCutting NHS waiting timesStopping small boat crossingsImmediately before his decision to call a July general election, inflation dropped to its lowest level in three years at 2.3%.Mr Sunak claimed this was a clear sign that his plans for the economy were working, with the UK emerging from recession in the spring.",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Who is Conservative Party leader Rishi Sunak?",
+   "url": "https://www.bbc.co.uk/news/articles/c100mep38g4o?quot",
+   "date": "Mon, 03 Jun 2024 08:27:00 GMT",
+   "words": 231,
+   "maxSim": 0.5243628231830417,
+   "allSents": [
+    {
+     "text": "Who is Conservative Party leader Rishi Sunak?",
+     "entail": 0.005269730464653885,
+     "contradict": 0.05700627379536502,
+     "sim": 0.5243628231830417
+    },
+    {
+     "text": "Last year, Mr Sunak set out five promises he said voters could judge him on:Halving inflationGrowing the economyReducing debtCutting NHS waiting timesStopping small boat crossingsImmediately before his decision to call a July general election, inflation dropped to its lowest level in three years at 2.3%.Mr Sunak claimed this was a clear sign that his plans for the economy were working, with the UK emerging from recession in the spring.",
+     "entail": 0.000839367943070295,
+     "contradict": 0.005532909810216499,
+     "sim": 0.37222990064695005
+    }
+   ]
+  },
+  {
+   "support": 0.7373654300054536,
+   "refute": 0.043133748682301964,
+   "stance": "supports",
+   "quote": "Home Industry Sunak still faces a 'fraught' economic outlook for the UK The industry has reacted to the incoming prime minister 25 October 2022 • 3 min read Image:Rishi Sunak is replacing Liz Truss, who resigned last week The next prime minister Rishi Sunak will enjoy a honeymoon period and a relief rally in the markets as he takes on the role today (25 October), but experts have warned that it may be short-lived.",
+   "quoteProb": 0.9830394162685109,
+   "supQuote": "Home Industry Sunak still faces a 'fraught' economic outlook for the UK The industry has reacted to the incoming prime minister 25 October 2022 • 3 min read Image:Rishi Sunak is replacing Liz Truss, who resigned last week The next prime minister Rishi Sunak will enjoy a honeymoon period and a relief rally in the markets as he takes on the role today (25 October), but experts have warned that it may be short-lived.",
+   "refQuote": "Sunak still faces a 'fraught' economic outlook for the UK",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Professional Pensions",
+   "title": "Sunak still faces a 'fraught' economic outlook for the UK",
+   "url": "https://www.professionalpensions.com/news/4058724/sunak-fraught-economic-outlook-uk",
+   "date": "Tue, 25 Oct 2022 01:47:00 GMT",
+   "words": 211,
+   "maxSim": 0.7091151660345839,
+   "allSents": [
+    {
+     "text": "Home Industry Sunak still faces a 'fraught' economic outlook for the UK The industry has reacted to the incoming prime minister 25 October 2022 • 3 min read Image:Rishi Sunak is replacing Liz Truss, who resigned last week The next prime minister Rishi Sunak will enjoy a honeymoon period and a relief rally in the markets as he takes on the role today (25 October), but experts have warned that it may be short-lived.",
+     "entail": 0.9830394162685109,
+     "contradict": 0.0021776416659649066,
+     "sim": 0.7091151660345839
+    },
+    {
+     "text": "Sunak still faces a 'fraught' economic outlook for the UK",
+     "entail": 0.0008657902251858031,
+     "contradict": 0.904174299776626,
+     "sim": 0.43884994563532526
+    }
+   ]
+  },
+  {
+   "support": 0.017696060504105864,
+   "refute": 0.028192348622400075,
+   "stance": "neutral",
+   "quote": "'People didn't see my best side': Exclusive interview with former PM Rishi Sunak.",
+   "quoteProb": 0.0375897981632001,
+   "supQuote": "'People didn't see my best side': Exclusive interview with former PM Rishi Sunak.",
+   "refQuote": "'People didn't see my best side': Exclusive interview with former PM Rishi Sunak.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sky News",
+   "title": "'People didn't see my best side': Exclusive interview with former PM Rishi Sunak",
+   "url": "https://news.sky.com/video/people-didnt-see-my-best-side-exclusive-interview-with-former-pm-rishi-sunak-13615830",
+   "date": "Mon, 23 Nov 2026 14:36:00 GMT",
+   "words": 0,
+   "maxSim": 0.4354924818789437,
+   "allSents": [
+    {
+     "text": "'People didn't see my best side': Exclusive interview with former PM Rishi Sunak.",
+     "entail": 0.060949223558846785,
+     "contradict": 0.7278975400504976,
+     "sim": 0.4354924818789437
+    }
+   ]
+  },
+  {
+   "support": 0.016122712377741585,
+   "refute": 0.11711096524083593,
+   "stance": "neutral",
+   "quote": "Sky's political correspondent Ali Fortescue spends the day with Rishi Sunak to discover what is next in store for the former prime minister.",
+   "quoteProb": 0.15598944627254374,
+   "supQuote": "Sky's political correspondent Ali Fortescue spends the day with Rishi Sunak to discover what is next in store for the former prime minister.",
+   "refQuote": "Sky's political correspondent Ali Fortescue spends the day with Rishi Sunak to discover what is next in store for the former prime minister.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sky News",
+   "title": "'I don't think the country saw the best side of me': Rishi Sunak on what's next for him",
+   "url": "https://news.sky.com/video/i-dont-think-the-country-saw-the-best-side-of-me-rishi-sunak-on-whats-next-for-him-13615003",
+   "date": "Sat, 21 Nov 2026 19:46:00 GMT",
+   "words": 0,
+   "maxSim": 0.538506913358342,
+   "allSents": [
+    {
+     "text": "Sky's political correspondent Ali Fortescue spends the day with Rishi Sunak to discover what is next in store for the former prime minister.",
+     "entail": 0.030775356749322545,
+     "contradict": 0.3948869526308439,
+     "sim": 0.538506913358342
+    },
+    {
+     "text": "'I don't think the country saw the best side of me': Rishi Sunak on what's next for him.",
+     "entail": 0.004005059404517913,
+     "contradict": 0.0080716972374684,
+     "sim": 0.43767368615506874
+    }
+   ]
+  },
+  {
+   "support": 0.005984459017359866,
+   "refute": 0.00639073083500667,
+   "stance": "neutral",
+   "quote": "Rishi Sunak and his family are “truly at home” in his Yorkshire constituency, the former prime minister’s wife has said.",
+   "quoteProb": 0.00852097444667556,
+   "supQuote": "Rishi Sunak and his family are “truly at home” in his Yorkshire constituency, the former prime minister’s wife has said.",
+   "refQuote": "Rishi Sunak and his family are “truly at home” in his Yorkshire constituency, the former prime minister’s wife has said.",
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Belfast Telegraph",
+   "title": "Rishi Sunak and family ‘truly at home’ in Yorkshire, former PM’s wife says",
+   "url": "https://www.belfasttelegraph.co.uk/news/uk/rishi-sunak-and-family-truly-at-home-in-yorkshire-former-pms-wife-says/a/159986525.html",
+   "date": "Thu, 13 Aug 2026 06:44:00 GMT",
+   "words": 0,
+   "maxSim": 0.48033791196680603,
+   "allSents": [
+    {
+     "text": "Rishi Sunak and his family are “truly at home” in his Yorkshire constituency, the former prime minister’s wife has said.",
+     "entail": 0.014182848392026848,
+     "contradict": 0.04236627106700298,
+     "sim": 0.48033791196680603
+    },
+    {
+     "text": "Rishi Sunak and family ‘truly at home’ in Yorkshire, former PM’s wife says.",
+     "entail": 0.007634320944238142,
+     "contradict": 0.023133200470773805,
+     "sim": 0.3923627438739409
+    }
+   ]
+  },
+  {
+   "support": 0.00005629409871839692,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Brexit debate is ‘divisive’ and risks an 'all-consuming' distraction, Rishi Sunak warns Andy Burnham",
+   "quoteProb": 0.0000750587982911959,
+   "supQuote": "Brexit debate is ‘divisive’ and risks an 'all-consuming' distraction, Rishi Sunak warns Andy Burnham",
+   "refQuote": "Brexit debate is ‘divisive’ and risks an 'all-consuming' distraction, Rishi Sunak warns Andy Burnham",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "LBC",
+   "title": "Brexit debate is ‘divisive’ and risks an 'all-consuming' distraction, Rishi Sunak warns Andy Burnham",
+   "url": "https://www.lbc.co.uk/article/brexit-rishi-sunak-andy-burnham-5HjdnPP_2/",
+   "date": "Sun, 22 Nov 2026 23:16:00 GMT",
+   "words": 529,
+   "maxSim": 0.33590349628965055,
+   "allSents": [
+    {
+     "text": "Brexit debate is ‘divisive’ and risks an 'all-consuming' distraction, Rishi Sunak warns Andy Burnham",
+     "entail": 0.0007316997539732989,
+     "contradict": 0.8105093034092914,
+     "sim": 0.33590349628965055
+    }
+   ]
+  },
+  {
+   "support": 0.01723445214549514,
+   "refute": 0.049473346081219685,
+   "stance": "neutral",
+   "quote": "Andy Burnham slammed Rishi Sunak and other Conservative prime ministers who warned him not to get involved in a “divisive” Brexit debate.",
+   "quoteProb": 0.06596446144162625,
+   "supQuote": "Andy Burnham slammed Rishi Sunak and other Conservative prime ministers who warned him not to get involved in a “divisive” Brexit debate.",
+   "refQuote": "Andy Burnham slammed Rishi Sunak and other Conservative prime ministers who warned him not to get involved in a “divisive” Brexit debate.",
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Yorkshire Post",
+   "title": "‘Stuck in the past’: Andy Burnham hits out at Rishi Sunak over ‘bad Brexit deal’",
+   "url": "https://www.yorkshirepost.co.uk/news/politics/andy-burnham-hits-out-at-rishi-sunak-brexit-9369105",
+   "date": "Mon, 23 Nov 2026 08:29:00 GMT",
+   "words": 0,
+   "maxSim": 0.4797936044666675,
+   "allSents": [
+    {
+     "text": "Andy Burnham slammed Rishi Sunak and other Conservative prime ministers who warned him not to get involved in a “divisive” Brexit debate.",
+     "entail": 0.04457767200535824,
+     "contradict": 0.3309607876795521,
+     "sim": 0.4797936044666675
+    },
+    {
+     "text": "‘Stuck in the past’: Andy Burnham hits out at Rishi Sunak over ‘bad Brexit deal’.",
+     "entail": 0.0021397999201256727,
+     "contradict": 0.789836393534,
+     "sim": 0.3392055430862958
+    }
+   ]
+  },
+  {
+   "support": 0.5757011468950832,
+   "refute": 0.02617307052735135,
+   "stance": "supports",
+   "quote": "Rishi Sunak is the UK’s new PM. Here’s what he doesn’t want you to know",
+   "quoteProb": 0.7438861076228367,
+   "supQuote": "Rishi Sunak is the UK’s new PM. Here’s what he doesn’t want you to know",
+   "refQuote": "But experts say Sunak has not been transparent with his finances and that his hedge fund background raises questions about his commitment to fighting tax avoidance.His profile has risen sharply since he became chancellor in early 2020, just weeks before the first lockdown began.",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "openDemocracy",
+   "title": "Rishi Sunak is the UK’s new PM. Here’s what he doesn’t want you to know",
+   "url": "https://www.opendemocracy.net/en/rishi-sunak-could-become-pm-heres-what-he-doesnt-want-you-to-know/?_kx=BrEeiDc1AfzC_KMdnGF71I2VykWDYfA4UlrsxgPtMe8Gs4V3CxMmH-P7J_jOJAIw.YjCYwm",
+   "date": "Mon, 24 Oct 2022 17:00:00 GMT",
+   "words": 160,
+   "maxSim": 0.6206868680937165,
+   "allSents": [
+    {
+     "text": "Rishi Sunak is the UK’s new PM. Here’s what he doesn’t want you to know",
+     "entail": 0.8118827540886581,
+     "contradict": 0.003997537996964487,
+     "sim": 0.6206868680937165
+    },
+    {
+     "text": "From offshore dealings to right-wing think tanks, here’s our guide to the UK’s richest prime minister Sunak is thought to be the richest MP in Parliament. | Composite by openDemocracy via Mark Thomas, Matt Crossick/Reuters/Alamy.",
+     "entail": 0.1473016411630486,
+     "contradict": 0.010881321572654855,
+     "sim": 0.46904898311061494
+    },
+    {
+     "text": "But experts say Sunak has not been transparent with his finances and that his hedge fund background raises questions about his commitment to fighting tax avoidance.His profile has risen sharply since he became chancellor in early 2020, just weeks before the first lockdown began.",
+     "entail": 0.0019034000355556315,
+     "contradict": 0.935987309030049,
+     "sim": 0.43089951788763786
+    }
+   ]
+  },
+  {
+   "support": 0.00027089366557283504,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Rishi Sunak: Englishness debate 'upsetting' and 'simply not right'.",
+   "quoteProb": 0.0003611915540971134,
+   "supQuote": "Rishi Sunak: Englishness debate 'upsetting' and 'simply not right'.",
+   "refQuote": "Rishi Sunak: Englishness debate 'upsetting' and 'simply not right'.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sky News",
+   "title": "Rishi Sunak: Englishness debate 'upsetting' and 'simply not right'",
+   "url": "https://news.sky.com/video/rishi-sunak-englishness-debate-upsetting-and-simply-not-right-13615851",
+   "date": "Tue, 24 Nov 2026 00:37:00 GMT",
+   "words": 0,
+   "maxSim": 0.3542229563054976,
+   "allSents": [
+    {
+     "text": "Rishi Sunak: Englishness debate 'upsetting' and 'simply not right'.",
+     "entail": 0.002331430311946536,
+     "contradict": 0.0251626835388173,
+     "sim": 0.3542229563054976
+    }
+   ]
+  },
+  {
+   "support": 0.00010997038433108235,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Ms Badenoch, who succeeded Mr Sunak as Tory leader after the 2024 election, ...",
+   "quoteProb": 0.0001466271791081098,
+   "supQuote": "Ms Badenoch, who succeeded Mr Sunak as Tory leader after the 2024 election, ...",
+   "refQuote": "Ms Badenoch, who succeeded Mr Sunak as Tory leader after the 2024 election, ...",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Independent",
+   "title": "Become an Independent member to bookmark this article",
+   "url": "https://www.independent.co.uk/news/uk/politics/kemi-badenoch-rishi-sunak-anthony-seldon-book-b3037222.html",
+   "date": "Tue, 25 Aug 2026 04:38:00 GMT",
+   "words": 0,
+   "maxSim": 0.40099622621321696,
+   "allSents": [
+    {
+     "text": "Ms Badenoch, who succeeded Mr Sunak as Tory leader after the 2024 election, ...",
+     "entail": 0.0005081329730033265,
+     "contradict": 0.9915973458130818,
+     "sim": 0.40099622621321696
+    }
+   ]
+  },
+  {
+   "support": 0.007581917208118314,
+   "refute": 0.009373099235024766,
+   "stance": "neutral",
+   "quote": "Rishi Sunak has been accused of “cowardice” for “picking a fight” with the police over the planned Palestine march by Labour leader Sir Keir Starmer.",
+   "quoteProb": 0.011599084170827088,
+   "supQuote": "No 10 later denied Mr Sunak is seeking to pile pressure on Sir Mark, with the Prime Minister’s spokesman saying: “No, that’s part and parcel of how Government and the Met operate.",
+   "refQuote": "Rishi Sunak has been accused of “cowardice” for “picking a fight” with the police over the planned Palestine march by Labour leader Sir Keir Starmer.",
+   "read": true,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "heraldscotland",
+   "title": "Rishi Sunak called a coward for stance on Palestine march",
+   "url": "https://www.heraldscotland.com/news/national/uk-today/23911092.rishi-sunak-called-coward-stance-palestine-march/",
+   "date": "Wed, 14 Oct 2026 07:00:00 GMT",
+   "words": 514,
+   "maxSim": 0.42505057142378216,
+   "allSents": [
+    {
+     "text": "Rishi Sunak called a coward for stance on Palestine march",
+     "entail": 0.004295561848208173,
+     "contradict": 0.16008947511920396,
+     "sim": 0.42505057142378216
+    },
+    {
+     "text": "Rishi Sunak has been accused of “cowardice” for “picking a fight” with the police over the planned Palestine march by Labour leader Sir Keir Starmer.",
+     "entail": 0.0004158296956110163,
+     "contradict": 0.8979237466287024,
+     "sim": 0.42387530151008135
+    },
+    {
+     "text": "No 10 later denied Mr Sunak is seeking to pile pressure on Sir Mark, with the Prime Minister’s spokesman saying: “No, that’s part and parcel of how Government and the Met operate.",
+     "entail": 0.04211985484947623,
+     "contradict": 0.02500221031066455,
+     "sim": 0.37975274102657014
+    },
+    {
+     "text": "But Mr Sunak came under fire from Sir Keir, who tweeted: “Remembrance events must be respected.",
+     "entail": 0.0016747706787003183,
+     "contradict": 0.5052252066445989,
+     "sim": 0.34721613373577376
+    }
+   ]
+  },
+  {
+   "support": 0.008149419430421771,
+   "refute": 0.20509307551962444,
+   "stance": "neutral",
+   "quote": "Invezz.com - Months after returning to Goldman Sachs, former UK Prime Minister Rishi Sunak is digging deeper in the corporate world as he has decided to join Microsoft and AI startup Anthropic as a ...",
+   "quoteProb": 0.26145253204044616,
+   "supQuote": "Rishi Sunak joins Microsoft and Anthropic: Former UK PM enters tech, AI arena.",
+   "refQuote": "Invezz.com - Months after returning to Goldman Sachs, former UK Prime Minister Rishi Sunak is digging deeper in the corporate world as he has decided to join Microsoft and AI startup Anthropic as a ...",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Investing",
+   "title": "Rishi Sunak joins Microsoft and Anthropic: Former UK PM enters tech, AI arena",
+   "url": "https://uk.investing.com/news/stock-market-news/rishi-sunak-joins-microsoft-and-anthropic-former-uk-pm-enters-tech-ai-arena-4300372",
+   "date": "Sun, 20 Sep 2026 01:56:30 GMT",
+   "words": 0,
+   "maxSim": 0.5197688232763241,
+   "allSents": [
+    {
+     "text": "Rishi Sunak joins Microsoft and Anthropic: Former UK PM enters tech, AI arena.",
+     "entail": 0.01621909192077223,
+     "contradict": 0.10829446947793914,
+     "sim": 0.5197688232763241
+    },
+    {
+     "text": "Invezz.com - Months after returning to Goldman Sachs, former UK Prime Minister Rishi Sunak is digging deeper in the corporate world as he has decided to join Microsoft and AI startup Anthropic as a ...",
+     "entail": 0.0035898746818240567,
+     "contradict": 0.9878075599297349,
+     "sim": 0.49940388674258895
+    }
+   ]
+  },
+  {
+   "support": 0.0007976655053434395,
+   "refute": 0.008174099006087036,
+   "stance": "neutral",
+   "quote": "Video of Rishi Sunak’s first year achievements fact checked.",
+   "quoteProb": 0.010898798674782715,
+   "supQuote": "Video of Rishi Sunak’s first year achievements fact checked.",
+   "refQuote": "Video of Rishi Sunak’s first year achievements fact checked.",
+   "read": false,
+   "aid": "A35",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Video of Rishi Sunak’s first year achievements fact checked",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5weXJVV2JqbklPaTJSYzh4bWpQS1dpaVB1Y3hZd1lqT1Vpc2Y4RjdZQ2syRWYzR1B3RUtvcEdoaUdHWWtZdjNKX2d1SWRwX0oyZmdjajRVMWl1dXc5Nm91TW9BVQ?oc=5",
+   "date": "Thu, 26 Oct 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45408091747991797,
+   "allSents": [
+    {
+     "text": "Video of Rishi Sunak’s first year achievements fact checked.",
+     "entail": 0.002415898792542699,
+     "contradict": 0.09593754641028764,
+     "sim": 0.45408091747991797
+    }
+   ]
+  },
+  {
+   "support": 0.00044334705742923956,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Rishi Sunak and Keir Starmer BBC debate: fact checked.",
+   "quoteProb": 0.0005911294099056527,
+   "supQuote": "Rishi Sunak and Keir Starmer BBC debate: fact checked.",
+   "refQuote": "Rishi Sunak and Keir Starmer BBC debate: fact checked.",
+   "read": false,
+   "aid": "A39",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Rishi Sunak and Keir Starmer BBC debate: fact checked",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BcF9IVWdyNzdhenZ2Q3ZNZFVpbmtjQ1dDMWdNMFJ1T1ljVE01WGU0WWFTTW1oUXF6NmlXTFRjQ1RBaGxjRGhXeE1OdVg0Z0liYWQ4NjFKMDBLRUxpOFduemFzRzJYNUY4YTFzeA?oc=5",
+   "date": "Wed, 26 Jun 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4141886743358937,
+   "allSents": [
+    {
+     "text": "Rishi Sunak and Keir Starmer BBC debate: fact checked.",
+     "entail": 0.0018118722777915961,
+     "contradict": 0.09163134263522393,
+     "sim": 0.4141886743358937
+    }
+   ]
+  },
+  {
+   "support": 0.016300930879384425,
+   "refute": 0.10608217165839665,
+   "stance": "neutral",
+   "quote": "Sky's political correspondent Ali Fortescue spends the day with Rishi Sunak to discover what is next in store for the former prime minister.",
+   "quoteProb": 0.14134449736260357,
+   "supQuote": "Sky's political correspondent Ali Fortescue spends the day with Rishi Sunak to discover what is next in store for the former prime minister.",
+   "refQuote": "Sky's political correspondent Ali Fortescue spends the day with Rishi Sunak to discover what is next in store for the former prime minister.",
+   "read": false,
+   "aid": "A26",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Sky News",
+   "title": "'I don't think the country saw the best side of me': Rishi Sunak on what's next for him",
+   "url": "https://news.sky.com/video/its-about-experience-rishi-sunak-on-why-he-feels-more-at-ease-now-13615003",
+   "date": "Wed, 07 May 2025 21:09:31 GMT",
+   "words": 0,
+   "maxSim": 0.538506913358342,
+   "allSents": [
+    {
+     "text": "Sky's political correspondent Ali Fortescue spends the day with Rishi Sunak to discover what is next in store for the former prime minister.",
+     "entail": 0.030871833103039054,
+     "contradict": 0.357813295504217,
+     "sim": 0.538506913358342
+    },
+    {
+     "text": "'I don't think the country saw the best side of me': Rishi Sunak on what's next for him.",
+     "entail": 0.005315949490555972,
+     "contradict": 0.005010746652155482,
+     "sim": 0.43767368615506874
+    }
+   ]
+  },
+  {
+   "support": 0.7314285716257151,
+   "refute": 0.5041128447264025,
+   "stance": "supports",
+   "quote": "Sunak, 45, began his political career when he was elected a Tory MP in 2015, rising to become Chancellor of the Exchequer before serving as Britain's first prime minister of Indian heritage from October 2022 until the Tories lost the general election in July 2024.",
+   "quoteProb": 0.97039538804736,
+   "supQuote": "Sunak, 45, began his political career when he was elected a Tory MP in 2015, rising to become Chancellor of the Exchequer before serving as Britain's first prime minister of Indian heritage from October 2022 until the Tories lost the general election in July 2024.",
+   "refQuote": "Former UK Prime Minister Rishi Sunak to join Microsoft and AI company Anthropic in advisory roles",
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "Former UK Prime Minister Rishi Sunak to join Microsoft and AI company Anthropic in advisory roles",
+   "url": "https://www.indiatvnews.com/technology/news/former-uk-prime-minister-rishi-sunak-to-join-microsoft-and-ai-company-anthropic-in-advisory-roles-2025-10-10-1012180",
+   "date": "Fri, 10 Oct 2025 04:15:00 GMT",
+   "words": 449,
+   "maxSim": 0.6618368977041951,
+   "allSents": [
+    {
+     "text": "Sunak, 45, began his political career when he was elected a Tory MP in 2015, rising to become Chancellor of the Exchequer before serving as Britain's first prime minister of Indian heritage from October 2022 until the Tories lost the general election in July 2024.",
+     "entail": 0.97039538804736,
+     "contradict": 0.0015535777821967887,
+     "sim": 0.6618368977041951
+    },
+    {
+     "text": "Former UK Prime Minister Rishi Sunak to join Microsoft and AI company Anthropic in advisory roles",
+     "entail": 0.006088353607920598,
+     "contradict": 0.9441254972104133,
+     "sim": 0.6231460242128065
+    },
+    {
+     "text": "New Delhi: Britain's former prime minister Rishi Sunak has been cleared by a UK government watchdog to take on part-time, paid advisory roles with US-based tech giant Microsoft and AI firm Anthropic.",
+     "entail": 0.01682596779867326,
+     "contradict": 0.1621791960766015,
+     "sim": 0.6022021013658386
+    },
+    {
+     "text": "Sunak, who now serves as a backbench Conservative Party MP for Richmond and Northallerton, had sought approval from the Advisory Committee on Business Appointments (ACoBA) under the government's \"Business Appointment Rules for Former Ministers\".",
+     "entail": 0.0004307394104318562,
+     "contradict": 0.0811582842096975,
+     "sim": 0.37696999703789624
+    },
+    {
+     "text": "The committee's approval comes with strict conditions: Sunak must not draw on any “privileged information” acquired during his time in the prime ministerial office.",
+     "entail": 0.02399851856423841,
+     "contradict": 0.012515019066233193,
+     "sim": 0.3414965030410726
+    }
+   ]
+  },
+  {
+   "support": 0.0023351955312151253,
+   "refute": 0.25644308575461666,
+   "stance": "neutral",
+   "quote": "UK ex-PM Rishi Sunak Cleared for Paid Advisory Roles",
+   "quoteProb": 0.3418904740068435,
+   "supQuote": "He previously worked at Goldman Sachs as a summer intern in Investment Banking in 2000 and later as an analyst between 2001 and 2004.His career in politics started when he was elected Tory MP in 2015 and went on to be appointed a junior minister, then Chancellor of the Exchequer, before taking charge as Britain's first prime minister of Indian heritage in October 2022.",
+   "refQuote": "UK ex-PM Rishi Sunak Cleared for Paid Advisory Roles",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Deccan Chronicle",
+   "title": "UK ex-PM Rishi Sunak Cleared for Paid Advisory Roles",
+   "url": "https://www.deccanchronicle.com/world/uk-ex-pm-rishi-sunak-cleared-for-paid-advisory-roles-1909315",
+   "date": "Fri, 10 Oct 2025 12:46:00 GMT",
+   "words": 449,
+   "maxSim": 0.5506958807611102,
+   "allSents": [
+    {
+     "text": "UK ex-PM Rishi Sunak Cleared for Paid Advisory Roles",
+     "entail": 0.002082997532280613,
+     "contradict": 0.7847771605711759,
+     "sim": 0.5506958807611102
+    },
+    {
+     "text": "He previously worked at Goldman Sachs as a summer intern in Investment Banking in 2000 and later as an analyst between 2001 and 2004.His career in politics started when he was elected Tory MP in 2015 and went on to be appointed a junior minister, then Chancellor of the Exchequer, before taking charge as Britain's first prime minister of Indian heritage in October 2022.",
+     "entail": 0.006029098591225031,
+     "contradict": 0.000949734650143793,
+     "sim": 0.45187869303940176
+    }
+   ]
+  },
+  {
+   "support": 0.2821504610334536,
+   "refute": 0.27532881925028874,
+   "stance": "neutral",
+   "quote": "Sunak Calls India an Economic Superpower, Highlights Tech and Energy Growth After serving as the Prime Minister of UK last term, Rishi Sunak has now announced his entry into the technology sector, taking on senior advisory roles with two of the world’s leading tech firms – US giant Microsoft and prominent AI startup Anthropic.",
+   "quoteProb": 0.3646432410457172,
+   "supQuote": "Sunak Calls India an Economic Superpower, Highlights Tech and Energy Growth After serving as the Prime Minister of UK last term, Rishi Sunak has now announced his entry into the technology sector, taking on senior advisory roles with two of the world’s leading tech firms – US giant Microsoft and prominent AI startup Anthropic.",
+   "refQuote": "Sunak Calls India an Economic Superpower, Highlights Tech and Energy Growth After serving as the Prime Minister of UK last term, Rishi Sunak has now announced his entry into the technology sector, taking on senior advisory roles with two of the world’s leading tech firms – US giant Microsoft and prominent AI startup Anthropic.",
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "Microsoft, Anthropic hire ex-UK Prime Minister Rishi Sunak: Here’s what he will do at these tech firms",
+   "url": "https://www.financialexpress.com/world-news/microsoft-anthropic-hire-ex-uk-prime-minister-rishi-sunak-heres-what-he-will-do-at-these-tech-firms/4005530/",
+   "date": "Thu, 09 Oct 2025 22:40:00 GMT",
+   "words": 478,
+   "maxSim": 0.6021954865575643,
+   "allSents": [
+    {
+     "text": "Microsoft, Anthropic hire ex-UK Prime Minister Rishi Sunak: Here’s what he will do at these tech firms",
+     "entail": 0.040156927845182495,
+     "contradict": 0.06640864632171348,
+     "sim": 0.6021954865575643
+    },
+    {
+     "text": "Sunak Calls India an Economic Superpower, Highlights Tech and Energy Growth After serving as the Prime Minister of UK last term, Rishi Sunak has now announced his entry into the technology sector, taking on senior advisory roles with two of the world’s leading tech firms – US giant Microsoft and prominent AI startup Anthropic.",
+     "entail": 0.42587480824124374,
+     "contradict": 0.4637107566875645,
+     "sim": 0.5996775857512231
+    },
+    {
+     "text": "Rishi Sunak is now an advisor for Microsoft, Anthropic Anthropic, which is backed by Amazon and Google, has onboarded Sunak and made his role as an internally focused, partly focusing on global strategic matters.",
+     "entail": 0.00023145477043469726,
+     "contradict": 0.9764535046382458,
+     "sim": 0.5023790328702482
+    },
+    {
+     "text": "The announcement follows Sunak’s defeat in the general election last July, after which he stepped down as the leader of the Conservative Party.",
+     "entail": 0.00023545797882509076,
+     "contradict": 0.9619770814622902,
+     "sim": 0.3725863786035183
+    },
+    {
+     "text": "This includes prohibiting Sunak from initiating contact with the UK government on behalf of either firm or advising on UK-specific policy matters.",
+     "entail": 0.0005332241103156071,
+     "contradict": 0.76782641483753,
+     "sim": 0.3528571276289103
+    }
+   ]
+  },
+  {
+   "support": 0.10578914916212478,
+   "refute": 0.7866850920970956,
+   "stance": "refutes",
+   "quote": "Updated: Oct 13, 2026 19:03 IST New Delhi [India], October 13 (ANI): Former UK Prime Minister Rishi Sunak met with Prime Minister Narendra Modi on Tuesday and congratulated the latter on completing 25 years in public service and hailed the UK-India partnership.",
+   "quoteProb": 0.9310341370227109,
+   "supQuote": "In a post on X, Sunak recalled working with PM Modi during his tenure as UK PM and commended PM Modi's commitment and work ethic, calling it exemplary.",
+   "refQuote": "Updated: Oct 13, 2026 19:03 IST New Delhi [India], October 13 (ANI): Former UK Prime Minister Rishi Sunak met with Prime Minister Narendra Modi on Tuesday and congratulated the latter on completing 25 years in public service and hailed the UK-India partnership.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Asian News International",
+   "title": "Former UK PM Rishi Sunak meets PM Modi; hails his \"commitment, work ethic and energy\"",
+   "url": "https://www.aninews.in/news/world/asia/former-uk-pm-rishi-sunak-meets-pm-modi-hails-his-commitment-work-ethic-and-energy20261013190304/",
+   "date": "Tue, 13 Oct 2026 06:34:00 GMT",
+   "words": 684,
+   "maxSim": 0.720632223728323,
+   "allSents": [
+    {
+     "text": "Updated: Oct 13, 2026 19:03 IST New Delhi [India], October 13 (ANI): Former UK Prime Minister Rishi Sunak met with Prime Minister Narendra Modi on Tuesday and congratulated the latter on completing 25 years in public service and hailed the UK-India partnership.",
+     "entail": 0.0011686595697247967,
+     "contradict": 0.9310341370227109,
+     "sim": 0.720632223728323
+    },
+    {
+     "text": "Former UK PM Rishi Sunak meets PM Modi; hails his \"commitment, work ethic and energy\"",
+     "entail": 0.11696150728248199,
+     "contradict": 0.6765915382770539,
+     "sim": 0.5768027106372592
+    },
+    {
+     "text": "In a post on X, Sunak recalled working with PM Modi during his tenure as UK PM and commended PM Modi's commitment and work ethic, calling it exemplary.",
+     "entail": 0.3903832086375417,
+     "contradict": 0.028041984773978495,
+     "sim": 0.39881704609757374
+    }
+   ]
+  },
+  {
+   "support": 0.2069166269974246,
+   "refute": 0.038979037327919325,
+   "stance": "neutral",
+   "quote": "What's Rishi Sunak's 'Pak' Connect? Tracing New UK PM's Ancestry as India, Neighbour Lay Claim to 'Pride'",
+   "quoteProb": 0.2675746940254452,
+   "supQuote": "What's Rishi Sunak's 'Pak' Connect? Tracing New UK PM's Ancestry as India, Neighbour Lay Claim to 'Pride'",
+   "refQuote": "Rishi was born in Southampton three years later, in 1980.India & Pak Lay ClaimThough officially nothing has been said in Pakistan about Sunak, some on social media have suggested the government to lay its claim on him.",
+   "read": true,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "What's Rishi Sunak's 'Pak' Connect? Tracing New UK PM's Ancestry as India, Neighbour Lay Claim to 'Pride'",
+   "url": "https://www.news18.com/news/world/whats-rishi-sunaks-pak-connect-tracing-new-uk-pms-ancestry-as-india-neighbour-lay-claim-to-pride-6237271.html",
+   "date": "Tue, 25 Oct 2022 01:27:00 GMT",
+   "words": 912,
+   "maxSim": 0.5439396833268706,
+   "allSents": [
+    {
+     "text": "Rishi was born in Southampton three years later, in 1980.India & Pak Lay ClaimThough officially nothing has been said in Pakistan about Sunak, some on social media have suggested the government to lay its claim on him.",
+     "entail": 0.0004386624852905175,
+     "contradict": 0.122593053574284,
+     "sim": 0.5439396833268706
+    },
+    {
+     "text": "What's Rishi Sunak's 'Pak' Connect? Tracing New UK PM's Ancestry as India, Neighbour Lay Claim to 'Pride'",
+     "entail": 0.4825893088253768,
+     "contradict": 0.016100684518904576,
+     "sim": 0.4940597132929713
+    },
+    {
+     "text": "“I think Pakistan should also lay claim on Rishi Sunak because his paternal grandparents were from Gujranwala who from there migrated to Kenya and then to Britain, one Shafat Shah tweeted.Someone with a Twitter handle as Grand Finale wrote: “Wow!",
+     "entail": 0.004760947467631013,
+     "contradict": 0.02782336792579564,
+     "sim": 0.44438527578414855
+    },
+    {
+     "text": "News world What's Rishi Sunak's 'Pak' Connect?",
+     "entail": 0.004950314500953505,
+     "contradict": 0.2815302524528946,
+     "sim": 0.43821637891613796
+    },
+    {
+     "text": "The 42-year-old former chancellor, a devout Hindu, was elected unopposed as the new leader of the governing Conservative Party on Diwali as Penny Mordaunt withdrew from the race.Sunak’s grandparents originated from British India but their birthplace Gujranwala lies in modern day Pakistan’s Punjab province.",
+     "entail": 0.0779317027919824,
+     "contradict": 0.06590535825173495,
+     "sim": 0.4120192265396659
+    },
+    {
+     "text": "Here's What It Means'Without Independence, Bangladesh Would Have Had To Suffer Kicks From Pakistani Military Boots': Hasina1 Killed, Two Injured As BNP, Awami League Supporters Clash Near Bangladesh's Padma BridgeWhile Rishi Sunak was born in Southampton to Hindu-Punjabi parents, his grandparents were from Gujranwala, now in Pakistan.",
+     "entail": 0.0010244397023236537,
+     "contradict": 0.044514015072523214,
+     "sim": 0.38145208771488925
+    },
+    {
+     "text": "Both #Pakistan and #India should be jointly proud of this moment! tweeted Yaqoob Bangash.There are also fears that the two countries may live up to their reputation of animosity and even try to cross lines while laying claim that Sunak is the son of their respective lands, said 35-year-old Zulfiqar Jatt.",
+     "entail": 0.00010913035446576428,
+     "contradict": 0.9859530299154347,
+     "sim": 0.3656129471410742
+    }
+   ]
+  },
+  {
+   "support": 0.6859807874261407,
+   "refute": 0.0014178739785519943,
+   "stance": "supports",
+   "quote": "Rishi Sunak succeeds as UK PM; here's why Twitterati congratulate cricketer Ashish Nehra | Twitter A meme fest sparked social media soon after Britain's conservative party leader Rishi Sunak became the first Indian-origin Prime Minister of the United Kingdom on Monday.",
+   "quoteProb": 0.7343596260962034,
+   "supQuote": "Rishi Sunak succeeds as UK PM; here's why Twitterati congratulate cricketer Ashish Nehra | Twitter A meme fest sparked social media soon after Britain's conservative party leader Rishi Sunak became the first Indian-origin Prime Minister of the United Kingdom on Monday.",
+   "refQuote": "Some Twitter users started posting former Indian cricketer Ashish Nehra's picture with congratulatory messages for Sunak on social media as they thought Sunak resembled Nehra.Check out some hilarious tweets: Britain's Conservative Party leader Rishi Sunak, on Monday became the first Indian-origin Prime Minister of the United Kingdom, less than two months after he lost to Liz Truss in the Tory leadership race.",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "Rishi Sunak succeeds as UK PM; here's why Twitterati are congratulating cricketer Ashish Nehra",
+   "url": "https://www.freepressjournal.in/viral/rishi-sunak-succeeds-as-uk-pm-heres-why-twitterati-congratulate-cricketer-ashish-nehra",
+   "date": "Mon, 24 Oct 2022 22:57:00 GMT",
+   "words": 212,
+   "maxSim": 0.7156524742121456,
+   "allSents": [
+    {
+     "text": "Rishi Sunak succeeds as UK PM; here's why Twitterati congratulate cricketer Ashish Nehra | Twitter A meme fest sparked social media soon after Britain's conservative party leader Rishi Sunak became the first Indian-origin Prime Minister of the United Kingdom on Monday.",
+     "entail": 0.7343596260962034,
+     "contradict": 0.0011782896752741477,
+     "sim": 0.7156524742121456
+    },
+    {
+     "text": "Some Twitter users started posting former Indian cricketer Ashish Nehra's picture with congratulatory messages for Sunak on social media as they thought Sunak resembled Nehra.Check out some hilarious tweets: Britain's Conservative Party leader Rishi Sunak, on Monday became the first Indian-origin Prime Minister of the United Kingdom, less than two months after he lost to Liz Truss in the Tory leadership race.",
+     "entail": 0.015550385524137376,
+     "contradict": 0.002062149229640235,
+     "sim": 0.6387175232811233
+    },
+    {
+     "text": "Rishi Sunak succeeds as UK PM; here's why Twitterati are congratulating cricketer Ashish Nehra",
+     "entail": 0.8389633614383019,
+     "contradict": 0.0011272599001197607,
+     "sim": 0.5256302285609457
+    },
+    {
+     "text": "Sunak's change in fate was triggered by the resignation of Truss after her high-profile sacking and resignation in her cabinet, following a heavily criticised mini-budget that left the UK pound tumbling.",
+     "entail": 0.0012274524325089624,
+     "contradict": 0.08671714219444604,
+     "sim": 0.37011690769075917
+    }
+   ]
+  },
+  {
+   "support": 0.39915576477988546,
+   "refute": 0.1795925907049689,
+   "stance": "neutral",
+   "quote": "New Delhi: “Net-net, a huge benefit” is how Rishi Sunak, the UK's new Prime Minister, described having Indian tech pioneer NR Narayana Murthy as his father-in-law.",
+   "quoteProb": 0.5321052722740129,
+   "supQuote": "New Delhi: “Net-net, a huge benefit” is how Rishi Sunak, the UK's new Prime Minister, described having Indian tech pioneer NR Narayana Murthy as his father-in-law.",
+   "refQuote": "Watch: What Rishi Sunak Told NDTV About Billionaire Father-In-Law When He First Became MP",
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Watch: What Rishi Sunak Told NDTV About Billionaire Father-In-Law When He First Became MP",
+   "url": "https://www.ndtv.com/india-news/what-rishi-sunak-told-ndtv-about-his-billionaire-father-in-law-when-he-first-became-mp-3466123/amp/1",
+   "date": "Thu, 27 Oct 2022 03:15:00 GMT",
+   "words": 338,
+   "maxSim": 0.521348127239634,
+   "allSents": [
+    {
+     "text": "New Delhi: “Net-net, a huge benefit” is how Rishi Sunak, the UK's new Prime Minister, described having Indian tech pioneer NR Narayana Murthy as his father-in-law.",
+     "entail": 0.8413752924789032,
+     "contradict": 0.001053843225274439,
+     "sim": 0.521348127239634
+    },
+    {
+     "text": "Watch: What Rishi Sunak Told NDTV About Billionaire Father-In-Law When He First Became MP",
+     "entail": 0.000511645185239088,
+     "contradict": 0.7962493058137234,
+     "sim": 0.5101745647734225
+    }
+   ]
+  },
+  {
+   "support": 0.4597585946417183,
+   "refute": 0.001161020432080516,
+   "stance": "supports",
+   "quote": "Watch: Rishi Sunak explains how following Dharma helped him become first Hindu UK PM",
+   "quoteProb": 0.6122256801232461,
+   "supQuote": "Watch: Rishi Sunak explains how following Dharma helped him become first Hindu UK PM",
+   "refQuote": "Watch: Rishi Sunak explains how following Dharma helped him become first Hindu UK PM",
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Watch: Rishi Sunak explains how following Dharma helped him become first Hindu UK PM",
+   "url": "https://timesofindia.indiatimes.com/world/uk/watch-rishi-sunak-explains-how-following-dharma-helped-him-become-uk-pm/articleshow/122026151.cms",
+   "date": "Mon, 23 Jun 2025 16:35:00 GMT",
+   "words": 808,
+   "maxSim": 0.5653714797267052,
+   "allSents": [
+    {
+     "text": "Watch: Rishi Sunak explains how following Dharma helped him become first Hindu UK PM",
+     "entail": 0.8074680378758596,
+     "contradict": 0.002819229081955709,
+     "sim": 0.5653714797267052
+    },
+    {
+     "text": "Sunak revealed that Dharma was the principle that guided his decision to step into the chaos of British politics in 2022—after losing the Conservative Party leadership race, only to return weeks later as Prime Minister following Liz Truss’s resignation and a market meltdown.“At that point,” Sunak recalled, “a purely ambitious politician would have sat out the impossible situation.",
+     "entail": 0.004022395764739412,
+     "contradict": 0.001923409476982143,
+     "sim": 0.5051186450199406
+    },
+    {
+     "text": "While the experts were divided, Sunak trusted his intuition—and ultimately, his duty to protect not just lives, but livelihoods.Dharma for the Next GenerationThe concept of Dharma wasn’t just for prime ministers.",
+     "entail": 0.005959727936274889,
+     "contradict": 0.0119263119557801,
+     "sim": 0.3597115795832365
+    }
+   ]
+  },
+  {
+   "support": 0.3902499307315146,
+   "refute": 0.0009160926582380056,
+   "stance": "neutral",
+   "quote": "Rajya Sabha MP Sudha Murty expressed that her relationship with son-in-law Rishi Sunak remains unchanged despite his role as UK Prime Minister.",
+   "quoteProb": 0.40708926636606063,
+   "supQuote": "Rajya Sabha MP Sudha Murty expressed that her relationship with son-in-law Rishi Sunak remains unchanged despite his role as UK Prime Minister.",
+   "refQuote": "In no way it has affected us; it would have been the same if he lived in the same country.”Changes after Sunak became UK PMAlthough her relationship with Sunak remained the same after he became UK PM, the Rajya Sabha MP accepted that people treated her differently.\"When you get a lot of money, people view you in a different way; new friendships will come, new acquaintances will come,\" the author said.",
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Sudha Murty reveals how her relationship changed with Rishi Sunak as UK PM, quotes Shakespeare",
+   "url": "https://www.livemint.com/news/trends/sudha-murty-reveals-how-her-relationship-changed-with-rishi-sunak-as-uk-pm-quotes-shakespeare-11742624992381.html",
+   "date": "Sat, 22 Mar 2025 00:38:00 GMT",
+   "words": 413,
+   "maxSim": 0.6297029081695592,
+   "allSents": [
+    {
+     "text": "She offered to stay outside due to security reasons.Rishi Sunak served as the UK PM and Leader of the Conservative Party from 2022 to 2024.",
+     "entail": 0.003082852842230582,
+     "contradict": 0.000839935711842025,
+     "sim": 0.6297029081695592
+    },
+    {
+     "text": "Rajya Sabha MP Sudha Murty expressed that her relationship with son-in-law Rishi Sunak remains unchanged despite his role as UK Prime Minister.",
+     "entail": 0.834615684502773,
+     "contradict": 0.001690365782746765,
+     "sim": 0.4707147922974934
+    },
+    {
+     "text": "Sudha Murty reveals how her relationship changed with Rishi Sunak as UK PM, quotes Shakespeare",
+     "entail": 0.8196193258056521,
+     "contradict": 0.006360712420356917,
+     "sim": 0.4450748775632845
+    },
+    {
+     "text": "In no way it has affected us; it would have been the same if he lived in the same country.”Changes after Sunak became UK PMAlthough her relationship with Sunak remained the same after he became UK PM, the Rajya Sabha MP accepted that people treated her differently.\"When you get a lot of money, people view you in a different way; new friendships will come, new acquaintances will come,\" the author said.",
+     "entail": 0.11718626889576089,
+     "contradict": 0.012783811626310827,
+     "sim": 0.4440714390830782
+    },
+    {
+     "text": "She noted that while personal bonds stay the same.Sudha Murty speaks on her relationship with Rishi Sunak.",
+     "entail": 0.0010482362775893898,
+     "contradict": 0.006751843746831458,
+     "sim": 0.34942363666161286
+    }
+   ]
+  },
+  {
+   "support": 0.3472900609463606,
+   "refute": 0.19482792676135446,
+   "stance": "neutral",
+   "quote": "Some of the winners are:Rishi Sunak: The outgoing British Prime Minister secured a convincing win in his Richmond and Northallerton constituency with 47.5% of the vote.",
+   "quoteProb": 0.4618345975096543,
+   "supQuote": "Some of the winners are:Rishi Sunak: The outgoing British Prime Minister secured a convincing win in his Richmond and Northallerton constituency with 47.5% of the vote.",
+   "refQuote": "Labour Leader Keir Starmer will become prime minister and can form a majority government.Meanwhile, outgoing Indian-origin Prime Minister Rishi Sunak conceded the Conservative Party's defeat.",
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "From Rishi Sunak To Suella Braverman, Indian-Origin MPs Who Won Seats In UK Election 2024",
+   "url": "https://www.outlookindia.com/international/rishi-sunak-uk-election-result-2024-indian-origin-winners",
+   "date": "Fri, 05 Jul 2024 03:53:00 GMT",
+   "words": 559,
+   "maxSim": 0.5982198553133983,
+   "allSents": [
+    {
+     "text": "Sunak became the youngest prime minister of the modern era when he took over the Conservative Party in 2022.Related ContentShivani Raja: She emerged victorious in Leicester East, claiming the seat for Labour and defeating high-profile independents Claude Webbe and Keith Vaz.Kanishka Narayan: This Labour candidate made history by becoming the first MP of Welsh from a minority background, defeating former Welsh Sec Alun Cairns.",
+     "entail": 0.004291323722972797,
+     "contradict": 0.007431564590911052,
+     "sim": 0.5982198553133983
+    },
+    {
+     "text": "From Rishi Sunak To Suella Braverman, Indian-Origin MPs Who Won Seats In UK Election 2024",
+     "entail": 0.0007838751856369067,
+     "contradict": 0.10395680135802815,
+     "sim": 0.5266871416413492
+    },
+    {
+     "text": "Some of the winners are:Rishi Sunak: The outgoing British Prime Minister secured a convincing win in his Richmond and Northallerton constituency with 47.5% of the vote.",
+     "entail": 0.7459273744636334,
+     "contradict": 0.035775773349829385,
+     "sim": 0.5166995268736576
+    },
+    {
+     "text": "Labour Leader Keir Starmer will become prime minister and can form a majority government.Meanwhile, outgoing Indian-origin Prime Minister Rishi Sunak conceded the Conservative Party's defeat.",
+     "entail": 0.000656059520898663,
+     "contradict": 0.9126021411021242,
+     "sim": 0.5013434639595914
+    }
+   ]
+  },
+  {
+   "support": 0.0027658461045203787,
+   "refute": 0.38858719911480516,
+   "stance": "neutral",
+   "quote": "Jul 05, 2024 15:13 (IST) UK Prime Minister Rishi Sunak delivers his resignation speech Here are the highlights of his speech:I'm sorry.",
+   "quoteProb": 0.40032697165544034,
+   "supQuote": "Jul 05, 2024 09:12 (IST) UK Election Results Updates: Rishi Sunak holds seat The prime minister, Rishi Sunak, has held his seat in Richmond and Northallerton.",
+   "refQuote": "Jul 05, 2024 15:13 (IST) UK Prime Minister Rishi Sunak delivers his resignation speech Here are the highlights of his speech:I'm sorry.",
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "UK Election Results 2024 Highlights: Rishi Sunak Says \"Sorry\" To Public As He Leaves Office",
+   "url": "https://www.ndtv.com/world-news/uk-general-election-results-2024-live-keir-starmer-labour-party-tipped-for-historic-sweep-rishi-sunak-conservatives-6034921",
+   "date": "Fri, 05 Jul 2024 11:18:00 GMT",
+   "words": 3582,
+   "maxSim": 0.7089438610836902,
+   "allSents": [
+    {
+     "text": "Jul 05, 2024 09:12 (IST) UK Election Results Updates: Rishi Sunak holds seat The prime minister, Rishi Sunak, has held his seat in Richmond and Northallerton.",
+     "entail": 0.0029015654991210306,
+     "contradict": 0.014880037857286867,
+     "sim": 0.7089438610836902
+    },
+    {
+     "text": "Jul 05, 2024 15:07 (IST) UK Election Results 2024 LIVE Updates: Rishi Sunak to address nation for final time as PM Rishi Sunak will address the UK for the final time as prime minister outside Number 10 Downing Street.",
+     "entail": 0.0017374482005664321,
+     "contradict": 0.13782440908100785,
+     "sim": 0.6457264227511073
+    },
+    {
+     "text": "Jul 05, 2024 15:13 (IST) UK Prime Minister Rishi Sunak delivers his resignation speech Here are the highlights of his speech:I'm sorry.",
+     "entail": 0.0032811524704192334,
+     "contradict": 0.9125935391539717,
+     "sim": 0.5516008566179091
+    },
+    {
+     "text": "UK Election Results 2024 Highlights: Rishi Sunak Says \"Sorry\" To Public As He Leaves Office",
+     "entail": 0.0009317331661241881,
+     "contradict": 0.8056889741408669,
+     "sim": 0.5515772808743129
+    },
+    {
+     "text": "Rishi Sunak's Conservative Party at 3 Jul 05, 2024 06:43 (IST) UK Election Results Updates: Larry The Cat Awaits Sixth Prime Minister There has been one figure of stability in the last 14 years of political turmoil in the UK -- Larry, the Downing Street cat and Chief Mouser to the Cabinet Office.",
+     "entail": 0.0020152043894105572,
+     "contradict": 0.8277946330847965,
+     "sim": 0.5438831978342096
+    },
+    {
+     "text": "Jul 05, 2024 06:19 (IST) UK Election Updates: Rishi Sunak's Conservative Party secures first win, three hours since counting began in UK elections.",
+     "entail": 0.0012453791640959007,
+     "contradict": 0.9499459321206369,
+     "sim": 0.4961737078369932
+    },
+    {
+     "text": "Jul 05, 2024 15:51 (IST) Jul 05, 2024 15:28 (IST) Rishi Sunak's Final Speech As UK PM | \"I have given this job my all.",
+     "entail": 0.00031840802088880404,
+     "contradict": 0.9881020583517758,
+     "sim": 0.49583725678554025
+    }
+   ]
+  },
+  {
+   "support": 0.11420997107273412,
+   "refute": 0.3261355628320183,
+   "stance": "neutral",
+   "quote": "‘First British-Asian PM’ Rishi Sunak resigns as UK oppn leader on Diwali: ‘Will be spending time in greatest place…’",
+   "quoteProb": 0.41954457504327636,
+   "supQuote": "Sunak took the opportunity to highlight key moments in his career, including his historic role as the first British Prime Minister of Indian heritage, coinciding with the festival of Diwali.“I wish everyone celebrating in the UK and around the world a joyful devali a time to come together to celebrate and focus on the brighter future.",
+   "refQuote": "‘First British-Asian PM’ Rishi Sunak resigns as UK oppn leader on Diwali: ‘Will be spending time in greatest place…’",
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "‘First British-Asian PM’ Rishi Sunak resigns as UK oppn leader on Diwali: ‘Will be spending time in greatest place…’",
+   "url": "https://www.livemint.com/politics/news/first-british-asian-pm-rishi-sunak-resigns-as-uk-oppn-leader-on-diwali-will-be-spending-time-in-greatest-place-11730422224096.html",
+   "date": "Sat, 02 Nov 2024 21:43:00 GMT",
+   "words": 601,
+   "maxSim": 0.5467515104614273,
+   "allSents": [
+    {
+     "text": "‘First British-Asian PM’ Rishi Sunak resigns as UK oppn leader on Diwali: ‘Will be spending time in greatest place…’",
+     "entail": 0.002896925316595888,
+     "contradict": 0.9929930779900668,
+     "sim": 0.5467515104614273
+    },
+    {
+     "text": "Rishi Sunak made his final appearance at PMQs on October 30, exchanging light-hearted banter with Sir Keir Starmer.",
+     "entail": 0.0197083616187028,
+     "contradict": 0.15260872220874744,
+     "sim": 0.5102475144286591
+    },
+    {
+     "text": "Sunak took the opportunity to highlight key moments in his career, including his historic role as the first British Prime Minister of Indian heritage, coinciding with the festival of Diwali.“I wish everyone celebrating in the UK and around the world a joyful devali a time to come together to celebrate and focus on the brighter future.",
+     "entail": 0.2592127760821185,
+     "contradict": 0.05363303790887409,
+     "sim": 0.5002863282334158
+    },
+    {
+     "text": "This turmoil is reminiscent of the last contested leadership election in mid-2022, when Liz Truss was chosen over Sunak, only to resign after just 49 days in office due to the fallout from her controversial tax-cutting policies.",
+     "entail": 0.0009665766191346419,
+     "contradict": 0.9492580411816265,
+     "sim": 0.357135309433244
+    },
+    {
+     "text": "This session marked a significant moment in British politics, as Sunak stepped down following the Conservative Party’s recent electoral challenges.A Fond Farewell and Diwali ReflectionsIn a display of mutual respect, Starmer thanked Sunak for his service and extended best wishes to his family for the future.",
+     "entail": 0.00011820167608790956,
+     "contradict": 0.9943637199658268,
+     "sim": 0.3396765817740117
+    },
+    {
+     "text": "“I am proud to have been the first British Asian Prime Minister, but I was even prouder that it was not that big a deal.”",
+     "entail": 0.0029390128360955877,
+     "contradict": 0.16472653211368027,
+     "sim": 0.33700781908632066
+    }
+   ]
+  },
+  {
+   "support": 0.004276429409470845,
+   "refute": 0.22093287803188638,
+   "stance": "neutral",
+   "quote": "Historic defeat for Tories in UK polls: How Rishi Sunak became the 'fall guy'",
+   "quoteProb": 0.278245655298123,
+   "supQuote": "Rishi Sunak is just the fall guy.\"The wider political context: Is UK an outlier in Europe?The shift of UK to Left and win of Labour Party comes at a time when Europe is broadly in the grip of what some call a right-wing populist surge.",
+   "refQuote": "Historic defeat for Tories in UK polls: How Rishi Sunak became the 'fall guy'",
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Historic defeat for Tories in UK polls: How Rishi Sunak became the 'fall guy'",
+   "url": "https://timesofindia.indiatimes.com/world/uk/uk-parliamentary-elections-why-rishi-sunaks-conservative-party-suffered-a-historic-defeat/articleshow/111502738.cms",
+   "date": "Fri, 05 Jul 2024 05:46:00 GMT",
+   "words": 1204,
+   "maxSim": 0.5149951964178178,
+   "allSents": [
+    {
+     "text": "Historic defeat for Tories in UK polls: How Rishi Sunak became the 'fall guy'",
+     "entail": 0.00289774815088528,
+     "contradict": 0.8787149217766147,
+     "sim": 0.5149951964178178
+    },
+    {
+     "text": "Rishi Sunak is just the fall guy.\"The wider political context: Is UK an outlier in Europe?The shift of UK to Left and win of Labour Party comes at a time when Europe is broadly in the grip of what some call a right-wing populist surge.",
+     "entail": 0.00800159247356019,
+     "contradict": 0.12331924356106201,
+     "sim": 0.505493607917225
+    },
+    {
+     "text": "\"The Labour Party has won this general election and I have called Sir Keir Starmer to congratulate him on his victory,\" UK PM Rishi Sunak said.Keir Starmer is set to become the next prime minister of Britain, as his centre left Labour Party is projected to secure a substantial majority in the parliamentary elections.",
+     "entail": 0.004605976340950011,
+     "contradict": 0.08525752764855866,
+     "sim": 0.48183686421316574
+    },
+    {
+     "text": "And he comes across as man of moderation,\" he told The Times.Rishi Sunak: The 'fall guy'Sunak shocked many, including those within his own party, by calling for an early election in May despite the Conservatives trailing Labour by around 20 points in opinion polls.",
+     "entail": 0.006996460500652697,
+     "contradict": 0.47920631560119675,
+     "sim": 0.45067230833865957
+    }
+   ]
+  },
+  {
+   "support": 0.06529708346452613,
+   "refute": 0.5889375125799117,
+   "stance": "refutes",
+   "quote": "New Delhi [India], October 13 (ANI): Former UK Prime Minister Rishi Sunak met with Prime Minister Narendra Modi on Tuesday and congratulated the latter on completing 25 years in public service and ...",
+   "quoteProb": 0.7506764532720597,
+   "supQuote": "Former UK PM Rishi Sunak meets PM Modi; hails his \"commitment, work ethic and energy\".",
+   "refQuote": "New Delhi [India], October 13 (ANI): Former UK Prime Minister Rishi Sunak met with Prime Minister Narendra Modi on Tuesday and congratulated the latter on completing 25 years in public service and ...",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Asian News International",
+   "title": "Former UK PM Rishi Sunak meets PM Modi; hails his \"commitment, work ethic and energy\"",
+   "url": "https://www.aninews.in/news/world/asia/former-uk-pm-rishi-sunak-meets-pm-modi-hails-his-commitment-work-ethic-and-energy20261013190304/",
+   "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6480587750850942,
+   "allSents": [
+    {
+     "text": "New Delhi [India], October 13 (ANI): Former UK Prime Minister Rishi Sunak met with Prime Minister Narendra Modi on Tuesday and congratulated the latter on completing 25 years in public service and ...",
+     "entail": 0.001592462974615543,
+     "contradict": 0.9874776179850533,
+     "sim": 0.6480587750850942
+    },
+    {
+     "text": "Former UK PM Rishi Sunak meets PM Modi; hails his \"commitment, work ethic and energy\".",
+     "entail": 0.152614344058929,
+     "contradict": 0.3966076658461524,
+     "sim": 0.49845588936021873
+    }
+   ]
+  },
+  {
+   "support": 0.031215384321558824,
+   "refute": 0.060474469973125465,
+   "stance": "neutral",
+   "quote": "They're going to do what they want, and that's a new feature,\" the former UK Prime Minister said.Sunak also expressed concern over the global security environment, citing the increasing number of armed conflicts and the implications for international stability.\"And I think it's no coincidence that right now there are more armed conflicts happening than at any point since World War II.",
+   "quoteProb": 0.07870262372144565,
+   "supQuote": "Countries like India able to chart their own course; not always agree with US-China: Former UK PM Rishi Sunak",
+   "refQuote": "They're going to do what they want, and that's a new feature,\" the former UK Prime Minister said.Sunak also expressed concern over the global security environment, citing the increasing number of armed conflicts and the implications for international stability.\"And I think it's no coincidence that right now there are more armed conflicts happening than at any point since World War II.",
+   "read": true,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Asian News International",
+   "title": "Countries like India able to chart their own course; not always agree with US-China: Former UK PM Rishi Sunak",
+   "url": "https://www.aninews.in/news/world/asia/countries-like-india-able-to-chart-their-own-course-not-always-agree-with-us-china-former-uk-pm-rishi-sunak20261013093238/",
+   "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+   "words": 632,
+   "maxSim": 0.45380254325116653,
+   "allSents": [
+    {
+     "text": "They're going to do what they want, and that's a new feature,\" the former UK Prime Minister said.Sunak also expressed concern over the global security environment, citing the increasing number of armed conflicts and the implications for international stability.\"And I think it's no coincidence that right now there are more armed conflicts happening than at any point since World War II.",
+     "entail": 0.0015960665330101323,
+     "contradict": 0.6984914401557306,
+     "sim": 0.45380254325116653
+    },
+    {
+     "text": "Countries like India able to chart their own course; not always agree with US-China: Former UK PM Rishi Sunak",
+     "entail": 0.10330539202540522,
+     "contradict": 0.08591048301829723,
+     "sim": 0.44021875046470776
+    }
+   ]
+  },
+  {
+   "support": 0.024901007857863807,
+   "refute": 0.08567848880688242,
+   "stance": "neutral",
+   "quote": "Sir Keir Starmer’s spell as prime minister was long enough to outlast that of his predecessor Rishi Sunak, but ranks as one of the briefest premierships of modern times.",
+   "quoteProb": 0.11423798507584323,
+   "supQuote": "Sir Keir Starmer’s spell as prime minister was long enough to outlast that of his predecessor Rishi Sunak, but ranks as one of the briefest premierships of modern times.",
+   "refQuote": "Sir Keir Starmer’s spell as prime minister was long enough to outlast that of his predecessor Rishi Sunak, but ranks as one of the briefest premierships of modern times.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Facebook",
+   "title": "Sir Keir Starmer’s spell as prime minister was long enough to outlast that of his predecessor Rishi Sunak, but ranks as one of the briefest premierships of modern times. He is also the shortest-serving Labour prime minister in history. Sir Keir will have clocked u",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVGx5QzRhTHFnVUNWamh6M3A0cVlOUzVXeUI0MVhoTWlCSVNNX3hiTzZwM3ByV3ZhVGQwYWF0QzFTYWZfc0xGQ0U1bDBTNjdWbF9pek1sMkFxdmhnOUZUNndOYjMxelZXdnZkV0RsT0ZqN3FiM3FnUnFHdzV5VFNLbGxTNlRqakN2dmZMd1BKZnNLMGxJem1Qd0g4aTE2TnBOUGJaR1AxaW9kSXlRczhLUllOZVVhTnNPY3cyYXZ1eU9KLU9pOXJzZnJDUERkMU80d1ZFbzZNV2NCOWxjQ0xRRXVSRVlxdw?oc=5",
+   "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4722980191945335,
+   "allSents": [
+    {
+     "text": "Sir Keir Starmer’s spell as prime minister was long enough to outlast that of his predecessor Rishi Sunak, but ranks as one of the briefest premierships of modern times.",
+     "entail": 0.06744401582788746,
+     "contradict": 0.6553096283680128,
+     "sim": 0.4722980191945335
+    }
+   ]
+  },
+  {
+   "support": 0.0014758604098651905,
+   "refute": 0.057143437920539775,
+   "stance": "neutral",
+   "quote": "@mirror.co.uk@web.brid.gy: Rishi Sunak and Nigel Farage earn huge sums on top of MP salary as campaigners demand ban….",
+   "quoteProb": 0.07509937544158085,
+   "supQuote": "@mirror.co.uk@web.brid.gy: Rishi Sunak and Nigel Farage earn huge sums on top of MP salary as campaigners demand ban….",
+   "refQuote": "@mirror.co.uk@web.brid.gy: Rishi Sunak and Nigel Farage earn huge sums on top of MP salary as campaigners demand ban….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@mirror.co.uk@web.brid.gy: Rishi Sunak and Nigel Farage earn huge sums on top of MP salary as campaigners demand ban…",
+   "url": "https://fed.brid.gy/r/https://www.mirror.co.uk/news/politics/nigel-farage-rishi-sunak-jobs-37557338",
+   "date": "2026-08-16T21:30:16.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.5124050747857025,
+   "allSents": [
+    {
+     "text": "@mirror.co.uk@web.brid.gy: Rishi Sunak and Nigel Farage earn huge sums on top of MP salary as campaigners demand ban….",
+     "entail": 0.0026954320576112415,
+     "contradict": 0.24381575021418844,
+     "sim": 0.5124050747857025
+    },
+    {
+     "text": "Rishi Sunak and Nigel Farage earn huge sums on top of MP salary as campaigners demand ban https://fed.brid.gy/r/https://www.mirror.co.uk/news/politics/nigel-farage-rishi-sunak-jobs-37557338",
+     "entail": 0.002016040820259967,
+     "contradict": 0.018565745766276127,
+     "sim": 0.4729301445574017
+    }
+   ]
+  },
+  {
+   "support": 0.0024593619527241654,
+   "refute": 0.30704934841773995,
+   "stance": "neutral",
+   "quote": "On May 23, 2024: UK Prime Minister #RishiSunak calls an early general election for the 4th of July.",
+   "quoteProb": 0.3074100305386954,
+   "supQuote": "On May 23, 2024: UK Prime Minister #RishiSunak calls an early general election for the 4th of July.",
+   "refQuote": "On May 23, 2024: UK Prime Minister #RishiSunak calls an early general election for the 4th of July.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@DavidGrayless: On May 23, 2024: UK Prime Minister #RishiSunak calls an early general election for the 4t…",
+   "url": "https://mastodon.social/@DavidGrayless/116621808022157411",
+   "date": "2026-05-23T03:39:28.818Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.5138533887600518,
+   "allSents": [
+    {
+     "text": "@DavidGrayless: On May 23, 2024: UK Prime Minister #RishiSunak calls an early general election for the 4t….",
+     "entail": 0.003778101648803802,
+     "contradict": 0.9780167965073205,
+     "sim": 0.5138533887600518
+    },
+    {
+     "text": "On May 23, 2024: UK Prime Minister #RishiSunak calls an early general election for the 4th of July.",
+     "entail": 0.004113271171171966,
+     "contradict": 0.9858324912059514,
+     "sim": 0.5135483563224761
+    }
+   ]
+  },
+  {
+   "support": 0.03506324194132451,
+   "refute": 0.003839156037358903,
+   "stance": "neutral",
+   "quote": "@akerix: Rishi Sunak: Primer Ministro Asiático del Reino UnidoRishi Sunak, el primer británico asi….",
+   "quoteProb": 0.04614521050423158,
+   "supQuote": "@akerix: Rishi Sunak: Primer Ministro Asiático del Reino UnidoRishi Sunak, el primer británico asi….",
+   "refQuote": "Rishi Sunak: Primer Ministro Asiático del Reino UnidoRishi Sunak, el primer británico asiático en ocupar el cargo de Primer Ministro del Reino Unido, sirvió de 2022 a 2024.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@akerix: Rishi Sunak: Primer Ministro Asiático del Reino UnidoRishi Sunak, el primer británico asi…",
+   "url": "https://mastodon.social/@akerix/116558018587348581",
+   "date": "2026-05-11T21:16:59.171Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.4867554591809702,
+   "allSents": [
+    {
+     "text": "Rishi Sunak: Primer Ministro Asiático del Reino UnidoRishi Sunak, el primer británico asiático en ocupar el cargo de Primer Ministro del Reino Unido, sirvió de 2022 a 2024.",
+     "entail": 0.0034058853818822203,
+     "contradict": 0.023004297083485996,
+     "sim": 0.4867554591809702
+    },
+    {
+     "text": "Nacido en 1980, Sunak ganó prominencia en la política británica, ocupando vari…#Akerix #RishiSunak #PrimerMinistroAsiatico #DiversidadPoliticahttps://akerix.com/on-this-day/05-12-rishi-sunak-1980",
+     "entail": 0.0014277543452701203,
+     "contradict": 0.04842918737584692,
+     "sim": 0.40234712635660475
+    },
+    {
+     "text": "@akerix: Rishi Sunak: Primer Ministro Asiático del Reino UnidoRishi Sunak, el primer británico asi….",
+     "entail": 0.2368273522394955,
+     "contradict": 0.008629616322930479,
+     "sim": 0.3681966146382799
+    }
+   ]
+  },
+  {
+   "support": 0.9930722475595262,
+   "refute": 0.8396052209960376,
+   "stance": "mixed",
+   "quote": "Update (25 October 2022):Rishi Sunak, on 25 October 2022, has been appointed as the Prime Minister UK after meeting with King Charles III.",
+   "quoteProb": 0.9941731660395507,
+   "supQuote": "Update (25 October 2022):Rishi Sunak, on 25 October 2022, has been appointed as the Prime Minister UK after meeting with King Charles III.",
+   "refQuote": "Let us fact-check the claim made in the post.Claim: Rishi Sunak elected as Britain’s Prime Minister.Fact: Boris Johnson resigned as the Conservative party leader; he is still the Prime Minister of UK till a new PM is elected reportedly by 05 September 2022.",
+   "read": true,
+   "aid": "A3",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "FACTLY",
+   "title": "Rishi Sunak is an Indian-origin British MP who right now is just a ...",
+   "url": "https://factly.in/rishi-sunak-is-an-indian-origin-british-mp-who-right-now-is-just-a-contender-to-become-the-next-pm-of-the-uk/",
+   "date": "2022-07-13T00:00:00Z",
+   "words": 609,
+   "maxSim": 0.8460346164074819,
+   "rating": "FALSE",
+   "claimText": "Rishi Sunak elected as Britain’s Prime Minister",
+   "fcValue": -1,
+   "fcDirection": 1,
+   "allSents": [
+    {
+     "text": "Update (25 October 2022):Rishi Sunak, on 25 October 2022, has been appointed as the Prime Minister UK after meeting with King Charles III.",
+     "entail": 0.9941731660395507,
+     "contradict": 0.0005224300438167804,
+     "sim": 0.8460346164074819
+    },
+    {
+     "text": "The appointment of Rishi Sunak was necessitated after Liz Truss announced her resignation as the Prime Minister of UK on 20 October 2022.",
+     "entail": 0.9053698936116846,
+     "contradict": 0.035479011215211395,
+     "sim": 0.7670921118971185
+    },
+    {
+     "text": "Let us fact-check the claim made in the post.Claim: Rishi Sunak elected as Britain’s Prime Minister.Fact: Boris Johnson resigned as the Conservative party leader; he is still the Prime Minister of UK till a new PM is elected reportedly by 05 September 2022.",
+     "entail": 0.006468538746593282,
+     "contradict": 0.9226946548963648,
+     "sim": 0.7341007303042206
+    },
+    {
+     "text": "As of now, Rishi Sunak is just a contender, he is not elected as the new Prime Minister of UK.To sum it up, Rishi Sunak is an Indian-origin British MP who right now is a contender to become the next PM of the UK.",
+     "entail": 0.2271388133100182,
+     "contradict": 0.016249616736612307,
+     "sim": 0.723953467889884
+    },
+    {
+     "text": "The final results on the vote between Sunak and Truss will are due to be announced on 05 September 2022.Published (13 July 2022):A post is being widely shared on social media claiming that Rishi Sunak had been elected as the new Prime Minister of Britain.",
+     "entail": 0.05270886391106054,
+     "contradict": 0.6220303281328746,
+     "sim": 0.7047145352544377
+    },
+    {
+     "text": "Sunak accepted His Majesty's offer and was appointed Prime Minister and First Lord of the Treasury. pic.twitter.com/UnT3jMS8so— The Royal Family (@RoyalFamily) October 25, 2022 Update (05 August 2022):Another post accompanying a video is also being shared stating that Rishi Sunak was elected as the new Prime Minister of Britain.",
+     "entail": 0.9897694921194524,
+     "contradict": 0.0011394357172421728,
+     "sim": 0.7029227227225062
+    },
+    {
+     "text": "As of now, Rishi Sunak is just a contender, he is not elected as the new Prime Minister of UK.",
+     "entail": 0.011011519520581771,
+     "contradict": 0.18025151125530736,
+     "sim": 0.6928678156822967
+    }
+   ],
+   "fcSim": 0.7469554247644117,
+   "fcLink": {
+    "fwd": 0.0005937127619246815,
+    "back": 0.855746845124321
+   }
+  },
+  {
+   "support": 0.4355205029067448,
+   "refute": 0.009393383548824415,
+   "stance": "neutral",
+   "quote": "\"Sunak Takes over as UK Prime Minister amid Economic Crisis.\"",
+   "quoteProb": 0.49565245930461643,
+   "supQuote": "\"Sunak Takes over as UK Prime Minister amid Economic Crisis.\"",
+   "refQuote": "2022, https://www.npr.org/2022/10/25/1131279642/rishi-sunaks-ascent-to-british-prime-minister-stirs-celebrations-across-india. @KenyaTwitt.",
+   "read": true,
+   "aid": "A8",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Video of Rishi Sunak Lighting Candles Is from 2020, Not His First ...",
+   "url": "https://www.snopes.com/fact-check/sunak-candles-video/",
+   "date": "2022-10-27T06:09:53Z",
+   "words": 383,
+   "maxSim": 0.6227345790663135,
+   "rating": "Miscaptioned",
+   "claimText": "A video shows British Prime Minister Rishi Sunak lighting candles as part of a spiritual and traditional ritual on Oct. 25, 2022, his first day as PM.",
+   "fcValue": 0,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "25, 2022, the Twitter account @ThisIsAfricaTIA tweeted a video and claimed it showed British Prime Minister Rishi Sunak lighting candles on his first day in office, purportedly as part of a spiritual and traditional ritual.",
+     "entail": 0.012734520874324865,
+     "contradict": 0.01116572862162262,
+     "sim": 0.6227345790663135
+    },
+    {
+     "text": "27, 2022 Claim: A video shows British Prime Minister Rishi Sunak lighting candles as part of a spiritual and traditional ritual on Oct.",
+     "entail": 0.27541597697692505,
+     "contradict": 0.0051605743278284035,
+     "sim": 0.6130871765041407
+    },
+    {
+     "text": "2022, https://www.npr.org/2022/10/25/1131279642/rishi-sunaks-ascent-to-british-prime-minister-stirs-celebrations-across-india. @KenyaTwitt.",
+     "entail": 0.12264799450137043,
+     "contradict": 0.016256672739734825,
+     "sim": 0.6047114537875784
+    },
+    {
+     "text": "According to The Associated Press, Sunak was Britain's third prime minister in 2022 alone and is \"the U.K.'s first leader of color.\"",
+     "entail": 0.001972917528643831,
+     "contradict": 0.0012324113091717742,
+     "sim": 0.5929757467615978
+    },
+    {
+     "text": "\"Sunak Takes over as UK Prime Minister amid Economic Crisis.\"",
+     "entail": 0.6226970842236651,
+     "contradict": 0.0004052167567993819,
+     "sim": 0.5785918950831388
+    },
+    {
+     "text": "Video of Rishi Sunak Lighting Candles Is from 2020, Not His First ...",
+     "entail": 0.0007012037421002773,
+     "contradict": 0.03318046452948678,
+     "sim": 0.44748682581053567
+    },
+    {
+     "text": "Sunak came into office following the exit of Liz Truss, whose term as prime minister was described by the reporting as both \"brief\" and \"disastrous.\"",
+     "entail": 0.6154033237378214,
+     "contradict": 0.002121098147219834,
+     "sim": 0.4450977242976948
+    }
+   ],
+   "fcSim": 0.6615744281085811,
+   "fcLink": {
+    "fwd": 0.9870649661330435,
+    "back": 0.0014119178744414318
+   }
+  },
+  {
+   "support": 0.09909298919140551,
+   "refute": 0.03397506725587479,
+   "stance": "neutral",
+   "quote": "Sunak accepted His Majesty's offer and was appointed Prime Minister and First Lord of the Treasury. pic.twitter.com/UnT3jMS8so",
+   "quoteProb": 0.12962999518226326,
+   "supQuote": "Sunak accepted His Majesty's offer and was appointed Prime Minister and First Lord of the Treasury. pic.twitter.com/UnT3jMS8so",
+   "refQuote": "@RoyalFamily: The King received The Rt Hon Rishi Sunak MP at Buckingham Palace today.His Majesty asked ….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@RoyalFamily: The King received The Rt Hon Rishi Sunak MP at Buckingham Palace today.His Majesty asked …",
+   "url": "https://x.com/RoyalFamily/status/1584859948227657728",
+   "date": "",
+   "foundIn": "FACTLY",
+   "words": 0,
+   "maxSim": 0.45786937936321015,
+   "allSents": [
+    {
+     "text": "Sunak accepted His Majesty's offer and was appointed Prime Minister and First Lord of the Treasury. pic.twitter.com/UnT3jMS8so",
+     "entail": 0.28739264382238566,
+     "contradict": 0.003225222010144582,
+     "sim": 0.45786937936321015
+    },
+    {
+     "text": "@RoyalFamily: The King received The Rt Hon Rishi Sunak MP at Buckingham Palace today.His Majesty asked ….",
+     "entail": 0.013747013784856854,
+     "contradict": 0.7045611199364322,
+     "sim": 0.43753903363483115
+    },
+    {
+     "text": "The King received The Rt Hon Rishi Sunak MP at Buckingham Palace today.His Majesty asked him to form a new Administration.",
+     "entail": 0.02029378800451089,
+     "contradict": 0.40912942470222136,
+     "sim": 0.4290389909468456
+    }
+   ]
+  },
+  {
+   "support": 0.04393592821607876,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@RishiSunak: I’m standing to be the next leader of the Conservative Party and your Prime Minister.Let’….",
+   "quoteProb": 0.058581237621438347,
+   "supQuote": "@RishiSunak: I’m standing to be the next leader of the Conservative Party and your Prime Minister.Let’….",
+   "refQuote": "@RishiSunak: I’m standing to be the next leader of the Conservative Party and your Prime Minister.Let’….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@RishiSunak: I’m standing to be the next leader of the Conservative Party and your Prime Minister.Let’…",
+   "url": "https://x.com/RishiSunak/status/1545426650032111616",
+   "date": "",
+   "foundIn": "FACTLY",
+   "words": 0,
+   "maxSim": 0.3759283941061636,
+   "allSents": [
+    {
+     "text": "@RishiSunak: I’m standing to be the next leader of the Conservative Party and your Prime Minister.Let’….",
+     "entail": 0.27003643905381935,
+     "contradict": 0.010039984876347783,
+     "sim": 0.3759283941061636
+    }
+   ]
+  },
+  {
+   "support": 0.0006311093635271683,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Well done Ashish Nehra on becoming the next UK Prime Minister.",
+   "quoteProb": 0.0007095026454686165,
+   "supQuote": "Well done Ashish Nehra on becoming the next UK Prime Minister.",
+   "refQuote": "@KDasgupta_18: Well done Ashish Nehra on becoming the next UK Prime Minister.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@KDasgupta_18: Well done Ashish Nehra on becoming the next UK Prime Minister. Bring 'IT' home. #Kohinoor…",
+   "url": "https://x.com/KDasgupta_18/status/1584544441078906882",
+   "date": "",
+   "foundIn": "The Free Press Journal",
+   "words": 0,
+   "maxSim": 0.3719650148815351,
+   "allSents": [
+    {
+     "text": "@KDasgupta_18: Well done Ashish Nehra on becoming the next UK Prime Minister.",
+     "entail": 0.001925593031893391,
+     "contradict": 0.8937511356017079,
+     "sim": 0.3719650148815351
+    },
+    {
+     "text": "Well done Ashish Nehra on becoming the next UK Prime Minister.",
+     "entail": 0.004294828739725035,
+     "contradict": 0.769063189881902,
+     "sim": 0.35781975044013375
+    }
+   ]
+  },
+  {
+   "support": 0.26317283087037946,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@crazy__shikhu: Congratulations Ashish Nehra for becoming the Prime Minister of Britain#RishiSunakPM pic.….",
+   "quoteProb": 0.265393520664185,
+   "supQuote": "@crazy__shikhu: Congratulations Ashish Nehra for becoming the Prime Minister of Britain#RishiSunakPM pic.….",
+   "refQuote": "@crazy__shikhu: Congratulations Ashish Nehra for becoming the Prime Minister of Britain#RishiSunakPM pic.….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@crazy__shikhu: Congratulations Ashish Nehra for becoming the Prime Minister of Britain#RishiSunakPM pic.…",
+   "url": "https://x.com/crazy__shikhu/status/1584544040250273792",
+   "date": "",
+   "foundIn": "The Free Press Journal",
+   "words": 0,
+   "maxSim": 0.41150156901501966,
+   "allSents": [
+    {
+     "text": "@crazy__shikhu: Congratulations Ashish Nehra for becoming the Prime Minister of Britain#RishiSunakPM pic.….",
+     "entail": 0.8330621089282826,
+     "contradict": 0.003658923486382057,
+     "sim": 0.41150156901501966
+    },
+    {
+     "text": "Congratulations Ashish Nehra for becoming the Prime Minister of Britain#RishiSunakPM pic.twitter.com/HMJvDcAHSp",
+     "entail": 0.8337481623735026,
+     "contradict": 0.00508835933581325,
+     "sim": 0.40768091681972174
+    }
+   ]
+  },
+  {
+   "support": 0.00002561373933056711,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@DJSingh85016049: Rishi Sunak and Ashish Nehra seem to be brothers who were estranged in Kumbh Ka Mela.#Rum….",
+   "quoteProb": 0.000029167128814343368,
+   "supQuote": "@DJSingh85016049: Rishi Sunak and Ashish Nehra seem to be brothers who were estranged in Kumbh Ka Mela.#Rum….",
+   "refQuote": "Rishi Sunak and Ashish Nehra seem to be brothers who were estranged in Kumbh Ka Mela.#Rumor😜😆 pic.twitter.com/rMSrFOZb3r",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@DJSingh85016049: Rishi Sunak and Ashish Nehra seem to be brothers who were estranged in Kumbh Ka Mela.#Rum…",
+   "url": "https://x.com/DJSingh85016049/status/1584505204913111040",
+   "date": "",
+   "foundIn": "The Free Press Journal",
+   "words": 0,
+   "maxSim": 0.334645283376515,
+   "allSents": [
+    {
+     "text": "Rishi Sunak and Ashish Nehra seem to be brothers who were estranged in Kumbh Ka Mela.#Rumor😜😆 pic.twitter.com/rMSrFOZb3r",
+     "entail": 0.0002517778899778134,
+     "contradict": 0.9085459109060025,
+     "sim": 0.334645283376515
+    },
+    {
+     "text": "@DJSingh85016049: Rishi Sunak and Ashish Nehra seem to be brothers who were estranged in Kumbh Ka Mela.#Rum….",
+     "entail": 0.00033076470452363685,
+     "contradict": 0.932809782957445,
+     "sim": 0.33086331445104555
+    }
+   ]
+  },
+  {
+   "support": 0.0016305835864482772,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@RishiSunak: Prime Minister @narendramodi great to see you in New Delhi today.",
+   "quoteProb": 0.002174111448597703,
+   "supQuote": "@RishiSunak: Prime Minister @narendramodi great to see you in New Delhi today.",
+   "refQuote": "@RishiSunak: Prime Minister @narendramodi great to see you in New Delhi today.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@RishiSunak: Prime Minister @narendramodi great to see you in New Delhi today. Congratulations on 25 y…",
+   "url": "https://x.com/RishiSunak/status/2109978833201902028",
+   "date": "",
+   "foundIn": "Asian News International",
+   "words": 0,
+   "maxSim": 0.3910161990676352,
+   "allSents": [
+    {
+     "text": "@RishiSunak: Prime Minister @narendramodi great to see you in New Delhi today.",
+     "entail": 0.008360478846669189,
+     "contradict": 0.023060474816634435,
+     "sim": 0.3910161990676352
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4164 @@
+{
+ "id": "f16",
+ "claim": "Is the Earth flat?",
+ "label": false,
+ "ms": 33665,
+ "verdict": "MOSTLY_FALSE",
+ "truth_score": 31,
+ "confidence": 67,
+ "counts": {
+  "read": 22,
+  "words": 19368,
+  "sentences": 247,
+  "supports": 8,
+  "refutes": 15,
+  "neutral": 40
+ },
+ "statement": "the Earth is flat",
+ "units": [
+  {
+   "support": 0.22620842120392068,
+   "refute": 0.002142515660041936,
+   "stance": "neutral",
+   "quote": "Notes from a Flat Earth Conference. https://www.willpatrick.co.uk/articles/notes-from-a-flat-earth-conference",
+   "quoteProb": 0.30161122827189424,
+   "supQuote": "Notes from a Flat Earth Conference. https://www.willpatrick.co.uk/articles/notes-from-a-flat-earth-conference",
+   "refQuote": "Notes from a Flat Earth Conference. https://www.willpatrick.co.uk/articles/notes-from-a-flat-earth-conference",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Notes from a Flat Earth Conference",
+   "url": "https://news.ycombinator.com/item?id=24223860",
+   "date": "2020-08-20T14:50:08Z",
+   "score": 91,
+   "numComments": 166,
+   "words": 0,
+   "maxSim": 0.7094321882787067,
+   "allSents": [
+    {
+     "text": "Notes from a Flat Earth Conference. https://www.willpatrick.co.uk/articles/notes-from-a-flat-earth-conference",
+     "entail": 0.30161122827189424,
+     "contradict": 0.0029609915507791624,
+     "sim": 0.7094321882787067
+    }
+   ]
+  },
+  {
+   "support": 0.11395018078771726,
+   "refute": 0.011452644308782164,
+   "stance": "neutral",
+   "quote": "How YouTube converted people to flat Earth. https://www.bbc.co.uk/news/av/stories-49021903/flat-earth-how-did-youtube-help-spread-a-conspiracy-theory",
+   "quoteProb": 0.151933574383623,
+   "supQuote": "How YouTube converted people to flat Earth. https://www.bbc.co.uk/news/av/stories-49021903/flat-earth-how-did-youtube-help-spread-a-conspiracy-theory",
+   "refQuote": "How YouTube converted people to flat Earth. https://www.bbc.co.uk/news/av/stories-49021903/flat-earth-how-did-youtube-help-spread-a-conspiracy-theory",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "How YouTube converted people to flat Earth",
+   "url": "https://news.ycombinator.com/item?id=20470274",
+   "date": "2019-07-18T14:39:37Z",
+   "score": 55,
+   "numComments": 129,
+   "words": 0,
+   "maxSim": 0.616526794462291,
+   "allSents": [
+    {
+     "text": "How YouTube converted people to flat Earth. https://www.bbc.co.uk/news/av/stories-49021903/flat-earth-how-did-youtube-help-spread-a-conspiracy-theory",
+     "entail": 0.280001314078342,
+     "contradict": 0.023310092326325846,
+     "sim": 0.616526794462291
+    }
+   ]
+  },
+  {
+   "support": 0.001727406588297284,
+   "refute": 0.7238252262203488,
+   "stance": "refutes",
+   "quote": "Quora Bans Me for Saying the Earth Isn’t Flat. https://medium.com/@brothke/quora-banned-me-for-saying-the-earth-isnt-flat-9bd98010c09d",
+   "quoteProb": 0.9651003016271318,
+   "supQuote": "Quora Bans Me for Saying the Earth Isn’t Flat. https://medium.com/@brothke/quora-banned-me-for-saying-the-earth-isnt-flat-9bd98010c09d",
+   "refQuote": "Quora Bans Me for Saying the Earth Isn’t Flat. https://medium.com/@brothke/quora-banned-me-for-saying-the-earth-isnt-flat-9bd98010c09d",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Quora Bans Me for Saying the Earth Isn’t Flat",
+   "url": "https://news.ycombinator.com/item?id=23926338",
+   "date": "2020-07-23T11:54:47Z",
+   "score": 38,
+   "numComments": 83,
+   "words": 0,
+   "maxSim": 0.7156611684650834,
+   "allSents": [
+    {
+     "text": "Quora Bans Me for Saying the Earth Isn’t Flat. https://medium.com/@brothke/quora-banned-me-for-saying-the-earth-isnt-flat-9bd98010c09d",
+     "entail": 0.003838681307327298,
+     "contradict": 0.9792631612437532,
+     "sim": 0.7156611684650834
+    }
+   ]
+  },
+  {
+   "support": 0.06198181470034282,
+   "refute": 0.005615434766632409,
+   "stance": "neutral",
+   "quote": "A man is about to launch himself in a homemade rocket to prove the Earth is flat. http://www.chicagotribune.com/bluesky/technology/ct-flat-earth-rocket-20171122-story.html",
+   "quoteProb": 0.0826424196004571,
+   "supQuote": "A man is about to launch himself in a homemade rocket to prove the Earth is flat. http://www.chicagotribune.com/bluesky/technology/ct-flat-earth-rocket-20171122-story.html",
+   "refQuote": "A man is about to launch himself in a homemade rocket to prove the Earth is flat. http://www.chicagotribune.com/bluesky/technology/ct-flat-earth-rocket-20171122-story.html",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "A man is about to launch himself in a homemade rocket to prove the Earth is flat",
+   "url": "https://news.ycombinator.com/item?id=15764574",
+   "date": "2017-11-23T12:25:35Z",
+   "score": 38,
+   "numComments": 63,
+   "words": 0,
+   "maxSim": 0.636202039982552,
+   "allSents": [
+    {
+     "text": "A man is about to launch himself in a homemade rocket to prove the Earth is flat. http://www.chicagotribune.com/bluesky/technology/ct-flat-earth-rocket-20171122-story.html",
+     "entail": 0.08603412061884308,
+     "contradict": 0.010389235489333196,
+     "sim": 0.636202039982552
+    }
+   ]
+  },
+  {
+   "support": 0.11720875925046292,
+   "refute": 0.02948910061558565,
+   "stance": "neutral",
+   "quote": "America’s flat-Earth movement appears to be growing. http://www.economist.com/blogs/graphicdetail/2017/11/daily-chart-21",
+   "quoteProb": 0.1562783456672839,
+   "supQuote": "America’s flat-Earth movement appears to be growing. http://www.economist.com/blogs/graphicdetail/2017/11/daily-chart-21",
+   "refQuote": "America’s flat-Earth movement appears to be growing. http://www.economist.com/blogs/graphicdetail/2017/11/daily-chart-21",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "America’s flat-Earth movement appears to be growing",
+   "url": "https://news.ycombinator.com/item?id=15813507",
+   "date": "2017-11-30T04:37:49Z",
+   "score": 34,
+   "numComments": 56,
+   "words": 0,
+   "maxSim": 0.6455303613718291,
+   "allSents": [
+    {
+     "text": "America’s flat-Earth movement appears to be growing. http://www.economist.com/blogs/graphicdetail/2017/11/daily-chart-21",
+     "entail": 0.15829989806507583,
+     "contradict": 0.05230178400143179,
+     "sim": 0.6455303613718291
+    }
+   ]
+  },
+  {
+   "support": 0.7353514528434201,
+   "refute": 0.0002962485533930323,
+   "stance": "supports",
+   "quote": "The Earth is Flat. https://bartoszmilewski.com/2018/01/11/the-earth-is-flat/",
+   "quoteProb": 0.9804686037912268,
+   "supQuote": "The Earth is Flat. https://bartoszmilewski.com/2018/01/11/the-earth-is-flat/",
+   "refQuote": "The Earth is Flat. https://bartoszmilewski.com/2018/01/11/the-earth-is-flat/",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "The Earth is Flat",
+   "url": "https://news.ycombinator.com/item?id=16130908",
+   "date": "2018-01-12T06:50:13Z",
+   "score": 32,
+   "numComments": 13,
+   "words": 0,
+   "maxSim": 0.8430024831299321,
+   "allSents": [
+    {
+     "text": "The Earth is Flat. https://bartoszmilewski.com/2018/01/11/the-earth-is-flat/",
+     "entail": 0.9804686037912268,
+     "contradict": 0.0003949980711907097,
+     "sim": 0.8430024831299321
+    }
+   ]
+  },
+  {
+   "support": 0.009516513587129277,
+   "refute": 0.05614567774591879,
+   "stance": "neutral",
+   "quote": "'Mad' Mike Hughes, flat-Earth theorist, dies in rocket mishap. https://www.washingtonpost.com/science/2020/02/23/mad-mike-hughes-dead/",
+   "quoteProb": 0.07486090366122505,
+   "supQuote": "'Mad' Mike Hughes, flat-Earth theorist, dies in rocket mishap. https://www.washingtonpost.com/science/2020/02/23/mad-mike-hughes-dead/",
+   "refQuote": "'Mad' Mike Hughes, flat-Earth theorist, dies in rocket mishap. https://www.washingtonpost.com/science/2020/02/23/mad-mike-hughes-dead/",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "'Mad' Mike Hughes, flat-Earth theorist, dies in rocket mishap",
+   "url": "https://news.ycombinator.com/item?id=22404424",
+   "date": "2020-02-24T14:54:35Z",
+   "score": 31,
+   "numComments": 68,
+   "words": 0,
+   "maxSim": 0.4816948885135931,
+   "allSents": [
+    {
+     "text": "'Mad' Mike Hughes, flat-Earth theorist, dies in rocket mishap. https://www.washingtonpost.com/science/2020/02/23/mad-mike-hughes-dead/",
+     "entail": 0.04073715474629708,
+     "contradict": 0.36402158492302533,
+     "sim": 0.4816948885135931
+    }
+   ]
+  },
+  {
+   "support": 0.0156908244952757,
+   "refute": 0.005347448123049102,
+   "stance": "neutral",
+   "quote": "Why We Should Listen to Flat Earth Believers (Even Though They're Totally Wrong). http://www.gizmodo.co.uk/2018/05/why-we-should-listen-to-flat-earth-believers-even-though-theyre-completely-wrong/",
+   "quoteProb": 0.02092109932703427,
+   "supQuote": "Why We Should Listen to Flat Earth Believers (Even Though They're Totally Wrong). http://www.gizmodo.co.uk/2018/05/why-we-should-listen-to-flat-earth-believers-even-though-theyre-completely-wrong/",
+   "refQuote": "Why We Should Listen to Flat Earth Believers (Even Though They're Totally Wrong). http://www.gizmodo.co.uk/2018/05/why-we-should-listen-to-flat-earth-believers-even-though-theyre-completely-wrong/",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Why We Should Listen to Flat Earth Believers (Even Though They're Totally Wrong)",
+   "url": "https://news.ycombinator.com/item?id=17057912",
+   "date": "2018-05-13T08:32:06Z",
+   "score": 30,
+   "numComments": 97,
+   "words": 0,
+   "maxSim": 0.5961423081648514,
+   "allSents": [
+    {
+     "text": "Why We Should Listen to Flat Earth Believers (Even Though They're Totally Wrong). http://www.gizmodo.co.uk/2018/05/why-we-should-listen-to-flat-earth-believers-even-though-theyre-completely-wrong/",
+     "entail": 0.04120983145928328,
+     "contradict": 0.012143472352013079,
+     "sim": 0.5961423081648514
+    }
+   ]
+  },
+  {
+   "support": 0.6885096932041705,
+   "refute": 0.0009722150061139719,
+   "stance": "supports",
+   "quote": "Why Rings of Power’s Middle Earth Feels Flat. https://acoup.blog/2022/12/16/collections-why-rings-of-powers-middle-earth-feels-flat/",
+   "quoteProb": 0.9180129242722275,
+   "supQuote": "Why Rings of Power’s Middle Earth Feels Flat. https://acoup.blog/2022/12/16/collections-why-rings-of-powers-middle-earth-feels-flat/",
+   "refQuote": "Why Rings of Power’s Middle Earth Feels Flat. https://acoup.blog/2022/12/16/collections-why-rings-of-powers-middle-earth-feels-flat/",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Why Rings of Power’s Middle Earth Feels Flat",
+   "url": "https://news.ycombinator.com/item?id=34011988",
+   "date": "2022-12-16T07:56:53Z",
+   "score": 26,
+   "numComments": 5,
+   "words": 0,
+   "maxSim": 0.704511220656258,
+   "allSents": [
+    {
+     "text": "Why Rings of Power’s Middle Earth Feels Flat. https://acoup.blog/2022/12/16/collections-why-rings-of-powers-middle-earth-feels-flat/",
+     "entail": 0.9180129242722275,
+     "contradict": 0.0013668564689595657,
+     "sim": 0.704511220656258
+    }
+   ]
+  },
+  {
+   "support": 0.41079452383934467,
+   "refute": 0.001542021086637067,
+   "stance": "neutral",
+   "quote": "Man plans to launch himself in a homemade rocket to prove the Earth is flat. https://www.washingtonpost.com/news/speaking-of-science/wp/2017/11/21/this-man-is-about-to-launch-himself-in-his-homemade-rocket-to-prove-the-earth-is-flat/?hpid=hp_hp-more-top-stories-2_sos-rocketman-315pm%3Ahomepage%2Fstory",
+   "quoteProb": 0.5477260317857929,
+   "supQuote": "Man plans to launch himself in a homemade rocket to prove the Earth is flat. https://www.washingtonpost.com/news/speaking-of-science/wp/2017/11/21/this-man-is-about-to-launch-himself-in-his-homemade-rocket-to-prove-the-earth-is-flat/?hpid=hp_hp-more-top-stories-2_sos-rocketman-315pm%3Ahomepage%2Fstory",
+   "refQuote": "Man plans to launch himself in a homemade rocket to prove the Earth is flat. https://www.washingtonpost.com/news/speaking-of-science/wp/2017/11/21/this-man-is-about-to-launch-himself-in-his-homemade-rocket-to-prove-the-earth-is-flat/?hpid=hp_hp-more-top-stories-2_sos-rocketman-315pm%3Ahomepage%2Fstory",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Man plans to launch himself in a homemade rocket to prove the Earth is flat",
+   "url": "https://news.ycombinator.com/item?id=15753157",
+   "date": "2017-11-22T00:40:31Z",
+   "score": 21,
+   "numComments": 32,
+   "words": 0,
+   "maxSim": 0.6527483922095899,
+   "allSents": [
+    {
+     "text": "Man plans to launch himself in a homemade rocket to prove the Earth is flat. https://www.washingtonpost.com/news/speaking-of-science/wp/2017/11/21/this-man-is-about-to-launch-himself-in-his-homemade-rocket-to-prove-the-earth-is-flat/?hpid=hp_hp-more-top-stories-2_sos-rocketman-315pm%3Ahomepage%2Fstory",
+     "entail": 0.5477260317857929,
+     "contradict": 0.002650108251228609,
+     "sim": 0.6527483922095899
+    }
+   ]
+  },
+  {
+   "support": 0.4359356603990748,
+   "refute": 0.0004069938963533543,
+   "stance": "neutral",
+   "quote": "My Father Firmly Believes the Earth Is Flat, How to Help. https://www.quora.com/My-father-very-firmly-believes-the-Earth-is-flat-and-that-round-Earth-is-a-conspiracy-put-together-by-the-New-World-Order-to-brainwash-people-What-absolutely-irrefutable-counterargument-can-I-make-that-doesnt-use?share=1",
+   "quoteProb": 0.5812475471987664,
+   "supQuote": "My Father Firmly Believes the Earth Is Flat, How to Help. https://www.quora.com/My-father-very-firmly-believes-the-Earth-is-flat-and-that-round-Earth-is-a-conspiracy-put-together-by-the-New-World-Order-to-brainwash-people-What-absolutely-irrefutable-counterargument-can-I-make-that-doesnt-use?share=1",
+   "refQuote": "My Father Firmly Believes the Earth Is Flat, How to Help. https://www.quora.com/My-father-very-firmly-believes-the-Earth-is-flat-and-that-round-Earth-is-a-conspiracy-put-together-by-the-New-World-Order-to-brainwash-people-What-absolutely-irrefutable-counterargument-can-I-make-that-doesnt-use?share=1",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "My Father Firmly Believes the Earth Is Flat, How to Help",
+   "url": "https://news.ycombinator.com/item?id=24636495",
+   "date": "2020-09-30T07:45:37Z",
+   "score": 20,
+   "numComments": 42,
+   "words": 0,
+   "maxSim": 0.6546400600350253,
+   "allSents": [
+    {
+     "text": "My Father Firmly Believes the Earth Is Flat, How to Help. https://www.quora.com/My-father-very-firmly-believes-the-Earth-is-flat-and-that-round-Earth-is-a-conspiracy-put-together-by-the-New-World-Order-to-brainwash-people-What-absolutely-irrefutable-counterargument-can-I-make-that-doesnt-use?share=1",
+     "entail": 0.968745911997944,
+     "contradict": 0.000693818261540849,
+     "sim": 0.6546400600350253
+    }
+   ]
+  },
+  {
+   "support": 0.0028093435644499787,
+   "refute": 0.7040611810050053,
+   "stance": "refutes",
+   "quote": "Quora Banned Me for Saying the Earth Isn't Flat. https://medium.com/@brothke/quora-banned-me-for-saying-the-earth-isnt-flat-9bd98010c09d",
+   "quoteProb": 0.938748241340007,
+   "supQuote": "Quora Banned Me for Saying the Earth Isn't Flat. https://medium.com/@brothke/quora-banned-me-for-saying-the-earth-isnt-flat-9bd98010c09d",
+   "refQuote": "Quora Banned Me for Saying the Earth Isn't Flat. https://medium.com/@brothke/quora-banned-me-for-saying-the-earth-isnt-flat-9bd98010c09d",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Quora Banned Me for Saying the Earth Isn't Flat",
+   "url": "https://news.ycombinator.com/item?id=23920135",
+   "date": "2020-07-22T18:34:06Z",
+   "score": 20,
+   "numComments": 5,
+   "words": 0,
+   "maxSim": 0.7070383930991376,
+   "allSents": [
+    {
+     "text": "Quora Banned Me for Saying the Earth Isn't Flat. https://medium.com/@brothke/quora-banned-me-for-saying-the-earth-isnt-flat-9bd98010c09d",
+     "entail": 0.0037457914192666384,
+     "contradict": 0.9811386879689447,
+     "sim": 0.7070383930991376
+    }
+   ]
+  },
+  {
+   "support": 0.09230677863147246,
+   "refute": 0.0012625619024713326,
+   "stance": "neutral",
+   "quote": "I watched hundreds of flat-Earth videos to learn how conspiracy theories spread. https://thenextweb.com/news/flat-earth-videos-learn-how-conspiracy-theories-spread",
+   "quoteProb": 0.12307570484196328,
+   "supQuote": "I watched hundreds of flat-Earth videos to learn how conspiracy theories spread. https://thenextweb.com/news/flat-earth-videos-learn-how-conspiracy-theories-spread",
+   "refQuote": "I watched hundreds of flat-Earth videos to learn how conspiracy theories spread. https://thenextweb.com/news/flat-earth-videos-learn-how-conspiracy-theories-spread",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "I watched hundreds of flat-Earth videos to learn how conspiracy theories spread",
+   "url": "https://news.ycombinator.com/item?id=31976625",
+   "date": "2022-07-04T13:09:53Z",
+   "score": 18,
+   "numComments": 4,
+   "words": 0,
+   "maxSim": 0.5388306259716247,
+   "allSents": [
+    {
+     "text": "I watched hundreds of flat-Earth videos to learn how conspiracy theories spread. https://thenextweb.com/news/flat-earth-videos-learn-how-conspiracy-theories-spread",
+     "entail": 0.30060701329963324,
+     "contradict": 0.004249954562295471,
+     "sim": 0.5388306259716247
+    }
+   ]
+  },
+  {
+   "support": 0.06910546123154593,
+   "refute": 0.006601378665901424,
+   "stance": "neutral",
+   "quote": "A man will launch himself in a rocket designed by himself to prove Earth is flat. http://www.madmikehughes.com/",
+   "quoteProb": 0.09214061497539458,
+   "supQuote": "A man will launch himself in a rocket designed by himself to prove Earth is flat. http://www.madmikehughes.com/",
+   "refQuote": "A man will launch himself in a rocket designed by himself to prove Earth is flat. http://www.madmikehughes.com/",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "A man will launch himself in a rocket designed by himself to prove Earth is flat",
+   "url": "https://news.ycombinator.com/item?id=15765391",
+   "date": "2017-11-23T14:55:23Z",
+   "score": 17,
+   "numComments": 7,
+   "words": 0,
+   "maxSim": 0.6620034184838464,
+   "allSents": [
+    {
+     "text": "A man will launch himself in a rocket designed by himself to prove Earth is flat. http://www.madmikehughes.com/",
+     "entail": 0.09214061497539458,
+     "contradict": 0.0109112155642414,
+     "sim": 0.6620034184838464
+    }
+   ]
+  },
+  {
+   "support": 0.042178366240999916,
+   "refute": 0.049404886148895835,
+   "stance": "neutral",
+   "quote": "Other popular myths they popularized include: the medieval “flat Earth”, including the belief that Christopher Columbus would fall off the planet (Aristotle knew of a round Earth in 350 B.C.E. an…",
+   "quoteProb": 0.06587318153186111,
+   "supQuote": "Other popular myths they popularized include: the medieval “flat Earth”, including the belief that Christopher Columbus would fall off the planet (Aristotle knew of a round Earth in 350 B.C.E. an…",
+   "refQuote": "Other popular myths they popularized include: the medieval “flat Earth”, including the belief that Christopher Columbus would fall off the planet (Aristotle knew of a round Earth in 350 B.C.E. an…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Opposition to Galileo was scientific, not just religious (2016)”",
+   "url": "https://news.ycombinator.com/item?id=50607430",
+   "date": "2026-11-23T04:17:38Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5157405427777821,
+   "allSents": [
+    {
+     "text": "Other popular myths they popularized include: the medieval “flat Earth”, including the belief that Christopher Columbus would fall off the planet (Aristotle knew of a round Earth in 350 B.C.E. an…",
+     "entail": 0.15205948563415125,
+     "contradict": 0.2064115565484798,
+     "sim": 0.5157405427777821
+    }
+   ]
+  },
+  {
+   "support": 0.15314950855701026,
+   "refute": 0.025965729661956656,
+   "stance": "neutral",
+   "quote": "If it was a choice between looking it up in an encyclopedia and AI summaries, I’d get it, but there’s plenty of flat earth websites out there.",
+   "quoteProb": 0.20419934474268037,
+   "supQuote": "If it was a choice between looking it up in an encyclopedia and AI summaries, I’d get it, but there’s plenty of flat earth websites out there.",
+   "refQuote": "If it was a choice between looking it up in an encyclopedia and AI summaries, I’d get it, but there’s plenty of flat earth websites out there.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Why is Google cutting off Search from AI-free schools? Here are some theories”",
+   "url": "https://news.ycombinator.com/item?id=50486966",
+   "date": "2026-11-13T17:41:47Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6345742345683316,
+   "allSents": [
+    {
+     "text": "If it was a choice between looking it up in an encyclopedia and AI summaries, I’d get it, but there’s plenty of flat earth websites out there.",
+     "entail": 0.21361409001547466,
+     "contradict": 0.0484041892805873,
+     "sim": 0.6345742345683316
+    }
+   ]
+  },
+  {
+   "support": 0.6020032380942961,
+   "refute": 0.0009572280893061346,
+   "stance": "supports",
+   "quote": "Next one will find a scientific proof that the earth is flat after all.",
+   "quoteProb": 0.8026709841257281,
+   "supQuote": "Next one will find a scientific proof that the earth is flat after all.",
+   "refQuote": "Next one will find a scientific proof that the earth is flat after all.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Researchers detail over 1,500 verified cases of children with past-life memories”",
+   "url": "https://news.ycombinator.com/item?id=50485259",
+   "date": "2026-11-13T15:49:28Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7671856594105824,
+   "allSents": [
+    {
+     "text": "Next one will find a scientific proof that the earth is flat after all.",
+     "entail": 0.8026709841257281,
+     "contradict": 0.0012763041190748461,
+     "sim": 0.7671856594105824
+    }
+   ]
+  },
+  {
+   "support": 0.08511480959316767,
+   "refute": 0.017889070075556332,
+   "stance": "neutral",
+   "quote": "People also said the earth was flat for thousands of years.",
+   "quoteProb": 0.11348641279089022,
+   "supQuote": "People also said the earth was flat for thousands of years.",
+   "refQuote": "People also said the earth was flat for thousands of years.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Researchers discover rare star system that emits radio signals every 8 minutes”",
+   "url": "https://news.ycombinator.com/item?id=50470464",
+   "date": "2026-11-12T17:00:56Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7986046468756164,
+   "allSents": [
+    {
+     "text": "People also said the earth was flat for thousands of years.",
+     "entail": 0.11348641279089022,
+     "contradict": 0.02385209343407511,
+     "sim": 0.7986046468756164
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Claude Fable 5.2 and Mythos 5.2”",
+   "url": "https://news.ycombinator.com/item?id=50432020",
+   "date": "2026-11-09T20:57:58Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.690756456992512,
+   "allSents": [
+    {
+     "text": "If you go back in time far enough, your logic can successfully be used to demonstrate the earth is flat.\"Could all these people seriously be wrong?\"",
+     "entail": 0.13073962139213444,
+     "contradict": 0.006951128506091716,
+     "sim": 0.690756456992512
+    }
+   ]
+  },
+  {
+   "support": 0.006367302210562637,
+   "refute": 0.13642144611479945,
+   "stance": "neutral",
+   "quote": "Which is something that adtech, social and trad media, and troll farms have perfected already.We literally have people running around convinced the earth is flat.",
+   "quoteProb": 0.18189526148639928,
+   "supQuote": "Which is something that adtech, social and trad media, and troll farms have perfected already.We literally have people running around convinced the earth is flat.",
+   "refQuote": "Which is something that adtech, social and trad media, and troll farms have perfected already.We literally have people running around convinced the earth is flat.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “AI is dramatically accelerating AI research”",
+   "url": "https://news.ycombinator.com/item?id=50403759",
+   "date": "2026-11-07T11:54:47Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.642394680460988,
+   "allSents": [
+    {
+     "text": "Which is something that adtech, social and trad media, and troll farms have perfected already.We literally have people running around convinced the earth is flat.",
+     "entail": 0.014463852525697178,
+     "contradict": 0.2453681820662616,
+     "sim": 0.642394680460988
+    }
+   ]
+  },
+  {
+   "support": 0.003178233688822302,
+   "refute": 0.4411227544739783,
+   "stance": "neutral",
+   "quote": "Nick Davies wrote \"Flat Earth News\" about this very problem in 2008:https://en.wikipedia.org/wiki/Nick_Davies#Bibliography",
+   "quoteProb": 0.5881636726319711,
+   "supQuote": "Nick Davies wrote \"Flat Earth News\" about this very problem in 2008:https://en.wikipedia.org/wiki/Nick_Davies#Bibliography",
+   "refQuote": "Nick Davies wrote \"Flat Earth News\" about this very problem in 2008:https://en.wikipedia.org/wiki/Nick_Davies#Bibliography",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Goodbye from Salon”",
+   "url": "https://news.ycombinator.com/item?id=50389468",
+   "date": "2026-11-06T08:02:40Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6045320084935448,
+   "allSents": [
+    {
+     "text": "Nick Davies wrote \"Flat Earth News\" about this very problem in 2008:https://en.wikipedia.org/wiki/Nick_Davies#Bibliography",
+     "entail": 0.0048703442662312016,
+     "contradict": 0.9561978067114777,
+     "sim": 0.6045320084935448
+    }
+   ]
+  },
+  {
+   "support": 0.003020778649279029,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "It was a decent-ish heuristic for its time, but it ran into the fundamental issue that the people you consider \"friends\", the people you want to see life updates from, and the people who like the same kind of content you do, are groups with some overlap, but they are not the same people.You probably want to see the pictures of your cousin's new kid, but you don't care for her flat Earth content or crocheting …",
+   "quoteProb": 0.004027704865705372,
+   "supQuote": "It was a decent-ish heuristic for its time, but it ran into the fundamental issue that the people you consider \"friends\", the people you want to see life updates from, and the people who like the same kind of content you do, are groups with some overlap, but they are not the same people.You probably want to see the pictures of your cousin's new kid, but you don't care for her flat Earth content or crocheting …",
+   "refQuote": "It was a decent-ish heuristic for its time, but it ran into the fundamental issue that the people you consider \"friends\", the people you want to see life updates from, and the people who like the same kind of content you do, are groups with some overlap, but they are not the same people.You probably want to see the pictures of your cousin's new kid, but you don't care for her flat Earth content or crocheting …",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “HackerTube: YouTube built from videos recommended by HN”",
+   "url": "https://news.ycombinator.com/item?id=50328348",
+   "date": "2026-11-01T18:38:14Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.3329644009736903,
+   "allSents": [
+    {
+     "text": "It was a decent-ish heuristic for its time, but it ran into the fundamental issue that the people you consider \"friends\", the people you want to see life updates from, and the people who like the same kind of content you do, are groups with some overlap, but they are not the same people.You probably want to see the pictures of your cousin's new kid, but you don't care for her flat Earth content or crocheting …",
+     "entail": 0.04276421416309047,
+     "contradict": 0.4115752899224625,
+     "sim": 0.3329644009736903
+    }
+   ]
+  },
+  {
+   "support": 0.2838678278283376,
+   "refute": 0.006532172636557683,
+   "stance": "neutral",
+   "quote": "Comment on “Genie 4”. lol why would they add bad examples on purpose? that's such an \"earth is flat\" take",
+   "quoteProb": 0.37849043710445013,
+   "supQuote": "Comment on “Genie 4”. lol why would they add bad examples on purpose? that's such an \"earth is flat\" take",
+   "refQuote": "Comment on “Genie 4”. lol why would they add bad examples on purpose? that's such an \"earth is flat\" take",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Genie 4”",
+   "url": "https://news.ycombinator.com/item?id=50271586",
+   "date": "2026-10-28T10:56:56Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.565711250300297,
+   "allSents": [
+    {
+     "text": "Comment on “Genie 4”. lol why would they add bad examples on purpose? that's such an \"earth is flat\" take",
+     "entail": 0.49855492696241877,
+     "contradict": 0.017931827839224482,
+     "sim": 0.565711250300297
+    }
+   ]
+  },
+  {
+   "support": 0.0037900850990057284,
+   "refute": 0.0860093733511826,
+   "stance": "neutral",
+   "quote": "And that's before we go into the outlandish bullshit conspiracy crap like \"ZOG/zionist occupied government\", \"flat earth\", \"9/11 was faked\", \"t…",
+   "quoteProb": 0.11467916446824346,
+   "supQuote": "And that's before we go into the outlandish bullshit conspiracy crap like \"ZOG/zionist occupied government\", \"flat earth\", \"9/11 was faked\", \"t…",
+   "refQuote": "And that's before we go into the outlandish bullshit conspiracy crap like \"ZOG/zionist occupied government\", \"flat earth\", \"9/11 was faked\", \"t…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Wikipedia's Cleanup of AI-Generated Content”",
+   "url": "https://news.ycombinator.com/item?id=50257882",
+   "date": "2026-10-27T12:04:30Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4670875378589322,
+   "allSents": [
+    {
+     "text": "And that's before we go into the outlandish bullshit conspiracy crap like \"ZOG/zionist occupied government\", \"flat earth\", \"9/11 was faked\", \"t…",
+     "entail": 0.017642512443879176,
+     "contradict": 0.7306338556826211,
+     "sim": 0.4670875378589322
+    }
+   ]
+  },
+  {
+   "support": 0.4414647054126212,
+   "refute": 0.010102378845361634,
+   "stance": "neutral",
+   "quote": "Join Me at FOSDEM 27”. https://en.wikipedia.org/wiki/Modern_flat_Earth_beliefs",
+   "quoteProb": 0.5886196072168283,
+   "supQuote": "Join Me at FOSDEM 27”. https://en.wikipedia.org/wiki/Modern_flat_Earth_beliefs",
+   "refQuote": "Join Me at FOSDEM 27”. https://en.wikipedia.org/wiki/Modern_flat_Earth_beliefs",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “I refuse to accept a censored Internet. Join Me at FOSDEM 27”",
+   "url": "https://news.ycombinator.com/item?id=50251072",
+   "date": "2026-10-26T21:15:07Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.711533624281717,
+   "allSents": [
+    {
+     "text": "Join Me at FOSDEM 27”. https://en.wikipedia.org/wiki/Modern_flat_Earth_beliefs",
+     "entail": 0.5886196072168283,
+     "contradict": 0.013861013624417369,
+     "sim": 0.711533624281717
+    }
+   ]
+  },
+  {
+   "support": 0.045492490377006575,
+   "refute": 0.006742927403822647,
+   "stance": "neutral",
+   "quote": "Doesn't change the fact that I am just a lowly person in front of a keyboard.I could be 100% confident the earth is flat.",
+   "quoteProb": 0.06065665383600877,
+   "supQuote": "Doesn't change the fact that I am just a lowly person in front of a keyboard.I could be 100% confident the earth is flat.",
+   "refQuote": "Doesn't change the fact that I am just a lowly person in front of a keyboard.I could be 100% confident the earth is flat.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Using LLM for confidence scoring is a bad idea”",
+   "url": "https://news.ycombinator.com/item?id=50240658",
+   "date": "2026-10-26T08:13:36Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8063607878511209,
+   "allSents": [
+    {
+     "text": "Doesn't change the fact that I am just a lowly person in front of a keyboard.I could be 100% confident the earth is flat.",
+     "entail": 0.06065665383600877,
+     "contradict": 0.00899056987176353,
+     "sim": 0.8063607878511209
+    }
+   ]
+  },
+  {
+   "support": 0.16134039451641355,
+   "refute": 0.7374019406159906,
+   "stance": "refutes",
+   "quote": "It all reminds me of my favorite Asimov quote:> [...] when people thought the Earth was flat, they were wrong.",
+   "quoteProb": 0.846833260375012,
+   "supQuote": "But if you think that thinking the Earth is spherical is just as wrong as thinking the Earth is flat, then your view is wronger than both of them put together.",
+   "refQuote": "It all reminds me of my favorite Asimov quote:> [...] when people thought the Earth was flat, they were wrong.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “I don't understand quantum physics (2018)”",
+   "url": "https://news.ycombinator.com/item?id=50220689",
+   "date": "2026-10-24T12:37:15Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7180233351896109,
+   "allSents": [
+    {
+     "text": "But if you think that thinking the Earth is spherical is just as wrong as thinking the Earth is flat, then your view is wronger than both of them put together.",
+     "entail": 0.19794898312363515,
+     "contradict": 0.411821424398167,
+     "sim": 0.7180233351896109
+    },
+    {
+     "text": "It all reminds me of my favorite Asimov quote:> [...] when people thought the Earth was flat, they were wrong.",
+     "entail": 0.004144427745825188,
+     "contradict": 0.9318758125676568,
+     "sim": 0.6926221398670103
+    },
+    {
+     "text": "When people thought the Earth was spherical, they were wrong.",
+     "entail": 0.07758992529685768,
+     "contradict": 0.20820774410845339,
+     "sim": 0.5323770769746092
+    }
+   ]
+  },
+  {
+   "support": 0.01601863411106508,
+   "refute": 0.016574032530524696,
+   "stance": "neutral",
+   "quote": "A lot of people actually believe that the Earth is flat, so I guess I shouldn't be surprised.",
+   "quoteProb": 0.022098710040699594,
+   "supQuote": "A lot of people actually believe that the Earth is flat, so I guess I shouldn't be surprised.",
+   "refQuote": "A lot of people actually believe that the Earth is flat, so I guess I shouldn't be surprised.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “The 1.5°C goal of the Paris Agreement is no longer viable”",
+   "url": "https://news.ycombinator.com/item?id=50202924",
+   "date": "2026-10-23T00:17:39Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.818124140271772,
+   "allSents": [
+    {
+     "text": "A lot of people actually believe that the Earth is flat, so I guess I shouldn't be surprised.",
+     "entail": 0.035596964691255735,
+     "contradict": 0.022098710040699594,
+     "sim": 0.818124140271772
+    }
+   ]
+  },
+  {
+   "support": 0.002380573139845737,
+   "refute": 0.18963940387907335,
+   "stance": "neutral",
+   "quote": "The biggest risk is the false equivalence between predictions from 60 years ago and now.It's like Isaac Asimov's essay the Relativity of Wrong, which, if boiled down to one sentence says (paraphrasing), \"People who said the earth was flat were wrong.",
+   "quoteProb": 0.25285253850543116,
+   "supQuote": "The biggest risk is the false equivalence between predictions from 60 years ago and now.It's like Isaac Asimov's essay the Relativity of Wrong, which, if boiled down to one sentence says (paraphrasing), \"People who said the earth was flat were wrong.",
+   "refQuote": "The biggest risk is the false equivalence between predictions from 60 years ago and now.It's like Isaac Asimov's essay the Relativity of Wrong, which, if boiled down to one sentence says (paraphrasing), \"People who said the earth was flat were wrong.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Demographic \"doomsday\" misses the mark”",
+   "url": "https://news.ycombinator.com/item?id=50180960",
+   "date": "2026-10-21T13:51:01Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5045889631569318,
+   "allSents": [
+    {
+     "text": "The biggest risk is the false equivalence between predictions from 60 years ago and now.It's like Isaac Asimov's essay the Relativity of Wrong, which, if boiled down to one sentence says (paraphrasing), \"People who said the earth was flat were wrong.",
+     "entail": 0.005430078508564797,
+     "contradict": 0.8967571976369968,
+     "sim": 0.5045889631569318
+    }
+   ]
+  },
+  {
+   "support": 0.0569750613440685,
+   "refute": 0.045247094829836125,
+   "stance": "neutral",
+   "quote": "That's borderline flat-earth conspiracy logic.",
+   "quoteProb": 0.075966748458758,
+   "supQuote": "That's borderline flat-earth conspiracy logic.",
+   "refQuote": "That's borderline flat-earth conspiracy logic.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “US threatens Europe over Starlink restrictions”",
+   "url": "https://news.ycombinator.com/item?id=50159762",
+   "date": "2026-10-20T00:18:39Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7010058891343594,
+   "allSents": [
+    {
+     "text": "That's borderline flat-earth conspiracy logic.",
+     "entail": 0.12661124743126334,
+     "contradict": 0.0644073260802044,
+     "sim": 0.7010058891343594
+    }
+   ]
+  },
+  {
+   "support": 0.2531212156029757,
+   "refute": 0.017692714889014076,
+   "stance": "neutral",
+   "quote": "Would you bother reading an article whose title is “the earth is flat.",
+   "quoteProb": 0.3374949541373009,
+   "supQuote": "Would you bother reading an article whose title is “the earth is flat.",
+   "refQuote": "Would you bother reading an article whose title is “the earth is flat.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Passkeys are not a trap”",
+   "url": "https://news.ycombinator.com/item?id=50089408",
+   "date": "2026-10-14T15:40:17Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.799245827868375,
+   "allSents": [
+    {
+     "text": "Would you bother reading an article whose title is “the earth is flat.",
+     "entail": 0.3374949541373009,
+     "contradict": 0.023590286518685433,
+     "sim": 0.799245827868375
+    }
+   ]
+  },
+  {
+   "support": 0.01795146403545097,
+   "refute": 0.034759928539628004,
+   "stance": "neutral",
+   "quote": "Eg, the flat earthers believe the earth is flat.",
+   "quoteProb": 0.04634657138617067,
+   "supQuote": "Eg, the flat earthers believe the earth is flat.",
+   "refQuote": "Eg, the flat earthers believe the earth is flat.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “A statement on the Tor Project's relationship with Mullvad”",
+   "url": "https://news.ycombinator.com/item?id=50028568",
+   "date": "2026-10-10T01:25:06Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7177122716201689,
+   "allSents": [
+    {
+     "text": "Eg, the flat earthers believe the earth is flat.",
+     "entail": 0.03989214230100215,
+     "contradict": 0.04670271514232487,
+     "sim": 0.7177122716201689
+    }
+   ]
+  },
+  {
+   "support": 0.04322542105346689,
+   "refute": 0.1649598663959451,
+   "stance": "neutral",
+   "quote": "And it's just a number, that could just as well be wrong.A flat earther would say the earth is flat with 100% confidence.",
+   "quoteProb": 0.21994648852792678,
+   "supQuote": "And it's just a number, that could just as well be wrong.A flat earther would say the earth is flat with 100% confidence.",
+   "refQuote": "And it's just a number, that could just as well be wrong.A flat earther would say the earth is flat with 100% confidence.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Decision models like Jev don't beat LLM-as-a-judge or traditional classifiers”",
+   "url": "https://news.ycombinator.com/item?id=49976208",
+   "date": "2026-10-06T09:38:03Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.735949401836814,
+   "allSents": [
+    {
+     "text": "And it's just a number, that could just as well be wrong.A flat earther would say the earth is flat with 100% confidence.",
+     "entail": 0.057633894737955854,
+     "contradict": 0.21994648852792678,
+     "sim": 0.735949401836814
+    }
+   ]
+  },
+  {
+   "support": 0.15386988177742872,
+   "refute": 0.03621582343692928,
+   "stance": "neutral",
+   "quote": "We can describe an experiment that flat-earthers would agree in principle would determine one way or the other if they are correct, nothing like that exists for consciousness",
+   "quoteProb": 0.20515984236990495,
+   "supQuote": "We can describe an experiment that flat-earthers would agree in principle would determine one way or the other if they are correct, nothing like that exists for consciousness",
+   "refQuote": "We can describe an experiment that flat-earthers would agree in principle would determine one way or the other if they are correct, nothing like that exists for consciousness",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Questions for believers in AI consciousness”",
+   "url": "https://news.ycombinator.com/item?id=49969410",
+   "date": "2026-10-05T19:32:44Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5033112711273543,
+   "allSents": [
+    {
+     "text": "We can describe an experiment that flat-earthers would agree in principle would determine one way or the other if they are correct, nothing like that exists for consciousness",
+     "entail": 0.3531823121822274,
+     "contradict": 0.17388198713985636,
+     "sim": 0.5033112711273543
+    }
+   ]
+  },
+  {
+   "support": 0.7184450544760719,
+   "refute": 0.00281594475470626,
+   "stance": "supports",
+   "quote": "To view the flatness of the Earth from space.",
+   "quoteProb": 0.7755461457488825,
+   "supQuote": "To view the flatness of the Earth from space.",
+   "refQuote": "Flat earth, other conspiracy theories come from personal experiences.",
+   "read": false,
+   "aid": "A1",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "UPI",
+   "title": "Flat earth, other conspiracy theories come from personal experiences",
+   "url": "https://www.upi.com/Voices/2025/12/02/flat-earth-vaccine-microchips-conspiracy-theories-personal-experiences/5851764688780/",
+   "date": "Fri, 03 Mar 2023 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6791055399824979,
+   "allSents": [
+    {
+     "text": "Flat earth, other conspiracy theories come from personal experiences.",
+     "entail": 0.9119029677627335,
+     "contradict": 0.004102902772555421,
+     "sim": 0.6791055399824979
+    },
+    {
+     "text": "To view the flatness of the Earth from space.",
+     "entail": 0.9362462938712832,
+     "contradict": 0.001117429789828688,
+     "sim": 0.5899249404659614
+    }
+   ]
+  },
+  {
+   "support": 0.4884084460917142,
+   "refute": 0.0013161292316376308,
+   "stance": "supports",
+   "quote": "Fact Check: Flat Earth map depicting Antarctic ice wall stems from art forum.",
+   "quoteProb": 0.6512112614556189,
+   "supQuote": "Fact Check: Flat Earth map depicting Antarctic ice wall stems from art forum.",
+   "refQuote": "Fact Check: Flat Earth map depicting Antarctic ice wall stems from art forum.",
+   "read": false,
+   "aid": "A41",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: Flat Earth map depicting Antarctic ice wall stems from art forum",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazUyOEJBSkJoMGhCclhqVHVoYmUzVHF6UHB4Y1RFb2xjV0pPSDRsOXh4NHJzNGc1eUJQNU02TDQ5VzZUd2RXSm8zUjdQU1NvZnJ1eHNxR2d5bm5iNnYwSjY0blRqSlA1Rk4yaTR4QjktcjJTUDNER2twNUVYMm9NVnF3SGdhbTA0NmRhQnFuMTJmRUdNSjhiYmxnWENoTklVd3ZFZ0hoeTlzdw?oc=5",
+   "date": "Thu, 28 Dec 2023 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5897641216259906,
+   "allSents": [
+    {
+     "text": "Fact Check: Flat Earth map depicting Antarctic ice wall stems from art forum.",
+     "entail": 0.7865844129717915,
+     "contradict": 0.0031010774692127496,
+     "sim": 0.5897641216259906
+    }
+   ]
+  },
+  {
+   "support": 0.00021833081769524456,
+   "refute": 0.7486403053584693,
+   "stance": "refutes",
+   "quote": "Fact Check: Earth is not flat or surrounded by an ice wall.",
+   "quoteProb": 0.9981870738112923,
+   "supQuote": "Fact Check: Earth is not flat or surrounded by an ice wall.",
+   "refQuote": "Fact Check: Earth is not flat or surrounded by an ice wall.",
+   "read": false,
+   "aid": "A16",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: Earth is not flat or surrounded by an ice wall",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNak1ja3RXaWZEalhXVFJNcElOLWZCaWhCZXNlTVpNTzUxSGpNaXBTS3FuZGMxSE44Y2diYnFubDdTS3hUYkxOdTZkSmpaZDRNZ0VlbUZvWXlUR2E0MEpoT0xPWERvZUhqaXFwUTFxU1I3dklqWlI5OVYyT005NnRiZk54YXFFRnVreEE5SDZpQURINE45WEFVag?oc=5",
+   "date": "Fri, 29 Sep 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7448726997567765,
+   "allSents": [
+    {
+     "text": "Fact Check: Earth is not flat or surrounded by an ice wall.",
+     "entail": 0.00029110775692699274,
+     "contradict": 0.9981870738112923,
+     "sim": 0.7448726997567765
+    }
+   ]
+  },
+  {
+   "support": 0.010029454376912782,
+   "refute": 0.6919388320561604,
+   "stance": "refutes",
+   "quote": "Earth is round and Elon Musk didn’t say it was flat.",
+   "quoteProb": 0.9225851094082138,
+   "supQuote": "Earth is round and Elon Musk didn’t say it was flat.",
+   "refQuote": "Earth is round and Elon Musk didn’t say it was flat.",
+   "read": false,
+   "aid": "A2",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "Earth is round and Elon Musk didn’t say it was flat",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV3hnOXJRQi1GVThKWFJiTnlvQmJISnIzeWp5dTVDZENjWHhHMHVQaTJWUjlkMjB2S3dmeE1lQmNYWDVEZG5LZlhTcnFIUUoyYldYNVdNVnlYWVpwMXhFSEdrTl9GenBkVDdoUXlqbzdxd3o5c2ttSkEwS1NUazg1YnljRV83N3I4RUtTMXhjdnVma0lDRXFDZnFZSHhEVjNfb0ZsQXNjNnh1Y0ZvNUE?oc=5",
+   "date": "Mon, 13 Mar 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.8204569475798384,
+   "allSents": [
+    {
+     "text": "Earth is round and Elon Musk didn’t say it was flat.",
+     "entail": 0.01337260583588371,
+     "contradict": 0.9225851094082138,
+     "sim": 0.8204569475798384
+    }
+   ]
+  },
+  {
+   "support": 0.00022389987181493053,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Fact Check: The moon is not a reflection of Earth.",
+   "quoteProb": 0.00029853316241990735,
+   "supQuote": "Fact Check: The moon is not a reflection of Earth.",
+   "refQuote": "Fact Check: The moon is not a reflection of Earth.",
+   "read": false,
+   "aid": "A60",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "Fact Check: The moon is not a reflection of Earth",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeWtpb0c0NUU1SEpudmQ0ZGNNTmNlbk0yeWZjNGgtU1VJNk1fWUNfNjltUkJHcTdGUUNLTkFFWG9zYWZlT2lCUERweHV1dzFqa2x5UDNpR1ZhTVBxaHNpWTNuM0ZCQ2VhZ0hiMk1ld09BdVM2c0lmMEpPZTJiVmh2OQ?oc=5",
+   "date": "Thu, 30 Nov 2023 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.39122371890261426,
+   "allSents": [
+    {
+     "text": "Fact Check: The moon is not a reflection of Earth.",
+     "entail": 0.0011453885908610244,
+     "contradict": 0.9555776214342818,
+     "sim": 0.39122371890261426
+    }
+   ]
+  },
+  {
+   "support": 0.00048691581677889553,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Fake image of Earth from Artemis II mission shared online.",
+   "quoteProb": 0.0006492210890385274,
+   "supQuote": "Fake image of Earth from Artemis II mission shared online.",
+   "refQuote": "Fake image of Earth from Artemis II mission shared online.",
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "Fake image of Earth from Artemis II mission shared online",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oVGJxV0g0M1VRVkZrQ0kzNDhoNDlLSm1JLXVKSXlGQ2FSOUtfVDdEbEVRVUtKSjd4ckNEamtyX2pwbXhobVZrWUVCbDc1OU9rOVQwanZsT1V3MnN4NnRvRnk4R0VKSlZhUS1pQ2hoMFNaNW8?oc=5",
+   "date": "Thu, 09 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3663844179892469,
+   "allSents": [
+    {
+     "text": "Fake image of Earth from Artemis II mission shared online.",
+     "entail": 0.0034229023624232306,
+     "contradict": 0.3398852613520182,
+     "sim": 0.3663844179892469
+    }
+   ]
+  },
+  {
+   "support": 0.026842746209597423,
+   "refute": 0.6809737200159942,
+   "stance": "refutes",
+   "quote": "Fact Check: Pak astronaut Zeeshan Ali says he will prove Earth is flat? No, video is AI-manipulated",
+   "quoteProb": 0.8199120211830224,
+   "supQuote": "After a few seconds, the text changes to “Muhammad Zeeshan Ali: This mission is not a finish line, but a launch pad”.In the video, he appears to be saying, “I am going to space to prove that Earth is flat.",
+   "refQuote": "Fact Check: Pak astronaut Zeeshan Ali says he will prove Earth is flat? No, video is AI-manipulated",
+   "read": true,
+   "aid": "A18",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Newsmeter",
+   "title": "Fact Check: Pak astronaut Zeeshan Ali says he will prove Earth is flat? No, video is AI-manipulated",
+   "url": "https://newsmeter.in/fact-check/fact-check-pak-astronaut-zeeshan-ali-says-he-will-prove-earth-is-flat-no-video-is-ai-manipulated-780142",
+   "date": "Thu, 26 Nov 2026 22:00:00 GMT",
+   "words": 645,
+   "maxSim": 0.7603802422811442,
+   "allSents": [
+    {
+     "text": "A video is going viral on social media with the claim that Pakistani astronaut Muhammad Zeeshan Ali said that he will prove that Earth is flat.By - K Sherly Sharon | Published on : 27 Nov 2026 7:31 PM ISTClaim:Pakistani Astronaut Muhammad Zeeshan Ali says that he will prove that Earth is flat.Fact:False.",
+     "entail": 0.018549866117766,
+     "contradict": 0.022553144281244906,
+     "sim": 0.7603802422811442
+    },
+    {
+     "text": "Fact Check: Pak astronaut Zeeshan Ali says he will prove Earth is flat? No, video is AI-manipulated",
+     "entail": 0.003672512407141455,
+     "contradict": 0.9361973570125327,
+     "sim": 0.6827369160064974
+    },
+    {
+     "text": "I would like to thank my country’s friend, China.”The video was shared on X with the caption, “Pakistani astronaut Muhammad Zeeshan Ali said he would go to space and prove to everyone that the Earth is flat” (Archive) Posts making similar claims can be seen here, here, here and here.",
+     "entail": 0.01985752949519972,
+     "contradict": 0.0471166860047716,
+     "sim": 0.6643560171894708
+    },
+    {
+     "text": "Therefore, NewsMeter concludes that the viral claims are false.Claim Review:Pakistani Astronaut Muhammad Zeeshan Ali says that he will prove that Earth is flat.Claimed By:Social Media UserClaim Reviewed By:NewsMeterClaim Source:Social MediaClaim Fact Check:FalseFact:False.",
+     "entail": 0.024307323591583534,
+     "contradict": 0.30974295486836584,
+     "sim": 0.6364233844285255
+    },
+    {
+     "text": "The video is AI-manipulated.Hyderabad: China launched its Shenzhou-24 space mission on November 25, carrying three astronauts to its Tiangong space station, including Pakistan’s Muhammad Zeeshan Ali, the first foreigner to join a Chinese crewed space mission.In this context, a video showing Zeeshan is going viral on social media with the claim that he said he would prove that Earth is flat.",
+     "entail": 0.0028198078513518307,
+     "contradict": 0.02163984499135894,
+     "sim": 0.631590477856967
+    },
+    {
+     "text": "After a few seconds, the text changes to “Muhammad Zeeshan Ali: This mission is not a finish line, but a launch pad”.In the video, he appears to be saying, “I am going to space to prove that Earth is flat.",
+     "entail": 0.03264175436727911,
+     "contradict": 0.16337872549065177,
+     "sim": 0.6002523730140976
+    },
+    {
+     "text": "The idea that the Earth is round is nothing but Indian Hindu propaganda spread by the Hindu Brahmin scholar Aryabhata.",
+     "entail": 0.0035384288482021753,
+     "contradict": 0.9754498660912565,
+     "sim": 0.5012421506315108
+    }
+   ]
+  },
+  {
+   "support": 0.38093934453406697,
+   "refute": 0.0004740170126636433,
+   "stance": "neutral",
+   "quote": "Flat Earth, spirits and conspiracy theories – experience can shape even extraordinary beliefs.",
+   "quoteProb": 0.5079191260454227,
+   "supQuote": "Flat Earth, spirits and conspiracy theories – experience can shape even extraordinary beliefs.",
+   "refQuote": "Flat Earth, spirits and conspiracy theories – experience can shape even extraordinary beliefs.",
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Conversation",
+   "title": "Flat Earth, spirits and conspiracy theories – experience can shape even extraordinary beliefs",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR2FnMDQ3b3lBQ2VpTTJsRGxYQUpDelVyTkVRT0lxUEdTVGFESFpHVmpDc2lSckZ4b250bFZvTTlnRndVZG5Da1IxNGFrMEhqbXNiZ2FnNGpRaG5VYUtVd1dUMnRTWm11STlwUDh1ZkpaUG4tSHp1RWtUUnRSTVdGU0EycHA5RG52b0V0b0RQY2tZN2FtQ0s4Uk13TXc4Q2RydVRxa3hmeUpLSktNMUVfRXU1UUV3ZlR0WURzREx4d1V5aGs?oc=5",
+   "date": "Tue, 02 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6066630842534916,
+   "allSents": [
+    {
+     "text": "Flat Earth, spirits and conspiracy theories – experience can shape even extraordinary beliefs.",
+     "entail": 0.9661617979910356,
+     "contradict": 0.0010157702355757076,
+     "sim": 0.6066630842534916
+    }
+   ]
+  },
+  {
+   "support": 0.588829022834124,
+   "refute": 0.0010755670123290327,
+   "stance": "supports",
+   "quote": "Flat Earth by Anika Jade Levy review – fear and loathing in New York.",
+   "quoteProb": 0.7851053637788319,
+   "supQuote": "Flat Earth by Anika Jade Levy review – fear and loathing in New York.",
+   "refQuote": "Flat Earth by Anika Jade Levy review – fear and loathing in New York.",
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Flat Earth by Anika Jade Levy review – fear and loathing in New York",
+   "url": "https://www.theguardian.com/books/2025/dec/10/flat-earth-by-anika-jade-levy-review-fear-and-loathing-in-new-york",
+   "date": "Tue, 03 Feb 2026 22:05:05 GMT",
+   "words": 0,
+   "maxSim": 0.5978910315586211,
+   "allSents": [
+    {
+     "text": "Flat Earth by Anika Jade Levy review – fear and loathing in New York.",
+     "entail": 0.9224409203756664,
+     "contradict": 0.0024184850757349094,
+     "sim": 0.5978910315586211
+    }
+   ]
+  },
+  {
+   "support": 0.00014415056970429563,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "NASA shared the breathtaking portrait of Earth shrouded in \"brilliant darkness\" to celebrate the 50th anniversary of Earth Day.",
+   "quoteProb": 0.00016794934297243152,
+   "supQuote": "NASA shared the breathtaking portrait of Earth shrouded in \"brilliant darkness\" to celebrate the 50th anniversary of Earth Day.",
+   "refQuote": "NASA shared the breathtaking portrait of Earth shrouded in \"brilliant darkness\" to celebrate the 50th anniversary of Earth Day.",
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "NASA news: Earth at night looks like a 'black marble' in these stunning NASA pictures",
+   "url": "https://www.express.co.uk/news/science/1272900/NASA-news-Earth-at-night-black-marble-NASA-pictures",
+   "date": "Thu, 11 Dec 2025 08:00:00 GMT",
+   "words": 673,
+   "maxSim": 0.38635504381183217,
+   "allSents": [
+    {
+     "text": "NASA shared the breathtaking portrait of Earth shrouded in \"brilliant darkness\" to celebrate the 50th anniversary of Earth Day.",
+     "entail": 0.0006807045361292123,
+     "contradict": 0.9899894436023003,
+     "sim": 0.38635504381183217
+    },
+    {
+     "text": "12:39, Thu, Apr 23, 2020 Updated: 12:54, Thu, Apr 23, 2020 The NASA picture features North and South America in the nightside of Earth, as seen by the Suomi National Polar-orbiting Partnership (NPP) satellite.",
+     "entail": 0.0006101161522070399,
+     "contradict": 0.9858784974078415,
+     "sim": 0.34173629459381977
+    }
+   ]
+  },
+  {
+   "support": 0.1513377995342923,
+   "refute": 0.022170308830299103,
+   "stance": "neutral",
+   "quote": "Why flat-Earth theory keeps doing the rounds.",
+   "quoteProb": 0.20178373271238972,
+   "supQuote": "Why flat-Earth theory keeps doing the rounds.",
+   "refQuote": "Why flat-Earth theory keeps doing the rounds.",
+   "read": false,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Daily Telegraph",
+   "title": "Why flat-Earth theory keeps doing the rounds",
+   "url": "https://www.telegraph.co.uk/news/2026/06/25/could-the-earth-really-be-flat/",
+   "date": "Thu, 25 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7528300785241381,
+   "allSents": [
+    {
+     "text": "Why flat-Earth theory keeps doing the rounds.",
+     "entail": 0.20178373271238972,
+     "contradict": 0.02956041177373214,
+     "sim": 0.7528300785241381
+    }
+   ]
+  },
+  {
+   "support": 0.11482639301335297,
+   "refute": 0.019533157450881515,
+   "stance": "neutral",
+   "quote": "What do Pharrell's new Adidas sneakers have to do with the flat Earth theory?.",
+   "quoteProb": 0.1531018573511373,
+   "supQuote": "What do Pharrell's new Adidas sneakers have to do with the flat Earth theory?.",
+   "refQuote": "What do Pharrell's new Adidas sneakers have to do with the flat Earth theory?.",
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "British GQ",
+   "title": "What do Pharrell's new Adidas sneakers have to do with the flat Earth theory?",
+   "url": "https://www.gq-magazine.co.uk/article/what-do-pharrells-new-adidas-sneakers-have-to-do-with-the-flat-earth-theory",
+   "date": "Wed, 25 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5887697171215609,
+   "allSents": [
+    {
+     "text": "What do Pharrell's new Adidas sneakers have to do with the flat Earth theory?.",
+     "entail": 0.18556533769204256,
+     "contradict": 0.04629540840389566,
+     "sim": 0.5887697171215609
+    }
+   ]
+  },
+  {
+   "support": 0.588829022834124,
+   "refute": 0.0010755670123290327,
+   "stance": "supports",
+   "quote": "Flat Earth by Anika Jade Levy review – fear and loathing in New York.",
+   "quoteProb": 0.7851053637788319,
+   "supQuote": "Flat Earth by Anika Jade Levy review – fear and loathing in New York.",
+   "refQuote": "Flat Earth by Anika Jade Levy review – fear and loathing in New York.",
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Flat Earth by Anika Jade Levy review – fear and loathing in New York",
+   "url": "https://www.theguardian.com/books/2025/dec/10/flat-earth-by-anika-jade-levy-review-fear-and-loathing-in-new-york",
+   "date": "Tue, 27 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5978910315586211,
+   "allSents": [
+    {
+     "text": "Flat Earth by Anika Jade Levy review – fear and loathing in New York.",
+     "entail": 0.9224409203756664,
+     "contradict": 0.0024184850757349094,
+     "sim": 0.5978910315586211
+    }
+   ]
+  },
+  {
+   "support": 0.00039504223518035443,
+   "refute": 0.7452047285651437,
+   "stance": "refutes",
+   "quote": "This week's lunar eclipse proves Earth isn't flat.",
+   "quoteProb": 0.9936063047535251,
+   "supQuote": "This week's lunar eclipse proves Earth isn't flat.",
+   "refQuote": "This week's lunar eclipse proves Earth isn't flat.",
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "BBC Sky at Night Magazine",
+   "title": "This week's lunar eclipse proves Earth isn't flat",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckdCcWZiZUNBZ0NidFo3clV2cUx4a2RhWWstUmdicmVIaTA2QUEtRUtrNWVUbEtfemh6UkRfNDJVTkZKYUdtcjRTNVZobFZUd2xGb3pJNm9jZGNvNE5MSUxBOXRyM2tDUHhuRmlzdTBqU3BoUVpBR2FrTlh5X3M3QXVMZmdRamVlRHZqZlFR?oc=5",
+   "date": "Thu, 27 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.748166683092724,
+   "allSents": [
+    {
+     "text": "This week's lunar eclipse proves Earth isn't flat.",
+     "entail": 0.0005267229802404725,
+     "contradict": 0.9936063047535251,
+     "sim": 0.748166683092724
+    }
+   ]
+  },
+  {
+   "support": 0.7155916712350452,
+   "refute": 0.0007084865562431307,
+   "stance": "supports",
+   "quote": "Review: The Shocking Truth About Flat Earth, Fringe 2026.",
+   "quoteProb": 0.9541222283133937,
+   "supQuote": "Review: The Shocking Truth About Flat Earth, Fringe 2026.",
+   "refQuote": "Review: The Shocking Truth About Flat Earth, Fringe 2026.",
+   "read": false,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Edinburgh Reviews",
+   "title": "Review: The Shocking Truth About Flat Earth, Fringe 2026",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVFMSDlBZzUwVXhCWWF6enpuMXp2ck1hNW5NOW1mNDlIZGtnZlZ4RnBjbjlNbFMyLTktbktZT1NJcFRic2JQYlJZV3BzTkNxVENLVXREak5vYVEtS1lTZWs1R3RqVDhSd2thSGNDRWFmYmJKcXZBdWotdG5fM3lzNHJ1bm42LWVPSnpKSWROQXM?oc=5",
+   "date": "Sat, 22 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7349681039004117,
+   "allSents": [
+    {
+     "text": "Review: The Shocking Truth About Flat Earth, Fringe 2026.",
+     "entail": 0.9541222283133937,
+     "contradict": 0.0009446487416575076,
+     "sim": 0.7349681039004117
+    }
+   ]
+  },
+  {
+   "support": 0.014972339959091273,
+   "refute": 0.05018996314830876,
+   "stance": "neutral",
+   "quote": "CNN: More Americans Believe Earth Is Flat Than Support Trump’s Vanity Projects.",
+   "quoteProb": 0.06691995086441167,
+   "supQuote": "CNN: More Americans Believe Earth Is Flat Than Support Trump’s Vanity Projects.",
+   "refQuote": "CNN: More Americans Believe Earth Is Flat Than Support Trump’s Vanity Projects.",
+   "read": false,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Forbes",
+   "title": "CNN: More Americans Believe Earth Is Flat Than Support Trump’s Vanity Projects",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc1VkTXA5SWFGV1ZSWUxEZG81ME1UUHF6c25NcUhRTXBmcmRMRS1SdUkwUl8yRFlnY3VWOEpTYVd0eW84cWVOS3psa294TFE0Smh5UzkwMmNKS3piZ0dqalQ1Q1g3NnJqMEtONlREbXVXM1Y3UHNLazNxZEJ2ZGlFcXNvX0RsamFLX2FKQ2pmNWRfZ3dDbXAyRzdDdVhhbWdzS2FJem56cmExajdLOTlFZmtsak15YXRsajZTZ2R0ZGpZTmpmZ3ROaw?oc=5",
+   "date": "Mon, 01 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6921455702945376,
+   "allSents": [
+    {
+     "text": "CNN: More Americans Believe Earth Is Flat Than Support Trump’s Vanity Projects.",
+     "entail": 0.03327186657575839,
+     "contradict": 0.07376928912565313,
+     "sim": 0.6921455702945376
+    }
+   ]
+  },
+  {
+   "support": 0.588829022834124,
+   "refute": 0.0010755670123290327,
+   "stance": "supports",
+   "quote": "Flat Earth by Anika Jade Levy review – fear and loathing in New York.",
+   "quoteProb": 0.7851053637788319,
+   "supQuote": "Flat Earth by Anika Jade Levy review – fear and loathing in New York.",
+   "refQuote": "Flat Earth by Anika Jade Levy review – fear and loathing in New York.",
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Flat Earth by Anika Jade Levy review – fear and loathing in New York",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeFMybWl0bzNrN2NwRUVMLXNsUzVLMlZIMnNMX1hOejk3ZTBvTzlqdDNHdWRSZndDZ2NiV1AwX3o5d3JHVzN5NEcyQWsyT2xPWnBQSEFjV1lBelFiY29jbnBMU3k1a1VhV0JYamwwZ2pQT0J3Nk9WNWw5MEY2VHV2cTB1QlJ1eXhpUWcwUnlXdnhSektEQWlFSTZkU0tJM1JZRVZGUjI0cGFLbkJmMm1nb1pB?oc=5",
+   "date": "Wed, 10 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5978910315586211,
+   "allSents": [
+    {
+     "text": "Flat Earth by Anika Jade Levy review – fear and loathing in New York.",
+     "entail": 0.9224409203756664,
+     "contradict": 0.0024184850757349094,
+     "sim": 0.5978910315586211
+    }
+   ]
+  },
+  {
+   "support": 0.08120185236117437,
+   "refute": 0.009871185200798261,
+   "stance": "neutral",
+   "quote": "Is ‘Dark City’ A Flat Earth-Approved Film?.",
+   "quoteProb": 0.10826913648156583,
+   "supQuote": "Is ‘Dark City’ A Flat Earth-Approved Film?.",
+   "refQuote": "Is ‘Dark City’ A Flat Earth-Approved Film?.",
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Horror Press",
+   "title": "Is ‘Dark City’ A Flat Earth-Approved Film?",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMnFlNm9nVUdMN3RaREZqam5WVWlBbGE3eUFWR0Vja0dvSHdBaDhLUGNVNjdYMGlVM3pzYldYRDk0aVpIZGlZaUNtTDB5SXpHTWxjb0daQkJ6b3pxNXp3R25LcTRTM2xkanhQSlZSX2NGNE0xN0tNV05XeTdJMXhObWxaUUnSAYwBQVVfeXFMUE9rZklOTjZTWU5XTTJwRFNXTTFKVEJ6U3lyTnpCd3Y4UTk4Y2YtUEVvZFJITGZmTVJfcGxyUnI4Z0tYbDJLUzBudi1wRG80NVYtTFZpbXBLLXNMWVNFNHp4NkdWWGdNS1pxMkZPdkRXNk95TmpmUzNjbEROUW42NUZwS2RIWW5iZ1lZc0U?oc=5",
+   "date": "Mon, 01 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5634963982186278,
+   "allSents": [
+    {
+     "text": "Is ‘Dark City’ A Flat Earth-Approved Film?.",
+     "entail": 0.14381296300341273,
+     "contradict": 0.02751618946075217,
+     "sim": 0.5634963982186278
+    }
+   ]
+  },
+  {
+   "support": 0.001091974974365741,
+   "refute": 0.4402954167013119,
+   "stance": "neutral",
+   "quote": "What Is Earth’s Real Shape? 7 Ways to Prove Earth Is Round.",
+   "quoteProb": 0.5870605556017492,
+   "supQuote": "What Is Earth’s Real Shape? 7 Ways to Prove Earth Is Round.",
+   "refQuote": "What Is Earth’s Real Shape? 7 Ways to Prove Earth Is Round.",
+   "read": false,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Star Walk",
+   "title": "What Is Earth’s Real Shape? 7 Ways to Prove Earth Is Round",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MMlhNNUxhekZROWtNbnBUSTNlSVRDRWdvUHEwZkZjNlA2Q1NzZnI2M2NGOE1SRFpZSjQ0RUp4MlFZM1lWSU5PdkU3QjEtUXd6VDRCaDk5cm5FN0diY3lWZTdNNWVSd2NKLTBabVp1T1gyYlE?oc=5",
+   "date": "Tue, 09 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5997520719538867,
+   "allSents": [
+    {
+     "text": "What Is Earth’s Real Shape? 7 Ways to Prove Earth Is Round.",
+     "entail": 0.0017000326905132227,
+     "contradict": 0.9797837920093951,
+     "sim": 0.5997520719538867
+    }
+   ]
+  },
+  {
+   "support": 0.5832480434453544,
+   "refute": 0.8146670559076538,
+   "stance": "mixed",
+   "quote": "Read more on DailyMail.com 📷 Columbia Sportswear #science #flatearth #apparel #clothing #news ♬ original sound - Daily Mail Flat Earthers' Own 'Science'The fact that the Earth is not flat has been known by mankind for more than two millennia.",
+   "quoteProb": 0.9933850358107672,
+   "supQuote": "The current Flat Earth movement evolved from 19th-century England, Samuel Rowbotham, who in 1849 published the pseudoscientific treatise called Zetetic Astronomy that later spread to America and inspired organisations like Universal Zetetic Society.",
+   "refQuote": "Read more on DailyMail.com 📷 Columbia Sportswear #science #flatearth #apparel #clothing #news ♬ original sound - Daily Mail Flat Earthers' Own 'Science'The fact that the Earth is not flat has been known by mankind for more than two millennia.",
+   "read": true,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "IBTimes UK",
+   "title": "Columbia Sportswear CEO Challenges Flat Earthers: Prove The 'Edge' And Win His &#163;2.4bn Company",
+   "url": "https://www.ibtimes.co.uk/billionaire-ceo-challenges-flat-earthers-prove-edge-win-his-24bn-company-1760969",
+   "date": "Fri, 05 Dec 2025 08:00:00 GMT",
+   "words": 726,
+   "maxSim": 0.7193866955942249,
+   "allSents": [
+    {
+     "text": "Read more on DailyMail.com 📷 Columbia Sportswear #science #flatearth #apparel #clothing #news ♬ original sound - Daily Mail Flat Earthers' Own 'Science'The fact that the Earth is not flat has been known by mankind for more than two millennia.",
+     "entail": 0.0004493218773444945,
+     "contradict": 0.9954200207585271,
+     "sim": 0.7193866955942249
+    },
+    {
+     "text": "Conspiracy communities have the chance to get rich with one twist: prove the Earth is flat.",
+     "entail": 0.13660307499257732,
+     "contradict": 0.027015180045173854,
+     "sim": 0.7042270899637212
+    },
+    {
+     "text": "The current Flat Earth movement evolved from 19th-century England, Samuel Rowbotham, who in 1849 published the pseudoscientific treatise called Zetetic Astronomy that later spread to America and inspired organisations like Universal Zetetic Society.",
+     "entail": 0.752610636704319,
+     "contradict": 0.005886205711725072,
+     "sim": 0.6192651678291677
+    },
+    {
+     "text": "Essentially, the offer is a way of confronting those flat Earthers who deny the scientific evidence accumulated over the centuries.Who Can Join Boyle's Challenge?According to the Daily Mail, Boyle explained that the competition is open to anyone who can provide photographic proof of a physical 'end' to the Earth. 'This message is for flat Earthers.",
+     "entail": 0.010532708293750522,
+     "contradict": 0.864481376873994,
+     "sim": 0.5166520934917407
+    },
+    {
+     "text": "In spite of the strong agreement by the scientific community, some followers still distrust authorities such as NASA, contending that all visual proofs of a spherical Earth are fabricated.",
+     "entail": 0.0019585413752775476,
+     "contradict": 0.9837539505065235,
+     "sim": 0.4334208423832231
+    },
+    {
+     "text": "Tim Boyle, 76, announced a new competition on Tuesday, which challenged 'flat Earthers' to find the actual edge of the planet and bring back a picture of the abyss that sits beyond.",
+     "entail": 0.033067421908980904,
+     "contradict": 0.6676157021279043,
+     "sim": 0.41559530045296317
+    },
+    {
+     "text": "Flat Earther communities reacted with fury while many online users poked fun at their disbelief.",
+     "entail": 0.8654794821674283,
+     "contradict": 0.012274950835622236,
+     "sim": 0.4105747497000964
+    }
+   ]
+  },
+  {
+   "support": 0.29707963401357285,
+   "refute": 0.006501863171916715,
+   "stance": "neutral",
+   "quote": "‘Flat Earth’ TV Series in the Works at Vice Studios From Debut Novelist Anika Jade Levy (EXCLUSIVE).",
+   "quoteProb": 0.39610617868476383,
+   "supQuote": "‘Flat Earth’ TV Series in the Works at Vice Studios From Debut Novelist Anika Jade Levy (EXCLUSIVE).",
+   "refQuote": "‘Flat Earth’ TV Series in the Works at Vice Studios From Debut Novelist Anika Jade Levy (EXCLUSIVE).",
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Variety",
+   "title": "‘Flat Earth’ TV Series in the Works at Vice Studios From Debut Novelist Anika Jade Levy (EXCLUSIVE)",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOWZyb0kwTm5uWWR4V1lmVXpqbmVDa3VMdG9RQXMzMXd4RlBBRk9RNW9yYUlxR3M4WVlZRXVyNDZxdG42dGpSQVJ4VlA1OTJ5RkxTdUx4UFZKS2FZWVdMemt4Z0ZwZ05WNXJJU2w2MnVwVHhGZUkzd3ZURFFUUmJXTW1vREQwNGl4bVpUY242U3pYUFVkV0QxLWtn?oc=5",
+   "date": "Thu, 30 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5989528430131779,
+   "allSents": [
+    {
+     "text": "‘Flat Earth’ TV Series in the Works at Vice Studios From Debut Novelist Anika Jade Levy (EXCLUSIVE).",
+     "entail": 0.46374257940593056,
+     "contradict": 0.014533131885337915,
+     "sim": 0.5989528430131779
+    }
+   ]
+  },
+  {
+   "support": 0.058169959394108614,
+   "refute": 0.6193717493727035,
+   "stance": "refutes",
+   "quote": "Forget Flat Earth, the globe has never been rounder.",
+   "quoteProb": 0.8258289991636046,
+   "supQuote": "Forget Flat Earth, the globe has never been rounder.",
+   "refQuote": "Forget Flat Earth, the globe has never been rounder.",
+   "read": false,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Times",
+   "title": "Forget Flat Earth, the globe has never been rounder",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcThJUU12OHJhNTdUY0FzNG5lXzR6THQ2TXQzcDJzZC1JWHpUWDMtR0RuQzVYTjVqSElNSHltM3gxUlNtcXRlMVVESFNYaHQ0ZFp0c1JTajFPenUzT0U3M3VYRVpGTWpSSTBUQ0hxVlJyT1pQSEtYY0VnbkRSc3JOZHVyU0FMUTFpdnpPUTN1Zlk3YzFVem0tQ21qbVk2Y09wVmQ5TnpaNnhoNnFmdkZ3?oc=5",
+   "date": "Thu, 29 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7993046120842403,
+   "allSents": [
+    {
+     "text": "Forget Flat Earth, the globe has never been rounder.",
+     "entail": 0.07755994585881149,
+     "contradict": 0.8258289991636046,
+     "sim": 0.7993046120842403
+    }
+   ]
+  },
+  {
+   "support": 0.005707994903465443,
+   "refute": 0.6095210561748882,
+   "stance": "refutes",
+   "quote": "Columbia bet its entire company that flat earthers can’t find the edge of the Earth..",
+   "quoteProb": 0.8126947415665176,
+   "supQuote": "Columbia bet its entire company that flat earthers can’t find the edge of the Earth..",
+   "refQuote": "Columbia bet its entire company that flat earthers can’t find the edge of the Earth..",
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Famous Campaigns",
+   "title": "Columbia bet its entire company that flat earthers can’t find the edge of the Earth.",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdXZOQ2ZmQmU1UzBua0pzZ2JMLUQ3eGRZeG9TSnVSREdaMVYxTWVWTWM2Tkt6VjNLSk1ZRFczcVhROW9tdUFFeDdkTU5yRHB6Q3lHbER1YmZLSDNVcGVVN3VrckF2TS0xYVc1dmpwQXkzbW5XNTRhSEtRVk1RNXg2TmptSmNhYkt6Y09MM1c5N0VXekN0cTlyVGc5ZkFuT1BQeC04VTRnd0dKb0tDOTNqOGpJSnBTcExXOUV5M3lFUzNpMGltTUdj?oc=5",
+   "date": "Fri, 08 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6851952062615816,
+   "allSents": [
+    {
+     "text": "Columbia bet its entire company that flat earthers can’t find the edge of the Earth..",
+     "entail": 0.007610659871287257,
+     "contradict": 0.9193545611434205,
+     "sim": 0.6851952062615816
+    }
+   ]
+  },
+  {
+   "support": 0.1212481245266556,
+   "refute": 0.4165790469305596,
+   "stance": "neutral",
+   "quote": "(“Ever since childhood,” the book begins, “I’ve wanted to be abducted by aliens.”)Read more: Wins and losses: Sports figures turned politicians have mixed results in midterm electionsJason Kelce returns the conversation to terra firma, describing another common contention among NFL players: “that the Earth is flat and not round.”Tyson chides the flat-Earth folks gently, saying: “In a free country, think whatever you want.",
+   "quoteProb": 0.44981901383960865,
+   "supQuote": "“Football is the best example of a round Earth.",
+   "refQuote": "(“Ever since childhood,” the book begins, “I’ve wanted to be abducted by aliens.”)Read more: Wins and losses: Sports figures turned politicians have mixed results in midterm electionsJason Kelce returns the conversation to terra firma, describing another common contention among NFL players: “that the Earth is flat and not round.”Tyson chides the flat-Earth folks gently, saying: “In a free country, think whatever you want.",
+   "read": true,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL",
+   "title": "Neil deGrasse Tyson gives NFL players a cheery pep talk on moon landing and flat-Earth conspiracies",
+   "url": "https://www.aol.com/articles/neil-degrasse-tyson-gives-nfl-184331000.html",
+   "date": "Mon, 09 Nov 2026 08:00:00 GMT",
+   "words": 621,
+   "maxSim": 0.5949340357136753,
+   "allSents": [
+    {
+     "text": "(“Ever since childhood,” the book begins, “I’ve wanted to be abducted by aliens.”)Read more: Wins and losses: Sports figures turned politicians have mixed results in midterm electionsJason Kelce returns the conversation to terra firma, describing another common contention among NFL players: “that the Earth is flat and not round.”Tyson chides the flat-Earth folks gently, saying: “In a free country, think whatever you want.",
+     "entail": 0.01616060727018679,
+     "contradict": 0.771409083437348,
+     "sim": 0.5949340357136753
+    },
+    {
+     "text": "That can only happen if the Earth is round.",
+     "entail": 0.11688723883256817,
+     "contradict": 0.7093369568605371,
+     "sim": 0.5540092926805068
+    },
+    {
+     "text": "But if you think the world is flat, I just don’t want you to become head of NASA.”Jason: “Stick with football.”Tyson offers an explanation directly for NFL players: “You guys play football.",
+     "entail": 0.018658008318831177,
+     "contradict": 0.9084442909655667,
+     "sim": 0.523459343157537
+    },
+    {
+     "text": "“Football is the best example of a round Earth.",
+     "entail": 0.28617606408990953,
+     "contradict": 0.06857600824590762,
+     "sim": 0.46313608654807836
+    },
+    {
+     "text": "Neil deGrasse Tyson gives NFL players a cheery pep talk on moon landing and flat-Earth conspiracies",
+     "entail": 0.0031429186611400075,
+     "contradict": 0.9187239291214822,
+     "sim": 0.422893347857192
+    }
+   ]
+  },
+  {
+   "support": 0.3933605610632841,
+   "refute": 0.0005098702118495474,
+   "stance": "neutral",
+   "quote": "How Columbia’s marketing breaks through with fax machines, flat Earth.",
+   "quoteProb": 0.5244807480843788,
+   "supQuote": "How Columbia’s marketing breaks through with fax machines, flat Earth.",
+   "refQuote": "How Columbia’s marketing breaks through with fax machines, flat Earth.",
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Marketing Dive",
+   "title": "How Columbia’s marketing breaks through with fax machines, flat Earth",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE4wZV9Nc0x6clo5SjI3c1dJbzVWdldQWVNjdzQydUhuZjBESGtCWTM4SXlHMHVnM1lXUi1SVVlPMEhmQlRqTmVYRGNrX0otd3BsbV9SRFV2OWt1aUJ6VllNVjlPcl9mN3QzMTZEampGUUpQbEM4XzA5ZlZWeXB2SEhUN1dLNlNqRkF5dmUycXpaQjhTR2VycW5jTTBBRkF4UmZGdFZ2UlNqbUhGU3Zn?oc=5",
+   "date": "Mon, 14 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5003401325485217,
+   "allSents": [
+    {
+     "text": "How Columbia’s marketing breaks through with fax machines, flat Earth.",
+     "entail": 0.916283020752584,
+     "contradict": 0.002538557981798744,
+     "sim": 0.5003401325485217
+    }
+   ]
+  },
+  {
+   "support": 0.0763930138648872,
+   "refute": 0.18709862906561975,
+   "stance": "neutral",
+   "quote": "Neil deGrasse Tyson Explains How You Can't Believe In Flat Earth If You've Ever Seen A Lunar Eclipse.",
+   "quoteProb": 0.24946483875415967,
+   "supQuote": "Neil deGrasse Tyson Explains How You Can't Believe In Flat Earth If You've Ever Seen A Lunar Eclipse.",
+   "refQuote": "Neil deGrasse Tyson Explains How You Can't Believe In Flat Earth If You've Ever Seen A Lunar Eclipse.",
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "IFLScience",
+   "title": "Neil deGrasse Tyson Explains How You Can't Believe In Flat Earth If You've Ever Seen A Lunar Eclipse",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNExwdTJSdXdueER2OGRxak1ieExoUVVLUDlEV3dZYmF2aU9wX2RUQ0ExenhvR2hwVnlHdVhwamxRY1NTT2lwYzdmX3NDelo3ZGdJVlBtUWh1dkZNejdldkh4ekg0TnRVZHhaaVVzOHljMVJ2X1dZZE8tYXZVVDV2ZTdndFdUdUlHT2RRb1pHMTZCUHIyOEdhejRYdEFXSUhPOU5MeU9kcWQ5bV95cEFBM2pnSjZUbDViQnc4TmZDYnhOYzg2NjhsZ1RUNA?oc=5",
+   "date": "Thu, 16 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.610389602608673,
+   "allSents": [
+    {
+     "text": "Neil deGrasse Tyson Explains How You Can't Believe In Flat Earth If You've Ever Seen A Lunar Eclipse.",
+     "entail": 0.19142647840716903,
+     "contradict": 0.3930858124646279,
+     "sim": 0.610389602608673
+    }
+   ]
+  },
+  {
+   "support": 0.04742606033551185,
+   "refute": 0.008549607531373335,
+   "stance": "neutral",
+   "quote": "Oregon sportswear giant pledges to give ‘the company’ to anyone who can prove the Earth is flat.",
+   "quoteProb": 0.0632347471140158,
+   "supQuote": "Oregon sportswear giant pledges to give ‘the company’ to anyone who can prove the Earth is flat.",
+   "refQuote": "Oregon sportswear giant pledges to give ‘the company’ to anyone who can prove the Earth is flat.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "OregonLive.com",
+   "title": "Oregon sportswear giant pledges to give ‘the company’ to anyone who can prove the Earth is flat",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLXpNeVk0OFBDMFpBeFkyblpubWhFandhbVE4bktZenlWcnhlSmV2VHphQTN3UWN0blVZZl9WWFVtRDM2VlpwNHp2emR1dmQ4c19iNWJuSm4yRGpVRFVLb0lzVkF4X3pYcnczZ2tHanhQd3BJNXhPUjY1OGsyTXRxeVlLbVBzejlLTWM1RndzX0FkNURUNkNyNWFXbEVNVk4xMXJYX1JZQ1FsNXljVTZmZ0pzeERHVV9VcFBhcDRET2R6THlJaHdHTnE5VnVZOGpSelRsY2F5RHLSAewBQVVfeXFMTlhWM3RBSm1uZzBvYktzRE9rTl9wX0NLdnRtRDlaaXBvMXpKTHp0WXpwR00tOGxUVVdnX1p6MzJraERTQ1ZrU1g3bW9WcDA4X1pBZXpQaDVPTmJaVHlpNFlsWFVSakhNcXFDRFYyQTFaWF8xeFN3SkNkemtkUzZDR3pfOWozaV9UVmtfeWJhc0E1dEMzSU5rQXZnb0gzcmRXTy1xT1NQZS1XanhtQm91Rzg0WlBBY3h5Wk9kSks4T1RKcEpRZjlPcVFtZlo1ajBsWGRSeFYzaEN6VVo0OXk0Zi05bUw2VXhEY0lzNGc?oc=5",
+   "date": "Thu, 04 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6443763769610746,
+   "allSents": [
+    {
+     "text": "Oregon sportswear giant pledges to give ‘the company’ to anyone who can prove the Earth is flat.",
+     "entail": 0.06426736260253751,
+     "contradict": 0.015241546631901522,
+     "sim": 0.6443763769610746
+    }
+   ]
+  },
+  {
+   "support": 0.040677766383205326,
+   "refute": 0.00804304463723796,
+   "stance": "neutral",
+   "quote": "Columbia CEO says fun marketing like its 'flat earth' ad is helping fuel a sales recovery.",
+   "quoteProb": 0.054237021844273765,
+   "supQuote": "Columbia CEO says fun marketing like its 'flat earth' ad is helping fuel a sales recovery.",
+   "refQuote": "Columbia CEO says fun marketing like its 'flat earth' ad is helping fuel a sales recovery.",
+   "read": false,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNBC",
+   "title": "Columbia CEO says fun marketing like its 'flat earth' ad is helping fuel a sales recovery",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbU1IdjF5bnh5YUp1bW1rTW9nTnNFWnd1blAwUzJmOFVmOTZWRXZDQ0Z4WHV3NWp1cnhpTVlKUXdNWm96N3VYU2dKTmdTVi01TzVKdDFyTk5FakNzdDFuYnFucElKLURpTmQ2aXl2c1cyM1BuOUk5LXVLWTVPTTU3eVA4eEtDb29WRk5hQ2ZrUWRYR1RmeUVIUXl2MNIBoAFBVV95cUxObUpfd2cwT3VjODBYZ29obWxWY3BPY2g4YWthc2NXc01wdGNhT0Y0dXBITTBadmRrQkpKWDV4RFM3Q2hyLWlnT3p0NzhNb3Z5b19KSm01dWF1VW1iVnJLdndwM1VXbkFVeDl6Z3lvQ01DNEhmRkpsTU80WGZrR1RsREtlUDhGcVhnQnB2aXV0bXZuS3pBQW1NcDczR2JYSllN?oc=5",
+   "date": "Fri, 01 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5721113899857506,
+   "allSents": [
+    {
+     "text": "Columbia CEO says fun marketing like its 'flat earth' ad is helping fuel a sales recovery.",
+     "entail": 0.06976171650326683,
+     "contradict": 0.02115040731135626,
+     "sim": 0.5721113899857506
+    }
+   ]
+  },
+  {
+   "support": 0.002276241486751288,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "People With Flat Feet Can Still Run Comfortably With the Right Support.",
+   "quoteProb": 0.0030349886490017176,
+   "supQuote": "People With Flat Feet Can Still Run Comfortably With the Right Support.",
+   "refQuote": "People With Flat Feet Can Still Run Comfortably With the Right Support.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Runner's World",
+   "title": "People With Flat Feet Can Still Run Comfortably With the Right Support",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wMVFCWTNVY3FQWkJGandIbTNnVXdJdHhSOWxlWE8wTXUyLTB6MndjVDVIUXNBZkV5akg5am1Wa0xwTjQwWWlGQW5IbHFEeHNwUXJhMUxycUtGZjFwelMtUmNSQjNmaURvRjdNMDNYLVo2ZDI3N0g0?oc=5",
+   "date": "Fri, 06 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3426343166562891,
+   "allSents": [
+    {
+     "text": "People With Flat Feet Can Still Run Comfortably With the Right Support.",
+     "entail": 0.02491528211215992,
+     "contradict": 0.6912471308311131,
+     "sim": 0.3426343166562891
+    }
+   ]
+  },
+  {
+   "support": 0.06470298643670525,
+   "refute": 0.01944319809135298,
+   "stance": "neutral",
+   "quote": "No, Geology Departments Shouldn't Hire Flat Earthers.",
+   "quoteProb": 0.08627064858227365,
+   "supQuote": "No, Geology Departments Shouldn't Hire Flat Earthers.",
+   "refQuote": "No, Geology Departments Shouldn't Hire Flat Earthers.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Heterodox Academy",
+   "title": "No, Geology Departments Shouldn't Hire Flat Earthers",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcUlGN3haZUxlekJYX1dzT0JyRnhQUEV2SWFHSy0zUEhuaTEtQ21hNFZTYXVVd3RwRGQ5NVJ6Rzh1c1dMUUx5TXJXaUoyQ2NpbHdJTXdvRzl6Q0dMOFM3aFhPVGljSC1PQ0NsbEdQNGNKR0JqOTQtb2ZweDJYMnBmU19ybGtPYWh0NW0zdEdB?oc=5",
+   "date": "Fri, 27 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5079841603335647,
+   "allSents": [
+    {
+     "text": "No, Geology Departments Shouldn't Hire Flat Earthers.",
+     "entail": 0.1451780123802193,
+     "contradict": 0.08839408374252865,
+     "sim": 0.5079841603335647
+    }
+   ]
+  },
+  {
+   "support": 0.3514494113502302,
+   "refute": 0.14673447125625882,
+   "stance": "neutral",
+   "quote": "Flat Earth, even 10 years ago, felt fringe, but a lot of [conspiracy theory] stuff like that has become more mainstream.",
+   "quoteProb": 0.45434620029609174,
+   "supQuote": "Flat Earth, even 10 years ago, felt fringe, but a lot of [conspiracy theory] stuff like that has become more mainstream.",
+   "refQuote": "Columbia challenges flat-earthers as part of bolder marketing revamp",
+   "read": true,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Marketing Dive",
+   "title": "Columbia challenges flat-earthers as part of bolder marketing revamp",
+   "url": "https://www.marketingdive.com/news/how-columbias-marketing-breaks-through-with-fax-machines-flat-earth/829991/",
+   "date": "Tue, 02 Dec 2025 08:00:00 GMT",
+   "words": 1326,
+   "maxSim": 0.6064803244168833,
+   "allSents": [
+    {
+     "text": "Flat Earth, even 10 years ago, felt fringe, but a lot of [conspiracy theory] stuff like that has become more mainstream.",
+     "entail": 0.8647709571905339,
+     "contradict": 0.026122357435270013,
+     "sim": 0.6064803244168833
+    },
+    {
+     "text": "Columbia challenges flat-earthers as part of bolder marketing revamp",
+     "entail": 0.07183015805647384,
+     "contradict": 0.6459688689282805,
+     "sim": 0.5083479416495206
+    }
+   ]
+  },
+  {
+   "support": 0.03093679670932763,
+   "refute": 0.1968067258685024,
+   "stance": "neutral",
+   "quote": "Columbia Sportswear dares flat-Earthers to find the edge of the Earth in viral campaign.",
+   "quoteProb": 0.2624089678246699,
+   "supQuote": "Columbia Sportswear dares flat-Earthers to find the edge of the Earth in viral campaign.",
+   "refQuote": "Columbia Sportswear dares flat-Earthers to find the edge of the Earth in viral campaign.",
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "KGW",
+   "title": "Columbia Sportswear dares flat-Earthers to find the edge of the Earth in viral campaign",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTE1id09paW9DSHViS1h1TlhScjRocFRNTkNUTU11djBSWXZtR1o0N2l1Zk1iQXJHQU9PUVNCemtrR2phRzNOVnhCOGgwOG5UOHc4NkJxdVdZNkJYZEcwRjZUTUoybl9FZi0yUDlqWnhJd1ZWY1hha1Bab3FvUEpmYlB6bmhBa1ZCUEZnN3l5RkxBWlBldzZjdkJOelVYU3pSdndCYnZmQmV0NnhNQnN3ZUwzQXoxTFQ1YWN2cnNKU0gyMHJRSThQRnE5cjNuMnptOExxX2tiUE1KWUF5TGpOOS1aMmlkQ2lib1VVLW5B?oc=5",
+   "date": "Thu, 04 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6262498362085752,
+   "allSents": [
+    {
+     "text": "Columbia Sportswear dares flat-Earthers to find the edge of the Earth in viral campaign.",
+     "entail": 0.044251889795452276,
+     "contradict": 0.38168607449360925,
+     "sim": 0.6262498362085752
+    }
+   ]
+  },
+  {
+   "support": 0.11445038328995684,
+   "refute": 0.0070037544860612234,
+   "stance": "neutral",
+   "quote": "NOW PLAYING A new ad from Columbia Sportswear challenges flat earthers.",
+   "quoteProb": 0.1355894735150557,
+   "supQuote": "NOW PLAYING A new ad from Columbia Sportswear challenges flat earthers.",
+   "refQuote": "They're offering to give the entire company away to anyone who can journey to the edge and bring back proof that the Earth is flat.",
+   "read": true,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "KOIN 6",
+   "title": "What's trending: Columbia Sportswear ad challenges flat-earthers",
+   "url": "https://www.koin.com/video/whats-trending-columbia-sportswear-ad-challenges-flat-earthers/11323647/",
+   "date": "Wed, 03 Dec 2025 08:00:00 GMT",
+   "words": 139,
+   "maxSim": 0.6693407637539752,
+   "allSents": [
+    {
+     "text": "They're offering to give the entire company away to anyone who can journey to the edge and bring back proof that the Earth is flat.",
+     "entail": 0.051033112614660196,
+     "contradict": 0.010265377474841499,
+     "sim": 0.6693407637539752
+    },
+    {
+     "text": "NOW PLAYING A new ad from Columbia Sportswear challenges flat earthers.",
+     "entail": 0.3689316149429195,
+     "contradict": 0.08408202374054366,
+     "sim": 0.4286317404313855
+    },
+    {
+     "text": "What's trending: Columbia Sportswear ad challenges flat-earthers",
+     "entail": 0.21233561612856558,
+     "contradict": 0.2865558230339175,
+     "sim": 0.3639923780255636
+    }
+   ]
+  },
+  {
+   "support": 0.008230310736785514,
+   "refute": 0.015451650757151995,
+   "stance": "neutral",
+   "quote": "Shaq says a 25-hour flight convinced him the Earth is flat, and Bill Burr can't stop laughing.",
+   "quoteProb": 0.020602201009535994,
+   "supQuote": "Shaq says a 25-hour flight convinced him the Earth is flat, and Bill Burr can't stop laughing.",
+   "refQuote": "Shaq says a 25-hour flight convinced him the Earth is flat, and Bill Burr can't stop laughing.",
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "Shaq says a 25-hour flight convinced him the Earth is flat, and Bill Burr can't stop laughing",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNjVGMzZ4RGIzeEZ3OVBJSXlsWDB0eHg3a0lzUmVjNFpHOVQ1T3V4Z0F2UnJ3TE5kN2hrRTBKbUl5YVE0RElPZkY5NGFwOVdQOTFkQl9PYmwtLWhibG9kaEw4NGF0TGJFcXgwY00yaVRieFRDcGtXSXVFNEZNNTF4WnBFVEZJRThmTGtMaGNHQi0yaVVWNThCMG13?oc=5",
+   "date": "Sat, 04 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5962026721986446,
+   "allSents": [
+    {
+     "text": "Shaq says a 25-hour flight convinced him the Earth is flat, and Bill Burr can't stop laughing.",
+     "entail": 0.021611394481224105,
+     "contradict": 0.03507699529036052,
+     "sim": 0.5962026721986446
+    }
+   ]
+  },
+  {
+   "support": 0.278001285365627,
+   "refute": 0.007604741938662469,
+   "stance": "neutral",
+   "quote": "Talking With Flat-Earthers Around the Globe.",
+   "quoteProb": 0.37066838048750267,
+   "supQuote": "Talking With Flat-Earthers Around the Globe.",
+   "refQuote": "Talking With Flat-Earthers Around the Globe.",
+   "read": false,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Skeptic",
+   "title": "Talking With Flat-Earthers Around the Globe",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSUhXMzI4cGdHdV9zZHpxNUotRVNYc3lIT201aW5Oc2FJcWRGZTNKWlZUWF9DN3k3cWhUX0dPNG5JMXV5SFF0MXZCU0hDazZ3N3E0ZzQzTmdoeWVlR0dOZ2NjRlFkMHUtdV9tb0VmQmhnVWRJeEhRalhIU3Qzbk5iNjdR?oc=5",
+   "date": "Fri, 20 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5818658232603867,
+   "allSents": [
+    {
+     "text": "Talking With Flat-Earthers Around the Globe.",
+     "entail": 0.46026840597406565,
+     "contradict": 0.018792705675562012,
+     "sim": 0.5818658232603867
+    }
+   ]
+  },
+  {
+   "support": 0.2298034883487203,
+   "refute": 0.00004684388491182033,
+   "stance": "neutral",
+   "quote": "Barrett M107A1 Tactical Rifle 50 BMG 29″ Barrel Flat Dark Earth Cerakote.",
+   "quoteProb": 0.30640465113162707,
+   "supQuote": "Barrett M107A1 Tactical Rifle 50 BMG 29″ Barrel Flat Dark Earth Cerakote.",
+   "refQuote": "Barrett M107A1 Tactical Rifle 50 BMG 29″ Barrel Flat Dark Earth Cerakote.",
+   "read": false,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Louisiana Sportsman",
+   "title": "Barrett M107A1 Tactical Rifle 50 BMG 29″ Barrel Flat Dark Earth Cerakote",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1pCNXdYcVFxWnFmTGtTdDR2TkJoYVAtbFlpQjhfTUdTdmZaYkJ0RldPOFI4dTJvbnVFTUFwR2NqVDFmZEp4eEktZTBsUzdmX0VqU1laVm01dVVsTk5XdmxlV0Q3Smk4a1I1RlZCU29JazFwaTFKZktqRG9RQUhibTF1bnctNkRTc19odWdfcjdwVXBkOXpRWGMtOHFIZjJ6OXRpVjR1UHhDVHczX0hjblZKQU5SSzZ2cHZwdg?oc=5",
+   "date": "Sat, 26 Sep 2026 05:44:58 GMT",
+   "words": 0,
+   "maxSim": 0.42166733523953914,
+   "allSents": [
+    {
+     "text": "Barrett M107A1 Tactical Rifle 50 BMG 29″ Barrel Flat Dark Earth Cerakote.",
+     "entail": 0.881433193921209,
+     "contradict": 0.011238024315918067,
+     "sim": 0.42166733523953914
+    }
+   ]
+  },
+  {
+   "support": 0.0008568686255227328,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "NASA shared a view of Earth on Friday, as captured by Reid Wiseman, the Artemis II's commander.",
+   "quoteProb": 0.001142491500696977,
+   "supQuote": "NASA shared a view of Earth on Friday, as captured by Reid Wiseman, the Artemis II's commander.",
+   "refQuote": "NASA shared a view of Earth on Friday, as captured by Reid Wiseman, the Artemis II's commander.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Facebook",
+   "title": "NASA shared a view of Earth on Friday, as captured by Reid Wiseman, the Artemis II's commander. “You look amazing, you look beautiful,” Victor Glover, the pilot of Artemis II, said in a video call with ABC News. See more photos: https://nyti.ms/4sVewdM",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU25YeHViUEE4U1draXpmNHpnZW5qMVAwYmJPeXBTZFVSV0d6ZXFzbEdNX1NpTlZrb182NlpSREc0RUxXNU9fRUxCT1FPUXpoRGl0SWMyX0QtU0Y2dzZES0c3UldNTHJiMk51d2ZhUUhTTC12R3Q4XzktWjMtZDYxak1yd0NBVmlzNDNTRVN4ZEtRNkRKTXVOanVHQXpuTmZKUHRBeEp1R0VzU01abEhEMGNXM1ByX1gwdHpLN0RrN3RHX0g2eFhiOF82b3Zlb0VmVFhB?oc=5",
+   "date": "Fri, 03 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3950883895190365,
+   "allSents": [
+    {
+     "text": "NASA shared a view of Earth on Friday, as captured by Reid Wiseman, the Artemis II's commander.",
+     "entail": 0.004205266565839652,
+     "contradict": 0.018490941186834642,
+     "sim": 0.3950883895190365
+    }
+   ]
+  },
+  {
+   "support": 0.2248727827445774,
+   "refute": 0.010885406973130406,
+   "stance": "neutral",
+   "quote": "‘Akin to flat Earth or denying gravity’: Experts weigh in on Trump repeal of key climate finding.",
+   "quoteProb": 0.2998303769927699,
+   "supQuote": "‘Akin to flat Earth or denying gravity’: Experts weigh in on Trump repeal of key climate finding.",
+   "refQuote": "‘Akin to flat Earth or denying gravity’: Experts weigh in on Trump repeal of key climate finding.",
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Euronews.com",
+   "title": "‘Akin to flat Earth or denying gravity’: Experts weigh in on Trump repeal of key climate finding",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWEZVOENoUFlTSDFtdTYyZlZDZVQwSkdHY1k5VEc5Vk1lc3dUMF9JUy1Oci1CWjNLSjBCQTVCd2dtQTdnTUwwWjg5eHZ4d0t6ZEx6MDNCOFRCd0IzYjZ0RWpvVHBBUUE4eVVXa2tDVmxycU0tZl9vUFNSMFhDTHQ4a3k1RHRuNi16UThBdGVmVEhBZ25kZ0hVUVA5UlUxREFfRHBybGI3a3I0VmtGaV9tZy1kX1plS2F4aFRlV2ZJQVBXdTFY?oc=5",
+   "date": "Fri, 13 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5451476328509712,
+   "allSents": [
+    {
+     "text": "‘Akin to flat Earth or denying gravity’: Experts weigh in on Trump repeal of key climate finding.",
+     "entail": 0.4280711615570213,
+     "contradict": 0.034792210528162386,
+     "sim": 0.5451476328509712
+    }
+   ]
+  },
+  {
+   "support": 0.055284851077742225,
+   "refute": 0.0013196107738449086,
+   "stance": "neutral",
+   "quote": "Columbia offers Flat Earthers the keys to the company in new ad.",
+   "quoteProb": 0.07371313477032297,
+   "supQuote": "Columbia offers Flat Earthers the keys to the company in new ad.",
+   "refQuote": "Columbia offers Flat Earthers the keys to the company in new ad.",
+   "read": false,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Creative Review",
+   "title": "Columbia offers Flat Earthers the keys to the company in new ad",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mMFRZbXB6NGRmUmpLM0lvQkRLUXVaRkJwSkkzeC1rTURIb2wyYlpCcG95R3JPdTB0dWcwMGhvZEwzRVNkMVl3cDU0MDNNQVNqc1VXTzhSeHNRTHZfYzhwSGxweV9uNnc1VGl4ZXk2dVZLNkU?oc=5",
+   "date": "Mon, 08 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.45230275566135025,
+   "allSents": [
+    {
+     "text": "Columbia offers Flat Earthers the keys to the company in new ad.",
+     "entail": 0.1693967850915266,
+     "contradict": 0.016340535001771402,
+     "sim": 0.45230275566135025
+    }
+   ]
+  },
+  {
+   "support": 0.10775617824102604,
+   "refute": 0.25491032890478893,
+   "stance": "neutral",
+   "quote": "If the Earth is flat, explain this🤨🌹 #foryou #earth #watchthishttps://youtube.com/shorts/k9QXoH7KUkA?is=PKFHEtv3xbWZL7Sr",
+   "quoteProb": 0.26951843097901396,
+   "supQuote": "If the Earth is flat, explain this🤨🌹 #foryou #earth #watchthishttps://youtube.com/shorts/k9QXoH7KUkA?is=PKFHEtv3xbWZL7Sr",
+   "refQuote": "If the Earth is flat, explain this🤨🌹 #foryou #earth #watchthishttps://youtube.com/shorts/k9QXoH7KUkA?is=PKFHEtv3xbWZL7Sr",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@EngProf: If the Earth is flat, explain this🤨🌹 #foryou #earth #watchthishttps://youtube.com/short…",
+   "url": "https://mastodon.social/@EngProf/117689566792229487",
+   "date": "2026-11-27T17:24:34.543Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.8523770051486396,
+   "allSents": [
+    {
+     "text": "@EngProf: If the Earth is flat, explain this🤨🌹 #foryou #earth #watchthishttps://youtube.com/short….",
+     "entail": 0.054975242933085144,
+     "contradict": 0.21108602268211396,
+     "sim": 0.8523770051486396
+    },
+    {
+     "text": "If the Earth is flat, explain this🤨🌹 #foryou #earth #watchthishttps://youtube.com/shorts/k9QXoH7KUkA?is=PKFHEtv3xbWZL7Sr",
+     "entail": 0.125349823343673,
+     "contradict": 0.26951843097901396,
+     "sim": 0.8365884905918914
+    }
+   ]
+  },
+  {
+   "support": 0.07337036788234212,
+   "refute": 0.11465253845527892,
+   "stance": "neutral",
+   "quote": "The 76-year-old is worth $1.6billion, and his proposal is targeted at people who believe Earth is flat and not round.",
+   "quoteProb": 0.11941973675831959,
+   "supQuote": "Billionaire CEO promises to give away his $3bn company to anyone who can prove Earth is flat",
+   "refQuote": "The 76-year-old is worth $1.6billion, and his proposal is targeted at people who believe Earth is flat and not round.",
+   "read": true,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WION",
+   "title": "Billionaire CEO promises to give away his $3bn company to anyone who can prove Earth is flat",
+   "url": "https://www.wionews.com/trending/billionaire-ceo-promises-to-give-away-his-3bn-company-to-anyone-who-can-prove-earth-is-flat-1765177739170",
+   "date": "Thu, 12 Nov 2026 07:16:00 GMT",
+   "words": 913,
+   "maxSim": 0.800629853790206,
+   "allSents": [
+    {
+     "text": "Despite evidence of the Earth being round, there are still a group of people who believe the Earth is flat.",
+     "entail": 0.06650558406235992,
+     "contradict": 0.1003509435461569,
+     "sim": 0.800629853790206
+    },
+    {
+     "text": "There is even a movement, called the Zetetic Society, pushing the agenda that the Earth is flat.",
+     "entail": 0.04664728757075181,
+     "contradict": 0.03616085723512147,
+     "sim": 0.7147436175097677
+    },
+    {
+     "text": "Story highlightsOne flat Earther has the opportunity to own a billion-dollar clothing company, as the CEO of Columbia Sportswear has announced he would give it away to anyone who can get him a photo as proof that Earth is flat.",
+     "entail": 0.04344559556003766,
+     "contradict": 0.030189961128434174,
+     "sim": 0.7076841060246579
+    },
+    {
+     "text": "Billionaire CEO promises to give away his $3bn company to anyone who can prove Earth is flat",
+     "entail": 0.07719394839983812,
+     "contradict": 0.016318060933817373,
+     "sim": 0.665418225128744
+    },
+    {
+     "text": "Best of luck,\" the billionaire chairman added.Flat Earthers' movementAncient Greeks were the earliest people to say that the Earth is a sphere.",
+     "entail": 0.06189962632985412,
+     "contradict": 0.07713795732617724,
+     "sim": 0.6620585261888814
+    },
+    {
+     "text": "Tim Boyle, CEO of the Columbia Sportswear Company, asked \"flat Earthers\" last week to get a picture of the actual edge of the planet.",
+     "entail": 0.08180080209671452,
+     "contradict": 0.04322883260756425,
+     "sim": 0.5626606612664546
+    },
+    {
+     "text": "The 76-year-old is worth $1.6billion, and his proposal is targeted at people who believe Earth is flat and not round.",
+     "entail": 0.020579828018304755,
+     "contradict": 0.3172594011335542,
+     "sim": 0.532923118746021
+    }
+   ]
+  },
+  {
+   "support": 0.7683303514546728,
+   "refute": 0.24297365044189861,
+   "stance": "supports",
+   "quote": "flat earth",
+   "quoteProb": 0.978135889365126,
+   "supQuote": "flat earth",
+   "refQuote": "NewsVideosNewsFlat Earthers Spend Rs 16 Lakh On Experiment That Accidentally Proves 'Earth Is Round'| ShortsFlat Earthers Spend Rs 16 Lakh On Experiment That Accidentally Proves 'Earth Is Round'| Shorts The flat-earth and round-earth debate is a long-standing disagreement between those who believe the earth is flat and those who believe it is round.",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "flat earth",
+   "url": "https://www.news18.com/topics/flat-earth/",
+   "date": "Fri, 20 Nov 2026 16:00:00 GMT",
+   "words": 122,
+   "maxSim": 0.9092855411803513,
+   "allSents": [
+    {
+     "text": "flat earth",
+     "entail": 0.978135889365126,
+     "contradict": 0.000538479270632081,
+     "sim": 0.9092855411803513
+    },
+    {
+     "text": "While scientific evidence overwhelmingly supports the idea that the Earth is round, a small group of people known as Flat Earthers believe that the planet is flat.Bob Knodel is one of those proponents of the flat-earth theory.",
+     "entail": 0.019857119756341527,
+     "contradict": 0.2148964523521691,
+     "sim": 0.748937223203693
+    },
+    {
+     "text": "NewsVideosNewsFlat Earthers Spend Rs 16 Lakh On Experiment That Accidentally Proves 'Earth Is Round'| ShortsFlat Earthers Spend Rs 16 Lakh On Experiment That Accidentally Proves 'Earth Is Round'| Shorts The flat-earth and round-earth debate is a long-standing disagreement between those who believe the earth is flat and those who believe it is round.",
+     "entail": 0.23152289620552163,
+     "contradict": 0.25233271647180844,
+     "sim": 0.7231693556428203
+    }
+   ]
+  },
+  {
+   "support": 0.07286987362734497,
+   "refute": 0.0013508999290977974,
+   "stance": "neutral",
+   "quote": "Chhota Bheem’s love story, Kerala’s flat-earth moment— ‘What if’ reels are strangely good",
+   "quoteProb": 0.09715983150312663,
+   "supQuote": "Chhota Bheem’s love story, Kerala’s flat-earth moment— ‘What if’ reels are strangely good",
+   "refQuote": "Chhota Bheem’s love story, Kerala’s flat-earth moment— ‘What if’ reels are strangely good",
+   "read": true,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Print",
+   "title": "Chhota Bheem’s love story, Kerala’s flat-earth moment— ‘What if’ reels are strangely good",
+   "url": "https://theprint.in/opinion/viral-spiral/bheems-gay-kerala-flat-what-if-reels/3111841/",
+   "date": "Sat, 28 Nov 2026 14:49:11 GMT",
+   "words": 741,
+   "maxSim": 0.43208773232575526,
+   "allSents": [
+    {
+     "text": "Chhota Bheem’s love story, Kerala’s flat-earth moment— ‘What if’ reels are strangely good",
+     "entail": 0.25744965431179284,
+     "contradict": 0.04470317153596928,
+     "sim": 0.43208773232575526
+    }
+   ]
+  },
+  {
+   "support": 0.3397168865058533,
+   "refute": 0.00025915497397503397,
+   "stance": "neutral",
+   "quote": "Robinhood Presents: The World is Flat.",
+   "quoteProb": 0.4529558486744711,
+   "supQuote": "Robinhood Presents: The World is Flat.",
+   "refQuote": "Robinhood Presents: The World is Flat.",
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Robinhood",
+   "title": "Robinhood Presents: The World is Flat",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvWTdhNEtNNm5JNlgxbTd4a240aW5zOUJsVEpTZGFXMExuaE9maEMzR2tUUVVkUDkxNVRmUVBlblpRYWh4OVBkamxsY1pPajlyQWhzRUxveHNRM2VUMHdQeFIwUkdIeVhldndmc2MxTm85MlhPTmtN?oc=5",
+   "date": "Tue, 02 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4879340604155441,
+   "allSents": [
+    {
+     "text": "Robinhood Presents: The World is Flat.",
+     "entail": 0.8435647411944727,
+     "contradict": 0.0015259207083446243,
+     "sim": 0.4879340604155441
+    }
+   ]
+  },
+  {
+   "support": 0.07133055568392141,
+   "refute": 0.04264022981521957,
+   "stance": "neutral",
+   "quote": "Doctored video falsely attributes flat-Earth remarks to Pakistani astronaut.",
+   "quoteProb": 0.08758946960566046,
+   "supQuote": "Doctored video falsely attributes flat-Earth remarks to Pakistani astronaut.",
+   "refQuote": "A doctored clip falsely portrays Pakistani astronaut Muhammad Zeeshan Ali as calling the idea of a round Earth “Indian Hindu propaganda” and saying he would prove Earth is flat.",
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Global Times",
+   "title": "Doctored video falsely attributes flat-Earth remarks to Pakistani astronaut",
+   "url": "https://www.globaltimes.cn/page/202611/1375219.shtml",
+   "date": "Sat, 28 Nov 2026 07:51:00 GMT",
+   "words": 0,
+   "maxSim": 0.7124685236322796,
+   "allSents": [
+    {
+     "text": "A doctored clip falsely portrays Pakistani astronaut Muhammad Zeeshan Ali as calling the idea of a round Earth “Indian Hindu propaganda” and saying he would prove Earth is flat.",
+     "entail": 0.02255381391870424,
+     "contradict": 0.04574367132661123,
+     "sim": 0.7124685236322796
+    },
+    {
+     "text": "Doctored video falsely attributes flat-Earth remarks to Pakistani astronaut.",
+     "entail": 0.10243626360091523,
+     "contradict": 0.0615406666250965,
+     "sim": 0.5992720867037487
+    }
+   ]
+  },
+  {
+   "support": 0.25175738693355076,
+   "refute": 0.003370803156788323,
+   "stance": "neutral",
+   "quote": "Flat Earth theory, talking raccoons and ghosts on strike: The fascinating world of the weird.",
+   "quoteProb": 0.335676515911401,
+   "supQuote": "Flat Earth theory, talking raccoons and ghosts on strike: The fascinating world of the weird.",
+   "refQuote": "Flat Earth theory, talking raccoons and ghosts on strike: The fascinating world of the weird.",
+   "read": false,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "EL PAÍS English",
+   "title": "Flat Earth theory, talking raccoons and ghosts on strike: The fascinating world of the weird",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQUJMTVRMMHpCbXFyUDlWenJHV3Z2alhscWUtN3owTWpaQUxfUy1kQTZkZHRibktnOENJX2hnUnlSbU9iTXN6T1VnYjZMbnhiMjE0Vzhzd2c0TUowMDl2ZHA4QnIzWHZWNDByNFl4ZVp0cGF1LXRFN0Rva1ZEeWYxWTQ1YWlBeVl4bGgzSW1KTlZOWjBVczNOZ1lNSFZrLUdHc0FuS1RSV1hWcnMtczRkRmVCVlppaXJDZ3pnaDczeUxKZkI2bld3S0dWa0RVRkZBV3hsVHp5TWLSAewBQVVfeXFMT0pKVjRXWXU2eS13WUxvWWxFWUdCN1ZGSUloOWNHUU5oblNZUHFQNllOcHJITlRTMDNLTWwxTC1zZzJfVTN5TGVVeEU3WmMxS3BzYVV6LVUzV3VWcEhJYWFKdFlDSlBqdmFxYzB0Z1NpLWgyd1JjeENBdkhxclpkS3o2X3BDakRzQ1lCZjVyQk9rR3FMcjZIR21TSDI0ak9BUlNWdnJ3ME9nRWhvcTduMks0Yko5bEFhZlJjMjdqVW9GczhkV2J4VW4tNmFDWVQwaVpnUndDWmxDUGk2b2lfdkFsUmJQMDU4ejM3MWw?oc=5",
+   "date": "Sat, 17 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.48004032523106877,
+   "allSents": [
+    {
+     "text": "Flat Earth theory, talking raccoons and ghosts on strike: The fascinating world of the weird.",
+     "entail": 0.6525581445057075,
+     "contradict": 0.022456928031722584,
+     "sim": 0.48004032523106877
+    }
+   ]
+  },
+  {
+   "support": 0.20448433530541754,
+   "refute": 0.027887906340591507,
+   "stance": "neutral",
+   "quote": "Columbia challenges Flat Earthers to find the edge of the world.",
+   "quoteProb": 0.27264578040722337,
+   "supQuote": "Columbia challenges Flat Earthers to find the edge of the world.",
+   "refQuote": "Columbia challenges Flat Earthers to find the edge of the world.",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Famous Campaigns",
+   "title": "Columbia challenges Flat Earthers to find the edge of the world",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcEl3XzVmNVVxcU1uX3hGeU5UODgzMGJ5aFFuUDh3d3VXaDZVNnNJTjdKQTB1SkxpMHFTYWtVTThLWEJsbHBQVlYxVUVPYXdzek5xbkpBcU5pUWdWZDNkM0djRUlKWjE5TldHenhZQ3lyZUc5N2dLd005OWxtWFg2LXJRLTRIY0NQOFlHYkt4aFRxMHFoQ1pMWTFPYkxxdHRyLWdaQWhxNlNBQQ?oc=5",
+   "date": "Fri, 12 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5820217122805337,
+   "allSents": [
+    {
+     "text": "Columbia challenges Flat Earthers to find the edge of the world.",
+     "entail": 0.3383641010150511,
+     "contradict": 0.06884980030899755,
+     "sim": 0.5820217122805337
+    }
+   ]
+  },
+  {
+   "support": 0.5482534049770742,
+   "refute": 0.9961958565253577,
+   "stance": "refutes",
+   "quote": "The Earth is not flat – Full Fact",
+   "quoteProb": 0.9985066186429675,
+   "supQuote": "A caption on the post says: “Earth is flat and satellites are fake”.",
+   "refQuote": "The Earth is not flat – Full Fact",
+   "read": true,
+   "aid": "A6",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Full Fact",
+   "title": "The Earth is not flat – Full Fact",
+   "url": "https://fullfact.org/online/earth-is-spherical-not-flat/",
+   "date": "2023-03-03T00:00:00Z",
+   "words": 422,
+   "maxSim": 0.9314786775614436,
+   "rating": "There are many man-made satellites currently in orbit, playing an essential role in common electronic devices.",
+   "claimText": "Satellites are fake.",
+   "fcValue": 0,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "The Earth is not flat – Full Fact",
+     "entail": 0.0003182177192732815,
+     "contradict": 0.9985066186429675,
+     "sim": 0.9314786775614436
+    },
+    {
+     "text": "Why we know the Earth isn’t flat There are many ways to prove that the Earth is spherical.",
+     "entail": 0.0009198302596656825,
+     "contradict": 0.9892635701725283,
+     "sim": 0.7801347847893649
+    },
+    {
+     "text": "Many of our observations in geology, such as plate tectonics, are not explained by a flat Earth.",
+     "entail": 0.07783263735809198,
+     "contradict": 0.7387583906006463,
+     "sim": 0.7135527218003852
+    },
+    {
+     "text": "We now know that if the Earth were a flat disc instead of a sphere, gravity would also tend to pull people at the edges inwards towards the centre, not just down towards the surface—with all sorts of strange effects that we do not observe.",
+     "entail": 0.0035181245767084597,
+     "contradict": 0.979600161058182,
+     "sim": 0.7052909380940017
+    },
+    {
+     "text": "A caption on the post says: “Earth is flat and satellites are fake”.",
+     "entail": 0.705060327516735,
+     "contradict": 0.003822886341292196,
+     "sim": 0.7009501330558512
+    },
+    {
+     "text": "A spherical Earth is also a fundamental fact of navigation.",
+     "entail": 0.004117034083026487,
+     "contradict": 0.9860271919949619,
+     "sim": 0.5217689090599608
+    },
+    {
+     "text": "And of course we have many photographs of a spherical Earth from space.",
+     "entail": 0.005324085516587704,
+     "contradict": 0.9734010581171779,
+     "sim": 0.4696851768783888
+    }
+   ],
+   "fcSim": 0.19480555869630653,
+   "fcLink": {
+    "fwd": 0.0007443840854251151,
+    "back": 0.003372117195142008
+   }
+  },
+  {
+   "support": 0.3206276128298809,
+   "refute": 0.6792466326863708,
+   "stance": "refutes",
+   "quote": "“I don’t know if the Earth is flat or round …",
+   "quoteProb": 0.796941155088763,
+   "supQuote": "Deadly Disinfo: How the Flat Earth Conspiracy Doomed an Amateur ...",
+   "refQuote": "“I don’t know if the Earth is flat or round …",
+   "read": true,
+   "aid": "A9",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "VOA",
+   "title": "Deadly Disinfo: How the Flat Earth Conspiracy Doomed an Amateur ...",
+   "url": "https://www.voanews.com/a/flat-earth-believer-mad-mike-hughes-dies-in-diy-rocket-crash/6742319.html",
+   "date": "2020-02-25T20:34:33Z",
+   "words": 714,
+   "maxSim": 0.79064808729322,
+   "rating": "Tragically False",
+   "claimText": "“I don’t want to take anyone else’s word for it. I don’t know if the Earth is flat or round … I just couldn’t dismiss it (flat Earth theory) after four to five months researching this.”",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "“I don’t know if the Earth is flat or round …",
+     "entail": 0.003922252217187352,
+     "contradict": 0.796941155088763,
+     "sim": 0.79064808729322
+    },
+    {
+     "text": "As he explained it, the goal was to take a photo from space to “prove” the Earth is flat.",
+     "entail": 0.004238754924009512,
+     "contradict": 0.003704260213473257,
+     "sim": 0.730607068673707
+    },
+    {
+     "text": "Flat-earthers accuse NASA and the international science community of concealing the “true” nature of the Earth.",
+     "entail": 0.06459985431147328,
+     "contradict": 0.3634201449652861,
+     "sim": 0.6892446222349751
+    },
+    {
+     "text": "He also spoke about finding places on Earth that were flat.",
+     "entail": 0.04310418386597086,
+     "contradict": 0.03145640078042939,
+     "sim": 0.679602659048127
+    },
+    {
+     "text": "Deadly Disinfo: How the Flat Earth Conspiracy Doomed an Amateur ...",
+     "entail": 0.6766169983378059,
+     "contradict": 0.04574192398666473,
+     "sim": 0.6580158925070468
+    },
+    {
+     "text": "In a trailer for the 2019 documentary Rocketman, about Hughes’ experiments in rocket-building, Hughes said: “I believe in the geocentric, flat-Earth model.”",
+     "entail": 0.07785313388377496,
+     "contradict": 0.02658483094929704,
+     "sim": 0.6496122545479166
+    },
+    {
+     "text": "I just couldn’t dismiss it (flat Earth theory) after four to five months researching this.”",
+     "entail": 0.008308415570479037,
+     "contradict": 0.013115296630143311,
+     "sim": 0.6439807729538402
+    }
+   ],
+   "fcSim": 0.7597357608998738,
+   "fcLink": {
+    "fwd": 0.004914359259894454,
+    "back": 0.001181095602029165
+   }
+  },
+  {
+   "support": 0.7498714510444909,
+   "refute": 0.9818070867126754,
+   "stance": "mixed",
+   "quote": "This is why long-distance air routes may not look straight on a map, and it’s another demonstration that the Earth is not flat.",
+   "quoteProb": 0.9959635014915302,
+   "supQuote": "But on the flat Earth model, they form a straight line.",
+   "refQuote": "This is why long-distance air routes may not look straight on a map, and it’s another demonstration that the Earth is not flat.",
+   "read": true,
+   "aid": "A20",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Science Feedback",
+   "title": "Flight paths are not evidence for a flat Earth",
+   "url": "https://science.feedback.org/review/flight-paths-not-evidence-for-flat-earth/",
+   "date": "2025-02-26T00:00:00Z",
+   "words": 1546,
+   "maxSim": 0.7502813018560391,
+   "rating": "Inaccurate",
+   "claimText": "Flights from New Zealand to Argentina connect through the U.S., which only makes sense if the Earth is flat.",
+   "fcValue": 1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "This is why long-distance air routes may not look straight on a map, and it’s another demonstration that the Earth is not flat.",
+     "entail": 0.0004283202266493614,
+     "contradict": 0.9959635014915302,
+     "sim": 0.7502813018560391
+    },
+    {
+     "text": "Skip to content PhysicsGeologyFlight paths are not evidence for a flat EarthPosted on: 2025-02-26 There is overwhelming evidence that Earth is a round planet.",
+     "entail": 0.02910929366435983,
+     "contradict": 0.6952522919546889,
+     "sim": 0.7371033810925299
+    },
+    {
+     "text": "We’ve previously covered several flat Earth claims – there is overwhelming evidence that the Earth is a round planet.",
+     "entail": 0.09259339011324179,
+     "contradict": 0.20261482341259784,
+     "sim": 0.7285529957455471
+    },
+    {
+     "text": "On a north-pole-centered azimuthal equidistant projection (left), the cities appear to form a straight line, which the video presented as evidence that the Earth is flat.",
+     "entail": 0.036617311214275056,
+     "contradict": 0.0017899051107921743,
+     "sim": 0.725146008451048
+    },
+    {
+     "text": "Flight paths are not evidence for a flat Earth",
+     "entail": 0.18921313549101385,
+     "contradict": 0.2529925845019416,
+     "sim": 0.7174496308943485
+    },
+    {
+     "text": "The alignment depicted in the video is not proof of a flat Earth, but instead the result of a map projection that distorts the directions between points to make the four cities appear to line up.",
+     "entail": 0.003292817922312763,
+     "contradict": 0.9566937097994698,
+     "sim": 0.7145575473386365
+    },
+    {
+     "text": "But on the flat Earth model, they form a straight line.",
+     "entail": 0.9367575562289833,
+     "contradict": 0.0018725021381743342,
+     "sim": 0.6975291639617089
+    }
+   ],
+   "fcSim": 0.6022659339889629,
+   "fcLink": {
+    "fwd": 0.03142007769184309,
+    "back": 0.0011304008534583512
+   }
+  },
+  {
+   "support": 0.16593728248591627,
+   "refute": 0.9672959304472367,
+   "stance": "refutes",
+   "quote": "No, NASA didn't admit the earth is flat",
+   "quoteProb": 0.9771110144164917,
+   "supQuote": "All feature the terms \"flat\" and \"non-rotating\" in relation to the earth.",
+   "refQuote": "No, NASA didn't admit the earth is flat",
+   "read": true,
+   "aid": "A3",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AAP",
+   "title": "No, NASA didn't admit the earth is flat",
+   "url": "https://www.aap.com.au/factcheck/no-nasa-didnt-admit-the-earth-is-flat/",
+   "date": "2025-07-22T12:10:04Z",
+   "words": 546,
+   "maxSim": 0.8118146539651305,
+   "rating": "False. The post misinterprets common aeronautical flight calculation methodologies.",
+   "claimText": "NASA has admitted the earth is flat in several documents.",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "No, NASA didn't admit the earth is flat",
+     "entail": 0.0028083950117088973,
+     "contradict": 0.9771110144164917,
+     "sim": 0.8118146539651305
+    },
+    {
+     "text": "(AAP/Facebook ) \"4 times NASA said the Earth is flat,\" overlay text on the video claims.",
+     "entail": 0.03108665002359228,
+     "contradict": 0.06569978867717303,
+     "sim": 0.7673102402351984
+    },
+    {
+     "text": "(AP PHOTO) But a NASA spokesperson told AAP FactCheck the language used is typical of aeronautical studies and doesn't mean the earth is actually flat.",
+     "entail": 0.0031164281608956484,
+     "contradict": 0.9378506785394717,
+     "sim": 0.7672292794812086
+    },
+    {
+     "text": "WHAT WAS CLAIMEDNASA has admitted the earth is flat in several documents.OUR VERDICTFalse.",
+     "entail": 0.062277954099766754,
+     "contradict": 0.3698186118839287,
+     "sim": 0.7579389937365657
+    },
+    {
+     "text": "A Facebook user, who posts a large volume of content claiming the earth is flat, points to four NASA documents in which the agency describes the planet as \"flat and non-rotating\".",
+     "entail": 0.07888100776690052,
+     "contradict": 0.018913382349890043,
+     "sim": 0.7519756003656626
+    },
+    {
+     "text": "NASA has dismissed claims it believes the earth is flat and stationary.",
+     "entail": 0.00671842428031264,
+     "contradict": 0.8631057403743343,
+     "sim": 0.7423213971942766
+    },
+    {
+     "text": "All feature the terms \"flat\" and \"non-rotating\" in relation to the earth.",
+     "entail": 0.19495604072558817,
+     "contradict": 0.01824698508802232,
+     "sim": 0.7264502385008589
+    }
+   ],
+   "fcSim": 0.8085249353697218,
+   "fcLink": {
+    "fwd": 0.5978550856178794,
+    "back": 0.0008441602134998322
+   }
+  },
+  {
+   "support": 0.08794875083125897,
+   "refute": 0.9955579252193757,
+   "stance": "refutes",
+   "quote": "How we know Earth is round, not flat: a review of claims and ...",
+   "quoteProb": 0.9963390776788004,
+   "supQuote": "This hemispheric difference would be impossible on a flat Earth. *Note: The Coriolis Effect can be tricky to visualize.",
+   "refQuote": "How we know Earth is round, not flat: a review of claims and ...",
+   "read": true,
+   "aid": "A5",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Science Feedback",
+   "title": "How we know Earth is round, not flat: a review of claims and ...",
+   "url": "https://science.feedback.org/review/how-we-know-earth-is-round-not-flat-a-review-of-claims-and-misconceptions-about-earths-shape/",
+   "date": "2024-12-05T00:00:00Z",
+   "words": 4093,
+   "maxSim": 0.8459994439104936,
+   "rating": "Incorrect: It has been well established by measurements on Earth (for over 2000 years) and observations from space that the Earth is spherical, rotates on its axis, and revolves around the Sun, contrary to persistent claims based on personal observations.",
+   "claimText": "The Earth is flat based on various observations (e.g., photographs taken of objects that should be below the horizon but aren’t)",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "How we know Earth is round, not flat: a review of claims and ...",
+     "entail": 0.00046924977965284904,
+     "contradict": 0.9963390776788004,
+     "sim": 0.8459994439104936
+    },
+    {
+     "text": "Full Claim The Earth is flat based on various observations (e.g., photographs taken of objects that should be below the horizon but aren’t) The claim that the Earth is flat and stationary has been repeated in countless posts and videos online in recent years.",
+     "entail": 0.026194546638880625,
+     "contradict": 0.0006604356501990452,
+     "sim": 0.8379543512800027
+    },
+    {
+     "text": "Common misconceptions and problems with ‘flat Earth’ experiments and ideas As we explained, there are numerous variations of ‘flat Earth’ claims – more than we can reasonably review here.",
+     "entail": 0.011837891460527382,
+     "contradict": 0.7537683058961642,
+     "sim": 0.794295791764186
+    },
+    {
+     "text": "Skip to content GeologyPhysicsHow we know Earth is round, not flat: a review of claims and misconceptions about Earth’s shapePosted on: 2024-12-05 Based on observations of the stars and geometric calculations, Ancient Greek scholars hypothesized that the Earth was spherical more than 2,000 years ago.",
+     "entail": 0.0007616874794753013,
+     "contradict": 0.9932144678411015,
+     "sim": 0.7841248465002861
+    },
+    {
+     "text": "Claims that the Earth is ‘flat’ and ‘stationary’ directly contradict ample scientific evidence demonstrating that the Earth is round, rotates on its axis, and revolves around the Sun.",
+     "entail": 0.022326807401659102,
+     "contradict": 0.8983641202212876,
+     "sim": 0.7529001450080616
+    },
+    {
+     "text": "This hemispheric difference would be impossible on a flat Earth. *Note: The Coriolis Effect can be tricky to visualize.",
+     "entail": 0.10853348556205177,
+     "contradict": 0.03483034881371436,
+     "sim": 0.7352215581150527
+    },
+    {
+     "text": "If the Earth was flat, all stars would be visible regardless of one’s location and the shape of the Earth’s shadow on the Moon would change with the Moon’s position in the sky or as the angle between the Sun and the supposed ‘flat Earth’ changes.",
+     "entail": 0.007373525830468437,
+     "contradict": 0.9636459945498321,
+     "sim": 0.7011340210770606
+    }
+   ],
+   "fcSim": 0.8191786256232101,
+   "fcLink": {
+    "fwd": 0.9888023678161814,
+    "back": 0.004980622165629471
+   }
+  },
+  {
+   "support": 0.36214763148042944,
+   "refute": 0.39595636428275255,
+   "stance": "neutral",
+   "quote": "Pictures mislead: Ample evidence the Earth is round and sea levels ....",
+   "quoteProb": 0.526926042196392,
+   "supQuote": "Claim checked: \"Pictures show the Earth is flat, and sea levels haven’t changed\" — Social media.",
+   "refQuote": "Pictures mislead: Ample evidence the Earth is round and sea levels ....",
+   "read": false,
+   "aid": "A10",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Pictures mislead: Ample evidence the Earth is round and sea levels ...",
+   "url": "https://www.usatoday.com/story/news/factcheck/2023/08/07/false-claim-the-earth-is-flat-and-sea-levels-arent-rising-fact-check/70533704007/",
+   "date": "2023-08-07T21:38:36Z",
+   "words": 0,
+   "maxSim": 0.6855020071137581,
+   "rating": "False",
+   "claimText": "Pictures show the Earth is flat, and sea levels haven’t changed",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "Claim checked: \"Pictures show the Earth is flat, and sea levels haven’t changed\" — Social media.",
+     "entail": 0.47712632466410543,
+     "contradict": 0.0034432853163273965,
+     "sim": 0.6855020071137581
+    },
+    {
+     "text": "Pictures mislead: Ample evidence the Earth is round and sea levels ....",
+     "entail": 0.020903634325471637,
+     "contradict": 0.9399232445312548,
+     "sim": 0.5881816186360536
+    }
+   ],
+   "fcSim": 0.7945910599048417,
+   "fcLink": {
+    "fwd": 0.9431112058779784,
+    "back": 0.0019565662801158353
+   }
+  },
+  {
+   "support": 0.0010529986736520123,
+   "refute": 0.7648057618063162,
+   "stance": "refutes",
+   "quote": "No, navigation by 'ancients' does not show Earth is flat | Fact check.",
+   "quoteProb": 0.9853364792287609,
+   "supQuote": "No, navigation by 'ancients' does not show Earth is flat | Fact check.",
+   "refQuote": "No, navigation by 'ancients' does not show Earth is flat | Fact check.",
+   "read": false,
+   "aid": "A12",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "No, navigation by 'ancients' does not show Earth is flat | Fact check",
+   "url": "https://www.usatoday.com/story/news/factcheck/2024/03/05/no-navigation-by-ancients-does-not-show-earth-is-flat-fact-check/72835665007/",
+   "date": "2024-03-05T20:32:45Z",
+   "words": 0,
+   "maxSim": 0.7685037643035224,
+   "rating": "False",
+   "claimText": "Celestial navigation would be impossible if Earth is round, orbits the sun",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "No, navigation by 'ancients' does not show Earth is flat | Fact check.",
+     "entail": 0.001194300377535727,
+     "contradict": 0.9853364792287609,
+     "sim": 0.7685037643035224
+    },
+    {
+     "text": "Claim checked: \"Celestial navigation would be impossible if Earth is round, orbits the sun\" — Social media.",
+     "entail": 0.0014544936316826951,
+     "contradict": 0.986713345375631,
+     "sim": 0.451381031792883
+    }
+   ],
+   "fcSim": 0.5008352534617491,
+   "fcLink": {
+    "fwd": 0.0022113701270300556,
+    "back": 0.005434907117064589
+   }
+  },
+  {
+   "support": 0.4077937006394952,
+   "refute": 0.9443499813071008,
+   "stance": "refutes",
+   "quote": "Fact Check: NASA Documents Do NOT Say Earth Is 'Flat' And ...",
+   "quoteProb": 0.9740253894135716,
+   "supQuote": "While the term \"flat, nonrotating earth\" does appear in NASA documents, it's not referring to the structure of the planet but instead citing mechanisms and assumptions used to analyze flight.",
+   "refQuote": "Fact Check: NASA Documents Do NOT Say Earth Is 'Flat' And ...",
+   "read": true,
+   "aid": "A7",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Lead Stories",
+   "title": "Fact Check: NASA Documents Do NOT Say Earth Is 'Flat' And ...",
+   "url": "https://leadstories.com/hoax-alert/2023/02/fact-check-nasa-documents-do-not-say-earth-is-flat-and-nonrotating.html",
+   "date": "2023-02-08T00:41:40Z",
+   "words": 883,
+   "maxSim": 0.8739704026116054,
+   "rating": "# Assumptions",
+   "claimText": "NASA Documents Say Earth Is 'Flat' And 'Nonrotating'",
+   "fcValue": 0,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Fact Check: NASA Documents Do NOT Say Earth Is 'Flat' And ...",
+     "entail": 0.0017210670908825558,
+     "contradict": 0.9740253894135716,
+     "sim": 0.8739704026116054
+    },
+    {
+     "text": "The UNLV article explains why: The misconception that the Earth must be flat because it looks flat to us arises simply because the Earth is big.",
+     "entail": 0.01719499986373177,
+     "contradict": 0.8553237569876883,
+     "sim": 0.8018817111486348
+    },
+    {
+     "text": "This is why the authors of the reports cited can state that their analyses assume a flat, non-rotating Earth.",
+     "entail": 0.15382623664686684,
+     "contradict": 0.00364911540284476,
+     "sim": 0.7376348858471529
+    },
+    {
+     "text": "These examples and a few others can be found in this video by MinutePhysics called \"TOP 10 REASONS Why We Know the Earth is Round\": Earth is really big It's easy to see where people, especially in ancient times, might believe the Earth is flat because that's what it looks like from our vantage point on the ground.",
+     "entail": 0.04192347137748835,
+     "contradict": 0.18495227234689776,
+     "sim": 0.7347545165135447
+    },
+    {
+     "text": "# Assumptions Do NASA documents say that we live on a \"flat, nonrotating earth\"?",
+     "entail": 0.15975561413304365,
+     "contradict": 0.04719537550392636,
+     "sim": 0.7300323174420897
+    },
+    {
+     "text": "This by no means implies that NASA believes the Earth to be flat and stationary.",
+     "entail": 0.03025194507158156,
+     "contradict": 0.45515916579888266,
+     "sim": 0.7287461883543583
+    },
+    {
+     "text": "While the term \"flat, nonrotating earth\" does appear in NASA documents, it's not referring to the structure of the planet but instead citing mechanisms and assumptions used to analyze flight.",
+     "entail": 0.4924495219703714,
+     "contradict": 0.020657137759312303,
+     "sim": 0.7218397369721936
+    }
+   ],
+   "fcSim": 0.7905248126996862,
+   "fcLink": {
+    "fwd": 0.10041607386989317,
+    "back": 0.0022626878252930945
+   }
+  },
+  {
+   "support": 0.01854263829557947,
+   "refute": 0.9001904473427323,
+   "stance": "refutes",
+   "quote": "No, radar technology doesn't prove Earth is flat | Fact check",
+   "quoteProb": 0.9367299784188607,
+   "supQuote": "An abundance of evidence demonstrates the Earth is spherical in shape – including images of the planet taken from outer space.Scientists say radar technology accounts for Earth’s curvature Radar technology utilizes radio waves to detect and track objects in the atmosphere.",
+   "refQuote": "No, radar technology doesn't prove Earth is flat | Fact check",
+   "read": true,
+   "aid": "A22",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "No, radar technology doesn't prove Earth is flat | Fact check",
+   "url": "https://www.usatoday.com/story/news/factcheck/2023/05/08/no-radar-technology-doesnt-prove-earth-is-flat-fact-check/11728472002/",
+   "date": "2023-05-08T23:13:06Z",
+   "words": 880,
+   "maxSim": 0.7098542342186511,
+   "rating": "False",
+   "claimText": "Radar technology wouldn’t work if the Earth was a globe",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "No, radar technology doesn't prove Earth is flat | Fact check",
+     "entail": 0.003272742156214367,
+     "contradict": 0.9695183314578455,
+     "sim": 0.7098542342186511
+    },
+    {
+     "text": "USA TODAY previously debunked an array of flat Earth posts, including those that claim a laser test proves the Earth is flat and that Antarctica is really an ice wall, not a continent.Fact check roundup: Debunking the flawed science behind flat Earth claimsUSA TODAY reached out to the Instagram user who shared the post for comment but did not receive an immediate response.",
+     "entail": 0.007642011990248387,
+     "contradict": 0.046418046944288624,
+     "sim": 0.6984147573185367
+    },
+    {
+     "text": "7, 2022, Fact check roundup: Debunking the flawed science behind flat Earth claimsUSA TODAY, Dec.",
+     "entail": 0.016993051943884153,
+     "contradict": 0.9035422964255599,
+     "sim": 0.6709053858432819
+    },
+    {
+     "text": "“The earth isn’t flat, and radar beams don’t travel straight,” Doerry wrote.",
+     "entail": 0.0002467092062119163,
+     "contradict": 0.998370895292544,
+     "sim": 0.6575585640092281
+    },
+    {
+     "text": "7, 2022, Fact check: Laser beam tests done over water are skewed by refraction, don't prove Earth is flatUSA TODAY, Nov.",
+     "entail": 0.006400369336131946,
+     "contradict": 0.9116245741373614,
+     "sim": 0.5422149495810493
+    },
+    {
+     "text": "An abundance of evidence demonstrates the Earth is spherical in shape – including images of the planet taken from outer space.Scientists say radar technology accounts for Earth’s curvature Radar technology utilizes radio waves to detect and track objects in the atmosphere.",
+     "entail": 0.03835957044412827,
+     "contradict": 0.35912957204782164,
+     "sim": 0.49457250125892216
+    },
+    {
+     "text": "Generally, the atmosphere is less dense at higher altitudes, which causes the radar beam to bend along the Earth's surface.The Ancient Greeks were the first humans to theorize the Earth may be spherical in nature, according to the American Physical Society.",
+     "entail": 0.0023909177298044406,
+     "contradict": 0.9721629132347379,
+     "sim": 0.4889587271727412
+    }
+   ],
+   "fcSim": 0.4352021653984339,
+   "fcLink": {
+    "fwd": 0.0053742125794596675,
+    "back": 0.005691952871116078
+   }
+  },
+  {
+   "support": 0.2855790484563546,
+   "refute": 0.1792038800654162,
+   "stance": "neutral",
+   "quote": "The post included a video with a top banner showing a quote: 'Earth is flat, as some expect...",
+   "quoteProb": 0.2958748626946957,
+   "supQuote": "The post included a video with a top banner showing a quote: 'Earth is flat, as some expect...",
+   "refQuote": "Fact Check: Polish Astronaut Did NOT Admit The Earth Is Flat --- It ...",
+   "read": true,
+   "aid": "A14",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Lead Stories",
+   "title": "Fact Check: Polish Astronaut Did NOT Admit The Earth Is Flat --- It ...",
+   "url": "https://leadstories.com/hoax-alert/2023/07/fact-check-polish-astronaut-did-not-admit-the-earth-is-flat.html",
+   "date": "2023-07-13T17:52:00Z",
+   "words": 540,
+   "maxSim": 0.7809193702517316,
+   "rating": "Humor",
+   "claimText": "Polish Astronaut Admitted The Earth Is Flat",
+   "fcValue": 0,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "The post included a video with a top banner showing a quote: 'Earth is flat, as some expect...",
+     "entail": 0.2958748626946957,
+     "contradict": 0.00746594742850403,
+     "sim": 0.7809193702517316
+    },
+    {
+     "text": "Fact Check: Polish Astronaut Did NOT Admit The Earth Is Flat --- It ...",
+     "entail": 0.17466793174673975,
+     "contradict": 0.2339451909149168,
+     "sim": 0.7628463366209526
+    },
+    {
+     "text": "Admittedly, I did not expect this question, but I assure you that it is flat.",
+     "entail": 0.027426343218903963,
+     "contradict": 0.0025061584111889623,
+     "sim": 0.6507567765539062
+    },
+    {
+     "text": "Humor Did Polish astronaut Miroslaw Hermaszewski admit in a 2018 interview that that the Earth is flat?",
+     "entail": 0.0651323575580238,
+     "contradict": 0.02256623418941478,
+     "sim": 0.6413370194542601
+    },
+    {
+     "text": "That doesn't fit into the flat Earth narrative debunked by Lead Stories multiple times.",
+     "entail": 0.49974415916135956,
+     "contradict": 0.025347878067855455,
+     "sim": 0.5972923257340943
+    },
+    {
+     "text": "I assure you it is flat.' This is what it looked like on Instagram as of this writing: (Source: (Source: Instagram screenshot taken on Wed Jul 12 23:12:37 2023 UTC) The video showed Miroslaw Hermaszewski, the first Polish astronaut who flew to space in 1978 and who died in December 2022.",
+     "entail": 0.01378106422321159,
+     "contradict": 0.0015240379521047715,
+     "sim": 0.5562908789995074
+    },
+    {
+     "text": "You were there, is the Earth really a ball suspended in space?",
+     "entail": 0.0016461591554913291,
+     "contradict": 0.9898198140778673,
+     "sim": 0.4802431826614978
+    }
+   ],
+   "fcSim": 0.747992427790119,
+   "fcLink": {
+    "fwd": 0.9808477468377472,
+    "back": 0.585820441265722
+   }
+  },
+  {
+   "support": 0.16731543012562916,
+   "refute": 0.9692535716901758,
+   "stance": "refutes",
+   "quote": "Like our page to get updates throughout the day on our latest debunksOur rating: FalseThe Earth is not flat, it's spherical, as proven by photos from space and an array of observations and calculations that can be done from Earth.",
+   "quoteProb": 0.9959852645990233,
+   "supQuote": "ETThe claim: Moon visible in the daytime proves Earth is flatA Jan.",
+   "refQuote": "Like our page to get updates throughout the day on our latest debunksOur rating: FalseThe Earth is not flat, it's spherical, as proven by photos from space and an array of observations and calculations that can be done from Earth.",
+   "read": true,
+   "aid": "A32",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Fact check: False claim moon visible during daytime is proof of flat ...",
+   "url": "https://www.usatoday.com/story/news/factcheck/2023/01/13/fact-check-false-claim-moon-visible-during-day-proof-flat-earth/11022360002/",
+   "date": "2023-01-13T21:54:51Z",
+   "words": 901,
+   "maxSim": 0.8043689760811692,
+   "rating": "False",
+   "claimText": "Moon visible in the daytime proves Earth is flat",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Like our page to get updates throughout the day on our latest debunksOur rating: FalseThe Earth is not flat, it's spherical, as proven by photos from space and an array of observations and calculations that can be done from Earth.",
+     "entail": 0.0007351093647354724,
+     "contradict": 0.9959852645990233,
+     "sim": 0.8043689760811692
+    },
+    {
+     "text": "But claims that Earth is flat continue to spread on social media.",
+     "entail": 0.007539360927678001,
+     "contradict": 0.6692744569044038,
+     "sim": 0.7287148436957642
+    },
+    {
+     "text": "Planetary scientists say the visibility of the moon and sun during the daytime, doesn't prove a flat Earth – it is in fact a reflection of the motion of the sun, moon and Earth in space, along with the Earth's rotation.",
+     "entail": 0.001360039825947335,
+     "contradict": 0.9818077411429489,
+     "sim": 0.6916596505733362
+    },
+    {
+     "text": "6, Fact Check-Moon visible during daytime is not proof of flat EarthSpace.com, April 22, 2013, Earth From Space: Classic NASA Photos (Gallery)Scientific American, March 27, 2020, Flat Earthers: What They Believe and WhyUSA TODAY, Dec.",
+     "entail": 0.0021554834311945225,
+     "contradict": 0.9673618616646535,
+     "sim": 0.6404867245543764
+    },
+    {
+     "text": "7, 2022, Fact check roundup: Debunking the flawed science behind flat Earth claimsThank you for supporting our journalism.",
+     "entail": 0.012836321246437275,
+     "contradict": 0.8332740103881332,
+     "sim": 0.6340550166669428
+    },
+    {
+     "text": "ETThe claim: Moon visible in the daytime proves Earth is flatA Jan.",
+     "entail": 0.2735486698552014,
+     "contradict": 0.03334384500548034,
+     "sim": 0.576083558282603
+    },
+    {
+     "text": "Fact check: False claim moon visible during daytime is proof of flat ...",
+     "entail": 0.06789597882648947,
+     "contradict": 0.041433364651562075,
+     "sim": 0.48839436191556973
+    }
+   ],
+   "fcSim": 0.730080554773573,
+   "fcLink": {
+    "fwd": 0.4986887388700775,
+    "back": 0.0026055877568803482
+   }
+  },
+  {
+   "support": 0.2761795255981789,
+   "refute": 0.0462694287056023,
+   "stance": "neutral",
+   "quote": "From black holes to the roundness of the earth.\"",
+   "quoteProb": 0.29734625786352775,
+   "supQuote": "From black holes to the roundness of the earth.\"",
+   "refQuote": "The juxtaposition of the text and the photo implies that the man in the photo is the Google developer who purportedly believes the Earth is flat.",
+   "read": true,
+   "aid": "A24",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Lead Stories",
+   "title": "Fact Check: NO Evidence 'Lead Developer At Google Earth ...",
+   "url": "https://leadstories.com/hoax-alert/2023/09/fact-check-no-evidence-lead-developer-at-google-earth-believes-earth-is-flat-story-originated-on-parody-site.html",
+   "date": "2023-09-06T22:23:00Z",
+   "words": 716,
+   "maxSim": 0.8242304982575843,
+   "rating": "Can't Verify",
+   "claimText": "Lead Developer At Google Earth Believes Earth Is Flat",
+   "fcValue": 0,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "The quotes explain that after years of study and looking at data from NASA, he's concluded that the Earth is flat.",
+     "entail": 0.0781525901221768,
+     "contradict": 0.0008451790225935106,
+     "sim": 0.8242304982575843
+    },
+    {
+     "text": "The juxtaposition of the text and the photo implies that the man in the photo is the Google developer who purportedly believes the Earth is flat.",
+     "entail": 0.025053539044634227,
+     "contradict": 0.05323315932105812,
+     "sim": 0.7480550553866018
+    },
+    {
+     "text": "Can't Verify Did a \"lead developer at Google Earth\" say he believes the Earth is flat?",
+     "entail": 0.02272584888487696,
+     "contradict": 0.028928028456136286,
+     "sim": 0.7442537965002899
+    },
+    {
+     "text": "According to the results shown, it has been used on other websites that have nothing to do with a lead developer at Google speaking about how he believes the Earth is flat.",
+     "entail": 0.03934474641139465,
+     "contradict": 0.03180670289709139,
+     "sim": 0.6593668744101948
+    },
+    {
+     "text": "More Lead Stories fact checks on flat Earth claims here.",
+     "entail": 0.21655803292980047,
+     "contradict": 0.029752412612720137,
+     "sim": 0.6437312579620449
+    },
+    {
+     "text": "From black holes to the roundness of the earth.\"",
+     "entail": 0.5910077053544142,
+     "contradict": 0.06047703588460524,
+     "sim": 0.4760910886767974
+    },
+    {
+     "text": "Lead Stories could not find any evidence that this was a real story at all or that a developer got fired because of their belief that the Earth was not spherical.",
+     "entail": 0.003151583614793251,
+     "contradict": 0.9459522702693159,
+     "sim": 0.42545768069571255
+    }
+   ],
+   "fcSim": 0.7943523601323955,
+   "fcLink": {
+    "fwd": 0.05963221089591622,
+    "back": 0.0020878433803597912
+   }
+  },
+  {
+   "support": 0.31178939348964735,
+   "refute": 0.23517591062773038,
+   "stance": "neutral",
+   "quote": "Claim checked: \"NASA admits the Earth is flat and non-rotating\" — Social media.",
+   "quoteProb": 0.4140483978280549,
+   "supQuote": "Claim checked: \"NASA admits the Earth is flat and non-rotating\" — Social media.",
+   "refQuote": "Fact check: NASA says Earth is globe, reports don't prove otherwise.",
+   "read": false,
+   "aid": "A8",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Fact check: NASA says Earth is globe, reports don't prove otherwise",
+   "url": "https://www.usatoday.com/story/news/factcheck/2023/01/10/fact-check-nasa-says-earth-globe-reports-dont-prove-otherwise/10881711002/",
+   "date": "2023-01-10T21:55:58Z",
+   "words": 0,
+   "maxSim": 0.7346318944881609,
+   "rating": "False",
+   "claimText": "NASA admits the Earth is flat and non-rotating",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "Claim checked: \"NASA admits the Earth is flat and non-rotating\" — Social media.",
+     "entail": 0.4140483978280549,
+     "contradict": 0.009501293070980268,
+     "sim": 0.7346318944881609
+    },
+    {
+     "text": "Fact check: NASA says Earth is globe, reports don't prove otherwise.",
+     "entail": 0.007952478873240833,
+     "contradict": 0.9256295686521496,
+     "sim": 0.520602053021697
+    }
+   ],
+   "fcSim": 0.8090598178783539,
+   "fcLink": {
+    "fwd": 0.968778191137111,
+    "back": 0.002343592543707216
+   }
+  },
+  {
+   "support": 0.8145330813003413,
+   "refute": 0.3705198890592712,
+   "stance": "supports",
+   "quote": "It also includes a diagram showing how the distance between a straight laser beam and the water below should increase as the beam travels further away from its source as a result of the curve of the Earth.“Earth is flat.",
+   "quoteProb": 0.9759961450484528,
+   "supQuote": "It also includes a diagram showing how the distance between a straight laser beam and the water below should increase as the beam travels further away from its source as a result of the curve of the Earth.“Earth is flat.",
+   "refQuote": "17, Fact check: Ample evidence the Earth is round and rotating, contrary to persistent social media claimsOliver Kreylos, Dec.",
+   "read": true,
+   "aid": "A19",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Fact check: False claim laser tests prove Earth is flat",
+   "url": "https://www.usatoday.com/story/news/factcheck/2022/12/07/fact-check-false-claim-laser-tests-prove-earth-flat/10821382002/",
+   "date": "2022-12-07T21:53:01Z",
+   "words": 949,
+   "maxSim": 0.7503559891399492,
+   "rating": "False",
+   "claimText": "Laser tests show bodies of water are level, which proves the Earth is flat",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "Fact check: False claim laser tests prove Earth is flat",
+     "entail": 0.550239816760011,
+     "contradict": 0.006236227385231688,
+     "sim": 0.7503559891399492
+    },
+    {
+     "text": "But some social media users claim to have devised an experiment showing the earth is flat.The post shows a green laser beam projected over a body of water.",
+     "entail": 0.04425037301844406,
+     "contradict": 0.01806761459589771,
+     "sim": 0.7158658360252566
+    },
+    {
+     "text": "“It wasn’t enough for (the experiment's) civil engineers to smooth a level path and assemble each arm’s tubes in a straight line.”Fact check: False claim planes flying ‘straight and level’ prove the Earth is flatOur rating: FalseBased on our research, we rate FALSE the claim that laser tests show bodies of water are level, which proves the Earth is flat.",
+     "entail": 0.09451175262183464,
+     "contradict": 0.0984709610502642,
+     "sim": 0.7095006233597356
+    },
+    {
+     "text": "ETThe claim: Laser tests show bodies of water are level, which proves the Earth is flat Scientists have ample evidence to prove the Earth is a sphere.",
+     "entail": 0.04066432789802144,
+     "contradict": 0.02885983191288171,
+     "sim": 0.7068154035130323
+    },
+    {
+     "text": "It also includes a diagram showing how the distance between a straight laser beam and the water below should increase as the beam travels further away from its source as a result of the curve of the Earth.“Earth is flat.",
+     "entail": 0.9759961450484528,
+     "contradict": 0.001394743831756072,
+     "sim": 0.6976757087341168
+    },
+    {
+     "text": "Refraction can bend the laser along the Earth’s surface to make it appear that the globe’s radius is much larger than it actually is, or even that the Earth is flat, according to Kreylos.",
+     "entail": 0.010604820467852405,
+     "contradict": 0.3504071753418645,
+     "sim": 0.6316945175969163
+    },
+    {
+     "text": "17, Fact check: Ample evidence the Earth is round and rotating, contrary to persistent social media claimsOliver Kreylos, Dec.",
+     "entail": 0.0014950417975467538,
+     "contradict": 0.9922267440958029,
+     "sim": 0.5444489028100831
+    }
+   ],
+   "fcSim": 0.7554622060990634,
+   "fcLink": {
+    "fwd": 0.5915452754648294,
+    "back": 0.0012341444502444964
+   }
+  },
+  {
+   "support": 0.035415290690993105,
+   "refute": 0.5813950588013254,
+   "stance": "refutes",
+   "quote": "22, Fact check: A compass is oriented to the Earth's magnetic field lines, doesn't prove flat earthUSA TODAY, Jan.",
+   "quoteProb": 0.7306366952091563,
+   "supQuote": "20, 2018, Why Do Airplanes Travel in an Arc?Scientific American, March 27, 2020, Flat Earthers: What They Believe and WhyUniversity College London, accessed Oct.",
+   "refQuote": "22, Fact check: A compass is oriented to the Earth's magnetic field lines, doesn't prove flat earthUSA TODAY, Jan.",
+   "read": true,
+   "aid": "A26",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Fact check: False claim planes flying 'straight and level' prove the ...",
+   "url": "https://www.usatoday.com/story/news/factcheck/2022/10/31/fact-check-false-claim-straight-and-level-flying-proves-earth-flat/10624777002/",
+   "date": "2022-10-31T22:21:38Z",
+   "words": 745,
+   "maxSim": 0.733386367443859,
+   "rating": "False",
+   "claimText": "Planes flying ‘straight and level’ prove the Earth is flat",
+   "fcValue": -1,
+   "fcDirection": 0.5,
+   "allSents": [
+    {
+     "text": "ETThe claim: Planes flying ‘straight and level’ prove the Earth is flatOne of the first things aspiring pilots learn is straight-and-level flight, a technique that involves maintaining control of a plane while staying at the same altitude and flying in one direction.A recent Facebook post, though, claims straight-and-level flight supports the long-debunked theory that the Earth is flat.",
+     "entail": 0.0022019567587559167,
+     "contradict": 0.014125566131978826,
+     "sim": 0.733386367443859
+    },
+    {
+     "text": "22, Fact check: A compass is oriented to the Earth's magnetic field lines, doesn't prove flat earthUSA TODAY, Jan.",
+     "entail": 0.0012512303093138064,
+     "contradict": 0.9858901458165964,
+     "sim": 0.6423280245703182
+    },
+    {
+     "text": "25, Fact Check: Airplanes Do NOT Fly 'Straight and Level' -- Earth Is NOT FlatThank you for supporting our journalism.",
+     "entail": 0.0003251364909001957,
+     "contradict": 0.9965757534628821,
+     "sim": 0.46023883255638864
+    },
+    {
+     "text": "Instead, it's based on keeping a consistent altitude and direction.The situation described in the video would not result in a plane flying “upside down” because Earth does not have a top or bottom.",
+     "entail": 0.005201108302373638,
+     "contradict": 0.9060927860079153,
+     "sim": 0.4417095999252795
+    },
+    {
+     "text": "\"It is by this mechanism that aircraft follow the curvature of the earth without intervention of the pilots.\"Altitude can be measured using air pressure, giving pilots a consistent measurement regardless of the specific topography at ground level.\"Pressure altitude is very predictable and constant,\" Feith said.",
+     "entail": 0.0047733171916898125,
+     "contradict": 0.9327631024704451,
+     "sim": 0.4311254796740974
+    },
+    {
+     "text": "28, Why don't we fall off the Earth at the south pole?National Geographic, accessed Oct.",
+     "entail": 0.0006348978796221693,
+     "contradict": 0.9892278871516595,
+     "sim": 0.42875359757425674
+    },
+    {
+     "text": "20, 2018, Why Do Airplanes Travel in an Arc?Scientific American, March 27, 2020, Flat Earthers: What They Believe and WhyUniversity College London, accessed Oct.",
+     "entail": 0.25921007656234957,
+     "contradict": 0.22069212813576922,
+     "sim": 0.4046863451848015
+    }
+   ],
+   "fcSim": 0.8017926312260935,
+   "fcLink": {
+    "fwd": 0.6666893882568621,
+    "back": 0.0013972638591966712
+   }
+  },
+  {
+   "support": 0.12072143236070185,
+   "refute": 0.38351665928025613,
+   "stance": "neutral",
+   "quote": "Since 2017, images have circulated online supposedly showing a Facebook post by The Flat Earth Society — a conspiratorial group that attempts to convince people the earth is a flat disk, not a sphere — in which it claimed to have \"members all around the globe.\"",
+   "quoteProb": 0.4016452242802269,
+   "supQuote": "2023.The Flat Earth Wiki. //wiki.tfes.org/The_Flat_Earth_Wiki.",
+   "refQuote": "Since 2017, images have circulated online supposedly showing a Facebook post by The Flat Earth Society — a conspiratorial group that attempts to convince people the earth is a flat disk, not a sphere — in which it claimed to have \"members all around the globe.\"",
+   "read": true,
+   "aid": "A43",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Did the Flat Earth Society Post on Facebook It Has 'Members All ...",
+   "url": "https://www.snopes.com/fact-check/flat-earth-society-facebook/",
+   "date": "2023-12-08T06:00:01Z",
+   "words": 527,
+   "maxSim": 0.7046169907450869,
+   "rating": "Fake",
+   "claimText": "Images authentically depicted a Facebook post by the Flat Earth Society in which it claimed to have \"members all around the globe.\"",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "The Flat Earth Society is an online forum dedicated to promoting the \"Flat Earth theory,\" according to the group's About page.",
+     "entail": 0.02845068878791003,
+     "contradict": 0.017540966550898453,
+     "sim": 0.7046169907450869
+    },
+    {
+     "text": "Since 2017, images have circulated online supposedly showing a Facebook post by The Flat Earth Society — a conspiratorial group that attempts to convince people the earth is a flat disk, not a sphere — in which it claimed to have \"members all around the globe.\"",
+     "entail": 0.022916484876326988,
+     "contradict": 0.4452682343573402,
+     "sim": 0.6906089453202912
+    },
+    {
+     "text": "The Flat Earth Wiki, //wiki.tfes.org/Flat_Earth_Society_Has_Members_All_Around_The_Globe.",
+     "entail": 0.11491374289808323,
+     "contradict": 0.0177488748052739,
+     "sim": 0.6892417153926087
+    },
+    {
+     "text": "In other words, the group espouses the repeatedly debunked conspiracy theory that the earth is flat.",
+     "entail": 0.019866653602408448,
+     "contradict": 0.3750754144504818,
+     "sim": 0.6832518301119916
+    },
+    {
+     "text": "2023.The Flat Earth Wiki. //wiki.tfes.org/The_Flat_Earth_Wiki.",
+     "entail": 0.12265732884824138,
+     "contradict": 0.0030940777569461097,
+     "sim": 0.6563643061273131
+    },
+    {
+     "text": "Claim: Images authentically depicted a Facebook post by the Flat Earth Society in which it claimed to have \"members all around the globe.\"",
+     "entail": 0.08822473584574021,
+     "contradict": 0.12201625651903175,
+     "sim": 0.6414283003019908
+    },
+    {
+     "text": "The Flat Earth Society addressed the hoax in an Oct.",
+     "entail": 0.18542431803783974,
+     "contradict": 0.19437435172795856,
+     "sim": 0.6233856307705057
+    }
+   ],
+   "fcSim": 0.6432828198187974,
+   "fcLink": {
+    "fwd": 0.10867232034055359,
+    "back": 0.0065169693712339985
+   }
+  },
+  {
+   "support": 0.040082281189665586,
+   "refute": 0.3050362764644397,
+   "stance": "neutral",
+   "quote": "Fact check: No, Elon Musk did not tweet that the Earth is flat.",
+   "quoteProb": 0.4008735793953977,
+   "supQuote": "Fact check: No, Elon Musk did not tweet that the Earth is flat.",
+   "refQuote": "Fact check: No, Elon Musk did not tweet that the Earth is flat.",
+   "read": false,
+   "aid": "A11",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "USA Today",
+   "title": "Fact check: No, Elon Musk did not tweet that the Earth is flat",
+   "url": "https://www.usatoday.com/story/news/factcheck/2023/03/16/fact-check-no-elon-musk-did-not-tweet-earth-flat/11484407002/",
+   "date": "2023-03-16T20:48:39Z",
+   "words": 0,
+   "maxSim": 0.7557796304352142,
+   "rating": "Altered",
+   "claimText": "Image shows Elon Musk tweeting that the Earth is flat",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Fact check: No, Elon Musk did not tweet that the Earth is flat.",
+     "entail": 0.041478522672908615,
+     "contradict": 0.4008735793953977,
+     "sim": 0.7557796304352142
+    },
+    {
+     "text": "Claim checked: \"Image shows Elon Musk tweeting that the Earth is flat\" — Social media.",
+     "entail": 0.03589355673993651,
+     "contradict": 0.01776118696377239,
+     "sim": 0.7159999414562249
+    }
+   ],
+   "fcSim": 0.7903594580188891,
+   "fcLink": {
+    "fwd": 0.3874396866771575,
+    "back": 0.002495136266941545
+   }
+  },
+  {
+   "support": 0.032854275847179315,
+   "refute": 0.004178647476063686,
+   "stance": "neutral",
+   "quote": "I was not concerned because I hoped a Y2K bug would compromise NASA systems and lead to exposing the truth that the moon landing was faked and the earth is flat.",
+   "quoteProb": 0.04380570112957242,
+   "supQuote": "I was not concerned because I hoped a Y2K bug would compromise NASA systems and lead to exposing the truth that the moon landing was faked and the earth is flat.",
+   "refQuote": "I was not concerned because I hoped a Y2K bug would compromise NASA systems and lead to exposing the truth that the moon landing was faked and the earth is flat.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!asklemmy",
+   "title": "Comment in !asklemmy",
+   "url": "https://sh.itjust.works/comment/28935996",
+   "date": "2026-11-28T18:45:59.329139Z",
+   "score": 6,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.46889600291310624,
+   "allSents": [
+    {
+     "text": "I was not concerned because I hoped a Y2K bug would compromise NASA systems and lead to exposing the truth that the moon landing was faked and the earth is flat.",
+     "entail": 0.09077772789707973,
+     "contradict": 0.03418395964585994,
+     "sim": 0.46889600291310624
+    }
+   ]
+  },
+  {
+   "support": 0.0014229636544470263,
+   "refute": 0.7391329934992894,
+   "stance": "refutes",
+   "quote": "Otherwise, how do you know the earth is not flat, if you haven't seen the curve yourself.",
+   "quoteProb": 0.9855106579990526,
+   "supQuote": "Otherwise, how do you know the earth is not flat, if you haven't seen the curve yourself.",
+   "refQuote": "Otherwise, how do you know the earth is not flat, if you haven't seen the curve yourself.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!showerthoughts",
+   "title": "Comment in !showerthoughts",
+   "url": "https://sh.itjust.works/comment/28895187",
+   "date": "2026-11-27T13:16:32.623974Z",
+   "score": 4,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8108478597000601,
+   "allSents": [
+    {
+     "text": "Otherwise, how do you know the earth is not flat, if you haven't seen the curve yourself.",
+     "entail": 0.0018972848725960349,
+     "contradict": 0.9855106579990526,
+     "sim": 0.8108478597000601
+    },
+    {
+     "text": "You must either be an astronaut of a flat earther then?",
+     "entail": 0.8111081503499182,
+     "contradict": 0.006825503061667483,
+     "sim": 0.5724617936808027
+    }
+   ]
+  },
+  {
+   "support": 0.012880931270382527,
+   "refute": 0.015384064377132495,
+   "stance": "neutral",
+   "quote": "I watched 50 hours of Youtube videos about the Earth being flat.",
+   "quoteProb": 0.02051208583617666,
+   "supQuote": "I watched 50 hours of Youtube videos about the Earth being flat.",
+   "refQuote": "I watched 50 hours of Youtube videos about the Earth being flat.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!vent",
+   "title": "Comment in !vent",
+   "url": "https://lemmy.world/comment/27071707",
+   "date": "2026-11-27T05:14:20.236786Z",
+   "score": 8,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8101612845362975,
+   "allSents": [
+    {
+     "text": "I watched 50 hours of Youtube videos about the Earth being flat.",
+     "entail": 0.017174575027176703,
+     "contradict": 0.02051208583617666,
+     "sim": 0.8101612845362975
+    }
+   ]
+  },
+  {
+   "support": 0.1750852009896173,
+   "refute": 0.03335481448028173,
+   "stance": "neutral",
+   "quote": "Comment in !nostupidquestions. They think earth flat.",
+   "quoteProb": 0.23344693465282307,
+   "supQuote": "Comment in !nostupidquestions. They think earth flat.",
+   "refQuote": "Comment in !nostupidquestions. They think earth flat.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nostupidquestions",
+   "title": "Comment in !nostupidquestions",
+   "url": "https://sh.itjust.works/comment/28883191",
+   "date": "2026-11-26T19:02:57.773902Z",
+   "score": 2,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8097798514203851,
+   "allSents": [
+    {
+     "text": "Comment in !nostupidquestions. They think earth flat.",
+     "entail": 0.23344693465282307,
+     "contradict": 0.04447308597370897,
+     "sim": 0.8097798514203851
+    }
+   ]
+  },
+  {
+   "support": 0.2670368836610488,
+   "refute": 0.02358895937083002,
+   "stance": "neutral",
+   "quote": "That used to be the totality of my own opinion on flat earth because I just didn't see a need to go any deeper.",
+   "quoteProb": 0.32188618274546155,
+   "supQuote": "That used to be the totality of my own opinion on flat earth because I just didn't see a need to go any deeper.",
+   "refQuote": "That used to be the totality of my own opinion on flat earth because I just didn't see a need to go any deeper.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nostupidquestions",
+   "title": "Comment in !nostupidquestions",
+   "url": "https://sh.itjust.works/comment/28882098",
+   "date": "2026-11-26T17:50:38.295577Z",
+   "score": 2,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7681696676620046,
+   "allSents": [
+    {
+     "text": "That used to be the totality of my own opinion on flat earth because I just didn't see a need to go any deeper.",
+     "entail": 0.32188618274546155,
+     "contradict": 0.025160880703497417,
+     "sim": 0.7681696676620046
+    },
+    {
+     "text": "There's strong ideological incentives for fascists (or would-be's) to believe in flat earth.",
+     "entail": 0.17081497734635068,
+     "contradict": 0.02254439827761524,
+     "sim": 0.6711470273957241
+    }
+   ]
+  },
+  {
+   "support": 0.6126108423275579,
+   "refute": 0.6549037778444962,
+   "stance": "mixed",
+   "quote": "They don't believe in flat earth because it makes actual sense to them, they believe in flat earth because if it's true, it means everything else they believe is true.",
+   "quoteProb": 0.8699050557994197,
+   "supQuote": "They can be dismissed but unfortunately not ignored because flat earth isn't the core issue, it's a symptom.",
+   "refQuote": "They don't believe in flat earth because it makes actual sense to them, they believe in flat earth because if it's true, it means everything else they believe is true.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nostupidquestions",
+   "title": "Comment in !nostupidquestions",
+   "url": "https://sh.itjust.works/comment/28873105",
+   "date": "2026-11-26T09:34:45.901771Z",
+   "score": 2,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7415683286691547,
+   "allSents": [
+    {
+     "text": "They don't believe in flat earth because it makes actual sense to them, they believe in flat earth because if it's true, it means everything else they believe is true.",
+     "entail": 0.03771233447168374,
+     "contradict": 0.8699050557994197,
+     "sim": 0.7415683286691547
+    },
+    {
+     "text": "They can be dismissed but unfortunately not ignored because flat earth isn't the core issue, it's a symptom.",
+     "entail": 0.8359726554154769,
+     "contradict": 0.013572652921576927,
+     "sim": 0.6388211259123902
+    }
+   ]
+  },
+  {
+   "support": 0.012556517099265158,
+   "refute": 0.014530845299915645,
+   "stance": "neutral",
+   "quote": "Still highly relevant, especially the second half explores the motivations of people believing in flat earth. [In search of a Flat Earth - Dan Olson](https://www.youtube.com/watch?v=JTfhYyTuT44)",
+   "quoteProb": 0.019374460399887525,
+   "supQuote": "Still highly relevant, especially the second half explores the motivations of people believing in flat earth. [In search of a Flat Earth - Dan Olson](https://www.youtube.com/watch?v=JTfhYyTuT44)",
+   "refQuote": "Still highly relevant, especially the second half explores the motivations of people believing in flat earth. [In search of a Flat Earth - Dan Olson](https://www.youtube.com/watch?v=JTfhYyTuT44)",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nostupidquestions",
+   "title": "Comment in !nostupidquestions",
+   "url": "https://sh.itjust.works/comment/28873008",
+   "date": "2026-11-26T09:31:06.031600Z",
+   "score": 4,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5721310138726755,
+   "allSents": [
+    {
+     "text": "Still highly relevant, especially the second half explores the motivations of people believing in flat earth. [In search of a Flat Earth - Dan Olson](https://www.youtube.com/watch?v=JTfhYyTuT44)",
+     "entail": 0.035887787382677803,
+     "contradict": 0.03820613543554527,
+     "sim": 0.5721310138726755
+    }
+   ]
+  },
+  {
+   "support": 0.09975724403735425,
+   "refute": 0.08881585462977792,
+   "stance": "neutral",
+   "quote": "I have met some and goes along with earth only being 6000 years old Except from wiki > However, the early Greek cosmological view of a flat Earth persisted among most pre-Socratics (6th–5th century BC).",
+   "quoteProb": 0.12949288471180964,
+   "supQuote": "I have met some and goes along with earth only being 6000 years old Except from wiki > However, the early Greek cosmological view of a flat Earth persisted among most pre-Socratics (6th–5th century BC).",
+   "refQuote": "In the early 4th century BC, Plato wrote about a spherical Earth.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nostupidquestions",
+   "title": "Comment in !nostupidquestions",
+   "url": "https://lemmy.ca/comment/26756000",
+   "date": "2026-11-26T01:02:48.096819Z",
+   "score": 1,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6329893728796139,
+   "allSents": [
+    {
+     "text": "I have met some and goes along with earth only being 6000 years old Except from wiki > However, the early Greek cosmological view of a flat Earth persisted among most pre-Socratics (6th–5th century BC).",
+     "entail": 0.13610797623117804,
+     "contradict": 0.028747841940954845,
+     "sim": 0.6329893728796139
+    },
+    {
+     "text": "In the early 4th century BC, Plato wrote about a spherical Earth.",
+     "entail": 0.023419149825632184,
+     "contradict": 0.8887966315111111,
+     "sim": 0.4576749255369755
+    },
+    {
+     "text": "By about 330 BC, his former student Aristotle had provided strong empirical evidence for a spherical Earth",
+     "entail": 0.001560859229105093,
+     "contradict": 0.9895008236770485,
+     "sim": 0.3485593031096864
+    }
+   ]
+  },
+  {
+   "support": 0.014789254495486688,
+   "refute": 0.8187771132211842,
+   "stance": "refutes",
+   "quote": "Comment in !nostupidquestions. > The flat earth is not flat like a piece of paper.",
+   "quoteProb": 0.9470432702939154,
+   "supQuote": "There are caves and stuff under, which means that it could be hollow while being flat.",
+   "refQuote": "Comment in !nostupidquestions. > The flat earth is not flat like a piece of paper.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nostupidquestions",
+   "title": "Comment in !nostupidquestions",
+   "url": "https://piefed.world/comment/7879050",
+   "date": "2026-11-25T19:28:43.098169Z",
+   "score": 2,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8565385369119818,
+   "allSents": [
+    {
+     "text": "Comment in !nostupidquestions. > The flat earth is not flat like a piece of paper.",
+     "entail": 0.013426359882121765,
+     "contradict": 0.9470432702939154,
+     "sim": 0.8565385369119818
+    },
+    {
+     "text": "There are caves and stuff under, which means that it could be hollow while being flat.",
+     "entail": 0.019493702294453113,
+     "contradict": 0.8471147657586806,
+     "sim": 0.5736906188670847
+    },
+    {
+     "text": "Can a person fall *out* of Earth from that cave?",
+     "entail": 0.0009182737305190875,
+     "contradict": 0.9844314412627633,
+     "sim": 0.4403110113058687
+    }
+   ]
+  },
+  {
+   "support": 0.44180154637218083,
+   "refute": 0.06407267374224002,
+   "stance": "neutral",
+   "quote": "People must realize the links between flat earth and christian fundementalism and Zionism are very real.",
+   "quoteProb": 0.5887048053247613,
+   "supQuote": "People must realize the links between flat earth and christian fundementalism and Zionism are very real.",
+   "refQuote": "Debates in the public square over the validity of the \"round earth theory\".",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nostupidquestions",
+   "title": "Comment in !nostupidquestions",
+   "url": "https://lemmy.world/comment/27047579",
+   "date": "2026-11-25T18:31:25.143340Z",
+   "score": 2,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5821963759299098,
+   "allSents": [
+    {
+     "text": "People must realize the links between flat earth and christian fundementalism and Zionism are very real.",
+     "entail": 0.7301535364679632,
+     "contradict": 0.00480567689159995,
+     "sim": 0.5821963759299098
+    },
+    {
+     "text": "Debates in the public square over the validity of the \"round earth theory\".",
+     "entail": 0.002615144084072784,
+     "contradict": 0.971336139161058,
+     "sim": 0.44611788787511963
+    }
+   ]
+  },
+  {
+   "support": 0.38638879329362685,
+   "refute": 0.0660536723952831,
+   "stance": "neutral",
+   "quote": "I thought the flat Earth thing was a joke and nobody really believed it!",
+   "quoteProb": 0.4771339742714023,
+   "supQuote": "I thought the flat Earth thing was a joke and nobody really believed it!",
+   "refQuote": "Once when I was having a coffee, I heard two guys talking about how the Earth was really flat and I thought \"no fucking way!\"",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nostupidquestions",
+   "title": "Comment in !nostupidquestions",
+   "url": "https://fedia.io/m/nostupidquestions@lemmy.ca/t/4596881/-/comment/17068782",
+   "date": "2026-11-25T17:55:49Z",
+   "score": 1,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.73667250781148,
+   "allSents": [
+    {
+     "text": "I thought the flat Earth thing was a joke and nobody really believed it!",
+     "entail": 0.7952232904523372,
+     "contradict": 0.016318670192674408,
+     "sim": 0.73667250781148
+    },
+    {
+     "text": "Once when I was having a coffee, I heard two guys talking about how the Earth was really flat and I thought \"no fucking way!\"",
+     "entail": 0.11415325036030052,
+     "contradict": 0.09126956881129777,
+     "sim": 0.6916086233528609
+    }
+   ]
+  },
+  {
+   "support": 0.004978669493466812,
+   "refute": 0.536870607466741,
+   "stance": "refutes",
+   "quote": "I've never met one IRL but there was one guy that was making arguments that were close to being flat earth and I said \"omg... you're a flat earther aren't you?\".",
+   "quoteProb": 0.7158274766223213,
+   "supQuote": "I've never met one IRL but there was one guy that was making arguments that were close to being flat earth and I said \"omg... you're a flat earther aren't you?\".",
+   "refQuote": "I've never met one IRL but there was one guy that was making arguments that were close to being flat earth and I said \"omg... you're a flat earther aren't you?\".",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nostupidquestions",
+   "title": "Comment in !nostupidquestions",
+   "url": "https://lemmy.ca/comment/26747135",
+   "date": "2026-11-25T17:07:05.226681Z",
+   "score": 3,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6658214426059504,
+   "allSents": [
+    {
+     "text": "I've never met one IRL but there was one guy that was making arguments that were close to being flat earth and I said \"omg... you're a flat earther aren't you?\".",
+     "entail": 0.006638225991289083,
+     "contradict": 0.8735944298030007,
+     "sim": 0.6658214426059504
+    }
+   ]
+  },
+  {
+   "support": 0.6356320602488735,
+   "refute": 0.012420564136926307,
+   "stance": "supports",
+   "quote": "Comment in !nostupidquestions. > No, really, flat earth was like 1980s/1990s Birds Aren’t Real.",
+   "quoteProb": 0.8424654085598806,
+   "supQuote": "Comment in !nostupidquestions. > No, really, flat earth was like 1980s/1990s Birds Aren’t Real.",
+   "refQuote": "Comment in !nostupidquestions. > No, really, flat earth was like 1980s/1990s Birds Aren’t Real.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nostupidquestions",
+   "title": "Comment in !nostupidquestions",
+   "url": "https://piefed.social/comment/13859023",
+   "date": "2026-11-25T16:37:54.826115Z",
+   "score": 4,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7150487916697389,
+   "allSents": [
+    {
+     "text": "Comment in !nostupidquestions. > No, really, flat earth was like 1980s/1990s Birds Aren’t Real.",
+     "entail": 0.8424654085598806,
+     "contradict": 0.014937848198703028,
+     "sim": 0.7150487916697389
+    },
+    {
+     "text": "Rowbotham and others in the 19th century were serious about it, and so were FE's mid-20th century believers, the Flat Earth Society etc.",
+     "entail": 0.059199881753475576,
+     "contradict": 0.05780740298614369,
+     "sim": 0.44910517846987374
+    }
+   ]
+  },
+  {
+   "support": 0.6922247527826834,
+   "refute": 0.0005570088328511018,
+   "stance": "supports",
+   "quote": "It's my understanding that the catalyst for it began as a college course about questioning assumptions using the flat earth.",
+   "quoteProb": 0.9199155884752627,
+   "supQuote": "It's my understanding that the catalyst for it began as a college course about questioning assumptions using the flat earth.",
+   "refQuote": "It's my understanding that the catalyst for it began as a college course about questioning assumptions using the flat earth.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nostupidquestions",
+   "title": "Comment in !nostupidquestions",
+   "url": "https://lemmy.blahaj.zone/comment/23385414",
+   "date": "2026-11-25T14:55:30.236034Z",
+   "score": 1,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6614132338017469,
+   "allSents": [
+    {
+     "text": "It's my understanding that the catalyst for it began as a college course about questioning assumptions using the flat earth.",
+     "entail": 0.9199155884752627,
+     "contradict": 0.0009229135024280033,
+     "sim": 0.6614132338017469
+    },
+    {
+     "text": "This got media attention, as in \"this professor is arguing the erath is flat, here's why!\"",
+     "entail": 0.03526394701477363,
+     "contradict": 0.37835927570016775,
+     "sim": 0.3908374208760281
+    }
+   ]
+  },
+  {
+   "support": 0.36926009895534045,
+   "refute": 0.4990291150678299,
+   "stance": "neutral",
+   "quote": "The flat earth is not flat like a piece of paper.",
+   "quoteProb": 0.6337729061113699,
+   "supQuote": "He could sometimes confuse flat earth and hollow earth.",
+   "refQuote": "The flat earth is not flat like a piece of paper.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nostupidquestions",
+   "title": "Comment in !nostupidquestions",
+   "url": "https://piefed.social/comment/13856812",
+   "date": "2026-11-25T13:39:45.223024Z",
+   "score": 7,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8905617897658559,
+   "allSents": [
+    {
+     "text": "The flat earth is not flat like a piece of paper.",
+     "entail": 0.2028608044231193,
+     "contradict": 0.6337729061113699,
+     "sim": 0.8905617897658559
+    },
+    {
+     "text": "He could sometimes confuse flat earth and hollow earth.",
+     "entail": 0.4247265304660809,
+     "contradict": 0.10366963275166027,
+     "sim": 0.6943264524654875
+    }
+   ]
+  },
+  {
+   "support": 0.0009304839847530948,
+   "refute": 0.6376446355414145,
+   "stance": "refutes",
+   "quote": "Flat earth is just so ridiculous that it makes antivaxxers seem sane in comparison lmfao I mean at least there is *some* legitimate fear of stuff being injected into your bidy I have heard antivax sentinments in my parents and older brother but flat earth is unheard of I never met anyone irl that says earth is flat seriously",
+   "quoteProb": 0.8501928473885527,
+   "supQuote": "Flat earth is just so ridiculous that it makes antivaxxers seem sane in comparison lmfao I mean at least there is *some* legitimate fear of stuff being injected into your bidy I have heard antivax sentinments in my parents and older brother but flat earth is unheard of I never met anyone irl that says earth is flat seriously",
+   "refQuote": "Flat earth is just so ridiculous that it makes antivaxxers seem sane in comparison lmfao I mean at least there is *some* legitimate fear of stuff being injected into your bidy I have heard antivax sentinments in my parents and older brother but flat earth is unheard of I never met anyone irl that says earth is flat seriously",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nostupidquestions",
+   "title": "Comment in !nostupidquestions",
+   "url": "https://piefed.ca/comment/7220121",
+   "date": "2026-11-25T13:26:29.260883Z",
+   "score": 3,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6832992856827683,
+   "allSents": [
+    {
+     "text": "Flat earth is just so ridiculous that it makes antivaxxers seem sane in comparison lmfao I mean at least there is *some* legitimate fear of stuff being injected into your bidy I have heard antivax sentinments in my parents and older brother but flat earth is unheard of I never met anyone irl that says earth is flat seriously",
+     "entail": 0.0012406453130041264,
+     "contradict": 0.9686993778018369,
+     "sim": 0.6832992856827683
+    }
+   ]
+  },
+  {
+   "support": 0.00207341425486571,
+   "refute": 0.6520426194226563,
+   "stance": "refutes",
+   "quote": "Talked to a guy whose unique twist on it was that the earth was a spinning top and we lived on the flat top of it.",
+   "quoteProb": 0.8693901592302085,
+   "supQuote": "Talked to a guy whose unique twist on it was that the earth was a spinning top and we lived on the flat top of it.",
+   "refQuote": "Talked to a guy whose unique twist on it was that the earth was a spinning top and we lived on the flat top of it.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nostupidquestions",
+   "title": "Comment in !nostupidquestions",
+   "url": "https://lemmy.world/comment/27042472",
+   "date": "2026-11-25T13:16:44.804386Z",
+   "score": 33,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6853775279289231,
+   "allSents": [
+    {
+     "text": "Talked to a guy whose unique twist on it was that the earth was a spinning top and we lived on the flat top of it.",
+     "entail": 0.0027645523398209465,
+     "contradict": 0.9828151230609018,
+     "sim": 0.6853775279289231
+    }
+   ]
+  },
+  {
+   "support": 0.19845435225083222,
+   "refute": 0.7347605439015727,
+   "stance": "refutes",
+   "quote": "Naturally, the experiments showed that the earth is round, and then those flat earthers got pushed out of the flat earth community.",
+   "quoteProb": 0.9791135965372306,
+   "supQuote": "This makes me think of the flat earthers who became so successful that they raised enough money to do definitive experiments.",
+   "refQuote": "Naturally, the experiments showed that the earth is round, and then those flat earthers got pushed out of the flat earth community.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!unpopularopinion",
+   "title": "Comment in !unpopularopinion",
+   "url": "https://lemmy.world/comment/26984567",
+   "date": "2026-11-21T20:54:41.470427Z",
+   "score": 7,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7648562318966117,
+   "allSents": [
+    {
+     "text": "Naturally, the experiments showed that the earth is round, and then those flat earthers got pushed out of the flat earth community.",
+     "entail": 0.004871417480313399,
+     "contradict": 0.9791135965372306,
+     "sim": 0.7648562318966117
+    },
+    {
+     "text": "This makes me think of the flat earthers who became so successful that they raised enough money to do definitive experiments.",
+     "entail": 0.5833861778831994,
+     "contradict": 0.013512033805231978,
+     "sim": 0.457774905372281
+    }
+   ]
+  },
+  {
+   "support": 0.0001805895655857786,
+   "refute": 0.7489191319671639,
+   "stance": "refutes",
+   "quote": "I wish the earth was flat, so I could jump off the edge into the endless abyss.",
+   "quoteProb": 0.9985588426228852,
+   "supQuote": "I wish the earth was flat, so I could jump off the edge into the endless abyss.",
+   "refQuote": "I wish the earth was flat, so I could jump off the edge into the endless abyss.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!linkedinlunatics",
+   "title": "Comment in !linkedinlunatics",
+   "url": "https://sh.itjust.works/comment/28732582",
+   "date": "2026-11-20T12:09:27.484763Z",
+   "score": 29,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7515694987397895,
+   "allSents": [
+    {
+     "text": "I wish the earth was flat, so I could jump off the edge into the endless abyss.",
+     "entail": 0.0002407860874477048,
+     "contradict": 0.9985588426228852,
+     "sim": 0.7515694987397895
+    }
+   ]
+  },
+  {
+   "support": 0.0015845761518347198,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "It makes much more sense for digital map to use sphere instead of just flat mercato.",
+   "quoteProb": 0.0020279405444719126,
+   "supQuote": "It makes much more sense for digital map to use sphere instead of just flat mercato.",
+   "refQuote": "It makes much more sense for digital map to use sphere instead of just flat mercato.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!map_enthusiasts",
+   "title": "Comment in !map_enthusiasts",
+   "url": "https://lemmy.zip/comment/30260521",
+   "date": "2026-11-18T01:17:41.412952Z",
+   "score": 6,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.3801157078606766,
+   "allSents": [
+    {
+     "text": "It makes much more sense for digital map to use sphere instead of just flat mercato.",
+     "entail": 0.008859426066602252,
+     "contradict": 0.7911092485404456,
+     "sim": 0.3801157078606766
+    },
+    {
+     "text": "Google map used to be mercato and they have google earth for the sphere, then they merged.",
+     "entail": 0.0012127483899241728,
+     "contradict": 0.9598276946001585,
+     "sim": 0.3734439572240276
+    }
+   ]
+  }
+ ]
+}

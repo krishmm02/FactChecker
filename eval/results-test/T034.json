@@ -1,0 +1,3404 @@
+{
+ "id": "T034",
+ "claim": "Did the Kansas City Chiefs win Super Bowl LVIII?",
+ "label": true,
+ "cat": "sports",
+ "type": "event",
+ "ms": 73646,
+ "verdict": "MIXED",
+ "truth_score": 55,
+ "confidence": 45,
+ "counts": {
+  "read": 30,
+  "words": 28345,
+  "sentences": 262,
+  "supports": 11,
+  "refutes": 7,
+  "neutral": 56
+ },
+ "statement": "the Kansas City Chiefs won Super Bowl LVIII",
+ "units": [
+  {
+   "support": 0.0004812912926506636,
+   "refute": 0.01446659990218309,
+   "stance": "neutral",
+   "quote": "Hoax posts falsely identify Kansas City Super Bowl parade shooter.",
+   "quoteProb": 0.019288799869577454,
+   "supQuote": "Hoax posts falsely identify Kansas City Super Bowl parade shooter.",
+   "refQuote": "Hoax posts falsely identify Kansas City Super Bowl parade shooter.",
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Hoax posts falsely identify Kansas City Super Bowl parade shooter",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1veGNLbDU0YnBDN1FjODFMSTA0ajR1Z1dybng4MHpIU21aUWkxUGlRRHI1MWdxelJWMzF3T0ZpbF92ZGQ1VzNscG1lRUFLYnFLODZWcEhHZkg?oc=5",
+   "date": "Fri, 16 Feb 2024 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4326158627231849,
+   "allSents": [
+    {
+     "text": "Hoax posts falsely identify Kansas City Super Bowl parade shooter.",
+     "entail": 0.0028227216893577742,
+     "contradict": 0.4586796866645337,
+     "sim": 0.4326158627231849
+    }
+   ]
+  },
+  {
+   "support": 0.00012790370221060657,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Did the NFL Consider Banning Taylor Swift from Super Bowl LVIII?.",
+   "quoteProb": 0.0001705382696141421,
+   "supQuote": "Did the NFL Consider Banning Taylor Swift from Super Bowl LVIII?.",
+   "refQuote": "Did the NFL Consider Banning Taylor Swift from Super Bowl LVIII?.",
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Did the NFL Consider Banning Taylor Swift from Super Bowl LVIII?",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01QzZMeVlXdW1nUnRiVFdaUHhCWW9qamZLWEFhYXM1THlBaDJycnJKQVpXa3hMZVZvMmVYTmhlYjBRZUxTZDF3OHNsaUdud3RVUmxMWV9SdDdWSlY0U2VKQ1JRODdMS21WaGc?oc=5",
+   "date": "Wed, 31 Jan 2024 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.35935859683164983,
+   "allSents": [
+    {
+     "text": "Did the NFL Consider Banning Taylor Swift from Super Bowl LVIII?.",
+     "entail": 0.0010055560196989704,
+     "contradict": 0.953000433489671,
+     "sim": 0.35935859683164983
+    }
+   ]
+  },
+  {
+   "support": 0.8510957130731781,
+   "refute": 0.0012204402695648634,
+   "stance": "supports",
+   "quote": "NFL Total Access Fans climbed up into trees during the Kansas City Chiefs Super Bowl LVIII victory parade to watch the celebration.",
+   "quoteProb": 0.9574472120066526,
+   "supQuote": "NFL Total Access Fans climbed up into trees during the Kansas City Chiefs Super Bowl LVIII victory parade to watch the celebration.",
+   "refQuote": "NFL Total Access Fans climbed up into trees during the Kansas City Chiefs Super Bowl LVIII victory parade to watch the celebration.",
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NFL",
+   "title": "Fans in trees during Chiefs Super Bowl LVIII victory parade",
+   "url": "https://www.nfl.com/videos/fans-in-trees-during-chiefs-super-bowl-lviii-victory-parade",
+   "date": "Wed, 14 Feb 2024 10:30:00 GMT",
+   "words": 1165,
+   "maxSim": 0.6538589289933734,
+   "allSents": [
+    {
+     "text": "NFL Total Access Fans climbed up into trees during the Kansas City Chiefs Super Bowl LVIII victory parade to watch the celebration.",
+     "entail": 0.9574472120066526,
+     "contradict": 0.0019973946362570787,
+     "sim": 0.6538589289933734
+    },
+    {
+     "text": "Fans in trees during Chiefs Super Bowl LVIII victory parade",
+     "entail": 0.9156564387779373,
+     "contradict": 0.0007581238456737584,
+     "sim": 0.5033671340137043
+    },
+    {
+     "text": "NOW PLAYING videoCarr: Chiefs' WR additions should be 'terrifying for the rest of the league' | 'NFL Total Access'In a segment on \"NFL Total Access\", NFL Network's David Carr explains why the Kansas City Chiefs' additions to the wide receiver room should be \"terrifying for the rest of the league\" moving forward.",
+     "entail": 0.0016135554436451864,
+     "contradict": 0.0013611460212147519,
+     "sim": 0.44898319908778195
+    },
+    {
+     "text": "NOW PLAYING videoAndy Reid says Mahomes (knee) is on track to play in Week 1 against Broncos | 'NFL Total Access'Kansas City Chiefs head coach Andy Reid provides an update on the condition of quarterback Patrick Mahomes heading into the Chiefs' Week 1 matchup against the Denver Broncos.",
+     "entail": 0.0011664470791323705,
+     "contradict": 0.0037655087646439123,
+     "sim": 0.37757738027882154
+    }
+   ]
+  },
+  {
+   "support": 0.7461020084587556,
+   "refute": 0.38601324179794455,
+   "stance": "supports",
+   "quote": "Kansas City Chiefs win Super Bowl LVIII: Patrick Mahomes throws game-winning TD to beat San Francisco 49ers in overtime thriller.",
+   "quoteProb": 0.9940544620753018,
+   "supQuote": "Kansas City Chiefs win Super Bowl LVIII: Patrick Mahomes throws game-winning TD to beat San Francisco 49ers in overtime thriller.",
+   "refQuote": "The team beat the San Francisco 49ers to win Super Bowl LVIII in overtime Sunday with a final score of 25-22.",
+   "read": false,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "Kansas City Chiefs win Super Bowl LVIII: Patrick Mahomes throws game-winning TD to beat San Francisco 49ers in overtime thriller",
+   "url": "https://www.skysports.com/nfl/news/13064695/mahomes-leads-chiefs-to-super-bowl-glory-over-49ers-in-overtime-epic",
+   "date": "Sun, 11 Feb 2024 19:49:00 GMT",
+   "words": 0,
+   "maxSim": 0.8339115828747637,
+   "allSents": [
+    {
+     "text": "Kansas City Chiefs win Super Bowl LVIII: Patrick Mahomes throws game-winning TD to beat San Francisco 49ers in overtime thriller.",
+     "entail": 0.9940544620753018,
+     "contradict": 0.0004869006675957666,
+     "sim": 0.8339115828747637
+    },
+    {
+     "text": "The Kansas City Chiefs are still the Super Bowl champs.",
+     "entail": 0.0008371306702772396,
+     "contradict": 0.0009188103815998296,
+     "sim": 0.763251871888129
+    },
+    {
+     "text": "The team beat the San Francisco 49ers to win Super Bowl LVIII in overtime Sunday with a final score of 25-22.",
+     "entail": 0.0028194541517591863,
+     "contradict": 0.97269667250605,
+     "sim": 0.57864495072595
+    }
+   ]
+  },
+  {
+   "support": 0.6817564794304836,
+   "refute": 0.0015975393259220207,
+   "stance": "supports",
+   "quote": "Travis Kelce, Patrick Mahomes celebrate during Chiefs Super Bowl LVIII victory parade",
+   "quoteProb": 0.8193139653301138,
+   "supQuote": "Travis Kelce, Patrick Mahomes celebrate during Chiefs Super Bowl LVIII victory parade",
+   "refQuote": "NFL Total Access Kansas City Chiefs tight end Travis Kelce and quarterback Patrick Mahomes celebrate during Chiefs Super Bowl LVIII victory parade NOW PLAYING videoGarafolo: Steelers expected to release Aaron Rodgers after QB's comments on 'Pat McAfee Show' | 'NFL Total Access'NFL Network's Mike Garafolo reports on the Pittsburgh Steelers' expected move to release Aaron Rodgers after the quarterback's comments on the \"Pat McAfee Show\" on Nov.",
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NFL",
+   "title": "Travis Kelce, Patrick Mahomes celebrate during Chiefs Super Bowl LVIII victory parade",
+   "url": "https://www.nfl.com/videos/travis-kelce-patrick-mahomes-celebrate-during-chiefs-super-bowl-lviii-victory-parade",
+   "date": "Wed, 14 Feb 2024 10:06:00 GMT",
+   "words": 1165,
+   "maxSim": 0.6336761753883323,
+   "allSents": [
+    {
+     "text": "NFL Total Access Kansas City Chiefs tight end Travis Kelce and quarterback Patrick Mahomes celebrate during Chiefs Super Bowl LVIII victory parade NOW PLAYING videoGarafolo: Steelers expected to release Aaron Rodgers after QB's comments on 'Pat McAfee Show' | 'NFL Total Access'NFL Network's Mike Garafolo reports on the Pittsburgh Steelers' expected move to release Aaron Rodgers after the quarterback's comments on the \"Pat McAfee Show\" on Nov.",
+     "entail": 0.2822479234438942,
+     "contradict": 0.0028414332815639614,
+     "sim": 0.6336761753883323
+    },
+    {
+     "text": "Travis Kelce, Patrick Mahomes celebrate during Chiefs Super Bowl LVIII victory parade",
+     "entail": 0.9742248280484032,
+     "contradict": 0.0005483750971034682,
+     "sim": 0.5943467253241594
+    },
+    {
+     "text": "NOW PLAYING videoCarr: Chiefs' WR additions should be 'terrifying for the rest of the league' | 'NFL Total Access'In a segment on \"NFL Total Access\", NFL Network's David Carr explains why the Kansas City Chiefs' additions to the wide receiver room should be \"terrifying for the rest of the league\" moving forward.",
+     "entail": 0.0016135554436451864,
+     "contradict": 0.0013611460212147519,
+     "sim": 0.44898319908778195
+    },
+    {
+     "text": "NOW PLAYING videoAndy Reid says Mahomes (knee) is on track to play in Week 1 against Broncos | 'NFL Total Access'Kansas City Chiefs head coach Andy Reid provides an update on the condition of quarterback Patrick Mahomes heading into the Chiefs' Week 1 matchup against the Denver Broncos.",
+     "entail": 0.0011664470791323705,
+     "contradict": 0.0037655087646439123,
+     "sim": 0.37757738027882154
+    }
+   ]
+  },
+  {
+   "support": 0.9920570697950453,
+   "refute": 0.009664494065142611,
+   "stance": "supports",
+   "quote": "Kansas City Chiefs win Super Bowl LVIII: Patrick Mahomes throws game-winning TD to beat San Francisco 49ers in overtime thriller",
+   "quoteProb": 0.9932888970774787,
+   "supQuote": "Kansas City Chiefs win Super Bowl LVIII: Patrick Mahomes throws game-winning TD to beat San Francisco 49ers in overtime thriller",
+   "refQuote": "That should have been the warning sign against a Chiefs team that had swatted at mistakes and doubts all season to book their return to the Super Bowl.Mahomes finished the game 34 of 46 for 333 yards, two touchdowns and an interception, while Harrison Butker kicked four field goals including a 29-yarder to send the game to overtime with three seconds left.",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "Kansas City Chiefs win Super Bowl LVIII: Patrick Mahomes throws game-winning TD to beat San Francisco 49ers in overtime thriller",
+   "url": "https://www.skysports.com/nfl/news/13064695/mahomes-leads-chiefs-to-super-bowl-glory-over-49ers-in-overtime-epic",
+   "date": "Tue, 13 Feb 2024 01:20:00 GMT",
+   "words": 1575,
+   "maxSim": 0.8152637861175123,
+   "allSents": [
+    {
+     "text": "Kansas City Chiefs win Super Bowl LVIII: Patrick Mahomes throws game-winning TD to beat San Francisco 49ers in overtime thriller",
+     "entail": 0.9932888970774787,
+     "contradict": 0.00040835491118279934,
+     "sim": 0.8152637861175123
+    },
+    {
+     "text": "Patrick Mahomes threw a walk-off touchdown to Mecole Hardman in overtime as the Kansas City Chiefs shattered the hearts of Kyle Shanahan, Brock Purdy and the San Francisco 49ers with a 25-22 victory at Super Bowl LVIII in Sunday's thrilling Las Vegas finale.",
+     "entail": 0.9883615879477448,
+     "contradict": 0.001106074508290303,
+     "sim": 0.701485433949583
+    },
+    {
+     "text": "Please use Chrome browser for a more accessible video player Kansas City Chiefs beat the San Francisco 49ers in a dramatic overtime!",
+     "entail": 0.0008974726392767118,
+     "contradict": 0.005344919683008541,
+     "sim": 0.5187194753818286
+    },
+    {
+     "text": "That should have been the warning sign against a Chiefs team that had swatted at mistakes and doubts all season to book their return to the Super Bowl.Mahomes finished the game 34 of 46 for 333 yards, two touchdowns and an interception, while Harrison Butker kicked four field goals including a 29-yarder to send the game to overtime with three seconds left.",
+     "entail": 0.0019130794305125159,
+     "contradict": 0.030148962651206344,
+     "sim": 0.5174519440801101
+    },
+    {
+     "text": "Just know that the Kansas City Chiefs are never underdogs.\"Chiefs head coach Andy Reid: \"There was no doubting it.",
+     "entail": 0.0006056321465543077,
+     "contradict": 0.006371465965814032,
+     "sim": 0.49647364363290275
+    },
+    {
+     "text": "Then came the error, a Kansas City punt ricocheting off the ankle of Darrell Luter and allowing the Chiefs' Jaylen Watson to recover at the 49ers' 16-yard line.",
+     "entail": 0.0004284145436368929,
+     "contradict": 0.08332157873204864,
+     "sim": 0.4534027253617622
+    },
+    {
+     "text": "It was beautiful.\"Chiefs wide receiver Mecole Hardman on his game-winning TD: \"I blacked out man.",
+     "entail": 0.00037735831528904016,
+     "contradict": 0.019153744519419178,
+     "sim": 0.3892423706886769
+    }
+   ]
+  },
+  {
+   "support": 0.682213410296077,
+   "refute": 0.4280881546162716,
+   "stance": "supports",
+   "quote": "Getty LAS VEGAS, NEVADA - FEBRUARY 11: Mecole Hardman Jr. #12 of the Kansas City Chiefs celebrates after catching the game-winning touchdown in overtime to defeat the San Francisco 49ers 25-22 during Super Bowl LVIII at Allegiant Stadium on February 11, 2024 in Las Vegas, Nevada.",
+   "quoteProb": 0.9059593131354863,
+   "supQuote": "Getty LAS VEGAS, NEVADA - FEBRUARY 11: Mecole Hardman Jr. #12 of the Kansas City Chiefs celebrates after catching the game-winning touchdown in overtime to defeat the San Francisco 49ers 25-22 during Super Bowl LVIII at Allegiant Stadium on February 11, 2024 in Las Vegas, Nevada.",
+   "refQuote": "(Photo by Ezra Shaw/Getty Images) Former Kansas City Chiefs wide receiver Mecole Hardman is remembered for catching the game-winning touchdown to win Super Bowl LVIII.According to a report from ESPN NFL insider Adam Schefter, Hardman signed with the Indianapolis Colts‘ practice squad on Tuesday.",
+   "read": true,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Heavy",
+   "title": "Chiefs’ Super Bowl Hero Signs With Colts",
+   "url": "https://heavy.com/sports/nfl/kansas-city-chiefs/mecole-hardman-signs-with-indianapolis-colts/",
+   "date": "Tue, 20 Oct 2026 09:38:00 GMT",
+   "words": 502,
+   "maxSim": 0.7423804526000619,
+   "allSents": [
+    {
+     "text": "Getty LAS VEGAS, NEVADA - FEBRUARY 11: Mecole Hardman Jr. #12 of the Kansas City Chiefs celebrates after catching the game-winning touchdown in overtime to defeat the San Francisco 49ers 25-22 during Super Bowl LVIII at Allegiant Stadium on February 11, 2024 in Las Vegas, Nevada.",
+     "entail": 0.9059593131354863,
+     "contradict": 0.004944964084084623,
+     "sim": 0.7423804526000619
+    },
+    {
+     "text": "(Photo by Ezra Shaw/Getty Images) Former Kansas City Chiefs wide receiver Mecole Hardman is remembered for catching the game-winning touchdown to win Super Bowl LVIII.According to a report from ESPN NFL insider Adam Schefter, Hardman signed with the Indianapolis Colts‘ practice squad on Tuesday.",
+     "entail": 0.012713647568586285,
+     "contradict": 0.8772632566746559,
+     "sim": 0.6021552706666884
+    },
+    {
+     "text": "The Chiefs defeated the Colts in a thrilling 33-30 overtime matchup in Week 2.",
+     "entail": 0.0024799652899252064,
+     "contradict": 0.20491248262939107,
+     "sim": 0.5867367991714684
+    },
+    {
+     "text": "Chiefs’ Super Bowl Hero Signs With Colts",
+     "entail": 0.0010183241842183165,
+     "contradict": 0.008846636431696402,
+     "sim": 0.5569753100051557
+    },
+    {
+     "text": "It seems unlikely the two will meet again in the postseason considering Indianapolis is 2-4 and just fired its general manager Chris Ballard — who was an executive with Kansas City from 2013-2016.Mecole Hardman Had His Ups and Downs With the Kansas City ChiefsThe Chiefs selected Harman in the second round of the 2019 NFL Draft.",
+     "entail": 0.0007209702162751602,
+     "contradict": 0.4064510974821123,
+     "sim": 0.5044170623613544
+    },
+    {
+     "text": "Hardman returned to Kansas City in 2024, but caught just 12 passes for 90 yards as he was buried on the depth chart.Chiefs Are Still Trying to Develop Young WRsKansas City has largely struggled to develop receivers since the days of Tyreek Hill.",
+     "entail": 0.0006211283689594874,
+     "contradict": 0.3323197573279704,
+     "sim": 0.46897538045295084
+    },
+    {
+     "text": "Kansas City elected to let him walk after the season.Hardman had a brief five-game stint with the New York Jets in 2023, then returned to the Chiefs in a mid-season trade.",
+     "entail": 0.0003093168100401556,
+     "contradict": 0.015055006460124998,
+     "sim": 0.4239910222887517
+    }
+   ]
+  },
+  {
+   "support": 0.8051615157614658,
+   "refute": 0.05515159036737325,
+   "stance": "supports",
+   "quote": "Kansas City beat the San Francisco 49ers in Las Vegas to win Super Bowl LVIII, and Swift ran onto the field afterward to share a kiss with Kelce.",
+   "quoteProb": 0.9907056139766349,
+   "supQuote": "Kansas City beat the San Francisco 49ers in Las Vegas to win Super Bowl LVIII, and Swift ran onto the field afterward to share a kiss with Kelce.",
+   "refQuote": "A photo of Taylor Swift holding the Kansas City Chiefs' Super Bowl LVIII prize has surfaced online, and it came from an unlikely place: a radio host's Instagram Stories.",
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV Sports",
+   "title": "Taylor Swift’s Unseen Photo With Kansas City Chiefs’ Super Bowl LVIII Trophy Surfaces Online",
+   "url": "https://sports.ndtv.com/us/nfl/taylor-swift-s-unseen-photo-with-kansas-city-chiefs-super-bowl-lviii-trophy-surfaces-online-12235221",
+   "date": "Sun, 25 Oct 2026 17:46:00 GMT",
+   "words": 466,
+   "maxSim": 0.7061422536923874,
+   "allSents": [
+    {
+     "text": "Kansas City beat the San Francisco 49ers in Las Vegas to win Super Bowl LVIII, and Swift ran onto the field afterward to share a kiss with Kelce.",
+     "entail": 0.9907056139766349,
+     "contradict": 0.000632204331614059,
+     "sim": 0.7061422536923874
+    },
+    {
+     "text": "Taylor Swift’s Unseen Photo With Kansas City Chiefs’ Super Bowl LVIII Trophy Surfaces Online",
+     "entail": 0.292898150278268,
+     "contradict": 0.004975161565341123,
+     "sim": 0.5969811427895503
+    },
+    {
+     "text": "A photo of Taylor Swift holding the Kansas City Chiefs' Super Bowl LVIII prize has surfaced online, and it came from an unlikely place: a radio host's Instagram Stories.",
+     "entail": 0.12194818753147248,
+     "contradict": 0.12450149174341607,
+     "sim": 0.594834313889267
+    },
+    {
+     "text": "The next day, she flew to Arrowhead Stadium to watch the Chiefs face the Los Angeles Chargers.",
+     "entail": 0.0004218868844862392,
+     "contradict": 0.07533385851309478,
+     "sim": 0.3887534736764426
+    },
+    {
+     "text": "Swift, meanwhile, grins beside him with the Chiefs' championship trophy.Taylor Swift and Mikey Piff posing with her Grammy and Lombardi trophy ???? https://t.co/gnCBk7NQGT— BBQ Chiefs (@BBQChiefs) October 24, 2026That trophy has its own history.",
+     "entail": 0.0006285232299106618,
+     "contradict": 0.026186796838268012,
+     "sim": 0.3399299688927326
+    }
+   ]
+  },
+  {
+   "support": 0.0009709148538700346,
+   "refute": 0.07191949057721486,
+   "stance": "neutral",
+   "quote": "The Kansas City Chiefs are certainly in Super Bowl contention.",
+   "quoteProb": 0.09589265410295315,
+   "supQuote": "The Kansas City Chiefs are certainly in Super Bowl contention.",
+   "refQuote": "The Kansas City Chiefs are certainly in Super Bowl contention.",
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Talksport",
+   "title": "Chiefs urged to reunite with wantaway star as Tyreek Hill tipped to snub Kansas City return",
+   "url": "https://talksport.com/nfl/4721564/justin-reid-tyreek-hill-reunion-super-bowl-kansascity-chiefs/",
+   "date": "Fri, 20 Nov 2026 05:06:00 GMT",
+   "words": 0,
+   "maxSim": 0.7192842383530156,
+   "allSents": [
+    {
+     "text": "The Kansas City Chiefs are certainly in Super Bowl contention.",
+     "entail": 0.001225868807720109,
+     "contradict": 0.09612198887986004,
+     "sim": 0.7192842383530156
+    },
+    {
+     "text": "Chiefs urged to reunite with wantaway star as Tyreek Hill tipped to snub Kansas City return.",
+     "entail": 0.00111300297613005,
+     "contradict": 0.21066997392821454,
+     "sim": 0.364796365201729
+    }
+   ]
+  },
+  {
+   "support": 0.08064706842083529,
+   "refute": 0.059807860960546674,
+   "stance": "neutral",
+   "quote": "Penn State was represented in Super Bowl LVIII by Kansas City Chiefs left tackle Donovan Smith and San Francisco 49ers safety Ji'Ayir Brown and defensive lineman Kevin Givens.",
+   "quoteProb": 0.10722084189933596,
+   "supQuote": "Penn State was represented in Super Bowl LVIII by Kansas City Chiefs left tackle Donovan Smith and San Francisco 49ers safety Ji'Ayir Brown and defensive lineman Kevin Givens.",
+   "refQuote": "Penn State was represented in Super Bowl LVIII by Kansas City Chiefs left tackle Donovan Smith and San Francisco 49ers safety Ji'Ayir Brown and defensive lineman Kevin Givens.",
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "247Sports",
+   "title": "Former Penn State OL Donovan Smith earns second Super Bowl ring as Chiefs down 49ers",
+   "url": "https://247sports.com/college/penn-state/article/penn-state-football-super-bowl-lviii-58-san-francisco-49ers-kansas-city-chiefs-donovan-smith-jiayir-brown-kevin-givens-terry-killens-227041635/",
+   "date": "Sun, 11 Feb 2024 12:45:00 GMT",
+   "words": 0,
+   "maxSim": 0.6227651220385696,
+   "allSents": [
+    {
+     "text": "Penn State was represented in Super Bowl LVIII by Kansas City Chiefs left tackle Donovan Smith and San Francisco 49ers safety Ji'Ayir Brown and defensive lineman Kevin Givens.",
+     "entail": 0.11626812224241245,
+     "contradict": 0.115962780847317,
+     "sim": 0.6227651220385696
+    },
+    {
+     "text": "Former Penn State OL Donovan Smith earns second Super Bowl ring as Chiefs down 49ers.",
+     "entail": 0.001685507296971639,
+     "contradict": 0.017025376850749945,
+     "sim": 0.4922339911840148
+    }
+   ]
+  },
+  {
+   "support": 0.0005121382675474269,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "If the game was all but over at 24-0 when Kendrick Lamar performed the half-time show, it was definitely done and dusted at 34-0 in the third quarter.Only the Eagles taking their foot off the gas enabled Patrick Mahomes to avoid the ignominy of a first Super Bowl shutout.",
+   "quoteProb": 0.0005950959877600813,
+   "supQuote": "If the game was all but over at 24-0 when Kendrick Lamar performed the half-time show, it was definitely done and dusted at 34-0 in the third quarter.Only the Eagles taking their foot off the gas enabled Patrick Mahomes to avoid the ignominy of a first Super Bowl shutout.",
+   "refQuote": "It's a combination that will not only stop them winning more Super Bowls but also puts his health at risk.The Chiefs have a huge commodity at quarterback, it's time they started protecting their star asset.Steve Spagnuolo's Chiefs defence was the only bright spot as they shackled Saquon Barkley.",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "End of a dynasty? What next for the Chiefs after Super Bowl blowout?",
+   "url": "https://www.bbc.com/sport/american-football/articles/cp3wrqnp5zdo",
+   "date": "Tue, 11 Feb 2025 00:33:00 GMT",
+   "words": 1113,
+   "maxSim": 0.5271517303149229,
+   "allSents": [
+    {
+     "text": "End of a dynasty? What next for the Chiefs after Super Bowl blowout?",
+     "entail": 0.0019530283660805677,
+     "contradict": 0.0014144238566093411,
+     "sim": 0.5271517303149229
+    },
+    {
+     "text": "It's a combination that will not only stop them winning more Super Bowls but also puts his health at risk.The Chiefs have a huge commodity at quarterback, it's time they started protecting their star asset.Steve Spagnuolo's Chiefs defence was the only bright spot as they shackled Saquon Barkley.",
+     "entail": 0.00035833563168577226,
+     "contradict": 0.02953495150570522,
+     "sim": 0.4148860635092265
+    },
+    {
+     "text": "These questions need answering.Mahomes was sacked and hit more times than any other season in his career, while the Chiefs now have the top two pressure rates allowed when not even being blitzed in Super Bowl history.That means the opposition can get to Mahomes without sending extra men so can still cover his receivers.",
+     "entail": 0.0009670641964740874,
+     "contradict": 0.005495401672556984,
+     "sim": 0.39528094179710566
+    },
+    {
+     "text": "If the game was all but over at 24-0 when Kendrick Lamar performed the half-time show, it was definitely done and dusted at 34-0 in the third quarter.Only the Eagles taking their foot off the gas enabled Patrick Mahomes to avoid the ignominy of a first Super Bowl shutout.",
+     "entail": 0.0022057991306384346,
+     "contradict": 0.06094017889970406,
+     "sim": 0.3944254591558135
+    },
+    {
+     "text": "Yes, the Eagles scored 40 points, but the Chiefs' defence had some short fields to guard after turnovers and spending so long out there, the unit did well considering.",
+     "entail": 0.0005525539904970514,
+     "contradict": 0.23725005560712353,
+     "sim": 0.3917824710277972
+    },
+    {
+     "text": "That would have been harsh on a team that came closer than any team before them to winning three in a row.So was it just a really bad day at the office or a sign that 'Chiefs Kingdom' is crumbling?",
+     "entail": 0.0013762424962507995,
+     "contradict": 0.2566884683486801,
+     "sim": 0.3566146619511084
+    }
+   ]
+  },
+  {
+   "support": 0.7534143986932456,
+   "refute": 0.5034779861711061,
+   "stance": "supports",
+   "quote": "Kansas City Chiefs defeat San Francisco 49ers in OT in Super Bowl LVIII, become first back-to-back NFL champions in 19 years",
+   "quoteProb": 0.9931786113307169,
+   "supQuote": "Kansas City Chiefs defeat San Francisco 49ers in OT in Super Bowl LVIII, become first back-to-back NFL champions in 19 years",
+   "refQuote": "In the 51st Super Bowl in 2017, the New England Patriots rallied from a 28-3 deficit and won by a touchdown.The 49ers scored on the first drive of overtime, settling for a 29-yard field goal with a quick pass rush from the Chiefs caused Purdy to overthrow his receiver on third and four at the Kansas City 9-yard line.Needing at least a field goal to extend the game, Mahomes worked his magic, mixing key completions with a big run for a first down.",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "KVOA 4",
+   "title": "Kansas City Chiefs defeat San Francisco 49ers in OT in Super Bowl LVIII, become first back-to-back NFL champions in 19 years",
+   "url": "https://www.kvoa.com/townnews/american_football/kansas-city-chiefs-defeat-san-francisco-49ers-in-ot-in-super-bowl-lviii-become-first/article_b8de0552-f62f-5a10-a94c-51b652005117.html",
+   "date": "Sun, 11 Feb 2024 05:00:00 GMT",
+   "words": 1322,
+   "maxSim": 0.8010263087599123,
+   "allSents": [
+    {
+     "text": "Kansas City Chiefs defeat San Francisco 49ers in OT in Super Bowl LVIII, become first back-to-back NFL champions in 19 years",
+     "entail": 0.9931786113307169,
+     "contradict": 0.0006389119626296746,
+     "sim": 0.8010263087599123
+    },
+    {
+     "text": "(CNN) — The Kansas City Chiefs on Sunday became the first team to win back-to-back Super Bowls in 19 years, downing the San Francisco 49ers 25-22 in overtime in Las Vegas.",
+     "entail": 0.0021563231165887624,
+     "contradict": 0.007613356611678807,
+     "sim": 0.7402743389000113
+    },
+    {
+     "text": "Led by quarterback Patrick Mahomes, the Chiefs have won Super Bowls in three of the past five seasons.The game was a rematch of the Super Bowl four years ago, when the Chiefs pulled away in the fourth quarter to win 31-20.",
+     "entail": 0.0017605389220050876,
+     "contradict": 0.006917811470663262,
+     "sim": 0.7218150341597267
+    },
+    {
+     "text": "BACK-TO-BACK LIKE IT'S A TRADITION‼️ pic.twitter.com/MnHNeXVDqH — Kansas City Chiefs (@Chiefs) February 12, 2024 Sunday’s contest began slowly – very slowly – with the first points not coming until Jake Moody booted a Super Bowl record 55-yard field goal 12 seconds into the second quarter.",
+     "entail": 0.003881877516197321,
+     "contradict": 0.014442910446612698,
+     "sim": 0.6917175310498377
+    },
+    {
+     "text": "When the rivals squared off in Super Bowl LIV back in 2020, Kansas City came back from a 10-point deficit in the fourth quarter to earn its first Super Bowl title since 1970.The epic comeback marked both Mahomes’ and head coach Andy Reid’s first Super Bowl titles.",
+     "entail": 0.02589211957681082,
+     "contradict": 0.6257993526826068,
+     "sim": 0.6547043514050406
+    },
+    {
+     "text": "It also marked the second-largest fourth-quarter comeback in Super Bowl history, proving that Mahomes and Co. are never to be underestimated.While the win kicked off the Mahomes era for Kansas City, the loss began an unfortunate trend for San Francisco.",
+     "entail": 0.0012318775432731332,
+     "contradict": 0.004160552310264196,
+     "sim": 0.6351460164005747
+    },
+    {
+     "text": "In the 51st Super Bowl in 2017, the New England Patriots rallied from a 28-3 deficit and won by a touchdown.The 49ers scored on the first drive of overtime, settling for a 29-yard field goal with a quick pass rush from the Chiefs caused Purdy to overthrow his receiver on third and four at the Kansas City 9-yard line.Needing at least a field goal to extend the game, Mahomes worked his magic, mixing key completions with a big run for a first down.",
+     "entail": 0.036632706395950454,
+     "contradict": 0.739926055213427,
+     "sim": 0.6260096631738684
+    }
+   ]
+  },
+  {
+   "support": 0.38956924831483475,
+   "refute": 0.04136619399080378,
+   "stance": "neutral",
+   "quote": "Chiefs regular season rankings Offense Defense Total 9th 2nd Passing 6th 4th Rushing 19th 18th Scoring 15th 2nd How they got here: For all their wobbles and hobbles throughout the regular season, the defending champions have turned it on at the right time and arrive into Super Bowl LVIII playing some of their best football.",
+   "quoteProb": 0.5082428909837874,
+   "supQuote": "Chiefs regular season rankings Offense Defense Total 9th 2nd Passing 6th 4th Rushing 19th 18th Scoring 15th 2nd How they got here: For all their wobbles and hobbles throughout the regular season, the defending champions have turned it on at the right time and arrive into Super Bowl LVIII playing some of their best football.",
+   "refQuote": "Please use Chrome browser for a more accessible video player Kansas City Chiefs' Patrick Mahomes and Travis Kelce broke Tom Brady and Rob Gronkowski's record for the most postseason touchdowns scored by a quarterback and a receiver The story of the Chiefs' 2023 season has been defense, orchestrated by Steve Spagnuolo through his tormenting disguised coverages and rotated down lineman to muddy the field read of opposing quarterbacks.",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "Super Bowl LVIII: Kansas City Chiefs and San Francisco 49ers meet again in rematch of Super Bowl LIV",
+   "url": "https://www.skysports.com/nfl/news/22923/13061538",
+   "date": "Tue, 10 Feb 2026 15:59:00 GMT",
+   "words": 3215,
+   "maxSim": 0.7591448909249523,
+   "allSents": [
+    {
+     "text": "Super Bowl LVIII: Kansas City Chiefs and San Francisco 49ers meet again in rematch of Super Bowl LIV",
+     "entail": 0.004946517046085115,
+     "contradict": 0.013949531722358289,
+     "sim": 0.7591448909249523
+    },
+    {
+     "text": "Image: The Chiefs and 49ers will meet at Super Bowl LVIII AFCKansas City Chiefs Please use Chrome browser for a more accessible video player As the countdown continues to Sunday's showdown, we take a look back at the Kansas City Chiefs' journey to Super Bowl LVIII.",
+     "entail": 0.005845036893227852,
+     "contradict": 0.018981911242871515,
+     "sim": 0.741469117909351
+    },
+    {
+     "text": "Please use Chrome browser for a more accessible video player Highlights from the Kansas City Chiefs against the Baltimore Ravens in the AFC Championship game Kansas City's road to the Super Bowl was complete when they stunned the No 1-seeded Baltimore Ravens with a 17-10 win in the AFC Championship Game.",
+     "entail": 0.0017500547404471762,
+     "contradict": 0.009661014242708014,
+     "sim": 0.6509957391471788
+    },
+    {
+     "text": "Please use Chrome browser for a more accessible video player Kansas City Chiefs' tight end Travis Kelce can't wait to get going in Super Bowl LVIII against the San Francisco 49ers Chiefs tight end Travis Kelce on 49ers tight end George Kittle: \"He's the best tight end in the league.",
+     "entail": 0.03603086788012765,
+     "contradict": 0.022118982523957123,
+     "sim": 0.6258847981918281
+    },
+    {
+     "text": "The 2023 NFL season reaches its climax on Sunday as the Kansas City Chiefs and San Francisco 49ers meet at Super Bowl LVIII in Las Vegas...Patrick Mahomes resumes his march towards the all-time greats in search of a second straight ring and third overall, while Brock Purdy, the famous last pick of the 2022 NFL Draft, finds himself one more win away from one of the greatest feats in sporting history.",
+     "entail": 0.01653196962076505,
+     "contradict": 0.0641150462816403,
+     "sim": 0.6093427065626906
+    },
+    {
+     "text": "Chiefs regular season rankings Offense Defense Total 9th 2nd Passing 6th 4th Rushing 19th 18th Scoring 15th 2nd How they got here: For all their wobbles and hobbles throughout the regular season, the defending champions have turned it on at the right time and arrive into Super Bowl LVIII playing some of their best football.",
+     "entail": 0.6007436633370187,
+     "contradict": 0.012580570595938539,
+     "sim": 0.5961080119533972
+    },
+    {
+     "text": "Please use Chrome browser for a more accessible video player Kansas City Chiefs' Patrick Mahomes and Travis Kelce broke Tom Brady and Rob Gronkowski's record for the most postseason touchdowns scored by a quarterback and a receiver The story of the Chiefs' 2023 season has been defense, orchestrated by Steve Spagnuolo through his tormenting disguised coverages and rotated down lineman to muddy the field read of opposing quarterbacks.",
+     "entail": 0.0004169877521547018,
+     "contradict": 0.07340046696608966,
+     "sim": 0.5902973561550188
+    }
+   ]
+  },
+  {
+   "support": 0.001375652916508567,
+   "refute": 0.6261234391908455,
+   "stance": "refutes",
+   "quote": "In addition to their Week 1 meeting, Goff was also at quarterback for the Rams when Los Angeles beat Kansas City 54-51 in a historic Monday Night Football in 2018.One of 12 NFL teams without a Super Bowl title, the Lions trying to lift the Vince Lombardi Trophy for the first time against a young NFL dynasty would be remarkable.",
+   "quoteProb": 0.6814586665096919,
+   "supQuote": "49ersA Super Bowl rematch between the Chiefs and 49efs could be in play on Feb.",
+   "refQuote": "In addition to their Week 1 meeting, Goff was also at quarterback for the Rams when Los Angeles beat Kansas City 54-51 in a historic Monday Night Football in 2018.One of 12 NFL teams without a Super Bowl title, the Lions trying to lift the Vince Lombardi Trophy for the first time against a young NFL dynasty would be remarkable.",
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "theScore",
+   "title": "Ranking the 4 potential Super Bowl LVIII matchups",
+   "url": "https://www.thescore.com/nfl/news/2800383/ranking-the-4-potential-super-bowl-lviii-matchups",
+   "date": "Sat, 20 Jan 2024 16:00:00 GMT",
+   "words": 1108,
+   "maxSim": 0.6384797302845236,
+   "allSents": [
+    {
+     "text": "Meanwhile, Kansas City rosters all-time greats Patrick Mahomes and Travis Kelce, who have won two Super Bowl titles along with coach Andy Reid.",
+     "entail": 0.0006093911270629062,
+     "contradict": 0.001682348194769499,
+     "sim": 0.6384797302845236
+    },
+    {
+     "text": "In addition to their Week 1 meeting, Goff was also at quarterback for the Rams when Los Angeles beat Kansas City 54-51 in a historic Monday Night Football in 2018.One of 12 NFL teams without a Super Bowl title, the Lions trying to lift the Vince Lombardi Trophy for the first time against a young NFL dynasty would be remarkable.",
+     "entail": 0.0006719961728787959,
+     "contradict": 0.9824910241305425,
+     "sim": 0.6280808831142504
+    },
+    {
+     "text": "Since the 2019 season, the Chiefs have played three Super Bowls, winning two of them.1.",
+     "entail": 0.0015660494687349926,
+     "contradict": 0.0057954536780142315,
+     "sim": 0.6018526636759401
+    },
+    {
+     "text": "The Chiefs hosted the Lions in the season opener back in September, but Detroit showed that its year would be special by shocking the reigning Super Bowl champs 21-20 in a thriller at Arrowhead Stadium.",
+     "entail": 0.0007583681019836607,
+     "contradict": 0.9630344628772415,
+     "sim": 0.5633337356981868
+    },
+    {
+     "text": "49ersA Super Bowl rematch between the Chiefs and 49efs could be in play on Feb.",
+     "entail": 0.002132736148444701,
+     "contradict": 0.016930909829343577,
+     "sim": 0.5271257480812134
+    },
+    {
+     "text": "MediaNews Group/The Mercury News via Getty Images / MediaNews Group / GettyJimmy Garoppolo, Shanahan, and Co. had a 10-point fourth-quarter lead over the Chiefs in the 2020 Super Bowl but weren't able to hold on.",
+     "entail": 0.0006206780394449089,
+     "contradict": 0.9782358160832909,
+     "sim": 0.4918749449612024
+    },
+    {
+     "text": "LionsNo matter the contestants, Super Bowl LVIII will be epic, evidenced by the fact that a potential meeting between two of football's hottest offenses ranks fourth on this list.Looking for their first Super Bowl title, the Lions made history this season by winning their first-ever NFC North title, hosting a playoff game for the first time since 1994, and clinching their first NFC championship appearance in 31 years.",
+     "entail": 0.00024072423467572804,
+     "contradict": 0.9869797381975297,
+     "sim": 0.4803432958946765
+    }
+   ]
+  },
+  {
+   "support": 0.0006411735731124392,
+   "refute": 0.001340762249143159,
+   "stance": "neutral",
+   "quote": "Chiefs signed Super Bowl champion, cut rookie RB before tilt vs.",
+   "quoteProb": 0.0017876829988575451,
+   "supQuote": "Chiefs signed Super Bowl champion, cut rookie RB before tilt vs.",
+   "refQuote": "Chiefs signed Super Bowl champion, cut rookie RB before tilt vs.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Chiefs Wire on MSN",
+   "title": "Chiefs signed Super Bowl champion, cut rookie RB before tilt vs. Bills",
+   "url": "https://www.msn.com/en-us/sports/football/chiefs-signed-super-bowl-champion-cut-rookie-rb-before-tilt-vs-bills/ar-AA2ieiww",
+   "date": "Wed, 25 Nov 2026 15:06:51 GMT",
+   "words": 0,
+   "maxSim": 0.5017871012280165,
+   "allSents": [
+    {
+     "text": "Chiefs signed Super Bowl champion, cut rookie RB before tilt vs.",
+     "entail": 0.0014514649937888407,
+     "contradict": 0.006557328620341784,
+     "sim": 0.5017871012280165
+    },
+    {
+     "text": "The Kansas City Chiefs signed veteran LB Cole Christiansen and cut rookie RB EJ Smith before their Thanksgiving Day matchup against the Buffalo Bills ...",
+     "entail": 0.00019261803377890397,
+     "contradict": 0.988000522973158,
+     "sim": 0.3985487240900302
+    }
+   ]
+  },
+  {
+   "support": 0.0000497406111484428,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Bills news: Final thoughts on Buffalo’s 13-10 win over Kansas City.",
+   "quoteProb": 0.0000663208148645904,
+   "supQuote": "Bills news: Final thoughts on Buffalo’s 13-10 win over Kansas City.",
+   "refQuote": "Bills news: Final thoughts on Buffalo’s 13-10 win over Kansas City.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "Bills news: Final thoughts on Buffalo’s 13-10 win over Kansas City",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-news-final-thoughts-buffalo-142705405.html",
+   "date": "Sat, 28 Nov 2026 06:27:00 GMT",
+   "words": 0,
+   "maxSim": 0.3770523893371208,
+   "allSents": [
+    {
+     "text": "Bills news: Final thoughts on Buffalo’s 13-10 win over Kansas City.",
+     "entail": 0.00030125328237451377,
+     "contradict": 0.9721414062680459,
+     "sim": 0.3770523893371208
+    }
+   ]
+  },
+  {
+   "support": 0.0005449868241570995,
+   "refute": 0.43445763120078795,
+   "stance": "neutral",
+   "quote": "Bills stun Kansas City Chiefs on a night when their defense deserved better",
+   "quoteProb": 0.4357617725301794,
+   "supQuote": "1 seed.Critical stat: Outgained the Bills and lostThe Chiefs actually outgained the Bills, 241-230.",
+   "refQuote": "Bills stun Kansas City Chiefs on a night when their defense deserved better",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Kansas City Star",
+   "title": "Bills stun Kansas City Chiefs on a night when their defense deserved better",
+   "url": "https://www.kansascity.com/sports/nfl/kansas-city-chiefs/article318272470.html",
+   "date": "Thu, 26 Nov 2026 14:46:00 GMT",
+   "words": 852,
+   "maxSim": 0.5530157497250368,
+   "allSents": [
+    {
+     "text": "Bills stun Kansas City Chiefs on a night when their defense deserved better",
+     "entail": 0.00019736264593103693,
+     "contradict": 0.9828049086614857,
+     "sim": 0.5530157497250368
+    },
+    {
+     "text": "ORCHARD PARK, N.Y.The Buffalo Bills defeated the Kansas City Chiefs 13-10 on a 57-yard walk-off field goal by Tyler Bass.",
+     "entail": 0.00022802670483229029,
+     "contradict": 0.9868031990199548,
+     "sim": 0.5508909033655982
+    },
+    {
+     "text": "Only once, against Seattle, have the Chiefs played a game without a special teams penalty.And finally, how was it apparent to so many outside the building a month ago that Butker was untenable, yet the Chiefs continued to stick with him?That decision alone is likely to ultimately cost Kansas City its chance at the AFC’s No.",
+     "entail": 0.0009782036614514834,
+     "contradict": 0.18959863771897892,
+     "sim": 0.48905245273446935
+    },
+    {
+     "text": "A pass to Josh Downs outside the numbers brought the Chiefs to the goal line, and Johnson capped the drive with a touchdown that gave Kansas City a 10-7 lead.After two benchings by coach’s decision earlier this season, left guard Kingsley Suamataia did himself no favors with head coach Andy Reid, committing three penalties on the night.",
+     "entail": 0.00047887026538556417,
+     "contradict": 0.7066682771393535,
+     "sim": 0.47086980717216514
+    },
+    {
+     "text": "Steve Spagnuolo’s unit performed admirably, holding Cook to 3.7 yards per carry, but the volume amounted to 71 yards and a touchdown.Regardless, Kansas City’s defense kept the Chiefs in the game well into the third quarter as the offense and special teams struggled with sloppy play.Some of the problems that have plagued Kansas City — third-and-short failures, penalties and snap issues — reared their ugly heads early in the game.",
+     "entail": 0.0005319129082732726,
+     "contradict": 0.2370765816703445,
+     "sim": 0.4591699750949699
+    },
+    {
+     "text": "Pete SweeneyThe Kansas City Star Pete Sweeney is The Star’s Kansas City Chiefs insider and beat writer.",
+     "entail": 0.000982837743052612,
+     "contradict": 0.43306224296624274,
+     "sim": 0.4253476144106179
+    },
+    {
+     "text": "1 seed.Critical stat: Outgained the Bills and lostThe Chiefs actually outgained the Bills, 241-230.",
+     "entail": 0.001860033221650815,
+     "contradict": 0.22681169916463287,
+     "sim": 0.40359129532745075
+    }
+   ]
+  },
+  {
+   "support": 0.00007767177915492501,
+   "refute": 0.15883999903926768,
+   "stance": "neutral",
+   "quote": "NFL Faces Criticism Over Controversial Late-Game Clock Decision In Kansas City Chiefs’ Loss To Buffalo Bills",
+   "quoteProb": 0.21178666538569024,
+   "supQuote": "NFL Faces Criticism Over Controversial Late-Game Clock Decision In Kansas City Chiefs’ Loss To Buffalo Bills",
+   "refQuote": "NFL Faces Criticism Over Controversial Late-Game Clock Decision In Kansas City Chiefs’ Loss To Buffalo Bills",
+   "read": true,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV Sports",
+   "title": "NFL Faces Criticism Over Controversial Late-Game Clock Decision In Kansas City Chiefs’ Loss To Buffalo Bills",
+   "url": "https://sports.ndtv.com/us/nfl/nfl-faces-criticism-over-controversial-late-game-clock-decision-in-kansas-city-chiefs-loss-to-buffalo-bills-12383848",
+   "date": "Fri, 27 Nov 2026 00:09:00 GMT",
+   "words": 44,
+   "maxSim": 0.48382485971564543,
+   "allSents": [
+    {
+     "text": "NFL Faces Criticism Over Controversial Late-Game Clock Decision In Kansas City Chiefs’ Loss To Buffalo Bills",
+     "entail": 0.00019718132970898358,
+     "contradict": 0.995474175717341,
+     "sim": 0.48382485971564543
+    }
+   ]
+  },
+  {
+   "support": 0.00022026211150784195,
+   "refute": 0.07018063883234718,
+   "stance": "neutral",
+   "quote": "Kansas City Chiefs head coach Andy Reid revealed a major decision on Harrison Butker ahead of their \"TNF\" game against the Rams.",
+   "quoteProb": 0.09357418510979623,
+   "supQuote": "Kansas City Chiefs head coach Andy Reid revealed a major decision on Harrison Butker ahead of their \"TNF\" game against the Rams.",
+   "refQuote": "Kansas City Chiefs head coach Andy Reid revealed a major decision on Harrison Butker ahead of their \"TNF\" game against the Rams.",
+   "read": false,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Newsweek on MSN",
+   "title": "Chiefs make Harrison Butker decision ahead of 'TNF' clash vs Rams",
+   "url": "https://www.msn.com/en-us/sports/football/chiefs-make-harrison-butker-decision-ahead-of-tnf-clash-vs-rams/ar-AA2iu9Rb",
+   "date": "Sun, 29 Nov 2026 12:35:00 GMT",
+   "words": 0,
+   "maxSim": 0.4504419489606436,
+   "allSents": [
+    {
+     "text": "Kansas City Chiefs head coach Andy Reid revealed a major decision on Harrison Butker ahead of their \"TNF\" game against the Rams.",
+     "entail": 0.0005689326472910533,
+     "contradict": 0.9221569738925597,
+     "sim": 0.4504419489606436
+    },
+    {
+     "text": "Chiefs make Harrison Butker decision ahead of 'TNF' clash vs Rams.",
+     "entail": 0.0007334348139616846,
+     "contradict": 0.966549856720222,
+     "sim": 0.37034428455186547
+    }
+   ]
+  },
+  {
+   "support": 0.0005694841625259008,
+   "refute": 0.351859695942914,
+   "stance": "neutral",
+   "quote": "Both teams had possessions from that point.But the Bills won it on special teams, blocking the Chiefs’ punt from their own end zone and kicking a 57-yard field goal as time expired.",
+   "quoteProb": 0.37179168988164357,
+   "supQuote": "That’s where the Kansas City Chiefs took on the host Buffalo Bills Thursday in a persistent, cold rain that at times verged on wintry mix.The action was intense throughout this Week 12 NFL game and deserves more than a cliche for an intro.",
+   "refQuote": "Both teams had possessions from that point.But the Bills won it on special teams, blocking the Chiefs’ punt from their own end zone and kicking a 57-yard field goal as time expired.",
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Kansas City Star",
+   "title": "See photos from the Kansas City Chiefs’ wet Thanksgiving loss at Buffalo Bills",
+   "url": "https://www.kansascity.com/sports/nfl/kansas-city-chiefs/article318274105.html",
+   "date": "Thu, 26 Nov 2026 14:32:00 GMT",
+   "words": 1589,
+   "maxSim": 0.5884399466325909,
+   "allSents": [
+    {
+     "text": "Final score: Bills 13, Chiefs 10.Kansas City is 8-3, Buffalo 10-1.",
+     "entail": 0.0003957824721775451,
+     "contradict": 0.09837819918037749,
+     "sim": 0.5884399466325909
+    },
+    {
+     "text": "Both teams had possessions from that point.But the Bills won it on special teams, blocking the Chiefs’ punt from their own end zone and kicking a 57-yard field goal as time expired.",
+     "entail": 0.00017799035689212484,
+     "contradict": 0.9942153672893458,
+     "sim": 0.5321864644564807
+    },
+    {
+     "text": "The Chiefs pulled ahead in the second half and the game was tied 10-10 with under 2 minutes to play.",
+     "entail": 0.0009084355812076812,
+     "contradict": 0.27196106062209446,
+     "sim": 0.5189450476260127
+    },
+    {
+     "text": "Mark Konezny IMAGN IMAGES via Reuters Connect Kansas City Chiefs quarterback Patrick Mahomes (15) fumbles a fourth-quarter snap against the Buffalo Bills during a Week 12 NFL game at New Highmark Stadium in Orchard Park, New York on Thursday, Nov.",
+     "entail": 0.00040023636233392317,
+     "contradict": 0.984817407952984,
+     "sim": 0.5089699080564999
+    },
+    {
+     "text": "Gregory Fisher IMAGN IMAGES via Reuters Connect Kansas City Chiefs quarterback Patrick Mahomes (15) passes the ball against the Buffalo Bills during a Week 12 NFL game at New Highmark Stadium in Orchard Park, New York on Thursday, Nov 26, 2026.",
+     "entail": 0.000595974239832861,
+     "contradict": 0.9436475037610961,
+     "sim": 0.5064660991905481
+    },
+    {
+     "text": "That’s where the Kansas City Chiefs took on the host Buffalo Bills Thursday in a persistent, cold rain that at times verged on wintry mix.The action was intense throughout this Week 12 NFL game and deserves more than a cliche for an intro.",
+     "entail": 0.000999117056874044,
+     "contradict": 0.46118469696176967,
+     "sim": 0.49963638622276635
+    },
+    {
+     "text": "Gregory Fisher IMAGN IMAGES via Reuters Connect Kansas City Chiefs running back Emmett Johnson (10) scores a touchdown against the Buffalo Bills during a Week 12 NFL game at New Highmark Stadium in Orchard Park, New York on Thursday, Nov.",
+     "entail": 0.000703478179940704,
+     "contradict": 0.9736603381661146,
+     "sim": 0.4951140750081105
+    }
+   ]
+  },
+  {
+   "support": 0.0002485896283191465,
+   "refute": 0.26263894466339516,
+   "stance": "neutral",
+   "quote": "Buffalo Bills outlast Kansas City Chiefs in defensive struggle to maintain top seed status in AFC.",
+   "quoteProb": 0.30522380396435167,
+   "supQuote": "Buffalo Bills outlast Kansas City Chiefs in defensive struggle to maintain top seed status in AFC.",
+   "refQuote": "Buffalo Bills outlast Kansas City Chiefs in defensive struggle to maintain top seed status in AFC.",
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Fox News on MSN",
+   "title": "Buffalo Bills outlast Kansas City Chiefs in defensive struggle to maintain top seed status in AFC",
+   "url": "https://www.msn.com/en-us/news/other/buffalo-bills-outlast-kansas-city-chiefs-in-defensive-struggle-to-maintain-top-seed-status-in-afc/ar-AA2ik0FL",
+   "date": "Thu, 26 Nov 2026 21:02:40 GMT",
+   "words": 0,
+   "maxSim": 0.5251839755050735,
+   "allSents": [
+    {
+     "text": "Buffalo Bills outlast Kansas City Chiefs in defensive struggle to maintain top seed status in AFC.",
+     "entail": 0.0004733441754056937,
+     "contradict": 0.8705426919796241,
+     "sim": 0.5251839755050735
+    },
+    {
+     "text": "The Bills defense held Patrick Mahomes in check twice late, setting up a game-winning field goal to outlast the Kansas City Chiefs 13-10 on Thanksgiving.",
+     "entail": 0.00017563740415868381,
+     "contradict": 0.9898056770928901,
+     "sim": 0.46088207510286905
+    }
+   ]
+  },
+  {
+   "support": 0.0004607541993700891,
+   "refute": 0.20536799040541084,
+   "stance": "neutral",
+   "quote": "Kansas City Chiefs at Buffalo Bills odds, picks and predictions.",
+   "quoteProb": 0.24038079700740167,
+   "supQuote": "Kansas City Chiefs at Buffalo Bills odds, picks and predictions.",
+   "refQuote": "Kansas City Chiefs at Buffalo Bills odds, picks and predictions.",
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Detroit Free Press",
+   "title": "Kansas City Chiefs at Buffalo Bills odds, picks and predictions",
+   "url": "https://www.freep.com/story/sports/nfl/2026/11/25/chiefs-at-bills-odds-picks-and-predictions/92952727007/",
+   "date": "Thu, 26 Nov 2026 07:01:30 GMT",
+   "words": 0,
+   "maxSim": 0.5149143434594915,
+   "allSents": [
+    {
+     "text": "Kansas City Chiefs at Buffalo Bills odds, picks and predictions.",
+     "entail": 0.0009208581024778144,
+     "contradict": 0.7597823097517198,
+     "sim": 0.5149143434594915
+    },
+    {
+     "text": "Take a look at our staff predictions for the Kansas City Chiefs' matchup against the Buffalo Bills on Thanksgiving Day in Week 12.",
+     "entail": 0.00034155384727596876,
+     "contradict": 0.9930269848427542,
+     "sim": 0.4503102248370397
+    }
+   ]
+  },
+  {
+   "support": 0.0008003050580884342,
+   "refute": 0.7353398461436912,
+   "stance": "refutes",
+   "quote": "Who won the Seattle Seahawks vs Kansas City Chiefs? Highlights and results of the SNF",
+   "quoteProb": 0.8195425856259665,
+   "supQuote": "Game information Kansas City Chiefs (5-0) vs.",
+   "refQuote": "Who won the Seattle Seahawks vs Kansas City Chiefs? Highlights and results of the SNF",
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Marca",
+   "title": "Who won the Seattle Seahawks vs Kansas City Chiefs? Highlights and results of the SNF",
+   "url": "https://www.marca.com/en/nfl/seattle-seahawks-kansas-city-chiefs/2026/10/26/08_0801_20261026_9959_9953-live.html",
+   "date": "Mon, 16 Nov 2026 02:50:00 GMT",
+   "words": 683,
+   "maxSim": 0.6712286994986651,
+   "allSents": [
+    {
+     "text": "Who won the Seattle Seahawks vs Kansas City Chiefs? Highlights and results of the SNF",
+     "entail": 0.00037115904599574484,
+     "contradict": 0.9786412785578116,
+     "sim": 0.6712286994986651
+    },
+    {
+     "text": "Game information Kansas City Chiefs (5-0) vs.",
+     "entail": 0.0010538149213648882,
+     "contradict": 0.7491455104823893,
+     "sim": 0.6133128962033124
+    },
+    {
+     "text": "The defeat marked the third loss of the season for the defending Super Bowl champions.",
+     "entail": 0.000588628398964176,
+     "contradict": 0.014745161245099933,
+     "sim": 0.45404331697989386
+    },
+    {
+     "text": "Running back Zach Charbonnet could make his season debut Sunday when the Seahawks host the undefeated Kansas City Chiefs.",
+     "entail": 0.0004801606443165968,
+     "contradict": 0.013433742699453475,
+     "sim": 0.37799644286673906
+    }
+   ]
+  },
+  {
+   "support": 0.0009290515651865262,
+   "refute": 0.2973149551250566,
+   "stance": "neutral",
+   "quote": "Please use Chrome browser for a more accessible video player Highlights of the Buffalo Bills against the Los Angeles Rams from Week 5 of the NFL season Kansas City's wake-up call was in Week Seven when they suffered a 20-3 loss to the Super Bowl champion Seattle Seahawks.",
+   "quoteProb": 0.3400564903497809,
+   "supQuote": "Please use Chrome browser for a more accessible video player Highlights of the Buffalo Bills' clash with the Kansas City Chiefs in the Divisional playoff While it will be the two quarterbacks who take centre stage, defining factors lie elsewhere.",
+   "refQuote": "Please use Chrome browser for a more accessible video player Highlights of the Buffalo Bills against the Los Angeles Rams from Week 5 of the NFL season Kansas City's wake-up call was in Week Seven when they suffered a 20-3 loss to the Super Bowl champion Seattle Seahawks.",
+   "read": true,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "Patrick Mahomes vs Josh Allen: Who will win the NFL's biggest game of the season? Kansas City Chiefs and Buffalo Bills headline blockbuster Thanksgiving",
+   "url": "https://www.skysports.com/nfl/news/13615561/patrick-mahomes-vs-josh-allen-who-will-win-the-nfls-biggest-game-of-the-season-kansas-city-chiefs-and-buffalo-bills-headline-blockbuster-thanksgiving",
+   "date": "Wed, 25 Nov 2026 02:51:00 GMT",
+   "words": 2007,
+   "maxSim": 0.5335935581196023,
+   "allSents": [
+    {
+     "text": "Two generational quarterbacks, dictating one another's story, time and time again, although Allen would prefer if the outcome had been a little more even by now.Mahomes, the driver of a Chiefs dynasty and so often the AFC's Super Bowl gateway; and Allen, the starved nearly man banging down on the Championship door only to see dominant talent blunted by his Kansas City counterpart.",
+     "entail": 0.0005847648041925025,
+     "contradict": 0.007504727589316926,
+     "sim": 0.5335935581196023
+    },
+    {
+     "text": "Please use Chrome browser for a more accessible video player Highlights of the Buffalo Bills against the Los Angeles Rams from Week 5 of the NFL season Kansas City's wake-up call was in Week Seven when they suffered a 20-3 loss to the Super Bowl champion Seattle Seahawks.",
+     "entail": 0.0005391924903620554,
+     "contradict": 0.9899978213571801,
+     "sim": 0.5230476480898514
+    },
+    {
+     "text": "Patrick Mahomes vs Josh Allen: Who will win the NFL's biggest game of the season? Kansas City Chiefs and Buffalo Bills headline blockbuster Thanksgiving",
+     "entail": 0.0011938675792382857,
+     "contradict": 0.47516336450524677,
+     "sim": 0.5051334738701276
+    },
+    {
+     "text": "Please use Chrome browser for a more accessible video player Highlights of the Buffalo Bills' clash with the Kansas City Chiefs in the Divisional playoff While it will be the two quarterbacks who take centre stage, defining factors lie elsewhere.",
+     "entail": 0.001883513319102981,
+     "contradict": 0.7588869268183159,
+     "sim": 0.4868440884176802
+    },
+    {
+     "text": "Kansas City would win the toss and then the game as Mahomes returned to Kelce for the deciding touchdown.",
+     "entail": 0.0004955298721971721,
+     "contradict": 0.012700681899596533,
+     "sim": 0.47194774394175987
+    },
+    {
+     "text": "It has become an era-defining rivalry in the NFL, and now the Kansas City Chiefs and Buffalo Bills will meet yet again in the biggest game of the regular season on one of football's most-watched stages.Patrick Mahomes and Josh Allen will face off for the 11th time when they headline the NFL's Thanksgiving schedule on Thursday night, live on Sky Sports from 1.20am in the early hours of Friday.",
+     "entail": 0.000423462963466255,
+     "contradict": 0.009837947297859596,
+     "sim": 0.4674105447518849
+    },
+    {
+     "text": "Five of their last six match-ups have also been decided by one score, their most recent seeing the Bills win 28-21 in November 2025.Mahomes and the Chiefs defeated Allen's Bills in the postseason four times from 2020-2024, including two AFC Championship Games and two Divisional Round match-ups.",
+     "entail": 0.0006056670932788633,
+     "contradict": 0.8526567405274464,
+     "sim": 0.4445310907049421
+    }
+   ]
+  },
+  {
+   "support": 0.00013784365768238494,
+   "refute": 0.0002549538779455936,
+   "stance": "neutral",
+   "quote": "List of championships, appearances, last Super Bowl win.",
+   "quoteProb": 0.0003399385039274581,
+   "supQuote": "List of championships, appearances, last Super Bowl win.",
+   "refQuote": "List of championships, appearances, last Super Bowl win.",
+   "read": false,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "DAZN",
+   "title": "How many Super Bowls have the Kansas City Chiefs won? List of championships, appearances, last Super Bowl win",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNMk1FbEd6VUNiUFoxSlZYbkJ0WTF5X2o0aGRtQXZGaVdES3M2Q2tPZEZ1dEdxd2JyMmE4MTljUkFwUU15OW1zeG1TWGpaanY5NC1YX19lSFp2T1M4LXhnZ2s5bzZXZk9Fd0I2VnNkX3pwMWtFbWVna3V0N044NjNFRU1SdS16aTJrR1Z2YlhQQWdleUNvYUo1aWJ2UDZOQUc4dl80NDNxNEpYaDFiSHNqZlNJVS1jODhlVVcwN2dqaFI0UXpiSUowc2FOY1FLd3p5ZmxqdWh5am80VUx4dFl0LW9VNEdnb1h2OTFQZmJ0ZmQwbndBcW9HbEc2VE1OcExwMld1UnI1M0RENmdjNUlR?oc=5",
+   "date": "Mon, 15 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7808360261395053,
+   "allSents": [
+    {
+     "text": "How many Super Bowls have the Kansas City Chiefs won?",
+     "entail": 0.0007326127282571315,
+     "contradict": 0.0033904636295025285,
+     "sim": 0.7808360261395053
+    },
+    {
+     "text": "List of championships, appearances, last Super Bowl win.",
+     "entail": 0.00037980618791143235,
+     "contradict": 0.0020657391581215914,
+     "sim": 0.4693680679757123
+    }
+   ]
+  },
+  {
+   "support": 0.000769254925765736,
+   "refute": 0.6685011621831829,
+   "stance": "refutes",
+   "quote": "Who will win the 2026 Super Bowl after Kansas City Chiefs failure leaves NFL door wide open?.",
+   "quoteProb": 0.8913348829109106,
+   "supQuote": "Who will win the 2026 Super Bowl after Kansas City Chiefs failure leaves NFL door wide open?.",
+   "refQuote": "Who will win the 2026 Super Bowl after Kansas City Chiefs failure leaves NFL door wide open?.",
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "talkSPORT",
+   "title": "Who will win the 2026 Super Bowl after Kansas City Chiefs failure leaves NFL door wide open?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjc0VHF3QUF1NUlTcmlsTmRJLXp0QThOT0ZzMEJhaVBvcXRhNlFCLWlYd25CMWplQ1B2Zm1MejhaRUtScEZ6cUlvb3lpd202NlVzOF8xaGFMbXh3cF81Qmt1M2IxWml5cTAzcHlvZ0pjaFBjOWhYNXYzSXpKTU1laE9zSEF3SGZxak9MMi1RY3NVeUls?oc=5",
+   "date": "Fri, 09 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6974508893035971,
+   "allSents": [
+    {
+     "text": "Who will win the 2026 Super Bowl after Kansas City Chiefs failure leaves NFL door wide open?.",
+     "entail": 0.0010256732343543148,
+     "contradict": 0.963775843517566,
+     "sim": 0.6974508893035971
+    }
+   ]
+  },
+  {
+   "support": 0.0007556927194651668,
+   "refute": 0.5394519556124562,
+   "stance": "refutes",
+   "quote": "Nick Wright says Kansas City Chiefs ‘legend’ could cost them the Super Bowl",
+   "quoteProb": 0.6198009648010824,
+   "supQuote": "Kansas City Chiefs warned Harrison Butker could cost them the Super Bowl Across his eight games this season, Butker has only ended two of those games having made 100 per cent of his attempted field goals.",
+   "refQuote": "Nick Wright says Kansas City Chiefs ‘legend’ could cost them the Super Bowl",
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Yardbarker",
+   "title": "Nick Wright says Kansas City Chiefs ‘legend’ could cost them the Super Bowl",
+   "url": "https://www.yardbarker.com/nfl/articles/nick_wright_says_kansas_city_chiefs_legend_could_cost_them_the_super_bowl/s1_17664_44546433",
+   "date": "Wed, 11 Nov 2026 08:00:00 GMT",
+   "words": 403,
+   "maxSim": 0.628418569705517,
+   "allSents": [
+    {
+     "text": "Nick Wright says Kansas City Chiefs ‘legend’ could cost them the Super Bowl",
+     "entail": 0.0005431801894715093,
+     "contradict": 0.8921483805548,
+     "sim": 0.628418569705517
+    },
+    {
+     "text": "The Kansas City Chiefs got back to winning ways at the weekend against the New York Jets following back-to-back defeats.",
+     "entail": 0.00048358763804399617,
+     "contradict": 0.49495827033184536,
+     "sim": 0.6008667190346236
+    },
+    {
+     "text": "Kansas City Chiefs warned Harrison Butker could cost them the Super Bowl Across his eight games this season, Butker has only ended two of those games having made 100 per cent of his attempted field goals.",
+     "entail": 0.0009471648373656646,
+     "contradict": 0.07986615172444606,
+     "sim": 0.589952085081189
+    },
+    {
+     "text": "Followed up with a loss on the road to the Denver Broncos, and things were suddenly looking a bit concerning for the Chiefs.",
+     "entail": 0.0001837447841711957,
+     "contradict": 0.9932577038384282,
+     "sim": 0.45091074486292
+    },
+    {
+     "text": "However, there is one player still on the roster that Nick Wright feels could cost the Chiefs an opportunity to win the Super Bowl.",
+     "entail": 0.001610784860844606,
+     "contradict": 0.14618525569109747,
+     "sim": 0.44531583603239205
+    },
+    {
+     "text": "It had been a sensational start to the season for Andy Reid’s team before they landed in Seattle and were sent back to Kansas City on the end of a humiliating defeat.",
+     "entail": 0.0001784376823094636,
+     "contradict": 0.9845891443207366,
+     "sim": 0.37183174433257693
+    },
+    {
+     "text": "Listen, Harrison Butker, the football player, is a legitimate Chiefs legend.",
+     "entail": 0.0002413286979821084,
+     "contradict": 0.002304310454932105,
+     "sim": 0.36932279802615314
+    }
+   ]
+  },
+  {
+   "support": 0.7451657010808291,
+   "refute": 0.0012946132631019578,
+   "stance": "supports",
+   "quote": "Kansas City Chiefs win Super Bowl LVIII: Patrick Mahomes throws game-winning TD to beat San Francisco 49ers in overtime thriller.",
+   "quoteProb": 0.9934506506552926,
+   "supQuote": "Kansas City Chiefs win Super Bowl LVIII: Patrick Mahomes throws game-winning TD to beat San Francisco 49ers in overtime thriller.",
+   "refQuote": "Patrick Mahomes threw a walk-off touchdown to Mecole Hardman in overtime as the Kansas City Chiefs shattered the hearts of Kyle Shanahan, Brock Purdy and the San Francisco 49ers with a 25-22 victory ...",
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "Kansas City Chiefs win Super Bowl LVIII: Patrick Mahomes throws game-winning TD to beat San Francisco 49ers in overtime thriller",
+   "url": "https://www.skysports.com/nfl/news/13064695/mahomes-leads-chiefs-to-super-bowl-glory-over-49ers-in-overtime-epic",
+   "date": "Fri, 06 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.8339115828747637,
+   "allSents": [
+    {
+     "text": "Kansas City Chiefs win Super Bowl LVIII: Patrick Mahomes throws game-winning TD to beat San Francisco 49ers in overtime thriller.",
+     "entail": 0.9934506506552926,
+     "contradict": 0.0004862564108146929,
+     "sim": 0.8339115828747637
+    },
+    {
+     "text": "Patrick Mahomes threw a walk-off touchdown to Mecole Hardman in overtime as the Kansas City Chiefs shattered the hearts of Kyle Shanahan, Brock Purdy and the San Francisco 49ers with a 25-22 victory ...",
+     "entail": 0.0004605204669515319,
+     "contradict": 0.004036270683520602,
+     "sim": 0.5362507921173515
+    }
+   ]
+  },
+  {
+   "support": 0.002945085937851485,
+   "refute": 0.025943984519245632,
+   "stance": "neutral",
+   "quote": "At 5-0, Kansas City is the AFC’s only unbeaten team and heads to Seattle next to face Walker’s former club.For a fan base that spent most of September wondering where the pass rush went, the second half against Los Angeles looked a lot more like the defense Chiefs Kingdom expects from a team back in Super Bowl contention.",
+   "quoteProb": 0.027503781681034112,
+   "supQuote": "The Chiefs Were Flirting With an Unwanted Bit of Super Bowl-Era History Until the Third Quarter",
+   "refQuote": "At 5-0, Kansas City is the AFC’s only unbeaten team and heads to Seattle next to face Walker’s former club.For a fan base that spent most of September wondering where the pass rush went, the second half against Los Angeles looked a lot more like the defense Chiefs Kingdom expects from a team back in Super Bowl contention.",
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL",
+   "title": "The Chiefs Were Flirting With an Unwanted Bit of Super Bowl-Era History Until the Third Quarter",
+   "url": "https://www.aol.com/articles/chiefs-were-flirting-unwanted-bit-140000000.html",
+   "date": "Tue, 09 Dec 2025 08:00:00 GMT",
+   "words": 434,
+   "maxSim": 0.6218818618709951,
+   "allSents": [
+    {
+     "text": "At 5-0, Kansas City is the AFC’s only unbeaten team and heads to Seattle next to face Walker’s former club.For a fan base that spent most of September wondering where the pass rush went, the second half against Los Angeles looked a lot more like the defense Chiefs Kingdom expects from a team back in Super Bowl contention.",
+     "entail": 0.0013615227425811277,
+     "contradict": 0.040871103663501995,
+     "sim": 0.6218818618709951
+    },
+    {
+     "text": "Getting to the quarterback was the one fix the Chiefs needed heading into the Chargers game.That streak lasted into the third quarter Sunday, when, with under four minutes left in the period, defensive end Ashton Gillotte brought Justin Herbert to the turf, and Kansas City finished with four sacks in a 22-6 win over the Chargers.",
+     "entail": 0.0002720308034490134,
+     "contradict": 0.019834718112471464,
+     "sim": 0.5773759984427675
+    },
+    {
+     "text": "The Chiefs Were Flirting With an Unwanted Bit of Super Bowl-Era History Until the Third Quarter",
+     "entail": 0.004574647102621029,
+     "contradict": 0.04295892986417924,
+     "sim": 0.5684994605390163
+    },
+    {
+     "text": "Nishant GuptaMon, October 19, 2026 at 2:00 PM UTCKansas City has been winning all season, but the Chiefs were carrying around a stat nobody at Arrowhead Stadium wanted attached to an undefeated record.",
+     "entail": 0.000526341586505592,
+     "contradict": 0.04268623268144948,
+     "sim": 0.504694076670039
+    },
+    {
+     "text": "Four sacks in one half ended the talk about history, and Steve Spagnuolo’s group now has a better answer for the next quarterback it sees.Latest on the Kansas City ChiefsThis story was originally published by Athlon on Oct 19, 2026, where it first appeared in the NFL section.",
+     "entail": 0.0005950099894888222,
+     "contradict": 0.08489744800443381,
+     "sim": 0.4868730139586599
+    },
+    {
+     "text": "Entering Sunday, they were the third team in the Super Bowl era, which dates to 1967, to win three consecutive games without recording a sack, according to ESPN’s Nate Taylor.",
+     "entail": 0.0017785472369961936,
+     "contradict": 0.16243026855043255,
+     "sim": 0.44769860449901
+    },
+    {
+     "text": "Chris Jones and Peter Woods split one, while Chamarri Conner and George Karlaftis added back-to-back sacks late in the fourth quarter.The Chiefs’ pass rush finally gets homeGillotte, a second-year defensive end, made it clear the drought had been eating at the defensive front.",
+     "entail": 0.0008820760747286949,
+     "contradict": 0.4202507075835223,
+     "sim": 0.4011506654083338
+    }
+   ]
+  },
+  {
+   "support": 0.00047499887119701125,
+   "refute": 0.1008362416782552,
+   "stance": "neutral",
+   "quote": "(Photo by Joe Hrycych/Getty Images) The Kansas City Chiefs face a decision on the future of one of the team’s struggling veteran players.",
+   "quoteProb": 0.13037738994055095,
+   "supQuote": "Chiefs to Cut Ties With $36 Million Benched Starter? Kansas City May Take Action",
+   "refQuote": "(Photo by Joe Hrycych/Getty Images) The Kansas City Chiefs face a decision on the future of one of the team’s struggling veteran players.",
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Heavy",
+   "title": "Chiefs to Cut Ties With $36 Million Benched Starter? Kansas City May Take Action",
+   "url": "https://heavy.com/sports/nfl/kansas-city-chiefs/chiefs-kicker-harrison-butker-contract-salary-cut-benched/",
+   "date": "Fri, 27 Nov 2026 08:00:00 GMT",
+   "words": 620,
+   "maxSim": 0.47852664835248465,
+   "allSents": [
+    {
+     "text": "Getty ORCHARD PARK, NEW YORK - NOVEMBER 26: Head coach Andy Reid of the Kansas City Chiefs walks across the field before the game against the Buffalo Bills at Highmark Stadium on November 26, 2026 in Orchard Park, New York.",
+     "entail": 0.0005528646517190239,
+     "contradict": 0.020423368603473706,
+     "sim": 0.47852664835248465
+    },
+    {
+     "text": "(Photo by Joe Hrycych/Getty Images) The Kansas City Chiefs face a decision on the future of one of the team’s struggling veteran players.",
+     "entail": 0.0003140670163660537,
+     "contradict": 0.968896117088256,
+     "sim": 0.4603688448042387
+    },
+    {
+     "text": "Chiefs to Cut Ties With $36 Million Benched Starter? Kansas City May Take Action",
+     "entail": 0.001452556019341913,
+     "contradict": 0.3680689864277285,
+     "sim": 0.42995421837348896
+    },
+    {
+     "text": "The Chiefs have an out in Butker’s deal that would allow the franchise to release the kicker this offseason.Kansas City would take a $2.8 million dead cap hit by releasing Butker in 2027, per Spotrac.",
+     "entail": 0.00037479286873308003,
+     "contradict": 0.6623186271563881,
+     "sim": 0.4192930516190137
+    },
+    {
+     "text": "Chiefs head coach Andy Reid announced that slumping kicker Harrison Butker has been benched ahead of the team’s upcoming “Thursday Night Football” matchup against the Los Angeles Rams.Instead, the Chiefs will lean on the leg of veteran kicker Justin Tucker.",
+     "entail": 0.0006316161197861958,
+     "contradict": 0.24627910130568315,
+     "sim": 0.3315386216746916
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Kansas City Star",
+   "title": "What’s a Super Bowl Sunday like in KC without the Chiefs? Depends who you ask",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPODJhOUI3dDgzZHE2TFA3Z01wWXFZT3N2THF4eHNud00xR2xNanJPS00tcU02ckRDYzktOEFHLUt3LTdMdi1oVEk4SzlYa01lQ1dPeFpxWllLNEI5S2RVb1dPUkpKWXAtMGljSEU3LXc1aXhQdnJGUXNnODFySG9TV0lRWDk0STAwRzlYeVhrZ9IBjwFBVV95cUxOM2lON19ic1JTUkEzZlJfeHVFVUhkZUR3NHNERkZ0Wl9aU0xMUlhnRzBrNExnMEp1bkxfMmg2NDVsWnpwbnFSR0dldVViUTllLTE3dEkxS0N2bG4zTjhCaFFrSEpyMzlrSUpSSjJDVVVxRHNsMHUwYjZhRm04bFpMZnEwcEdpaVpRakFKY2RKaw?oc=5",
+   "date": "Sun, 08 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.615790599427242,
+   "allSents": [
+    {
+     "text": "What’s a Super Bowl Sunday like in KC without the Chiefs?",
+     "entail": 0.0022840826753312924,
+     "contradict": 0.09975966953168729,
+     "sim": 0.615790599427242
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "People.com",
+   "title": "Who Played in (and Won!) the Last 10 Super Bowls? See All the NFL Champions of the Last Decade",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JUVl1N0hqZVRhVGRRVjhDNTdBWXcteUZKZjRfcVdUaHd1NUNwMmlFVXA3RVROYTU1UUxVZDE3WG9SMjZlQ2JHakZOM3pabnVXTnJLUXpPeG1jVmY3c0x2cUJmQUFnUHRocHZJVXhQMEZBNFdoVGtSNzRSWk1Vdw?oc=5",
+   "date": "Sat, 07 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5030692200376468,
+   "allSents": [
+    {
+     "text": "Who Played in (and Won!) the Last 10 Super Bowls?",
+     "entail": 0.0005491769615865599,
+     "contradict": 0.0034503620928969195,
+     "sim": 0.5030692200376468
+    }
+   ]
+  },
+  {
+   "support": 0.0002156755598406075,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Patrick Mahomes Has Won 3 Super Bowls: Here's His Championship Journey.",
+   "quoteProb": 0.00028756741312081,
+   "supQuote": "Patrick Mahomes Has Won 3 Super Bowls: Here's His Championship Journey.",
+   "refQuote": "Patrick Mahomes Has Won 3 Super Bowls: Here's His Championship Journey.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "Patrick Mahomes Has Won 3 Super Bowls: Here's His Championship Journey",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTVNYblNCYi1MMUtKaFh2N090ZFFZTkJpUXdZOWZVRzlvdnJTck9lNEp2NTVtRWNEQVlocVlDNjAwSU51aWVWMVdXaHUwQ3JJY3dDM1RCQzJteGdzdU1XYkRaWFJkUDFLaE1qVmIydUpaTFhuZEdVV1ZaZVVib1ptS1Q5ajEzVzdY?oc=5",
+   "date": "Sat, 07 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4023421972370631,
+   "allSents": [
+    {
+     "text": "Patrick Mahomes Has Won 3 Super Bowls: Here's His Championship Journey.",
+     "entail": 0.000983451570412773,
+     "contradict": 0.001435822191399005,
+     "sim": 0.4023421972370631
+    }
+   ]
+  },
+  {
+   "support": 0.00032290441957270394,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Customs officials seize fake Chiefs Super Bowl rings smuggled as hair accessories.",
+   "quoteProb": 0.0004305392260969386,
+   "supQuote": "Customs officials seize fake Chiefs Super Bowl rings smuggled as hair accessories.",
+   "refQuote": "Customs officials seize fake Chiefs Super Bowl rings smuggled as hair accessories.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Kansas City Star",
+   "title": "Customs officials seize fake Chiefs Super Bowl rings smuggled as hair accessories",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56Y3VyYTBCMDhkQkstZTg5aDJhZmMtWHlRank0QVRxbi12aWZkdGNVbDI2QzVoMzFEa01MTkNPSFZBZFFhTnBXbUY0bGVIdlhFRzlvam9LV3ZES0s1NVJMMVVrd3ZqTmpkYy1R0gFrQVVfeXFMUEFxYlUzMklNb1NYazgwc19PQzhzcDcxbnZndkJMVU5CYUhaNVM2cEJUQXdPT21QVUNRZHVEcTJSYlV6aGpSYjJxdnVFTDFrTHplUDJxSDY5ai1lVTJtNl9DTnJ3dTdjMzlJOEk?oc=5",
+   "date": "Mon, 09 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40190639259119637,
+   "allSents": [
+    {
+     "text": "Customs officials seize fake Chiefs Super Bowl rings smuggled as hair accessories.",
+     "entail": 0.0014786975115332105,
+     "contradict": 0.02861324681380864,
+     "sim": 0.40190639259119637
+    }
+   ]
+  },
+  {
+   "support": 0.00041051196497699475,
+   "refute": 0.0005433592510243392,
+   "stance": "neutral",
+   "quote": "The Bills are signing former Chiefs wide receiver Mecole Hardman to their practice squad Hardman scored the winning touchdown in Kansas City's 2023 Super Bowl victory (pictured)Yet Hardman, who is known for his lightning speed, immediately becomes one of the fastest options at head coach Sean McDermott's disposal.He could also help with special teams given his vast experience as a return man, an area Buffalo is struggling in right now.",
+   "quoteProb": 0.0007244790013657856,
+   "supQuote": "The Bills are signing former Chiefs wide receiver Mecole Hardman to their practice squad Hardman scored the winning touchdown in Kansas City's 2023 Super Bowl victory (pictured)Yet Hardman, who is known for his lightning speed, immediately becomes one of the fastest options at head coach Sean McDermott's disposal.He could also help with special teams given his vast experience as a return man, an area Buffalo is struggling in right now.",
+   "refQuote": "The Bills are signing former Chiefs wide receiver Mecole Hardman to their practice squad Hardman scored the winning touchdown in Kansas City's 2023 Super Bowl victory (pictured)Yet Hardman, who is known for his lightning speed, immediately becomes one of the fastest options at head coach Sean McDermott's disposal.He could also help with special teams given his vast experience as a return man, an area Buffalo is struggling in right now.",
+   "read": true,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Mail",
+   "title": "Ex-Chiefs Super Bowl hero Mecole Hardman signs with Buffalo Bills",
+   "url": "https://www.dailymail.co.uk/sport/nfl/article-15278437/mecole-hardman-buffalo-bills-kansas-city-chiefs-super-bowl.html?amp;ns_campaign=1490&amp;ito=1490",
+   "date": "Sat, 17 Jan 2026 08:00:00 GMT",
+   "words": 391,
+   "maxSim": 0.45058468058837176,
+   "allSents": [
+    {
+     "text": "The Bills are signing former Chiefs wide receiver Mecole Hardman to their practice squad Hardman scored the winning touchdown in Kansas City's 2023 Super Bowl victory (pictured)Yet Hardman, who is known for his lightning speed, immediately becomes one of the fastest options at head coach Sean McDermott's disposal.He could also help with special teams given his vast experience as a return man, an area Buffalo is struggling in right now.",
+     "entail": 0.001176045298105821,
+     "contradict": 0.007106292961985984,
+     "sim": 0.45058468058837176
+    },
+    {
+     "text": "Ex-Chiefs Super Bowl hero Mecole Hardman signs with Buffalo Bills",
+     "entail": 0.0006704366023981512,
+     "contradict": 0.003598120967894873,
+     "sim": 0.36478395435790095
+    }
+   ]
+  },
+  {
+   "support": 0.0004899369839958568,
+   "refute": 0.0008185625862522274,
+   "stance": "neutral",
+   "quote": "7 Chiefs plays make list of top 60 mic’d-up Super Bowl moments, including No.",
+   "quoteProb": 0.0010914167816696366,
+   "supQuote": "7 Chiefs plays make list of top 60 mic’d-up Super Bowl moments, including No.",
+   "refQuote": "7 Chiefs plays make list of top 60 mic’d-up Super Bowl moments, including No.",
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Kansas City Star",
+   "title": "7 Chiefs plays make list of top 60 mic’d-up Super Bowl moments, including No. 1",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1EyTGJIU2dPSnNhVHNDMEZlM25KSkJ6X3NZanY1THN0QzhnMGlqX2VHeHNTT3pnZ2cwVEpxRVFGN1ExdFd2RDJqSXJveGFDeVcyUzFTQlctdGR1X1V2S1cxQTh4RldDSW8tNVp2eV9iQmlaclQtRFVRamRPSHhIblBpVTlMZ2NYUE8zSUY0Q19vZ9IBkgFBVV95cUxPWkVXLTVMSFJQVU1jZ2NKbVhEN0lDUExQT1ZGV3d1VnVyWHh6WE12eHhEVjJTWU5FUHRNSEFUMHI3NGptOU1vZ2ZOZTFHbmFUUXM3TUVHYmZBVDNjR3N4dmw1TUxxWjIybWcyZllidVBqU05CbFNDSUI1MF91UkpDbTJQUnZfdnpBUklTRWFuWTNWdw?oc=5",
+   "date": "Tue, 10 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5300003124532423,
+   "allSents": [
+    {
+     "text": "7 Chiefs plays make list of top 60 mic’d-up Super Bowl moments, including No.",
+     "entail": 0.0009940736895500829,
+     "contradict": 0.0029765827677995828,
+     "sim": 0.5300003124532423
+    }
+   ]
+  },
+  {
+   "support": 0.7383351033299779,
+   "refute": 0.0005602892545355883,
+   "stance": "supports",
+   "quote": "Kansas City Chiefs Super Bowl LVIII champion announces his retirement from the NFL after a successful nine-year career.",
+   "quoteProb": 0.9844468044399706,
+   "supQuote": "Kansas City Chiefs Super Bowl LVIII champion announces his retirement from the NFL after a successful nine-year career.",
+   "refQuote": "Kansas City Chiefs Super Bowl LVIII champion announces his retirement from the NFL after a successful nine-year career.",
+   "read": false,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "A to Z Sports",
+   "title": "Kansas City Chiefs Super Bowl LVIII champion announces his retirement from the NFL after a successful nine-year career",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbjJKRjgzN1BfbVhVX2Z0TV96cGF3WE00cjZnckQ0eHRPZ2l5ZEhFZmNYWnAtZlBhaGdvUDNxZThNTzR4VGR4bGxLdzFHWklmd2szWHd3VUxzN1haM01ZSnRMeEJvTUhiTDNjZldBVXdjN1BzZnUxeHJ1US1nbkxaUklXcE5BTk9SaU1JOWFDLUVhOHlwYktRSkY5d0FydVVGbjR1cTNnOTZzemtKQjVBYWM0M1k1U1ZWWDc5Y2lJcWlhbGtySlJBdzFaZk1IdHFVZ2pPc2Q3T0VKSTg1WDJ0REo5TTYtR2ZwWHFtLXpEVHlYZ0NPMndacF93RW5OWWxNVnZOQy1n?oc=5",
+   "date": "Sun, 26 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.711033233205214,
+   "allSents": [
+    {
+     "text": "Kansas City Chiefs Super Bowl LVIII champion announces his retirement from the NFL after a successful nine-year career.",
+     "entail": 0.9844468044399706,
+     "contradict": 0.0007700691063559958,
+     "sim": 0.711033233205214
+    }
+   ]
+  },
+  {
+   "support": 0.00015022435759411807,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "REPORT: Kansas City Chiefs re-sign OL Mike Caliendo on a one-year deal.",
+   "quoteProb": 0.00020029914345882409,
+   "supQuote": "REPORT: Kansas City Chiefs re-sign OL Mike Caliendo on a one-year deal.",
+   "refQuote": "REPORT: Kansas City Chiefs re-sign OL Mike Caliendo on a one-year deal.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "REPORT: Kansas City Chiefs re-sign OL Mike Caliendo on a one-year deal",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWlVISmQ2SEt0Q0hkdzU5MmZ4c2NZQTVQNkxkRUNaS2lYRVpBMmlRNDVlLU5iSG5maktabF84b09ubktYa1hJSHlEUTBkLU9xYmtYd3hqTXJKU2h5aEpoZDZIYjd3QjNYdHVOQ292MjQ0aDlpZW5HX054TmsxSnFac2tkQUhNUQ?oc=5",
+   "date": "Sat, 14 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3950415029983527,
+   "allSents": [
+    {
+     "text": "REPORT: Kansas City Chiefs re-sign OL Mike Caliendo on a one-year deal.",
+     "entail": 0.000737621965130365,
+     "contradict": 0.19603443948094623,
+     "sim": 0.3950415029983527
+    }
+   ]
+  },
+  {
+   "support": 0.000580152646845092,
+   "refute": 0.003179428173102363,
+   "stance": "neutral",
+   "quote": "6 people fired guns during mass shooting at Kansas City Chiefs Super Bowl rally: Prosecutors.",
+   "quoteProb": 0.004239237564136484,
+   "supQuote": "6 people fired guns during mass shooting at Kansas City Chiefs Super Bowl rally: Prosecutors.",
+   "refQuote": "6 people fired guns during mass shooting at Kansas City Chiefs Super Bowl rally: Prosecutors.",
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ABC News - Breaking News, Latest News and Videos",
+   "title": "6 people fired guns during mass shooting at Kansas City Chiefs Super Bowl rally: Prosecutors",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVjRoZUo5Um1LUWNDYnFPV1JZS0hfQTdkUV9vdEg5T3dxbTNsbElpTk16akVzN2thdEV1eWJJS19uX0FzQ0pCdTVGRkZiN281WWI4UE53NG96OXZiR0dPM3Zoa3dDSVB6bHZPU2tIUGhfLWFfdUt4OFEtaC1PZ2s2cFc2LWZNVElYdk5KN3NueTLSAZYBQVVfeXFMUEZIYVQ2cm14SmhNY216VnRhR0c3bnpRclNGZ25LU1lKbEZkSVdKTWF5c3NsVFNldW1zd25lVWhTTDRrVW5YS0pSWmNOSGFaczBYTnlUSE94QXhMWlY2c1VOd1BDTWVLWnNTRzNRanBVdzhqM3Q2SWdaS2JZQnZ2akotME1JZVNnMkFnOEZ0V2J2U0ctY1dR?oc=5",
+   "date": "Sat, 14 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4989977813482256,
+   "allSents": [
+    {
+     "text": "6 people fired guns during mass shooting at Kansas City Chiefs Super Bowl rally: Prosecutors.",
+     "entail": 0.0013605071374503393,
+     "contradict": 0.01609882261926981,
+     "sim": 0.4989977813482256
+    }
+   ]
+  },
+  {
+   "support": 0.0038675138328732534,
+   "refute": 0.29519185863003344,
+   "stance": "neutral",
+   "quote": "Super Bowl LXIII announcement recalls unforgettable Chiefs moment.",
+   "quoteProb": 0.3935891448400446,
+   "supQuote": "Super Bowl LXIII announcement recalls unforgettable Chiefs moment.",
+   "refQuote": "Super Bowl LXIII announcement recalls unforgettable Chiefs moment.",
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "Super Bowl LXIII announcement recalls unforgettable Chiefs moment",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2NQMFdubHdwNkFhVjVNM3NIX3hER0xyV3hRdlE5TEFxUjRHN2RTdWdBVzB0eXlrZW9Jd0h2c1lHN2JkNXlSSi1Pc2UtTGZRS011dXp4cjExQWdCWjcyWF9RMXBpRlZSdlY2REdhcEpwRXlRR0ZvVVV2SGNWd2c2WXZfcXFrN3V1bkwzSUFrcw?oc=5",
+   "date": "Sun, 06 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5447037772751933,
+   "allSents": [
+    {
+     "text": "Super Bowl LXIII announcement recalls unforgettable Chiefs moment.",
+     "entail": 0.007375610661883925,
+     "contradict": 0.9468577939820096,
+     "sim": 0.5447037772751933
+    }
+   ]
+  },
+  {
+   "support": 0.00013263280598356126,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Pregnant Brittany Mahomes has cheeky response to her Chiefs Super Bowl history.",
+   "quoteProb": 0.00017684374131141502,
+   "supQuote": "Pregnant Brittany Mahomes has cheeky response to her Chiefs Super Bowl history.",
+   "refQuote": "Pregnant Brittany Mahomes has cheeky response to her Chiefs Super Bowl history.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "New York Post",
+   "title": "Pregnant Brittany Mahomes has cheeky response to her Chiefs Super Bowl history",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVEJsQkNBMFhMTWthYjhwRThPajhHamtPNG1MVlFlOVpNb1l0TEtWVHZTdVlBeDlpODF2RmY1T3UwOWdUWk9XVG9McGJoMkRpM1B2TVJsQWZyYjJNOEt6SFdlWERpQWpRUmtMSTZkc1BSS0pEU2dGdGRCN1hjUUEwM3RNYlFqWmdGTVVodXlBeENqUXg3ZzYtTUF3d3FlaG1BV09PU3NuZlVNVHM?oc=5",
+   "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4068558426541306,
+   "allSents": [
+    {
+     "text": "Pregnant Brittany Mahomes has cheeky response to her Chiefs Super Bowl history.",
+     "entail": 0.000579241227448246,
+     "contradict": 0.00299080913223139,
+     "sim": 0.4068558426541306
+    }
+   ]
+  },
+  {
+   "support": 0.00032517967894673915,
+   "refute": 0.16057758610070863,
+   "stance": "neutral",
+   "quote": "Fourteen seasons later, he has […] The Kansas City Chiefs fell just short of knocking off the Buffalo Bills on ...",
+   "quoteProb": 0.21388461608245957,
+   "supQuote": "Fourteen seasons later, he has […] The Kansas City Chiefs fell just short of knocking off the Buffalo Bills on ...",
+   "refQuote": "Fourteen seasons later, he has […] The Kansas City Chiefs fell just short of knocking off the Buffalo Bills on ...",
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo! Sports",
+   "title": "Cowboys Cut Ties With Ex-Chiefs $29 Million 2-Time Super Bowl Champ Playmaker",
+   "url": "https://sports.yahoo.com/articles/cowboys-cut-ties-ex-chiefs-172955323.html",
+   "date": "Mon, 31 Aug 2026 10:29:00 GMT",
+   "words": 0,
+   "maxSim": 0.4894387235726321,
+   "allSents": [
+    {
+     "text": "Fourteen seasons later, he has […] The Kansas City Chiefs fell just short of knocking off the Buffalo Bills on ...",
+     "entail": 0.0006256460327085613,
+     "contradict": 0.9240576658587571,
+     "sim": 0.4894387235726321
+    },
+    {
+     "text": "Cowboys Cut Ties With Ex-Chiefs $29 Million 2-Time Super Bowl Champ Playmaker.",
+     "entail": 0.0005611024548382331,
+     "contradict": 0.003415552295739497,
+     "sim": 0.47766237187538496
+    }
+   ]
+  },
+  {
+   "support": 0.0009481931360914173,
+   "refute": 0.016900238488940948,
+   "stance": "neutral",
+   "quote": "Caesars Super Bowl Odds: Complete Breakdown Of The Latest Chiefs vs.",
+   "quoteProb": 0.022533651318587932,
+   "supQuote": "Caesars Super Bowl Odds: Complete Breakdown Of The Latest Chiefs vs.",
+   "refQuote": "Caesars Super Bowl Odds: Complete Breakdown Of The Latest Chiefs vs.",
+   "read": false,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Oddschecker",
+   "title": "Caesars Super Bowl Odds: Complete Breakdown Of The Latest Chiefs vs. 49ers Odds at Caesars Sportsbook",
+   "url": "https://www.oddschecker.com/us/insight/football/nfl/20240206-caesars-super-bowl-odds-complete-breakdown-of-the-latest-chiefs-vs-49ers-odds-at-caesars-sportsbook",
+   "date": "Tue, 06 Feb 2024 08:22:00 GMT",
+   "words": 0,
+   "maxSim": 0.5460149417824605,
+   "allSents": [
+    {
+     "text": "Caesars Super Bowl Odds: Complete Breakdown Of The Latest Chiefs vs.",
+     "entail": 0.0017986311195978821,
+     "contradict": 0.053645189212929434,
+     "sim": 0.5460149417824605
+    }
+   ]
+  },
+  {
+   "support": 0.0047163070694773,
+   "refute": 0.017218198022083492,
+   "stance": "neutral",
+   "quote": "Chiefs terminate veteran LB, two-time Super Bowl champion in Week 11.",
+   "quoteProb": 0.018096689470367203,
+   "supQuote": "Chiefs terminate veteran LB, two-time Super Bowl champion in Week 11.",
+   "refQuote": "Chiefs terminate veteran LB, two-time Super Bowl champion in Week 11.",
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "USA TODAY Touchdown Wire on MSN",
+   "title": "Chiefs terminate veteran LB, two-time Super Bowl champion in Week 11",
+   "url": "https://www.msn.com/en-us/news/other/chiefs-terminate-veteran-lb-two-time-super-bowl-champion-in-week-11/ar-AA2hJIUY",
+   "date": "Wed, 18 Nov 2026 15:35:54 GMT",
+   "words": 0,
+   "maxSim": 0.5244426223986626,
+   "allSents": [
+    {
+     "text": "Chiefs terminate veteran LB, two-time Super Bowl champion in Week 11.",
+     "entail": 0.009768939496767074,
+     "contradict": 0.05198075954457919,
+     "sim": 0.5244426223986626
+    },
+    {
+     "text": "The Kansas City Chiefs terminated the practice squad contract of veteran LB Cole Christiansen on November 18.",
+     "entail": 0.00020186838505632882,
+     "contradict": 0.9742329800626158,
+     "sim": 0.4244905245384821
+    }
+   ]
+  },
+  {
+   "support": 0.015058607375170929,
+   "refute": 0.2356615816358268,
+   "stance": "neutral",
+   "quote": "(Photo by Jamie Squire/Getty Images) The Kansas City Chiefs will play their third AFC West matchup of the season when they host the Los Angeles Chargers in Week 6.",
+   "quoteProb": 0.3079635430376407,
+   "supQuote": "Valdes-Scantling snagged the game-sealing reception in the AFC Championship Game, then caught a touchdown pass in Super Bowl LVIII.",
+   "refQuote": "(Photo by Jamie Squire/Getty Images) The Kansas City Chiefs will play their third AFC West matchup of the season when they host the Los Angeles Chargers in Week 6.",
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "heavy.com",
+   "title": "Former Chiefs Super Bowl Champ Returning to Face KC With Chargers",
+   "url": "https://heavy.com/sports/nfl/kansas-city-chiefs/marquez-valdes-scantling-returns-with-chargers/",
+   "date": "Fri, 16 Oct 2026 01:16:00 GMT",
+   "words": 520,
+   "maxSim": 0.7339303527773103,
+   "allSents": [
+    {
+     "text": "Getty LAS VEGAS, NEVADA - FEBRUARY 11: Marquez Valdes-Scantling #11 of the Kansas City Chiefs catches a 16 yard touchdown pass during the third quarter against the San Francisco 49ers during Super Bowl LVIII at Allegiant Stadium on February 11, 2024 in Las Vegas, Nevada.",
+     "entail": 0.0050454563296646795,
+     "contradict": 0.0033216852644486154,
+     "sim": 0.7339303527773103
+    },
+    {
+     "text": "Kansas City Chiefs Will Face Former Super Bowl Champ WR Marquez Valdes-Scantling in Matchup vs.",
+     "entail": 0.0005002746007225364,
+     "contradict": 0.006451506288593193,
+     "sim": 0.6482302318796921
+    },
+    {
+     "text": "(Photo by Jamie Squire/Getty Images) The Kansas City Chiefs will play their third AFC West matchup of the season when they host the Los Angeles Chargers in Week 6.",
+     "entail": 0.0009507731517687162,
+     "contradict": 0.6129330267385182,
+     "sim": 0.5707327210003745
+    },
+    {
+     "text": "Former Chiefs Super Bowl Champ Returning to Face KC With Chargers",
+     "entail": 0.0010621178990593211,
+     "contradict": 0.004609249627267515,
+     "sim": 0.5073317191022018
+    },
+    {
+     "text": "Valdes-Scantling snagged the game-sealing reception in the AFC Championship Game, then caught a touchdown pass in Super Bowl LVIII.",
+     "entail": 0.035798744367996016,
+     "contradict": 0.09399994836582287,
+     "sim": 0.47985864170071507
+    },
+    {
+     "text": "A win would give the Chiefs a victory over every team in the division.",
+     "entail": 0.0006677184164864673,
+     "contradict": 0.004032281180510246,
+     "sim": 0.4697108985055272
+    },
+    {
+     "text": "He actually played a big role in the Chiefs winning the AFC Championship Game in 2022, catching six passes for 116 yards and one touchdown.",
+     "entail": 0.006834761236597742,
+     "contradict": 0.5295504690709117,
+     "sim": 0.4046266257506332
+    }
+   ]
+  },
+  {
+   "support": 0.0003922209151689688,
+   "refute": 0.0006483734502423792,
+   "stance": "neutral",
+   "quote": "Chiefs Sign 3-Year Ex-Jets LB Who Started Career on Kansas City Super Bowl Team.",
+   "quoteProb": 0.0008644979336565057,
+   "supQuote": "Chiefs Sign 3-Year Ex-Jets LB Who Started Career on Kansas City Super Bowl Team.",
+   "refQuote": "Chiefs Sign 3-Year Ex-Jets LB Who Started Career on Kansas City Super Bowl Team.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo! Sports",
+   "title": "Chiefs Sign 3-Year Ex-Jets LB Who Started Career on Kansas City Super Bowl Team",
+   "url": "https://sports.yahoo.com/articles/chiefs-sign-3-ex-jets-181327258.html",
+   "date": "Wed, 19 Aug 2026 11:13:00 GMT",
+   "words": 0,
+   "maxSim": 0.5858400848897427,
+   "allSents": [
+    {
+     "text": "Chiefs Sign 3-Year Ex-Jets LB Who Started Career on Kansas City Super Bowl Team.",
+     "entail": 0.0004917342061534478,
+     "contradict": 0.0015638521909186057,
+     "sim": 0.5858400848897427
+    },
+    {
+     "text": "The Kansas City Chiefs signed veteran LB Cole Christiansen and cut rookie RB EJ Smith before their Thanksgiving Day matchup against the Buffalo Bills Chiefs Wire Broncos Showing Interest in Former ...",
+     "entail": 0.0013336300664114687,
+     "contradict": 0.9609211559599476,
+     "sim": 0.3955566635425288
+    }
+   ]
+  },
+  {
+   "support": 0.0010983080456238574,
+   "refute": 0.1480351948439709,
+   "stance": "neutral",
+   "quote": "Every former Kansas State player to win a Super Bowl.",
+   "quoteProb": 0.1965028492042629,
+   "supQuote": "Every former Kansas State player to win a Super Bowl.",
+   "refQuote": "Every former Kansas State player to win a Super Bowl.",
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "247Sports",
+   "title": "Every former Kansas State player to win a Super Bowl",
+   "url": "https://247sports.com/college/kansas-state/longformarticle/kansas-state-football-super-bowl-champions-jordy-nelson-byron-pringle-martin-gramatica-darren-sproles-227033952/",
+   "date": "Sun, 11 Feb 2024 04:30:00 GMT",
+   "words": 0,
+   "maxSim": 0.5266390856517772,
+   "allSents": [
+    {
+     "text": "Every former Kansas State player to win a Super Bowl.",
+     "entail": 0.002088976301265369,
+     "contradict": 0.5528072038593704,
+     "sim": 0.5266390856517772
+    },
+    {
+     "text": "There are two former Kansas State players on a Super Bowl roster this year, with rookies Felix Anudike-Uzomah and Ekow Boye-Doe both playing for the Chiefs.",
+     "entail": 0.0006757567736865541,
+     "contradict": 0.014737176547809884,
+     "sim": 0.47358350199352245
+    }
+   ]
+  },
+  {
+   "support": 0.00022019849165205566,
+   "refute": 0.19285183394766414,
+   "stance": "neutral",
+   "quote": "The Buffalo Bills’ victory over the Kansas City Chiefs and the Chicago Bears’ win over the Detroit Lions headline Week 12’s playoff race.",
+   "quoteProb": 0.2571357785968855,
+   "supQuote": "The Buffalo Bills’ victory over the Kansas City Chiefs and the Chicago Bears’ win over the Detroit Lions headline Week 12’s playoff race.",
+   "refQuote": "The Buffalo Bills’ victory over the Kansas City Chiefs and the Chicago Bears’ win over the Detroit Lions headline Week 12’s playoff race.",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Plainview Herald on MSN",
+   "title": "Top photos from week 12 of the NFL season as Bills beat Chiefs and playoff races tighten",
+   "url": "https://www.msn.com/en-us/sports/football/top-photos-from-week-12-of-the-nfl-season-as-bills-beat-chiefs-and-playoff-races-tighten/ar-AA2iusaO",
+   "date": "Sun, 29 Nov 2026 14:33:07 GMT",
+   "words": 0,
+   "maxSim": 0.4982992901771452,
+   "allSents": [
+    {
+     "text": "The Buffalo Bills’ victory over the Kansas City Chiefs and the Chicago Bears’ win over the Detroit Lions headline Week 12’s playoff race.",
+     "entail": 0.0004601177596164458,
+     "contradict": 0.985203485300334,
+     "sim": 0.4982992901771452
+    },
+    {
+     "text": "Top photos from week 12 of the NFL season as Bills beat Chiefs and playoff races tighten.",
+     "entail": 0.0004324425833132672,
+     "contradict": 0.9749879040196079,
+     "sim": 0.37990612917582944
+    }
+   ]
+  },
+  {
+   "support": 0.0007249235747795009,
+   "refute": 0.18769145264826484,
+   "stance": "neutral",
+   "quote": "The Kansas City Chiefs are certainly having a better season in 2026 than they did last year.",
+   "quoteProb": 0.19044100578952178,
+   "supQuote": "The Kansas City Chiefs are certainly having a better season in 2026 than they did last year.",
+   "refQuote": "The Kansas City Chiefs are certainly having a better season in 2026 than they did last year.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Gridiron Heroics on MSN",
+   "title": "Kansas City Chiefs make Harrison Butker announcement following dismal Thanksgiving showing",
+   "url": "https://www.msn.com/en-us/news/other/kansas-city-chiefs-make-harrison-butker-announcement-following-dismal-thanksgiving-showing/ar-AA2iuDWY",
+   "date": "Sun, 29 Nov 2026 12:07:50 GMT",
+   "words": 0,
+   "maxSim": 0.5241693976389251,
+   "allSents": [
+    {
+     "text": "The Kansas City Chiefs are certainly having a better season in 2026 than they did last year.",
+     "entail": 0.0014835393497303366,
+     "contradict": 0.5484557176272643,
+     "sim": 0.5241693976389251
+    },
+    {
+     "text": "Kansas City Chiefs make Harrison Butker announcement following dismal Thanksgiving showing.",
+     "entail": 0.00009889556506733001,
+     "contradict": 0.9982485565329587,
+     "sim": 0.4739272885645999
+    }
+   ]
+  },
+  {
+   "support": 0.0000771243102381684,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Patrick Mahomes and the Chiefs face Josh Allen and the Bills in tonight's NFL game.",
+   "quoteProb": 0.00007926011421111233,
+   "supQuote": "Patrick Mahomes and the Chiefs face Josh Allen and the Bills in tonight's NFL game.",
+   "refQuote": "Bills earn last-second win over Chiefs in rainy Thanksgiving game: Takeaways.",
+   "read": false,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "USA TODAY",
+   "title": "Bills earn last-second win over Chiefs in rainy Thanksgiving game: Takeaways",
+   "url": "https://www.usatoday.com/story/sports/nfl/2026/11/26/bills-chiefs-score-stats-highlights-thanksgiving-game--live/92951053007/",
+   "date": "Wed, 25 Nov 2026 21:34:00 GMT",
+   "words": 0,
+   "maxSim": 0.41323362909012074,
+   "allSents": [
+    {
+     "text": "Bills earn last-second win over Chiefs in rainy Thanksgiving game: Takeaways.",
+     "entail": 0.00021858271796684157,
+     "contradict": 0.9969097486283695,
+     "sim": 0.41323362909012074
+    },
+    {
+     "text": "Patrick Mahomes and the Chiefs face Josh Allen and the Bills in tonight's NFL game.",
+     "entail": 0.0004812889731221856,
+     "contradict": 0.41777177969421453,
+     "sim": 0.35763905163654486
+    }
+   ]
+  },
+  {
+   "support": 0.0005057922374911762,
+   "refute": 0.0007956098730956804,
+   "stance": "neutral",
+   "quote": "TRAVIS Kelce has addressed the controversial tackle that forced him to exit the Kansas City Chiefs’ win over the Atlanta Falcons.",
+   "quoteProb": 0.0010608131641275738,
+   "supQuote": "TRAVIS Kelce has addressed the controversial tackle that forced him to exit the Kansas City Chiefs’ win over the Atlanta Falcons.",
+   "refQuote": "TRAVIS Kelce has addressed the controversial tackle that forced him to exit the Kansas City Chiefs’ win over the Atlanta Falcons.",
+   "read": false,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The US Sun",
+   "title": "Travis Kelce addresses ‘dirty’ hit that took him out of Kansas City Chiefs win with already-injured ankle",
+   "url": "https://www.the-sun.com/sport/17323989/travis-kelce-chiefs-dirty-hit-falcons-ankle-injury/",
+   "date": "Wed, 18 Nov 2026 07:18:00 GMT",
+   "words": 0,
+   "maxSim": 0.45862707429431365,
+   "allSents": [
+    {
+     "text": "TRAVIS Kelce has addressed the controversial tackle that forced him to exit the Kansas City Chiefs’ win over the Atlanta Falcons.",
+     "entail": 0.001392874976743189,
+     "contradict": 0.008238883090483535,
+     "sim": 0.45862707429431365
+    },
+    {
+     "text": "Travis Kelce addresses ‘dirty’ hit that took him out of Kansas City Chiefs win with already-injured ankle.",
+     "entail": 0.0004464431541545416,
+     "contradict": 0.021088894068849645,
+     "sim": 0.4013927188955854
+    },
+    {
+     "text": "The Chiefs legend took a hit on his already-injured ankle in ...",
+     "entail": 0.00026005902543442246,
+     "contradict": 0.9791214942323296,
+     "sim": 0.357258736439632
+    }
+   ]
+  },
+  {
+   "support": 0.003566694204523939,
+   "refute": 0.18409200193361963,
+   "stance": "neutral",
+   "quote": "On Tuesday, the Kansas City Chiefs locked up Pro Bowl DT Chris Jones on a four-year, $85 million contract with $60 million in total guarantees.",
+   "quoteProb": 0.23993638023382277,
+   "supQuote": "In Year 2, he was named Super Bowl MVP after leading the Chiefs on three fourth-quarter touchdown drives against the 49ers' vaunted defense.",
+   "refQuote": "On Tuesday, the Kansas City Chiefs locked up Pro Bowl DT Chris Jones on a four-year, $85 million contract with $60 million in total guarantees.",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NFL",
+   "title": "The Chiefs just won another Super Bowl! Why Kansas City will repeat",
+   "url": "https://www.nfl.com/news/the-chiefs-just-won-another-super-bowl-why-kansas-city-will-repeat",
+   "date": "Thu, 16 Jul 2020 02:40:00 GMT",
+   "words": 1169,
+   "maxSim": 0.7367819581033218,
+   "allSents": [
+    {
+     "text": "The Chiefs just won another Super Bowl! Why Kansas City will repeat",
+     "entail": 0.003037707113359495,
+     "contradict": 0.002269157436209937,
+     "sim": 0.7367819581033218
+    },
+    {
+     "text": "In Year 2, he was named Super Bowl MVP after leading the Chiefs on three fourth-quarter touchdown drives against the 49ers' vaunted defense.",
+     "entail": 0.004609066483798231,
+     "contradict": 0.030247263501107527,
+     "sim": 0.5842350260783481
+    },
+    {
+     "text": "(By the way, if Dee Ford hadn't lined up offsides in the 2018 AFC title game, Mahomes would already be a back-to-back champ.)See a countdown of the top 10 plays made by Kansas City Chiefs quarterback Patrick Mahomes in the 2019 NFL season.Mahomes' megadeal is also the rare pact that's a true win for the player, agent and team.",
+     "entail": 0.0010403445273525378,
+     "contradict": 0.017517081417815137,
+     "sim": 0.5175845936303776
+    },
+    {
+     "text": "And today, I'm locking up a guarantee of my own: The Chiefs are repeating as Super Bowl champions.",
+     "entail": 0.0013070152739561199,
+     "contradict": 0.0011803997740802673,
+     "sim": 0.5069202553175653
+    },
+    {
+     "text": "On Tuesday, the Kansas City Chiefs locked up Pro Bowl DT Chris Jones on a four-year, $85 million contract with $60 million in total guarantees.",
+     "entail": 0.0002431008479611496,
+     "contradict": 0.9557006283290871,
+     "sim": 0.49531742884379565
+    },
+    {
+     "text": "The Chiefs gave up 18.9 points per game with him ... and 24.8 without him.",
+     "entail": 0.00040643826809915395,
+     "contradict": 0.03296180658676789,
+     "sim": 0.41523293851352217
+    },
+    {
+     "text": "Thus, it nicely complements the Chiefs' video-game offense.",
+     "entail": 0.001394603686923076,
+     "contradict": 0.08848981643624029,
+     "sim": 0.3885273028117277
+    }
+   ]
+  },
+  {
+   "support": 0.0022676833751369475,
+   "refute": 0.002441301823207293,
+   "stance": "neutral",
+   "quote": "Packers activate ex-Chiefs Super Bowl hero for Week 10 tilt vs Vikings.",
+   "quoteProb": 0.003255069097609724,
+   "supQuote": "Packers activate ex-Chiefs Super Bowl hero for Week 10 tilt vs Vikings.",
+   "refQuote": "Packers activate ex-Chiefs Super Bowl hero for Week 10 tilt vs Vikings.",
+   "read": false,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Chiefs Wire",
+   "title": "Packers activate ex-Chiefs Super Bowl hero for Week 10 tilt vs Vikings",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSm9Wb3gwRzNmV3JUc0tVUEVFMnZYZGp1X3lwcHBGejBWS09HdlB3Um1mRGZwSXpGSWl0R20xS0dqSWJNSnhjR2hmZmpYTXY4MFNHNk9PdUVQMjZGNllsNDRJQ09WaVdrelNTQW5XTW5hdTJTRlF2bnRqdjJiRGNwcWdDcmZWOXlBM096WDh0ZkZwR0dnd3k4ejI3cWpjWHJhVGNuX2ZNUkg0QWEwbWFTeG10VnF6c0xrUE00c3RURWVtejhFbV9ZNWFwZ0Q1SlFHQlJlTGJQaDhsdVRkNGcxMUtB?oc=5",
+   "date": "Sat, 14 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4606219883785807,
+   "allSents": [
+    {
+     "text": "Packers activate ex-Chiefs Super Bowl hero for Week 10 tilt vs Vikings.",
+     "entail": 0.006588464334262317,
+     "contradict": 0.02403921541658999,
+     "sim": 0.4606219883785807
+    }
+   ]
+  },
+  {
+   "support": 0.001947877338360978,
+   "refute": 0.0031570903601868547,
+   "stance": "neutral",
+   "quote": "Saints waive ex-Chiefs DB, two-time Super Bowl champion in Week 11.",
+   "quoteProb": 0.004209453813582473,
+   "supQuote": "Saints waive ex-Chiefs DB, two-time Super Bowl champion in Week 11.",
+   "refQuote": "Saints waive ex-Chiefs DB, two-time Super Bowl champion in Week 11.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "Saints waive ex-Chiefs DB, two-time Super Bowl champion in Week 11",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Ob0ZEd1lmRkJOQzVYd3NPOEVkSUJoMG5WN2k4a1V6Z05QM2dyRzFqTUhPN2Nnem1mYk5SRk1YRnhDd1dnWEFQZlo0NGZkRTRtd29OREdGRjdNRDhRS0hUanZUbHZieElCSGx6STBfZFFMVWU2Mk9rNTN6TEZvQjA?oc=5",
+   "date": "Thu, 19 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44627443639478315,
+   "allSents": [
+    {
+     "text": "Saints waive ex-Chiefs DB, two-time Super Bowl champion in Week 11.",
+     "entail": 0.0062144107129909676,
+     "contradict": 0.048063300962964906,
+     "sim": 0.44627443639478315
+    }
+   ]
+  },
+  {
+   "support": 0.000016391026581919323,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Chiefs’ Travis Kelce, Patrick Mahomes had harsh words for Justin Tucker in 2024.",
+   "quoteProb": 0.000021854702109225764,
+   "supQuote": "Chiefs’ Travis Kelce, Patrick Mahomes had harsh words for Justin Tucker in 2024.",
+   "refQuote": "Chiefs’ Travis Kelce, Patrick Mahomes had harsh words for Justin Tucker in 2024.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Kansas City Star",
+   "title": "Chiefs’ Travis Kelce, Patrick Mahomes had harsh words for Justin Tucker in 2024",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMjNYMjNmajZKUGlwOWFJRWhVVWZvZTRTc0xSNG9HODVQcHZFR1pXM09aNzRPNTJtcXlwbzMteHByQ1dzSlZmMWlfQUNCTHFJOVdmR00yU2s5YnN0RmFFdWNES3VONXM1ZzE5VHBTYTVfSXZpekVnQUtldnZzXzlMRWprVS3SAYQBQVVfeXFMTlJHVnBPeDZYS0pIZ3RuVEFPWlB0U3pvaTZWWlNpRlc4ZzBNS2VTM2FpTDVPUWlnVUc3eFJCcl9TLUFHamtXeU9IaTNxSnRDVWVHWUtHQVk2U0pLNkNyZWFDcFRHeDNkR1YwQnpRVm50TnVPcmVOQUhoazZZSEM3cEpGR0hV?oc=5",
+   "date": "Wed, 28 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3312231174557676,
+   "allSents": [
+    {
+     "text": "Chiefs’ Travis Kelce, Patrick Mahomes had harsh words for Justin Tucker in 2024.",
+     "entail": 0.00024498340849741276,
+     "contradict": 0.9889507312624244,
+     "sim": 0.3312231174557676
+    }
+   ]
+  },
+  {
+   "support": 0.00037690903567895906,
+   "refute": 0.001954195904877054,
+   "stance": "neutral",
+   "quote": "Ex-Kansas City Chiefs Super Bowl hero signs with Indianapolis Colts.",
+   "quoteProb": 0.002605594539836072,
+   "supQuote": "Ex-Kansas City Chiefs Super Bowl hero signs with Indianapolis Colts.",
+   "refQuote": "Ex-Kansas City Chiefs Super Bowl hero signs with Indianapolis Colts.",
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "Ex-Kansas City Chiefs Super Bowl hero signs with Indianapolis Colts",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONUMxZUhvT3Jva1AxMDBESDgxY1BXV1hJa0FLakFlR0pUczRwS0pLVEpSYlRQb0RwZVh2UWp0c25PaUVJbU5EM0Z5UGt0ZkpaU0prenpscjdWY29oOHA0eTlPbHJGV2FabmV1WXdXeHdtcHVXaTMzV0JOUFNIa1QxQ3d3?oc=5",
+   "date": "Tue, 20 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5876489060391031,
+   "allSents": [
+    {
+     "text": "Ex-Kansas City Chiefs Super Bowl hero signs with Indianapolis Colts.",
+     "entail": 0.0006114776716478694,
+     "contradict": 0.00466259148609356,
+     "sim": 0.5876489060391031
+    }
+   ]
+  },
+  {
+   "support": 0.000047105703511077915,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "NFL Insider reveals Kansas City Chiefs had interest in WR Jauan Jennings - but they were always a long shot to sign him.",
+   "quoteProb": 0.00006280760468143722,
+   "supQuote": "NFL Insider reveals Kansas City Chiefs had interest in WR Jauan Jennings - but they were always a long shot to sign him.",
+   "refQuote": "NFL Insider reveals Kansas City Chiefs had interest in WR Jauan Jennings - but they were always a long shot to sign him.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "NFL Insider reveals Kansas City Chiefs had interest in WR Jauan Jennings - but they were always a long shot to sign him",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaWl1TUYtNEgxellQZjFyeGNaZFpIdU42OTVFLXN0MDd5RWhROEZtakpDdWdYRE5NMkdwSkM0SUItSzJ3VEVUV0p6aElwVGR4TVNxWHo1V1h0R3dfREdqbi0waGNMRkdnSGoySUVQOEdXejIzb3RWZWh6Wi1QWjBUY2hKT1FiN3c?oc=5",
+   "date": "Fri, 08 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3443486615433421,
+   "allSents": [
+    {
+     "text": "NFL Insider reveals Kansas City Chiefs had interest in WR Jauan Jennings - but they were always a long shot to sign him.",
+     "entail": 0.000495678130376478,
+     "contradict": 0.27465471897543586,
+     "sim": 0.3443486615433421
+    }
+   ]
+  },
+  {
+   "support": 0.00030324199136046854,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Veteran KC Chiefs DB to make 2026 season debut vs.",
+   "quoteProb": 0.0004043226551472914,
+   "supQuote": "Veteran KC Chiefs DB to make 2026 season debut vs.",
+   "refQuote": "Veteran KC Chiefs DB to make 2026 season debut vs.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "Veteran KC Chiefs DB to make 2026 season debut vs. Raiders in Week 4",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nU3M0RlR5dm1KbmRsM080eE1KRWpmeE5NT1RSVU5zRVlXTFZRZUs2RlVpUHN2ellZNXZLT2o0TmNrQy1aejhUcmg3RFBJR0w4T3hQLXA3NGxuOE9fY0wxOXBTYTAxTXFDUW1MWFV6RGRXZjFrdHA1TEFTZm82Q0k?oc=5",
+   "date": "Fri, 02 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41141438125951046,
+   "allSents": [
+    {
+     "text": "Veteran KC Chiefs DB to make 2026 season debut vs.",
+     "entail": 0.0012701495776558222,
+     "contradict": 0.9479977402009295,
+     "sim": 0.41141438125951046
+    }
+   ]
+  },
+  {
+   "support": 0.0006689062849171282,
+   "refute": 0.0011496272258253795,
+   "stance": "neutral",
+   "quote": "Kansas City Chiefs: Add Familiar Face/3x-Super Bowl Champion to the Squad.",
+   "quoteProb": 0.0015328363011005062,
+   "supQuote": "Kansas City Chiefs: Add Familiar Face/3x-Super Bowl Champion to the Squad.",
+   "refQuote": "Kansas City Chiefs: Add Familiar Face/3x-Super Bowl Champion to the Squad.",
+   "read": false,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "Kansas City Chiefs: Add Familiar Face/3x-Super Bowl Champion to the Squad",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX3FRUzc1ckl1bGxYRmRLdWdOVWYtRFRhNG5oUEZqalRJOEVmZG56bkt6MXV0Y3RDWnZvdnVJRF9SeFRLSndjUXZPLUhCa1lGaGc0VExKT3ZzVVpwWWFpaVdEMkVGSHlyVnhkZUVoNmJyVldIZGYtTGEtdW5yeUtrSEoxaFRzNFk?oc=5",
+   "date": "Mon, 12 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6349137977183398,
+   "allSents": [
+    {
+     "text": "Kansas City Chiefs: Add Familiar Face/3x-Super Bowl Champion to the Squad.",
+     "entail": 0.0009320495853598157,
+     "contradict": 0.0021396992431952644,
+     "sim": 0.6349137977183398
+    }
+   ]
+  },
+  {
+   "support": 0.00012276899679920005,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Current and former Kansas City Chiefs players flock to New York to celebrate Travis Kelce and Taylor Swift's wedding.",
+   "quoteProb": 0.00016369199573226673,
+   "supQuote": "Current and former Kansas City Chiefs players flock to New York to celebrate Travis Kelce and Taylor Swift's wedding.",
+   "refQuote": "Current and former Kansas City Chiefs players flock to New York to celebrate Travis Kelce and Taylor Swift's wedding.",
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Sports",
+   "title": "Current and former Kansas City Chiefs players flock to New York to celebrate Travis Kelce and Taylor Swift's wedding",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY1lweUZXajZMM3hDcUJncFZIaW4wWmk5UzFxRGh4RklCcVRBdEszODBMbHdwRGJKeUd4WUs1aG1HWlNKa2lkSDdDWVJsbTduQ09ZbENlUE9aZGZzTjNMRmwwUmNNb19DbzJEelQ1RmlXc3FmUG1aTlRtUmU4RnNIa0J3SXNTWkh0dlE?oc=5",
+   "date": "Sat, 04 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.39032688652495034,
+   "allSents": [
+    {
+     "text": "Current and former Kansas City Chiefs players flock to New York to celebrate Travis Kelce and Taylor Swift's wedding.",
+     "entail": 0.0006342762460927726,
+     "contradict": 0.14761835852910726,
+     "sim": 0.39032688652495034
+    }
+   ]
+  },
+  {
+   "support": 0.003505708577594607,
+   "refute": 0.013115355363722485,
+   "stance": "neutral",
+   "quote": "Comment in !lemmyshitpost. >With the Kansas City Chiefs headed to Super Bowl LVIII, influential MAGA Media personalities have started circulating conspiracy theories about the pop superstar, promoting the deranged notion that she is part of a sprawling psychological operations plot staged by the NFL and Democratic Party to deliver the 2024 presidential election to President Joe Biden. >Mr.",
+   "quoteProb": 0.017487140484963314,
+   "supQuote": "Comment in !lemmyshitpost. >With the Kansas City Chiefs headed to Super Bowl LVIII, influential MAGA Media personalities have started circulating conspiracy theories about the pop superstar, promoting the deranged notion that she is part of a sprawling psychological operations plot staged by the NFL and Democratic Party to deliver the 2024 presidential election to President Joe Biden. >Mr.",
+   "refQuote": "Comment in !lemmyshitpost. >With the Kansas City Chiefs headed to Super Bowl LVIII, influential MAGA Media personalities have started circulating conspiracy theories about the pop superstar, promoting the deranged notion that she is part of a sprawling psychological operations plot staged by the NFL and Democratic Party to deliver the 2024 presidential election to President Joe Biden. >Mr.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!lemmyshitpost",
+   "title": "Comment in !lemmyshitpost",
+   "url": "https://lemmy.ca/comment/6940935",
+   "date": "2024-02-02T21:42:19.721138Z",
+   "score": 23,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5509836110247552,
+   "allSents": [
+    {
+     "text": "Comment in !lemmyshitpost. >With the Kansas City Chiefs headed to Super Bowl LVIII, influential MAGA Media personalities have started circulating conspiracy theories about the pop superstar, promoting the deranged notion that she is part of a sprawling psychological operations plot staged by the NFL and Democratic Party to deliver the 2024 presidential election to President Joe Biden. >Mr.",
+     "entail": 0.010863905479266887,
+     "contradict": 0.04005189736674384,
+     "sim": 0.5509836110247552
+    }
+   ]
+  },
+  {
+   "support": 0.9891377322975143,
+   "refute": 0.005200351970770879,
+   "stance": "supports",
+   "quote": "Kansas City Chiefs win Super Bowl LVIII with game-winning touchdown pass Super Bowl LVIII concludes with joyous celebrations as the Kansas City Chiefs emerge victorious!",
+   "quoteProb": 0.9891978723368756,
+   "supQuote": "Kansas City Chiefs win Super Bowl LVIII with game-winning touchdown pass Super Bowl LVIII concludes with joyous celebrations as the Kansas City Chiefs emerge victorious!",
+   "refQuote": "The visibly emotional Midnight crooner, along with Kelce's mother, Donna Kelce, rushed onto the field in search of Travis Kelce to join in the celebration following the Chiefs' Super Bowl victory!San Francisco 49ers 22-25 Kansas City ChiefsAs the Lombardi Trophy is brought onto the field, the Chiefs prepare to raise it for the third time in five years.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Watch: Taylor Swift is joy personified as Travis Kelce's Kansas City Chiefs win Super Bowl LVIII",
+   "url": "https://www.hindustantimes.com/world-news/watch-taylor-swift-is-joy-personified-as-travis-kelces-kansas-city-chiefs-win-super-bowl-lviii-101707709736301.html",
+   "date": "Sun, 11 Feb 2024 20:16:00 GMT",
+   "words": 307,
+   "maxSim": 0.8753198776550816,
+   "allSents": [
+    {
+     "text": "Kansas City Chiefs win Super Bowl LVIII with game-winning touchdown pass Super Bowl LVIII concludes with joyous celebrations as the Kansas City Chiefs emerge victorious!",
+     "entail": 0.9891978723368756,
+     "contradict": 0.0006321835136148006,
+     "sim": 0.8753198776550816
+    },
+    {
+     "text": "Taylor Swift jumps with joy, cheering loudly for her beau and his team!Kansas City Chiefs win back-to-back Super Bowl championships with thrilling victory over San Francisco 49ersKansas City Chiefs win Super Bowl 2024Super Bowl LVIII, which some may know as the 2024 Super Bowl, saw the Kansas City Chiefs emerge victorious in a thrilling final against the San Francisco 49ers.",
+     "entail": 0.9889573121794306,
+     "contradict": 0.0013522219515674982,
+     "sim": 0.756570145743309
+    },
+    {
+     "text": "Watch: Taylor Swift is joy personified as Travis Kelce's Kansas City Chiefs win Super Bowl LVIII",
+     "entail": 0.9822305611304525,
+     "contradict": 0.0019380801569899367,
+     "sim": 0.6793470469512048
+    },
+    {
+     "text": "The win marked the Chiefs' third Super Bowl title in recent years, adding to their previous championships in 2020 and 2023.",
+     "entail": 0.0018271179608744064,
+     "contradict": 0.003609128638448739,
+     "sim": 0.6604402256706373
+    },
+    {
+     "text": "The visibly emotional Midnight crooner, along with Kelce's mother, Donna Kelce, rushed onto the field in search of Travis Kelce to join in the celebration following the Chiefs' Super Bowl victory!San Francisco 49ers 22-25 Kansas City ChiefsAs the Lombardi Trophy is brought onto the field, the Chiefs prepare to raise it for the third time in five years.",
+     "entail": 0.0023907986925637164,
+     "contradict": 0.007692933640793731,
+     "sim": 0.6527955719489671
+    },
+    {
+     "text": "Witness the historic moment that sealed victory for the Kansas City Chiefs.It was end-to-end stuff till the last minute and 49ers were ahead before the Kansas City Chiefs managed to score at the fag end.",
+     "entail": 0.0005482497475537369,
+     "contradict": 0.0031856547036788136,
+     "sim": 0.6511390724927136
+    },
+    {
+     "text": "Patrick Mahomes delivers the game-winning touchdown pass to Mecole Hardman, clinching back-to-back Super Bowl championships for the Kansas City Chiefs!",
+     "entail": 0.0011346954178941505,
+     "contradict": 0.0025141778207089507,
+     "sim": 0.6115235311728009
+    }
+   ]
+  },
+  {
+   "support": 0.08737120560288478,
+   "refute": 0.8578461265295273,
+   "stance": "refutes",
+   "quote": "(Image Via Getty)The Kansas City Chiefs’ historic three-peat hopes were crushed as the Philadelphia Eagles dominated Super Bowl LIX with a 40-22 victory.",
+   "quoteProb": 0.890710947560028,
+   "supQuote": "Once a key contributor to the Chiefs’ offense, Hardman’s production has taken a sharp decline, fueling talk that his time in Kansas City may be coming to an end.Hardman’s Struggles: From Super Bowl Hero to Uncertain FutureDespite scoring the game-winning touchdown in Super Bowl LVIII, Hardman has struggled to make an impact this season.",
+   "refQuote": "(Image Via Getty)The Kansas City Chiefs’ historic three-peat hopes were crushed as the Philadelphia Eagles dominated Super Bowl LIX with a 40-22 victory.",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Kansas City Chiefs Likely to Part Ways with Super Bowl LVIII Hero Mecole Hardman",
+   "url": "https://timesofindia.indiatimes.com/sports/nfl/news/kansas-city-chiefs-likely-to-part-ways-with-super-bowl-lviii-hero-mecole-hardman/articleshow/118121148.cms",
+   "date": "Mon, 10 Feb 2025 16:16:00 GMT",
+   "words": 436,
+   "maxSim": 0.7332558113086041,
+   "allSents": [
+    {
+     "text": "(Image Via Getty)The Kansas City Chiefs’ historic three-peat hopes were crushed as the Philadelphia Eagles dominated Super Bowl LIX with a 40-22 victory.",
+     "entail": 0.014095492525318883,
+     "contradict": 0.890710947560028,
+     "sim": 0.7332558113086041
+    },
+    {
+     "text": "Kansas City Chiefs Likely to Part Ways with Super Bowl LVIII Hero Mecole Hardman",
+     "entail": 0.008796274391540342,
+     "contradict": 0.9251062071424705,
+     "sim": 0.6662155126328421
+    },
+    {
+     "text": "Once a key contributor to the Chiefs’ offense, Hardman’s production has taken a sharp decline, fueling talk that his time in Kansas City may be coming to an end.Hardman’s Struggles: From Super Bowl Hero to Uncertain FutureDespite scoring the game-winning touchdown in Super Bowl LVIII, Hardman has struggled to make an impact this season.",
+     "entail": 0.12491753655362929,
+     "contradict": 0.06588241892059027,
+     "sim": 0.6132366858402919
+    },
+    {
+     "text": "Hardman’s contributions to Kansas City will not be forgotten, but the organization appears ready to move forward with younger talent to sustain its championship aspirations.Also Read : Super Bowl 2025: Jalen Hurts’ ‘Unbannable’ Cleats Steal the Spotlight Before Super Bowl LIX Revenge Win",
+     "entail": 0.023324183781976367,
+     "contradict": 0.7024611834377052,
+     "sim": 0.468735908365658
+    },
+    {
+     "text": "Yet, his juice in those gimmick-type plays is just as steady,” Holecek explained.Hardman’s tenure with the Chiefs has been filled with memorable moments, including his Pro Bowl selection as a rookie and his clutch Super Bowl performance.",
+     "entail": 0.00033726666360007606,
+     "contradict": 0.0014879469799308194,
+     "sim": 0.39098966995428336
+    }
+   ]
+  },
+  {
+   "support": 0.015602470047259558,
+   "refute": 0.5378687944330092,
+   "stance": "refutes",
+   "quote": "Kansas City Chiefs preparing for Super Bowl LVIII to feel like road game",
+   "quoteProb": 0.6509142642947787,
+   "supQuote": "Kansas City Chiefs (Reuters Photo)NEW DELHI: If the vibe at Opening Night for Super Bowl LVIII serves as any indication, the Kansas City Chiefs will be facing a road-game atmosphere at Allegiant Stadium come Sunday afternoon.",
+   "refQuote": "Kansas City Chiefs preparing for Super Bowl LVIII to feel like road game",
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Kansas City Chiefs preparing for Super Bowl LVIII to feel like road game",
+   "url": "https://timesofindia.indiatimes.com/sports/nfl/news/kansas-city-chiefs-preparing-for-super-bowl-lviii-to-feel-like-road-game/articleshow/107472521.cms",
+   "date": "Tue, 06 Feb 2024 23:24:00 GMT",
+   "words": 360,
+   "maxSim": 0.6714087926634493,
+   "allSents": [
+    {
+     "text": "Kansas City Chiefs (Reuters Photo)NEW DELHI: If the vibe at Opening Night for Super Bowl LVIII serves as any indication, the Kansas City Chiefs will be facing a road-game atmosphere at Allegiant Stadium come Sunday afternoon.",
+     "entail": 0.017988289296665166,
+     "contradict": 0.0885861191880114,
+     "sim": 0.6714087926634493
+    },
+    {
+     "text": "Kansas City Chiefs preparing for Super Bowl LVIII to feel like road game",
+     "entail": 0.0007549399107104001,
+     "contradict": 0.9819311574494223,
+     "sim": 0.6188675863954259
+    },
+    {
+     "text": "As the Chiefs gear up for Super Bowl LVIII, Kelce's unwavering focus and determination epitomize the team's collective mindset as they strive for victory.(Inputs from Reuters)",
+     "entail": 0.01290489157669197,
+     "contradict": 0.5467622473298692,
+     "sim": 0.5290413900108593
+    },
+    {
+     "text": "Kelce welcomed the partisan cheers from the Niners' gang, urging them to \"keep 'em coming.\"While a virtual home-field advantage might surpass the literal road-game feel that Patrick Mahomes experienced in his sole Super Bowl loss, the Chiefs remain undeterred.With a 3-0 record in the playoffs, including wins at Buffalo and Baltimore following a wild-card victory over the Dolphins, the team is prepared for any environment.",
+     "entail": 0.0008501499354833426,
+     "contradict": 0.003696283974541692,
+     "sim": 0.49758238040363395
+    },
+    {
+     "text": "I'm fired up,\" in response to inquiries about the impact of the fervent 49ers' fanbase on Sunday's game.The Chiefs have undergone significant defensive changes since their Super Bowl LIV triumph over the San Francisco 49ers, retaining only two starters.",
+     "entail": 0.005677758625604662,
+     "contradict": 0.979672890212286,
+     "sim": 0.45333792663975614
+    },
+    {
+     "text": "\"I love the boos more than I love the cheers,\" remarked Chiefs tight end Travis Kelce regarding the spirited San Francisco crowd on Monday night.",
+     "entail": 0.0003969356888835211,
+     "contradict": 0.22429946433588796,
+     "sim": 0.38314438363964975
+    }
+   ]
+  },
+  {
+   "support": 0.004024052241272819,
+   "refute": 0.2762945008086469,
+   "stance": "neutral",
+   "quote": "That followed the Kansas City Royals winning the World Series in 2015, the city’s first baseball championship in 30 years.Then last year the Chiefs defeated the Philadelphia Eagles 38-35 and prophetically vowed they would be back for more.",
+   "quoteProb": 0.36488280189681344,
+   "supQuote": "Five seasons ago the Chiefs defeated the 49ers for the team’s first Super Bowl championship in 50 years.",
+   "refQuote": "That followed the Kansas City Royals winning the World Series in 2015, the city’s first baseball championship in 30 years.Then last year the Chiefs defeated the Philadelphia Eagles 38-35 and prophetically vowed they would be back for more.",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Super Bowl: Gunfire at Kansas City Chiefs' victory parade kills 1, injures 22; ‘Nothing is safe,’ says Mayor",
+   "url": "https://www.livemint.com/sports/super-bowl-gunfire-at-kansas-city-chiefs-victory-parade-kills-1-injures-22-nothing-is-safe-says-mayor-11707957667262.html",
+   "date": "Wed, 14 Feb 2024 17:01:00 GMT",
+   "words": 1121,
+   "maxSim": 0.6428984150953707,
+   "allSents": [
+    {
+     "text": "Super Bowl: Gunfire at Kansas City Chiefs' victory parade kills 1, injures 22; ‘Nothing is safe,’ says Mayor",
+     "entail": 0.0010199111430994005,
+     "contradict": 0.005987520238442078,
+     "sim": 0.6428984150953707
+    },
+    {
+     "text": "Five seasons ago the Chiefs defeated the 49ers for the team’s first Super Bowl championship in 50 years.",
+     "entail": 0.00551319638240704,
+     "contradict": 0.015836148217966573,
+     "sim": 0.6194727013012188
+    },
+    {
+     "text": "That followed the Kansas City Royals winning the World Series in 2015, the city’s first baseball championship in 30 years.Then last year the Chiefs defeated the Philadelphia Eagles 38-35 and prophetically vowed they would be back for more.",
+     "entail": 0.00045322001445726704,
+     "contradict": 0.9846007104484199,
+     "sim": 0.5311768856221829
+    },
+    {
+     "text": "NFL fans say it’s ‘‘rigged’ as Kansas City Chiefs seal 3rd win in 5 years“I’m angry at what happened today.",
+     "entail": 0.0012324169304828857,
+     "contradict": 0.01687419179356114,
+     "sim": 0.498248972307161
+    },
+    {
+     "text": "Eight children were among 22 people hit by gunfire in a shooting at the end of Wednesday's parade to celebrate the Kansas City Chiefs' Super Bowl win, authorities said, as terrified fans ran for cover and yet another high-profile public event was marred by gun violence.",
+     "entail": 0.0014900082810690122,
+     "contradict": 0.002376088499162092,
+     "sim": 0.46256344018121576
+    },
+    {
+     "text": "Owner Clark Hunt was on one of the buses, holding the Lombardi Trophy.The city and the team each chipped in around $1 million for the event commemorating Travis Kelce, Mahomes and the Chiefs becoming the first team since Tom Brady and the New England Patriots two decades ago to defend their title.After decades without a championship, the city has gained experience with victory parades.",
+     "entail": 0.002038528046430183,
+     "contradict": 0.02570740507444609,
+     "sim": 0.42139287817942106
+    }
+   ]
+  },
+  {
+   "support": 0.9106379585605199,
+   "refute": 0.672719974070268,
+   "stance": "mixed",
+   "quote": "NFL Super Bowl LVIII 2024, Chiefs vs 49ers Highlights: Kansas City Chiefs Win Siper Bowl 58 with 25-22",
+   "quoteProb": 0.9843891691749426,
+   "supQuote": "NFL Super Bowl LVIII 2024, Chiefs vs 49ers Highlights: Kansas City Chiefs Win Siper Bowl 58 with 25-22",
+   "refQuote": "The San Francisco 49 ers lead with 22-19 in front against Kansas City Chiefs during overtime in Super Bowl 58.",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "NFL Super Bowl LVIII 2024, Chiefs vs 49ers Highlights: Kansas City Chiefs Win Siper Bowl 58 with 25-22",
+   "url": "https://www.moneycontrol.com/news/trends/nfl-super-bowl-lviii-2024-chiefs-vs-49ers-live-updates-get-ready-for-a-grand-vegas-showdown-liveblog-12242911.html",
+   "date": "Mon, 12 Feb 2024 01:36:00 GMT",
+   "words": 1080,
+   "maxSim": 0.8023215831793619,
+   "allSents": [
+    {
+     "text": "NFL Super Bowl LVIII 2024, Chiefs vs 49ers Highlights: Kansas City Chiefs Win Siper Bowl 58 with 25-22",
+     "entail": 0.9843891691749426,
+     "contradict": 0.0031839867941440983,
+     "sim": 0.8023215831793619
+    },
+    {
+     "text": "Kansas City Chiefs Win Siper Bowl 58 with 25-22 NFL Super Bowl Super Bowl Live Updates: Timeout called The 49 ers are ahead 22-19 against Kansas City Chiefs with just over 2 minutes left in overtime NFL Super Bowl Super Bowl Live Updates: 49 ers TAKE THE LEAD!",
+     "entail": 0.689384326717252,
+     "contradict": 0.1632449754316469,
+     "sim": 0.7102307996404211
+    },
+    {
+     "text": "NFL Super Bowl Super Bowl Live Updates: Kansas City Chiefs take lead Kansas City Chiefs go in front for the first time in the Superbowl 58, going 12-6 up over the San Francisco 49 ers NFL Super Bowl Super Bowl Live Updates: 49ers maintain 10-6 lead With five minutes to go in the 3rd quarter, the San Francisco 49ers continue to lead 10-6 against the Kansas City Chiefs at the Superbowl 58.",
+     "entail": 0.002016500096476673,
+     "contradict": 0.6251312554608622,
+     "sim": 0.6823053107922108
+    },
+    {
+     "text": "NFL Super Bowl Super Bowl Live Updates: Half-time update At halftime, San Francisco 49ers have dominated the match so far and lead the Kansas City Chiefs 10-3 at halftime NFL Super Bowl Super Bowl Live Updates: The matchup The Super Bowl 2024 will feature the champions of the American Football Conference (AFC) and the National Football Conference (NFC).",
+     "entail": 0.0037085753771281317,
+     "contradict": 0.3928198395293198,
+     "sim": 0.666070023101911
+    },
+    {
+     "text": "The San Francisco 49 ers lead with 22-19 in front against Kansas City Chiefs during overtime in Super Bowl 58.",
+     "entail": 0.0031723071137634866,
+     "contradict": 0.9827232783996267,
+     "sim": 0.6381993428446227
+    },
+    {
+     "text": "LiveSuper Bowl LVIII 2024: The Super Bowl showdown is taking place at Allegiant Stadium in Las Vegas, Nevada, where the defending champions, the Kansas City Chiefs, will take on NFC champions, the San Francisco 49ers.Read More▼What a thriller we have had in Super Bowl 58.",
+     "entail": 0.005408229105280855,
+     "contradict": 0.0313253460861691,
+     "sim": 0.6291804191055131
+    },
+    {
+     "text": "The Kansas City Chiefs looked down and out at halftime, trailing 3-10, but forged a superb comeback in the second half to win the match in overtime and crush the hopes of the San Francisco 49 ers.",
+     "entail": 0.00042900733520971645,
+     "contradict": 0.02314961432894346,
+     "sim": 0.6248368556652946
+    }
+   ]
+  },
+  {
+   "support": 0.0071089960910110965,
+   "refute": 0.6052257287179958,
+   "stance": "refutes",
+   "quote": "Its matchup against the 49ers' stacked group of skill-position players is one of the most interesting things to watch in Super Bowl LVIII.Advantage: ChiefsSpecial teamsNeither the Chiefs nor the 49ers have done a lot in their return game.",
+   "quoteProb": 0.6271890353906201,
+   "supQuote": "Here's how the Kansas City Chiefs and San Francisco 49ers stack up against each other at every position ahead of Super Bowl LVIII.QuarterbackThis is the Chiefs' biggest advantage.",
+   "refQuote": "Its matchup against the 49ers' stacked group of skill-position players is one of the most interesting things to watch in Super Bowl LVIII.Advantage: ChiefsSpecial teamsNeither the Chiefs nor the 49ers have done a lot in their return game.",
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "theScore",
+   "title": "Super Bowl LVIII Tale of the Tape: Who has the edge at each position group?",
+   "url": "https://www.thescore.com/nfl/news/2822634",
+   "date": "Wed, 07 Feb 2024 05:05:00 GMT",
+   "words": 1896,
+   "maxSim": 0.7170306359346087,
+   "allSents": [
+    {
+     "text": "Here's how the Kansas City Chiefs and San Francisco 49ers stack up against each other at every position ahead of Super Bowl LVIII.QuarterbackThis is the Chiefs' biggest advantage.",
+     "entail": 0.007211350778750185,
+     "contradict": 0.5447274558091622,
+     "sim": 0.7170306359346087
+    },
+    {
+     "text": "Kansas City spoiled Super Bowl dreams for Bosa, Warner, Arik Armstead, and Dre Greenlaw four years ago and for Javon Hargrave last year.Advantage: 49ersSecondaryIt's safe to say the Chiefs wouldn't be in this championship matchup if not for their stout defense, and their secondary is the unit's biggest strength.",
+     "entail": 0.0009691048481295319,
+     "contradict": 0.003141158060114227,
+     "sim": 0.6977854771717293
+    },
+    {
+     "text": "The Chiefs star led K.C. to its second Super Bowl title in four years last campaign while earning regular-season and Super Bowl MVP honors.",
+     "entail": 0.0019437678962997275,
+     "contradict": 0.011711371570834529,
+     "sim": 0.6384944982801705
+    },
+    {
+     "text": "Its matchup against the 49ers' stacked group of skill-position players is one of the most interesting things to watch in Super Bowl LVIII.Advantage: ChiefsSpecial teamsNeither the Chiefs nor the 49ers have done a lot in their return game.",
+     "entail": 0.007362863926231123,
+     "contradict": 0.9253504425169244,
+     "sim": 0.6233356250475286
+    },
+    {
+     "text": "The three-time Super Bowl champion Spagnuolo is the only offensive or defensive coordinator ever to lift the Lombardi Trophy in that role with multiple franchises (New York Giants and Chiefs).Advantage: Chiefs",
+     "entail": 0.000823186920179819,
+     "contradict": 0.0053782377063021644,
+     "sim": 0.5077578829711575
+    },
+    {
+     "text": "Being outplayed in the trenches explains why San Francisco hasn't dominated this postseason.The Chiefs have turned heads with Chris Jones, George Karlaftis, and Co., most recently in the AFC championship when they limited MVP front-runner Lamar Jackson and the Ravens to 10 points.",
+     "entail": 0.0005447512924948943,
+     "contradict": 0.008789987115212138,
+     "sim": 0.4994126934218469
+    },
+    {
+     "text": "Kansas City also rosters Clyde Edwards-Helaire, who's had flashes but was limited to one carry in the AFC title game.Running back depth isn't a strength in the Super Bowl, evidenced by the fact that Purdy and Mahomes rank second on their respective teams in rushing this postseason.",
+     "entail": 0.0010496880582834952,
+     "contradict": 0.010752659607539714,
+     "sim": 0.4856002428534158
+    }
+   ]
+  },
+  {
+   "support": 0.005741359539837273,
+   "refute": 0.42909237352378476,
+   "stance": "neutral",
+   "quote": "The Kansas City Chiefs have confirmed their spot for the 2024 AFC Championship game.",
+   "quoteProb": 0.4757530959563164,
+   "supQuote": "Who do the Chiefs play in AFC Championship Game 2024? Kansas City's road to Super Bowl LVIII explained",
+   "refQuote": "The Kansas City Chiefs have confirmed their spot for the 2024 AFC Championship game.",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "Who do the Chiefs play in AFC Championship Game 2024? Kansas City's road to Super Bowl LVIII explained",
+   "url": "https://www.sportskeeda.com/nfl/who-chiefs-play-afc-championship-game-2024-kansas-city-s-road-super-bowl-lviii-explained",
+   "date": "Fri, 31 May 2024 04:47:00 GMT",
+   "words": 421,
+   "maxSim": 0.7676231684848466,
+   "allSents": [
+    {
+     "text": "Who do the Chiefs play in AFC Championship Game 2024? Kansas City's road to Super Bowl LVIII explained",
+     "entail": 0.00631796796381423,
+     "contradict": 0.05390214931189046,
+     "sim": 0.7676231684848466
+    },
+    {
+     "text": "In last year's big game, the Kansas City Chiefs beat the Philadelphia Eagles 38-35 to hoist the Lombardi Trophy.",
+     "entail": 0.0019382042850025873,
+     "contradict": 0.014704261225629659,
+     "sim": 0.6669773094527575
+    },
+    {
+     "text": "The Kansas City Chiefs have confirmed their spot for the 2024 AFC Championship game.",
+     "entail": 0.002443963827892856,
+     "contradict": 0.8207397488659008,
+     "sim": 0.5938991306124917
+    },
+    {
+     "text": "NFL Playoffs: How to watch Kansas City Chiefs vs.",
+     "entail": 0.0018463500309449134,
+     "contradict": 0.4526418859611032,
+     "sim": 0.5766111153481415
+    },
+    {
+     "text": "In the wild-card round, the Chiefs beat the Miami Dolphins 26-7 at Arrowhead Stadium.",
+     "entail": 0.005228820425359844,
+     "contradict": 0.5839867836907192,
+     "sim": 0.5685188779782232
+    },
+    {
+     "text": "The Chiefs finished the regular season with an 11-6 record.",
+     "entail": 0.0002644564872775612,
+     "contradict": 0.06563603627995973,
+     "sim": 0.5138317104294974
+    },
+    {
+     "text": "Kansas City Chiefs QB Patrick Mahomes will continue to lead his team's offense in the AFC Championship game vs.",
+     "entail": 0.0011579027998392328,
+     "contradict": 0.04017623649691917,
+     "sim": 0.46143459421574184
+    }
+   ]
+  },
+  {
+   "support": 0.007346016366303459,
+   "refute": 0.013271147167947351,
+   "stance": "neutral",
+   "quote": "Super Bowl LVIII free agents with San Francisco 49ers and Kansas City Chiefs stars playing for their futures.",
+   "quoteProb": 0.017694862890596467,
+   "supQuote": "Super Bowl LVIII free agents with San Francisco 49ers and Kansas City Chiefs stars playing for their futures.",
+   "refQuote": "Super Bowl LVIII free agents with San Francisco 49ers and Kansas City Chiefs stars playing for their futures.",
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "dazn",
+   "title": "Super Bowl LVIII free agents with San Francisco 49ers and Kansas City Chiefs stars playing for their futures",
+   "url": "https://www.dazn.com/en-US/news/football/super-bowl-58-free-agents-with-san-francisco-49ers-and-kansas-city-chiefs-stars-playing-for-their-futures/1gdgjgthvmkr31esxnosoe53g9",
+   "date": "Thu, 01 Feb 2024 07:31:00 GMT",
+   "words": 0,
+   "maxSim": 0.5854049741900829,
+   "allSents": [
+    {
+     "text": "Super Bowl LVIII free agents with San Francisco 49ers and Kansas City Chiefs stars playing for their futures.",
+     "entail": 0.011974217148462425,
+     "contradict": 0.032093707539160674,
+     "sim": 0.5854049741900829
+    },
+    {
+     "text": "Appearing in a Super Bowl is the pinnacle of most players’ careers.",
+     "entail": 0.0005041307090251514,
+     "contradict": 0.004059256859695525,
+     "sim": 0.3633159290701977
+    }
+   ]
+  },
+  {
+   "support": 0.000052054468334995066,
+   "refute": 0.10834989074071558,
+   "stance": "neutral",
+   "quote": "Kansas City Chiefs waste no time trying to improve special teams after Week 12 loss with latest practice squad addition.",
+   "quoteProb": 0.10921810578301863,
+   "supQuote": "The Kansas City Chiefs signed a player to the practice squad that they first hosted on a tryout back in September.",
+   "refQuote": "Kansas City Chiefs waste no time trying to improve special teams after Week 12 loss with latest practice squad addition.",
+   "read": false,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "A to Z Sports on MSN",
+   "title": "Kansas City Chiefs waste no time trying to improve special teams after Week 12 loss with latest practice squad addition",
+   "url": "https://www.msn.com/en-us/sports/football/kansas-city-chiefs-waste-no-time-trying-to-improve-special-teams-after-week-12-loss-with-latest-practice-squad-addition/ar-AA2is7PP",
+   "date": "Sat, 28 Nov 2026 16:26:00 GMT",
+   "words": 0,
+   "maxSim": 0.45291241812119615,
+   "allSents": [
+    {
+     "text": "Kansas City Chiefs waste no time trying to improve special teams after Week 12 loss with latest practice squad addition.",
+     "entail": 0.0001111673332307127,
+     "contradict": 0.9955340143726507,
+     "sim": 0.45291241812119615
+    },
+    {
+     "text": "The Kansas City Chiefs signed a player to the practice squad that they first hosted on a tryout back in September.",
+     "entail": 0.00012253119205879565,
+     "contradict": 0.9910948958052122,
+     "sim": 0.4520086137244892
+    }
+   ]
+  },
+  {
+   "support": 0.0034239790675881475,
+   "refute": 0.0631698619185903,
+   "stance": "neutral",
+   "quote": "They went back the next year and lost to Brady and the Tampa Bay Buccaneers.The first Super Bowl involving both No.",
+   "quoteProb": 0.07987139915595697,
+   "supQuote": "Reid finally earned his ring with the Chiefs when they beat San Francisco in the Super Bowl following the 2019 season.",
+   "refQuote": "They went back the next year and lost to Brady and the Tampa Bay Buccaneers.The first Super Bowl involving both No.",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Kansas City Chiefs Beat Philadelphia Eagles 38-35 in Super Bowl",
+   "url": "https://www.news18.com/news/sports/nfl-super-bowl-lvii-result-philadelphia-eagles-vs-kansas-city-chiefs-highlights-match-report-7065937.html",
+   "date": "Sun, 12 Feb 2023 19:45:00 GMT",
+   "words": 1258,
+   "maxSim": 0.8009195541199596,
+   "allSents": [
+    {
+     "text": "Kansas City Chiefs Beat Philadelphia Eagles 38-35 in Super Bowl",
+     "entail": 0.0010542780560379873,
+     "contradict": 0.0015566909156647859,
+     "sim": 0.8009195541199596
+    },
+    {
+     "text": "But Jerick McKinnon slid at the 2, forcing the Eagles to use their last timeout.After Mahomes took a knee two times, Butker nailed his kick, sending thousands of red-clad Chiefs fans into a frenzy.The Chiefs won their second Super Bowl following the 2019 season, 50 years after the first one.",
+     "entail": 0.0033368125575069948,
+     "contradict": 0.017722395526312093,
+     "sim": 0.6411650821204034
+    },
+    {
+     "text": "Reid finally earned his ring with the Chiefs when they beat San Francisco in the Super Bowl following the 2019 season.",
+     "entail": 0.0052012138747466515,
+     "contradict": 0.014693366882770913,
+     "sim": 0.534250878893739
+    },
+    {
+     "text": "The Chiefs’ All-Pro tight end and Eagles All-Pro center Jason Kelce became the first set of brothers to play against each other in the Super Bowl.Their mom, Donna Kelce, wore a half-red, half-green jersey with No.",
+     "entail": 0.0005561454821733422,
+     "contradict": 0.009080757539042455,
+     "sim": 0.492655098519785
+    },
+    {
+     "text": "They went back the next year and lost to Brady and the Tampa Bay Buccaneers.The first Super Bowl involving both No.",
+     "entail": 0.0007614866282862489,
+     "contradict": 0.9867171250222873,
+     "sim": 0.44428398082808773
+    },
+    {
+     "text": "It was the third-highest scoring Super Bowl and the Eagles scored the most points by a losing team.Plenty of celebrities were the Eagles fans wearing, including Bradley Cooper and Kevin Hart, who wore a Reggie White No.",
+     "entail": 0.001032156194694872,
+     "contradict": 0.5390991621601572,
+     "sim": 0.39564494675665696
+    },
+    {
+     "text": "Fly!\" reverberated throughout the stadium, Mahomes and the Chiefs went back to work.The 27-year-old Mahomes became the third player to win his second NFL MVP award before age 28.",
+     "entail": 0.0004837703553972448,
+     "contradict": 0.00342894226212056,
+     "sim": 0.3885661750732016
+    }
+   ]
+  },
+  {
+   "support": 0.00032651306406740964,
+   "refute": 0.10405098920084245,
+   "stance": "neutral",
+   "quote": "Gregory Fisher-Imagn Images A frantic, 13-10 win over the Kansas City Chiefs with playoff implications hanging in the balance is surely something for Buffalo Bills fans to be thankful for.",
+   "quoteProb": 0.1172565534683077,
+   "supQuote": "The Buffalo Bills’ 13-10 win over the Kansas City Chiefs came with a bit of controversy.",
+   "refQuote": "Gregory Fisher-Imagn Images A frantic, 13-10 win over the Kansas City Chiefs with playoff implications hanging in the balance is surely something for Buffalo Bills fans to be thankful for.",
+   "read": true,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "A to Z Sports",
+   "title": "The Buffalo Bills’ Thanksgiving win over the Kansas City Chiefs apparently left one familiar figure with very little to be thankful for",
+   "url": "https://atozsports.com/nfl/buffalo-bills-news/the-buffalo-bills-thanksgiving-win-over-the-kansas-city-chiefs-apparently-left-one-familiar-figure-with-very-little-to-be-thankful-for/",
+   "date": "Fri, 27 Nov 2026 05:38:00 GMT",
+   "words": 469,
+   "maxSim": 0.5010204763646214,
+   "allSents": [
+    {
+     "text": "The Buffalo Bills’ 13-10 win over the Kansas City Chiefs came with a bit of controversy.",
+     "entail": 0.0006443528803857298,
+     "contradict": 0.2385852291529455,
+     "sim": 0.5010204763646214
+    },
+    {
+     "text": "Gregory Fisher-Imagn Images A frantic, 13-10 win over the Kansas City Chiefs with playoff implications hanging in the balance is surely something for Buffalo Bills fans to be thankful for.",
+     "entail": 0.0004254933081876636,
+     "contradict": 0.9409503802001107,
+     "sim": 0.45738450696306776
+    },
+    {
+     "text": "The Buffalo Bills’ Thanksgiving win over the Kansas City Chiefs apparently left one familiar figure with very little to be thankful for",
+     "entail": 0.0004366946788643612,
+     "contradict": 0.8955592706291956,
+     "sim": 0.4299885472931296
+    },
+    {
+     "text": "The Bills have stiff-armed the Chiefs in the standings and look should be able to ensure any postseason rematch comes in Highmark Stadium.",
+     "entail": 0.0006130849707564047,
+     "contradict": 0.914723858985667,
+     "sim": 0.4089462730998771
+    },
+    {
+     "text": "Nov 26, 2026; Orchard Park, New York, USA; Buffalo Bills defensive back Amani Hooker (22) breaks up a pass intended for Kansas City Chiefs wide receiver Rashee Rice (4) during the fourth quarter at New Highmark Stadium.",
+     "entail": 0.00016341402369573208,
+     "contradict": 0.9841542167405634,
+     "sim": 0.39410429526766855
+    },
+    {
+     "text": "And that’s before you get into any perceived favor Kansas City may has benefitted from over the years in controversial moments.",
+     "entail": 0.0008264585539431487,
+     "contradict": 0.22306640843188902,
+     "sim": 0.3829248127219721
+    },
+    {
+     "text": "Her Instagram account shows she believe the refs had it in for the Chiefs in this contest against the Bills.",
+     "entail": 0.0007833859032748712,
+     "contradict": 0.3557813153857594,
+     "sim": 0.3676902370027396
+    }
+   ]
+  },
+  {
+   "support": 0.00017249291720786077,
+   "refute": 0.0032061532074789973,
+   "stance": "neutral",
+   "quote": "The Kansas City Chiefs are benching kicker Harrison Butker, who has missed more field goals than anyone else in the NFL since last season ...",
+   "quoteProb": 0.00427487094330533,
+   "supQuote": "The Kansas City Chiefs are benching kicker Harrison Butker, who has missed more field goals than anyone else in the NFL since last season ...",
+   "refQuote": "The Kansas City Chiefs are benching kicker Harrison Butker, who has missed more field goals than anyone else in the NFL since last season ...",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "U.S. News & World Report",
+   "title": "Chiefs Bench Harrison Butker, Turn to Justin Tucker to Kick Thursday Night Against the Rams",
+   "url": "https://www.usnews.com/news/sports/articles/2026-11-29/chiefs-bench-harrison-butker-turn-to-justin-tucker-to-kick-thursday-night-against-the-rams",
+   "date": "Sun, 29 Nov 2026 07:59:00 GMT",
+   "words": 0,
+   "maxSim": 0.42225208570787537,
+   "allSents": [
+    {
+     "text": "The Kansas City Chiefs are benching kicker Harrison Butker, who has missed more field goals than anyone else in the NFL since last season ...",
+     "entail": 0.0006584484365309782,
+     "contradict": 0.5694549183927248,
+     "sim": 0.42225208570787537
+    }
+   ]
+  },
+  {
+   "support": 0.00039929550653815954,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Rashee Rice's $3.45 million debt takes an unexpected turn as Chiefs star lists his $160,000 Super Bowl ri.",
+   "quoteProb": 0.000532394008717546,
+   "supQuote": "Rashee Rice's $3.45 million debt takes an unexpected turn as Chiefs star lists his $160,000 Super Bowl ri.",
+   "refQuote": "Rashee Rice's $3.45 million debt takes an unexpected turn as Chiefs star lists his $160,000 Super Bowl ri.",
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Times of India",
+   "title": "Rashee Rice's $3.45 million debt takes an unexpected turn as Chiefs star lists his $160,000 Super Bowl ri",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUWJwXzJjbWZiUGU4dXBGa1M1NXVCWFpkbHJFbi1zbWFFZ3ZqaFExT1BqT081VXVZYTNHc3BwNjNHNlVwZjNORFR2Sm9mVHVlNFlIMUJOaEk0T19XNHU1NHBERTB3bWtHNGo2XzgyLUxtbG92ZWw5NF9KUU5XaGl1TkNVTTRJcGpZaENScENPUzlYR2E1b1AzeTRnX0Q4dVVJcVdpMXVOSk1NQ0lUWVJaSjZsSGVZcHIwZFBIcGUyLUZ2RGF3WWswaHpySE5UOHozYVFSTmJocFFJZVFNcUpWbGphQm5yQ01YZVJfOGdZQzAxZmJaaTZIZXBITDBkRjU4UHRKMmNra1IxQ2NtVzNEYzk1Zlpoc0kzem9GbjM3d3RaYzR6c004anNB0gGvAkFVX3lxTE1mUlBIMXc0bnhfMEowMHQtRHVYYnc4Q2xqdkdQTjBVMFhzUF9CZk1HRHlkZWg0U3diUEFwY1ZpLWc5d1czYjNjeGFvUW1rc05HVThhbDBXNkhkZ2REVVFQN0lFRzRVSEp3ZVluMFk1MkxfaGdCOHJOajlZc1ZsMjhVMHRRVmhVUS1DTlUwejJiSDRTc05QNnVHaW95WXdvR3lEQ0hJSEp6WFZ0cW5lMXdXbmVPNVNjVkwzVnRLZWI5b0xyLUtIWXBzZWtXTkxTZTdBa1p4ODl2Uk5PMUpDdG1TX1pDR0hsNXlmVnJfQ0I0NlBYdzRUeFdOUjRJTXVpRE1fZVFUQ1ZxbWlNekxwZ0ZkejBaTTR3NTUyRzhvdWd4bl90SGxTX25rdzRTN0Zqdw?oc=5",
+   "date": "Sat, 07 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3927035677896783,
+   "allSents": [
+    {
+     "text": "Rashee Rice's $3.45 million debt takes an unexpected turn as Chiefs star lists his $160,000 Super Bowl ri.",
+     "entail": 0.002010040255126924,
+     "contradict": 0.01225865920917987,
+     "sim": 0.3927035677896783
+    }
+   ]
+  },
+  {
+   "support": 0.748296665355454,
+   "refute": 0.3832744589211616,
+   "stance": "supports",
+   "quote": "Kansas City defeated San Francisco 25-22 in overtime in Super Bowl LVIII in February 2024, with Mahomes leading the decisive drive to secure the championship.",
+   "quoteProb": 0.9692150802407984,
+   "supQuote": "Kansas City defeated San Francisco 25-22 in overtime in Super Bowl LVIII in February 2024, with Mahomes leading the decisive drive to secure the championship.",
+   "refQuote": "Kansas City faces a competitive AFC field, while San Francisco must navigate the NFC's challenging postseason bracket.Is Chiefs vs.",
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Marca",
+   "title": "Chiefs vs. 49ers again? Super Bowl LXI rematch suddenly looks possible",
+   "url": "https://www.marca.com/en/nfl/2026/10/13/chiefs-vs-49ers-again-super-bowl-lxi-rematch-suddenly-looks-possible.html",
+   "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+   "words": 654,
+   "maxSim": 0.7750475192602524,
+   "allSents": [
+    {
+     "text": "Kansas City defeated San Francisco 25-22 in overtime in Super Bowl LVIII in February 2024, with Mahomes leading the decisive drive to secure the championship.",
+     "entail": 0.9692150802407984,
+     "contradict": 0.0008114404216964413,
+     "sim": 0.7750475192602524
+    },
+    {
+     "text": "To get there, Kansas City must win the AFC, and San Francisco must emerge from the NFC playoffs.The Chiefs have started fast behind MahomesKansas City has won its first four games, including a 30-27 victory over the Las Vegas Raiders in Week 4.",
+     "entail": 0.0008608250938677833,
+     "contradict": 0.13688272046715147,
+     "sim": 0.6744803921623768
+    },
+    {
+     "text": "Kansas City faces a competitive AFC field, while San Francisco must navigate the NFC's challenging postseason bracket.Is Chiefs vs.",
+     "entail": 0.001497351543633936,
+     "contradict": 0.7072268520502806,
+     "sim": 0.6203578630573253
+    },
+    {
+     "text": "ANGEL NAKAMURA Video Producer & Sports WriterUpdated 13/10/2026 - 16:52CDTThe Kansas City Chiefs and San Francisco 49ers are giving NFL fans an early reason to imagine another Super Bowl showdown.",
+     "entail": 0.0006498418993497627,
+     "contradict": 0.006101551052238085,
+     "sim": 0.6067616252970814
+    },
+    {
+     "text": "Kansas City's 4-0 start and San Francisco's 5-0 record put both teams in a strong position, but five weeks cannot establish who will reach February's championship game.The Chiefs need to keep their offense balanced and convert their early success into sustained dominance.",
+     "entail": 0.000870433433266373,
+     "contradict": 0.15747225963118833,
+     "sim": 0.6007238235587361
+    },
+    {
+     "text": "The undefeated record is an impressive start, but the 49ers must keep winning in a competitive NFC West and navigate the conference's other contenders.The Super Bowl LVIII connectionThe prospect of another Chiefs-49ers meeting carries a compelling history.",
+     "entail": 0.11294424575483399,
+     "contradict": 0.03457724343826589,
+     "sim": 0.5650820946627625
+    },
+    {
+     "text": "Through five weeks of the 2026 season, Kansas City is 4-0, while San Francisco has improved to 5-0 after a dramatic 32-29 victory over the Seattle Seahawks.Both teams have legitimate championship credentials.",
+     "entail": 0.0006942010905216191,
+     "contradict": 0.09779449094124767,
+     "sim": 0.5320228623125446
+    }
+   ]
+  },
+  {
+   "support": 0.011645936222174585,
+   "refute": 0.34444003546348156,
+   "stance": "neutral",
+   "quote": "THE @CHIEFS ARE SUPER BOWL CHAMPIONS ONCE AGAIN! #SBLVII pic.twitter.com/8PKGl0T9zj— NFL (@NFL) February 13, 2023",
+   "quoteProb": 0.3451556836708798,
+   "supQuote": "@NFL: THE @CHIEFS ARE SUPER BOWL CHAMPIONS ONCE AGAIN! #SBLVII pic.twitter.com/8PKGl0T9zj— NFL ….",
+   "refQuote": "THE @CHIEFS ARE SUPER BOWL CHAMPIONS ONCE AGAIN! #SBLVII pic.twitter.com/8PKGl0T9zj— NFL (@NFL) February 13, 2023",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@NFL: THE @CHIEFS ARE SUPER BOWL CHAMPIONS ONCE AGAIN! #SBLVII pic.twitter.com/8PKGl0T9zj— NFL …",
+   "url": "https://x.com/NFL/status/1624970509669765124",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.5370714712513247,
+   "allSents": [
+    {
+     "text": "@NFL: THE @CHIEFS ARE SUPER BOWL CHAMPIONS ONCE AGAIN! #SBLVII pic.twitter.com/8PKGl0T9zj— NFL ….",
+     "entail": 0.020559278371460165,
+     "contradict": 0.877138778173714,
+     "sim": 0.5370714712513247
+    },
+    {
+     "text": "THE @CHIEFS ARE SUPER BOWL CHAMPIONS ONCE AGAIN! #SBLVII pic.twitter.com/8PKGl0T9zj— NFL (@NFL) February 13, 2023",
+     "entail": 0.007214342094224738,
+     "contradict": 0.9148680326863553,
+     "sim": 0.5331821217943494
+    }
+   ]
+  },
+  {
+   "support": 0.0007284766366948594,
+   "refute": 0.031765211899143754,
+   "stance": "neutral",
+   "quote": "@Chiefs: HOIST IT HIGH 🏆 pic.twitter.com/AVMwme9H78— Kansas City Chiefs (@Chiefs) February 13, 20….",
+   "quoteProb": 0.037458701604106394,
+   "supQuote": "@Chiefs: HOIST IT HIGH 🏆 pic.twitter.com/AVMwme9H78— Kansas City Chiefs (@Chiefs) February 13, 20….",
+   "refQuote": "@Chiefs: HOIST IT HIGH 🏆 pic.twitter.com/AVMwme9H78— Kansas City Chiefs (@Chiefs) February 13, 20….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@Chiefs: HOIST IT HIGH 🏆 pic.twitter.com/AVMwme9H78— Kansas City Chiefs (@Chiefs) February 13, 20…",
+   "url": "https://x.com/Chiefs/status/1624974464055410689",
+   "date": "",
+   "foundIn": "News18",
+   "words": 0,
+   "maxSim": 0.48937821437243106,
+   "allSents": [
+    {
+     "text": "@Chiefs: HOIST IT HIGH 🏆 pic.twitter.com/AVMwme9H78— Kansas City Chiefs (@Chiefs) February 13, 20….",
+     "entail": 0.0015035225128826573,
+     "contradict": 0.1619760696190161,
+     "sim": 0.48937821437243106
+    },
+    {
+     "text": "HOIST IT HIGH 🏆 pic.twitter.com/AVMwme9H78— Kansas City Chiefs (@Chiefs) February 13, 2023",
+     "entail": 0.000974623831009373,
+     "contradict": 0.08814822676259508,
+     "sim": 0.46997744137430736
+    }
+   ]
+  },
+  {
+   "support": 0.00012577173286550559,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "A Northrop B-2 Spirit stealth bomber performing a flyover prior to the AFC Divisional Round playoff game between the Kansas City Chiefs and the Buffalo Bills.",
+   "quoteProb": 0.00016769564382067411,
+   "supQuote": "A Northrop B-2 Spirit stealth bomber performing a flyover prior to the AFC Divisional Round playoff game between the Kansas City Chiefs and the Buffalo Bills.",
+   "refQuote": "A Northrop B-2 Spirit stealth bomber performing a flyover prior to the AFC Divisional Round playoff game between the Kansas City Chiefs and the Buffalo Bills.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/KansasCityChiefs",
+   "title": "A Northrop B-2 Spirit stealth bomber performing a flyover prior to the AFC Divisional Round playoff game between the Kansas City Chiefs and the Buffalo Bills. The Kansas City Chiefs won 42-36. (2022)",
+   "url": "https://www.reddit.com/r/KansasCityChiefs/comments/1y6q8d6/a_northrop_b2_spirit_stealth_bomber_performing_a/",
+   "date": "2026-11-27T10:38:50.000Z",
+   "score": 2,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.37178528935633465,
+   "allSents": [
+    {
+     "text": "A Northrop B-2 Spirit stealth bomber performing a flyover prior to the AFC Divisional Round playoff game between the Kansas City Chiefs and the Buffalo Bills.",
+     "entail": 0.0008176253918248859,
+     "contradict": 0.984934310828196,
+     "sim": 0.37178528935633465
+    }
+   ]
+  },
+  {
+   "support": 0.00030011781916728,
+   "refute": 0.251437032711531,
+   "stance": "neutral",
+   "quote": "[Kansas City Chiefs] Matt Araiza has won AFC Special Teams Player of the Week.",
+   "quoteProb": 0.335249376948708,
+   "supQuote": "[Kansas City Chiefs] Matt Araiza has won AFC Special Teams Player of the Week.",
+   "refQuote": "[Kansas City Chiefs] Matt Araiza has won AFC Special Teams Player of the Week.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/KansasCityChiefs",
+   "title": "[Kansas City Chiefs] Matt Araiza has won AFC Special Teams Player of the Week",
+   "url": "https://www.reddit.com/r/KansasCityChiefs/comments/1x01848/kansas_city_chiefs_matt_araiza_has_won_afc/",
+   "date": "2026-10-07T16:33:25.000Z",
+   "score": 586,
+   "numComments": 62,
+   "words": 0,
+   "maxSim": 0.5250229703552567,
+   "allSents": [
+    {
+     "text": "[Kansas City Chiefs] Matt Araiza has won AFC Special Teams Player of the Week.",
+     "entail": 0.0006224030464843262,
+     "contradict": 0.9576458630374124,
+     "sim": 0.5250229703552567
+    }
+   ]
+  },
+  {
+   "support": 0.00014083049459689853,
+   "refute": 0.0046611698945981175,
+   "stance": "neutral",
+   "quote": "Not the last time, but I will forever remember Louie Aguiar's throw designed to look like a punt against Seattle (when Seattle was still in our division), which a WR caught at about the 1. The Chiefs offense couldn't do shit up to that point, and we won 19-14 I think.",
+   "quoteProb": 0.006214893192797491,
+   "supQuote": "Not the last time, but I will forever remember Louie Aguiar's throw designed to look like a punt against Seattle (when Seattle was still in our division), which a WR caught at about the 1. The Chiefs offense couldn't do shit up to that point, and we won 19-14 I think.",
+   "refQuote": "Not the last time, but I will forever remember Louie Aguiar's throw designed to look like a punt against Seattle (when Seattle was still in our division), which a WR caught at about the 1. The Chiefs offense couldn't do shit up to that point, and we won 19-14 I think.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/KansasCityChiefs",
+   "title": "Comment in r/KansasCityChiefs",
+   "url": "https://www.reddit.com/r/KansasCityChiefs/comments/1x01848/kansas_city_chiefs_matt_araiza_has_won_afc/",
+   "date": "2026-10-07T17:10:34.000Z",
+   "score": 13,
+   "numComments": 62,
+   "parentTitle": "[Kansas City Chiefs] Matt Araiza has won AFC Special Teams Player of the Week",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.47655947733206006,
+   "allSents": [
+    {
+     "text": "Not the last time, but I will forever remember Louie Aguiar's throw designed to look like a punt against Seattle (when Seattle was still in our division), which a WR caught at about the 1. The Chiefs offense couldn't do shit up to that point, and we won 19-14 I think.",
+     "entail": 0.0003722309245113454,
+     "contradict": 0.032964731036904324,
+     "sim": 0.47655947733206006
+    }
+   ]
+  },
+  {
+   "support": 0.00010067576855975348,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "2nd leading rusher on the chiefs last game",
+   "quoteProb": 0.0001342343580796713,
+   "supQuote": "2nd leading rusher on the chiefs last game",
+   "refQuote": "2nd leading rusher on the chiefs last game",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/KansasCityChiefs",
+   "title": "Comment in r/KansasCityChiefs",
+   "url": "https://www.reddit.com/r/KansasCityChiefs/comments/1x01848/kansas_city_chiefs_matt_araiza_has_won_afc/",
+   "date": "2026-10-07T18:52:30.000Z",
+   "score": 8,
+   "numComments": 62,
+   "parentTitle": "[Kansas City Chiefs] Matt Araiza has won AFC Special Teams Player of the Week",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.365878894378803,
+   "allSents": [
+    {
+     "text": "2nd leading rusher on the chiefs last game",
+     "entail": 0.0007131574652382409,
+     "contradict": 0.04551137263827324,
+     "sim": 0.365878894378803
+    }
+   ]
+  },
+  {
+   "support": 0.0003146132662694733,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "That’s the dumbest statement ever. Chiefs have scored 30 or more in 3/4 games and 24 in the other. 6th in the league in scoring.",
+   "quoteProb": 0.00041948435502596443,
+   "supQuote": "That’s the dumbest statement ever. Chiefs have scored 30 or more in 3/4 games and 24 in the other. 6th in the league in scoring.",
+   "refQuote": "That’s the dumbest statement ever. Chiefs have scored 30 or more in 3/4 games and 24 in the other. 6th in the league in scoring.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/KansasCityChiefs",
+   "title": "Comment in r/KansasCityChiefs",
+   "url": "https://www.reddit.com/r/KansasCityChiefs/comments/1x01848/kansas_city_chiefs_matt_araiza_has_won_afc/",
+   "date": "2026-10-07T16:42:56.000Z",
+   "score": 7,
+   "numComments": 62,
+   "parentTitle": "[Kansas City Chiefs] Matt Araiza has won AFC Special Teams Player of the Week",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.41472963987010736,
+   "allSents": [
+    {
+     "text": "That’s the dumbest statement ever. Chiefs have scored 30 or more in 3/4 games and 24 in the other. 6th in the league in scoring.",
+     "entail": 0.0012797000358870745,
+     "contradict": 0.6693897878422378,
+     "sim": 0.41472963987010736
+    }
+   ]
+  },
+  {
+   "support": 0.00014755148295016486,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "idk but the 90s were awesome (other than the Chiefs ineptitude)",
+   "quoteProb": 0.0001967353106002198,
+   "supQuote": "idk but the 90s were awesome (other than the Chiefs ineptitude)",
+   "refQuote": "idk but the 90s were awesome (other than the Chiefs ineptitude)",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/KansasCityChiefs",
+   "title": "Comment in r/KansasCityChiefs",
+   "url": "https://www.reddit.com/r/KansasCityChiefs/comments/1x01848/kansas_city_chiefs_matt_araiza_has_won_afc/",
+   "date": "2026-10-07T17:46:47.000Z",
+   "score": 5,
+   "numComments": 62,
+   "parentTitle": "[Kansas City Chiefs] Matt Araiza has won AFC Special Teams Player of the Week",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.40921939002147256,
+   "allSents": [
+    {
+     "text": "idk but the 90s were awesome (other than the Chiefs ineptitude)",
+     "entail": 0.000630449947546306,
+     "contradict": 0.866043733441837,
+     "sim": 0.40921939002147256
+    }
+   ]
+  },
+  {
+   "support": 0.0010459710523127114,
+   "refute": 0.019295204895916837,
+   "stance": "neutral",
+   "quote": "His teams are 0–5: 2022 49ers: **L, 44–23** Super Bowl LVIII: **L, 25–22 (OT)** 2024 49ers: **L, 28–18** 2025 Colts: **L, 23–20 (OT)** 2026 Colts: **L, 33–30 (OT)** Three overtime losses.",
+   "quoteProb": 0.02572693986122245,
+   "supQuote": "His teams are 0–5: 2022 49ers: **L, 44–23** Super Bowl LVIII: **L, 25–22 (OT)** 2024 49ers: **L, 28–18** 2025 Colts: **L, 23–20 (OT)** 2026 Colts: **L, 33–30 (OT)** Three overtime losses.",
+   "refQuote": "His teams are 0–5: 2022 49ers: **L, 44–23** Super Bowl LVIII: **L, 25–22 (OT)** 2024 49ers: **L, 28–18** 2025 Colts: **L, 23–20 (OT)** 2026 Colts: **L, 33–30 (OT)** Three overtime losses.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/KansasCityChiefs",
+   "title": "Charvarius Ward apparently left Kansas City with a lifetime non-compete clause",
+   "url": "https://www.reddit.com/r/KansasCityChiefs/comments/1wmylg6/charvarius_ward_apparently_left_kansas_city_with/",
+   "date": "2026-09-22T03:41:27.000Z",
+   "score": 269,
+   "numComments": 18,
+   "words": 0,
+   "maxSim": 0.4288075061087913,
+   "allSents": [
+    {
+     "text": "His teams are 0–5: 2022 49ers: **L, 44–23** Super Bowl LVIII: **L, 25–22 (OT)** 2024 49ers: **L, 28–18** 2025 Colts: **L, 23–20 (OT)** 2026 Colts: **L, 33–30 (OT)** Three overtime losses.",
+     "entail": 0.0037895293462193945,
+     "contradict": 0.8763073068621352,
+     "sim": 0.4288075061087913
+    }
+   ]
+  },
+  {
+   "support": 0.00023132561481493795,
+   "refute": 0.00025879707708485544,
+   "stance": "neutral",
+   "quote": "I think the three Super Bowl wins are beca….",
+   "quoteProb": 0.00029484325187224776,
+   "supQuote": "I think the three Super Bowl wins are because of a guy named Patrick Mahomes.",
+   "refQuote": "I think the three Super Bowl wins are beca….",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/KansasCityChiefs",
+   "title": "Say what? I think you may be slightly confused about your history. I think the three Super Bowl wins are beca…",
+   "url": "https://www.reddit.com/r/KansasCityChiefs/comments/1y73bhb/_/19tazxeap5bab/",
+   "date": "2026-11-28T06:38:08.000Z",
+   "score": 1,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.46576004393610526,
+   "allSents": [
+    {
+     "text": "I think the three Super Bowl wins are beca….",
+     "entail": 0.00046874006831092076,
+     "contradict": 0.0019329740086172374,
+     "sim": 0.46576004393610526
+    },
+    {
+     "text": "I think the three Super Bowl wins are because of a guy named Patrick Mahomes.",
+     "entail": 0.0005262538117400143,
+     "contradict": 0.001258350618592923,
+     "sim": 0.45591810195742033
+    }
+   ]
+  },
+  {
+   "support": 0.00007899797178057469,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Simmons won't play another snap for the Kansas City Chiefs or even in the NFL probably.",
+   "quoteProb": 0.00007899797178057469,
+   "supQuote": "Simmons won't play another snap for the Kansas City Chiefs or even in the NFL probably.",
+   "refQuote": "Simmons won't play another snap for the Kansas City Chiefs or even in the NFL probably.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/KansasCityChiefs",
+   "title": "Simmons won't play another snap for the Kansas City Chiefs or even in the NFL probably. He doesn't like playi…",
+   "url": "https://www.reddit.com/r/KansasCityChiefs/comments/1xxstk5/_/19st03ertfsv7/",
+   "date": "2026-11-18T04:33:37.000Z",
+   "score": -1,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4152133943469524,
+   "allSents": [
+    {
+     "text": "Simmons won't play another snap for the Kansas City Chiefs or even in the NFL probably.",
+     "entail": 0.00023998329603881253,
+     "contradict": 0.9274083160969939,
+     "sim": 0.4152133943469524
+    },
+    {
+     "text": "Simmons won't play another snap for the Kansas City Chiefs or even in the NFL probably.",
+     "entail": 0.00023998329603881253,
+     "contradict": 0.9274083160969939,
+     "sim": 0.4152133943469524
+    }
+   ]
+  }
+ ]
+}

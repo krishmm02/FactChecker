@@ -1,0 +1,3741 @@
+{
+ "id": "t12",
+ "claim": "Did the Titan submersible implode during a dive to the Titanic?",
+ "label": true,
+ "ms": 67896,
+ "verdict": "MOSTLY_TRUE",
+ "truth_score": 79,
+ "confidence": 79,
+ "counts": {
+  "read": 46,
+  "words": 27342,
+  "sentences": 320,
+  "supports": 34,
+  "refutes": 4,
+  "neutral": 48
+ },
+ "statement": "the Titan submersible imploded during a dive to the Titanic",
+ "units": [
+  {
+   "support": 0.37861958926027406,
+   "refute": 0.019500057959813927,
+   "stance": "neutral",
+   "quote": "Videos of 2021 Titan submersible expedition falsely linked to its implosion in 2023.",
+   "quoteProb": 0.5048261190136988,
+   "read": false,
+   "aid": "A55",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Videos of 2021 Titan submersible expedition falsely linked to its implosion in 2023",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GRk03RjlON0cycmk0VlRMdzZzX1EtUFFGS3ZGYkcwZnFfaVdWa0VrTVBBQ053N3FGLVJJbGR1YmxXR0xJSnptdGNfRFdWM3BCZUJiczFJdUw?oc=5",
+   "date": "Thu, 06 Jul 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5931651339803338,
+   "allSents": [
+    {
+     "text": "Videos of 2021 Titan submersible expedition falsely linked to its implosion in 2023.",
+     "entail": 0.6026949359764155,
+     "contradict": 0.045043843437971826,
+     "sim": 0.5931651339803338
+    }
+   ]
+  },
+  {
+   "support": 0.0005579914682783687,
+   "refute": 0.0030942024839648065,
+   "stance": "neutral",
+   "quote": "Image shows old Titanic painting, not wreckage of imploded sub.",
+   "quoteProb": 0.004125603311953076,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Image shows old Titanic painting, not wreckage of imploded sub",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OVGJBVWROSl9jSnVSWFVYM0RHZWJUQ0FwRTZ2bGlDOE0wcEt3a0R4Vk9WTTVXVHdCOTRaYUU1dG5Va3N4NXJVRV80Z1BKcE5HazNGZEJ4U2U?oc=5",
+   "date": "Wed, 28 Jun 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49047456343347445,
+   "allSents": [
+    {
+     "text": "Image shows old Titanic painting, not wreckage of imploded sub.",
+     "entail": 0.0013670907749362127,
+     "contradict": 0.017562095219706475,
+     "sim": 0.49047456343347445
+    }
+   ]
+  },
+  {
+   "support": 0.0001563124810075859,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Barbados video misrepresented as footage from Titanic-bound sub.",
+   "quoteProb": 0.00020841664134344786,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Barbados video misrepresented as footage from Titanic-bound sub",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94blFReUxIZVRVWXA0X0ZqU0piMnZIaUh2ak5JTi05T2VfeEhtT0x0TGUtVkJLZzRrOUVCQXlzVElaQm9fazR5NzkzR0Y1Z1FSWlNNaG1uVDg?oc=5",
+   "date": "Fri, 30 Jun 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3565304993282236,
+   "allSents": [
+    {
+     "text": "Barbados video misrepresented as footage from Titanic-bound sub.",
+     "entail": 0.0012903799778359209,
+     "contradict": 0.10578147819378082,
+     "sim": 0.3565304993282236
+    }
+   ]
+  },
+  {
+   "support": 0.00009836383894785283,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Did Coast Guard Release Audio of 'Banging Noises' Heard During Titanic Sub Search?.",
+   "quoteProb": 0.00013115178526380378,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Did Coast Guard Release Audio of 'Banging Noises' Heard During Titanic Sub Search?",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wdE53dFFaWU1sd3Z6VHBTVUZhQWFHbWo3RXlMUFFXLW1Kc09NbXlWQWdCQS02cVRGYXNLc25IWVB2SkozRnRIX25oLVVqNmptTERvSnVnQ1o4VFFjeVBEUEtHWUQ5SE4xMV9UcmVR?oc=5",
+   "date": "Fri, 23 Jun 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.33492477324753855,
+   "allSents": [
+    {
+     "text": "Did Coast Guard Release Audio of 'Banging Noises' Heard During Titanic Sub Search?.",
+     "entail": 0.0013143428166871916,
+     "contradict": 0.35890294539458706,
+     "sim": 0.33492477324753855
+    }
+   ]
+  },
+  {
+   "support": 0.00038520982217664097,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Photos misrepresented as debris from lost Titanic-bound sub.",
+   "quoteProb": 0.0005136130962355213,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Photos misrepresented as debris from lost Titanic-bound sub",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92R0dmTG5PSTk2YTVYU3Utc3Z1TjNSTUZsaDRmc2t1aGtXRUJpOGJOS25lYXJJNEpBSjJNNWF3YnpvQktQWERmVFJGUVl4NDZ3T29qZWo1TTE?oc=5",
+   "date": "Fri, 23 Jun 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40456282817005523,
+   "allSents": [
+    {
+     "text": "Photos misrepresented as debris from lost Titanic-bound sub.",
+     "entail": 0.0017192016209629792,
+     "contradict": 0.0516905489388979,
+     "sim": 0.40456282817005523
+    }
+   ]
+  },
+  {
+   "support": 0.00018511949792054347,
+   "refute": 0.20048999118653563,
+   "stance": "neutral",
+   "quote": "Did 'The Simpsons' Predict the Missing Titanic Submersible?.",
+   "quoteProb": 0.26731998824871417,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Did 'The Simpsons' Predict the Missing Titanic Submersible?",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZSDJFTnQ0VlVzVGZUWlYtUjlfUTlpaUVkTXduWFI4aUdTMUtfeW9pRElDS1IteEttLU51MEFnSEl6bGNMaHkzaEEyVGdlMThLeHRoUlJmTm9vOVdCdDBLSUJyVHpkQmppemRBMVFyUVN4YS1ycGVBd3dsMA?oc=5",
+   "date": "Thu, 22 Jun 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.511567238197245,
+   "allSents": [
+    {
+     "text": "Did 'The Simpsons' Predict the Missing Titanic Submersible?.",
+     "entail": 0.00040832928465533985,
+     "contradict": 0.8758153904550884,
+     "sim": 0.511567238197245
+    }
+   ]
+  },
+  {
+   "support": 0.0005869392750525251,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Did a Game Controller Operate the Missing Sub Exploring Titanic?.",
+   "quoteProb": 0.0007825857000700334,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Did a Game Controller Operate the Missing Sub Exploring Titanic?",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41ZDRSQzFVa2pkWExZcTlxd01tbGlNcE5VcFdKWklTeHlZUWFHSHNmWlFfWTJTN1IyWDN0SDRTYUctT21RUmN5YnA2U3FmTmJOeGYyTWRCV3l5VUItSW1xeTE0RlJVZFBsSTNTWmhfMEdpLUE?oc=5",
+   "date": "Tue, 20 Jun 2023 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41633660463763245,
+   "allSents": [
+    {
+     "text": "Did a Game Controller Operate the Missing Sub Exploring Titanic?.",
+     "entail": 0.0023544179914625867,
+     "contradict": 0.17282827145369953,
+     "sim": 0.41633660463763245
+    }
+   ]
+  },
+  {
+   "support": 0.6859387861673486,
+   "refute": 0.897433619793459,
+   "stance": "mixed",
+   "quote": "Titan submersible scientific director says it malfunctioned just before Titanic dive",
+   "quoteProb": 0.9589550758299165,
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Titan submersible scientific director says it malfunctioned just before Titanic dive",
+   "url": "https://www.thehindu.com/sci-tech/science/titan-submersibles-scientific-director-says-the-sub-malfunctioned-just-prior-to-the-titanic-dive/article68661778.ece",
+   "date": "Thu, 19 Sep 2024 19:00:00 GMT",
+   "words": 826,
+   "maxSim": 0.8213916176162797,
+   "allSents": [
+    {
+     "text": "The scientific director for the company that owned the Titan submersible that imploded last year while on its way to the Titanic wreckage testified Thursday (September 19, 2024) that the sub had malfunctioned just before the fatal dive.Appearing before a U.S.",
+     "entail": 0.9130120200325074,
+     "contradict": 0.012071892823489524,
+     "sim": 0.8213916176162797
+    },
+    {
+     "text": "Titan submersible scientific director says it malfunctioned just before Titanic dive",
+     "entail": 0.0013438942350990982,
+     "contradict": 0.9589550758299165,
+     "sim": 0.8010616947547856
+    },
+    {
+     "text": "The company has no full-time employees currently but has been represented by an attorney during the hearing.During the submersible’s final dive on June 18, 2023, the crew lost contact after an exchange of texts about the Titan’s depth and weight as it descended.",
+     "entail": 0.0003631159792329785,
+     "contradict": 0.9114777748210898,
+     "sim": 0.6546308175722704
+    },
+    {
+     "text": "Coast Guard panel, Steven Ross told the board about a platform issue the experimental submersible experienced in June 2023, just days before it imploded on its way to the Titanic site.",
+     "entail": 0.005250305571291497,
+     "contradict": 0.0019423790835636553,
+     "sim": 0.6145873278665299
+    },
+    {
+     "text": "Four days later, wreckage of the Titan was found on the ocean floor about 330 yards (300 meters) off the bow of the Titanic, Coast Guard officials said.No one on board survived.",
+     "entail": 0.00289362080494342,
+     "contradict": 0.0013203599645458313,
+     "sim": 0.5667576959057326
+    },
+    {
+     "text": "The malfunction caused passengers onboard the submersible to “tumble about,” and it took an hour to get them out of the water.“The submersible pilot, OceanGate co-founder Stockton Rush, crashed into bulkheading during the malfunction,” Mr.",
+     "entail": 0.0012867108564536022,
+     "contradict": 0.6027093513016367,
+     "sim": 0.5548431770162718
+    },
+    {
+     "text": "Rush was among five people who died when the submersible imploded en route to the site of the Titanic wreck in June 2023.Earlier Thursday (September 19, 2024), Renata Rojas, a mission specialist for the company, told the Coast Guard the firm was staffed by competent people who wanted to “make dreams come true.”",
+     "entail": 0.002527556486453243,
+     "contradict": 0.0022801341061574254,
+     "sim": 0.5433472888515929
+    }
+   ]
+  },
+  {
+   "support": 0.0012332818653904892,
+   "refute": 0.8151657178213512,
+   "stance": "refutes",
+   "quote": "Titan submersible malfunctioned just days before the Titanic dive, says sub's scientific director",
+   "quoteProb": 0.9791818093787862,
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Titan submersible malfunctioned just days before the Titanic dive, says sub's scientific director",
+   "url": "https://www.hindustantimes.com/world-news/us-news/titan-submersible-malfunctioned-just-days-before-the-titanic-dive-says-subs-scientific-director-101726794411538.html",
+   "date": "Thu, 19 Sep 2024 18:34:00 GMT",
+   "words": 487,
+   "maxSim": 0.8031577330861093,
+   "allSents": [
+    {
+     "text": "Titan submersible malfunctioned just days before the Titanic dive, says sub's scientific director",
+     "entail": 0.0013737071085983617,
+     "contradict": 0.9791818093787862,
+     "sim": 0.8031577330861093
+    },
+    {
+     "text": "However, the submersible soon imploded, killing everyone aboard.",
+     "entail": 0.0006050238801655433,
+     "contradict": 0.000473756770894702,
+     "sim": 0.5928044603876624
+    },
+    {
+     "text": "Steven Ross, the scientific director for OceanGate, which owned the Titan submersible, testified before a U.S.",
+     "entail": 0.00026644699368150274,
+     "contradict": 0.9784656781030168,
+     "sim": 0.5190686082445378
+    },
+    {
+     "text": "The other two managed to wedge themselves into the bow end cap,” he said.ALSO READ| Titan tragedy: Ex-OceanGate employee dismisses shocking allegations, says ‘I never at any point felt…’However, Ross was uncertain whether a safety inspection or hull assessment was conducted following this accident.What happened that day?The Titan’s final dive took place on June 18, 2023.",
+     "entail": 0.000366514519893158,
+     "contradict": 0.9254444868447438,
+     "sim": 0.5012262198084979
+    },
+    {
+     "text": "Communication with the submersible was lost after a brief exchange about its depth and weight as it descended.",
+     "entail": 0.0011277605021043564,
+     "contradict": 0.019729170890727014,
+     "sim": 0.4511899007177165
+    },
+    {
+     "text": "Ross explained that the malfunction had caused passengers onboard to be thrown around inside the submersible, and it was clearly an “uncomfortable” situation.",
+     "entail": 0.0018899568216312358,
+     "contradict": 0.023081507505085693,
+     "sim": 0.45037494204397105
+    },
+    {
+     "text": "It took the crew nearly an hour to extract the passengers from the water.Ross also disclosed that Stockton Rush, co-founder of OceanGate and the submersible’s pilot, hit the bulkheading during the incident, although no injuries were reported.",
+     "entail": 0.0016551231522685468,
+     "contradict": 0.5401038913363141,
+     "sim": 0.44066960116430287
+    }
+   ]
+  },
+  {
+   "support": 0.8560071746264548,
+   "refute": 0.44480610130958154,
+   "stance": "supports",
+   "quote": "Wendy Rush, wife of OceanGate CEO Stockton Rush, was aboard the support vessel Polar Prince when the Titan submersible imploded during its 2023 dive to the Titanic wreck.",
+   "quoteProb": 0.9893378139225893,
+   "read": true,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "'What was that bang': Oceangate CEO’s wife’s chilling moment hearing Titan sub implosion",
+   "url": "https://www.hindustantimes.com/trending/what-was-that-bang-oceangate-ceo-s-wife-s-chilling-moment-hearing-titan-sub-implosion-101748002134478.html",
+   "date": "Fri, 23 May 2025 05:49:00 GMT",
+   "words": 382,
+   "maxSim": 0.834213152809761,
+   "allSents": [
+    {
+     "text": "Monitoring the mission closely, she heard a sudden, sharp pop over the communication system — a sound she later realised marked the instant the vessel catastrophically failed deep beneath the North Atlantic.The Titan submersible, which was headed to the Titanic shipwreck in the North Atlantic sea, imploded during its journey in 2023.",
+     "entail": 0.4560152567380511,
+     "contradict": 0.07936377601132337,
+     "sim": 0.834213152809761
+    },
+    {
+     "text": "Wendy Rush, wife of OceanGate CEO Stockton Rush, was aboard the support vessel Polar Prince when the Titan submersible imploded during its 2023 dive to the Titanic wreck.",
+     "entail": 0.9893378139225893,
+     "contradict": 0.0005409153893950358,
+     "sim": 0.7458997731324108
+    },
+    {
+     "text": "Wendy asked, still unaware that it was the exact moment the Titan imploded, killing all five people on board.(Also read: OceanGate CEO, killed in Titan submersible dive, had claimed it was ‘safest thing ever’)Final moments captured in newly released footageThe US Coast Guard has released footage, obtained by the BBC, revealing the submersible’s final communications.",
+     "entail": 0.0006372020746194044,
+     "contradict": 0.01609508262360421,
+     "sim": 0.7249651540636858
+    },
+    {
+     "text": "“And everyone who stepped onboard the Titan after dive 80 was risking their life.”Despite these warnings from experts, OceanGate continued to operate the submersible.",
+     "entail": 0.0004892059297805699,
+     "contradict": 0.6711946723808985,
+     "sim": 0.6732589573747902
+    },
+    {
+     "text": "(Also read: Missing Titan submersible found without passengers?",
+     "entail": 0.0017363948621811353,
+     "contradict": 0.8425745709823926,
+     "sim": 0.6213926114233154
+    },
+    {
+     "text": "The ill-fated 2023 mission was the Titan’s 88th dive and its first deep-sea expedition of the year.Confusing signals and underwater evidenceAccording to a report by the New York Post, adding to the tragic confusion, the support ship received a message from Titan shortly after the implosion, stating it had dropped two weights to surface.",
+     "entail": 0.002188127953719806,
+     "contradict": 0.0943867507234024,
+     "sim": 0.5925968930960565
+    },
+    {
+     "text": "No, it’s fake news)Aftermath and ongoing investigationFollowing the tragedy, the Coast Guard recovered wreckage from the ocean floor, including parts of the Titan submersible, clothing, business cards, and Titanic-themed stickers.",
+     "entail": 0.0016486186928381663,
+     "contradict": 0.004904342511581642,
+     "sim": 0.5379104403948979
+    }
+   ]
+  },
+  {
+   "support": 0.7447642890878219,
+   "refute": 0.12773731507724295,
+   "stance": "supports",
+   "quote": "The OceanGate submersible imploded during its voyage to the centuries-old wreckage of Titanic, killing all five people on boardA view of the Horizon Arctic ship, as salvaged pieces of the Titan submersible from OceanGate Expeditions are returned(REUTERS)The debris of OceanGate's Titan submersible was brought ashore on Wednesday by a Canadian-flagged vessel.",
+   "quoteProb": 0.9915630494811694,
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "First glimpse of debris from imploded Titanic submersible",
+   "url": "https://www.livemint.com/news/world/first-glimpse-of-debris-from-imploded-titanic-submersible-11687971459691.html",
+   "date": "Wed, 28 Jun 2023 10:27:00 GMT",
+   "words": 445,
+   "maxSim": 0.8140609984018021,
+   "allSents": [
+    {
+     "text": "The OceanGate submersible imploded during its voyage to the centuries-old wreckage of Titanic, killing all five people on boardA view of the Horizon Arctic ship, as salvaged pieces of the Titan submersible from OceanGate Expeditions are returned(REUTERS)The debris of OceanGate's Titan submersible was brought ashore on Wednesday by a Canadian-flagged vessel.",
+     "entail": 0.9915630494811694,
+     "contradict": 0.0011598962141415067,
+     "sim": 0.8140609984018021
+    },
+    {
+     "text": "First glimpse of debris from imploded Titanic submersible",
+     "entail": 0.00436800790777991,
+     "contradict": 0.1718489223199449,
+     "sim": 0.7166497300144337
+    }
+   ]
+  },
+  {
+   "support": 0.7260502907015021,
+   "refute": 0.20463257628406328,
+   "stance": "supports",
+   "quote": "\"All Good Here\": Haunting Last Message Before OceanGate's Titan Submersible Imploded",
+   "quoteProb": 0.8399661867543406,
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "\"All Good Here\": Haunting Last Message Before OceanGate's Titan Submersible Imploded",
+   "url": "https://www.ndtv.com/world-news/all-good-here-haunting-last-message-before-oceangates-titan-submersible-imploded-6585522",
+   "date": "Tue, 17 Sep 2024 04:28:00 GMT",
+   "words": 436,
+   "maxSim": 0.6858099979446906,
+   "allSents": [
+    {
+     "text": "\"All Good Here\": Haunting Last Message Before OceanGate's Titan Submersible Imploded",
+     "entail": 0.8399661867543406,
+     "contradict": 0.0010916155442680547,
+     "sim": 0.6858099979446906
+    },
+    {
+     "text": "A public hearing has started to investigate the Titan submersible's catastrophic failure during its Titanic wreck expedition, which claimed five lives.",
+     "entail": 0.04000477377998923,
+     "contradict": 0.002356276720859122,
+     "sim": 0.6581891727560082
+    },
+    {
+     "text": "The crew responded with reassurance: \"yes\" and, \"all good here'' – their last transmission.At the hearing, The US Coast Guard also presented a haunting image of the OceanGate Titan submersible's tail cone, lying intact yet abandoned on the ocean floor at 12,500 feet.",
+     "entail": 0.00925552583132607,
+     "contradict": 0.447246327213184,
+     "sim": 0.562012508780298
+    },
+    {
+     "text": "The entire video can be viewed from the MBI website https://t.co/3TwwWq8TGt and downloaded from here: https://t.co/7lZwbu0dXZ#TitanMBI pic.twitter.com/PToLMpLFw0— USCG MaritimeCommons (@maritimecommons) September 16, 2024At the hearing, Tony Nissen, ex-engineering director at OceanGate, also testified that he had raised safety concerns about the submersible during his tenure.",
+     "entail": 0.001076965755689756,
+     "contradict": 0.13315968162516406,
+     "sim": 0.5104325673535087
+    },
+    {
+     "text": "The Marine Board presented an animation model in support of the Titan submersible hearing.",
+     "entail": 0.00011917407441008211,
+     "contradict": 0.9916707699183586,
+     "sim": 0.4754774571347406
+    },
+    {
+     "text": "A chilling 3-word text, \"all good here,\" appeared on screen, sent just moments before the submersible's catastrophic implosion.The recreation showed the Titan crew's communication with the support vessel, Polar Prince, which had requested improved communication after a brief loss of contact.",
+     "entail": 0.775711658235384,
+     "contradict": 0.006802729692768408,
+     "sim": 0.4733967892090521
+    },
+    {
+     "text": "He noted that the Titan was struck by lightning during a test mission in 2018, and that might have compromised its hull.",
+     "entail": 0.0014403254937344389,
+     "contradict": 0.827458498011644,
+     "sim": 0.41630260152869875
+    }
+   ]
+  },
+  {
+   "support": 0.7932401275169649,
+   "refute": 0.7389975163933611,
+   "stance": "mixed",
+   "quote": "They were on an expedition to the wreckage of Titanic at the bottom of the Atlantic Ocean at a depth of around 4,000 metres.In this photo released by Action Aviation, the submersible Titan is prepared for a dive into a remote area of the Atlantic Ocean on an expedition to the Titanic.",
+   "quoteProb": 0.9099414358694087,
+   "read": true,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "Explained: How Did 'Titan' Submersible Implode, What Could Have Gone Wrong?",
+   "url": "https://www.outlookindia.com/international/explained-how-did-titan-submersible-implode-what-could-have-gone-wrong-news-297839",
+   "date": "Sun, 25 Jun 2023 05:49:00 GMT",
+   "words": 1623,
+   "maxSim": 0.7768646418616894,
+   "allSents": [
+    {
+     "text": "HomeInternationalExplained how did titan submersible implode what could have gone wrong newsFive people in the submersible 'Titan' died after the vessel imploded underwater.",
+     "entail": 0.6439523805151446,
+     "contradict": 0.005558838589393535,
+     "sim": 0.7768646418616894
+    },
+    {
+     "text": "They were on an expedition to the wreckage of Titanic at the bottom of the Atlantic Ocean at a depth of around 4,000 metres.In this photo released by Action Aviation, the submersible Titan is prepared for a dive into a remote area of the Atlantic Ocean on an expedition to the Titanic.",
+     "entail": 0.0025847932371042192,
+     "contradict": 0.9099414358694087,
+     "sim": 0.744735487367754
+    },
+    {
+     "text": "Explained: How Did 'Titan' Submersible Implode, What Could Have Gone Wrong?",
+     "entail": 0.8246345674435392,
+     "contradict": 0.0012399055598306618,
+     "sim": 0.7218911330962294
+    },
+    {
+     "text": "The submersible 'Titan' imploded underwater in the Atlantic Ocean and all five people onboard were killed, according to authorities and the operator.",
+     "entail": 0.8430027098509052,
+     "contradict": 0.00037206121719013364,
+     "sim": 0.7075058276610668
+    },
+    {
+     "text": "While a detailed investigation will provide answers, a few indications have indeed emerged.Related ContentHere we explain what we know of Titan tragedy and what has been reported about the possible reasons for its implosion.What do we know of the Titan tragedy?The Titan submersible was on an expedition to the wreckage of Titanic.",
+     "entail": 0.21471419828196736,
+     "contradict": 0.27229252746113214,
+     "sim": 0.6691795423921452
+    },
+    {
+     "text": "The US Coast Guard on Thursday said that Titan imploded near the wreckage of Titanic in the Atlantic Ocean and all five people were killed.",
+     "entail": 0.0034406104993571314,
+     "contradict": 0.00282554793601341,
+     "sim": 0.661642547668966
+    },
+    {
+     "text": "The Titan submersible was reported missing on Sunday and a search operation began soon that involved sea and air assets of US and Canadian military being pressed into the operation.",
+     "entail": 0.004816701672711336,
+     "contradict": 0.025213968033181804,
+     "sim": 0.5764911074118867
+    }
+   ]
+  },
+  {
+   "support": 0.5194179215946854,
+   "refute": 0.21040661805318395,
+   "stance": "supports",
+   "quote": "Officials say missing Titan submersible imploded sometime this week, all 5 onboard dead",
+   "quoteProb": 0.6885969777279449,
+   "read": true,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "thehindu",
+   "title": "Officials say missing Titan submersible imploded sometime this week, all 5 onboard dead",
+   "url": "https://www.thehindu.com/news/international/a-debris-field-has-been-found-near-the-titanic-during-search-for-submersible-us-coast-guard-says/article66998963.ece",
+   "date": "Thu, 22 Jun 2023 09:48:00 GMT",
+   "words": 1226,
+   "maxSim": 0.7334680172282478,
+   "allSents": [
+    {
+     "text": "The desperate search to find the missing Titan submersible turned into a recovery effort Thursday after officials announced that the vessel imploded sometime this week, killing all five aboard, near the Titanic shipwreck.Deep-sea robots will continue to search the sea floor for clues about what happened deep in the North Atlantic.",
+     "entail": 0.011880753194906713,
+     "contradict": 0.024214176359102942,
+     "sim": 0.7334680172282478
+    },
+    {
+     "text": "Officials say missing Titan submersible imploded sometime this week, all 5 onboard dead",
+     "entail": 0.6885969777279449,
+     "contradict": 0.010397491064023942,
+     "sim": 0.6836249943613486
+    },
+    {
+     "text": "Coast Guard said a debris field was found at the bottom of the ocean near the Titanic, and the critical 96-hour mark passed when breathable air could have run out.The Coast Guard’s post on Twitter did not say whether officials believe the debris is connected to the Titan, which was on an expedition to view the wreckage of the Titanic.",
+     "entail": 0.001303690099787863,
+     "contradict": 0.30564293695672395,
+     "sim": 0.5404290351806601
+    },
+    {
+     "text": "\"It’s just a needle in a haystack situation unless you’ve got a pretty precise location.”Newly uncovered allegations suggest there had been significant warnings made about vessel safety during the submersible’s development.Broadcasters around the world started newscasts at the critical hour Thursday with news of the submersible.",
+     "entail": 0.0005358960487962373,
+     "contradict": 0.5516035978136903,
+     "sim": 0.5023623398443541
+    },
+    {
+     "text": "Coast Guard officials said underwater noises were detected in the search area Tuesday and Wednesday.Jamie Pringle, an expert in Forensic Geosciences at Keele University, in England, said even if the noises came from the submersible, \"The lack of oxygen is key now; even if they find it, they still need to get to the surface and unbolt it.\"The Titan was reported overdue Sunday afternoon about 435 miles (700 kilometers) south of St.",
+     "entail": 0.0010152203958489424,
+     "contradict": 0.9148015737248562,
+     "sim": 0.4954468089505048
+    },
+    {
+     "text": "Rotker said.Nicolai Roterman, a deep-sea ecologist and lecturer in marine biology at the University of Portsmouth, England, said the disappearance of the Titan highlights the dangers and unknowns of deep-sea tourism.“Even the most reliable technology can fail, and therefore accidents will happen.",
+     "entail": 0.016828299794369957,
+     "contradict": 0.005759115188432054,
+     "sim": 0.4944809743996132
+    },
+    {
+     "text": "District Court in Norfolk, Virginia, that oversees matters involving the Titanic shipwreck.One of the company’s first customers characterized a dive he made to the site two years ago as a “kamikaze operation.”“Imagine a metal tube a few meters long with a sheet of metal for a floor.",
+     "entail": 0.022021039760318575,
+     "contradict": 0.14579034569189575,
+     "sim": 0.47517819794058186
+    }
+   ]
+  },
+  {
+   "support": 0.8226335041787092,
+   "refute": 0.12199273983376821,
+   "stance": "supports",
+   "quote": "Chilling revelations: First image of imploded Titan submersible and haunting last words of the crew",
+   "quoteProb": 0.8246187270038395,
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Chilling revelations: First image of imploded Titan submersible and haunting last words of the crew",
+   "url": "https://timesofindia.indiatimes.com/etimes/trending/chilling-revelations-first-image-of-imploded-titan-submersible-and-haunting-last-words-of-the-crew/articleshow/113466618.cms",
+   "date": "Thu, 19 Sep 2024 09:09:00 GMT",
+   "words": 534,
+   "maxSim": 0.6480722090176725,
+   "allSents": [
+    {
+     "text": "Image source: Pelagic Research Services/US Coast GuardThe US Coast Guard has released the first image of the Titan submersible, which tragically imploded in June 2023, claiming the lives of five passengers.",
+     "entail": 0.8212009895959506,
+     "contradict": 0.0009242486718413006,
+     "sim": 0.6480722090176725
+    },
+    {
+     "text": "Chilling revelations: First image of imploded Titan submersible and haunting last words of the crew",
+     "entail": 0.8366030996750016,
+     "contradict": 0.0007900057551428548,
+     "sim": 0.6449862360819172
+    },
+    {
+     "text": "The Titan was on an expedition to explore the Titanic wreck when it succumbed to intense ocean pressure off the coast of Newfoundland.",
+     "entail": 0.014334664298605203,
+     "contradict": 0.03370528910602038,
+     "sim": 0.6086256316419709
+    },
+    {
+     "text": "OceanGate co-founder Stockton Rush was among five people who died when the submersible imploded en route to the Titanic wreck site in June 2023.Remembering the victimsOn June 18, 2023, five people lost their lives in the tragic implosion of the Titan.",
+     "entail": 0.039538436685867186,
+     "contradict": 0.0004796374304643996,
+     "sim": 0.5591293565607075
+    },
+    {
+     "text": "However, shortly after, communication was lost, and the vessel ultimately imploded.Concerns over construction materials and launch pressureDuring the hearing, Tony Nissen, the former engineering director at OceanGate, testified about the pressure he faced to accelerate the launch of the Titan, despite his reservations about the sub’s readiness.",
+     "entail": 0.37512588433383315,
+     "contradict": 0.0057538379588789965,
+     "sim": 0.5076607032506909
+    },
+    {
+     "text": "OceanGate faces backlash over submersible designOceanGate, the company responsible for the development of the Titan, has faced severe backlash following the tragedy.",
+     "entail": 0.0038486007342994465,
+     "contradict": 0.0900850732616274,
+     "sim": 0.4889690397854371
+    },
+    {
+     "text": "Alongside the image, a text conversation between the Titan crew and its support ship, Polar Prince, was disclosed, showing the crew’s chilling final message: “All good here,” sent as the submersible continued its descent.",
+     "entail": 0.0003179898915941895,
+     "contradict": 0.9860401080249074,
+     "sim": 0.4673387120914444
+    }
+   ]
+  },
+  {
+   "support": 0.6609940812234857,
+   "refute": 0.18950276541443728,
+   "stance": "supports",
+   "quote": "The submersible imploded, killing all five on board, in June 2023.The Transportation Safety Board of Canada released its final report Wednesday into the deadly 2023 Titan submersible implosion, blaming the damaged carbon hull and insufficient regulatory oversight as key causes.",
+   "quoteProb": 0.835035816048502,
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ABC News",
+   "title": "Titan submersible disaster caused by design flaws, company failures: Final report",
+   "url": "https://abcnews.com/Business/titan-submersible-disaster-caused-design-flaws-company-failures/story?id=133964969",
+   "date": "Tue, 16 Jun 2026 20:04:00 GMT",
+   "words": 461,
+   "maxSim": 0.7304365285820007,
+   "allSents": [
+    {
+     "text": "The submersible imploded on its 88th dive, killing all five on board who were on a deep-sea voyage to the Titanic wreckage on June 18, 2023.",
+     "entail": 0.0013764184398110503,
+     "contradict": 0.0011695676769209302,
+     "sim": 0.7304365285820007
+    },
+    {
+     "text": "The submersible imploded, killing all five on board, in June 2023.The Transportation Safety Board of Canada released its final report Wednesday into the deadly 2023 Titan submersible implosion, blaming the damaged carbon hull and insufficient regulatory oversight as key causes.",
+     "entail": 0.835035816048502,
+     "contradict": 0.0004943165212910616,
+     "sim": 0.6691809724487211
+    },
+    {
+     "text": "Titan submersible disaster caused by design flaws, company failures: Final report",
+     "entail": 0.13886887674843693,
+     "contradict": 0.013110619303285664,
+     "sim": 0.6582689360751018
+    },
+    {
+     "text": "Remotely operated vehicle image of the Titan submersible tail cone on the bottom of the Atlantic Ocean presented by the U.S.",
+     "entail": 0.0024040115423994736,
+     "contradict": 0.8064788743503207,
+     "sim": 0.512699045326438
+    }
+   ]
+  },
+  {
+   "support": 0.9853768205817336,
+   "refute": 0.019648073063086805,
+   "stance": "supports",
+   "quote": "Published: 2:02 PM, Jun 23, 2023 | Updated: 2:03 PM, Jun 23, 2023The private submersible Titan, operated by OceanGate, tragically imploded during its descent to the Titanic wreck, resulting in the loss of all five passengers on board.All passengers declared dead by the United States Coast Guard service.",
+   "quoteProb": 0.9894589115950593,
+   "read": true,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Zee Business",
+   "title": "How the Titanic sub lost all communication; know the 5 passengers, including one of Pakistan’s richest men",
+   "url": "https://www.zeebiz.com/world/news-how-the-titanic-sub-lost-all-communication-know-the-5-passengers-including-one-of-pakistan-s-richest-men-stst-241473",
+   "date": "Fri, 23 Jun 2023 07:03:00 GMT",
+   "words": 570,
+   "maxSim": 0.8100020317906211,
+   "allSents": [
+    {
+     "text": "In one of the most devastating tragedies in the annals of deep-sea exploration, the private submersible Titan, operated by OceanGate, imploded during a descent to the Titanic wreck, killing all on board.",
+     "entail": 0.9731305475417565,
+     "contradict": 0.0003286987396487945,
+     "sim": 0.8100020317906211
+    },
+    {
+     "text": "Published: 2:02 PM, Jun 23, 2023 | Updated: 2:03 PM, Jun 23, 2023The private submersible Titan, operated by OceanGate, tragically imploded during its descent to the Titanic wreck, resulting in the loss of all five passengers on board.All passengers declared dead by the United States Coast Guard service.",
+     "entail": 0.9894589115950593,
+     "contradict": 0.0007007762385094134,
+     "sim": 0.791213795762152
+    },
+    {
+     "text": "Authorities from the USCG have stated that the recovered debris aligns with evidence suggesting a severe implosion of the vessel.Merely 105 minutes after initiating its descent towards the Titanic wreck, the Titan encountered a loss of communication with its accompanying vessel, the Canadian research ship Polar Prince, which kickstarted a four-day long international search and rescue effort.",
+     "entail": 0.1817802122330707,
+     "contradict": 0.0648525363974678,
+     "sim": 0.5401055815865964
+    },
+    {
+     "text": "Family members have begun to share their memories and grief in the aftermath of this incident.Paul-Henri Nargeolet One of the five men lost on the Titan was Paul-Henry Nargeolet, a former French Navy diver with a remarkable career.",
+     "entail": 0.010061896867301773,
+     "contradict": 0.0056385478210984755,
+     "sim": 0.3663994386159744
+    },
+    {
+     "text": "He believed in the viability and thrill of deep-sea travel, and under his leadership, OceanGate offered customers trips to the Titanic wreck site.",
+     "entail": 0.0004279962660193736,
+     "contradict": 0.016354940791838617,
+     "sim": 0.353802377370734
+    },
+    {
+     "text": "Though many are questioning Rush’s mentality behind building the submersible, after his comments from older interviews calling into question excessive safety have gone viral.Hamish Harding British adventurer and the head of Action Aviation, Hamish Harding was a Dubai-based private jet dealership.",
+     "entail": 0.0001896913434911809,
+     "contradict": 0.9927014573301632,
+     "sim": 0.35343676440166444
+    }
+   ]
+  },
+  {
+   "support": 0.8841353881315367,
+   "refute": 0.20136883844958353,
+   "stance": "supports",
+   "quote": "The National Oceanic and Atmospheric Administration has released a chilling audio of the moment the Titan submersible imploded, killing all five passengers instantly as they descended towards the Titanic wreck site.",
+   "quoteProb": 0.9848681421656421,
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "Chilling Audio Of Moment Doomed Titanic Submersible Imploded Released",
+   "url": "https://www.ndtv.com/world-news/chilling-audio-of-titan-submersible-implosion-released-7698558/amp/1",
+   "date": "Wed, 12 Feb 2025 19:39:00 GMT",
+   "words": 337,
+   "maxSim": 0.7258522685213724,
+   "allSents": [
+    {
+     "text": "The National Oceanic and Atmospheric Administration has released a chilling audio of the moment the Titan submersible imploded, killing all five passengers instantly as they descended towards the Titanic wreck site.",
+     "entail": 0.9848681421656421,
+     "contradict": 0.00034121506679486203,
+     "sim": 0.7258522685213724
+    },
+    {
+     "text": "Chilling Audio Of Moment Doomed Titanic Submersible Imploded Released",
+     "entail": 0.00878475865816366,
+     "contradict": 0.37907620695325633,
+     "sim": 0.6262499401518189
+    },
+    {
+     "text": "The Titan submersible tragedy in 2023 claimed the lives of five individuals, including renowned British adventurer Hamish Harding, father-son duo Shahzada and Suleman Dawood, French national Paul-Henri Nargeolet, and Stockton Rush, CEO of OceanGate Expeditions.The incident prompted intense scrutiny over the sub's engineering as reports surfaced that the vessel had significant design flaws and was never independently certified for deep-sea travel.",
+     "entail": 0.015466403939407675,
+     "contradict": 0.007462541683134078,
+     "sim": 0.6120654701907102
+    },
+    {
+     "text": "The US Coast Guard said the clip reveals \"the suspected acoustic signature of the Titan submersible implosion.\"",
+     "entail": 0.7999741767197699,
+     "contradict": 0.0015118840217246948,
+     "sim": 0.5546057110810656
+    },
+    {
+     "text": "In October 2023, the US Coast Guard announced that it had recovered the last pieces of the submersible.Later, investigators concluded that the sub had several structural flaws and safety hazards and had not been independently reviewed - as is standard practice - before setting off for the depths of the ocean.",
+     "entail": 0.0019547121188092176,
+     "contradict": 0.15946130535672998,
+     "sim": 0.46445762645914607
+    },
+    {
+     "text": "Officials said that boom was the sound of the sub imploding before reaching the Titanic wreck on the bottom of the North Atlantic Ocean on June 18, 2023.",
+     "entail": 0.0014963529992562997,
+     "contradict": 0.0025592082218780904,
+     "sim": 0.4527858720189344
+    },
+    {
+     "text": "Also Read | Why Meta CEO Mark Zuckerberg Was Almost Sentenced To Death In PakistanThe Titan's mothership had lost communication with the small submersible less than two hours into the dive, triggering a frantic search for the missing vessel.",
+     "entail": 0.00027191542294106603,
+     "contradict": 0.9772178484309115,
+     "sim": 0.41519897135870293
+    }
+   ]
+  },
+  {
+   "support": 0.003746344316794544,
+   "refute": 0.13216737624403377,
+   "stance": "neutral",
+   "quote": "Probably within minutes.' He said briefings about 96 hours of oxygen supply and banging noises were a 'prolonged and nightmarish charade' that gave the crew members' families false hope.At least 46 people successfully travelled on OceanGate's submersible to the Titanic wreck site in 2021 and 2022, according to letters the company filed with a US District Court in Norfolk, Virginia, that oversees matters involving the Titanic shipwreck.",
+   "quoteProb": 0.17555553614662298,
+   "read": true,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Zee Business",
+   "title": "After 5 killed on a Titanic-bound submersible, authorities are trying to figure out how it imploded",
+   "url": "https://www.zeebiz.com/world/news-after-5-killed-on-a-titanic-bound-submersible-authorities-are-trying-to-figure-out-how-it-imploded-241579",
+   "date": "Sat, 24 Jun 2023 04:33:00 GMT",
+   "words": 1012,
+   "maxSim": 0.6820694865760445,
+   "allSents": [
+    {
+     "text": "After 5 killed on a Titanic-bound submersible, authorities are trying to figure out how it imploded",
+     "entail": 0.0009774292871079608,
+     "contradict": 0.0022927848973577003,
+     "sim": 0.6820694865760445
+    },
+    {
+     "text": "(Image: AP)Authorities turned their focus to determining why a submersible carrying people to the wreck of the Titanic imploded deep in the North Atlantic, as tributes poured in for the five aboard who were killed.",
+     "entail": 0.0007664060078799995,
+     "contradict": 0.001275876156244695,
+     "sim": 0.6201176671473909
+    },
+    {
+     "text": "At the depths in which the submersible was operating, the pressure is intense and unforgiving, he noted. 'Obviously, the slightest problem with the hull and its implosion is immediate,' P'tron said.",
+     "entail": 0.005733893553519967,
+     "contradict": 0.003338360035831493,
+     "sim": 0.5620631855962314
+    },
+    {
+     "text": "Director James Cameron, who has made multiple dives to the wreckage of the Titanic, told the BBC that he knew an 'extreme catastrophic event' had happened as soon as he heard the submersible had lost navigation and communications at the same time.'For me, there was no doubt,\" Cameron said.",
+     "entail": 0.003098770914807362,
+     "contradict": 0.000819209899596517,
+     "sim": 0.5378216500211219
+    },
+    {
+     "text": "Rescuers rushed ships, planes and other equipment to the site of the disappearance.Any sliver of hope that remained for finding the crew alive was wiped away early Thursday, when the submersible's 96-hour supply of air was expected to run out and the Coast Guard announced that debris had been found roughly 1,600 feet (488 metres) from the Titanic. 'The debris is consistent with the catastrophic loss of the pressure chamber,' Mauger said.",
+     "entail": 0.0005113319086862919,
+     "contradict": 0.0037666971083433836,
+     "sim": 0.5275357582678151
+    },
+    {
+     "text": "The investigation into what happened was already underway and would continue in the area around Titanic where debris from the submersible was found, said Rear Adm.",
+     "entail": 0.0006860251703305295,
+     "contradict": 0.002813340805480949,
+     "sim": 0.4874767885453513
+    },
+    {
+     "text": "Probably within minutes.' He said briefings about 96 hours of oxygen supply and banging noises were a 'prolonged and nightmarish charade' that gave the crew members' families false hope.At least 46 people successfully travelled on OceanGate's submersible to the Titanic wreck site in 2021 and 2022, according to letters the company filed with a US District Court in Norfolk, Virginia, that oversees matters involving the Titanic shipwreck.",
+     "entail": 0.00027574483317111903,
+     "contradict": 0.9791695929252495,
+     "sim": 0.47378706735229215
+    }
+   ]
+  },
+  {
+   "support": 0.5776833638720413,
+   "refute": 0.17826651908138474,
+   "stance": "supports",
+   "quote": "Days After Titan Sub Implosion, OceanGate Still Advertising Trips To Titanic Shipwreck",
+   "quoteProb": 0.7596347614064612,
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "outlookindia",
+   "title": "Days After Titan Sub Implosion, OceanGate Still Advertising Trips To Titanic Shipwreck",
+   "url": "https://www.outlookindia.com/international/days-after-titan-sub-implosion-oceangate-still-advertising-trips-to-titanic-shipwreck-news-299195",
+   "date": "Thu, 29 Jun 2023 23:58:00 GMT",
+   "words": 332,
+   "maxSim": 0.7076407110207742,
+   "allSents": [
+    {
+     "text": "The company has announced two upcoming mission dates, one from June 12-20 and another from June 21-29 in 2024.It has only been ten days since the US Coast Guard announced that the Titan submersible imploded, killing all five on-board, who were on their way to see the Titanic shipwreck.",
+     "entail": 0.03182917126878167,
+     "contradict": 0.009499454544335793,
+     "sim": 0.7076407110207742
+    },
+    {
+     "text": "Days After Titan Sub Implosion, OceanGate Still Advertising Trips To Titanic Shipwreck",
+     "entail": 0.9590664342125783,
+     "contradict": 0.0042373193973778605,
+     "sim": 0.5772197597662254
+    },
+    {
+     "text": "Every dive also has a scientific objective,\" the website described the expedition to the Titan shipwreck.According to a report by the Independent, one pilot, one “content expert” and three mission specialists — or passengers without any previous experience needed who pay $250,000— participate in every dive.",
+     "entail": 0.00009504264691183869,
+     "contradict": 0.9871889327816091,
+     "sim": 0.49130934651085656
+    },
+    {
+     "text": "The post has since then been deleted, according to the report.Meanwhile, the US Coast Guard on Thursday recovered what they said were human remains from the wreckage of the Titan submersible and is bringing the evidence back to the United States.",
+     "entail": 0.028687364629464265,
+     "contradict": 0.01453909059029421,
+     "sim": 0.45979617555925506
+    },
+    {
+     "text": "There is still a substantial amount of work to be done to understand the factors that led to the catastrophic loss of the TITAN and help ensure a similar tragedy does not occur again,\" US Coast Guard Chief Capt.",
+     "entail": 0.016561085475468855,
+     "contradict": 0.0035547866370590447,
+     "sim": 0.3796073921147796
+    }
+   ]
+  },
+  {
+   "support": 0.0062072560594716815,
+   "refute": 0.4928339385140781,
+   "stance": "refutes",
+   "quote": "environmentThe Titanic tourist submersible, which vanished during a voyage to the 111-year-old shipwreck at the bottom of the Atlantic Ocean, imploded, and the 5 people onboard are presumed dead.",
+   "quoteProb": 0.6565158667137887,
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "Titanic Tourist Submarine: Why was it hard to rescue Titan submersible?",
+   "url": "https://www.moneycontrol.com/news/videos/trends/travel/titanic-tourist-submarine-why-was-it-hard-to-rescue-titan-submersible-10848461.html",
+   "date": "Fri, 23 Jun 2023 12:30:00 GMT",
+   "words": 102,
+   "maxSim": 0.7431274810517542,
+   "allSents": [
+    {
+     "text": "Titanic Tourist Submarine: Why was it hard to rescue Titan submersible?",
+     "entail": 0.004822096516117729,
+     "contradict": 0.610400789264455,
+     "sim": 0.7431274810517542
+    },
+    {
+     "text": "environmentThe Titanic tourist submersible, which vanished during a voyage to the 111-year-old shipwreck at the bottom of the Atlantic Ocean, imploded, and the 5 people onboard are presumed dead.",
+     "entail": 0.008081976607987854,
+     "contradict": 0.7606868837356058,
+     "sim": 0.6789169922937606
+    },
+    {
+     "text": "The US Coast Guard said that an underwater vessel has located a debris field near the Titanic in the search for the missing submersible.",
+     "entail": 0.0010585272072670465,
+     "contradict": 0.0073688618228296135,
+     "sim": 0.4927990546412292
+    },
+    {
+     "text": "So, why was it tough to find the Titan sub in 5 days and what safety concerns an ex-OceanGate employee had raised for the Titan vessel in 2018?",
+     "entail": 0.0010446296954457939,
+     "contradict": 0.9081132070385309,
+     "sim": 0.4167344874774002
+    },
+    {
+     "text": "The 23,000-pound vessel named Titan was owned by OceanGate Expeditions.",
+     "entail": 0.0007395374826665898,
+     "contradict": 0.8694695690004367,
+     "sim": 0.4019306022288048
+    }
+   ]
+  },
+  {
+   "support": 0.624748986346161,
+   "refute": 0.8686906157504153,
+   "stance": "mixed",
+   "quote": "The Titan submersible, that went missing within a couple hours of its dive off the Canada coast on Sunday, probably imploded so fast that all five victims onboard would have been unaware of the event taking place, submersible experts said.",
+   "quoteProb": 0.9265716033255768,
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Titan submersible likely imploded so fast, passengers ‘never knew it happened’: Experts",
+   "url": "https://www.hindustantimes.com/world-news/titanic-submarine-missing-what-is-catastrophic-implosion-oceangate-shahzada-dawood-submarine-passengers-101687509411647.html",
+   "date": "Fri, 23 Jun 2023 02:25:00 GMT",
+   "words": 306,
+   "maxSim": 0.7941332054514846,
+   "allSents": [
+    {
+     "text": "The Titan submersible, that went missing within a couple hours of its dive off the Canada coast on Sunday, probably imploded so fast that all five victims onboard would have been unaware of the event taking place, submersible experts said.",
+     "entail": 0.00038983190964820104,
+     "contradict": 0.9265716033255768,
+     "sim": 0.7941332054514846
+    },
+    {
+     "text": "Titan submersible likely imploded so fast, passengers ‘never knew it happened’: Experts",
+     "entail": 0.8318208973813948,
+     "contradict": 0.0010100044285188733,
+     "sim": 0.7448852730736446
+    },
+    {
+     "text": "(LIVE updates on Missing Titan search op)The Titan submersible, operated by OceanGate Expeditions to explore the wreckage of the sunken Titanic off the coast of Newfoundland dives in an undated photograph.",
+     "entail": 0.0019596222630571744,
+     "contradict": 0.7435217717586815,
+     "sim": 0.7004414125147568
+    },
+    {
+     "text": "They said the debris found on the seafloor, 1,600 feet (500 meters) from the bow of the Titanic, indicated that the craft would have suffered a “catastrophic implosion\".Also Read: US Navy recorded the moment Titanic submersible imploded, was destroyed: ReportStefan Williams, an underwater robotics expert, speaking to AFP explained, \"Every 10 metres you descend into the water, you increase the pressure by effectively one atmosphere.\"",
+     "entail": 0.0035332532404597533,
+     "contradict": 0.0509970841430398,
+     "sim": 0.6563446800080337
+    },
+    {
+     "text": "The enormous water pressure at the level means any tiny weakness, crack could cause the submersible to instantly implode.All five people aboard, including a pilot and four passengers, perished in the incident.",
+     "entail": 0.0009253679045300479,
+     "contradict": 0.0032846655676601424,
+     "sim": 0.4958547303301692
+    },
+    {
+     "text": "John Mauger, of the First Coast Guard District told AP.Pakistani businessman Shahzada Dawood, his son Suleman Dawood; British adventurer Hamish Harding; and Titanic expert Paul-Henri Nargeolet were the passengers who died onboard the ill-fated Titan.",
+     "entail": 0.0013978846107278824,
+     "contradict": 0.0036267817800943753,
+     "sim": 0.4282223752581546
+    }
+   ]
+  },
+  {
+   "support": 0.9152422587623407,
+   "refute": 0.43662477817901757,
+   "stance": "supports",
+   "quote": "All five passengers onboard the OceanGate Titan submersible have died due to a ‘catastrophic implosion’ during its voyage towards the Titanic shipwreck.",
+   "quoteProb": 0.9794368202708585,
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Titanic submarine explainer: How OceanGate's Titan submersible imploded | 5 points",
+   "url": "https://www.livemint.com/news/india/titanic-submarine-missing-live-updates-shahzada-dawood-titan-submersible-us-navy-stockton-rush-paul-henri-nargeolet-11687492695971.html",
+   "date": "Thu, 22 Jun 2023 22:52:00 GMT",
+   "words": 678,
+   "maxSim": 0.821295646362524,
+   "allSents": [
+    {
+     "text": "Titanic submarine explainer: How OceanGate's Titan submersible imploded | 5 points",
+     "entail": 0.04244316746670057,
+     "contradict": 0.0015461384045872128,
+     "sim": 0.821295646362524
+    },
+    {
+     "text": "All five passengers onboard the OceanGate Titan submersible have died due to a ‘catastrophic implosion’ during its voyage towards the Titanic shipwreck.",
+     "entail": 0.9794368202708585,
+     "contradict": 0.0010407847423927101,
+     "sim": 0.706908512492885
+    },
+    {
+     "text": "The debris of the submersible has been found on the sea floor, around 500 metres away from the bow of the Titanic.Titanic submarine: The US Coastal Guard has confirmed that all five passengers onboard Titan have died(REUTERS)Titanium submarine updates: A four-day-long search for OceanGate's Titan submersible has come to a tragic end.",
+     "entail": 0.002837050069143638,
+     "contradict": 0.011272922321586224,
+     "sim": 0.7025789522221453
+    },
+    {
+     "text": "So far, only the debris of the Titan submersible has been found which is at 1,600 feet from the wreck of the Titanic ship.4.",
+     "entail": 0.001632420236094924,
+     "contradict": 0.0034316877248350744,
+     "sim": 0.6673602875090443
+    },
+    {
+     "text": "What is the OceanGate Titan submersible and how does it workThe Titan submersible, which is different from a submarine was designed by OceanGate.",
+     "entail": 0.00027645154142639654,
+     "contradict": 0.9833947489904026,
+     "sim": 0.5865943724598207
+    },
+    {
+     "text": "The US Coastal Guard has confirmed that all five passengers onboard Titan have died as the vessel was subject to \"catastrophic implosion\" at some point during its voyage towards the Titanic shipwreck.",
+     "entail": 0.9342974169650905,
+     "contradict": 0.0014171725913845053,
+     "sim": 0.5707173287543468
+    },
+    {
+     "text": "What happened on 18 June?On 18 June OceanGate's Titan submersible's third voyage to the Titanic, which struck an iceberg and sank in 1912, began.",
+     "entail": 0.004711148922720441,
+     "contradict": 0.2189069531683919,
+     "sim": 0.56830794581856
+    }
+   ]
+  },
+  {
+   "support": 0.7786283817456626,
+   "refute": 0.14566886949300759,
+   "stance": "supports",
+   "quote": "Titan submersible implosion Debris from the Titan, which is believed to have imploded on June 18 as it made its descent, was located about 12,500 feet (3,810 meters) underwater and roughly 1,600 feet (488 meters) from the Titanic on the ocean floor.",
+   "quoteProb": 0.816336007020308,
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India TV",
+   "title": "Titan submersible: Human remains recovered from wreckage of imploded Ocean Gate vessel",
+   "url": "https://www.indiatvnews.com/news/world/titan-submersible-wreckage-found-human-remains-recovered-updates-ocean-gate-tourist-submarine-titanic-wreckage-of-titanic-us-coast-guard-implosion-2023-06-29-878385",
+   "date": "Wed, 28 Jun 2023 19:01:00 GMT",
+   "words": 527,
+   "maxSim": 0.7887277236074549,
+   "allSents": [
+    {
+     "text": "Titan submersible implosion Debris from the Titan, which is believed to have imploded on June 18 as it made its descent, was located about 12,500 feet (3,810 meters) underwater and roughly 1,600 feet (488 meters) from the Titanic on the ocean floor.",
+     "entail": 0.816336007020308,
+     "contradict": 0.008652770147526485,
+     "sim": 0.7887277236074549
+    },
+    {
+     "text": "Titan submersible: Human remains recovered from wreckage of imploded Ocean Gate vessel",
+     "entail": 0.3505175118838233,
+     "contradict": 0.18670086620950718,
+     "sim": 0.7104315683072115
+    },
+    {
+     "text": "Portland: Ocean Gate implosion: Nearly a week after an ill-fated tourist submarine imploded during a voyage to view the wreckage of the Titanic, the US Coast Guard on Wednesday said they have recovered the wreckage of the submersible which contained \"human remains\".",
+     "entail": 0.002937558583457136,
+     "contradict": 0.011165931891130439,
+     "sim": 0.6692169612744486
+    },
+    {
+     "text": "All 5 passengers of missing Titan OceanGate submersible killed after catastrophic implosion Read all the Breaking News Live on indiatvnews.com and Get Latest English News & Updates from World",
+     "entail": 0.8256168569331503,
+     "contradict": 0.001514297797488986,
+     "sim": 0.58212472300752
+    },
+    {
+     "text": "\"The Coast Guard received debris and evidence recovered from the seafloor at the site of the TITAN submersible when the M/V HORIZON ARCTIC arrived in St.",
+     "entail": 0.01331232685244674,
+     "contradict": 0.09502183861083012,
+     "sim": 0.5476671493241375
+    },
+    {
+     "text": "An endless probe Recovering and scrutinizing the wreckage is a key part of the investigation into why the Titan imploded last week, killing all five people on board.",
+     "entail": 0.6152155884401465,
+     "contradict": 0.007164919941417672,
+     "sim": 0.44676107832675926
+    },
+    {
+     "text": "The major statement came hours after the announcement that debris from the Titan, collected from the seafloor more than 12,000 feet (3,658 meters) below the surface of the North Atlantic, had arrived in St.",
+     "entail": 0.009622866059365928,
+     "contradict": 0.03463515432804497,
+     "sim": 0.4324941133779831
+    }
+   ]
+  },
+  {
+   "support": 0.3340678429464764,
+   "refute": 0.0008810192819074692,
+   "stance": "neutral",
+   "quote": "Titan sub victims aware of fate for 48 seconds before vessel imploded.",
+   "quoteProb": 0.44542379059530185,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "7NEWS Australia",
+   "title": "Titan sub victims aware of fate for 48 seconds before vessel imploded",
+   "url": "https://7news.com.au/news/world/titan-sub-victims-aware-of-fate-for-48-seconds-before-vessel-popped-like-a-balloon-c-11253942",
+   "date": "Tue, 11 Jul 2023 19:10:00 GMT",
+   "words": 0,
+   "maxSim": 0.5064789840419477,
+   "allSents": [
+    {
+     "text": "Titan sub victims aware of fate for 48 seconds before vessel imploded.",
+     "entail": 0.7550324185859214,
+     "contradict": 0.004075067678779019,
+     "sim": 0.5064789840419477
+    }
+   ]
+  },
+  {
+   "support": 0.25710231653789556,
+   "refute": 0.03815926782239051,
+   "stance": "neutral",
+   "quote": "The implosion of the Titan has raised questions about the safety of private undersea exploration operations.",
+   "quoteProb": 0.32731854350390305,
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Titan submersible debris, human remains recovered",
+   "url": "https://timesofindia.indiatimes.com/world/us/titanic-submersible-debris-human-remains-recovered/articleshow/104349124.cms",
+   "date": "Thu, 12 Oct 2023 01:42:00 GMT",
+   "words": 256,
+   "maxSim": 0.5996563740571735,
+   "allSents": [
+    {
+     "text": "Titan submersible debris, human remains recovered",
+     "entail": 0.05425805649925338,
+     "contradict": 0.048150428254123426,
+     "sim": 0.5996563740571735
+    },
+    {
+     "text": "The implosion of the Titan has raised questions about the safety of private undersea exploration operations.",
+     "entail": 0.7652510729090919,
+     "contradict": 0.0025469715619848344,
+     "sim": 0.4497044490128737
+    },
+    {
+     "text": "The Coast Guard led the investigation, in conjunction with several other government agencies in the US and Canada.OceanGate is based in the US and OceanGate Expeditions, a related company that led the Titan’s dives to the Titanic, is registered in the Bahamas.",
+     "entail": 0.0010269616084906275,
+     "contradict": 0.5474909368024423,
+     "sim": 0.4426126057016566
+    }
+   ]
+  },
+  {
+   "support": 0.72991959291733,
+   "refute": 0.020494803781779557,
+   "stance": "supports",
+   "quote": "A mortician has explained what happened to the bodies of those who perished on board the submersible that suffered a “catastrophic implosion” during a trip to view the Titanic wreck.Five people were killed when the vessel, known as Titan, suffered a disaster deep beneath the ocean depths on June 18.",
+   "quoteProb": 0.7983211275350064,
+   "read": true,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "7NEWS Australia",
+   "title": "Mortician’s ‘educational and graphic’ answer about what really happened to bodies as Titan submersible imploded near Titanic wreck",
+   "url": "https://7news.com.au/lifestyle/morticians-educational-and-graphic-answer-about-what-happened-to-bodies-as-titan-submersible-imploded-near-titanic-wreck-c-11090080",
+   "date": "Sun, 25 Jun 2023 19:17:00 GMT",
+   "words": 903,
+   "maxSim": 0.7303772315744701,
+   "allSents": [
+    {
+     "text": "Mortician’s ‘educational and graphic’ answer about what really happened to bodies as Titan submersible imploded near Titanic wreck",
+     "entail": 0.17451530720260228,
+     "contradict": 0.01916786672471201,
+     "sim": 0.7303772315744701
+    },
+    {
+     "text": "A mortician has explained what happened to the bodies of those who perished on board the submersible that suffered a “catastrophic implosion” during a trip to view the Titanic wreck.Five people were killed when the vessel, known as Titan, suffered a disaster deep beneath the ocean depths on June 18.",
+     "entail": 0.7983211275350064,
+     "contradict": 0.0005887901632535414,
+     "sim": 0.7238477549759362
+    },
+    {
+     "text": "I do not think that they’re gonna find anything at the bottom of the ocean.”Instant deathsLauren explained how the five men would have likely died instantly in the implosion.OceanGate’s Titan submersible was carrying five passengers when it imploded.",
+     "entail": 0.5660860970392319,
+     "contradict": 0.030726458113956134,
+     "sim": 0.6244210503190959
+    },
+    {
+     "text": "Debris was later discovered on the ocean floor, around 490m from the bow of the Titanic.WATCH THE VIDEO ABOVE: Mortician explains what happens to body during submarine implosion.Know the news with the 7NEWS app: Download today ArrowLauren, a funeral director from the US, has now given her expert opinion on whether recovery teams would “find any pieces of people down there”.“The answer is no,” Lauren explained in a TikTok video.",
+     "entail": 0.0008877150069505382,
+     "contradict": 0.09466607048704252,
+     "sim": 0.4556202182225085
+    },
+    {
+     "text": "Credit: lovee.miss.lauren/@TikTokRemnants of clothes?Many viewers asked Lauren whether the remnants of the men’s clothes or belongings will be found, to which she responded, “No”.Be the first to know: “I also do not think that they will find any clothing, shoes, phones, etc.“When the submarine imploded, it also exploded.",
+     "entail": 0.002465938822989252,
+     "contradict": 0.0028747731633866963,
+     "sim": 0.3724152347435393
+    }
+   ]
+  },
+  {
+   "support": 0.001959960080617949,
+   "refute": 0.004133840990508436,
+   "stance": "neutral",
+   "quote": "Titan sub heartbreak: Mother stepped aside for son as he and father never returned from Titanic dive.",
+   "quoteProb": 0.005511787987344582,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Times of India",
+   "title": "Titan sub heartbreak: Mother stepped aside for son as he and father never returned from Titanic dive",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOV0FMWTI5UXRPLUc5ajg5NTB0YUNVZU4tcHYtSHJVcWFmenNTN0RLTUVIR09hOE9GUEdJbnRoVU02MVppV2M1cTZwbkVUTENLWGZJdC15d1pIN3FrcUM0OWZIajNvRmNucVBVcWVFTGpBcktuMWhMbjFwQnhWeDdzR2pyc2I0a1Z6NWNremk0dmR5VTFXY2JCYnNnbmlCVXZ5SDE1ejN1eWczRXd2OVVaTmMxOTBhRjNNNDNQdzR3aXdCcFNfUE93cS00UkN3Y09tMHowSDl2TXRnQm5RRHhGZmdUeS1pdlVOSmczSjJkTWctYW02a3FKUFF3QVA4WmNVVi10MWJJMNIBjAJBVV95cUxPdGFuZVdjVmY1Y1hkeU9UbHlpMmpBS0VDTWhzYUh4TjNudGYtMHlxem9WZnlyYTNSOF9HUFBxbHVWVi1EMEMyNnNkMGcwcWFiUDRFNzU0WGtiQlZBMUpYSUw4UlZkZWtYQmVxMmF3UFNJbDRRbkFianR2X0ZEdmZkSkdrZUxBeHdpYmFfcUJWSkVyOUhiV0h6ZXRyYVJQUXM5R3h1amRJRDNUc2NRa2xoMzlVM0d5X2VxOTJEaXNBbHFMTHZPd0tSaWNXaDg2aWVrSFNoaWFyOFJEOHdOWmZQOHlaVmhsb2gxM19TWXhVZG8zTXBnX3R6QTRwYWFMOWhyV1FGalNuZ3dONkkt?oc=5",
+   "date": "Sun, 26 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5414002549639942,
+   "allSents": [
+    {
+     "text": "Titan sub heartbreak: Mother stepped aside for son as he and father never returned from Titanic dive.",
+     "entail": 0.0037889273884906738,
+     "contradict": 0.013620534789599839,
+     "sim": 0.5414002549639942
+    }
+   ]
+  },
+  {
+   "support": 0.015552332260870095,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "\"Mousetrap For Billionaires\": OceanGate CEO Planned To Die In Titan Implosion, Friend Makes Shocking Claims.",
+   "quoteProb": 0.02073644301449346,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NDTV",
+   "title": "\"Mousetrap For Billionaires\": OceanGate CEO Planned To Die In Titan Implosion, Friend Makes Shocking Claims",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRDNuU0g3NkNTOWpOOGpDc1dTQjhOZTFLTVVYcEtmM2M5YXZhMzU4S2hfUmxwRHRWa1FMTzUzY283SlYtMkpnWUxFTFRGMkhnTHlaYkl1ZFV5cm1JV2xLbmhRVGRtMWFVUWNtaG5VZlFueEpWTUVUejRNVVd5UlVKcFVzWXVWMGFxN1JGcmtZQ1F0cS1PSlROMkpWT0hUMG8wOWp5NkpqNUYtd3BaSDRXV2x1b1JVTEV6cVd5QXBTS21MUFpkbmxiZDRzaHI5d9IB1gFBVV95cUxQdTRRVEhfWGlkQ0Jtb2JIcHJKM2JEaktMdl9tSlBuTkhTd0JKcUxNb0N0SkJvVWk0ZHIwclZPZWdtZWRmX1pfNV93a09lZ1haOUN5NTI0VW0wOXNKb01TQlc5bnNQVlpUeWhjcm4wQ0RWTmszb1BpRExRd1FEVHFzNWRxTUlCNGp6dTd0VTJkQ045dXRmVzhCdXo0M0ZUbk5uSHAzTm1yQ3BVa0Z0dWRkU2hMeG5ydDVILUpWZExOOXJNWlhKS09TTjN4RWVkdkVjRllQSXBB?oc=5",
+   "date": "Tue, 20 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.35071698126302253,
+   "allSents": [
+    {
+     "text": "\"Mousetrap For Billionaires\": OceanGate CEO Planned To Die In Titan Implosion, Friend Makes Shocking Claims.",
+     "entail": 0.14310305689199795,
+     "contradict": 0.08232605293816714,
+     "sim": 0.35071698126302253
+    }
+   ]
+  },
+  {
+   "support": 0.00010436009852960099,
+   "refute": 0.00022766362371529284,
+   "stance": "neutral",
+   "quote": "My husband and son dived to see the wreck of the Titanic, and never came back – this is what happened at sea.",
+   "quoteProb": 0.0003035514982870571,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "My husband and son dived to see the wreck of the Titanic, and never came back – this is what happened at sea",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQXzA4TFVhU0pyZEhacFB3amxsVHh5SzR2TndPcVRSbVFWSjU4ZVdhVjF5cXRaaTVoR3NCRGtvTG1pZkZkMVFhclZOYUVwUnRodlpqV2JhY2ZnQzR2UEZVMnBfa1R5NnhUWnBsYm9EVV9Ma3VlNFhEUEhqbjJFaVlFQ0pOcjhBa2xwUUdZTUNiaHRibG9YZzdWbWFObnFVbEVvaHV1YWJEUXNJbzRXbmszOEVoOA?oc=5",
+   "date": "Sat, 25 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4438805022119779,
+   "allSents": [
+    {
+     "text": "My husband and son dived to see the wreck of the Titanic, and never came back – this is what happened at sea.",
+     "entail": 0.0003384849132793718,
+     "contradict": 0.0038133808358703954,
+     "sim": 0.4438805022119779
+    }
+   ]
+  },
+  {
+   "support": 0.00020382070310278572,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Titan Safety Failures Made Disaster Inevitable, Says Explorer.",
+   "quoteProb": 0.00027176093747038096,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The European Magazine",
+   "title": "Titan Safety Failures Made Disaster Inevitable, Says Explorer",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSHlGZGVqSVVOV1NYVHdQRS1oOWFfUWxyQk13YnVCaFJqcS1JMjZXNHU3bDRDaXdWZ0pyMXlzZHRfWVJRUVlMQWRCQWsxeWF5LXVVR3E5dU1hWk5oTWpDMUlrb3VTUkx5MUJ5MnVFekx1aEs1aWhjbjY5bDBYejRmeWk3dEVtTlhJcFhXX2picERKUVVmSE03bUVQOTNoVFRtdTMzMzRWaDB3RUlTRTd2MzJfZHUxVGoxcy1CM3FnN3JRTlRsRnkyQ3dSeHhiZw?oc=5",
+   "date": "Tue, 23 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3844842633985151,
+   "allSents": [
+    {
+     "text": "Titan Safety Failures Made Disaster Inevitable, Says Explorer.",
+     "entail": 0.0011258466877549303,
+     "contradict": 0.008882758642250861,
+     "sim": 0.3844842633985151
+    }
+   ]
+  },
+  {
+   "support": 0.0025590607432955177,
+   "refute": 0.04389651704655012,
+   "stance": "neutral",
+   "quote": "Titanic submersible widow says implosion was 'best of all worst-case scenarios' | ITV News.",
+   "quoteProb": 0.05852868939540016,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ITVX",
+   "title": "Titanic submersible widow says implosion was 'best of all worst-case scenarios' | ITV News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZFd4QWhjUWx1cDZXZ3hpdl9YaVFHeDNTODFlcVhwX0I2eGw5TUxCam5DMWFpa0hZX0JXV1B5VC0zV2ltbkFPQVRYeGNRTUs5M2NxelZWdGdmTkdXU1I5blVQbWUtRmNtQ0MxQ1JMdUJfbjFTYTBuV0xuWkJ5SlF5STVsbzBsc2RLSDFkdy1LVzNYSnhwQklvVnB1UkpYLWxMbEsyYkg0NUFFTkt0bVA4Z1BjOA?oc=5",
+   "date": "Mon, 11 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5473977059138888,
+   "allSents": [
+    {
+     "text": "Titanic submersible widow says implosion was 'best of all worst-case scenarios' | ITV News.",
+     "entail": 0.004827160148715825,
+     "contradict": 0.13782514129797857,
+     "sim": 0.5473977059138888
+    }
+   ]
+  },
+  {
+   "support": 0.00009690726032084219,
+   "refute": 0.42497273704130645,
+   "stance": "neutral",
+   "quote": "OceanGate's Titan submersible operated with complete lack of oversight, TSB report finds.",
+   "quoteProb": 0.5666303160550753,
+   "read": false,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CBC",
+   "title": "OceanGate's Titan submersible operated with complete lack of oversight, TSB report finds",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWmptR2hqRnZyRlFPeWVtQXBTVmhJZkdjRV9hQnJEdG5GRmtIR1ctYXh0cTh1a1g5X19ZOVFSU25Pd3ZocnpKZ1dmelpObHUwU2xCOHdyeUxLdy1ENHB2Rjl2WVhnSGl2a3JPdGplMnJCc1BEME9QVGNFOERaTGd2QkZuNTFwTVpzbzR6dmFsQWxNbl9mQXFhaWJjMlg0dlRSQmhWVzdB?oc=5",
+   "date": "Wed, 17 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5919895915532475,
+   "allSents": [
+    {
+     "text": "OceanGate's Titan submersible operated with complete lack of oversight, TSB report finds.",
+     "entail": 0.00015488013771024908,
+     "contradict": 0.988368501147899,
+     "sim": 0.5919895915532475
+    }
+   ]
+  },
+  {
+   "support": 0.4022820957617571,
+   "refute": 0.001657427546854382,
+   "stance": "neutral",
+   "quote": "How the doomed Titan sub dived without oversight.",
+   "quoteProb": 0.5363761276823428,
+   "read": false,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Divernet",
+   "title": "How the doomed Titan sub dived without oversight",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNenp6UjNQcEZ6dEJrak9xbzhOcW5BcEJIcFNTRG95bjlpY2ZzMWJaLVdzVDhXS0dpdWVDT1M0ekwwbnozUE1WUzBEUlhnb3VhV19vcjZYTTZYaGhHSXo1Q0QtNjBkNVpBYkRPc04xUjd0UHJGVjVVbUFpQ1VFME5JSnNmYlRveTQ5?oc=5",
+   "date": "Fri, 19 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5636541128800671,
+   "allSents": [
+    {
+     "text": "How the doomed Titan sub dived without oversight.",
+     "entail": 0.712037611088649,
+     "contradict": 0.004615050731580858,
+     "sim": 0.5636541128800671
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "read": true,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Titan submersible: What is a catastrophic implosion?",
+   "url": "https://timesofindia.indiatimes.com/world/us/titan-submersible-what-is-a-catastrophic-implosion/amp_articleshow/101211206.cms",
+   "date": "Thu, 18 Jun 2026 07:00:00 GMT",
+   "words": 270,
+   "maxSim": 0.6750337957799497,
+   "allSents": [
+    {
+     "text": "Titan submersible: What is a catastrophic implosion?",
+     "entail": 0.5963819705078389,
+     "contradict": 0.00792423760136397,
+     "sim": 0.6750337957799497
+    }
+   ]
+  },
+  {
+   "support": 0.7038854729567492,
+   "refute": 0.6202296786704548,
+   "stance": "mixed",
+   "quote": "The final message from the Titan submersible before its implosion was ‘all good here’ The Titan submersible, operated by OceanGate Expeditions to explore the wreckage of the sunken SS Titanic off the coast of Newfoundland, dives in an undated photograph.",
+   "quoteProb": 0.8218087876203254,
+   "read": true,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Express Tribune",
+   "title": "OceanGate’s Titan submersible’s final message revealed as ‘all good here’ before implosion",
+   "url": "https://tribune.com.pk/story/2496994/oceangates-titan-submersibles-final-message-revealed-as-all-good-here-before-implosion",
+   "date": "Thu, 18 Jun 2026 07:00:00 GMT",
+   "words": 190,
+   "maxSim": 0.7110790436018561,
+   "allSents": [
+    {
+     "text": "The final message from the Titan submersible before its implosion was ‘all good here’ The Titan submersible, operated by OceanGate Expeditions to explore the wreckage of the sunken SS Titanic off the coast of Newfoundland, dives in an undated photograph.",
+     "entail": 0.0162942197467984,
+     "contradict": 0.8469954869829917,
+     "sim": 0.7110790436018561
+    },
+    {
+     "text": "OceanGate’s Titan submersible’s final message revealed as ‘all good here’ before implosion",
+     "entail": 0.7532291187043256,
+     "contradict": 0.009349706115655465,
+     "sim": 0.6275153747997458
+    },
+    {
+     "text": "OceanGate Expeditions/Handout via REUTERS The final message sent from the Titan submersible before its catastrophic implosion was “all good here,” as revealed during the ongoing US Coast Guard hearings.",
+     "entail": 0.8284473077321973,
+     "contradict": 0.004342286914048455,
+     "sim": 0.5961652581665148
+    },
+    {
+     "text": "The Titan lost communication shortly after this message was relayed to its support vessel, the Polar Prince, during a dive to the Titanic wreck in June 2023.",
+     "entail": 0.02807475329783806,
+     "contradict": 0.03578354893525993,
+     "sim": 0.5498838624045227
+    },
+    {
+     "text": "Former OceanGate employees, such as Tony Nissen, shared doubts about the submersible’s safety, with Nissen recounting his refusal to pilot the craft, stating, “I’m not getting in it” due to mistrust of the operations crew.",
+     "entail": 0.00029965690618497713,
+     "contradict": 0.861820626538297,
+     "sim": 0.37571883088253694
+    }
+   ]
+  },
+  {
+   "support": 0.07632784689226396,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Titan implosion report finds OceanGate never proved hull safety.",
+   "quoteProb": 0.10177046252301862,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The European Magazine",
+   "title": "Titan implosion report finds OceanGate never proved hull safety",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY211WDBNXzF2LVlRWnBLVzRGcFJsb1BQX0hjcWJDZ0U3QnJ5dGRhekZmeDA3dWc5bHJOSVkza3FpU1VJRnlJWGtFczJNV0NkZEtfNnpBbkdLc2J5eThXMW1NTTNFYzllaFlvbjVGTU91SmVqMkZ5R2pnRUh6N1hubTRWcDMxZzVOb2ctdHZ0X3dfT0pIOVlRblY5eGs3UXhRMEZOY2REWXk5dw?oc=5",
+   "date": "Fri, 19 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3897677110968121,
+   "allSents": [
+    {
+     "text": "Titan implosion report finds OceanGate never proved hull safety.",
+     "entail": 0.396798152117766,
+     "contradict": 0.019893613248976018,
+     "sim": 0.3897677110968121
+    }
+   ]
+  },
+  {
+   "support": 0.04267212311055185,
+   "refute": 0.0021919868505995976,
+   "stance": "neutral",
+   "quote": "OceanGate CEO Stockton Rush wanted to join ‘Titanic mythology’ when Titan sub imploded, friend claims.",
+   "quoteProb": 0.056896164147402464,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Fox News",
+   "title": "OceanGate CEO Stockton Rush wanted to join ‘Titanic mythology’ when Titan sub imploded, friend claims",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaW42OHFnSmJ0UXpfaW02ZGpUTldvZVEtNDE1YU8xbDhyNy1KTmFPUzFxN1dscnE4c0JKLXY5RXRmMk9JSVZNTENGR0FBV1dldjQya3l1UGRiTG5RUTU2b2tUVVBsWWhJVEZSSmk5YWxXTW9MWk9yXzFSNXFldFlhWV9UZndLa0hZdElsMlNzV0xCc1FscDR5ak16RkZHWHAzRnF5MDB0cFk1VWVudkJVZG1NNThWcTl10gG-AUFVX3lxTE4zc0Nva2ZhSlNQeTRuYWlNM1VGczZma25Oanh6aE04VV9yZmxaR3EzZHJ6SGRiQUU5cGlLNGtseDJmQnZyZVJDY1M5Q1N0c0lZdjBnX2xKR1V5bktDOTZ3dk83Y0J1YlZtc000OWdLNzU5bThNbXRxa2lrcW84YWZLenFXTllkRzhqTjNMd1BBbG9IZDIwNm0ySzgxNGNtcGtKN1NDWko1aVQwcV9oQndhaGlfX28yNk4xTFhWNHc?oc=5",
+   "date": "Wed, 21 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.550240729297578,
+   "allSents": [
+    {
+     "text": "OceanGate CEO Stockton Rush wanted to join ‘Titanic mythology’ when Titan sub imploded, friend claims.",
+     "entail": 0.07957800277951636,
+     "contradict": 0.006732108649641479,
+     "sim": 0.550240729297578
+    }
+   ]
+  },
+  {
+   "support": 0.00009585100859620772,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "OceanGate CEO Stockton Rush planned to die at Titanic wreck, friend claims.",
+   "quoteProb": 0.00012780134479494363,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "New York Post",
+   "title": "OceanGate CEO Stockton Rush planned to die at Titanic wreck, friend claims",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNT1BHcVZScDd2WHpCRkpGMW1zVXZjR19zUkFEWGZjcG1mbk5ZRU1OTy0zRXdyMF9QdEZoWkhlU3diTTB5VnduN29wNFFMcW5WR0RYZGgxVm14SHNBU3VDaXJfWDZZT0xNSEJLeGhYR3hUSEpJeW9BX3lqajBjR0Izd041aFdJellnTnZ1T3VUUGl0MklqSEdPcUZMSkxFYlVSYWRfUG1jT3ZUMS1PYzRmaXRibFBhSkczbE1FY0dwQUxjcHNyOGFUeWFncGk4RVpGR0ZXU1c1WHEtMk5JMDJiWm81cm1mcEJiTXQzVlMwLWdlSmltN0JCWjNtTzRtSFBKTmRj?oc=5",
+   "date": "Tue, 20 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.33946217847950905,
+   "allSents": [
+    {
+     "text": "OceanGate CEO Stockton Rush planned to die at Titanic wreck, friend claims.",
+     "entail": 0.0011335023154248009,
+     "contradict": 0.18310057409086455,
+     "sim": 0.33946217847950905
+    }
+   ]
+  },
+  {
+   "support": 0.6253897431146094,
+   "refute": 0.0008862544998409941,
+   "stance": "supports",
+   "quote": "Moment Titan submersible imploded captured in footage showing tragic reaction of Oceangate boss's wife.",
+   "quoteProb": 0.8338529908194792,
+   "read": false,
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Moment Titan submersible imploded captured in footage showing tragic reaction of Oceangate boss's wife",
+   "url": "https://uk.news.yahoo.com/moment-titan-submersible-imploded-captured-084839351.html",
+   "date": "Thu, 22 May 2025 18:48:00 GMT",
+   "words": 0,
+   "maxSim": 0.6996421537325662,
+   "allSents": [
+    {
+     "text": "Moment Titan submersible imploded captured in footage showing tragic reaction of Oceangate boss's wife.",
+     "entail": 0.8338529908194792,
+     "contradict": 0.0012676980033397357,
+     "sim": 0.6996421537325662
+    }
+   ]
+  },
+  {
+   "support": 0.012002425953078641,
+   "refute": 0.15608640971333035,
+   "stance": "neutral",
+   "quote": "She also said she felt the company was sufficiently transparent during the run-up to the Titanic dive.",
+   "quoteProb": 0.16807701301609815,
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Metro",
+   "title": "Titan submersible malfunctioned just days before fatal Titanic dive",
+   "url": "https://metro.co.uk/2024/09/19/titan-submersible-malfunctioned-just-days-fatal-titanic-dive-21638516/",
+   "date": "Thu, 19 Sep 2024 12:58:00 GMT",
+   "words": 560,
+   "maxSim": 0.8246802588002636,
+   "allSents": [
+    {
+     "text": "Titan submersible malfunctioned just days before fatal Titanic dive",
+     "entail": 0.013769152415265043,
+     "contradict": 0.04801701960896174,
+     "sim": 0.8246802588002636
+    },
+    {
+     "text": "Katie Boyden | Senior News Reporter Published September 19, 2024 7:58pm Updated September 20, 2024 9:02am New images of the Titan wreck have been released during the hearing (Picture: Reuters) The submersible which imploded at the site of the Titanic’s wreck and killed everyone on board had malfunctioned just days before.",
+     "entail": 0.006702246566519434,
+     "contradict": 0.004461916462953225,
+     "sim": 0.6564162376744306
+    },
+    {
+     "text": "Steven Ross, scientific director of OceanGate who owned the sub, told a hearing into the deadly dive that the Titan had a ‘platform issue’ not long before its final voyage.",
+     "entail": 0.0007905147992343537,
+     "contradict": 0.35702936420756115,
+     "sim": 0.5209283368651977
+    },
+    {
+     "text": "The malfunction caused passengers onboard the submersible to ‘tumble about’ and it took an hour to get them out of the water, he said.",
+     "entail": 0.0006288189899788586,
+     "contradict": 0.015827450169689377,
+     "sim": 0.4761588339361302
+    },
+    {
+     "text": "She also said she felt the company was sufficiently transparent during the run-up to the Titanic dive.",
+     "entail": 0.0004214521366193384,
+     "contradict": 0.9276348350772019,
+     "sim": 0.4743566304305864
+    },
+    {
+     "text": "Investigators also released underwater footage of the submersible wreck, showing the submersible’s tail cone and other debris on the ocean floor.",
+     "entail": 0.0014410950419641011,
+     "contradict": 0.005540849776995306,
+     "sim": 0.4472386551293432
+    },
+    {
+     "text": "That and Titan’s unusual design subjected it to scrutiny in the undersea exploration community.",
+     "entail": 0.0002858097816486408,
+     "contradict": 0.965170806929193,
+     "sim": 0.43847730305308513
+    }
+   ]
+  },
+  {
+   "support": 0.8875213637916157,
+   "refute": 0.2515105937408347,
+   "stance": "supports",
+   "quote": "The US Coastguard made the revelation on the first day of what is expected to be a two-week hearing on the causes of the implosion15:54, 16 Sep 2024The chilling final words from those inside the Titan submersible, which imploded while on a dive to see the wreck of the Titanic, have been revealed.",
+   "quoteProb": 0.9585429829234434,
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Haunting last words from those inside doomed Titan sub during fatal Titanic dive revealed",
+   "url": "https://www.mirror.co.uk/news/uk-news/haunting-last-words-those-inside-33681629",
+   "date": "Sun, 15 Sep 2024 17:00:00 GMT",
+   "words": 873,
+   "maxSim": 0.7678352120269135,
+   "allSents": [
+    {
+     "text": "The US Coastguard made the revelation on the first day of what is expected to be a two-week hearing on the causes of the implosion15:54, 16 Sep 2024The chilling final words from those inside the Titan submersible, which imploded while on a dive to see the wreck of the Titanic, have been revealed.",
+     "entail": 0.9585429829234434,
+     "contradict": 0.0009258665671266389,
+     "sim": 0.7678352120269135
+    },
+    {
+     "text": "Haunting last words from those inside doomed Titan sub during fatal Titanic dive revealed",
+     "entail": 0.6744565063961327,
+     "contradict": 0.009609549061770556,
+     "sim": 0.6777736861100511
+    },
+    {
+     "text": "A visual re-creation of the journey of the Titan before the implosion, which killed all five on board, was given by the US Coastguard on the first day of what is expected to be a two-week hearing on the causes of the implosion.The crew said “all good” during the dive and were not heard from again, according to the animation on Monday.",
+     "entail": 0.0006408275940092008,
+     "contradict": 0.4258456744682481,
+     "sim": 0.6231484394267499
+    },
+    {
+     "text": "The crew lost contact after an exchange of repeated inquiries from the Polar Prince about the submersible’s depth and weight as it descended.The Polar Prince then sent repeated messages asking if the Titan could still see the ship on its onboard display.",
+     "entail": 0.0027059356207360867,
+     "contradict": 0.33347005827641674,
+     "sim": 0.5467971706154908
+    },
+    {
+     "text": "Wreckage of the Titan was subsequently found on the ocean floor about 300 metres off the bow of the Titanic, coast guard officials said.The time frame for the investigation was initially a year, but the inquiry has taken longer.",
+     "entail": 0.0008321623463643442,
+     "contradict": 0.0023949904476183457,
+     "sim": 0.5365367810632499
+    },
+    {
+     "text": "The Titan had been making voyages to the Titanic wreckage site going back to 2021.",
+     "entail": 0.005288131367668999,
+     "contradict": 0.13436328498249187,
+     "sim": 0.5347517437769903
+    },
+    {
+     "text": "When it was reported overdue, rescuers rushed ships, planes and other equipment to an area about 435 miles (700km) south of St John’s, Newfoundland.The search for the submersible attracted worldwide attention, as it became increasingly unlikely that anyone could have survived the implosion.",
+     "entail": 0.0007575799322640628,
+     "contradict": 0.001838131177383335,
+     "sim": 0.49630852770237255
+    }
+   ]
+  },
+  {
+   "support": 0.0009440962123627633,
+   "refute": 0.4761259202531092,
+   "stance": "refutes",
+   "quote": "PHOTO: This undated image courtesy of OceanGate Expeditions, shows their Titan submersible beginning a descent.",
+   "quoteProb": 0.633737512514169,
+   "read": false,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "Witness gets emotional recounting doomed Titan dive during Coast Guard hearing on submersible implosion",
+   "url": "https://uk.news.yahoo.com/witness-gets-emotional-recounting-doomed-190421903.html",
+   "date": "Thu, 19 Sep 2024 07:33:00 GMT",
+   "words": 0,
+   "maxSim": 0.6609812307628344,
+   "allSents": [
+    {
+     "text": "Witness gets emotional recounting doomed Titan dive during Coast Guard hearing on submersible implosion.",
+     "entail": 0.0011685705980959927,
+     "contradict": 0.004097178182107514,
+     "sim": 0.6609812307628344
+    },
+    {
+     "text": "PHOTO: This undated image courtesy of OceanGate Expeditions, shows their Titan submersible beginning a descent.",
+     "entail": 0.0003036994320713709,
+     "contradict": 0.9905317350358951,
+     "sim": 0.611938579077793
+    }
+   ]
+  },
+  {
+   "support": 0.42716340886044984,
+   "refute": 0.08502017698161109,
+   "stance": "neutral",
+   "quote": "Its implosion also raised questions about the viability and future of private deep-sea exploration.An investigation by the US Coast Guard is ongoing, with a key public hearing in September.Article continues belowOceanGate CEO and cofounder Stockton Rush was operating the Titan when it imploded.",
+   "quoteProb": 0.5163942463798956,
+   "read": true,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Family of man killed in Titanic 'Titan' submersible implosion launches &#163;40million lawsuit",
+   "url": "https://www.mirror.co.uk/news/us-news/family-man-killed-titanic-titan-33417742",
+   "date": "Tue, 06 Aug 2024 17:00:00 GMT",
+   "words": 459,
+   "maxSim": 0.6515820381619756,
+   "allSents": [
+    {
+     "text": "Family of man killed in Titanic 'Titan' submersible implosion launches &#163;40million lawsuit",
+     "entail": 0.15947089630211256,
+     "contradict": 0.12565915895130308,
+     "sim": 0.6515820381619756
+    },
+    {
+     "text": "Its implosion also raised questions about the viability and future of private deep-sea exploration.An investigation by the US Coast Guard is ongoing, with a key public hearing in September.Article continues belowOceanGate CEO and cofounder Stockton Rush was operating the Titan when it imploded.",
+     "entail": 0.7512054262969532,
+     "contradict": 0.005233020068844913,
+     "sim": 0.5405972852511283
+    },
+    {
+     "text": "He was the director of underwater research for RMS Titanic.",
+     "entail": 0.00031202513014835396,
+     "contradict": 0.8700168661257339,
+     "sim": 0.43692266037612454
+    },
+    {
+     "text": "His family is now seeking more than £40million ($50m) in damages from the submersible operator OceanGate, alleging gross negligence in a wrongful death lawsuit.‌Mr Nargeolet was known as “Mr Titanic” due to his in-depth knowledge of the wreck and the fact he had visited it a number of times.",
+     "entail": 0.00045746821143010546,
+     "contradict": 0.022050321911784427,
+     "sim": 0.405167612768485
+    },
+    {
+     "text": "In addition to Rush and Nargeolet, the implosion killed British adventurer Hamish Harding and two members of a prominent Pakistani family, Shahzada Dawood and his son Suleman Dawood.The company that owns the salvage rights to the Titanic is in the midst of its first voyage to the wreckage site in years.",
+     "entail": 0.0006814649873264436,
+     "contradict": 0.06524518231888424,
+     "sim": 0.3781989271759885
+    }
+   ]
+  },
+  {
+   "support": 0.046936777375386415,
+   "refute": 0.2692151367926741,
+   "stance": "neutral",
+   "quote": "Although the firm now lacks a full-time staff, it was represented by legal counsel throughout the proceedings.‌During the submersible's last mission on June 18, 2023, communication was lost following a text exchange regarding the Titan's descent specifics.",
+   "quoteProb": 0.28657727981243836,
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Evening Chronicle",
+   "title": "Tragic Titan sub had malfunctioned days before fatal Titanic dive according to US Coast Guard inquiry",
+   "url": "https://www.chroniclelive.co.uk/news/world-news/tragic-titan-sub-malfunctioned-days-29971379",
+   "date": "Wed, 18 Sep 2024 17:00:00 GMT",
+   "words": 517,
+   "maxSim": 0.6926324735234681,
+   "allSents": [
+    {
+     "text": "Tragic Titan sub had malfunctioned days before fatal Titanic dive according to US Coast Guard inquiry",
+     "entail": 0.010360131212977007,
+     "contradict": 0.2389246280099032,
+     "sim": 0.6926324735234681
+    },
+    {
+     "text": "Although the firm now lacks a full-time staff, it was represented by legal counsel throughout the proceedings.‌During the submersible's last mission on June 18, 2023, communication was lost following a text exchange regarding the Titan's descent specifics.",
+     "entail": 0.0013515846467818825,
+     "contradict": 0.7590994519357906,
+     "sim": 0.533256812034958
+    },
+    {
+     "text": "The unique design of Titan garnered additional attention from those in the field of undersea exploration.Following a catastrophic implosion, OceanGate, hailing from Washington state, momentarily ceased its operations.",
+     "entail": 0.08807141229456467,
+     "contradict": 0.4172334819559228,
+     "sim": 0.5142830635589629
+    },
+    {
+     "text": "Today, he recounted to the authorities about a \"platform issue\" that befell the experimental submarine back in June 2023.‌This mishap saw passengers being thrown around inside the vessel, resulting in an hour-long rescue operation to extract them from the water.Subsequently, the Titan was deployed into the Atlantic where British explorer Hamish Harding and the father-son duo Shahzada and Suleman Dawood lost their lives.",
+     "entail": 0.006501554514056061,
+     "contradict": 0.7744098911686285,
+     "sim": 0.48316103419944906
+    },
+    {
+     "text": "There was very little in the way of science.\"‌Coast Guard officials emphasised at the beginning of the ordeal that the submersible had not undergone independent inspection, a typical protocol.",
+     "entail": 0.000600825824044021,
+     "contradict": 0.018816267614302606,
+     "sim": 0.43334055268992583
+    },
+    {
+     "text": "They were accompanied by OceanGate Expeditions' CEO Stockton Rush and French national Paul-Henri Nargeolet when the submersible catastrophically collapsed under deep-sea pressure.Dr Ross pointed out an instance where the sub's pilot, also co-founder of OceanGate, Stockton Rush, collided with the craft's interior bulkheads amid the malfunction.",
+     "entail": 0.07567100989373811,
+     "contradict": 0.04697739466768526,
+     "sim": 0.42018938590856725
+    },
+    {
+     "text": "The other two managed to wedge themselves into the bow end cap.\", reports the Mirror.Further, Dr Ross admitted his uncertainty over whether the Titan's hull integrity had been thoroughly assessed post the June incident.",
+     "entail": 0.0011073895774460956,
+     "contradict": 0.9043320459463738,
+     "sim": 0.36523993713103403
+    }
+   ]
+  },
+  {
+   "support": 0.20008718564052735,
+   "refute": 0.6943279920403638,
+   "stance": "refutes",
+   "quote": "The company has no full-time employees currently, but has been represented by a lawyer during the hearing.During the submersible’s final dive on June 18, 2023, the crew lost contact after an exchange of texts about the Titan’s depth and weight as it descended.",
+   "quoteProb": 0.7398832503495631,
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Irish News",
+   "title": "Titan’s scientific director says sub malfunctioned just prior to Titanic dive",
+   "url": "https://www.irishnews.com/news/world/titans-scientific-director-says-sub-malfunctioned-just-prior-to-titanic-dive-B2N7N2AWGVJHFNL2OYCJZLEOWE/",
+   "date": "Thu, 19 Sep 2024 12:36:00 GMT",
+   "words": 735,
+   "maxSim": 0.7105943827254624,
+   "allSents": [
+    {
+     "text": "Titan’s scientific director says sub malfunctioned just prior to Titanic dive",
+     "entail": 0.013409364722035515,
+     "contradict": 0.5757119720097422,
+     "sim": 0.7105943827254624
+    },
+    {
+     "text": "The company has no full-time employees currently, but has been represented by a lawyer during the hearing.During the submersible’s final dive on June 18, 2023, the crew lost contact after an exchange of texts about the Titan’s depth and weight as it descended.",
+     "entail": 0.00019096497757324383,
+     "contradict": 0.9743664515555993,
+     "sim": 0.647804410497197
+    },
+    {
+     "text": "Four days later, wreckage of the Titan was found on the ocean floor about 330 yards (300 metres) off the bow of the Titanic, coast guard officials said.OceanGate said it has been fully co-operating with the coast guard and NTSB investigations since they began.",
+     "entail": 0.0019700455539641767,
+     "contradict": 0.00644883143768309,
+     "sim": 0.554491754192677
+    },
+    {
+     "text": "The Titan had been making voyages to the Titanic wreckage site going back to 2021.",
+     "entail": 0.005685213832787531,
+     "contradict": 0.07239306795697212,
+     "sim": 0.5347517437769903
+    },
+    {
+     "text": "The footage shows the submersible’s tail cone and other debris on the ocean floor.Coast guard members of the investigative board for the Titan marine board formal hearing take an oath in the Charleston County Council Chambers at the start pf the hearing (Mic Smith/AP) (Mic Smith/AP) Coast guard officials noted at the start of the hearing that the submersible had not been independently reviewed, as is standard practice.",
+     "entail": 0.003173606622847405,
+     "contradict": 0.5695467053631734,
+     "sim": 0.5219848909577742
+    },
+    {
+     "text": "That and Titan’s unusual design subjected it to scrutiny in the undersea exploration community.OceanGate, based in Washington state, suspended its operations after the implosion.",
+     "entail": 0.5278437195709953,
+     "contradict": 0.007474933784968307,
+     "sim": 0.4739332887316726
+    },
+    {
+     "text": "“Some of those people are very hardworking individuals that were just trying to make dreams come true.”Ms Rojas also said she felt the company was sufficiently transparent during the run-up to the Titanic dive.",
+     "entail": 0.0004462914441318157,
+     "contradict": 0.658877903146791,
+     "sim": 0.43800541772028734
+    }
+   ]
+  },
+  {
+   "support": 0.745027757758053,
+   "refute": 0.050965026767791334,
+   "stance": "supports",
+   "quote": "The Titan submersible that imploded on its way to the wreck of the Titanic, killing all five people on board, had malfunctioned just days before last year's fatal dive, the company's scientific ...",
+   "quoteProb": 0.9931813220771979,
+   "read": false,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sky",
+   "title": "Titan submersible 'malfunctioned days before fatal dive', science director says",
+   "url": "https://news.sky.com/story/titan-submersible-staff-wanted-to-make-dreams-come-true-senior-employee-tells-investigators-13217923",
+   "date": "Thu, 19 Sep 2024 16:32:00 GMT",
+   "words": 0,
+   "maxSim": 0.8478034154167792,
+   "allSents": [
+    {
+     "text": "The Titan submersible that imploded on its way to the wreck of the Titanic, killing all five people on board, had malfunctioned just days before last year's fatal dive, the company's scientific ...",
+     "entail": 0.9931813220771979,
+     "contradict": 0.0007199994782198318,
+     "sim": 0.8478034154167792
+    },
+    {
+     "text": "Titan submersible 'malfunctioned days before fatal dive', science director says.",
+     "entail": 0.0005670648006177518,
+     "contradict": 0.07182849699498099,
+     "sim": 0.7028126942530064
+    }
+   ]
+  },
+  {
+   "support": 0.7319859206105968,
+   "refute": 0.29152516209419377,
+   "stance": "supports",
+   "quote": "The crew lost contact after an exchange of repeated inquiries from the Polar Prince about the submersible’s depth and weight, the hearing heard15:41, 16 Sep 2024Updated 16:21, 16 Sep 2024The last words heard from the crew of an experimental submersible heading for the wreck of the Titanic were “all good”, according to a visual re-creation of the journey of the Titan before it imploded, killing all five on board.",
+   "quoteProb": 0.7832373294693519,
+   "read": true,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Bristol Post",
+   "title": "Haunting final words from doomed Titan submersible during fatal Titanic dive revealed",
+   "url": "https://www.bristolpost.co.uk/news/uk-world-news/haunting-final-words-doomed-titan-9558251",
+   "date": "Sun, 15 Sep 2024 17:00:00 GMT",
+   "words": 856,
+   "maxSim": 0.807457675966935,
+   "allSents": [
+    {
+     "text": "Haunting final words from doomed Titan submersible during fatal Titanic dive revealed",
+     "entail": 0.5219690464462814,
+     "contradict": 0.013009122138880768,
+     "sim": 0.807457675966935
+    },
+    {
+     "text": "The crew lost contact after an exchange of repeated inquiries from the Polar Prince about the submersible’s depth and weight, the hearing heard15:41, 16 Sep 2024Updated 16:21, 16 Sep 2024The last words heard from the crew of an experimental submersible heading for the wreck of the Titanic were “all good”, according to a visual re-creation of the journey of the Titan before it imploded, killing all five on board.",
+     "entail": 0.7832373294693519,
+     "contradict": 0.007420158325326922,
+     "sim": 0.6916718413817337
+    },
+    {
+     "text": "The crew lost contact after an exchange of repeated inquiries from the Polar Prince about the submersible’s depth and weight as it descended.The Polar Prince then sent repeated messages asking if the Titan could still see the ship on its onboard display.",
+     "entail": 0.0027059356207360867,
+     "contradict": 0.33347005827641674,
+     "sim": 0.5467971706154908
+    },
+    {
+     "text": "Officials also said the sub was left exposed to weather and elements while in storage for seven months in 2022 and 2023.The Titan imploded in June 2023, setting off a worldwide debate about the future of private undersea exploration.",
+     "entail": 0.8248124435772458,
+     "contradict": 0.0019456259322465366,
+     "sim": 0.5453661974767026
+    },
+    {
+     "text": "Wreckage of the Titan was subsequently found on the ocean floor about 300 metres off the bow of the Titanic, coastguard officials said.Article continues belowThe time frame for the investigation was initially a year, but the inquiry has taken longer.",
+     "entail": 0.0007325758311439276,
+     "contradict": 0.004013632283755363,
+     "sim": 0.5414104643913589
+    },
+    {
+     "text": "The Titan had been making voyages to the Titanic wreckage site going back to 2021.",
+     "entail": 0.0032544585782755056,
+     "contradict": 0.1823092864143256,
+     "sim": 0.5347517437769903
+    },
+    {
+     "text": "The Titan became the subject of scrutiny in the undersea exploration community in part because of its unconventional design and its creator’s decision to forgo standard independent checks.‌The Titan made its final dive on June 18, 2023, losing contact with its support vessel about two hours later.",
+     "entail": 0.00014954404371730762,
+     "contradict": 0.9656248060890005,
+     "sim": 0.5261651594902702
+    }
+   ]
+  },
+  {
+   "support": 0.6876348062300028,
+   "refute": 0.2848086790870165,
+   "stance": "supports",
+   "quote": "WASHINGTON — The scientific director for the company that owned the Titan submersible that imploded last year while on its way to the Titanic wreckage testified Thursday that the sub had malfunctioned ...",
+   "quoteProb": 0.8953993250869785,
+   "read": false,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "KREM",
+   "title": "Titan submersible malfunctioned just prior to fatal Titanic dive, scientific director reveals",
+   "url": "https://www.krem.com/article/news/nation-world/titan-submersible-hearing-resumes/507-f8f24a6e-2cba-4f1d-a6d8-5a91eb255cda",
+   "date": "Thu, 19 Sep 2024 08:12:00 GMT",
+   "words": 0,
+   "maxSim": 0.8214464488578752,
+   "allSents": [
+    {
+     "text": "Titan submersible malfunctioned just prior to fatal Titanic dive, scientific director reveals.",
+     "entail": 0.06434124965907594,
+     "contradict": 0.37780891831713914,
+     "sim": 0.8214464488578752
+    },
+    {
+     "text": "WASHINGTON — The scientific director for the company that owned the Titan submersible that imploded last year while on its way to the Titanic wreckage testified Thursday that the sub had malfunctioned ...",
+     "entail": 0.8953993250869785,
+     "contradict": 0.005807961396648694,
+     "sim": 0.7518441684987844
+    }
+   ]
+  },
+  {
+   "support": 0.6168696202280222,
+   "refute": 0.0004780137812275681,
+   "stance": "supports",
+   "quote": "The wife of OceanGate's chief executive asked \"what was that bang?\" as she unknowingly heard the moment the Titan submersible imploded.",
+   "quoteProb": 0.6906191827176099,
+   "read": false,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sky",
+   "title": "Moment wife of OceanGate CEO hears Titan sub imploding",
+   "url": "https://news.sky.com/story/ship-footage-captures-sound-of-titan-submersible-imploding-13373147",
+   "date": "Fri, 23 May 2025 03:20:00 GMT",
+   "words": 0,
+   "maxSim": 0.588904182025888,
+   "allSents": [
+    {
+     "text": "The wife of OceanGate's chief executive asked \"what was that bang?\" as she unknowingly heard the moment the Titan submersible imploded.",
+     "entail": 0.836667410821709,
+     "contradict": 0.0010092213340922686,
+     "sim": 0.588904182025888
+    },
+    {
+     "text": "Moment wife of OceanGate CEO hears Titan sub imploding.",
+     "entail": 0.8354114182451956,
+     "contradict": 0.0013603250588203252,
+     "sim": 0.4657474669864999
+    }
+   ]
+  },
+  {
+   "support": 0.7053019909841421,
+   "refute": 0.0033888917410833156,
+   "stance": "supports",
+   "quote": "A Coast Guard report released in August found that the Titan implosion was preventable but safety procedures were critically flawed FAULTY engineering and failures to test the Titan submersible led to ...",
+   "quoteProb": 0.7611045255305408,
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Sun",
+   "title": "Final verdict in Titan sub disaster reveals cause of implosion after ‘multiple failures to test badly engineered vessel’",
+   "url": "https://www.thesun.co.uk/news/37031294/titan-sub-implosio-report/",
+   "date": "Thu, 16 Oct 2025 07:49:00 GMT",
+   "words": 0,
+   "maxSim": 0.6365527670510177,
+   "allSents": [
+    {
+     "text": "A Coast Guard report released in August found that the Titan implosion was preventable but safety procedures were critically flawed FAULTY engineering and failures to test the Titan submersible led to ...",
+     "entail": 0.7915150609809366,
+     "contradict": 0.005833228619892778,
+     "sim": 0.6365527670510177
+    },
+    {
+     "text": "Final verdict in Titan sub disaster reveals cause of implosion after ‘multiple failures to test badly engineered vessel’.",
+     "entail": 0.8129271959048436,
+     "contradict": 0.002482956947550545,
+     "sim": 0.5315865879738241
+    }
+   ]
+  },
+  {
+   "support": 0.04095534048503516,
+   "refute": 0.007022746898913536,
+   "stance": "neutral",
+   "quote": "Titan submersible disaster 'could have been prevented' as report slams safety flaws",
+   "quoteProb": 0.05343850247108926,
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Daily Express",
+   "title": "Titan submersible disaster 'could have been prevented' as report slams safety flaws",
+   "url": "https://www.express.co.uk/news/world/2091401/titan-submersible-disaster-report-safety-flaws",
+   "date": "Tue, 05 Aug 2025 07:17:00 GMT",
+   "words": 543,
+   "maxSim": 0.8723111541446453,
+   "allSents": [
+    {
+     "text": "The Titan submersible imploded during dive to the Titanic in June 2023, killing five people 14:16, Tue, Aug 5, 2025 Updated: 14:43, Tue, Aug 5, 2025 Titan submersible (Image: PA)A report into the Titan submersible disaster slammed the owners of the company behind the vessel, claiming the voyage had \"critically flawed\" safety practices.OceanGate's Titan submersible had its first expedition on June 13, 2023.",
+     "entail": 0.003505854526872862,
+     "contradict": 0.006542923338010687,
+     "sim": 0.8723111541446453
+    },
+    {
+     "text": "Titan submersible disaster 'could have been prevented' as report slams safety flaws",
+     "entail": 0.06006992849701286,
+     "contradict": 0.011260384257043971,
+     "sim": 0.6113617134705149
+    },
+    {
+     "text": "Contact with the crew was lost during its descent and it was later confirmed that the submersible had imploded, killing all passengers.After a two-year investigation, the Coast Guard Marine Board found a \"primary causal factor\" for the implosion as the \"failure to follow established engineering protocols for safety, testing and maintenance of their submersible\".",
+     "entail": 0.0006081127927850389,
+     "contradict": 0.0009021778831900872,
+     "sim": 0.6097021847062941
+    },
+    {
+     "text": "More Info.These \"hull anomalies\" were responsible for a \"loss of structural integrity\" which led to the submersible's \"sudden catastrophic implosion\".Those on board were \"exposed to approximately 4,930 pounds per square inch of water pressure, resulting in the instantaneous death of all five occupants\".",
+     "entail": 0.0018913094084592964,
+     "contradict": 0.0005633261921267226,
+     "sim": 0.49552247216729745
+    },
+    {
+     "text": "Five passengers, including OceanGate CEO Stockton Rush, were aboard to visit the Titanic wreckage.",
+     "entail": 0.0008702491365475975,
+     "contradict": 0.05072373671140599,
+     "sim": 0.3650658650722489
+    }
+   ]
+  },
+  {
+   "support": 0.4646348612518264,
+   "refute": 0.08915809769505088,
+   "stance": "supports",
+   "quote": "Titan submersible imploded due to poor engineering, say US officials",
+   "quoteProb": 0.515422794109776,
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Titan submersible imploded due to poor engineering, say US officials",
+   "url": "https://www.bbc.com/news/articles/cdeg7y4171xo?at_link_origin=BBCWorld&at_link_type=web_link&at_link_id=A47EC726-AA5C-11F0-9703-9227F8B95AAD&at_ptr_name=twitter&at_bbc_team=editorial&at_format=link&at_campaign_type=owned",
+   "date": "Wed, 15 Oct 2025 23:49:00 GMT",
+   "words": 474,
+   "maxSim": 0.740590008778954,
+   "allSents": [
+    {
+     "text": "Titan submersible imploded due to poor engineering, say US officials",
+     "entail": 0.515422794109776,
+     "contradict": 0.004149022023268874,
+     "sim": 0.740590008778954
+    },
+    {
+     "text": "It was also unaware it was damaged and should have been removed from service before its last voyage.Titan footage shows wreckage of destroyed hull on sea floorWhat the Titan failure has taught us about exploring the deep oceanImplosion: The Titanic Sub DisasterTitan disappeared in the North Atlantic as it attempted to dive to the wreck of Titanic which lies some 372 miles from St.",
+     "entail": 0.3122710626779777,
+     "contradict": 0.14580105553661246,
+     "sim": 0.66175639021243
+    }
+   ]
+  },
+  {
+   "support": 0.04688949078120818,
+   "refute": 0.05652470428789428,
+   "stance": "neutral",
+   "quote": "Unlike traditional titanium-sphere designs used in certified submersibles, the Titan relied on experimental materials that lacked long-term pressure resilience.The report criticised OceanGate for proceeding with dives without third-party certification or adherence to established maritime safety protocols.",
+   "quoteProb": 0.0749630241048516,
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "IBTimes UK",
+   "title": "Titan Submersible Implosion Victims Died Unnecessarily, According to Coast Guard: What Went Terribly Wrong?",
+   "url": "https://www.ibtimes.co.uk/titan-submersible-implosion-victims-died-unnecessarily-according-coast-guard-what-went-terribly-1740320",
+   "date": "Fri, 30 May 2025 23:24:00 GMT",
+   "words": 625,
+   "maxSim": 0.6764619411901943,
+   "allSents": [
+    {
+     "text": "Titan Submersible Implosion Victims Died Unnecessarily, According to Coast Guard: What Went Terribly Wrong?",
+     "entail": 0.8260022713454156,
+     "contradict": 0.001586576182702031,
+     "sim": 0.6764619411901943
+    },
+    {
+     "text": "Experts estimate the sub collapsed in milliseconds, leaving no time for the crew to respond or escape.Fatal Design Flaws and Unchecked RiskThe Coast Guard's final 300-page investigative report concluded that the implosion was caused by a failure in the vessel's carbon-fibre pressure hull, which was not rated for repeated dives to Titanic depths.",
+     "entail": 0.0008898340346732775,
+     "contradict": 0.002420140671034457,
+     "sim": 0.5699596512923228
+    },
+    {
+     "text": "Four days later, debris from the Titan was discovered around 500 metres from the Titanic's bow, confirming the vessel had suffered a catastrophic implosion.",
+     "entail": 0.07787359848465543,
+     "contradict": 0.0014425127100563177,
+     "sim": 0.560872685208409
+    },
+    {
+     "text": "Unlike traditional titanium-sphere designs used in certified submersibles, the Titan relied on experimental materials that lacked long-term pressure resilience.The report criticised OceanGate for proceeding with dives without third-party certification or adherence to established maritime safety protocols.",
+     "entail": 0.00042261982020713957,
+     "contradict": 0.16759961628592587,
+     "sim": 0.5541823312595733
+    },
+    {
+     "text": "But it also hasn't innovated or grown—because they have all these regulations,' he told the magazine.The Coast Guard suggested that had Rush survived the dive, criminal charges could have been considered.International Grief and Legal ActionThe victims of the implosion included British billionaire Hamish Harding, French Titanic expert Paul-Henri Nargeolet, Pakistani businessman Shahzada Dawood and his son Suleman, and Stockton Rush himself.",
+     "entail": 0.00043907805463756636,
+     "contradict": 0.004191766952421421,
+     "sim": 0.46612284346033467
+    },
+    {
+     "text": "The Titan implosion has become a pivotal case study in the urgent need for oversight in emerging exploration technologies.",
+     "entail": 0.031948339140825,
+     "contradict": 0.005592253675364011,
+     "sim": 0.4471125883061915
+    },
+    {
+     "text": "The sub's real-time monitoring system, which was touted as a safety feature, was found to offer only a brief warning—insufficient to prevent the implosion.'This marine casualty and the loss of five lives was preventable,' Titan MBI chair Jason Neubauer said in a press release. 'The two-year investigation has identified multiple contributing factors that led to this tragedy, providing valuable lessons learned to prevent a future occurrence.",
+     "entail": 0.005986351623836208,
+     "contradict": 0.3300752427463978,
+     "sim": 0.40975874376788585
+    }
+   ]
+  },
+  {
+   "support": 0.8327157490888599,
+   "refute": 0.0011827512169989118,
+   "stance": "supports",
+   "quote": "Moment Titan submersible imploded heard in video from support vessel Footage released by the US Coast Guard captured the sound of the Titan submersible imploding during its fatal visit to the wreck of ...",
+   "quoteProb": 0.8341993500592451,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Sky",
+   "title": "Moment Titan submersible imploded heard in video from support vessel",
+   "url": "https://news.sky.com/video/moment-titan-submersible-imploded-heard-in-video-from-support-vessel-13373170",
+   "date": "Fri, 23 May 2025 03:26:00 GMT",
+   "words": 0,
+   "maxSim": 0.7843776689002047,
+   "allSents": [
+    {
+     "text": "Moment Titan submersible imploded heard in video from support vessel Footage released by the US Coast Guard captured the sound of the Titan submersible imploding during its fatal visit to the wreck of ...",
+     "entail": 0.8341993500592451,
+     "contradict": 0.0009040094584743245,
+     "sim": 0.7843776689002047
+    },
+    {
+     "text": "Moment Titan submersible imploded heard in video from support vessel.",
+     "entail": 0.8282649461777046,
+     "contradict": 0.001288036361026251,
+     "sim": 0.7171185849498953
+    }
+   ]
+  },
+  {
+   "support": 0.7639757810048248,
+   "refute": 0.6687318170676113,
+   "stance": "mixed",
+   "quote": "During the submersible’s final dive on June 18, 2023, the crew lost contact after an exchange of texts about Titan’s depth and weight as it descended.",
+   "quoteProb": 0.8763286151767583,
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Scottish Farmer",
+   "title": "Co-founder of imploded Titan submersible to testify before Coast Guard",
+   "url": "https://www.thescottishfarmer.co.uk/news/24601933.co-founder-imploded-titan-submersible-testify-coast-guard/",
+   "date": "Sun, 22 Sep 2024 22:41:00 GMT",
+   "words": 452,
+   "maxSim": 0.69008542473412,
+   "allSents": [
+    {
+     "text": "During the submersible’s final dive on June 18, 2023, the crew lost contact after an exchange of texts about Titan’s depth and weight as it descended.",
+     "entail": 0.00020322575850090964,
+     "contradict": 0.9733904923297231,
+     "sim": 0.69008542473412
+    },
+    {
+     "text": "Co-founder of imploded Titan submersible to testify before Coast Guard",
+     "entail": 0.8224458782061603,
+     "contradict": 0.0017094393452896845,
+     "sim": 0.6695897166652338
+    },
+    {
+     "text": "An illustration of the June 18, 2023 communications between the submersible and the support vessel Polar Prince, not shown, is represented at left (US Coast Guard via AP)One of the last messages from Titan’s crew to Polar Prince before the submersible imploded stated, “All good here,” according to a visual re-creation presented earlier in the hearing.",
+     "entail": 0.8090101815405547,
+     "contradict": 0.005310714137476101,
+     "sim": 0.5546295782063158
+    },
+    {
+     "text": "Wreckage of the Titan was subsequently found on the ocean floor about 300 metres off the bow of the Titanic, Coast Guard officials said.",
+     "entail": 0.002484567326519438,
+     "contradict": 0.0024511581975661862,
+     "sim": 0.5436610990746045
+    },
+    {
+     "text": "Titan had been making voyages to the Titanic wreckage site going back to 2021.",
+     "entail": 0.0026821695115644734,
+     "contradict": 0.12429494918183087,
+     "sim": 0.5308848502113213
+    },
+    {
+     "text": "Businessman Guillermo Sohnlein founded Titan owner OceanGate with Stockton Rush, who was among the five people who died when the submersible imploded in June 2023.",
+     "entail": 0.8231419541456584,
+     "contradict": 0.0025239555131776835,
+     "sim": 0.5089472212748908
+    },
+    {
+     "text": "The co-founder of the company that owned the experimental submersible that imploded en route to the wreckage of the Titanic is scheduled to testify before the US Coast Guard on Monday as part of its investigation of the maritime disaster.",
+     "entail": 0.002832187129676707,
+     "contradict": 0.0009906962392032107,
+     "sim": 0.4887459198641652
+    }
+   ]
+  },
+  {
+   "support": 0.7269460029427759,
+   "refute": 0.0007690857709346478,
+   "stance": "supports",
+   "quote": "OceanGate suspends operations after its Titan submersible imploded on its way to the Titanic.",
+   "quoteProb": 0.968989194455476,
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Finance",
+   "title": "OceanGate suspends operations after its Titan submersible imploded on its way to the Titanic",
+   "url": "https://uk.finance.yahoo.com/news/owner-submersible-imploded-during-titanic-171707517.html",
+   "date": "Thu, 06 Jul 2023 13:20:00 GMT",
+   "words": 0,
+   "maxSim": 0.7019643581514082,
+   "allSents": [
+    {
+     "text": "OceanGate suspends operations after its Titan submersible imploded on its way to the Titanic.",
+     "entail": 0.968989194455476,
+     "contradict": 0.0009639170998499085,
+     "sim": 0.7019643581514082
+    },
+    {
+     "text": "The company that owned a submersible that imploded on its way to explore the wreck of the Titanic, killing all five onboard, said Thursday it has suspended operations.",
+     "entail": 0.0013112675925857767,
+     "contradict": 0.0010981758135764682,
+     "sim": 0.5179188620630193
+    }
+   ]
+  },
+  {
+   "support": 0.5822220031444916,
+   "refute": 0.01390949356343363,
+   "stance": "supports",
+   "quote": "Submarine expert José Luis Martín has shed light on the possible sequence of events leading to the implosion.‌According to Mirror Online, the Mr Martin believes that the Titan submersible fell vertically like an arrow, without any control, for at least 2,953 feet (900 meters).",
+   "quoteProb": 0.762989567320994,
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Manchester Evening News",
+   "title": "Adventurers on tragic Titan submersible 'would have known their fate for one minute before fatal implosion', expert",
+   "url": "https://www.manchestereveningnews.co.uk/news/world-news/adventurers-tragic-titan-submersible-would-27305939",
+   "date": "Tue, 11 Jul 2023 17:00:00 GMT",
+   "words": 497,
+   "maxSim": 0.6769658134407494,
+   "allSents": [
+    {
+     "text": "Submarine expert José Luis Martín has shed light on the possible sequence of events leading to the implosion.‌According to Mirror Online, the Mr Martin believes that the Titan submersible fell vertically like an arrow, without any control, for at least 2,953 feet (900 meters).",
+     "entail": 0.762989567320994,
+     "contradict": 0.00436667343880378,
+     "sim": 0.6769658134407494
+    },
+    {
+     "text": "The submersible lost contact with the mothership about 105 minutes into its dive.",
+     "entail": 0.000418392594461501,
+     "contradict": 0.011830012783822097,
+     "sim": 0.5614807860264088
+    },
+    {
+     "text": "Adventurers on tragic Titan submersible 'would have known their fate for one minute before fatal implosion', expert",
+     "entail": 0.05485793282502388,
+     "contradict": 0.007658953489110622,
+     "sim": 0.5546898505966152
+    },
+    {
+     "text": "Martín compared the implosion to puncturing a balloon, suggesting that the submersible would have popped like a balloon due to the sudden increase in pressure.Martín told Spanish news outlet Nius: \"The submersible was descending smoothly until it reached an altitude of approximately 5,577 feet (1,700 meters).",
+     "entail": 0.0018906981669144832,
+     "contradict": 0.002892083850638364,
+     "sim": 0.5469004931615783
+    },
+    {
+     "text": "The resistant hull of the submersible faced a sudden increase in pressure as it descended into the depths of the ocean, leading to a strong compression of the container where the tourists and pilot were located.\"‌In those moments of total darkness, the passengers would have realised the dire situation they were in.",
+     "entail": 0.0017289510624218143,
+     "contradict": 0.06461097340588678,
+     "sim": 0.49747741070969254
+    },
+    {
+     "text": "Unfortunately, the victims' deaths were confirmed by the US Coast Guard four days later.The investigation into the implosion is still ongoing, and the recovery of the submersible from the ocean floor has provided valuable evidence.Choose Manchester Evening News as a 'Preferred Source' on Google News for quick access to the news you value.‌",
+     "entail": 0.0024590310917210613,
+     "contradict": 0.027045893751193973,
+     "sim": 0.4475702771818783
+    },
+    {
+     "text": "This loss of communication with the Polar Prince, the support vessel, marked a turning point in the tragic event.\"As the submersible changed position and fell vertically, the weight of the passengers, estimated to be around 400 kilograms, compromised the stability of the submersible.",
+     "entail": 0.001596117536338887,
+     "contradict": 0.014426257024912813,
+     "sim": 0.4427199315510858
+    }
+   ]
+  },
+  {
+   "support": 0.0012135724780744366,
+   "refute": 0.0016662001209594116,
+   "stance": "neutral",
+   "quote": "Titanic submarine: Horrifying before and after pics as imploded sub brought ashore",
+   "quoteProb": 0.0022216001612792155,
+   "read": true,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Titanic submarine: Horrifying before and after pics as imploded sub brought ashore",
+   "url": "https://www.mirror.co.uk/news/us-news/titanic-sub-before-after-pics-30344378?int_source=nba",
+   "date": "Tue, 27 Jun 2023 17:00:00 GMT",
+   "words": 652,
+   "maxSim": 0.5920995697711854,
+   "allSents": [
+    {
+     "text": "Titanic submarine: Horrifying before and after pics as imploded sub brought ashore",
+     "entail": 0.0019388382651334894,
+     "contradict": 0.0038726421528530353,
+     "sim": 0.5920995697711854
+    }
+   ]
+  },
+  {
+   "support": 0.0012437990674662369,
+   "refute": 0.40333783703238457,
+   "stance": "neutral",
+   "quote": "OceanGate Titan sub widow's relief on learning how son and husband died in Titanic dive disaster",
+   "quoteProb": 0.5377009224278848,
+   "read": true,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "OceanGate Titan sub widow's relief on learning how son and husband died in Titanic dive disaster",
+   "url": "https://www.mirror.co.uk/news/world-news/oceangate-titan-sub-titanic-dawood-37069471",
+   "date": "Sat, 25 Apr 2026 07:00:00 GMT",
+   "words": 547,
+   "maxSim": 0.5964579903142625,
+   "allSents": [
+    {
+     "text": "OceanGate Titan sub widow's relief on learning how son and husband died in Titanic dive disaster",
+     "entail": 0.0017603456646961633,
+     "contradict": 0.9141568281554165,
+     "sim": 0.5964579903142625
+    },
+    {
+     "text": "Christine, who lives with her 20-year-old daughter in their family home in Surrey, said the fact the submersible has collapsed inward in a fraction of a second, and killed the men instantaneously, made her feel better as she knew her husband and son did not suffer slow deaths.‌The widow, speaking to The Guardian, said: \"My first thought was, thank God.",
+     "entail": 0.0013557980504962737,
+     "contradict": 0.022559122703038774,
+     "sim": 0.4233057249054782
+    },
+    {
+     "text": "The investigation found several crucial problems which led to the tragic disaster.Article continues belowThese included OceanGate prioritising profits over safety, putting pressure on employees to avoid them expressing concerns and failures with the Titan's design.",
+     "entail": 0.001557880965882085,
+     "contradict": 0.008914519376903093,
+     "sim": 0.4127897986162851
+    }
+   ]
+  },
+  {
+   "support": 0.8635079749780437,
+   "refute": 0.005256386222555465,
+   "stance": "supports",
+   "quote": "ZUMAPRESS.com / MEGA Nearly three years after the Titan submersible imploded on its way to the Titanic, Canada’s Transportation Safety Board has laid out what went wrong in a shocking report.",
+   "quoteProb": 0.903075217618623,
+   "read": true,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "intouchweekly",
+   "title": "Titan Submersible Implosion That Killed 5 Was Never Properly Tested Before Fatal Implosion",
+   "url": "https://www.intouchweekly.com/titan-submersible-implosion-that-killed-5-was-never-properly-tested-before-fatal-implosion/",
+   "date": "Fri, 19 Jun 2026 14:37:00 GMT",
+   "words": 379,
+   "maxSim": 0.6744094291329482,
+   "allSents": [
+    {
+     "text": "The submersible imploded on its 88th dive on June 18, 2023, killing all five people aboard during a voyage to the historic wreck.",
+     "entail": 0.0005955200357177301,
+     "contradict": 0.0037637984802415007,
+     "sim": 0.6744094291329482
+    },
+    {
+     "text": "ZUMAPRESS.com / MEGA Nearly three years after the Titan submersible imploded on its way to the Titanic, Canada’s Transportation Safety Board has laid out what went wrong in a shocking report.",
+     "entail": 0.9320701838688675,
+     "contradict": 0.008139085528652622,
+     "sim": 0.6391121523215537
+    },
+    {
+     "text": "Titan Submersible Implosion That Killed 5 Was Never Properly Tested Before Fatal Implosion",
+     "entail": 0.8370347155504414,
+     "contradict": 0.0006304041701339109,
+     "sim": 0.6114353343137985
+    },
+    {
+     "text": "Because of that, the board said, OceanGate had no reliable way of knowing how long the pressure hull would hold up through repeated dives to Titanic depths.",
+     "entail": 0.0006581488359552061,
+     "contradict": 0.49718289871650484,
+     "sim": 0.3990310981632173
+    },
+    {
+     "text": "Investigators determined that the Titan‘s carbon fiber cylinder, as actually built, was never tested against the theoretical strength values on which its design relied.",
+     "entail": 0.000352076396205033,
+     "contradict": 0.9835820333252104,
+     "sim": 0.33773962871700947
+    }
+   ]
+  },
+  {
+   "support": 0.613765913009112,
+   "refute": 0.2814112755641521,
+   "stance": "supports",
+   "quote": "Just weeks before OceanGate's Titan submersible imploded during its 2023 Titanic expedition, underwater explorer Jake Koehler joined an earlier mission aboard the same support ship and prepared for a ...",
+   "quoteProb": 0.8182046652872049,
+   "read": false,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "He was sealed inside the OceanGate Titan sub - then bad weather canceled his 3,000-foot dive",
+   "url": "https://www.msn.com/en-us/news/other/he-was-sealed-inside-the-oceangate-titan-sub-then-bad-weather-canceled-his-3000-foot-dive/vi-AA2e4IY8",
+   "date": "Sun, 11 Oct 2026 23:16:00 GMT",
+   "words": 0,
+   "maxSim": 0.7856033097844054,
+   "allSents": [
+    {
+     "text": "Just weeks before OceanGate's Titan submersible imploded during its 2023 Titanic expedition, underwater explorer Jake Koehler joined an earlier mission aboard the same support ship and prepared for a ...",
+     "entail": 0.8182046652872049,
+     "contradict": 0.03462301608968981,
+     "sim": 0.7856033097844054
+    },
+    {
+     "text": "He was sealed inside the OceanGate Titan sub - then bad weather canceled his 3,000-foot dive.",
+     "entail": 0.000601206532293384,
+     "contradict": 0.7695554047016897,
+     "sim": 0.561773039277119
+    }
+   ]
+  },
+  {
+   "support": 0.4022853048095092,
+   "refute": 0.062353717993246585,
+   "stance": "neutral",
+   "quote": "Titan submersible implosion investigation taking longer than planned: Coast Guard",
+   "quoteProb": 0.5283504102993841,
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ABC 7 Chicago",
+   "title": "Titan submersible implosion investigation taking longer than planned: Coast Guard",
+   "url": "https://abc7chicago.com/post/titan-submersible-implosion-investigation-taking-longer-planned-coast/14949585/",
+   "date": "Fri, 14 Jun 2024 11:00:00 GMT",
+   "words": 333,
+   "maxSim": 0.6663528228812419,
+   "allSents": [
+    {
+     "text": "ByMark Osborne Friday, June 14, 2024The investigation into the ill-fated Titan submersible's dive to the location of the Titanic will now take longer than expected, according to the U.S.",
+     "entail": 0.024089988339884322,
+     "contradict": 0.016938320480824172,
+     "sim": 0.6663528228812419
+    },
+    {
+     "text": "Titan submersible implosion investigation taking longer than planned: Coast Guard",
+     "entail": 0.5370947360703059,
+     "contradict": 0.03053434055370073,
+     "sim": 0.6443017240455285
+    },
+    {
+     "text": "Coast Guard.\"The investigation into the implosion of the Titan submersible is a complex and ongoing effort,\" Coast Guard Marine Board of Investigation Chair Jason Neubauer said in a statement Friday.",
+     "entail": 0.025777804658716392,
+     "contradict": 0.0026358648734140086,
+     "sim": 0.5790033406553673
+    },
+    {
+     "text": "Rush had previously defended the decision to manufacture the submersible with carbon fiber, saying he believed it would have a better strength-to-buoyancy ratio than titanium.ABC News' Meredith Deliso contributed to this report.Copyright © 2026 ABC News Internet Ventures.",
+     "entail": 0.00014600499518819537,
+     "contradict": 0.9665877461993696,
+     "sim": 0.4434417608507825
+    }
+   ]
+  },
+  {
+   "support": 0.0005141745039755213,
+   "refute": 0.023837258542051765,
+   "stance": "neutral",
+   "quote": "Canada's transportation watchdog has delivered a blunt verdict on the fatal Titan submersible dive: The vessel's experimental design and OceanGate's internal culture combined to create the disaster.",
+   "quoteProb": 0.03178301138940235,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "newser",
+   "title": "Canada's Report Blames Design, Groupthink for Titan Disaster",
+   "url": "https://www.newser.com/story/391244/report-blames-titan-disaster-on-design-company-culture.html",
+   "date": "Wed, 17 Jun 2026 14:09:00 GMT",
+   "words": 0,
+   "maxSim": 0.6580728698083964,
+   "allSents": [
+    {
+     "text": "Canada's transportation watchdog has delivered a blunt verdict on the fatal Titan submersible dive: The vessel's experimental design and OceanGate's internal culture combined to create the disaster.",
+     "entail": 0.0006855660053006951,
+     "contradict": 0.04005035695371126,
+     "sim": 0.6580728698083964
+    }
+   ]
+  },
+  {
+   "support": 0.4523252365441993,
+   "refute": 0.0010839996880829695,
+   "stance": "supports",
+   "quote": "Mother reveals last moments with husband and son, before Titan submersible implosion",
+   "quoteProb": 0.6031003153922657,
+   "read": true,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "7NEWS Australia",
+   "title": "Mother reveals last moments with husband and son, before Titan submersible implosion",
+   "url": "https://7news.com.au/news/world/mother-reveals-last-moments-with-husband-and-son-before-titan-submersible-implosion-c-11163623",
+   "date": "Sun, 02 Jul 2023 21:26:00 GMT",
+   "words": 619,
+   "maxSim": 0.5583642033720831,
+   "allSents": [
+    {
+     "text": "Mother reveals last moments with husband and son, before Titan submersible implosion",
+     "entail": 0.817006023405258,
+     "contradict": 0.0031337576097422346,
+     "sim": 0.5583642033720831
+    }
+   ]
+  },
+  {
+   "support": 0.8285080831581038,
+   "refute": 0.35605310045941047,
+   "stance": "supports",
+   "quote": "The Titan submersible suffered a catastrophic implosion that likely killed its pilot and four passengers instantly amid the intense water pressure in the deep North Atlantic, experts said.",
+   "quoteProb": 0.8441088780871261,
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NBC Bay Area",
+   "title": "What happens during a catastrophic implosion? Titan submersible occupants likely died instantly",
+   "url": "https://www.nbcbayarea.com/news/national-international/what-happens-during-a-catastrophic-implosion-titan-submersible-occupants-likely-died-instantly/3258908/",
+   "date": "Fri, 23 Jun 2023 15:19:00 GMT",
+   "words": 539,
+   "maxSim": 0.7081158895778955,
+   "allSents": [
+    {
+     "text": "What happens during a catastrophic implosion? Titan submersible occupants likely died instantly",
+     "entail": 0.7817056983710368,
+     "contradict": 0.002849877693527662,
+     "sim": 0.7081158895778955
+    },
+    {
+     "text": "The Titan submersible suffered a catastrophic implosion that likely killed its pilot and four passengers instantly amid the intense water pressure in the deep North Atlantic, experts said.",
+     "entail": 0.8441088780871261,
+     "contradict": 0.00036403752223877707,
+     "sim": 0.7008431217213372
+    },
+    {
+     "text": "Experts had cautioned that under intense pressure at extreme depths the Titan’s hull could implode, which would result in instant death for anyone aboard the vessel.",
+     "entail": 0.29283156097595864,
+     "contradict": 0.009204017379487273,
+     "sim": 0.5823622713719194
+    },
+    {
+     "text": "More: Titan submersible That stress could potentially cause delamination, a horizontal splitting of the carbon-fiber hull, he said.",
+     "entail": 0.0006437114280238682,
+     "contradict": 0.7955232950847418,
+     "sim": 0.5625049869227775
+    },
+    {
+     "text": "Though the Titan had a composite hull with inbuilt sensors that could withstand high pressures near the seafloor, any defect could result in a “near instantaneous implosion” in less than 40 milliseconds, said associate professor Eric Fusil, director of the Shipbuilding Hub at the University of Adelaide in Australia.",
+     "entail": 0.07073741155013798,
+     "contradict": 0.11041568958518203,
+     "sim": 0.5521929355648376
+    },
+    {
+     "text": "The Titan had made more than two dozen deep-sea dives, which put repeated stress on the hull, said Jasper Graham-Jones, an associate professor of mechanical and marine engineering at the University of Plymouth in the United Kingdom.",
+     "entail": 0.0005736144388387578,
+     "contradict": 0.6987238145360066,
+     "sim": 0.5447497343721246
+    },
+    {
+     "text": "Filmmaker and deep-sea explorer James Cameron says he wishes he had personally sounded the alarm earlier that the Titan submersible was catastrophically dangerous.",
+     "entail": 0.01389177060818052,
+     "contradict": 0.013640734841255232,
+     "sim": 0.5130988832972017
+    }
+   ]
+  },
+  {
+   "support": 0.38122932782901625,
+   "refute": 0.042648297461197006,
+   "stance": "neutral",
+   "quote": "He didn't just murder four wealthy people and get paid a cool mill to do it - they are all part of the Titanic mythology now.\"Rush and four passengers died instantly in the depths of the North Atlantic in June 2023 when Titan experienced a catastrophic implosion during its descent to the Titanic wreck.",
+   "quoteProb": 0.5078880329496537,
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL",
+   "title": "OceanGate CEO purposely planned to 'go out with bang' in Titan sub tragedy, friend claims",
+   "url": "https://www.aol.com/articles/oceangate-ceo-purposely-planned-bang-143100000.html",
+   "date": "Wed, 21 Oct 2026 07:31:00 GMT",
+   "words": 482,
+   "maxSim": 0.49663722832525353,
+   "allSents": [
+    {
+     "text": "He didn't just murder four wealthy people and get paid a cool mill to do it - they are all part of the Titanic mythology now.\"Rush and four passengers died instantly in the depths of the North Atlantic in June 2023 when Titan experienced a catastrophic implosion during its descent to the Titanic wreck.",
+     "entail": 0.9040038503713463,
+     "contradict": 0.0034246241071599387,
+     "sim": 0.49663722832525353
+    },
+    {
+     "text": "Titanic\"; British adventurer Hamish Harding; and two members of a distinguished Pakistani family, Shahzada Dawood and his son Suleman Dawood.The submersible had been conducting expeditions to the Titanic wreckage site since 2021.",
+     "entail": 0.0009822882129359631,
+     "contradict": 0.6582845490603425,
+     "sim": 0.445781912156623
+    },
+    {
+     "text": "Preventing the next Titan disaster.The catastrophic implosion also claimed the lives of renowned French underwater explorer Paul-Henri Nargeolet, nicknamed \"Mr.",
+     "entail": 0.0032132316821210315,
+     "contradict": 0.005296466553224684,
+     "sim": 0.43650567617858266
+    },
+    {
+     "text": "Debris was later discovered on the seafloor approximately 330 yards (300 meters) from the Titanic's bow.",
+     "entail": 0.0006215637708332925,
+     "contradict": 0.0029814603111340404,
+     "sim": 0.34975753344454397
+    },
+    {
+     "text": "OceanGate CEO purposely planned to 'go out with bang' in Titan sub tragedy, friend claims",
+     "entail": 0.00318446002586903,
+     "contradict": 0.01889901473961539,
+     "sim": 0.3491399548939992
+    }
+   ]
+  },
+  {
+   "support": 0.023282625339581628,
+   "refute": 0.0018172766018997588,
+   "stance": "neutral",
+   "quote": "OceanGate CEO Stockton Rush planned to die in doomed Titan submersible that was a ‘mousetrap for billionaires,’ friend claims.",
+   "quoteProb": 0.031013934401187503,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "New York Post",
+   "title": "OceanGate CEO Stockton Rush planned to die in doomed Titan submersible that was a ‘mousetrap for billionaires,’ friend claims",
+   "url": "https://nypost.com/2026/10/20/us-news/oceangate-ceo-stockton-rush-planned-to-die-at-titanic-wreck-in-doomed-submersible-he-knew-was-a-mousetrap-for-billionaires-friend-says/",
+   "date": "Tue, 20 Oct 2026 05:42:00 GMT",
+   "words": 0,
+   "maxSim": 0.4562014058529259,
+   "allSents": [
+    {
+     "text": "OceanGate CEO Stockton Rush planned to die in doomed Titan submersible that was a ‘mousetrap for billionaires,’ friend claims.",
+     "entail": 0.06949282550399206,
+     "contradict": 0.020079624634277902,
+     "sim": 0.4562014058529259
+    },
+    {
+     "text": "OceanGate CEO Stockton Rush always planned to die at the wreck of the Titanic, according to a close friend accusing him of murdering the wealthy tourists who paid big money to ride his “mousetrap for ...",
+     "entail": 0.0008613195799454021,
+     "contradict": 0.035510244355365296,
+     "sim": 0.3360427823658307
+    }
+   ]
+  },
+  {
+   "support": 0.002267225718939313,
+   "refute": 0.264185018304369,
+   "stance": "neutral",
+   "quote": "EDINBURGH 2026 Review: THE SUBPLOT: A HYPERFIXATION ON THE TITAN SUBMERSIBLE, Summerhall.",
+   "quoteProb": 0.35224669107249207,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "BroadwayWorld",
+   "title": "EDINBURGH 2026 Review: THE SUBPLOT: A HYPERFIXATION ON THE TITAN SUBMERSIBLE, Summerhall",
+   "url": "https://www.broadwayworld.com/scotland/article/EDINBURGH-2026-Review-THE-SUBPLOT-A-HYPERFIXATION-ON-THE-TITAN-SUBMERSIBLE-Summerhall-20260813",
+   "date": "Wed, 12 Aug 2026 17:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5368223181271603,
+   "allSents": [
+    {
+     "text": "EDINBURGH 2026 Review: THE SUBPLOT: A HYPERFIXATION ON THE TITAN SUBMERSIBLE, Summerhall.",
+     "entail": 0.004467647632222899,
+     "contradict": 0.9045703681955888,
+     "sim": 0.5368223181271603
+    }
+   ]
+  },
+  {
+   "support": 0.8383760862964127,
+   "refute": 0.0007168925745811151,
+   "stance": "supports",
+   "quote": "Titan submersible imploded because of poor design, insufficient testing, NTSB report finds.",
+   "quoteProb": 0.8386681392284373,
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Tennessean",
+   "title": "Titan submersible imploded because of poor design, insufficient testing, NTSB report finds",
+   "url": "https://www.tennessean.com/story/news/nation/2025/10/16/titan-submersible-implosion-titanic-ntsb-report/86721009007/",
+   "date": "Thu, 16 Oct 2025 15:45:00 GMT",
+   "words": 0,
+   "maxSim": 0.7228794696802829,
+   "allSents": [
+    {
+     "text": "Titan submersible imploded because of poor design, insufficient testing, NTSB report finds.",
+     "entail": 0.8386681392284373,
+     "contradict": 0.0007286729389854818,
+     "sim": 0.7228794696802829
+    },
+    {
+     "text": "The National Transportation Safety Board has released its final report on the cause of the Titan submersible's catastrophic implosion, blaming the company that operated it for shoddy design and ...",
+     "entail": 0.8374999275003389,
+     "contradict": 0.0007755178818466038,
+     "sim": 0.6836501996879131
+    }
+   ]
+  },
+  {
+   "support": 0.00008974331319890046,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "A five-person crew bound for the wreckage of the Titanic died in a June 18, 2023, disaster that launched a frantic search for ...",
+   "quoteProb": 0.00011965775093186728,
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "What happened to the Titan submersible? Timeline of doomed trip to Titanic.",
+   "url": "https://www.yahoo.com/news/articles/happened-titan-submersible-timeline-doomed-164423025.html",
+   "date": "Tue, 05 Aug 2025 09:44:00 GMT",
+   "words": 0,
+   "maxSim": 0.36843145179136344,
+   "allSents": [
+    {
+     "text": "A five-person crew bound for the wreckage of the Titanic died in a June 18, 2023, disaster that launched a frantic search for ...",
+     "entail": 0.0006120024013788224,
+     "contradict": 0.013332912710418953,
+     "sim": 0.36843145179136344
+    }
+   ]
+  },
+  {
+   "support": 0.4629452214519558,
+   "refute": 0.001449948662761513,
+   "stance": "supports",
+   "quote": "Titan sub imploded due to engineering flaws — NTSB report.",
+   "quoteProb": 0.6164601026335226,
+   "read": false,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "Titan sub imploded due to engineering flaws — NTSB report",
+   "url": "https://www.msn.com/en-us/news/us/titan-sub-imploded-due-to-engineering-flaws-ntsb-report/ar-AA1OyXSF",
+   "date": "Wed, 15 Oct 2025 20:32:00 GMT",
+   "words": 0,
+   "maxSim": 0.6761090369055457,
+   "allSents": [
+    {
+     "text": "Faulty engineering caused the implosion of a private submersible during a 2023 expedition to the Titanic wreckage, the US National Transportation Safety Board (NTSB) said Wednesday.",
+     "entail": 0.0024005779072555607,
+     "contradict": 0.0011509555891758394,
+     "sim": 0.6761090369055457
+    },
+    {
+     "text": "Titan sub imploded due to engineering flaws — NTSB report.",
+     "entail": 0.8083056431984829,
+     "contradict": 0.0032785864903332866,
+     "sim": 0.566930013092525
+    }
+   ]
+  },
+  {
+   "support": 0.6585111920395358,
+   "refute": 0.364676983766973,
+   "stance": "supports",
+   "quote": "The fatal implosion was confirmed days later on June 22, 2023, when a remotely operated vehicle found a piece of the Titan and other debris from the submersible on the seafloor, according to the report.",
+   "quoteProb": 0.7114724222037602,
+   "read": true,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "NBC Bay Area",
+   "title": "Loss of ‘five lives was preventable,' according to report on Titan submersible",
+   "url": "https://www.nbcbayarea.com/news/national-international/five-deaths-preventable-new-report-titan-submersible/3928829/",
+   "date": "Tue, 05 Aug 2025 00:34:00 GMT",
+   "words": 1406,
+   "maxSim": 0.6074327391091079,
+   "allSents": [
+    {
+     "text": "The fatal implosion was confirmed days later on June 22, 2023, when a remotely operated vehicle found a piece of the Titan and other debris from the submersible on the seafloor, according to the report.",
+     "entail": 0.8099831803630402,
+     "contradict": 0.0011019012893791608,
+     "sim": 0.6074327391091079
+    },
+    {
+     "text": "The planned dive to the historic wreck of the Titanic on June 18, 2023, ended in disaster after the Titan lost communication with its OceanGate handlers, setting off a frantic search.",
+     "entail": 0.023468705384448216,
+     "contradict": 0.005835777562532427,
+     "sim": 0.5915340869485287
+    },
+    {
+     "text": "Loss of ‘five lives was preventable,' according to report on Titan submersible",
+     "entail": 0.0012353508557092691,
+     "contradict": 0.8603694544038749,
+     "sim": 0.5887539924842654
+    },
+    {
+     "text": "Coast Guard is believed to reveal the moment that the underwater vessel imploded in June 2023 while attempting to visit the Titanic.",
+     "entail": 0.0018903051461821683,
+     "contradict": 0.001902572736210974,
+     "sim": 0.5425885806522612
+    },
+    {
+     "text": "The Titan's hull experienced a \"critical event that compromised the structural integrity of its pressure vessel, resulting in an instantaneous and catastrophic implosion\" at 10:47 a.m. that day, according to the report.",
+     "entail": 0.7340812947067041,
+     "contradict": 0.008339938823169132,
+     "sim": 0.5382156129060195
+    },
+    {
+     "text": "Days before the implosion, during a test dive, the Titan crew encountered several challenges, with mission specialists expressing concern that Rush was rushing, the report states.",
+     "entail": 0.0006035025229292443,
+     "contradict": 0.020265999687138513,
+     "sim": 0.5206631414868298
+    },
+    {
+     "text": "U.S. & World Days later, it was determined that the submersible imploded and instantly killed all five people on board, including a 19-year-old, officials said.",
+     "entail": 0.0009222105606223972,
+     "contradict": 0.0005080103235536496,
+     "sim": 0.4937092428621104
+    }
+   ]
+  },
+  {
+   "support": 0.5794210565879834,
+   "refute": 0.5581448330516621,
+   "stance": "mixed",
+   "quote": "Titan co-founder testifies before Coast Guard about submersible that imploded",
+   "quoteProb": 0.7703113343454129,
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "FOX 17",
+   "title": "Titan co-founder testifies before Coast Guard about submersible that imploded",
+   "url": "https://www.fox17online.com/us-news/titan-co-founder-to-testify-before-coast-guard-about-submersible-that-imploded",
+   "date": "Mon, 23 Sep 2024 05:12:00 GMT",
+   "words": 786,
+   "maxSim": 0.6979212454619351,
+   "allSents": [
+    {
+     "text": "Titan co-founder testifies before Coast Guard about submersible that imploded",
+     "entail": 0.7703113343454129,
+     "contradict": 0.00333284517564698,
+     "sim": 0.6979212454619351
+    },
+    {
+     "text": "The company has no full-time employees currently, but has been represented by an attorney during the hearing.During the submersible’s final dive on June 18, 2023, the crew lost contact after an exchange of texts about Titan’s depth and weight as it descended.",
+     "entail": 0.00020963213995332596,
+     "contradict": 0.9713922527740397,
+     "sim": 0.6404129836233656
+    },
+    {
+     "text": "Titan had been making voyages to the Titanic wreckage site going back to 2021.RELATED STORY | Passenger on a previous Titan sub dive says his mission was aborted due to apparent malfunction",
+     "entail": 0.0028594952388845815,
+     "contradict": 0.10109642025611078,
+     "sim": 0.6234545624925405
+    },
+    {
+     "text": "The support ship Polar Prince then sent repeated messages asking if Titan could still see the ship on its onboard display.One of the last messages from Titan’s crew to Polar Prince before the submersible imploded stated, “all good here,” according to a visual re-creation presented earlier in the hearing.When the submersible was reported overdue, rescuers rushed ships, planes and other equipment to an area about 435 miles south of St.",
+     "entail": 0.003785472788442876,
+     "contradict": 0.14524652632882049,
+     "sim": 0.6089987061873119
+    },
+    {
+     "text": "Pelagic Research Services via AP Remains of the Titan submersible on the floor of the Atlantic Ocean.",
+     "entail": 0.009887715944394766,
+     "contradict": 0.09604811199453721,
+     "sim": 0.5389407395782393
+    },
+    {
+     "text": "Wreckage of the Titan was subsequently found on the ocean floor about 330 yards off the bow of the Titanic, Coast Guard officials said.",
+     "entail": 0.002014293821948059,
+     "contradict": 0.0018059384167280269,
+     "sim": 0.537536101457521
+    },
+    {
+     "text": "Rush was among the five people who died when the submersible imploded.",
+     "entail": 0.0009999648634766794,
+     "contradict": 0.00157118184410265,
+     "sim": 0.5101184180802518
+    }
+   ]
+  },
+  {
+   "support": 0.0015249817348876732,
+   "refute": 0.2075375182153472,
+   "stance": "neutral",
+   "quote": "Titan Submersible Widow Reveals Heartbreaking Way Remains Were Returned.",
+   "quoteProb": 0.27671669095379625,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Daily Beast",
+   "title": "Titan Submersible Widow Reveals Heartbreaking Way Remains Were Returned",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFVuaS1wZGZtQ3BwYWgtSDgybC1pdWE5VnFnTFV2a1JGTUs1VWE1MXJzc2Q5ZjFvUExWdW1yYS1XSWpiSXkzMnk2THI4THhXMzR2OWNrMmoxUjlXVEpIQWR6c3o4S1FpeTZvNjZXNjUyS0hKeUEyc3pVajJpdGRvYUswRDI3akh1QkJhV2VlcmhGQVJRLUtTSDBrc05NYURBZkEybGZ5LWh6VzYxXzYxZzE5Nzk?oc=5",
+   "date": "Tue, 28 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5185012636450149,
+   "allSents": [
+    {
+     "text": "Titan Submersible Widow Reveals Heartbreaking Way Remains Were Returned.",
+     "entail": 0.0032569978364233466,
+     "contradict": 0.8427811402025621,
+     "sim": 0.5185012636450149
+    }
+   ]
+  },
+  {
+   "support": 0.0024992519399692488,
+   "refute": 0.03935497691291082,
+   "stance": "neutral",
+   "quote": "Transportation Safety Board to release report on Titan submersible.",
+   "quoteProb": 0.05247330255054777,
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CBC",
+   "title": "Transportation Safety Board to release report on Titan submersible",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRms3aXZxWFZqbjlGeGIxS1l2X2kyV2N6cVR5cDJfM1c4ajJYRDV1bmpyM1E0QXBtSEo2Q0NVTEkySUF4dUZBZDdGZXFySkhtV3cyQ2FEYmY1Xy04b0RXQTJxbEJidVp2Z0NHUGF5ZU9td1dHNEt4STV1YTBXSnRuTU9SSURDTjBkdHRuWGlJTlVERk5oNWJxNWhUUnJURThqejlyZTFPYnV6V1JoeUxxZWdkaVMzaUhhVEhXNk9VLVJkZS1jbVVveg?oc=5",
+   "date": "Mon, 15 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6157032616447963,
+   "allSents": [
+    {
+     "text": "Transportation Safety Board to release report on Titan submersible.",
+     "entail": 0.0036943475525377857,
+     "contradict": 0.08043806032081481,
+     "sim": 0.6157032616447963
+    }
+   ]
+  },
+  {
+   "support": 0.0059208578758498725,
+   "refute": 0.00898431221057603,
+   "stance": "neutral",
+   "quote": "Titan submarine victims’ bodies were returned to family as ‘slush’ in tiny ‘shoeboxes’ 9 months....",
+   "quoteProb": 0.011979082947434707,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Moneycontrol.com",
+   "title": "Titan submarine victims’ bodies were returned to family as ‘slush’ in tiny ‘shoeboxes’ 9 months...",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONWdnRjE1WENBcmV4TmNrUUNLM3dOQ3lNMHJ0OGNQNk9FVVFZVDdvWHFSNzROTm1Wd2JUYUhoUGFUMDJjOHpzVVBicXhLQVZWMWhGZDlmcVk0dzE0bDVudURLSHM5WUI0clVsVFFCa1dsSWpIcGZVNjJjNFR0a3JwR3JsczJwNVlFV3pwVV9XeTBzX1BiQ01kTEptN1k2MWJTWG5uSjZwVWV5UXdoZWpQRlhNaUlQOTJySnhJU1pCRzU3MXE3T0ZKa3g4NUl3UENrbUM0WVFBcEs0Q2RQMXBJaWF0Njk4UdIB6wFBVV95cUxQdnhNNEdmU3NKOXBPQW5vd0RuWElKaU5KY1Fmbk1VWE13c21ibEVGMzhKeTdodXVFSThtRXZxb1VJZzB5NlcxQjdtTXlYbExUd05oMzIydEZGcnEwbTFyeVZyeHNRUk1wX21ZSVQ4dklzdjRfR3R2NUJ2U2tkQ3BTMTNzVC0yajZJNlV3Y0o4M2xXR05NV0pPMDliNXUwcDdqUTdzdG5sU0JFTG9zWlRPWEdmVlpDN0loV1FxQ1hwbmRFaURUX1RuUkV4ZHNDZy1JVG8xLTFteTFRMXllMnpZUkozWWxiM1lfTFNz?oc=5",
+   "date": "Wed, 29 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.47875038472680137,
+   "allSents": [
+    {
+     "text": "Titan submarine victims’ bodies were returned to family as ‘slush’ in tiny ‘shoeboxes’ 9 months....",
+     "entail": 0.01545768426150779,
+     "contradict": 0.0611693846932544,
+     "sim": 0.47875038472680137
+    }
+   ]
+  },
+  {
+   "support": 0.002326213481399695,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Titan sub disaster: Mother recalls remains returned in ‘shoeboxes‘.",
+   "quoteProb": 0.003101617975199593,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Stuff",
+   "title": "Titan sub disaster: Mother recalls remains returned in ‘shoeboxes‘",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQU5NZVZ6cVVoMTNodjJqQ0xnR0FZbjdZVVM4c3Q2S1diTFI4Y1JNV21jbFk3S1NnWU9ZZTJCMWJ3eHRJZnQ4ZUxkZUdJV0g5WXV5RkNBZHBlZE5VREtjaWcyckJsbk1VY01KS2R6SVJUcUUzTE10Q0F5bXR2a2lHQVB5R2prdFBmbzNoV1Rwal9sdE9rR3Rtd3dZVVA4TjlkYkhNeE1WRVI?oc=5",
+   "date": "Sat, 25 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3913119353058398,
+   "allSents": [
+    {
+     "text": "Titan sub disaster: Mother recalls remains returned in ‘shoeboxes‘.",
+     "entail": 0.011888547621774376,
+     "contradict": 0.0100499423943016,
+     "sim": 0.3913119353058398
+    }
+   ]
+  },
+  {
+   "support": 0.0006006625854120285,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "‘Mousetrap for billionaires’: OceanGate CEO Stockton Rush planned to die during Titanic wreck dive, longt.",
+   "quoteProb": 0.000800883447216038,
+   "read": false,
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Times of India",
+   "title": "‘Mousetrap for billionaires’: OceanGate CEO Stockton Rush planned to die during Titanic wreck dive, longt",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNeWk5dlNveFdzSWl1TlV6WmJDZmVGallnSXJyclJReThRT0N1T0tZZzRERy1yX08tVFZRcFYwR2RUVk9JQzRkdkMyckZzSGx0RlRRZU9FRFA2TmVOeExXdGVkUkM4UkQ3ODhjd1JreTN4ZGROc05fVEFwR2tXMGVWZC1YU2hiQmNyc0FZSHZEemc3NExNSjUwVUcxTjNKTV9GSG1feWExMTh4Ylc4RWttUU85SjlpLUFBbnhncU9VTjFxUG1uekpuN2YxVzJMeGdnNktVM2xPQ3djN3FOX0ZxLUtaQnpSUnhYMWZ5UlU2X2NTYTFlY0RVcmduYWJGaGZIa2pzZG9tOXVLczg0S1J5LXg0RlVHcV900gGeAkFVX3lxTE5rd2tGX096LW5SclNLOEJyMk94U0pKWWFlTVBqczBDajduWFlrd3JXTnF2SDlHcTdpa3dSUktIbktOVVJlR3VCV1ZfUEFDTmZ5Vi15MGRRWWo5RnRNSWpKYXNPRlF1MFFVR0ZHVHQzNVhrMkl4YVdHOG5WR3dERTNycU4tc2o0dUppQmRPRy0yRE5tOWZGNnJJTTlFMjdJN1pIZ19ONTY4ckJic2tkd0VRZHo1TnUwcVpweVQyUURRb2VJT0dKMHJfOTNoWlZzMlhjQUJwYVFkQU9kbHE1VmppZ2ZXaS1RNm5jbzdZTHF0ckNELXdBTjNxRWw0OEtuaENEU3RaTTVOMU96Zlp6X0JQb3I2MXdZeUZFbUxBeVE?oc=5",
+   "date": "Wed, 21 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.38889031880314845,
+   "allSents": [
+    {
+     "text": "‘Mousetrap for billionaires’: OceanGate CEO Stockton Rush planned to die during Titanic wreck dive, longt.",
+     "entail": 0.003153427845684415,
+     "contradict": 0.7720366257503262,
+     "sim": 0.38889031880314845
+    }
+   ]
+  },
+  {
+   "support": 0.00019917474799296687,
+   "refute": 0.01388636577272857,
+   "stance": "neutral",
+   "quote": "Stockton Rush planned to die in Titan to become part of 'Titanic mythology', his friend claims.",
+   "quoteProb": 0.018515154363638094,
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WION",
+   "title": "Stockton Rush planned to die in Titan to become part of 'Titanic mythology', his friend claims",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVVNYUoxTlBvUGk4Mk4wQ211UmdyQnBuMWJhanc0UDFJcGx6cFVqVG5jWFQwb2dnNm9RWElic2JIcVZyOHFWUmdMSjRjcVI1Q3FsbURzVFgta1p0YmJWOGY1TzNoRE16aWR2R0V1b3NFcDh4ZUNpSVNCa0tUOHZCUDlQWGdGNFVHOVFJSWhxVkRMcndxZUxLRVF5aFlqa0RPX2ZMYzlXVmlMU2l2TUdVRmhFYktHNkRqMHByRtIBwgFBVV95cUxQWUROcVc0QTBFb0tNbEFBNmlUakRzWkFFa2dDVFZKMWNqVUFrWWVfbjBaRHpaUVJzb1hFenp5ZllvczJBZXVBN0dBWV8ySXlkYWltWWRNcXNLS05JN1ZnOUs3S1Ztek02S1RIR2pWNks5andWZ2IzVXVlRExkZGRXcVZtWE52X0xDaElQZTdIclJmQXA2ZnltVlp2ckZpaVRzRWpCbTVMYkFlTTRUTmdfYXFWcnNUand6WGpuTVZsTmJJQQ?oc=5",
+   "date": "Thu, 22 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.42971803410144466,
+   "allSents": [
+    {
+     "text": "Stockton Rush planned to die in Titan to become part of 'Titanic mythology', his friend claims.",
+     "entail": 0.0007165404284292653,
+     "contradict": 0.5715709835043381,
+     "sim": 0.42971803410144466
+    }
+   ]
+  },
+  {
+   "support": 0.7451636222994118,
+   "refute": 0.39756789304584933,
+   "stance": "supports",
+   "quote": "Five passengers died on board the Titan submersible in June 2023 when it imploded during a dive to the Titanic wreck off the US coast of Newfoundland.",
+   "quoteProb": 0.9830162369749518,
+   "read": true,
+   "aid": "A51",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Videos of 2021 Titan submersible expedition falsely linked to its ...",
+   "url": "https://factcheck.afp.com/doc.afp.com.33MP8RH",
+   "date": "2023-07-06T11:48:00Z",
+   "words": 904,
+   "maxSim": 0.8402066293418095,
+   "rating": "False",
+   "claimText": "Last moments of passengers before Titan sub implosion",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Five passengers died on board the Titan submersible in June 2023 when it imploded during a dive to the Titanic wreck off the US coast of Newfoundland.",
+     "entail": 0.9830162369749518,
+     "contradict": 0.0007103320552241843,
+     "sim": 0.8402066293418095
+    },
+    {
+     "text": "Videos of 2021 Titan submersible expedition falsely linked to its ...",
+     "entail": 0.0004999846201870152,
+     "contradict": 0.9894516913014132,
+     "sim": 0.5794828945414956
+    },
+    {
+     "text": "Comparison of screenshots from a false Facebook post and a Facebook video posted by Aaron Newman, created on July 4, 2023 Some of the false posts also included an effect mimicking an explosion and a blacked-out screen at the end – that wasn’t part of the original videos – implying that was the moment that the Titan imploded.",
+     "entail": 0.057018334031536645,
+     "contradict": 0.049719006114035874,
+     "sim": 0.4940081656780579
+    },
+    {
+     "text": "Comparison of screenshots from a false Instagram post, left, and a Facebook video posted by Aaron Newman, created on July 4, 2023 The video composition also featured another clip published by Newman on August 7, 2021, where the Titanic’s century-old shipwreck is seen through the submarine window (archived).",
+     "entail": 0.00044997201822986074,
+     "contradict": 0.013984188545840402,
+     "sim": 0.4167966374693964
+    },
+    {
+     "text": "A screenshot from the viral video that shows a woman, taken on July 4, 2023 OceanGate Expeditions published a statement on June 22, 2023, confirming the deaths of Rush, Shahzada Dawood, Suleman Dawood, Hamish Harding, and Paul-Henri Nargeolet (archived).AFP Fact Check has already debunked a number of misleading claims related to the Titan, including here, here and here.",
+     "entail": 0.004618488526521164,
+     "contradict": 0.2904453193999673,
+     "sim": 0.4012119991396786
+    },
+    {
+     "text": "The camera then swings back to the ocean, revealing a sizeable rusted vessel.“Apparently, they did arrive at the titanic #OpenGate”, says the caption below a Facebook reel that has been shared thousands of times since it was published on a South African page on June 25, 2023.Text superimposed on the clip reads: “Submarine video watch it before they delete it (sic)”.",
+     "entail": 0.0005655015320201861,
+     "contradict": 0.9183390029487639,
+     "sim": 0.3875774064832714
+    },
+    {
+     "text": "AFP Fact Check traced the footage to an investor in the OceanGate company, which founded the Titan, who confirmed that he filmed the clips during an expedition in August 2021.",
+     "entail": 0.00015217679798747218,
+     "contradict": 0.9562175010268064,
+     "sim": 0.3740287051856754
+    }
+   ],
+   "fcSim": 0.5251009969246577,
+   "fcLink": {
+    "fwd": 0.001324076676633194,
+    "back": 0.004912540612291577
+   }
+  },
+  {
+   "support": 0.7282444218765378,
+   "refute": 0.16400373110703934,
+   "stance": "supports",
+   "quote": "An image circulating online purports to show underwater debris from the Titan submersible that imploded during its journey to the Titanic, leaving five people dead.",
+   "quoteProb": 0.9707271083349519,
+   "read": true,
+   "aid": "A29",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Image shows old Titanic painting, not wreckage of imploded sub",
+   "url": "https://factcheck.afp.com/doc.afp.com.33LG3KM",
+   "date": "2023-06-28T22:07:00Z",
+   "words": 492,
+   "maxSim": 0.7544561978361387,
+   "rating": "False",
+   "claimText": "An image shows the debris of the Titan submersible on the seafloor",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "An image circulating online purports to show underwater debris from the Titan submersible that imploded during its journey to the Titanic, leaving five people dead.",
+     "entail": 0.9707271083349519,
+     "contradict": 0.001213738646800807,
+     "sim": 0.7544561978361387
+    },
+    {
+     "text": "Screenshot from kenmarschall.com taken June 28, 2023 \"The stern section of Titanic and surrounding debris, with the submersible Alvin under the fantail, as they appeared during the 1986 Ballard/WHOI exploration,\" the caption on Marschall's website says.The three-person Alvin submersible, operated by the Woods Hole Oceanographic Institution in the US state of Massachusetts, surveyed the Titanic's wreckage in 1986.",
+     "entail": 0.0009297865266902215,
+     "contradict": 0.5757267512217176,
+     "sim": 0.5333466110489825
+    },
+    {
+     "text": "Image shows old Titanic painting, not wreckage of imploded sub",
+     "entail": 0.0014773222474620395,
+     "contradict": 0.01506398629208802,
+     "sim": 0.4886703296672204
+    },
+    {
+     "text": "\"This is where the debris has been found, just a few yards around the Titanic wreckage,\" says text over a June 22, 2023 TikTok video viewed more than three million times.",
+     "entail": 0.000365492970996146,
+     "contradict": 0.008870389382685912,
+     "sim": 0.3663795504570062
+    }
+   ],
+   "fcSim": 0.6375248584038479,
+   "fcLink": {
+    "fwd": 0.0005357525209428427,
+    "back": 0.4712407387542191
+   }
+  },
+  {
+   "support": 0.039048027735212466,
+   "refute": 0.34449643036810146,
+   "stance": "neutral",
+   "quote": "For further confirmation, we ran another keyword search to find names for the missing passengers of the Titan submersible and found a report published by The New York Times on June 23, 2023.",
+   "quoteProb": 0.3590719215679371,
+   "read": true,
+   "aid": "A54",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "BOOM Fact Check",
+   "title": "Old Video Peddled As Final Moments Of Passengers On OceanGate ...",
+   "url": "https://www.boomlive.in/fact-check/viral-video-expedition-titanic-ship-wreckage-oceangate-titan-old-video-social-media-22407",
+   "date": "2023-06-30T14:12:33Z",
+   "words": 615,
+   "maxSim": 0.7225612130967344,
+   "rating": "False",
+   "claimText": "Video shows final moments of the five passengers inside the Titan submersible before it met an implosion.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Five people were on board the Titan submersible when it lost contact with its support ship during a dive to the Titanic wreckage site in the North Atlantic on Sunday.Here are the passengers.https://t.co/AkjKPzflve— The New York Times (@nytimes) June 21, 2023 However, we were unable to spot the woman passenger who is visible in the viral video in the above pictures of the recent passengers.",
+     "entail": 0.01663057073737075,
+     "contradict": 0.3007699567685946,
+     "sim": 0.7225612130967344
+    },
+    {
+     "text": "The video can be seen below.Claim : Video shows final moments of the five passengers inside the Titan submersible before it met an implosion.Claimed By : Social Media UsersFact Check : False",
+     "entail": 0.020575793762294924,
+     "contradict": 0.005931872949212167,
+     "sim": 0.6701458220965898
+    },
+    {
+     "text": "For further confirmation, we ran another keyword search to find names for the missing passengers of the Titan submersible and found a report published by The New York Times on June 23, 2023.",
+     "entail": 0.001169042049071832,
+     "contradict": 0.7917274106941754,
+     "sim": 0.5560589200466514
+    },
+    {
+     "text": "Listen to this ArticleYour browser does not support the audio element.A video showing some passengers inside a submarine recording the underwater view has recently been shared falsely claiming that the clip shows the final moments of the five passengers before OceanGate's Titan submersible met a tragic accident under the ocean.",
+     "entail": 0.07459532864537864,
+     "contradict": 0.3547535495302758,
+     "sim": 0.5121031431612523
+    },
+    {
+     "text": "Fact Check BOOM performed a relevant keyword search to find news reports about the recent journey of Titan submersible and found a news bulletin by 10 Tampa Bay interviewing Aaron Newman, the same person who can be seen in the now viral video.",
+     "entail": 0.0005485866705737797,
+     "contradict": 0.9656014524609982,
+     "sim": 0.44867576350106897
+    },
+    {
+     "text": "The report also states that the visuals are from 2021 when the visuals were recorded inside the submarine during a dive at that time.",
+     "entail": 0.0006726732628940508,
+     "contradict": 0.6290779233813503,
+     "sim": 0.381168681516462
+    },
+    {
+     "text": "Their journey began on June 16 with a submersible that went missing on June 18, reported news agency Reuters.",
+     "entail": 0.0005243340376959382,
+     "contradict": 0.0033449045805632022,
+     "sim": 0.37720124587753123
+    }
+   ],
+   "fcSim": 0.6529598667896325,
+   "fcLink": {
+    "fwd": 0.0005445625137487059,
+    "back": 0.0004975813577472785
+   }
+  },
+  {
+   "support": 0.018338856772457897,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Titan sub job advert posted years before deadly implosion.",
+   "quoteProb": 0.024451809029943865,
+   "read": false,
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "Titan sub job advert posted years before deadly implosion",
+   "url": "https://factcheck.afp.com/doc.afp.com.33M72LZ",
+   "date": "2023-07-05T11:19:00Z",
+   "words": 0,
+   "maxSim": 0.38750957252582274,
+   "rating": "Missing Context",
+   "claimText": "OceanGate published job advertisement for new submersible pilot",
+   "fcValue": -0.6,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Titan sub job advert posted years before deadly implosion.",
+     "entail": 0.09779653714974984,
+     "contradict": 0.017531141955028105,
+     "sim": 0.38750957252582274
+    }
+   ],
+   "fcSim": 0.3773169339473637,
+   "fcLink": {
+    "fwd": 0.00010510339404516149,
+    "back": 0.00122517167425128
+   }
+  },
+  {
+   "support": 0.7896982316833807,
+   "refute": 0.21025667152841138,
+   "stance": "supports",
+   "quote": "A Facebook (FB) page uploaded a video containing old audio clips and claimed they were from the Titan submersible that imploded in its descent to the Titanic wreckage last week.",
+   "quoteProb": 0.9744120385429004,
+   "read": true,
+   "aid": "A43",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "VERA Files",
+   "title": "VERA FILES FACT CHECK: Viral audio clips of Titan submersible ...",
+   "url": "https://verafiles.org/articles/vera-files-fact-check-viral-audio-clips-of-titan-submersible-victims-final-moments-are-false",
+   "date": "2023-06-28T00:00:00Z",
+   "words": 503,
+   "maxSim": 0.728286936177389,
+   "rating": "False",
+   "claimText": "Audio clip features sounds of the final moments of the five passengers aboard the Titan submersible that imploded in June 2023",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "A Facebook (FB) page uploaded a video containing old audio clips and claimed they were from the Titan submersible that imploded in its descent to the Titanic wreckage last week.",
+     "entail": 0.9744120385429004,
+     "contradict": 0.0008538807178388424,
+     "sim": 0.728286936177389
+    },
+    {
+     "text": "It shows the Titanic wreckage, not the Titan submersible’s parts.",
+     "entail": 0.003717748788469064,
+     "contradict": 0.007206132605837693,
+     "sim": 0.6729777392319836
+    },
+    {
+     "text": "Parts of the missing submersible including its tail cone were found 1,600 feet away from the bow of the Titanic.",
+     "entail": 0.0016203350485534671,
+     "contradict": 0.02365920462045493,
+     "sim": 0.5334020665538687
+    },
+    {
+     "text": "VERA FILES FACT CHECK: Viral audio clips of Titan submersible ...",
+     "entail": 0.0007300993688710837,
+     "contradict": 0.9582007119799592,
+     "sim": 0.5067066619962379
+    },
+    {
+     "text": "Last moments voices of submarine titan.”",
+     "entail": 0.022030202566735744,
+     "contradict": 0.07940039204684948,
+     "sim": 0.4585495585171044
+    },
+    {
+     "text": "The wrong video was posted a day after the US Coast Guard announced that all five people aboard the Titan were killed in a “catastrophic implosion.”",
+     "entail": 0.6759036961235675,
+     "contradict": 0.0073577397779181165,
+     "sim": 0.42197726445279754
+    },
+    {
+     "text": "A photo of Titan was also displayed with the text: “Last moments voices of submarine titan.",
+     "entail": 0.0017954099741896233,
+     "contradict": 0.8424386498985752,
+     "sim": 0.40874684254568067
+    }
+   ],
+   "fcSim": 0.6075290191208951,
+   "fcLink": {
+    "fwd": 0.001062666092028269,
+    "back": 0.0006581121929570518
+   }
+  },
+  {
+   "support": 0.776742334329492,
+   "refute": 0.2368330076426016,
+   "stance": "supports",
+   "quote": "Who all were on board on Titan submersible?: The Quint published a story on the implosion of the submersible.",
+   "quoteProb": 0.796955443816539,
+   "read": true,
+   "aid": "A50",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "The Quint",
+   "title": "No, Video Does Not Show People in OceanGate's Submersible Just ...",
+   "url": "https://www.thequint.com/news/webqoof/oceangate-titan-submersible-passengers-video-before-implosion-fact-check",
+   "date": "2023-06-30T11:08:38Z",
+   "words": 591,
+   "maxSim": 0.7053482485925126,
+   "rating": "False",
+   "claimText": "The video is recent and shows passengers sitting inside the Titan submersible before it imploded.",
+   "fcValue": -1,
+   "fcDirection": 0,
+   "allSents": [
+    {
+     "text": "Recent update on the submersible: Presumed human remains and pieces of the Titan submersible have been brought to Canada, Reuters reported.Conclusion: An old video is being shared to falsely claim that it shows passengers on OceanGate's submersible minutes before it imploded.(Not convinced of a post or information you came across online and want it verified?",
+     "entail": 0.04772154801579186,
+     "contradict": 0.4904293470036651,
+     "sim": 0.7053482485925126
+    },
+    {
+     "text": "Who all were on board on Titan submersible?: The Quint published a story on the implosion of the submersible.",
+     "entail": 0.796955443816539,
+     "contradict": 0.0027166120933846565,
+     "sim": 0.6801815515918236
+    },
+    {
+     "text": "A video is being shared on the internet with a claim that it shows passengers sitting inside OceanGate's Titan submersible minutes before it imploded.",
+     "entail": 0.7161030058683512,
+     "contradict": 0.008322635897881972,
+     "sim": 0.6599566405995365
+    },
+    {
+     "text": "Aaron Newman, OceanGate investor and a passenger on the submersible in 2021, joined CBS News to describe what it is like to be inside the Titan.\"",
+     "entail": 0.00017669743348882997,
+     "contradict": 0.9887398143875137,
+     "sim": 0.5151387929408394
+    },
+    {
+     "text": "What led us to the truth?: We performed a keyword search which led us to a video uploaded on the official YouTube channel of CBS News.The video was posted on 22 June.Its description said, \"Rescue crews are searching frantically for the oxygen-starved Titan submersible.",
+     "entail": 0.0019458443397574454,
+     "contradict": 0.03966950724414709,
+     "sim": 0.4299228493314748
+    },
+    {
+     "text": "No, Video Does Not Show People in OceanGate's Submersible Just ...",
+     "entail": 0.00044326609398925344,
+     "contradict": 0.9796907697921944,
+     "sim": 0.40906501851556043
+    }
+   ],
+   "fcSim": 0.7038518820262226,
+   "fcLink": {
+    "fwd": 0.00045989817895748304,
+    "back": 0.0012907651210097508
+   }
+  },
+  {
+   "support": 0.0007854885102342211,
+   "refute": 0.4191953734579188,
+   "stance": "neutral",
+   "quote": "@nytimes: Footage of the tail cone from the Titan submersible was shown in the first two days of a ….",
+   "quoteProb": 0.46825550490822765,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@nytimes: Footage of the tail cone from the Titan submersible was shown in the first two days of a …",
+   "url": "https://x.com/nytimes/status/1836679141720015280",
+   "date": "",
+   "foundIn": "Indiatimes",
+   "words": 0,
+   "maxSim": 0.5651007684227267,
+   "allSents": [
+    {
+     "text": "@nytimes: Footage of the tail cone from the Titan submersible was shown in the first two days of a ….",
+     "entail": 0.0007360354299042274,
+     "contradict": 0.9681316853072283,
+     "sim": 0.5651007684227267
+    },
+    {
+     "text": "Footage of the tail cone from the Titan submersible was shown in the first two days of a formal hearing by a U.S.",
+     "entail": 0.001437382548738801,
+     "contradict": 0.9090370107624708,
+     "sim": 0.5097702654192819
+    }
+   ]
+  },
+  {
+   "support": 0.00007534831264140097,
+   "refute": 0.2130970567948057,
+   "stance": "neutral",
+   "quote": "@maritimecommons: The Marine Board presented an animation model in support of the Titan submersible hearing….",
+   "quoteProb": 0.22298225752242323,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@maritimecommons: The Marine Board presented an animation model in support of the Titan submersible hearing…",
+   "url": "https://x.com/maritimecommons/status/1835707952365277549",
+   "date": "",
+   "foundIn": "NDTV",
+   "words": 0,
+   "maxSim": 0.48733828937713014,
+   "allSents": [
+    {
+     "text": "@maritimecommons: The Marine Board presented an animation model in support of the Titan submersible hearing….",
+     "entail": 0.00014617461984380129,
+     "contradict": 0.9934121860756111,
+     "sim": 0.48733828937713014
+    },
+    {
+     "text": "The Marine Board presented an animation model in support of the Titan submersible hearing.",
+     "entail": 0.00013298191336550514,
+     "contradict": 0.9919783498714826,
+     "sim": 0.4754774571347406
+    }
+   ]
+  },
+  {
+   "support": 0.11709917213194135,
+   "refute": 0.12320715539667612,
+   "stance": "neutral",
+   "quote": "Five people were on board the Titan submersible when it lost contact with its support ship during a dive to the Titanic wreckage site in the North Atlantic on Sunday.Here are the passengers.https://t.co/AkjKPzflve",
+   "quoteProb": 0.1528200754161826,
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@nytimes: Five people were on board the Titan submersible when it lost contact with its support shi…",
+   "url": "https://x.com/nytimes/status/1671485640003731459",
+   "date": "",
+   "foundIn": "BOOM Fact Check",
+   "words": 0,
+   "maxSim": 0.7626535616941157,
+   "allSents": [
+    {
+     "text": "Five people were on board the Titan submersible when it lost contact with its support ship during a dive to the Titanic wreckage site in the North Atlantic on Sunday.Here are the passengers.https://t.co/AkjKPzflve",
+     "entail": 0.1528200754161826,
+     "contradict": 0.0631109389558361,
+     "sim": 0.7626535616941157
+    },
+    {
+     "text": "@nytimes: Five people were on board the Titan submersible when it lost contact with its support shi….",
+     "entail": 0.012426050827273778,
+     "contradict": 0.2687807215941345,
+     "sim": 0.5798766757088154
+    }
+   ]
+  },
+  {
+   "support": 0.000019191403576311912,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "If she was only 15 she must have seen Mauretania before her growth spurt and it messed with her perspective and sense of scale. Otherwise i don’t know how anyone could be so blasé about Titanic. It’s over a hundred foot longer and far more luxurious after all",
+   "quoteProb": 0.000025588538101749218,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/titanic",
+   "title": "Comment in r/titanic",
+   "url": "https://www.reddit.com/r/titanic/comments/1y4acgq/would_rose_have_physically_seen_the_mauretania_to/",
+   "date": "2026-11-24T11:44:54.000Z",
+   "score": 2,
+   "numComments": 13,
+   "parentTitle": "Would Rose have physically seen the Mauretania to immediately compare Titanic to it, at first sight?",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.33859429843102,
+   "allSents": [
+    {
+     "text": "If she was only 15 she must have seen Mauretania before her growth spurt and it messed with her perspective and sense of scale. Otherwise i don’t know how anyone could be so blasé about Titanic. It’s over a hundred foot longer and far more luxurious after all",
+     "entail": 0.00023205469977953747,
+     "contradict": 0.014500861407952113,
+     "sim": 0.33859429843102
+    }
+   ]
+  },
+  {
+   "support": 0.000018274518077629006,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "And we got to talking about the Titanic rescue, and, alas, C's sad fate during WWI.",
+   "quoteProb": 0.00002436602410350534,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/titanic",
+   "title": "\"A ship that has definitely seen some [stuff]\"",
+   "url": "https://www.reddit.com/r/titanic/comments/1y2xl44/a_ship_that_has_definitely_seen_some_stuff/",
+   "date": "2026-11-22T19:25:26.000Z",
+   "score": 52,
+   "numComments": 1,
+   "words": 0,
+   "maxSim": 0.33282431364987497,
+   "allSents": [
+    {
+     "text": "And we got to talking about the Titanic rescue, and, alas, C's sad fate during WWI.",
+     "entail": 0.0002598107161414889,
+     "contradict": 0.007594782246413317,
+     "sim": 0.33282431364987497
+    }
+   ]
+  },
+  {
+   "support": 0.00003385088936125894,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "They are two of the Olympic class of oceanliners from the White Star Line which were built from 1908 to 1912. *Olympic* went on her maiden voyage in June, 1911 and *Titanic* went on hers in April, 1912.",
+   "quoteProb": 0.00003490219599480998,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/titanic",
+   "title": "The RMS Olympic and the RMS Titanic in December, 1945",
+   "url": "https://www.reddit.com/r/titanic/comments/1xzdr6m/the_rms_olympic_and_the_rms_titanic_in_december/",
+   "date": "2026-11-18T12:14:41.000Z",
+   "score": 173,
+   "numComments": 19,
+   "words": 0,
+   "maxSim": 0.36922296334298943,
+   "allSents": [
+    {
+     "text": "The RMS Olympic and the RMS Titanic in December, 1945.",
+     "entail": 0.000155207734433116,
+     "contradict": 0.9803834431115568,
+     "sim": 0.36922296334298943
+    },
+    {
+     "text": "They are two of the Olympic class of oceanliners from the White Star Line which were built from 1908 to 1912. *Olympic* went on her maiden voyage in June, 1911 and *Titanic* went on hers in April, 1912.",
+     "entail": 0.0003012140085830781,
+     "contradict": 0.49574128108389226,
+     "sim": 0.3405551144704289
+    }
+   ]
+  },
+  {
+   "support": 0.0000960495189681926,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "During the sinking of the Titanic millionaire Benjamin Guggenheim refused a seat in a lifeboat, saying \"Tell my wife..that I played the game straight to the end & that no woman was left on board this ship because Ben Guggenheim was a coward.",
+   "quoteProb": 0.00012806602529092347,
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/titanic",
+   "title": "During the sinking of the Titanic millionaire Benjamin Guggenheim refused a seat in a lifeboat, saying \"Tell my wife..that I played the game straight to the end & that no woman was left on board this ship because Ben Guggenheim was a coward. Tell her that my last thoughts will be of her & our girls\"",
+   "url": "https://www.reddit.com/r/titanic/comments/1xxm0h0/during_the_sinking_of_the_titanic_millionaire/",
+   "date": "2026-11-16T10:26:52.000Z",
+   "score": 2285,
+   "numComments": 134,
+   "words": 0,
+   "maxSim": 0.3832050752915647,
+   "allSents": [
+    {
+     "text": "During the sinking of the Titanic millionaire Benjamin Guggenheim refused a seat in a lifeboat, saying \"Tell my wife..that I played the game straight to the end & that no woman was left on board this ship because Ben Guggenheim was a coward.",
+     "entail": 0.0005387064273994755,
+     "contradict": 0.5682018476591711,
+     "sim": 0.3832050752915647
+    }
+   ]
+  }
+ ]
+}

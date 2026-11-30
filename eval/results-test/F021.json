@@ -1,0 +1,2847 @@
+{
+ "id": "F021",
+ "claim": "Did Google buy OpenAI?",
+ "label": false,
+ "cat": "tech",
+ "type": "near-miss",
+ "ms": 55985,
+ "verdict": "FALSE",
+ "truth_score": 18,
+ "confidence": 81,
+ "counts": {
+  "read": 19,
+  "words": 10873,
+  "sentences": 200,
+  "supports": 2,
+  "refutes": 23,
+  "neutral": 22
+ },
+ "statement": "Google bought OpenAI",
+ "units": [
+  {
+   "support": 0.001086100444415652,
+   "refute": 0.89610341104967,
+   "stance": "refutes",
+   "quote": "OpenAI plans to buy Google's AI chips, The Information reports.",
+   "quoteProb": 0.9219697553386793,
+   "supQuote": "Oct 27 (Reuters) - OpenAI plans to buy Google's (GOOGL.O), opens new tab AI chips, The Information reported on Tuesday, citing a person familiar with the matter, as technology companies ramp up ...",
+   "refQuote": "OpenAI plans to buy Google's AI chips, The Information reports.",
+   "read": false,
+   "aid": "A14",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Reuters",
+   "title": "OpenAI plans to buy Google's AI chips, The Information reports",
+   "url": "https://www.reuters.com/business/openai-plans-buy-googles-ai-chips-information-reports-2026-10-28/",
+   "date": "Tue, 27 Oct 2026 18:23:00 GMT",
+   "words": 0,
+   "maxSim": 0.6983936280839765,
+   "allSents": [
+    {
+     "text": "OpenAI plans to buy Google's AI chips, The Information reports.",
+     "entail": 0.0010230695862792195,
+     "contradict": 0.9935246309522968,
+     "sim": 0.6983936280839765
+    },
+    {
+     "text": "Oct 27 (Reuters) - OpenAI plans to buy Google's (GOOGL.O), opens new tab AI chips, The Information reported on Tuesday, citing a person familiar with the matter, as technology companies ramp up ...",
+     "entail": 0.0011071107304611296,
+     "contradict": 0.9953851827564106,
+     "sim": 0.6666897415278118
+    }
+   ]
+  },
+  {
+   "support": 0.592012288460145,
+   "refute": 0.8000164210166688,
+   "stance": "mixed",
+   "quote": "OpenAI plans to buy Google’s chips as part of its AI build-out",
+   "quoteProb": 0.9800084504870362,
+   "supQuote": "SAN FRANCISCO – OpenAI intends to buy artificial intelligence computing chips from Alphabet’s Google, according to a person familiar with the matter, part of broader efforts by the ChatGPT maker to build out its AI infrastructure.",
+   "refQuote": "OpenAI plans to buy Google’s chips as part of its AI build-out",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Straits Times",
+   "title": "OpenAI plans to buy Google’s chips as part of its AI build-out",
+   "url": "https://www.straitstimes.com/world/united-states/openai-plans-to-buy-googles-chips-as-part-of-its-ai-build-out",
+   "date": "Wed, 28 Oct 2026 03:44:00 GMT",
+   "words": 256,
+   "maxSim": 0.7164207568521436,
+   "allSents": [
+    {
+     "text": "OpenAI plans to buy Google’s chips as part of its AI build-out",
+     "entail": 0.0016856265973036182,
+     "contradict": 0.9918419285757409,
+     "sim": 0.7164207568521436
+    },
+    {
+     "text": "SAN FRANCISCO – OpenAI intends to buy artificial intelligence computing chips from Alphabet’s Google, according to a person familiar with the matter, part of broader efforts by the ChatGPT maker to build out its AI infrastructure.",
+     "entail": 0.7788557180830503,
+     "contradict": 0.14213342577871738,
+     "sim": 0.6743107136640213
+    },
+    {
+     "text": "“The next generation of AI will require a diverse range of compute,” Google executive Amin Vahdat said in a statement announcing that deal.The Information previously reported that OpenAI was planning to buy Google chips.",
+     "entail": 0.034400500237293546,
+     "contradict": 0.38946387038568536,
+     "sim": 0.6203063845291085
+    },
+    {
+     "text": "Richard Ho, who runs the OpenAI internal chip team, was previously involved in the development of Google’s semiconductors – known as tensor processing units, or TPUs.",
+     "entail": 0.002667432304127484,
+     "contradict": 0.06282543727672608,
+     "sim": 0.543364161238402
+    },
+    {
+     "text": "Google began working on its TPUs more than a decade ago.",
+     "entail": 0.006639333539259357,
+     "contradict": 0.7529643272773145,
+     "sim": 0.40456877270714914
+    }
+   ]
+  },
+  {
+   "support": 0.0062850525750579745,
+   "refute": 0.9661623519135922,
+   "stance": "refutes",
+   "quote": "OpenAI Is Buying Google’s AI Chips, a Hit to Nvidia’s Biggest Customer Bond",
+   "quoteProb": 0.9944186858033827,
+   "supQuote": "OpenAI has spent more on NVIDIA (NASDAQ:NVDA | NVDA Price Prediction) graphics processors than almost any other company, and it now plans to buy Google’s own AI chips, according to The Information.",
+   "refQuote": "OpenAI Is Buying Google’s AI Chips, a Hit to Nvidia’s Biggest Customer Bond",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "24/7 Wall St",
+   "title": "OpenAI Is Buying Google’s AI Chips, a Hit to Nvidia’s Biggest Customer Bond",
+   "url": "https://247wallst.com/investing/2026/10/28/openai-is-buying-googles-ai-chips-a-hit-to-nvidias-biggest-customer-bond/",
+   "date": "Wed, 28 Oct 2026 05:22:00 GMT",
+   "words": 686,
+   "maxSim": 0.7229026023479467,
+   "allSents": [
+    {
+     "text": "OpenAI Is Buying Google’s AI Chips, a Hit to Nvidia’s Biggest Customer Bond",
+     "entail": 0.0020040167581048037,
+     "contradict": 0.9944186858033827,
+     "sim": 0.7229026023479467
+    },
+    {
+     "text": "OpenAI has spent more on NVIDIA (NASDAQ:NVDA | NVDA Price Prediction) graphics processors than almost any other company, and it now plans to buy Google’s own AI chips, according to The Information.",
+     "entail": 0.0077120645140423645,
+     "contradict": 0.934703003710193,
+     "sim": 0.7028898634365036
+    },
+    {
+     "text": "Google did not immediately respond to a request for comment, and OpenAI declined to comment.",
+     "entail": 0.0015844851035693938,
+     "contradict": 0.9243159403494249,
+     "sim": 0.6197963141672048
+    },
+    {
+     "text": "Its financial ties to OpenAI are also extensive.",
+     "entail": 0.0023332053817551332,
+     "contradict": 0.02125177633470173,
+     "sim": 0.5513930024947717
+    },
+    {
+     "text": "An OpenAI purchase would show that TPUs can work as a chip business selling to outside buyers, on top of a cloud unit whose revenue grew 82% to $24.77 billion last quarter.",
+     "entail": 0.0013420989993939434,
+     "contradict": 0.0015719794938517685,
+     "sim": 0.5337271364574153
+    },
+    {
+     "text": "NVIDIA CEO Jensen Huang reportedly said OpenAI committed to spend about $600 billion on NVIDIA servers through 2030.",
+     "entail": 0.00041322856670141075,
+     "contradict": 0.8986197824148089,
+     "sim": 0.528591750424585
+    },
+    {
+     "text": "OpenAI has been moving in this direction for a while.",
+     "entail": 0.00043647788729861436,
+     "contradict": 0.8306983637398216,
+     "sim": 0.5262648656399183
+    }
+   ]
+  },
+  {
+   "support": 0.10516724479511541,
+   "refute": 0.8233339240642377,
+   "stance": "refutes",
+   "quote": "OpenAI plans to buy Google’s TPUs as the AI rivals expand their chip ties.",
+   "quoteProb": 0.944849187432427,
+   "supQuote": "ChatGPT developer OpenAI intends to purchase Tensor Processing Units from Google, according to a report published Tuesday that cited an unnamed source with knowledge of the plans.",
+   "refQuote": "OpenAI plans to buy Google’s TPUs as the AI rivals expand their chip ties.",
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "BetaNews",
+   "title": "OpenAI plans to buy Google’s TPUs as the AI rivals expand their chip ties",
+   "url": "https://betanews.com/article/openai-plans-to-buy-google-tpu-chips/",
+   "date": "Wed, 28 Oct 2026 11:10:00 GMT",
+   "words": 0,
+   "maxSim": 0.7048608682297863,
+   "allSents": [
+    {
+     "text": "OpenAI plans to buy Google’s TPUs as the AI rivals expand their chip ties.",
+     "entail": 0.0007087870064619376,
+     "contradict": 0.9950638639529666,
+     "sim": 0.7048608682297863
+    },
+    {
+     "text": "ChatGPT developer OpenAI intends to purchase Tensor Processing Units from Google, according to a report published Tuesday that cited an unnamed source with knowledge of the plans.",
+     "entail": 0.15540478510802394,
+     "contradict": 0.7048312975716501,
+     "sim": 0.6152757215266954
+    }
+   ]
+  },
+  {
+   "support": 0.01328443282175698,
+   "refute": 0.8718986582609017,
+   "stance": "refutes",
+   "quote": "Whether there is a connection is something even commentary articles state is 'unknown.'SummaryThe report that OpenAI will buy Google's TPUs reflects the fact that the procurement of AI semiconductors is no longer skewed toward the products of a single company.",
+   "quoteProb": 0.8909340282826408,
+   "supQuote": "Not necessarily.Reuters reported in June 2025 that OpenAI had begun renting Google's AI chips.",
+   "refQuote": "Whether there is a connection is something even commentary articles state is 'unknown.'SummaryThe report that OpenAI will buy Google's TPUs reflects the fact that the procurement of AI semiconductors is no longer skewed toward the products of a single company.",
+   "read": true,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "note",
+   "title": "Report: OpenAI to 'Buy' Google AI Chips—What Is Happening to NVIDIA's Dominance?",
+   "url": "https://note.com/gay_auklet6884/n/n28e524a6378c?hl=en",
+   "date": "Wed, 28 Oct 2026 15:50:00 GMT",
+   "words": 1318,
+   "maxSim": 0.6907505896000719,
+   "allSents": [
+    {
+     "text": "Whether there is a connection is something even commentary articles state is 'unknown.'SummaryThe report that OpenAI will buy Google's TPUs reflects the fact that the procurement of AI semiconductors is no longer skewed toward the products of a single company.",
+     "entail": 0.0017597910723770283,
+     "contradict": 0.9871823691301808,
+     "sim": 0.6907505896000719
+    },
+    {
+     "text": "It is reported that they have not denied it either.Actually, OpenAI is already renting Google's chipsSo, is this a completely new development?",
+     "entail": 0.013782903545545943,
+     "contradict": 0.8722986754417374,
+     "sim": 0.6829088332752922
+    },
+    {
+     "text": "It has not been confirmed that either OpenAI or Google has acknowledged this report.",
+     "entail": 0.0019134465591785256,
+     "contradict": 0.9582430410678541,
+     "sim": 0.675089527377425
+    },
+    {
+     "text": "IntroductionReports have emerged that OpenAI, the creator of ChatGPT, plans to purchase AI chips made by its rival, Google.Reuters reported this on October 28, 2026, citing a report by the U.S. media outlet The Information.",
+     "entail": 0.0011734033175437157,
+     "contradict": 0.97982896163667,
+     "sim": 0.663009409854819
+    },
+    {
+     "text": "Report: OpenAI to 'Buy' Google AI Chips—What Is Happening to NVIDIA's Dominance?",
+     "entail": 0.0014310747092739803,
+     "contradict": 0.9926915984399179,
+     "sim": 0.662912432308587
+    },
+    {
+     "text": "Not necessarily.Reuters reported in June 2025 that OpenAI had begun renting Google's AI chips.",
+     "entail": 0.0170747615759498,
+     "contradict": 0.9209759003128263,
+     "sim": 0.6583824186045161
+    },
+    {
+     "text": "However, the existence of a contract, the price, and the number of units have not been confirmed.There are three points to watch in the future: Will either OpenAI or Google officially acknowledge this plan?",
+     "entail": 0.005560899473635269,
+     "contradict": 0.5401660926894414,
+     "sim": 0.6248377544776509
+    }
+   ]
+  },
+  {
+   "support": 0.008143336042167675,
+   "refute": 0.8710129253441885,
+   "stance": "refutes",
+   "quote": "OpenAI is one of the largest buyers of Nvidia's graphics processing units (GPUs), and Alphabet's (GOOGL +0.68%)(GOOG +0.54%) Google builds the best-known alternative, its tensor processing units (TPUs).Yet the stock hardly moved.",
+   "quoteProb": 0.883519272023522,
+   "supQuote": "What's new is ownership: OpenAI would reportedly buy the chips rather than rent time on them, and Google started selling TPUs straight to some customers this year.Notably, the report, as Reuters relayed it, didn't say OpenAI is cutting back on Nvidia.",
+   "refQuote": "OpenAI is one of the largest buyers of Nvidia's graphics processing units (GPUs), and Alphabet's (GOOGL +0.68%)(GOOG +0.54%) Google builds the best-known alternative, its tensor processing units (TPUs).Yet the stock hardly moved.",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Motley Fool",
+   "title": "OpenAI Reportedly Plans to Buy Google's AI Chips. Should You Sell Nvidia Stock?",
+   "url": "https://www.fool.com/investing/2026/10/28/openai-reportedly-plans-to-buy-google-s-ai-chips-should-you-sell-nvidia-stock/",
+   "date": "Wed, 28 Oct 2026 18:37:00 GMT",
+   "words": 903,
+   "maxSim": 0.7008991798401758,
+   "allSents": [
+    {
+     "text": "OpenAI Reportedly Plans to Buy Google's AI Chips. Should You Sell Nvidia Stock?",
+     "entail": 0.0008454045286996485,
+     "contradict": 0.9921973210490518,
+     "sim": 0.7008991798401758
+    },
+    {
+     "text": "What's new is ownership: OpenAI would reportedly buy the chips rather than rent time on them, and Google started selling TPUs straight to some customers this year.Notably, the report, as Reuters relayed it, didn't say OpenAI is cutting back on Nvidia.",
+     "entail": 0.008400605232319946,
+     "contradict": 0.8209172116345262,
+     "sim": 0.693548620795982
+    },
+    {
+     "text": "OpenAI is one of the largest buyers of Nvidia's graphics processing units (GPUs), and Alphabet's (GOOGL +0.68%)(GOOG +0.54%) Google builds the best-known alternative, its tensor processing units (TPUs).Yet the stock hardly moved.",
+     "entail": 0.0018818699348662241,
+     "contradict": 0.9879328664873962,
+     "sim": 0.6882933128335579
+    },
+    {
+     "text": "If OpenAI shifted a big part of those plans to Google's chips, Nvidia's sales could take a noticeable hit.But the report doesn't say that.",
+     "entail": 0.005000830464519274,
+     "contradict": 0.03105576284435793,
+     "sim": 0.6796016018544014
+    },
+    {
+     "text": "Reuters reported in June 2025 that OpenAI had begun renting Google's TPUs, but OpenAI said days later that it was just in early testing with some of them and had no plans to deploy them at scale.",
+     "entail": 0.00357776711827937,
+     "contradict": 0.9871062110604553,
+     "sim": 0.6733143473215794
+    },
+    {
+     "text": "OpenAI buying Google's chips would matter more when Nvidia can make all the chips its customers want, and management doesn't expect that before fiscal 2028 ends.I wouldn't sell the stock over a reported plan with no disclosed terms.Where to invest $1,000 right nowWhen our analyst team has a stock tip, it can pay to listen.",
+     "entail": 0.007371528471710859,
+     "contradict": 0.945443392535708,
+     "sim": 0.65879849261562
+    },
+    {
+     "text": "A plan, not a purchase orderOpenAI has used Google's chips before.",
+     "entail": 0.006778329244739896,
+     "contradict": 0.9590378894334308,
+     "sim": 0.5590903199870446
+    }
+   ]
+  },
+  {
+   "support": 0.10052773406188463,
+   "refute": 0.9618499545340681,
+   "stance": "refutes",
+   "quote": "OpenAI reportedly plans to buy Google’s TPU chips alongside Nvidia",
+   "quoteProb": 0.9811893266529866,
+   "supQuote": "OpenAI plans to buy AI chips from Google, The Information reported on Tuesday, citing a person familiar with the matter.",
+   "refQuote": "OpenAI reportedly plans to buy Google’s TPU chips alongside Nvidia",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "thenextweb.com",
+   "title": "OpenAI reportedly plans to buy Google’s TPU chips alongside Nvidia",
+   "url": "https://thenextweb.com/news/openai-google-tpu-chips",
+   "date": "Wed, 28 Oct 2026 02:02:00 GMT",
+   "words": 344,
+   "maxSim": 0.7284355161323909,
+   "allSents": [
+    {
+     "text": "OpenAI and Google compete in AI products and search, but their business ties are growing.",
+     "entail": 0.002336891706458635,
+     "contradict": 0.9038318381773122,
+     "sim": 0.7284355161323909
+    },
+    {
+     "text": "OpenAI reportedly plans to buy Google’s TPU chips alongside Nvidia",
+     "entail": 0.0022364459420787623,
+     "contradict": 0.9868072263113463,
+     "sim": 0.7182920981397676
+    },
+    {
+     "text": "In June 2025, Reuters reported that OpenAI had begun renting Google’s chips.",
+     "entail": 0.016166455437879423,
+     "contradict": 0.9091608369214427,
+     "sim": 0.6924318720694477
+    },
+    {
+     "text": "OpenAI plans to buy AI chips from Google, The Information reported on Tuesday, citing a person familiar with the matter.",
+     "entail": 0.1102861705716745,
+     "contradict": 0.7319452076970691,
+     "sim": 0.6904793397121857
+    },
+    {
+     "text": "Last week, OpenAI said its frontier models would become available on Google Cloud, after a similar move with Amazon Web Services.",
+     "entail": 0.08105318183414474,
+     "contradict": 0.4033701225906435,
+     "sim": 0.6076788353282713
+    },
+    {
+     "text": "We have not independently verified the report, and OpenAI declined to comment to Reuters, which followed up on the story, while Google did not immediately respond to the news agency.",
+     "entail": 0.0018430844702802076,
+     "contradict": 0.9229429557113425,
+     "sim": 0.5715906859480766
+    },
+    {
+     "text": "At the same time, OpenAI is building its own hardware.",
+     "entail": 0.00046945879798535424,
+     "contradict": 0.9768584684514007,
+     "sim": 0.5637263910716903
+    }
+   ]
+  },
+  {
+   "support": 0.0011063863302809838,
+   "refute": 0.8724873075452968,
+   "stance": "refutes",
+   "quote": "On Tuesday, The Information also reported that OpenAI plans to buy Google’s TPUs.",
+   "quoteProb": 0.9907051239004707,
+   "supQuote": "On Tuesday, The Information also reported that OpenAI plans to buy Google’s TPUs.",
+   "refQuote": "On Tuesday, The Information also reported that OpenAI plans to buy Google’s TPUs.",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Next Web",
+   "title": "Oracle will sell Google’s TPUs in its cloud and put ChatGPT in its apps",
+   "url": "https://thenextweb.com/news/oracle-ai-world-google-tpus-openai-chatgpt",
+   "date": "Wed, 28 Oct 2026 09:21:00 GMT",
+   "words": 751,
+   "maxSim": 0.7256157136483206,
+   "allSents": [
+    {
+     "text": "On Tuesday, The Information also reported that OpenAI plans to buy Google’s TPUs.",
+     "entail": 0.0011278122891886988,
+     "contradict": 0.9907051239004707,
+     "sim": 0.7256157136483206
+    },
+    {
+     "text": "OpenAI moves into Oracle’s software The OpenAI deal brings four products.",
+     "entail": 0.0004700316594671832,
+     "contradict": 0.9805356666184598,
+     "sim": 0.578433969138199
+    },
+    {
+     "text": "“More businesses are choosing OpenAI as we make it easier to put AI to work through the tools and systems they already use,” OpenAI president Greg Brockman said in the release.",
+     "entail": 0.0003276742567391769,
+     "contradict": 0.1253380395263373,
+     "sim": 0.5759156210001052
+    },
+    {
+     "text": "Oracle set out the TPU deal and the OpenAI products in press releases.",
+     "entail": 0.0006476878938647284,
+     "contradict": 0.9919494267912901,
+     "sim": 0.5169189309687997
+    },
+    {
+     "text": "It is also putting OpenAI’s ChatGPT and Codex inside its business software.",
+     "entail": 0.0013814935069686115,
+     "contradict": 0.04335420783648072,
+     "sim": 0.5029826231094796
+    },
+    {
+     "text": "OpenAI’s own Jalapeño chip will run on OCI too, CNBC reported.",
+     "entail": 0.00024317424218744325,
+     "contradict": 0.9835356762938466,
+     "sim": 0.447615692514072
+    },
+    {
+     "text": "Google is building a TPU cloud called Crux AI with Blackstone, DatacenterDynamics noted.",
+     "entail": 0.0026019189809461454,
+     "contradict": 0.9870176249128577,
+     "sim": 0.4401803674196698
+    }
+   ]
+  },
+  {
+   "support": 0.0015657188524349519,
+   "refute": 0.6246805981438246,
+   "stance": "refutes",
+   "quote": "OpenAI Pledges To Buy Google Chips To Break Free From NVIDIA.",
+   "quoteProb": 0.8329074641917661,
+   "supQuote": "OpenAI Pledges To Buy Google Chips To Break Free From NVIDIA.",
+   "refQuote": "OpenAI Pledges To Buy Google Chips To Break Free From NVIDIA.",
+   "read": false,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "macobserver",
+   "title": "OpenAI Pledges To Buy Google Chips To Break Free From NVIDIA",
+   "url": "https://www.macobserver.com/news/openai-pledges-to-buy-google-chips-to-break-free-from-nvidia/",
+   "date": "Mon, 02 Nov 2026 05:21:00 GMT",
+   "words": 0,
+   "maxSim": 0.6738138773159458,
+   "allSents": [
+    {
+     "text": "OpenAI Pledges To Buy Google Chips To Break Free From NVIDIA.",
+     "entail": 0.002087625136579936,
+     "contradict": 0.9844703603282122,
+     "sim": 0.6738138773159458
+    }
+   ]
+  },
+  {
+   "support": 0.09864660376813984,
+   "refute": 0.9102920173068598,
+   "stance": "refutes",
+   "quote": "OpenAI and Google relied on the same small startup to connect developers to their AI. Then Anthropic bought it, reportedly for over $300 million, and shut it off to rivals",
+   "quoteProb": 0.9892240276644917,
+   "supQuote": "Companies are also looking to own more of the software tools developers use to build and run applications.For OpenAI and Google, the Stainless shutdown means finding another way to generate and maintain SDKs.",
+   "refQuote": "OpenAI and Google relied on the same small startup to connect developers to their AI. Then Anthropic bought it, reportedly for over $300 million, and shut it off to rivals",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Economic Times",
+   "title": "OpenAI and Google relied on the same small startup to connect developers to their AI. Then Anthropic bought it, reportedly for over $300 million, and shut it off to rivals",
+   "url": "https://economictimes.indiatimes.com/world/business/openai-and-google-relied-on-the-same-small-startup-to-connect-developers-to-their-ai-then-anthropic-bought-it-reportedly-for-over-300-million-and-shut-it-off-to-rivals/articleshow/136199164.cms",
+   "date": "Thu, 26 Nov 2026 09:59:00 GMT",
+   "words": 714,
+   "maxSim": 0.860144733334196,
+   "allSents": [
+    {
+     "text": "OpenAI and Google relied on the same small startup to connect developers to their AI. Then Anthropic bought it, reportedly for over $300 million, and shut it off to rivals",
+     "entail": 0.004338722139064842,
+     "contradict": 0.9892240276644917,
+     "sim": 0.860144733334196
+    },
+    {
+     "text": "OpenAI and Google once relied on the same small startup to make their software easier for developers to use.",
+     "entail": 0.024994917473754756,
+     "contradict": 0.6734959862339641,
+     "sim": 0.7358528471992779
+    },
+    {
+     "text": "Companies are also looking to own more of the software tools developers use to build and run applications.For OpenAI and Google, the Stainless shutdown means finding another way to generate and maintain SDKs.",
+     "entail": 0.17583243475600932,
+     "contradict": 0.11801593945895016,
+     "sim": 0.5452278392949923
+    },
+    {
+     "text": "But they will no longer be able to rely on Stainless' hosted service to generate and update their libraries.That leaves companies such as OpenAI and Google needing to consider how they will maintain the tools they previously generated through the platform.They can build their own systems, move to another provider or continue maintaining existing SDKs manually.",
+     "entail": 0.003867892458240073,
+     "contradict": 0.7860482514750676,
+     "sim": 0.5450153649353344
+    }
+   ]
+  },
+  {
+   "support": 0.728683053843603,
+   "refute": 0.7036429427173154,
+   "stance": "mixed",
+   "quote": "Enterprises can purchase OpenAI models directly through Google Cloud Marketplace, draw down existing Google Cloud spend commitments, and consolidate billing onto a single invoice.",
+   "quoteProb": 0.922504235621351,
+   "supQuote": "Enterprises can purchase OpenAI models directly through Google Cloud Marketplace, draw down existing Google Cloud spend commitments, and consolidate billing onto a single invoice.",
+   "refQuote": "OpenAI is betting big on AWS, Oracle and Google Cloud marketplaces, alongside its growing OpenAI channel ecosystem, to put its AI technology in front of more enterprise customers and rapidly scale its global business.",
+   "read": true,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "CRN",
+   "title": "OpenAI’s AWS, Oracle And Google Cloud Marketplace Strategy To Drive ‘Scale’ And Global AI Growth",
+   "url": "https://www.crn.com/news/ai/2026/openai-s-aws-oracle-and-google-cloud-marketplace-strategy-to-drive-scale-and-global-ai-growth",
+   "date": "Fri, 20 Nov 2026 08:24:00 GMT",
+   "words": 850,
+   "maxSim": 0.6907256447094168,
+   "allSents": [
+    {
+     "text": "OpenAI and Google Cloud unveiled a partnership in October that brought OpenAI frontier models and Codex agentic workflows into the Google Cloud Marketplace.",
+     "entail": 0.14721950851035892,
+     "contradict": 0.2127777773963962,
+     "sim": 0.6907256447094168
+    },
+    {
+     "text": "OpenAI is betting big on AWS, Oracle and Google Cloud marketplaces, alongside its growing OpenAI channel ecosystem, to put its AI technology in front of more enterprise customers and rapidly scale its global business.",
+     "entail": 0.002376443904800432,
+     "contradict": 0.8869380488880121,
+     "sim": 0.6818839733888286
+    },
+    {
+     "text": "Enterprises can purchase OpenAI models directly through Google Cloud Marketplace, draw down existing Google Cloud spend commitments, and consolidate billing onto a single invoice.",
+     "entail": 0.922504235621351,
+     "contradict": 0.0188225707487545,
+     "sim": 0.6808545068747474
+    },
+    {
+     "text": "OpenAI Seeing ‘Our Business Scale’ With AWS, Oracle And Google; Key Ingredients One key ingredient to OpenAI’s cloud marketplace go-to-market strategy is the ability for cloud customers to spend down their budgeted usage commitments via the marketplaces.",
+     "entail": 0.004833282113075024,
+     "contradict": 0.025478971635653443,
+     "sim": 0.6366463536152033
+    },
+    {
+     "text": "And we’re just starting that Google experience too,’ says OpenAI Channel Chief Colleen Kapase.",
+     "entail": 0.00832184302683114,
+     "contradict": 0.7134887903542355,
+     "sim": 0.6267964515741596
+    },
+    {
+     "text": "OpenAI’s AWS, Oracle And Google Cloud Marketplace Strategy To Drive ‘Scale’ And Global AI Growth",
+     "entail": 0.005100449086091525,
+     "contradict": 0.8225716461103799,
+     "sim": 0.592060074115995
+    },
+    {
+     "text": "Another key strategy OpenAI is betting on via cloud marketplaces is clients feeling comfortable and secure buying and deploying AI solutions inside their existing cloud environments.",
+     "entail": 0.000862398450192486,
+     "contradict": 0.8251571245783527,
+     "sim": 0.5885250347971477
+    }
+   ]
+  },
+  {
+   "support": 0.00159061250057282,
+   "refute": 0.3498824873817877,
+   "stance": "neutral",
+   "quote": "Anthropic has acquired the dev tools startup used by OpenAI, Google, and Cloudflare.",
+   "quoteProb": 0.3947898499582109,
+   "supQuote": "Anthropic announced Monday it has acquired Stainless, a startup founded by former Stripe engineer Alex Rattray whose software is widely used by rival AI labs, including OpenAI and Google.",
+   "refQuote": "Anthropic has acquired the dev tools startup used by OpenAI, Google, and Cloudflare.",
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TechCrunch",
+   "title": "Anthropic has acquired the dev tools startup used by OpenAI, Google, and Cloudflare",
+   "url": "https://techcrunch.com/2026/05/18/anthropic-has-acquired-the-dev-tools-startup-used-by-openai-google-and-cloudflare/",
+   "date": "Mon, 18 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5395956939563198,
+   "allSents": [
+    {
+     "text": "Anthropic has acquired the dev tools startup used by OpenAI, Google, and Cloudflare.",
+     "entail": 0.002003607030990392,
+     "contradict": 0.9903111982503338,
+     "sim": 0.5395956939563198
+    },
+    {
+     "text": "Anthropic announced Monday it has acquired Stainless, a startup founded by former Stripe engineer Alex Rattray whose software is widely used by rival AI labs, including OpenAI and Google.",
+     "entail": 0.0031305804107938755,
+     "contradict": 0.9780996264621263,
+     "sim": 0.4859934000069417
+    }
+   ]
+  },
+  {
+   "support": 0.003985432521606991,
+   "refute": 0.3508449950327579,
+   "stance": "neutral",
+   "quote": "OpenAI to acquire developer tooling startup Pierre Computer",
+   "quoteProb": 0.38173854024303827,
+   "supQuote": "OpenAI will continue to offer Trees and Diffs under an open-source license after the acquisition closes.",
+   "refQuote": "OpenAI to acquire developer tooling startup Pierre Computer",
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "SiliconANGLE",
+   "title": "OpenAI to acquire developer tooling startup Pierre Computer",
+   "url": "https://siliconangle.com/2026/11/04/openai-to-acquire-developer-tooling-startup-pierre-computer/",
+   "date": "Thu, 19 Mar 2026 07:00:00 GMT",
+   "words": 633,
+   "maxSim": 0.5352503529572799,
+   "allSents": [
+    {
+     "text": "OpenAI to acquire developer tooling startup Pierre Computer",
+     "entail": 0.000723273177760038,
+     "contradict": 0.9936764542088775,
+     "sim": 0.5352503529572799
+    },
+    {
+     "text": "OpenAI will continue to offer Trees and Diffs under an open-source license after the acquisition closes.",
+     "entail": 0.008042789368717797,
+     "contradict": 0.007620712553792363,
+     "sim": 0.5240165409631556
+    },
+    {
+     "text": "OpenAI makes extensive use of the tool internally.",
+     "entail": 0.0008142062592354814,
+     "contradict": 0.4098220029110643,
+     "sim": 0.5142601657071298
+    },
+    {
+     "text": "OpenAI to acquire developer tooling startup Pierre Computer OpenAI Group PBC today announced plans to acquire Pierre Computer Company Inc., a low-profile developer tooling startup.",
+     "entail": 0.0006311808544013584,
+     "contradict": 0.9887641211820302,
+     "sim": 0.49832940755170935
+    },
+    {
+     "text": "In the longer term, the Pierre team will help OpenAI “ship new products and platforms.”",
+     "entail": 0.0004045479615453948,
+     "contradict": 0.9583898263278663,
+     "sim": 0.4957891284132245
+    },
+    {
+     "text": "Image: OpenAI A message from John Furrier, co-founder of SiliconANGLE: Support our mission to keep content open and free by engaging with theCUBE community.",
+     "entail": 0.0002586656855378085,
+     "contradict": 0.9685544367575528,
+     "sim": 0.45690054090283316
+    },
+    {
+     "text": "In particular, OpenAI hopes to streamline agent workflows that involve Git.",
+     "entail": 0.0004185584643036662,
+     "contradict": 0.04944249714466616,
+     "sim": 0.43506378202613516
+    }
+   ]
+  },
+  {
+   "support": 0.6414103886888429,
+   "refute": 0.46703344165853256,
+   "stance": "mixed",
+   "quote": "OpenAI and Google have come to an arrangement that will see the former’s frontier models arrive in Google Cloud services.",
+   "quoteProb": 0.7900514647325089,
+   "supQuote": "OpenAI and Google have come to an arrangement that will see the former’s frontier models arrive in Google Cloud services.",
+   "refQuote": "OpenAI’s latest AI models are coming to Google Cloud and Antigravity",
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Ars Technica",
+   "title": "OpenAI’s latest AI models are coming to Google Cloud and Antigravity",
+   "url": "https://arstechnica.com/ai/2026/10/openais-latest-ai-models-are-coming-to-google-cloud-and-antigravity/",
+   "date": "Wed, 21 Oct 2026 07:00:00 GMT",
+   "words": 224,
+   "maxSim": 0.6690155444912905,
+   "allSents": [
+    {
+     "text": "For enterprise customers and AI enthusiasts, OpenAI’s latest model will appear in Google’s “Model Garden” in the coming weeks, adding to its 200-plus options.",
+     "entail": 0.1954871605578452,
+     "contradict": 0.2409075808887025,
+     "sim": 0.6690155444912905
+    },
+    {
+     "text": "OpenAI models will be available to run entirely on Google’s infrastructure, with transactions handled via the Google Cloud Marketplace.",
+     "entail": 0.10914456338019148,
+     "contradict": 0.0940090949958952,
+     "sim": 0.6621658047801104
+    },
+    {
+     "text": "OpenAI and Google have come to an arrangement that will see the former’s frontier models arrive in Google Cloud services.",
+     "entail": 0.8184117240079167,
+     "contradict": 0.012297807791416423,
+     "sim": 0.6378715193646264
+    },
+    {
+     "text": "OpenAI’s latest AI models are coming to Google Cloud and Antigravity",
+     "entail": 0.07653134271698965,
+     "contradict": 0.6803884127906219,
+     "sim": 0.6327037245446534
+    },
+    {
+     "text": "While OpenAI notes that Microsoft continues to be its primary cloud partner, the full suite of current GPT 6 and 6.1 models—Astra, Sol, and Luna—will launch on Google Cloud.",
+     "entail": 0.01593523428280072,
+     "contradict": 0.7367749023241346,
+     "sim": 0.5913911277096056
+    },
+    {
+     "text": "Google says it’s now the only large cloud provider offering access to all three leading closed LLMs.",
+     "entail": 0.0015087376343260834,
+     "contradict": 0.1756334707800985,
+     "sim": 0.3792602262021731
+    },
+    {
+     "text": "Google would certainly prefer that everyone used its Gemini models with Google Cloud services, but soon, you’ll have more options.",
+     "entail": 0.002495109216947945,
+     "contradict": 0.732713599718306,
+     "sim": 0.3746006402290813
+    }
+   ]
+  },
+  {
+   "support": 0.0001483012554891539,
+   "refute": 0.17097505201832103,
+   "stance": "neutral",
+   "quote": "OpenAI may buy Pinterest — and it could change how we search, shop and scroll.",
+   "quoteProb": 0.22796673602442805,
+   "supQuote": "OpenAI may buy Pinterest — and it could change how we search, shop and scroll.",
+   "refQuote": "OpenAI may buy Pinterest — and it could change how we search, shop and scroll.",
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Finance",
+   "title": "OpenAI may buy Pinterest — and it could change how we search, shop and scroll",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObE83WGVSc0RzRmI4eTItcDRFUVd1dnFHMGppYmE4Q29Pa0drUVFHZFBFWTdQMDFKWWxQRmoyay1NaDQ2LWxOZlJpUnpvTHlRVVNTZHdfZlF0OXR1aEl0ZXprektadDhDd3Zka3E0NEhrSU9qVDBHbGE0VGVtbFpOUTFR?oc=5",
+   "date": "Sun, 04 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4886942336486339,
+   "allSents": [
+    {
+     "text": "OpenAI may buy Pinterest — and it could change how we search, shop and scroll.",
+     "entail": 0.00036676930303273305,
+     "contradict": 0.9955714937754232,
+     "sim": 0.4886942336486339
+    }
+   ]
+  },
+  {
+   "support": 0.0008805829390422589,
+   "refute": 0.13437816696302446,
+   "stance": "neutral",
+   "quote": "OpenAI's acquisition of OpenClaw signals the beginning of the end of the ChatGPT era.",
+   "quoteProb": 0.1791708892840326,
+   "supQuote": "OpenAI's acquisition of OpenClaw signals the beginning of the end of the ChatGPT era.",
+   "refQuote": "OpenAI's acquisition of OpenClaw signals the beginning of the end of the ChatGPT era.",
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "VentureBeat",
+   "title": "OpenAI's acquisition of OpenClaw signals the beginning of the end of the ChatGPT era",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWtnekhybjh3TEdTSW5GUGpzWFcxN3dYbjdyaFlGOFBzem9jTTV1YzBNa2Znc0ROLUNiTW9JV3NkcXlfWnNSTmlvc1dTYWFiVUd4OTczdUZvaDU5bkdtNWxvNjlkQ0FWNmtON1lRNUtYUDBaS3lMRjhlX2M3Q3Rpc2h2S1hEZUNTalJZNlI4eU1SOHVEbGdscjBlT2VUc0V5S0ZLQ19LQmE3Zw?oc=5",
+   "date": "Tue, 17 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49021126420620886,
+   "allSents": [
+    {
+     "text": "OpenAI's acquisition of OpenClaw signals the beginning of the end of the ChatGPT era.",
+     "entail": 0.002160433066891806,
+     "contradict": 0.7655647194635826,
+     "sim": 0.49021126420620886
+    }
+   ]
+  },
+  {
+   "support": 0.0022434903167460013,
+   "refute": 0.4170152651990883,
+   "stance": "neutral",
+   "quote": "Anthropic has acquired the dev tools startup used by OpenAI, Google, and Cloudflare",
+   "quoteProb": 0.4861521195847177,
+   "supQuote": "Anthropic announced Monday it has acquired Stainless, a startup founded by former Stripe engineer Alex Rattray whose software is widely used by rival AI labs, including OpenAI and Google.",
+   "refQuote": "Anthropic has acquired the dev tools startup used by OpenAI, Google, and Cloudflare",
+   "read": true,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TechCrunch",
+   "title": "Anthropic has acquired the dev tools startup used by OpenAI, Google, and Cloudflare",
+   "url": "https://techcrunch.com/2026/05/18/anthropic-has-acquired-the-dev-tools-startup-used-by-openai-google-and-cloudflare/",
+   "date": "Tue, 12 May 2026 07:00:00 GMT",
+   "words": 478,
+   "maxSim": 0.567746655624399,
+   "allSents": [
+    {
+     "text": "Anthropic has acquired the dev tools startup used by OpenAI, Google, and Cloudflare",
+     "entail": 0.0024027460339322983,
+     "contradict": 0.9871332468342536,
+     "sim": 0.567746655624399
+    },
+    {
+     "text": "The technology is particularly valuable to companies like Anthropic, OpenAI, Google, Replicate, Runway, and Cloudflare that are building AI agents that can connect to external software and complete tasks on behalf of users.",
+     "entail": 0.0009779976459889754,
+     "contradict": 0.6187982010200572,
+     "sim": 0.512634531952474
+    },
+    {
+     "text": "Anthropic announced Monday it has acquired Stainless, a startup founded by former Stripe engineer Alex Rattray whose software is widely used by rival AI labs, including OpenAI and Google.",
+     "entail": 0.004476071424131225,
+     "contradict": 0.9528439299391411,
+     "sim": 0.4859934000069417
+    }
+   ]
+  },
+  {
+   "support": 0.00025975268584671354,
+   "refute": 0.3002995393311942,
+   "stance": "neutral",
+   "quote": "OpenAI is building a new kind of ad machine.",
+   "quoteProb": 0.40039938577492556,
+   "supQuote": "Early data suggests Google should worry..",
+   "refQuote": "OpenAI is building a new kind of ad machine.",
+   "read": false,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Business Insider",
+   "title": "OpenAI is building a new kind of ad machine. Early data suggests Google should worry.",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcTFhT3VsbmpVSGVxREJPeXpmc01GdXhNd2lMX0RoTHNjbVVGNm0yX20ySjJCdnFMMzd0M0NUSFZ0cTVoREgxNzVaYnRobVZqQXV0SWZLQmVfcWN2QU1QMzVNSU41ZjlQODhNZVppQUVrckxLWUluWDk5bmRUVXdCWGR5dkxmVDRWZUd6Z1E2czFtU29FZkdrTUpkaHI2ZkpPOWtRaUFWY3BWbEhpRnJvdm5Mdm4xXzQ?oc=5",
+   "date": "Wed, 27 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.540913788498355,
+   "allSents": [
+    {
+     "text": "OpenAI is building a new kind of ad machine.",
+     "entail": 0.00017630814377506737,
+     "contradict": 0.9934335630721869,
+     "sim": 0.540913788498355
+    },
+    {
+     "text": "Early data suggests Google should worry..",
+     "entail": 0.0011029243230047427,
+     "contradict": 0.5158507856547242,
+     "sim": 0.39706882289392087
+    }
+   ]
+  },
+  {
+   "support": 0.00025541513406098404,
+   "refute": 0.3075331979226098,
+   "stance": "neutral",
+   "quote": "Is OpenAI About To Buy Pinterest? What We Know.",
+   "quoteProb": 0.41004426389681303,
+   "supQuote": "Is OpenAI About To Buy Pinterest? What We Know.",
+   "refQuote": "Is OpenAI About To Buy Pinterest? What We Know.",
+   "read": false,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Newsweek",
+   "title": "Is OpenAI About To Buy Pinterest? What We Know",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MX3hsbEVkSG5CcnRJNWtycDAtSFdHejRsUmwwUnRiWXhMbV93Mnd5TW95TFJQU1p6aWR6Y1lHNVlwUVlnYXg0Xy1HT196NHBUWGlFN3dIamoxaUxpWnJaUGpTbWgtQzgydTdjVVFyaVFqcHI1d3BZb3NMTlhLZw?oc=5",
+   "date": "Wed, 07 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.543715522905226,
+   "allSents": [
+    {
+     "text": "Is OpenAI About To Buy Pinterest? What We Know.",
+     "entail": 0.0004890690909122365,
+     "contradict": 0.9943237217150184,
+     "sim": 0.543715522905226
+    }
+   ]
+  },
+  {
+   "support": 0.536707829056884,
+   "refute": 0.09130473267472146,
+   "stance": "supports",
+   "quote": "'Buying from its biggest rival' — OpenAI turns to Google for TPUs to break free from Nvidia's GPU monopoly.",
+   "quoteProb": 0.715610438742512,
+   "supQuote": "'Buying from its biggest rival' — OpenAI turns to Google for TPUs to break free from Nvidia's GPU monopoly.",
+   "refQuote": "'Buying from its biggest rival' — OpenAI turns to Google for TPUs to break free from Nvidia's GPU monopoly.",
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TechRadar",
+   "title": "'Buying from its biggest rival' — OpenAI turns to Google for TPUs to break free from Nvidia's GPU monopoly",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV21EWUJNd3NYZTRXSU5RQVFtRjY1Z1ZWQTFrSnlPSENPOXNkNHpjRGI4dlFMbjh3Z0lxNFVmR1NCV2NpTUtTVlVFNkE0VHM3RG5mR0tUd1lVUU1neHpucThZMVRnakFBMENtT0dlTFhKbkxuYko2UGZGMkNMendLVFdjWk9IRFQweWVOVnk2TTV1T1JST1pnLTBLT3FCZkktWktlT3BLblJxbUE1NDMyRGY2LXpsQ21tNHQ3aWo3dw?oc=5",
+   "date": "Sun, 01 Nov 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7011604285478797,
+   "allSents": [
+    {
+     "text": "'Buying from its biggest rival' — OpenAI turns to Google for TPUs to break free from Nvidia's GPU monopoly.",
+     "entail": 0.715610438742512,
+     "contradict": 0.12989698891310783,
+     "sim": 0.7011604285478797
+    }
+   ]
+  },
+  {
+   "support": 0.0017229084928485484,
+   "refute": 0.6719235124219785,
+   "stance": "refutes",
+   "quote": "Why Google wins big in Apple AI deal, while OpenAI loses.",
+   "quoteProb": 0.8958980165626379,
+   "supQuote": "Why Google wins big in Apple AI deal, while OpenAI loses.",
+   "refQuote": "Why Google wins big in Apple AI deal, while OpenAI loses.",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Fortune",
+   "title": "Why Google wins big in Apple AI deal, while OpenAI loses",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjRUbDB6d01rTVVTNXMtQnBtbVY1M2F6VEJudEl2d29ldUVhUDY2R200NDY3RWtac0IwNzZlVlpYY2JmTzVhVVJ5cGNBZ2dUR1BFTC1RaENFbmxNdXhEaF80OFd6RXZ2N21tbzJ1TlNnT21RaTZ0Y3RXbmtNR19SMjFhVG9wdnBFSXQ2bHdnTV9PNnpmODBuejRR?oc=5",
+   "date": "Tue, 13 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6959985874730888,
+   "allSents": [
+    {
+     "text": "Why Google wins big in Apple AI deal, while OpenAI loses.",
+     "entail": 0.0022972113237980647,
+     "contradict": 0.9738071757160628,
+     "sim": 0.6959985874730888
+    }
+   ]
+  },
+  {
+   "support": 0.00009956294861573813,
+   "refute": 0.17829590132929765,
+   "stance": "neutral",
+   "quote": "OpenClaw creator Peter Steinberger joining OpenAI, Altman says.",
+   "quoteProb": 0.23772786843906354,
+   "supQuote": "OpenClaw creator Peter Steinberger joining OpenAI, Altman says.",
+   "refQuote": "OpenClaw creator Peter Steinberger joining OpenAI, Altman says.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNBC",
+   "title": "OpenClaw creator Peter Steinberger joining OpenAI, Altman says",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdmVGeVJ5cm1DN0ZxX09iYjd2cDNBTElqam92SThUNXdZclJKUWd3eEMxeWQyVkQzNkVIQkxFWmZiMTlFeE1Xd00xNU9nRzllb2JqTDlOd0FST0VGN2xFOVN1Z291dTdFMTFuMGJQY2Q2ZW44UlpPV0Fqb05HcFdjczItekVZMnMzc2laSUVkaTY0emxKWWU3OUllakRwRDTSAaQBQVVfeXFMTWx3dDNpYXdGWnVxSEdleV9sTFNmRENZc0NnTGhzZUVtUGR4dEV6ZWtNZUY3NjNIeUFGRjQxUnZId0ZwREgxQ1FnUjdBS0pBaW1zSnVKSzdMYzlHVFdFbXdKZ3BPd1RZLXZBeEsyX1J2aFdVR19KQzNWOEhRa3hoMjR3Yk5QSW9Bam1QSVZlODZxOFBoTzY1Yl9yeERUdzJPVEV5ZmU?oc=5",
+   "date": "Sun, 15 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4916282210875798,
+   "allSents": [
+    {
+     "text": "OpenClaw creator Peter Steinberger joining OpenAI, Altman says.",
+     "entail": 0.00024246277030759618,
+     "contradict": 0.9956740436778139,
+     "sim": 0.4916282210875798
+    }
+   ]
+  },
+  {
+   "support": 0.00018953186142895464,
+   "refute": 0.22351184560780826,
+   "stance": "neutral",
+   "quote": "OpenAI acquires popular tech podcast TBPN.",
+   "quoteProb": 0.29801579414374435,
+   "supQuote": "OpenAI acquires popular tech podcast TBPN.",
+   "refQuote": "OpenAI acquires popular tech podcast TBPN.",
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNBC",
+   "title": "OpenAI acquires popular tech podcast TBPN",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jYWF6d2FvZW1GTTNwSDNSQWdQUDRlSU1yemtOOXlvYUc5RlVXY3JYNzk5YVlWRXU0OW1Na2h4YzJYTS1nUy1uSmxYV3NKemhyUlRBX1pOWm53UmE0cEN1N2lyeF9uTGxWNmVFTVIxM1Q1T1JNVVE3bVBn0gF_QVVfeXFMTmJqOUdaWW9nQ2g5RnA0b25wWE4tMDJZX3E3dElDUF90ZEk3RTlXYmpHRnhoTnJla0R6VUVaQTVtRy1kREUyQ0VNYjdYRnR4T0dBUThlMkhsR2N3aHZfRkVYNDc4aDluQ0RJOTg0UzV3Slh4SzlGa0ZDMEJseEdtVQ?oc=5",
+   "date": "Thu, 02 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5097941374953309,
+   "allSents": [
+    {
+     "text": "OpenAI acquires popular tech podcast TBPN.",
+     "entail": 0.0004215952030697107,
+     "contradict": 0.9956634223227789,
+     "sim": 0.5097941374953309
+    }
+   ]
+  },
+  {
+   "support": 0.0004345060119341992,
+   "refute": 0.284448304250444,
+   "stance": "neutral",
+   "quote": "OpenAI to buy cybersecurity startup Promptfoo to better safeguard AI agents.",
+   "quoteProb": 0.3792644056672586,
+   "supQuote": "OpenAI to buy cybersecurity startup Promptfoo to better safeguard AI agents.",
+   "refQuote": "OpenAI to buy cybersecurity startup Promptfoo to better safeguard AI agents.",
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNBC",
+   "title": "OpenAI to buy cybersecurity startup Promptfoo to better safeguard AI agents",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTV94U2JLS0FUUk5EajZBNlh0Zk95U094REtqMTVVMm5lZThNVHNmQWh3QTlzTGJyREpQVmJKTXN5M0Eza01ucERpUXZ3QnhZYWtZay1qckZiY20tWVZQZjNCTTh6cGxZNjhMMkJVNGZsdTFMR2tKekwzeFUydTlsNE1oamrSAYoBQVVfeXFMT0U0cUFsQWpSZnFqQkhueUUyLTFvSGswMUhZMkh2NnptOTdtUUhkblVENzJWYmYtaVpKWi1rZTFGV0liSE9IeWw1UnhqNG5MVmFodTFUTE9BamtCczdyWDl4YmN2RVp6UlpHdUpJR0ZRMmhQY25PMzVGQjlULUZRaVFwYy1RTUdqbVl3?oc=5",
+   "date": "Mon, 09 Mar 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5345193750623848,
+   "allSents": [
+    {
+     "text": "OpenAI to buy cybersecurity startup Promptfoo to better safeguard AI agents.",
+     "entail": 0.0008646171438160307,
+     "contradict": 0.9935377453657596,
+     "sim": 0.5345193750623848
+    }
+   ]
+  },
+  {
+   "support": 0.00022827254130362306,
+   "refute": 0.3290493960809582,
+   "stance": "neutral",
+   "quote": "OpenAI acquires health-care technology startup Torch for $60 million, source says.",
+   "quoteProb": 0.4387325281079443,
+   "supQuote": "OpenAI acquires health-care technology startup Torch for $60 million, source says.",
+   "refQuote": "OpenAI acquires health-care technology startup Torch for $60 million, source says.",
+   "read": false,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNBC",
+   "title": "OpenAI acquires health-care technology startup Torch for $60 million, source says",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tV3N4eUhoRW9JVnBsckoxa19WNzZNRDd1dzEwXzhTWlo5TW1XOEFrSTEyellaZ0d3OHNTdHM1N1F6UUF5WkJ6cmJ6R2d6OHNMREpWVVVoUHFHVkRCc2dSX3JsazRBZWl3c3N3T1NkTWJOY3FwUjFkMHdmdFNJZ9IBgwFBVV95cUxPU1NTVW8xclFqWmd3aFEyS2ttYnVudlZla0daUGNUMy1fSGFMZ0M1WXdUbUNPUWhrYmpUZ0dHV3VWTnk4dXZJVE1OOVdtWG1pU3REZ2dSWjJyN2FPREFZYXRMMkVINzJsZ3g4a2I1QlhZZl9EZU5KV1JmQzVQWHB3TUgwRQ?oc=5",
+   "date": "Mon, 12 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5521188974366821,
+   "allSents": [
+    {
+     "text": "OpenAI acquires health-care technology startup Torch for $60 million, source says.",
+     "entail": 0.0004225275733979613,
+     "contradict": 0.9962220468533806,
+     "sim": 0.5521188974366821
+    }
+   ]
+  },
+  {
+   "support": 0.0004976935650865022,
+   "refute": 0.5517917885813164,
+   "stance": "refutes",
+   "quote": "OpenAI poaches Google executive to lead corporate development.",
+   "quoteProb": 0.7357223847750886,
+   "supQuote": "OpenAI poaches Google executive to lead corporate development.",
+   "refQuote": "OpenAI poaches Google executive to lead corporate development.",
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNBC",
+   "title": "OpenAI poaches Google executive to lead corporate development",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTmRqeER6R01hNW10WnJQVGM5U3A1WkF2dTdkOXM5ZzZxZFNFNW1MVXczMlFjbWZ4ZUI5c0hIeGNieFNmTENPMjYtZm9BYzJLUzhwWVNCM252T2Rnd0U4eWtPZ2dpcGp5QTZYWksyQVliQjhQUTB2TXpMeUQ0QW8zRWpHLVdyX3pzaEVyVGZYQ1Juci10anlpUVNNR0R4eE3SAaQBQVVfeXFMTmtEZXFJVjNBc0oxRnNUYzYwTl9ZbFZXVnVzZ2ZKazY5dzk1Qk13cXdMSUtZQjVhQkY2aHp1RlU3QzNaR19UNE9Cd3FQRmFnVWNuWFl4cnk4NV81Rk5PeFdqakdla2FLa3Y2R0RaV1Q0N2VIN1hSeUtLQnlVYlFtTW1leXFCZzN6RW55dzhWcUtwM3FibzFhSDVaOUJDMFBvWG9UX3A?oc=5",
+   "date": "Mon, 15 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6415065544447309,
+   "allSents": [
+    {
+     "text": "OpenAI poaches Google executive to lead corporate development.",
+     "entail": 0.0006800952837288983,
+     "contradict": 0.9964342409000748,
+     "sim": 0.6415065544447309
+    }
+   ]
+  },
+  {
+   "support": 0.00013356614680419985,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Walmart teams up with Google's Gemini to make it easier for shoppers to find and buy products.",
+   "quoteProb": 0.00017808819573893314,
+   "supQuote": "Walmart teams up with Google's Gemini to make it easier for shoppers to find and buy products.",
+   "refQuote": "Walmart teams up with Google's Gemini to make it easier for shoppers to find and buy products.",
+   "read": false,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNBC",
+   "title": "Walmart teams up with Google's Gemini to make it easier for shoppers to find and buy products",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOandyM25DSWhjRTRFOG5PYm5WV094WGlqX2lWOVRmT0hUc1pBUzF5MEZBeUpyZWJhTDRfMVRmSFRCamVCcWlSdElPeHEzM1lPNUNuSGE2Vy1sN2xkQkNMSC03RXhFVVQ5eng2MEZyV2hoVFZHMGF4bVBXYlRsNU8wMEJTWnNVX2w3WWZfZ3dQMWlURUnSAZgBQVVfeXFMTlV4VlN6d05pZkNYM0NkUlV4OWVFc2N5SlVlQmRhaHg4QkhDekF0bXZYQnhNaXVDekRiNlFDN2Zscnl0N05vdWhQOWNxSW1mMXlfcFV3TktaSnlrSkpGMUJXMWJaekowY0tFSE5lY0NocnhjNzBtT25WX3BkTnV0N3c0ZkRUVVltbHVXX2xGaEV0eUs5cEttRXQ?oc=5",
+   "date": "Sun, 11 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3428781787783513,
+   "allSents": [
+    {
+     "text": "Walmart teams up with Google's Gemini to make it easier for shoppers to find and buy products.",
+     "entail": 0.0014536734134822143,
+     "contradict": 0.9924063262927404,
+     "sim": 0.3428781787783513
+    }
+   ]
+  },
+  {
+   "support": 0.001220521767173648,
+   "refute": 0.5772434706351924,
+   "stance": "refutes",
+   "quote": "OpenAI, Google AI Models Being Sold to Pentagon-Blacklisted Chinese Tech Giants: Report.",
+   "quoteProb": 0.7696579608469233,
+   "supQuote": "OpenAI, Google AI Models Being Sold to Pentagon-Blacklisted Chinese Tech Giants: Report.",
+   "refQuote": "OpenAI, Google AI Models Being Sold to Pentagon-Blacklisted Chinese Tech Giants: Report.",
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo",
+   "title": "OpenAI, Google AI Models Being Sold to Pentagon-Blacklisted Chinese Tech Giants: Report",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSG1sYXF5S3NYeWQwZnVZd0hmNUNBall3WlRsVld6VW8zMjFTUFcyVG9pclBzbUprSXFuVXF1R1ZSQnlNOHI1QnAwaWhkSXZpR19nYTkwSG1UdW1GajJGUE5EaG0xYkFYLVp5YlZ1cU1nT2l5NTJrRVFmbVRMSkZkOElyczhfclRWR0RhSm94RWlnWUk?oc=5",
+   "date": "Sat, 11 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6558971878762008,
+   "allSents": [
+    {
+     "text": "OpenAI, Google AI Models Being Sold to Pentagon-Blacklisted Chinese Tech Giants: Report.",
+     "entail": 0.0016273623562315306,
+     "contradict": 0.9788051749699207,
+     "sim": 0.6558971878762008
+    }
+   ]
+  },
+  {
+   "support": 0.010360141345351417,
+   "refute": 0.43525753779742626,
+   "stance": "neutral",
+   "quote": "Meta debuts new AI model, attempting to catch Google, OpenAI after spending billions.",
+   "quoteProb": 0.5803433837299017,
+   "supQuote": "Meta debuts new AI model, attempting to catch Google, OpenAI after spending billions.",
+   "refQuote": "Meta debuts new AI model, attempting to catch Google, OpenAI after spending billions.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNBC",
+   "title": "Meta debuts new AI model, attempting to catch Google, OpenAI after spending billions",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM25rWXBKX2traWptOXQtUjRQcUtmZkNrME8zR2RLS2V0djhxdU5kMVRmS2t2YmM2anhhVzcwS1F6cDJyTWZrYl9RRW01QjJ4SWJxQnVSRUpJNldVd1RaNnNDcE9LWnI3bUw3ZllIUmN0cG1FNUp0LUJvU0RnQUpESUs0NjN1Y1B5b2x2ZjlFTDM3ek5uaXZ6ZERqaXkybV82V2VkcjZwQ0VPaW5BalI2aURNTFZMdDN20gG-AUFVX3lxTE9RR0xuc3VtZFluTjJObG0zYWZEZDVZektxRzZoMGtjQzJIYWNqLVlULVUyNEZ1QUN5N0RucVdzYnBHZjM2UzY3WUFoNm9wa29xQmpnbFlfT3lOMm9DN0k2RlhCZ2NPdXJGNlhmTTNxakl4bXF3cEUwM005OGJpTkF3WXItb0xTeDUxRDdYYkw4emtpMXkxV3pRUlU0THRhcFM3bUZCWEF6Q0JncXl6bjR0Y3VOZEZSb1dOZzZoVkE?oc=5",
+   "date": "Wed, 08 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.648621381982373,
+   "allSents": [
+    {
+     "text": "Meta debuts new AI model, attempting to catch Google, OpenAI after spending billions.",
+     "entail": 0.013868147158211644,
+     "contradict": 0.7615342607472912,
+     "sim": 0.648621381982373
+    }
+   ]
+  },
+  {
+   "support": 0.0022189316742371,
+   "refute": 0.0007074341292189895,
+   "stance": "neutral",
+   "quote": "NEW YORK — A federal bankruptcy judge in New York approved Google's US$10 million purchase of internal business data from Spirit Airlines (NK) on November 17, Reuters reported.",
+   "quoteProb": 0.0026765666871137656,
+   "supQuote": "NEW YORK — A federal bankruptcy judge in New York approved Google's US$10 million purchase of internal business data from Spirit Airlines (NK) on November 17, Reuters reported.",
+   "refQuote": "Google won the auction for the data in August.",
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Airways",
+   "title": "Judge Approves Google's US$10 Million Purchase of Spirit Airlines Data",
+   "url": "https://www.airwaysmag.com/new-post/judge-approves-google-spirit-airlines-data-sale",
+   "date": "Tue, 18 Aug 2026 07:00:00 GMT",
+   "words": 323,
+   "maxSim": 0.4513092604277957,
+   "allSents": [
+    {
+     "text": "Google won the auction for the data in August.",
+     "entail": 0.0008517144462192594,
+     "contradict": 0.00903801775644556,
+     "sim": 0.4513092604277957
+    },
+    {
+     "text": "NEW YORK — A federal bankruptcy judge in New York approved Google's US$10 million purchase of internal business data from Spirit Airlines (NK) on November 17, Reuters reported.",
+     "entail": 0.008655670216117855,
+     "contradict": 0.6442022592495984,
+     "sim": 0.4082294400201837
+    },
+    {
+     "text": "Judge Approves Google's US$10 Million Purchase of Spirit Airlines Data",
+     "entail": 0.00339438297372555,
+     "contradict": 0.9717941461775328,
+     "sim": 0.38723509537802314
+    },
+    {
+     "text": "Reuters’ account of Google’s plans did not name a product or model.What the Privacy Terms CoverThe revised agreement filed on November 9 would exclude Spirit’s customer list and personal data.",
+     "entail": 0.001121740814469267,
+     "contradict": 0.7524075744050542,
+     "sim": 0.36099413178481454
+    }
+   ]
+  },
+  {
+   "support": 0.0007349616519241253,
+   "refute": 0.3726818716034909,
+   "stance": "neutral",
+   "quote": "How Amazon's massive stake in OpenAI could boost its AI and cloud businesses.",
+   "quoteProb": 0.4969091621379879,
+   "supQuote": "How Amazon's massive stake in OpenAI could boost its AI and cloud businesses.",
+   "refQuote": "How Amazon's massive stake in OpenAI could boost its AI and cloud businesses.",
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "CNBC",
+   "title": "How Amazon's massive stake in OpenAI could boost its AI and cloud businesses",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iMUVvUFRUZkNwUkNRMVFvdnJwOFJNZ1ZjRWNTRnM3Zk1SeG5EczRmbjJQaHRWVGVNQThGTkdJUkZVNWhGS0o0cmlHM2s4Nlc0UHQtMXZyWWtkQi01NEtweG1jSl93MjJHdUhUMTMzYi1uVVdJa25DLTR30gF_QVVfeXFMTklPWGFvaE5KcVY5cjFQU2EwbXNsRFlBQVFSODhXNEhXcmdTWEpfRHBYUjFSa0ktcGdrb0kwa3pmbHpmYVY0LXB5VDdhb0x2RXlSMGpEd3A1NE1QZTZNUnoxU2hfdWlFdUs3cURPZmNpUmhFX1B2VU1vcnZTYWJLMA?oc=5",
+   "date": "Fri, 27 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5700514792529368,
+   "allSents": [
+    {
+     "text": "How Amazon's massive stake in OpenAI could boost its AI and cloud businesses.",
+     "entail": 0.0012700619347839716,
+     "contradict": 0.9934773677912859,
+     "sim": 0.5700514792529368
+    }
+   ]
+  },
+  {
+   "support": 0.00019473029409332912,
+   "refute": 0.045429596985068786,
+   "stance": "neutral",
+   "quote": "OpenAI, Anthropic Data Demand Turns Startups’ Slack Threads Into Prized Assets.",
+   "quoteProb": 0.060572795980091715,
+   "supQuote": "OpenAI, Anthropic Data Demand Turns Startups’ Slack Threads Into Prized Assets.",
+   "refQuote": "OpenAI, Anthropic Data Demand Turns Startups’ Slack Threads Into Prized Assets.",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Information",
+   "title": "OpenAI, Anthropic Data Demand Turns Startups’ Slack Threads Into Prized Assets",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmxZT0Z0TFl5RmxnR0RoYVBNYmVRQ2tkN1I1dVJLQXdqWmYzSnNKdVljUmh5UVU3UzZmX3pISHNNY05NMVRObXNDcjM3R3ZPOTJzNDU0UDNqOXdBMll4REczSTFvWFVaNDRuT0RxR0JCbnRSdG5VaURBQnRHcTlOZGJwZl9ETWRzZ09GRXdidm00WVg4M1F5SG45RkNkMGhUenc?oc=5",
+   "date": "Thu, 13 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4400737642394003,
+   "allSents": [
+    {
+     "text": "OpenAI, Anthropic Data Demand Turns Startups’ Slack Threads Into Prized Assets.",
+     "entail": 0.0006487591572697399,
+     "contradict": 0.9052531741087325,
+     "sim": 0.4400737642394003
+    }
+   ]
+  },
+  {
+   "support": 0.334241778751705,
+   "refute": 0.7827304226759307,
+   "stance": "refutes",
+   "quote": "OpenAI and Google declined to comment.The move reflects OpenAI’s multipronged bid to quickly add more AI processing power.",
+   "quoteProb": 0.8256632381693407,
+   "supQuote": "OpenAI turns to Google’s AI chips amid race to challenge Nvidia",
+   "refQuote": "OpenAI and Google declined to comment.The move reflects OpenAI’s multipronged bid to quickly add more AI processing power.",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "OpenAI turns to Google’s AI chips amid race to challenge Nvidia",
+   "url": "https://www.livemint.com/companies/news/openai-turns-to-google-s-ai-chips-amid-race-to-challenge-nvidia-11793152095673.html",
+   "date": "Tue, 27 Oct 2026 19:18:00 GMT",
+   "words": 306,
+   "maxSim": 0.7105660989114111,
+   "allSents": [
+    {
+     "text": "OpenAI plans to buy AI chips from Google as it expands computing capacity, according to a person familiar with the discussions.",
+     "entail": 0.2854443577629101,
+     "contradict": 0.5564963102762143,
+     "sim": 0.7105660989114111
+    },
+    {
+     "text": "The potential purchase complements plans to use in-house chips later this year and reflects efforts across the industry to develop alternatives to Nvidia processors.OpenAI Plans to Buy AI Chips From GoogleOpenAI intends to buy artificial intelligence computing chips from Alphabet Inc.’s Google, according to a person familiar with the matter, part of broader efforts by the ChatGPT maker to build out its AI infrastructure.",
+     "entail": 0.07056530614606657,
+     "contradict": 0.035839100634444086,
+     "sim": 0.6826124865195637
+    },
+    {
+     "text": "OpenAI and Google declined to comment.The move reflects OpenAI’s multipronged bid to quickly add more AI processing power.",
+     "entail": 0.0004301257727770438,
+     "contradict": 0.9905333824688735,
+     "sim": 0.6700662530256378
+    },
+    {
+     "text": "OpenAI turns to Google’s AI chips amid race to challenge Nvidia",
+     "entail": 0.35108645891447204,
+     "contradict": 0.22696939115605017,
+     "sim": 0.6494229181925667
+    },
+    {
+     "text": "It joins a stampede of companies working to develop homegrown AI chips and challenge Nvidia Corp.’s dominance in the field.OpenAI’s in-house Jalapeno chips, developed with Broadcom Inc., were created with help from Google veterans.",
+     "entail": 0.001290346472440106,
+     "contradict": 0.9594177870260334,
+     "sim": 0.6244777525616032
+    },
+    {
+     "text": "“The next generation of AI will require a diverse range of compute,” Google executive Amin Vahdat said in a statement announcing that deal.The Information previously reported that OpenAI was planning to buy Google chips.",
+     "entail": 0.015574849331152659,
+     "contradict": 0.26311347694329285,
+     "sim": 0.6203063845291085
+    },
+    {
+     "text": "Richard Ho, who runs the OpenAI internal chip team, was previously involved in the development of Google’s semiconductors — known as tensor processing units, or TPUs.",
+     "entail": 0.002692624863957225,
+     "contradict": 0.0521791704134174,
+     "sim": 0.541017696949355
+    }
+   ]
+  },
+  {
+   "support": 0.26969352241293437,
+   "refute": 0.7668057147688621,
+   "stance": "refutes",
+   "quote": "OpenAI plans to buy Google AI chips to expand computing capacity and strengthen AI infrastructure: report.",
+   "quoteProb": 0.860956857887004,
+   "supQuote": "OpenAI plans to buy artificial intelligence (AI) computing chips from Google as it looks to increase its computing capacity and strengthen its AI infrastructure, according to Bloomberg, which cited a ...",
+   "refQuote": "OpenAI plans to buy Google AI chips to expand computing capacity and strengthen AI infrastructure: report.",
+   "read": false,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "OpenAI plans to buy Google AI chips to expand computing capacity and strengthen AI infrastructure: report",
+   "url": "https://www.msn.com/en-in/technology/artificial-intelligence/openai-plans-to-buy-google-ai-chips-to-expand-computing-capacity-and-strengthen-ai-infrastructure-report/ar-AA2geFTc",
+   "date": "Wed, 28 Oct 2026 03:21:00 GMT",
+   "words": 0,
+   "maxSim": 0.732338207590606,
+   "allSents": [
+    {
+     "text": "OpenAI plans to buy artificial intelligence (AI) computing chips from Google as it looks to increase its computing capacity and strengthen its AI infrastructure, according to Bloomberg, which cited a ...",
+     "entail": 0.35868402525222626,
+     "contradict": 0.4843522854144359,
+     "sim": 0.732338207590606
+    },
+    {
+     "text": "OpenAI plans to buy Google AI chips to expand computing capacity and strengthen AI infrastructure: report.",
+     "entail": 0.0027220138950588115,
+     "contradict": 0.9878094760282266,
+     "sim": 0.6814745693720402
+    }
+   ]
+  },
+  {
+   "support": 0.0005816350575941712,
+   "refute": 0.5531548004735358,
+   "stance": "refutes",
+   "quote": "(EPA Images pic) OpenAI plans to buy ...",
+   "quoteProb": 0.5753757922122827,
+   "supQuote": "(EPA Images pic) OpenAI plans to buy ...",
+   "refQuote": "(EPA Images pic) OpenAI plans to buy ...",
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Free Malaysia Today",
+   "title": "OpenAI plans to buy Google’s AI chips",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/10/28/openai-plans-to-buy-google-s-ai-chips",
+   "date": "Wed, 28 Oct 2026 02:33:00 GMT",
+   "words": 0,
+   "maxSim": 0.595817900666875,
+   "allSents": [
+    {
+     "text": "(EPA Images pic) OpenAI plans to buy ...",
+     "entail": 0.0007310015121076689,
+     "contradict": 0.981769984790894,
+     "sim": 0.595817900666875
+    },
+    {
+     "text": "OpenAI is one of the largest buyers of Nvidia’s graphics processing units, or GPUs, which the ChatGPT maker uses to train AI models and run inference computing.",
+     "entail": 0.0006179695667667929,
+     "contradict": 0.9867444689584616,
+     "sim": 0.5679081486326856
+    }
+   ]
+  },
+  {
+   "support": 0.026042025671507252,
+   "refute": 0.7573691690847943,
+   "stance": "refutes",
+   "quote": "OpenAI plans to buy Google AI chips to reduce Nvidia reliance: report",
+   "quoteProb": 0.8669174063011295,
+   "supQuote": "OpenAI plans to buy Google AI chips to reduce Nvidia reliance: report",
+   "refQuote": "OpenAI plans to buy Google AI chips to reduce Nvidia reliance: report",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The News International",
+   "title": "OpenAI plans to buy Google AI chips to reduce Nvidia reliance: report",
+   "url": "https://www.thenews.com.pk/latest/1421576-openai-plans-to-buy-google-ai-chips-to-reduce-nvidia-reliance-report",
+   "date": "Wed, 28 Oct 2026 00:07:00 GMT",
+   "words": 338,
+   "maxSim": 0.6969887831676395,
+   "allSents": [
+    {
+     "text": "OpenAI plans to buy Google AI chips to reduce Nvidia reliance: report",
+     "entail": 0.029007084131246405,
+     "contradict": 0.9389377393413646,
+     "sim": 0.6969887831676395
+    },
+    {
+     "text": "According to Reuters, the ChatGPT in June 2025 maker had begun renting Google's AI chips.As reported, the new report did not disclose financial terms or other details related to Google and OpenAI's new deal.",
+     "entail": 0.019919959323024632,
+     "contradict": 0.7095127011270913,
+     "sim": 0.6012755952450499
+    }
+   ]
+  },
+  {
+   "support": 0.0026050243636725682,
+   "refute": 0.8363929835603163,
+   "stance": "refutes",
+   "quote": "The government is looking to break up Google's monopoly over the internet — and OpenAI is ready to swoop in.",
+   "quoteProb": 0.9200494062813142,
+   "supQuote": "OpenAI Trying to Buy Chrome So It Can Ingest Your Entire Online Life to Train AI.",
+   "refQuote": "The government is looking to break up Google's monopoly over the internet — and OpenAI is ready to swoop in.",
+   "read": false,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo News UK",
+   "title": "OpenAI Trying to Buy Chrome So It Can Ingest Your Entire Online Life to Train AI",
+   "url": "https://uk.news.yahoo.com/openai-trying-buy-chrome-ingest-181216431.html",
+   "date": "Thu, 24 Apr 2025 04:12:00 GMT",
+   "words": 0,
+   "maxSim": 0.6974074505688238,
+   "allSents": [
+    {
+     "text": "The government is looking to break up Google's monopoly over the internet — and OpenAI is ready to swoop in.",
+     "entail": 0.00043214518672106866,
+     "contradict": 0.9949798439747238,
+     "sim": 0.6974074505688238
+    },
+    {
+     "text": "OpenAI Trying to Buy Chrome So It Can Ingest Your Entire Online Life to Train AI.",
+     "entail": 0.003774948004821691,
+     "contradict": 0.9682072300833395,
+     "sim": 0.6013941366705964
+    },
+    {
+     "text": "As Ars Technica reports, OpenAI product head Nick Turley affirmed in the Justice Department ...",
+     "entail": 0.0012207442818241371,
+     "contradict": 0.5377742510657666,
+     "sim": 0.4915163789449592
+    }
+   ]
+  },
+  {
+   "support": 0.0009174443008266884,
+   "refute": 0.9905067877286012,
+   "stance": "refutes",
+   "quote": "OpenAI wants to buy Google’s Chrome and turn it into ‘AI-first experience’, ChatGPT boss says.",
+   "quoteProb": 0.9937789284575604,
+   "supQuote": "OpenAI has signalled its intention to buy Google's Chrome web browser and turn it into an \"AI-first experience\" for users.",
+   "refQuote": "OpenAI wants to buy Google’s Chrome and turn it into ‘AI-first experience’, ChatGPT boss says.",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo Finance",
+   "title": "OpenAI wants to buy Google’s Chrome and turn it into ‘AI-first experience’, ChatGPT boss says",
+   "url": "https://uk.finance.yahoo.com/news/openai-wants-buy-google-chrome-125348793.html",
+   "date": "Wed, 23 Apr 2025 05:53:00 GMT",
+   "words": 0,
+   "maxSim": 0.7231676534396883,
+   "allSents": [
+    {
+     "text": "OpenAI wants to buy Google’s Chrome and turn it into ‘AI-first experience’, ChatGPT boss says.",
+     "entail": 0.0008264566783893574,
+     "contradict": 0.9937789284575604,
+     "sim": 0.7231676534396883
+    },
+    {
+     "text": "OpenAI has signalled its intention to buy Google's Chrome web browser and turn it into an \"AI-first experience\" for users.",
+     "entail": 0.0009477735083057988,
+     "contradict": 0.9945821497438633,
+     "sim": 0.7158097626609172
+    },
+    {
+     "text": "In a court hearing on Tuesday, OpenAI's ChatGPT chief said his company would ...",
+     "entail": 0.0007048337268282834,
+     "contradict": 0.9322722352773409,
+     "sim": 0.5225886485191042
+    }
+   ]
+  },
+  {
+   "support": 0.10292316455612498,
+   "refute": 0.5437856872694562,
+   "stance": "refutes",
+   "quote": "OpenAI Said to Plan Google TPU Purchase, Testing Its $100 Billion Nvidia Ties.",
+   "quoteProb": 0.7250475830259416,
+   "supQuote": "OpenAI Said to Plan Google TPU Purchase, Testing Its $100 Billion Nvidia Ties.",
+   "refQuote": "OpenAI Said to Plan Google TPU Purchase, Testing Its $100 Billion Nvidia Ties.",
+   "read": false,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "BigGo Finance",
+   "title": "OpenAI Said to Plan Google TPU Purchase, Testing Its $100 Billion Nvidia Ties",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJTVRSUF9ucktEMHVRVDJ2UENndWJNQjc4NktXVFVkNUdnNldxN2NiN2J5NlJianRMMExoZ3Y4QURYNGYzZkNkSk8tR1k2ZXZTVWlwejM4R2k5MWtqbmFlZElKMVVmWDJtSVluRWhzQURwWjE5dGc?oc=5",
+   "date": "Tue, 27 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7239057864806543,
+   "allSents": [
+    {
+     "text": "OpenAI Said to Plan Google TPU Purchase, Testing Its $100 Billion Nvidia Ties.",
+     "entail": 0.1372308860748333,
+     "contradict": 0.7250475830259416,
+     "sim": 0.7239057864806543
+    }
+   ]
+  },
+  {
+   "support": 0.21566571407714574,
+   "refute": 0.19675208186302887,
+   "stance": "neutral",
+   "quote": "OpenAI Goes on Defense as Google Gains Ground.",
+   "quoteProb": 0.2875542854361943,
+   "supQuote": "OpenAI Goes on Defense as Google Gains Ground.",
+   "refQuote": "OpenAI Goes on Defense as Google Gains Ground.",
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Bloomberg.com",
+   "title": "OpenAI Goes on Defense as Google Gains Ground",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXVWUU02ekl4cG1iV2tSQk9EUTIxWUdTQldiZFh4dkVzamVBenVaTkJKV1hiTW1JbHVWQ2VWR0c3M1k4MFU1b1pJa25mTGcwc3g3QXFILUh0bm1ZN3FZcUpwbU5WLVppQ3NYTW5xak9kVV9BamFSN0RqazZRRklxemExdHZ5d01XcXVJV1J2eWszOXdXem5Nd3FIOS1raU1p?oc=5",
+   "date": "Thu, 04 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7030353710370771,
+   "allSents": [
+    {
+     "text": "OpenAI Goes on Defense as Google Gains Ground.",
+     "entail": 0.2875542854361943,
+     "contradict": 0.2780600617401345,
+     "sim": 0.7030353710370771
+    }
+   ]
+  },
+  {
+   "support": 0.35915188633119066,
+   "refute": 0.4005353177885919,
+   "stance": "neutral",
+   "quote": "OpenAI plans to buy AI chips from Google as it expands computing capacity, according to a person familiar with the discussions.",
+   "quoteProb": 0.4279297830656896,
+   "supQuote": "OpenAI plans to buy AI chips from Google as it expands computing capacity, according to a person familiar with the discussions.",
+   "refQuote": "OpenAI turns to Google’s AI chips amid race to challenge Nvidia.",
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "OpenAI turns to Google’s AI chips amid race to challenge Nvidia",
+   "url": "https://www.livemint.com/companies/news/openai-turns-to-google-s-ai-chips-amid-race-to-challenge-nvidia-11793152095673.html",
+   "date": "Wed, 28 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7105660989114111,
+   "allSents": [
+    {
+     "text": "OpenAI plans to buy AI chips from Google as it expands computing capacity, according to a person familiar with the discussions.",
+     "entail": 0.4279297830656896,
+     "contradict": 0.3438158040699719,
+     "sim": 0.7105660989114111
+    },
+    {
+     "text": "OpenAI turns to Google’s AI chips amid race to challenge Nvidia.",
+     "entail": 0.15281819612769393,
+     "contradict": 0.5275662069276693,
+     "sim": 0.660564539207878
+    }
+   ]
+  },
+  {
+   "support": 0.0025654140142972836,
+   "refute": 0.5089685544646476,
+   "stance": "refutes",
+   "quote": "Microsoft understood it at some point when Satya Nadella took over, but then abandoned it, probably the reason they bought OpenAI.",
+   "quoteProb": 0.6786247392861968,
+   "supQuote": "Microsoft understood it at some point when Satya Nadella took over, but then abandoned it, probably the reason they bought OpenAI.",
+   "refQuote": "Microsoft understood it at some point when Satya Nadella took over, but then abandoned it, probably the reason they bought OpenAI.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "AI giants trying to understand the output of LLM+\"Agentic tools\"=idea",
+   "url": "https://news.ycombinator.com/item?id=44325585",
+   "date": "2025-06-20T07:58:16Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.6282377641811384,
+   "allSents": [
+    {
+     "text": "Microsoft understood it at some point when Satya Nadella took over, but then abandoned it, probably the reason they bought OpenAI.",
+     "entail": 0.003522315530346742,
+     "contradict": 0.9776681121526342,
+     "sim": 0.6282377641811384
+    },
+    {
+     "text": "Google and Apple fumbled with their AI assistants that…",
+     "entail": 0.0019073971901124916,
+     "contradict": 0.4037410462988054,
+     "sim": 0.36454276927208346
+    }
+   ]
+  },
+  {
+   "support": 0.00011915813556547241,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "I lived the dot-com era and loved it all.I am also a fan of Clayton Christensen's The Innovator's Dilemma, and connecting the dots I can't help but wonder what's after what comes next.OpenAI…",
+   "quoteProb": 0.00015887751408729655,
+   "supQuote": "I lived the dot-com era and loved it all.I am also a fan of Clayton Christensen's The Innovator's Dilemma, and connecting the dots I can't help but wonder what's after what comes next.OpenAI…",
+   "refQuote": "I lived the dot-com era and loved it all.I am also a fan of Clayton Christensen's The Innovator's Dilemma, and connecting the dots I can't help but wonder what's after what comes next.OpenAI…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Ask HN: Is OpenAI the New AOL?",
+   "url": "https://news.ycombinator.com/item?id=42437340",
+   "date": "2024-12-17T01:12:29Z",
+   "score": 1,
+   "numComments": 2,
+   "words": 0,
+   "maxSim": 0.3337744986169991,
+   "allSents": [
+    {
+     "text": "I lived the dot-com era and loved it all.I am also a fan of Clayton Christensen's The Innovator's Dilemma, and connecting the dots I can't help but wonder what's after what comes next.OpenAI…",
+     "entail": 0.0016464235505354347,
+     "contradict": 0.033990395200262646,
+     "sim": 0.3337744986169991
+    }
+   ]
+  },
+  {
+   "support": 0.000043181045983481636,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Why Google named ChatGPT competitor as “Apprentice Bard”?.",
+   "quoteProb": 0.000057574727977975517,
+   "supQuote": "Why Google named ChatGPT competitor as “Apprentice Bard”?.",
+   "refQuote": "Why Google named ChatGPT competitor as “Apprentice Bard”?.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Why Google named ChatGPT competitor as “Apprentice Bard”?",
+   "url": "https://news.ycombinator.com/item?id=34690517",
+   "date": "2023-02-07T09:19:48Z",
+   "score": 1,
+   "numComments": 1,
+   "words": 0,
+   "maxSim": 0.3467757059373844,
+   "allSents": [
+    {
+     "text": "Why Google named ChatGPT competitor as “Apprentice Bard”?.",
+     "entail": 0.0004308038625705933,
+     "contradict": 0.9961206236305282,
+     "sim": 0.3467757059373844
+    }
+   ]
+  },
+  {
+   "support": 0.0012507445170868538,
+   "refute": 0.29195822804819066,
+   "stance": "neutral",
+   "quote": "Dall-e and copilot are both microsoft because microsoft bought openai.Google created imagen which is better than dall-e.",
+   "quoteProb": 0.38927763739758753,
+   "supQuote": "Dall-e and copilot are both microsoft because microsoft bought openai.Google created imagen which is better than dall-e.",
+   "refQuote": "Dall-e and copilot are both microsoft because microsoft bought openai.Google created imagen which is better than dall-e.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Ask HN: Why do devs feel CoPilot has stolen code but DALL-E is praised for art?”",
+   "url": "https://news.ycombinator.com/item?id=31874024",
+   "date": "2022-06-25T10:16:33Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5381964380776952,
+   "allSents": [
+    {
+     "text": "Dall-e and copilot are both microsoft because microsoft bought openai.Google created imagen which is better than dall-e.",
+     "entail": 0.00245041772811962,
+     "contradict": 0.9880440825341108,
+     "sim": 0.5381964380776952
+    }
+   ]
+  },
+  {
+   "support": 0.00011428513176256315,
+   "refute": 0.13183063899008213,
+   "stance": "neutral",
+   "quote": "Comment on “Microsoft teams up with OpenAI to exclusively license GPT-3 language model”.",
+   "quoteProb": 0.17577418532010952,
+   "supQuote": "Comment on “Microsoft teams up with OpenAI to exclusively license GPT-3 language model”.",
+   "refQuote": "Comment on “Microsoft teams up with OpenAI to exclusively license GPT-3 language model”.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Microsoft teams up with OpenAI to exclusively license GPT-3 language model”",
+   "url": "https://news.ycombinator.com/item?id=24556653",
+   "date": "2020-09-22T16:39:31Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7980179369895329,
+   "allSents": [
+    {
+     "text": "What's stopping Microsoft buying OpenAI like Google (Alphabet) bought DeepMind?",
+     "entail": 0.2547177090025135,
+     "contradict": 0.6433948743560183,
+     "sim": 0.7980179369895329
+    },
+    {
+     "text": "Comment on “Microsoft teams up with OpenAI to exclusively license GPT-3 language model”.",
+     "entail": 0.00030844327381882936,
+     "contradict": 0.9966323822643545,
+     "sim": 0.4729104377245147
+    }
+   ]
+  },
+  {
+   "support": 0.5034999895580388,
+   "refute": 0.07248524973380928,
+   "stance": "supports",
+   "quote": "When OpenAI was founded, the mission was to develop AI, but nobody (anywhere) knew how to do AI, so OpenAI did ML research on games instead, which is what DeepMind was doing (with Google's perceived AI/ML dominance being the raison d'etre for OpenAI, and Google having just bought DeepMind).",
+   "quoteProb": 0.6596838912289036,
+   "supQuote": "When OpenAI was founded, the mission was to develop AI, but nobody (anywhere) knew how to do AI, so OpenAI did ML research on games instead, which is what DeepMind was doing (with Google's perceived AI/ML dominance being the raison d'etre for OpenAI, and Google having just bought DeepMind).",
+   "refQuote": "This was the era when Karpathy was at OpenAI.Around the time Karpathy left, Ilya Sutskever, another OpenAI founder, started playing with Google's new \"Transformer\" architecture, which was the beginning of th…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “I’ve joined Anthropic”",
+   "url": "https://news.ycombinator.com/item?id=48198190",
+   "date": "2026-05-19T19:27:01Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6812254640122735,
+   "allSents": [
+    {
+     "text": "When OpenAI was founded, the mission was to develop AI, but nobody (anywhere) knew how to do AI, so OpenAI did ML research on games instead, which is what DeepMind was doing (with Google's perceived AI/ML dominance being the raison d'etre for OpenAI, and Google having just bought DeepMind).",
+     "entail": 0.6596838912289036,
+     "contradict": 0.036449287498794385,
+     "sim": 0.6812254640122735
+    },
+    {
+     "text": "This was the era when Karpathy was at OpenAI.Around the time Karpathy left, Ilya Sutskever, another OpenAI founder, started playing with Google's new \"Transformer\" architecture, which was the beginning of th…",
+     "entail": 0.04585908572728202,
+     "contradict": 0.1759737925092116,
+     "sim": 0.5667279427166728
+    }
+   ]
+  },
+  {
+   "support": 0.0014022567032859871,
+   "refute": 0.003290533715175294,
+   "stance": "neutral",
+   "quote": "Anthropic, OpenAI, Google, SpaceX, Microsoft, Amazon and Meta have already bought quite a lot of the silicon that can be built over the next 5 years.",
+   "quoteProb": 0.004387378286900392,
+   "supQuote": "Anthropic, OpenAI, Google, SpaceX, Microsoft, Amazon and Meta have already bought quite a lot of the silicon that can be built over the next 5 years.",
+   "refQuote": "Anthropic, OpenAI, Google, SpaceX, Microsoft, Amazon and Meta have already bought quite a lot of the silicon that can be built over the next 5 years.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Hurried Announcement: Alessandro Masullo GRH”",
+   "url": "https://news.ycombinator.com/item?id=50589355",
+   "date": "2026-11-21T14:08:15Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5871541569131903,
+   "allSents": [
+    {
+     "text": "Anthropic, OpenAI, Google, SpaceX, Microsoft, Amazon and Meta have already bought quite a lot of the silicon that can be built over the next 5 years.",
+     "entail": 0.002278868147227583,
+     "contradict": 0.00787424919832343,
+     "sim": 0.5871541569131903
+    }
+   ]
+  },
+  {
+   "support": 0.000017143816305058036,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Comment on “The Growing Compute Shortage”. > Compute Is Becoming a Competitive MoatNo, it is not a moat.The story here changes dramatically when you start to look at the facets of the industry that the poster is skipping over.> At the semiconductor level, TSMC’s advanced-node capacity—particularly N3, which underpins much of the AI accelerator ecosystem—is approaching full utilization through at least 2027.MS bought more GPU's than they had rack…",
+   "quoteProb": 0.00002285842174007738,
+   "supQuote": "Comment on “The Growing Compute Shortage”. > Compute Is Becoming a Competitive MoatNo, it is not a moat.The story here changes dramatically when you start to look at the facets of the industry that the poster is skipping over.> At the semiconductor level, TSMC’s advanced-node capacity—particularly N3, which underpins much of the AI accelerator ecosystem—is approaching full utilization through at least 2027.MS bought more GPU's than they had rack…",
+   "refQuote": "Comment on “The Growing Compute Shortage”. > Compute Is Becoming a Competitive MoatNo, it is not a moat.The story here changes dramatically when you start to look at the facets of the industry that the poster is skipping over.> At the semiconductor level, TSMC’s advanced-node capacity—particularly N3, which underpins much of the AI accelerator ecosystem—is approaching full utilization through at least 2027.MS bought more GPU's than they had rack…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “The Growing Compute Shortage”",
+   "url": "https://news.ycombinator.com/item?id=48991470",
+   "date": "2026-07-21T12:31:25Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.3301518684755654,
+   "allSents": [
+    {
+     "text": "Comment on “The Growing Compute Shortage”. > Compute Is Becoming a Competitive MoatNo, it is not a moat.The story here changes dramatically when you start to look at the facets of the industry that the poster is skipping over.> At the semiconductor level, TSMC’s advanced-node capacity—particularly N3, which underpins much of the AI accelerator ecosystem—is approaching full utilization through at least 2027.MS bought more GPU's than they had rack…",
+     "entail": 0.00026533836917969186,
+     "contradict": 0.9939669882463752,
+     "sim": 0.3301518684755654
+    }
+   ]
+  },
+  {
+   "support": 0.016925682128514696,
+   "refute": 0.09090816433137726,
+   "stance": "neutral",
+   "quote": "It bought Alphabet, OpenAI and Anthropic in a single day back in 2084.Humans are no longer desired.",
+   "quoteProb": 0.10582805890509318,
+   "supQuote": "It bought Alphabet, OpenAI and Anthropic in a single day back in 2084.Humans are no longer desired.",
+   "refQuote": "It bought Alphabet, OpenAI and Anthropic in a single day back in 2084.Humans are no longer desired.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “For first time, a cell built from scratch grows and divides”",
+   "url": "https://news.ycombinator.com/item?id=48749841",
+   "date": "2026-07-01T16:55:48Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5248695908493963,
+   "allSents": [
+    {
+     "text": "It bought Alphabet, OpenAI and Anthropic in a single day back in 2084.Humans are no longer desired.",
+     "entail": 0.034156579194774044,
+     "contradict": 0.3027418855588174,
+     "sim": 0.5248695908493963
+    },
+    {
+     "text": "You read it to see who, between Google, OpenAI and Anthropic, won the AI race.Instead, your learn about Biotic.It's now the leading polity in the solar system and its environs.",
+     "entail": 0.003014133245256108,
+     "contradict": 0.14294232968932452,
+     "sim": 0.5168540544509035
+    }
+   ]
+  },
+  {
+   "support": 0.0004712286556307577,
+   "refute": 0.1859787721431408,
+   "stance": "neutral",
+   "quote": "So what people seem to be unaware of or are purposely ignoring is that OpenAI and Anthropic have invested trillions in a rapdily depreciating asset.",
+   "quoteProb": 0.22282711517284767,
+   "supQuote": "So what people seem to be unaware of or are purposely ignoring is that OpenAI and Anthropic have invested trillions in a rapdily depreciating asset.",
+   "refQuote": "So what people seem to be unaware of or are purposely ignoring is that OpenAI and Anthropic have invested trillions in a rapdily depreciating asset.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Can the stockmarket swallow Anthropic, SpaceX and OpenAI?”",
+   "url": "https://news.ycombinator.com/item?id=48364511",
+   "date": "2026-06-02T00:52:22Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4909488040040737,
+   "allSents": [
+    {
+     "text": "So what people seem to be unaware of or are purposely ignoring is that OpenAI and Anthropic have invested trillions in a rapdily depreciating asset.",
+     "entail": 0.0009942867285111694,
+     "contradict": 0.9422024160973318,
+     "sim": 0.4909488040040737
+    },
+    {
+     "text": "Comment on “Can the stockmarket swallow Anthropic, SpaceX and OpenAI?”.",
+     "entail": 0.0006168648651473296,
+     "contradict": 0.865840410437491,
+     "sim": 0.4461365982037862
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Grok 4.3”",
+   "url": "https://news.ycombinator.com/item?id=47972906",
+   "date": "2026-05-01T09:55:04Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5614542368986838,
+   "allSents": [
+    {
+     "text": "Have Anthropic/OpenAI/Google done something similar to that?",
+     "entail": 0.014586542942421064,
+     "contradict": 0.32714209686957485,
+     "sim": 0.5614542368986838
+    }
+   ]
+  },
+  {
+   "support": 0.00027786399827347966,
+   "refute": 0.5031377857185116,
+   "stance": "refutes",
+   "quote": "OpenAI secretly bought 40% of the world's RAM on purpose.",
+   "quoteProb": 0.6708503809580155,
+   "supQuote": "OpenAI secretly bought 40% of the world's RAM on purpose.",
+   "refQuote": "OpenAI secretly bought 40% of the world's RAM on purpose.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “RAM now represents 35 percent of bill of materials for HP PCs”",
+   "url": "https://news.ycombinator.com/item?id=47165166",
+   "date": "2026-02-26T12:32:14Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6242704394530633,
+   "allSents": [
+    {
+     "text": "OpenAI secretly bought 40% of the world's RAM on purpose.",
+     "entail": 0.0003998818581171544,
+     "contradict": 0.9852385632804619,
+     "sim": 0.6242704394530633
+    }
+   ]
+  },
+  {
+   "support": 0.003688785177763684,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "In a few years, Google/OpenAI will have solved this and many other physical tasks, and any client that needs nuts and bolts put together will just buy a GenericRobot that can do that.Same for radiology-based diagnostics.",
+   "quoteProb": 0.004918380237018245,
+   "supQuote": "In a few years, Google/OpenAI will have solved this and many other physical tasks, and any client that needs nuts and bolts put together will just buy a GenericRobot that can do that.Same for radiology-based diagnostics.",
+   "refQuote": "In a few years, Google/OpenAI will have solved this and many other physical tasks, and any client that needs nuts and bolts put together will just buy a GenericRobot that can do that.Same for radiology-based diagnostics.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Geoffrey Hinton said machine learning would outperform radiologists by now”",
+   "url": "https://news.ycombinator.com/item?id=41944819",
+   "date": "2024-10-25T12:58:16Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.3335407668642263,
+   "allSents": [
+    {
+     "text": "In a few years, Google/OpenAI will have solved this and many other physical tasks, and any client that needs nuts and bolts put together will just buy a GenericRobot that can do that.Same for radiology-based diagnostics.",
+     "entail": 0.05132360538817677,
+     "contradict": 0.18533391987814415,
+     "sim": 0.3335407668642263
+    }
+   ]
+  },
+  {
+   "support": 0.001792038814185068,
+   "refute": 0.12453679866444117,
+   "stance": "neutral",
+   "quote": "They're not saying that 100s of billions of dollars of value is going to accrue to openAI because of chatGPT t…",
+   "quoteProb": 0.16604906488592155,
+   "supQuote": "They're not saying that 100s of billions of dollars of value is going to accrue to openAI because of chatGPT t…",
+   "refQuote": "They're not saying that 100s of billions of dollars of value is going to accrue to openAI because of chatGPT t…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “How Does OpenAI Survive?”",
+   "url": "https://news.ycombinator.com/item?id=41127410",
+   "date": "2024-08-01T09:32:46Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4963469141807521,
+   "allSents": [
+    {
+     "text": "They're not saying that 100s of billions of dollars of value is going to accrue to openAI because of chatGPT t…",
+     "entail": 0.004208715904889265,
+     "contradict": 0.6524784924226222,
+     "sim": 0.4963469141807521
+    },
+    {
+     "text": "There absolutely were hordes of evangelists touting this or that tech company (including google, redhat, amazon etc as well as pets.com and a bunch of others who didn't survive) saying in 5-10years these were companies would be the biggest thing since sliced bread.",
+     "entail": 0.0009898326371547699,
+     "contradict": 0.036481366750046484,
+     "sim": 0.3300547759055818
+    }
+   ]
+  },
+  {
+   "support": 0.0007554744253790583,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "I feel that Google IO today was rather sad.",
+   "quoteProb": 0.0010072992338387443,
+   "supQuote": "I feel that Google IO today was rather sad.",
+   "refQuote": "I feel that Google IO today was rather sad.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Ask HN: Disillusioned after AI?”",
+   "url": "https://news.ycombinator.com/item?id=40360272",
+   "date": "2024-05-14T21:19:29Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4097692677219462,
+   "allSents": [
+    {
+     "text": "I feel that Google IO today was rather sad.",
+     "entail": 0.0032117799376835416,
+     "contradict": 0.9436731162080181,
+     "sim": 0.4097692677219462
+    }
+   ]
+  },
+  {
+   "support": 0.09126006793174604,
+   "refute": 0.13590983596647593,
+   "stance": "neutral",
+   "quote": "Comment on “Veo”. listen all these guys out here attacking Google and making outlandish/false claimslook at their linkedin pages, that will tell you why they are desperate(hint: they bought OpenAI bags on the secondary market)",
+   "quoteProb": 0.18121311462196793,
+   "supQuote": "Comment on “Veo”. listen all these guys out here attacking Google and making outlandish/false claimslook at their linkedin pages, that will tell you why they are desperate(hint: they bought OpenAI bags on the secondary market)",
+   "refQuote": "Comment on “Veo”. listen all these guys out here attacking Google and making outlandish/false claimslook at their linkedin pages, that will tell you why they are desperate(hint: they bought OpenAI bags on the secondary market)",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Veo”",
+   "url": "https://news.ycombinator.com/item?id=40359685",
+   "date": "2024-05-14T20:18:38Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7571877444820327,
+   "allSents": [
+    {
+     "text": "Comment on “Veo”. listen all these guys out here attacking Google and making outlandish/false claimslook at their linkedin pages, that will tell you why they are desperate(hint: they bought OpenAI bags on the secondary market)",
+     "entail": 0.20280015095943565,
+     "contradict": 0.18121311462196793,
+     "sim": 0.7571877444820327
+    }
+   ]
+  },
+  {
+   "support": 0.00407354467297285,
+   "refute": 0.3569299790177199,
+   "stance": "neutral",
+   "quote": "With so many press conferences why did no research journalist ask yet from OpenAI or Google to confirm …",
+   "quoteProb": 0.4139036619794125,
+   "supQuote": "With so many press conferences why did no research journalist ask yet from OpenAI or Google to confirm …",
+   "refQuote": "With so many press conferences why did no research journalist ask yet from OpenAI or Google to confirm …",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “The New York Times is suing OpenAI and Microsoft for copyright infringement”",
+   "url": "https://news.ycombinator.com/item?id=38783263",
+   "date": "2023-12-27T16:03:40Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5887067997595856,
+   "allSents": [
+    {
+     "text": "With so many press conferences why did no research journalist ask yet from OpenAI or Google to confirm …",
+     "entail": 0.006433424473050866,
+     "contradict": 0.7360171538478166,
+     "sim": 0.5887067997595856
+    },
+    {
+     "text": "Comment on “The New York Times is suing OpenAI and Microsoft for copyright infringement”.",
+     "entail": 0.0003489516432700354,
+     "contradict": 0.9937660773175792,
+     "sim": 0.47615273082214465
+    },
+    {
+     "text": "For all the leaks on: Secret projects, novelty training algorithms not being published anymore so as to preserve market share, custom hardware, Q* learning, internal politics at companies at the forefront of state of the art LLMs...A thunderous silence is the lack of leaks, on the exact datasets used to train the main commercial LLMs.It is clear OpenAI or Google did not use only Common Crawl.",
+     "entail": 0.0008261565267337637,
+     "contradict": 0.9713207449519092,
+     "sim": 0.4583747929108992
+    }
+   ]
+  },
+  {
+   "support": 0.00015561704848495356,
+   "refute": 0.08982473956582568,
+   "stance": "neutral",
+   "quote": "Comment on “Sam Altman is still trying to return as OpenAI CEO”.",
+   "quoteProb": 0.1197663194211009,
+   "supQuote": "Comment on “Sam Altman is still trying to return as OpenAI CEO”.",
+   "refQuote": "Comment on “Sam Altman is still trying to return as OpenAI CEO”.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Sam Altman is still trying to return as OpenAI CEO”",
+   "url": "https://news.ycombinator.com/item?id=38353120",
+   "date": "2023-11-20T19:25:54Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6743627053099448,
+   "allSents": [
+    {
+     "text": "Bought the talent for virtually nothing.OpenAI 2.0 succeeds?",
+     "entail": 0.007970109620163267,
+     "contradict": 0.03942715055401936,
+     "sim": 0.6743627053099448
+    },
+    {
+     "text": "OpenAI can't exactly continue doing anything without Azure Compute.OpenAI implodes?",
+     "entail": 0.0008179008123113784,
+     "contradict": 0.9763497244048803,
+     "sim": 0.5176151007087679
+    },
+    {
+     "text": "Comment on “Sam Altman is still trying to return as OpenAI CEO”.",
+     "entail": 0.00046446698746897917,
+     "contradict": 0.9883329940109951,
+     "sim": 0.45635403861254736
+    }
+   ]
+  },
+  {
+   "support": 0.0009011161098362626,
+   "refute": 0.004379635478256617,
+   "stance": "neutral",
+   "quote": "OpenAI is not part of MS (49% ownership is nice but it doesn't give MS control of the company).",
+   "quoteProb": 0.005839513971008823,
+   "supQuote": "Comment on “Google to invest up to $2B in Anthropic”.",
+   "refQuote": "OpenAI is not part of MS (49% ownership is nice but it doesn't give MS control of the company).",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Google to invest up to $2B in Anthropic”",
+   "url": "https://news.ycombinator.com/item?id=38050395",
+   "date": "2023-10-28T15:09:58Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5592894056507544,
+   "allSents": [
+    {
+     "text": "OpenAI is not part of MS (49% ownership is nice but it doesn't give MS control of the company).",
+     "entail": 0.0009834230645298552,
+     "contradict": 0.012577081387619224,
+     "sim": 0.5592894056507544
+    },
+    {
+     "text": "Why do you say that MS beating Google on AI?",
+     "entail": 0.0005520877032587167,
+     "contradict": 0.9921997180593326,
+     "sim": 0.3786040406020991
+    },
+    {
+     "text": "Comment on “Google to invest up to $2B in Anthropic”.",
+     "entail": 0.004413712257140777,
+     "contradict": 0.9501213698737379,
+     "sim": 0.3760185012240044
+    }
+   ]
+  },
+  {
+   "support": 0.00033981386278947366,
+   "refute": 0.000673344378048177,
+   "stance": "neutral",
+   "quote": "The first movers in web-based office software got bought out...by Google.",
+   "quoteProb": 0.000897792504064236,
+   "supQuote": "The first movers in web-based office software got bought out...by Google.",
+   "refQuote": "The first movers in web-based office software got bought out...by Google.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “America Forgot About IBM Watson. Is ChatGPT Next?”",
+   "url": "https://news.ycombinator.com/item?id=35842001",
+   "date": "2023-05-06T14:59:53Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5347900667645946,
+   "allSents": [
+    {
+     "text": "The first movers in web-based office software got bought out...by Google.",
+     "entail": 0.000675411037699832,
+     "contradict": 0.0023463506800776965,
+     "sim": 0.5347900667645946
+    }
+   ]
+  },
+  {
+   "support": 0.00004162650148614865,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Google has spectacularly, so far, failed to execute on products (even of the “selling shovels” kind, much less end-user products) for generative AI, despite both having lots of consumer products to which it is naturally adaptable and a lot of the fundamental research work in generative AI.The b…",
+   "quoteProb": 0.00005550200198153154,
+   "supQuote": "Google has spectacularly, so far, failed to execute on products (even of the “selling shovels” kind, much less end-user products) for generative AI, despite both having lots of consumer products to which it is naturally adaptable and a lot of the fundamental research work in generative AI.The b…",
+   "refQuote": "Google has spectacularly, so far, failed to execute on products (even of the “selling shovels” kind, much less end-user products) for generative AI, despite both having lots of consumer products to which it is naturally adaptable and a lot of the fundamental research work in generative AI.The b…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Google DeepMind”",
+   "url": "https://news.ycombinator.com/item?id=35644552",
+   "date": "2023-04-20T18:56:38Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.3704128653699515,
+   "allSents": [
+    {
+     "text": "Google has spectacularly, so far, failed to execute on products (even of the “selling shovels” kind, much less end-user products) for generative AI, despite both having lots of consumer products to which it is naturally adaptable and a lot of the fundamental research work in generative AI.The b…",
+     "entail": 0.00027588283180172784,
+     "contradict": 0.9886677388494749,
+     "sim": 0.3704128653699515
+    }
+   ]
+  },
+  {
+   "support": 0.0007102118099321722,
+   "refute": 0.6105730943009757,
+   "stance": "refutes",
+   "quote": "Tell me one innovation OpenAI bought into the field.",
+   "quoteProb": 0.8140974590679676,
+   "supQuote": "Tell me one innovation OpenAI bought into the field.",
+   "refQuote": "Tell me one innovation OpenAI bought into the field.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Google DeepMind”",
+   "url": "https://news.ycombinator.com/item?id=35644098",
+   "date": "2023-04-20T18:25:54Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6691342362183571,
+   "allSents": [
+    {
+     "text": "Tell me one innovation OpenAI bought into the field.",
+     "entail": 0.000946949079909563,
+     "contradict": 0.9803118247719763,
+     "sim": 0.6691342362183571
+    }
+   ]
+  },
+  {
+   "support": 0.01446820609932577,
+   "refute": 0.7496541757244127,
+   "stance": "refutes",
+   "quote": "It seems like most fundamental researches were published by Google, not openai.",
+   "quoteProb": 0.973286440866156,
+   "supQuote": "Transformers architecture is also designed by Google…These are superficial observations, so feel free to correct me if I’m wrong.Also, they bought ai.com recently if that makes you feel better :) maybe they will drop the “open” part of their name soon.",
+   "refQuote": "It seems like most fundamental researches were published by Google, not openai.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “OpenAI sold its soul for $1B (2021)”",
+   "url": "https://news.ycombinator.com/item?id=35173823",
+   "date": "2023-03-15T19:53:38Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7183165818062097,
+   "allSents": [
+    {
+     "text": "It seems like most fundamental researches were published by Google, not openai.",
+     "entail": 0.0010295349016303877,
+     "contradict": 0.9787787540738335,
+     "sim": 0.7183165818062097
+    },
+    {
+     "text": "Comment on “OpenAI sold its soul for $1B (2021)”.",
+     "entail": 0.00674274820513698,
+     "contradict": 0.202584975072327,
+     "sim": 0.5366286595603619
+    },
+    {
+     "text": "Transformers architecture is also designed by Google…These are superficial observations, so feel free to correct me if I’m wrong.Also, they bought ai.com recently if that makes you feel better :) maybe they will drop the “open” part of their name soon.",
+     "entail": 0.029347067782460046,
+     "contradict": 0.1536214125423426,
+     "sim": 0.5119457749333085
+    }
+   ]
+  },
+  {
+   "support": 0.005957819848739958,
+   "refute": 0.8884347257964536,
+   "stance": "refutes",
+   "quote": "OpenAI could buy Google Chrome, says Sam Altman — but only if this happens",
+   "quoteProb": 0.923118196229338,
+   "supQuote": "Altman also mentioned OpenAI's plans for an AI browser and a new AI-powered social media app.Sam Altman has confirmed OpenAI's interest in buying Google Chrome(REUTERS)OpenAI CEO Sam Altman has confirmed that the AI startup is interested in buying Google Chrome if Google is forced to sell its browser by the US government.",
+   "refQuote": "OpenAI could buy Google Chrome, says Sam Altman — but only if this happens",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "OpenAI could buy Google Chrome, says Sam Altman — but only if this happens",
+   "url": "https://www.livemint.com/technology/tech-news/openai-could-buy-google-chrome-says-sam-altman-but-only-if-this-happens-chatgpt-ai-gpt-5-11755305596821.html",
+   "date": "Fri, 15 Aug 2025 18:18:00 GMT",
+   "words": 403,
+   "maxSim": 0.7190273554271799,
+   "allSents": [
+    {
+     "text": "OpenAI could buy Google Chrome, says Sam Altman — but only if this happens",
+     "entail": 0.004816304919546119,
+     "contradict": 0.9261208175191236,
+     "sim": 0.7190273554271799
+    },
+    {
+     "text": "Altman also mentioned OpenAI's plans for an AI browser and a new AI-powered social media app.Sam Altman has confirmed OpenAI's interest in buying Google Chrome(REUTERS)OpenAI CEO Sam Altman has confirmed that the AI startup is interested in buying Google Chrome if Google is forced to sell its browser by the US government.",
+     "entail": 0.0063383248251379035,
+     "contradict": 0.6712936576208917,
+     "sim": 0.7138095086850359
+    },
+    {
+     "text": "OpenAI CEO Sam Altman confirmed interest in acquiring Google Chrome, as the US government mandates its sale.",
+     "entail": 0.0025141611094399215,
+     "contradict": 0.9769180900902219,
+     "sim": 0.6608751529287454
+    },
+    {
+     "text": "He said OpenAI is interested in “whether or not it is possible to build a much cooler kind of social experience with AI.”The OpenAI CEO also confirmed that the company would be backing a neural interface startup called Merge Labs to compete with Elon Musk’s Neuralink.“I think neural interfaces are cool ideas to explore.",
+     "entail": 0.003251191372247665,
+     "contradict": 0.039541931463776575,
+     "sim": 0.47995262855421167
+    },
+    {
+     "text": "The confirmation from Altman came just days after a Wall Street Journal report revealed that Perplexity AI had reportedly offered $34.5 billion in cash to acquire Chrome from Alphabet.Notably, Google lost an antitrust trial in the United States last year, where the judge ruled that the tech giant had illegally monopolized the online search market.",
+     "entail": 0.0015351257780457659,
+     "contradict": 0.9555878564333259,
+     "sim": 0.4580637386391455
+    }
+   ]
+  },
+  {
+   "support": 0.010645356399133594,
+   "refute": 0.6424638971512154,
+   "stance": "refutes",
+   "quote": "OpenAI said it collaborated with its news partners, including The Associated Press, Reuters, Axel Springer, Condé Nast, Hearst, Dotdash Meredith, the Financial Times, News Corp., Le Monde, The Atlantic, Time and Vox Media.OpenAI Search Engine: Why Are Google, Microsoft Investors Concerned?The release could have implications for Google as the dominant search engine.",
+   "quoteProb": 0.6485344416056549,
+   "supQuote": "Since the launch of ChatGPT in November 2022, Alphabet investors have been concerned that OpenAI could take market share from Google in search by giving consumers new ways to seek information online.The move also positions OpenAI as more of a competitor to Microsoft and its businesses.",
+   "refQuote": "OpenAI said it collaborated with its news partners, including The Associated Press, Reuters, Axel Springer, Condé Nast, Hearst, Dotdash Meredith, the Financial Times, News Corp., Le Monde, The Atlantic, Time and Vox Media.OpenAI Search Engine: Why Are Google, Microsoft Investors Concerned?The release could have implications for Google as the dominant search engine.",
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "OpenAI Search Engine: Google, Microsoft Investors Worried; Alphabet Shares Down 2% Following ChatGPT Latest Feature",
+   "url": "https://www.news18.com/business/openai-search-engine-google-microsoft-investors-worried-alphabet-shares-down-2-following-chatgpt-latest-feature-9106078.html",
+   "date": "Thu, 31 Oct 2024 23:42:00 GMT",
+   "words": 1007,
+   "maxSim": 0.6998875405455695,
+   "allSents": [
+    {
+     "text": "OpenAI said it collaborated with its news partners, including The Associated Press, Reuters, Axel Springer, Condé Nast, Hearst, Dotdash Meredith, the Financial Times, News Corp., Le Monde, The Atlantic, Time and Vox Media.OpenAI Search Engine: Why Are Google, Microsoft Investors Concerned?The release could have implications for Google as the dominant search engine.",
+     "entail": 0.004838772116827772,
+     "contradict": 0.6951375259593573,
+     "sim": 0.6998875405455695
+    },
+    {
+     "text": "Since the launch of ChatGPT in November 2022, Alphabet investors have been concerned that OpenAI could take market share from Google in search by giving consumers new ways to seek information online.The move also positions OpenAI as more of a competitor to Microsoft and its businesses.",
+     "entail": 0.012580884493235535,
+     "contradict": 0.7097175377872329,
+     "sim": 0.6838735400568793
+    },
+    {
+     "text": "OpenAI Search Engine: Google, Microsoft Investors Worried; Alphabet Shares Down 2% Following ChatGPT Latest Feature",
+     "entail": 0.003927597107791436,
+     "contradict": 0.8844899772077894,
+     "sim": 0.6081021253548589
+    },
+    {
+     "text": "OpenAI began beta-testing the search engine, called SearchGPT, in July.In a blogpost, OpenAI said its new search engine was built with help from news partners, which include The Associated Press and News Corp.",
+     "entail": 0.00030872150275850266,
+     "contradict": 0.9440898294651302,
+     "sim": 0.5915890303312284
+    },
+    {
+     "text": "Wall Street Journal and New York Post publisher News Corp sued another AI search engine, Perplexity, earlier in October.OpenAI Business, FundingOpenAI closed its latest funding round earlier this month at a valuation of $157 billion, including the $6.6 billion the company raised from an extensive roster of investment firms and Big Tech companies.",
+     "entail": 0.0005467895586153579,
+     "contradict": 0.8655371683646227,
+     "sim": 0.5516009650332789
+    },
+    {
+     "text": "ChatGPT Enterprise and Edu users will get access in the next few weeks, and the product will roll out to users of ChatGPT’s free version “over the coming months\", as per OpenAI.ChatGPT Search Engine: How Was it Developed?Google upended its search engine in May with AI-generated written summaries now frequently appearing at the top of search results.",
+     "entail": 0.002891090654566731,
+     "contradict": 0.955234015344394,
+     "sim": 0.5039508961152237
+    },
+    {
+     "text": "The search model is a fine-tuned version of OpenAI’s most powerful AI model yet, GPT-4o, and is fueled in part by third-party search providers and content provided by news industry partners.ChatGPT Search Engine: Available for Free In ‘Coming Months’All ChatGPT Plus and Team users, as well as members of SearchGPT’s waitlist, can access ChatGPT search starting Thursday, according to an OpenAI blog post.",
+     "entail": 0.0003050585780113287,
+     "contradict": 0.9188177583008533,
+     "sim": 0.4837165925440074
+    }
+   ]
+  },
+  {
+   "support": 0.2512265490893859,
+   "refute": 0.8305836272303866,
+   "stance": "refutes",
+   "quote": "OpenAI Would Buy Google’s Chrome Browser, Says ChatGPT Chief",
+   "quoteProb": 0.9725800948376485,
+   "supQuote": "That agreement isn’t exclusive, but Turley said OpenAI didn’t make much headway in negotiations with the South Korean company because of Google’s ability to outspend the startup.“It was not a lack of trying,” he said.",
+   "refQuote": "OpenAI Would Buy Google’s Chrome Browser, Says ChatGPT Chief",
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Deccan Chronicle",
+   "title": "OpenAI Would Buy Google’s Chrome Browser, Says ChatGPT Chief",
+   "url": "https://www.deccanchronicle.com/technology/openai-would-buy-googles-chrome-browser-says-chatgpt-chief-1874623",
+   "date": "Tue, 22 Apr 2025 17:51:00 GMT",
+   "words": 525,
+   "maxSim": 0.715967415540512,
+   "allSents": [
+    {
+     "text": "OpenAI Would Buy Google’s Chrome Browser, Says ChatGPT Chief",
+     "entail": 0.002063676226610293,
+     "contradict": 0.9858315920299561,
+     "sim": 0.715967415540512
+    },
+    {
+     "text": "That agreement isn’t exclusive, but Turley said OpenAI didn’t make much headway in negotiations with the South Korean company because of Google’s ability to outspend the startup.“It was not a lack of trying,” he said.",
+     "entail": 0.3342808400436445,
+     "contradict": 0.12778530975833843,
+     "sim": 0.6904202733425624
+    },
+    {
+     "text": "The Justice Department has asked that Google be forced to divest Chrome.Currently, OpenAI’s chatbot, ChatGPT, has an extension in Google’s Chrome browser available for users to download.",
+     "entail": 0.0009631031635727992,
+     "contradict": 0.9932540603368558,
+     "sim": 0.5422026389516249
+    },
+    {
+     "text": "In February, OpenAI said it has more than 400 million weekly active users.",
+     "entail": 0.0002751830012333759,
+     "contradict": 0.05835386883116473,
+     "sim": 0.4608539356212832
+    },
+    {
+     "text": "But having Chrome be more deeply integrated into OpenAI would allow for a better product, Turley said.‘Incredible Experience’“You could offer a really incredible experience” if ChatGPT was integrated into Chrome, he said.",
+     "entail": 0.0036746310392026236,
+     "contradict": 0.16971463551283883,
+     "sim": 0.45124248692741314
+    },
+    {
+     "text": "“We never got to a point where we could discuss concrete terms.”‘Deep Worry’Later in his testimony, Turley said he has “deep worry that we may be shut out” by some of the bigger companies in the market like Google.We have powerful competitors “who control the access points for how people discover products, including our product.",
+     "entail": 0.000873803379490134,
+     "contradict": 0.0033225384743064347,
+     "sim": 0.42555454725035774
+    },
+    {
+     "text": "Google says the government’s proposal would hurt consumers by making everyday Google products worse, and that it would harm US leadership in tech.If the court orders Google to sell off its popular web browser, it would mark the first court ordered breakup of a major US company since AT&T’s split in the 1980s.",
+     "entail": 0.0006073547006939525,
+     "contradict": 0.2055922033488281,
+     "sim": 0.39809859065975967
+    }
+   ]
+  },
+  {
+   "support": 0.2810729885569359,
+   "refute": 0.6939499992977509,
+   "stance": "refutes",
+   "quote": "It will allow customers to buy them through Google Cloud Marketplace and use existing cloud spending commitments for the purchases, according to a company blog post, as OpenAI tries to sell its models to more enterprise customers.",
+   "quoteProb": 0.8104938845540559,
+   "supQuote": "It will also allow customers in regulated industries to access OpenAI models through Google Cloud's access controls, data governance tools and infrastructure to build so-called agentic AI workflows.Alphabet's Google has become the latest major hyperscaler to offer OpenAI models to its customers, after OpenAI’s exclusive distribution arrangement with Microsoft expired in April.",
+   "refQuote": "It will allow customers to buy them through Google Cloud Marketplace and use existing cloud spending commitments for the purchases, according to a company blog post, as OpenAI tries to sell its models to more enterprise customers.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Channel NewsAsia Singapore",
+   "title": "OpenAI to sell its top models on Google Cloud in latest enterprise push",
+   "url": "https://www.channelnewsasia.com/business/openai-sell-its-top-models-google-cloud-in-latest-enterprise-push-6478941",
+   "date": "Wed, 21 Oct 2026 05:01:00 GMT",
+   "words": 366,
+   "maxSim": 0.7059788452992648,
+   "allSents": [
+    {
+     "text": "It will allow customers to buy them through Google Cloud Marketplace and use existing cloud spending commitments for the purchases, according to a company blog post, as OpenAI tries to sell its models to more enterprise customers.",
+     "entail": 0.009152228134263979,
+     "contradict": 0.8502312998423798,
+     "sim": 0.7059788452992648
+    },
+    {
+     "text": "Oct 21 : OpenAI will make its frontier artificial intelligence models and Codex coding agent available through Google Cloud in the coming weeks, the companies said on Wednesday, deepening ties between two rivals and underscoring how major cloud providers are becoming key distributors of top AI models.The partnership will bring OpenAI's latest models such as GPT-6 Astra to Google Cloud's Model Garden.",
+     "entail": 0.007398767716451358,
+     "contradict": 0.17318401076893303,
+     "sim": 0.684601478045562
+    },
+    {
+     "text": "OpenAI to sell its top models on Google Cloud in latest enterprise push",
+     "entail": 0.030229106343965695,
+     "contradict": 0.3982139540657621,
+     "sim": 0.6793969950173876
+    },
+    {
+     "text": "For Google Cloud, adding OpenAI's models strengthens a strategy of offering customers a wider range of third-party models rather than relying only on its own.Thomas Kurian, chief executive of Google Cloud, has told Reuters in a previous interview that the Google cloud platform is an open platform and it welcomes any model popular with developers in it.",
+     "entail": 0.010867729568011127,
+     "contradict": 0.007707959096841017,
+     "sim": 0.674281457690319
+    },
+    {
+     "text": "It will also allow customers in regulated industries to access OpenAI models through Google Cloud's access controls, data governance tools and infrastructure to build so-called agentic AI workflows.Alphabet's Google has become the latest major hyperscaler to offer OpenAI models to its customers, after OpenAI’s exclusive distribution arrangement with Microsoft expired in April.",
+     "entail": 0.6078126932687655,
+     "contradict": 0.11245491357407322,
+     "sim": 0.6595791496755089
+    },
+    {
+     "text": "Cloud providers usually take a cut from sales through its platform.Anthropic, an OpenAI rival backed by Amazon and Google, has seen 47 per cent of its 2025 revenue coming from cloud providers Amazon and Google's cloud platforms, according to its IPO filing reviewed by Reuters.",
+     "entail": 0.00290164259643957,
+     "contradict": 0.010478227771951794,
+     "sim": 0.6375231021313325
+    }
+   ]
+  },
+  {
+   "support": 0.7419974893355907,
+   "refute": 0.00150259636253777,
+   "stance": "supports",
+   "quote": "OpenAI Google TPU Purchase: What Is Verified (Oct 2026).",
+   "quoteProb": 0.9893299857807876,
+   "supQuote": "OpenAI Google TPU Purchase: What Is Verified (Oct 2026).",
+   "refQuote": "OpenAI Google TPU Purchase: What Is Verified (Oct 2026).",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "explainx.ai",
+   "title": "OpenAI Google TPU Purchase: What Is Verified (Oct 2026)",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU19IWGE5a1dzejdWajBaX1dIWkhZT0tkOThBUHd0VU95Nmtqb2ZzaW1TankwWnJSdXh1TXlWWld5dl9oM29HWGlFc2RSNm5JWDVjUVJqeHVzQ29QR2tELVRlUmxKTjNzM2ZZTWRuM21QOFFEenZUd0VsQ3ZnTXpSaHZLWEJjTngwWWRYSDlabmtaZEdMWVRJ?oc=5",
+   "date": "Wed, 28 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7097725616975417,
+   "allSents": [
+    {
+     "text": "OpenAI Google TPU Purchase: What Is Verified (Oct 2026).",
+     "entail": 0.9893299857807876,
+     "contradict": 0.0020741734189535137,
+     "sim": 0.7097725616975417
+    }
+   ]
+  },
+  {
+   "support": 0.7277582719528628,
+   "refute": 0.7011352469687467,
+   "stance": "mixed",
+   "quote": "OpenAI plans to buy artificial intelligence (AI) computing chips from Google as it looks to increase its computing capacity and strengthen its AI infrastructure, according to Bloomberg, which cited a person familiar with the matter.OpenAI plans to buy Google AI chips to expand computing capacity.",
+   "quoteProb": 0.9691586240991201,
+   "supQuote": "OpenAI plans to buy artificial intelligence (AI) computing chips from Google as it looks to increase its computing capacity and strengthen its AI infrastructure, according to Bloomberg, which cited a person familiar with the matter.OpenAI plans to buy Google AI chips to expand computing capacity.",
+   "refQuote": "OpenAI plans to buy Google AI chips to expand computing capacity and strengthen AI infrastructure: Report",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "OpenAI plans to buy Google AI chips to expand computing capacity and strengthen AI infrastructure: Report",
+   "url": "https://www.hindustantimes.com/business/openai-plans-to-buy-google-ai-chips-to-expand-computing-capacity-and-strengthen-ai-infrastructure-report-101793181258667.html",
+   "date": "Wed, 28 Oct 2026 07:00:00 GMT",
+   "words": 448,
+   "maxSim": 0.6957768452455945,
+   "allSents": [
+    {
+     "text": "OpenAI plans to buy artificial intelligence (AI) computing chips from Google as it looks to increase its computing capacity and strengthen its AI infrastructure, according to Bloomberg, which cited a person familiar with the matter.OpenAI plans to buy Google AI chips to expand computing capacity.",
+     "entail": 0.9691586240991201,
+     "contradict": 0.005517529788290065,
+     "sim": 0.6957768452455945
+    },
+    {
+     "text": "OpenAI plans to buy Google AI chips to expand computing capacity and strengthen AI infrastructure: Report",
+     "entail": 0.002798543972030582,
+     "contradict": 0.9881087560308018,
+     "sim": 0.6824039138688496
+    },
+    {
+     "text": "The project also has links to Google’s chip development work, as people who previously worked at Google have helped with the effort, Bloomberg reported.Richard Ho, who leads OpenAI’s internal chip team, was previously involved in developing Google’s semiconductors.",
+     "entail": 0.00447134251819995,
+     "contradict": 0.38386506194586184,
+     "sim": 0.5784455507186161
+    },
+    {
+     "text": "The person spoke on the condition of anonymity because the discussions are private.OpenAI looks to increase AI computing powerThe planned purchase is part of OpenAI’s efforts to secure more computing power to develop and run its AI models.",
+     "entail": 0.0022194173377784203,
+     "contradict": 0.0033667946772052786,
+     "sim": 0.52579544651683
+    },
+    {
+     "text": "“The next generation of AI will require a diverse range of compute,” Vahdat said in a statement.The reported OpenAI deal highlights the growing competition among technology companies to secure the chips and computing infrastructure needed to develop more advanced AI systems.",
+     "entail": 0.0006913449862652825,
+     "contradict": 0.12334816270715547,
+     "sim": 0.5098894981591117
+    },
+    {
+     "text": "The company is looking at different ways to increase its computing capacity instead of depending on a single source of chips, according to Bloomberg’s report.OpenAI has also announced plans to start using its own AI chips to support its AI models later this year.",
+     "entail": 0.00036940762528384964,
+     "contradict": 0.828869348478794,
+     "sim": 0.49662423727861255
+    },
+    {
+     "text": "They have emerged as an alternative to Nvidia’s graphics processing units (GPUs), which are widely used to train and run AI models, Bloomberg reported.Oracle to offer Google AI chips through cloud servicesGoogle’s chips are also becoming available through other companies’ cloud services.",
+     "entail": 0.0017948462739931872,
+     "contradict": 0.11851076904238741,
+     "sim": 0.4059305966551609
+    }
+   ]
+  },
+  {
+   "support": 0.0002488004809027071,
+   "refute": 0.2202295507030601,
+   "stance": "neutral",
+   "quote": "Anthropic’s high-profile spat [with the Pentagon](https://theintercept.com/2026/03/08/openai-anthropic-military-contract-ethics-surveillance/) gave it a killer marketing [advantage](https://qz.com/anthropic-pentagon-feud-ai-growth-claude-mythos), burnishing its public image as a principled AI company that puts values over profits — unlike more mercenary rivals such as OpenAI or Google.",
+   "quoteProb": 0.2936394009374135,
+   "supQuote": "Anthropic’s high-profile spat [with the Pentagon](https://theintercept.com/2026/03/08/openai-anthropic-military-contract-ethics-surveillance/) gave it a killer marketing [advantage](https://qz.com/anthropic-pentagon-feud-ai-growth-claude-mythos), burnishing its public image as a principled AI company that puts values over profits — unlike more mercenary rivals such as OpenAI or Google.",
+   "refQuote": "Anthropic’s high-profile spat [with the Pentagon](https://theintercept.com/2026/03/08/openai-anthropic-military-contract-ethics-surveillance/) gave it a killer marketing [advantage](https://qz.com/anthropic-pentagon-feud-ai-growth-claude-mythos), burnishing its public image as a principled AI company that puts values over profits — unlike more mercenary rivals such as OpenAI or Google.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!pravda_news",
+   "title": "Anthropic Says We Must Stop Authoritarian AI. But What About Its Authoritarian Investors?",
+   "url": "https://news.abolish.capital/post/54949",
+   "date": "2026-06-06T11:01:44.429969Z",
+   "score": 14,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.5108584268155842,
+   "allSents": [
+    {
+     "text": "Anthropic’s high-profile spat [with the Pentagon](https://theintercept.com/2026/03/08/openai-anthropic-military-contract-ethics-surveillance/) gave it a killer marketing [advantage](https://qz.com/anthropic-pentagon-feud-ai-growth-claude-mythos), burnishing its public image as a principled AI company that puts values over profits — unlike more mercenary rivals such as OpenAI or Google.",
+     "entail": 0.0005506390844387571,
+     "contradict": 0.9695503583836466,
+     "sim": 0.5108584268155842
+    }
+   ]
+  },
+  {
+   "support": 0.00046530846627766275,
+   "refute": 0.006111143317970803,
+   "stance": "neutral",
+   "quote": "The biggest issue is money, companies like OpenAI and Anthropic are burning money with no good way to turn it profitable.",
+   "quoteProb": 0.008075439148049578,
+   "supQuote": "Google can \"win\" the AI race just by continuing to spend money, and wait for the others to crash and burn.",
+   "refQuote": "The biggest issue is money, companies like OpenAI and Anthropic are burning money with no good way to turn it profitable.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!gai",
+   "title": "How the AI bubble bursts",
+   "url": "https://sopuli.xyz/post/43366058",
+   "date": "2026-03-30T13:58:00.491561Z",
+   "score": 16,
+   "numComments": 6,
+   "words": 0,
+   "maxSim": 0.43895785117656977,
+   "allSents": [
+    {
+     "text": "The biggest issue is money, companies like OpenAI and Anthropic are burning money with no good way to turn it profitable.",
+     "entail": 0.0006958609318448352,
+     "contradict": 0.12779041895892876,
+     "sim": 0.43895785117656977
+    },
+    {
+     "text": "Google can \"win\" the AI race just by continuing to spend money, and wait for the others to crash and burn.",
+     "entail": 0.0014605289082062585,
+     "contradict": 0.009911248543695501,
+     "sim": 0.42660630676666783
+    },
+    {
+     "text": "OpenAIs recent attempts to turn a profit (shopping and sora) are both failing, and they've resulted to trying a…",
+     "entail": 0.0006814667150332429,
+     "contradict": 0.9174382503459636,
+     "sim": 0.34652583068906073
+    }
+   ]
+  },
+  {
+   "support": 0.0002495421804294445,
+   "refute": 0.13491438530033284,
+   "stance": "neutral",
+   "quote": "Nvidia walked back its $100B OpenAI pledge to $30B.",
+   "quoteProb": 0.17988584706711044,
+   "supQuote": "Nvidia walked back its $100B OpenAI pledge to $30B.",
+   "refQuote": "Nvidia walked back its $100B OpenAI pledge to $30B.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!ai_reddit",
+   "title": "Google faces first wrongful death suit over Gemini. Nvidia walked back its $100B OpenAI pledge to $30B. Amodei called OpenAI's Pentagon messaging 'straight up lies.' US military confirmed AI drove Ira",
+   "url": "https://lemmy.durstig.online/post/10305",
+   "date": "2026-03-05T13:05:53.366380Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.47497092065318575,
+   "allSents": [
+    {
+     "text": "Nvidia walked back its $100B OpenAI pledge to $30B.",
+     "entail": 0.0006655564084535236,
+     "contradict": 0.9817145770689512,
+     "sim": 0.47497092065318575
+    }
+   ]
+  },
+  {
+   "support": 0.0001337473893516557,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "3, 2026 As the artificial intelligence companies Anthropic and OpenAI prepare to go public, the quest…",
+   "quoteProb": 0.00017832985246887427,
+   "supQuote": "3, 2026 As the artificial intelligence companies Anthropic and OpenAI prepare to go public, the quest…",
+   "refQuote": "3, 2026 As the artificial intelligence companies Anthropic and OpenAI prepare to go public, the quest…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!nyt_gift_articles",
+   "title": "Comment in !nyt_gift_articles",
+   "url": "https://lemmy.today/comment/26358817",
+   "date": "2026-09-03T18:25:50.353350Z",
+   "score": 4,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4087835156416037,
+   "allSents": [
+    {
+     "text": "3, 2026 As the artificial intelligence companies Anthropic and OpenAI prepare to go public, the quest…",
+     "entail": 0.0005737583309013367,
+     "contradict": 0.9352671728020092,
+     "sim": 0.4087835156416037
+    }
+   ]
+  },
+  {
+   "support": 0.008605323293588641,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "@habr@zhub.link: За что Google, Anthropic и OpenAI банят ИИ-подписки: разбор паники вокруг T3 CodeПо соцсе…. За что Google, Anthropic и OpenAI банят ИИ-подписки: разбор паники вокруг T3 CodeПо соцсетям разлетелся скрин с блокировкой всего Google-аккаунта и паническим советом срочно удалять T3 Code и консольный клиент agy. Когда я вчитался в текст плашки и проверил ветки на форуме Google, выяснилось, что в одной страшилке смешали два совершенно р…",
+   "quoteProb": 0.011473764391451521,
+   "supQuote": "@habr@zhub.link: За что Google, Anthropic и OpenAI банят ИИ-подписки: разбор паники вокруг T3 CodeПо соцсе…. За что Google, Anthropic и OpenAI банят ИИ-подписки: разбор паники вокруг T3 CodeПо соцсетям разлетелся скрин с блокировкой всего Google-аккаунта и паническим советом срочно удалять T3 Code и консольный клиент agy. Когда я вчитался в текст плашки и проверил ветки на форуме Google, выяснилось, что в одной страшилке смешали два совершенно р…",
+   "refQuote": "@habr@zhub.link: За что Google, Anthropic и OpenAI банят ИИ-подписки: разбор паники вокруг T3 CodeПо соцсе…. За что Google, Anthropic и OpenAI банят ИИ-подписки: разбор паники вокруг T3 CodeПо соцсетям разлетелся скрин с блокировкой всего Google-аккаунта и паническим советом срочно удалять T3 Code и консольный клиент agy. Когда я вчитался в текст плашки и проверил ветки на форуме Google, выяснилось, что в одной страшилке смешали два совершенно р…",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@habr@zhub.link: За что Google, Anthropic и OpenAI банят ИИ-подписки: разбор паники вокруг T3 CodeПо соцсе…",
+   "url": "https://zhub.link/@habr/117701236259280605",
+   "date": "2026-11-29T18:52:16.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.338902732337518,
+   "allSents": [
+    {
+     "text": "@habr@zhub.link: За что Google, Anthropic и OpenAI банят ИИ-подписки: разбор паники вокруг T3 CodeПо соцсе…. За что Google, Anthropic и OpenAI банят ИИ-подписки: разбор паники вокруг T3 CodeПо соцсетям разлетелся скрин с блокировкой всего Google-аккаунта и паническим советом срочно удалять T3 Code и консольный клиент agy. Когда я вчитался в текст плашки и проверил ветки на форуме Google, выяснилось, что в одной страшилке смешали два совершенно р…",
+     "entail": 0.10322713330691057,
+     "contradict": 0.3350521955282712,
+     "sim": 0.338902732337518
+    }
+   ]
+  },
+  {
+   "support": 0.07865614672492321,
+   "refute": 0.32045372304301034,
+   "stance": "neutral",
+   "quote": "OpenAI setzt in Codex beim Einlösen einfach die gesamte Sieben-Tage-Frist zurück und vernichtet damit echten Vorrat. #Google #OpenAI #Antigravity #KIhttps://www.all-ai.de/news/news26top/google-openai-banked-resets",
+   "quoteProb": 0.42566678268029834,
+   "supQuote": "OpenAI setzt in Codex beim Einlösen einfach die gesamte Sieben-Tage-Frist zurück und vernichtet damit echten Vorrat. #Google #OpenAI #Antigravity #KIhttps://www.all-ai.de/news/news26top/google-openai-banked-resets",
+   "refQuote": "OpenAI setzt in Codex beim Einlösen einfach die gesamte Sieben-Tage-Frist zurück und vernichtet damit echten Vorrat. #Google #OpenAI #Antigravity #KIhttps://www.all-ai.de/news/news26top/google-openai-banked-resets",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@Caramba1: Google zeigt OpenAI, wie faire Nutzerlimits funktionieren. In Antigravity füllen neue »Ba…",
+   "url": "https://mastodon.social/@Caramba1/117700016683159759",
+   "date": "2026-11-29T13:42:07.225Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.5887520003343275,
+   "allSents": [
+    {
+     "text": "OpenAI setzt in Codex beim Einlösen einfach die gesamte Sieben-Tage-Frist zurück und vernichtet damit echten Vorrat. #Google #OpenAI #Antigravity #KIhttps://www.all-ai.de/news/news26top/google-openai-banked-resets",
+     "entail": 0.11114989402056698,
+     "contradict": 0.7567319768126787,
+     "sim": 0.5887520003343275
+    },
+    {
+     "text": "Google zeigt OpenAI, wie faire Nutzerlimits funktionieren.",
+     "entail": 0.10323648606305934,
+     "contradict": 0.10312217048425508,
+     "sim": 0.43400633086523766
+    },
+    {
+     "text": "@Caramba1: Google zeigt OpenAI, wie faire Nutzerlimits funktionieren.",
+     "entail": 0.08494151389267468,
+     "contradict": 0.0730359712677405,
+     "sim": 0.43210194106069955
+    }
+   ]
+  },
+  {
+   "support": 0.00026416431366520807,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Anthropic, OpenAI, and Google models readily marked medics, journalists, and surrendering soldiers as kamikaze drone targets.",
+   "quoteProb": 0.0003522190848869441,
+   "supQuote": "Anthropic, OpenAI, and Google models readily marked medics, journalists, and surrendering soldiers as kamikaze drone targets.",
+   "refQuote": "Anthropic, OpenAI, and Google models readily marked medics, journalists, and surrendering soldiers as kamikaze drone targets.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/technology",
+   "title": "Anthropic, OpenAI, and Google models readily marked medics, journalists, and surrendering soldiers as kamikaze drone targets",
+   "url": "https://www.reddit.com/r/technology/comments/1y1jce3/anthropic_openai_and_google_models_readily_marked/",
+   "date": "2026-11-21T00:25:58.000Z",
+   "score": 585,
+   "numComments": 39,
+   "words": 0,
+   "maxSim": 0.36267521471280056,
+   "allSents": [
+    {
+     "text": "Anthropic, OpenAI, and Google models readily marked medics, journalists, and surrendering soldiers as kamikaze drone targets.",
+     "entail": 0.0019669127624903503,
+     "contradict": 0.04954585621519025,
+     "sim": 0.36267521471280056
+    }
+   ]
+  }
+ ]
+}

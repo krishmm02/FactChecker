@@ -1,0 +1,2401 @@
+{
+ "id": "T037",
+ "claim": "Did Spain win the 2023 FIFA Women's World Cup?",
+ "label": true,
+ "cat": "sports",
+ "type": "event",
+ "ms": 35360,
+ "verdict": "MIXED",
+ "truth_score": 60,
+ "confidence": 41,
+ "counts": {
+  "read": 23,
+  "words": 18942,
+  "sentences": 169,
+  "supports": 4,
+  "refutes": 4,
+  "neutral": 52
+ },
+ "statement": "Spain won the 2023 FIFA Women's World Cup",
+ "units": [
+  {
+   "support": 0.00007280483682438793,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "FIFA did not 'cancel Bahrain late goal' in World Cup qualifying match against Indonesia.",
+   "quoteProb": 0.00009707311576585058,
+   "supQuote": "FIFA did not 'cancel Bahrain late goal' in World Cup qualifying match against Indonesia.",
+   "refQuote": "FIFA did not 'cancel Bahrain late goal' in World Cup qualifying match against Indonesia.",
+   "read": false,
+   "aid": "A59",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "AFP Fact Check",
+   "title": "FIFA did not 'cancel Bahrain late goal' in World Cup qualifying match against Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zLVM0V0wza0xOOEt3dWZTT3JZRzRZY1l1Z0Z0eWY3bnYwS3dPck85T05VRjdOSnp1dVFYdndURGFpeXVDb25TdEVIeTUzd1dZaFZlNndaUjg?oc=5",
+   "date": "Fri, 18 Oct 2024 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.35535794027958234,
+   "allSents": [
+    {
+     "text": "FIFA did not 'cancel Bahrain late goal' in World Cup qualifying match against Indonesia.",
+     "entail": 0.0006137437618967717,
+     "contradict": 0.7384472411568452,
+     "sim": 0.35535794027958234
+    }
+   ]
+  },
+  {
+   "support": 0.708230222547522,
+   "refute": 0.18157072028012036,
+   "stance": "supports",
+   "quote": "Spain won the 2026 Men's FIFA World Cup, defeating Argentina 1-0.Spain secured its maiden 2023 Women's FIFA World Cup title on August 20, 2023.Spain is the 1st nation to hold both Men's (2026) & Women's (2023) World Cup titles simultaneously.In the 2026 FIFA World Cup, Spain defeated Argentina with a score of 1-0.",
+   "quoteProb": 0.9440774823296707,
+   "supQuote": "Spain won the 2026 Men's FIFA World Cup, defeating Argentina 1-0.Spain secured its maiden 2023 Women's FIFA World Cup title on August 20, 2023.Spain is the 1st nation to hold both Men's (2026) & Women's (2023) World Cup titles simultaneously.In the 2026 FIFA World Cup, Spain defeated Argentina with a score of 1-0.",
+   "refQuote": "Germany was the first country to win both men’s and women’s FIFA World Cup titles in a row.",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "jagranjosh.com",
+   "title": "Spain becomes the only Country to win Men’s and Women’s FIFA World Cups simultaneously",
+   "url": "https://www.jagranjosh.com/general-knowledge/spain-becomes-the-only-country-to-win-mens-and-womens-fifa-world-cups-simultaneously-1820010724-1",
+   "date": "Mon, 20 Jul 2026 03:38:00 GMT",
+   "words": 442,
+   "maxSim": 0.8974906335579282,
+   "allSents": [
+    {
+     "text": "Spain won the 2026 Men's FIFA World Cup, defeating Argentina 1-0.Spain secured its maiden 2023 Women's FIFA World Cup title on August 20, 2023.Spain is the 1st nation to hold both Men's (2026) & Women's (2023) World Cup titles simultaneously.In the 2026 FIFA World Cup, Spain defeated Argentina with a score of 1-0.",
+     "entail": 0.9440774823296707,
+     "contradict": 0.016924818364869164,
+     "sim": 0.8974906335579282
+    },
+    {
+     "text": "The Women’s FIFA World Cup in 2023 and the Men’s World Cup in 2026.",
+     "entail": 0.0005138563829844194,
+     "contradict": 0.0031287946813758865,
+     "sim": 0.6861249082452273
+    },
+    {
+     "text": "Spain becomes the only Country to win Men’s and Women’s FIFA World Cups simultaneously",
+     "entail": 0.000424839715280652,
+     "contradict": 0.005158898699124492,
+     "sim": 0.667716536440488
+    },
+    {
+     "text": "Spain 2 (2010, 2026) 1 (2023) The first nation in history to hold both senior World Cup titles simultaneously.",
+     "entail": 0.0006515590269172818,
+     "contradict": 0.0033278383837974704,
+     "sim": 0.6403739937155843
+    },
+    {
+     "text": "However, the country couldn’t win the World Cups in consecutive years.On the contrary, Spain made another historic record by being the first country to win both men’s and women’s FIFA World Cups simultaneously.",
+     "entail": 0.0007566348285887733,
+     "contradict": 0.11527054726323997,
+     "sim": 0.6184562899727272
+    },
+    {
+     "text": "Germany was the first country to win both men’s and women’s FIFA World Cup titles in a row.",
+     "entail": 0.0003634652825497016,
+     "contradict": 0.9620221774462197,
+     "sim": 0.487569024136507
+    },
+    {
+     "text": "Nation Men's World Cup Titles Women's World Cup Titles Historical Distinction Germany 4 (1954, 1974, 1990, 2014) 2 (2003, 2007) First nation in football history to win both global titles.",
+     "entail": 0.0006432828569185791,
+     "contradict": 0.2166180955223057,
+     "sim": 0.4457661705572627
+    }
+   ]
+  },
+  {
+   "support": 0.0035017478813827926,
+   "refute": 0.0900685391491235,
+   "stance": "neutral",
+   "quote": "But Spain is now the first to hold both titles at the same time.The women’s World Cup, first staged in 1991, has produced only five champions: the United States, Germany, Norway, Japan and Spain.",
+   "quoteProb": 0.11728351697434489,
+   "supQuote": "Three years earlier, Spain’s women’s team had defeated England 1-0 in Sydney to lift its maiden World Cup title at the 2023 tournament, a crown they will defend in Brazil in 2027.Together, those victories have placed Spain in uncharted territory.A Feat No Nation Has Managed BeforeOnly two countries — Germany and Spain — have won both the men’s and women’s FIFA World Cups.",
+   "refQuote": "But Spain is now the first to hold both titles at the same time.The women’s World Cup, first staged in 1991, has produced only five champions: the United States, Germany, Norway, Japan and Spain.",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "CNN-News18",
+   "title": "On Nation, Two World Cups: Spain Rewrite History With Unprecedented World Cup Double",
+   "url": "https://www.news18.com/sports/football/on-nation-two-world-cups-spain-rewrite-history-with-unprecedented-world-cup-double-ws-l-10223816.html",
+   "date": "Mon, 20 Jul 2026 10:04:00 GMT",
+   "words": 617,
+   "maxSim": 0.8787564620236366,
+   "allSents": [
+    {
+     "text": "Three years earlier, Spain’s women’s team had defeated England 1-0 in Sydney to lift its maiden World Cup title at the 2023 tournament, a crown they will defend in Brazil in 2027.Together, those victories have placed Spain in uncharted territory.A Feat No Nation Has Managed BeforeOnly two countries — Germany and Spain — have won both the men’s and women’s FIFA World Cups.",
+     "entail": 0.0035626061036053832,
+     "contradict": 0.008423605673459341,
+     "sim": 0.8787564620236366
+    },
+    {
+     "text": "But Spain is now the first to hold both titles at the same time.The women’s World Cup, first staged in 1991, has produced only five champions: the United States, Germany, Norway, Japan and Spain.",
+     "entail": 0.00356426410037048,
+     "contradict": 0.1708569632443568,
+     "sim": 0.625932813180007
+    },
+    {
+     "text": "The Catalan giants have long supplied the core of both national teams, with the women’s side winning three of the last four UEFA Women’s Champions League titles.Spain’s dominance extends well beyond the World Cup.",
+     "entail": 0.0005391503130471212,
+     "contradict": 0.008039690635777988,
+     "sim": 0.595358568425632
+    },
+    {
+     "text": "On Nation, Two World Cups: Spain Rewrite History With Unprecedented World Cup Double",
+     "entail": 0.0003677339689662463,
+     "contradict": 0.0047013852019027955,
+     "sim": 0.5049315748672341
+    },
+    {
+     "text": "Alongside the World Cup trophy, Spain collected a record $50 million winners’ prize and became the first champions to receive commemorative championship rings, another innovation introduced at the expanded 2026 tournament.A Golden Era Built On DominanceSpain’s success is no coincidence.",
+     "entail": 0.0004019470356875321,
+     "contradict": 0.0008937080314026727,
+     "sim": 0.4826635865458157
+    },
+    {
+     "text": "Sunday’s victory ensured Spain became the first federation to reign over both sides of the global game simultaneously.The men’s triumph also came with added rewards.",
+     "entail": 0.0015156377133760518,
+     "contradict": 0.10396736082822378,
+     "sim": 0.37174053792217715
+    }
+   ]
+  },
+  {
+   "support": 0.0014599942851060374,
+   "refute": 0.037359274411436855,
+   "stance": "neutral",
+   "quote": "The victory made La Roja the first team to hold the under-17, under-20 and senior world titles at the same time.Spain is the fifth winner in nine editions of the Women’s World Cup and joins Germany as the only two nations to win both the men’s and women’s tournaments.",
+   "quoteProb": 0.04894087789803874,
+   "supQuote": "Spain has won the Women’s World Cup for the first time with Olga Carmona’s first-half strike giving La Roja a 1-0 victory over England in the final.Both teams were playing in the final for the first time on Sunday.",
+   "refQuote": "The victory made La Roja the first team to hold the under-17, under-20 and senior world titles at the same time.Spain is the fifth winner in nine editions of the Women’s World Cup and joins Germany as the only two nations to win both the men’s and women’s tournaments.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TRT World",
+   "title": "Spain win FIFA Women's World Cup with 1-0 victory over England",
+   "url": "https://www.trtworld.com/article/14556114",
+   "date": "Sun, 20 Aug 2023 05:32:00 GMT",
+   "words": 738,
+   "maxSim": 0.7531131532190096,
+   "allSents": [
+    {
+     "text": "Spain win FIFA Women's World Cup with 1-0 victory over England",
+     "entail": 0.0008067064699633929,
+     "contradict": 0.002294076385486532,
+     "sim": 0.7531131532190096
+    },
+    {
+     "text": "Spain has won the Women’s World Cup for the first time with Olga Carmona’s first-half strike giving La Roja a 1-0 victory over England in the final.Both teams were playing in the final for the first time on Sunday.",
+     "entail": 0.0016777568901535855,
+     "contradict": 0.0026144639516312,
+     "sim": 0.7356192807908362
+    },
+    {
+     "text": "The victory made La Roja the first team to hold the under-17, under-20 and senior world titles at the same time.Spain is the fifth winner in nine editions of the Women’s World Cup and joins Germany as the only two nations to win both the men’s and women’s tournaments.",
+     "entail": 0.0007765440408562451,
+     "contradict": 0.06294685266600272,
+     "sim": 0.6532485699851589
+    },
+    {
+     "text": "A minute later she was handed a yellow card for a foul on Laia Codina.Thousands of fans Spain had a chance to double the lead midway through the second half after a video review awarded a penalty after Keira Walsh’s handball.",
+     "entail": 0.0004881164356603878,
+     "contradict": 0.01624436420722933,
+     "sim": 0.33408522609849794
+    }
+   ]
+  },
+  {
+   "support": 0.9848067631491068,
+   "refute": 0.03904062543316121,
+   "stance": "supports",
+   "quote": "FIFA Women's World Cup 2023: Spain beat England 1-0 to lift first-ever WC trophy, see pictures",
+   "quoteProb": 0.9889129403347419,
+   "supQuote": "FIFA Women's World Cup 2023: Spain beat England 1-0 to lift first-ever WC trophy, see pictures",
+   "refQuote": "This was their first-ever Women's World Cup title.",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Indiatimes",
+   "title": "FIFA Women's World Cup 2023: Spain beat England 1-0 to lift first-ever WC trophy, see pictures",
+   "url": "https://photogallery.indiatimes.com/sports/football/fifa-womens-world-cup-2023-spain-beat-england-1-0-to-lift-first-ever-wc-trophy-see-pictures/articleshow/102903438.cms",
+   "date": "Mon, 21 Aug 2023 02:35:00 GMT",
+   "words": 130,
+   "maxSim": 0.8012808750252132,
+   "allSents": [
+    {
+     "text": "FIFA Women's World Cup 2023: Spain beat England 1-0 to lift first-ever WC trophy, see pictures",
+     "entail": 0.9889129403347419,
+     "contradict": 0.0005017037004407234,
+     "sim": 0.8012808750252132
+    },
+    {
+     "text": "It's a World Cup win for Spain with a 1-0 victory over England at the 2023 FIFA Women's World Cup final in Sydney.",
+     "entail": 0.9724882315922012,
+     "contradict": 0.0011685125734470293,
+     "sim": 0.7337818570158707
+    },
+    {
+     "text": "It's a historic FIFA Women's World Cup campaign for Spain who previously failed to make it past the Round of 16.",
+     "entail": 0.0005689696201886281,
+     "contradict": 0.008034823287437263,
+     "sim": 0.6497989948410358
+    },
+    {
+     "text": "The clash between Spain and England marked the first Women's WC final not to feature either in the United States or Germany.",
+     "entail": 0.0008394993964178066,
+     "contradict": 0.09976755712222292,
+     "sim": 0.5257846556037484
+    },
+    {
+     "text": "This was their first-ever Women's World Cup title.",
+     "entail": 0.000513923487212064,
+     "contradict": 0.14688929685963292,
+     "sim": 0.5023633276332246
+    },
+    {
+     "text": "Jennifer Hermoso had a penalty saved by Mary Earps, but a first-half goal from Olga Carmona was enough for La Roja to become world champions.",
+     "entail": 0.0006444908266957749,
+     "contradict": 0.0023966900770757563,
+     "sim": 0.36194671637742626
+    }
+   ]
+  },
+  {
+   "support": 0.9222951928848075,
+   "refute": 0.5025732646544521,
+   "stance": "supports",
+   "quote": "Jorge Vilda's Spain defeated Sarina Wiegman's England Lionesses in the final of the 2023 FIFA Women's World Cup on August 20.",
+   "quoteProb": 0.9505182507377679,
+   "supQuote": "Jorge Vilda's Spain defeated Sarina Wiegman's England Lionesses in the final of the 2023 FIFA Women's World Cup on August 20.",
+   "refQuote": "Spain stars spotted partying on a yacht in Ibiza after beating England in 2023 FIFA Women's World Cup final",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sportskeeda",
+   "title": "Spain stars spotted partying on a yacht in Ibiza after beating England in 2023 FIFA Women's World Cup final",
+   "url": "https://www.sportskeeda.com/football/news-spain-stars-spotted-partying-yacht-ibiza-beating-england-2023-fifa-women-s-world-cup-final",
+   "date": "Thu, 24 Aug 2023 13:11:00 GMT",
+   "words": 373,
+   "maxSim": 0.7509203806597822,
+   "allSents": [
+    {
+     "text": "Jorge Vilda's Spain defeated Sarina Wiegman's England Lionesses in the final of the 2023 FIFA Women's World Cup on August 20.",
+     "entail": 0.9505182507377679,
+     "contradict": 0.002796987914422043,
+     "sim": 0.7509203806597822
+    },
+    {
+     "text": "Spain stars spotted partying on a yacht in Ibiza after beating England in 2023 FIFA Women's World Cup final",
+     "entail": 0.06493029172890603,
+     "contradict": 0.7184871119919098,
+     "sim": 0.6970991448582567
+    },
+    {
+     "text": "After winning the 2023 FIFA Women's World Cup, the Spanish team has been pictured enjoying their vacation in Ibiza.",
+     "entail": 0.8376260193259271,
+     "contradict": 0.023127393274607128,
+     "sim": 0.6712788424717454
+    },
+    {
+     "text": "The Spanish team, who won their maiden Women's World Cup crown, has now stepped out to enjoy their triumph.",
+     "entail": 0.00121750104275773,
+     "contradict": 0.002644972695116466,
+     "sim": 0.5858351519570821
+    },
+    {
+     "text": "Spain's Women's World Cup final star Olga Carmona addresses her father's death after the match After winning the 2023 FIFA Women's World Cup, Olga Carmona got to know about the passing of her father.",
+     "entail": 0.9850252309160158,
+     "contradict": 0.0004668192219365257,
+     "sim": 0.5728230376202101
+    },
+    {
+     "text": "Carmona has been going through a difficult time as after Spain defeated England Lionesses to win the World Cup, she was informed about the death of her father.",
+     "entail": 0.0006243779480032215,
+     "contradict": 0.0017334915144056968,
+     "sim": 0.3404326770769279
+    }
+   ]
+  },
+  {
+   "support": 0.00040805820433698477,
+   "refute": 0.00633417952226918,
+   "stance": "neutral",
+   "quote": "FIFA Women's World Cup 2023: Golden Ball, Golden Boot, Golden Glove - complete list of all award winners.",
+   "quoteProb": 0.008445572696358906,
+   "supQuote": "FIFA Women's World Cup 2023: Golden Ball, Golden Boot, Golden Glove - complete list of all award winners.",
+   "refQuote": "FIFA Women's World Cup 2023: Golden Ball, Golden Boot, Golden Glove - complete list of all award winners.",
+   "read": false,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "FIFA Women's World Cup 2023: Golden Ball, Golden Boot, Golden Glove - complete list of all award winners",
+   "url": "https://www.olympics.com/en/news/fifa-womens-world-cup-2023-complete-list-award-winners",
+   "date": "Sun, 20 Aug 2023 02:21:00 GMT",
+   "words": 0,
+   "maxSim": 0.6043962690430982,
+   "allSents": [
+    {
+     "text": "FIFA Women's World Cup 2023: Golden Ball, Golden Boot, Golden Glove - complete list of all award winners.",
+     "entail": 0.0006110843374371041,
+     "contradict": 0.01374036373976464,
+     "sim": 0.6043962690430982
+    },
+    {
+     "text": "Spain's Salma Paralluelo and Aitana Bonmati, England's Mary Earps and Japan's Hinata Miyazawa collected the major individual prizes of the tournament.",
+     "entail": 0.0003062024481349585,
+     "contradict": 0.005918832323509589,
+     "sim": 0.34325931746422866
+    }
+   ]
+  },
+  {
+   "support": 0.0007232600760127663,
+   "refute": 0.04161218125642536,
+   "stance": "neutral",
+   "quote": "Spain makes World Cup history: The first to win men's and women's trophies back-to-back.",
+   "quoteProb": 0.05548290834190048,
+   "supQuote": "Spain makes World Cup history: The first to win men's and women's trophies back-to-back.",
+   "refQuote": "Spain makes World Cup history: The first to win men's and women's trophies back-to-back.",
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NPR",
+   "title": "Spain makes World Cup history: The first to win men's and women's trophies back-to-back",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcE1ucnFxbFNleGtieDN4REhSOERDWUhTSDFtSWJHTnZBZjRaWjl1UzhNN3VjLVdMblRHNWNTektvd3lrQW9Ec1lYTFVuS2RhMnNrM3R2ajRKNUZrYkUwd1hhTWZEbTg3UDRLRkNnRHU2WjNlQldOeDRPdWx6dC1fbkNn?oc=5",
+   "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6465306163723006,
+   "allSents": [
+    {
+     "text": "Spain makes World Cup history: The first to win men's and women's trophies back-to-back.",
+     "entail": 0.0009740015827153819,
+     "contradict": 0.07347736376267337,
+     "sim": 0.6465306163723006
+    }
+   ]
+  },
+  {
+   "support": 0.00006169406287817391,
+   "refute": 0.06519841778276125,
+   "stance": "neutral",
+   "quote": "Uruguay 2018 review | FIFA U-17 Women's World Cup.",
+   "quoteProb": 0.08693122371034834,
+   "supQuote": "Uruguay 2018 review | FIFA U-17 Women's World Cup.",
+   "refQuote": "Uruguay 2018 review | FIFA U-17 Women's World Cup.",
+   "read": false,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "FIFA",
+   "title": "Uruguay 2018 review | FIFA U-17 Women's World Cup",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RV004TzVQdDl3aTdvaWlkd1JyeFZPR2VsYWFsUEktQXAtekpOU0xBaVpTYXlJdHI2c3VMUnVGZHJaSDZ3cXVCTk1Qd0M1djRKaGhjbmRob0lVdUh6a3l6UnhyamFiTEdRSWIzTUZieDZtdXRubVRN?oc=5",
+   "date": "Wed, 30 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5071252897497666,
+   "allSents": [
+    {
+     "text": "Uruguay 2018 review | FIFA U-17 Women's World Cup.",
+     "entail": 0.00013900071165266094,
+     "contradict": 0.29933176908802617,
+     "sim": 0.5071252897497666
+    }
+   ]
+  },
+  {
+   "support": 0.0000787098176863711,
+   "refute": 0.12320146022534718,
+   "stance": "neutral",
+   "quote": "8 FIFA Women’s World Cup Storylines Elle Duncan Is Following Now.",
+   "quoteProb": 0.16426861363379625,
+   "supQuote": "8 FIFA Women’s World Cup Storylines Elle Duncan Is Following Now.",
+   "refQuote": "8 FIFA Women’s World Cup Storylines Elle Duncan Is Following Now.",
+   "read": false,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Netflix",
+   "title": "8 FIFA Women’s World Cup Storylines Elle Duncan Is Following Now",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbTVubWFwNFlYZ2JxZFk4b3IyNm55RmlTR3JEemdRb2g5NkZfNFVhcFdyTFpKUVo5cU4wZldPQ3MySmhRWkJ5Q3hTZW9DOTQ2WkpTUENZNkpXVzZ4WHpiQndxX0N6aC0xa2R5UHBaSXlnR1V6U09acmR1bjFDVTBENWcxT2lUMTZkUW9OMmFCelBCd09qVE9zbzRn?oc=5",
+   "date": "Thu, 01 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.47053718899713276,
+   "allSents": [
+    {
+     "text": "8 FIFA Women’s World Cup Storylines Elle Duncan Is Following Now.",
+     "entail": 0.00021538556176305568,
+     "contradict": 0.975135045459984,
+     "sim": 0.47053718899713276
+    }
+   ]
+  },
+  {
+   "support": 0.7426744584927845,
+   "refute": 0.2255771899077748,
+   "stance": "supports",
+   "quote": "Spain secured its maiden 2023 Women's FIFA World Cup title on August 20, 2023.",
+   "quoteProb": 0.9900809974897734,
+   "supQuote": "Spain secured its maiden 2023 Women's FIFA World Cup title on August 20, 2023.",
+   "refQuote": "Spain won the 2026 Men's FIFA World Cup, defeating Argentina 1-0.",
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "jagranjosh.com",
+   "title": "Spain becomes the only Country to win Men’s and Women’s FIFA World Cups simultaneously",
+   "url": "https://www.jagranjosh.com/general-knowledge/spain-becomes-the-only-country-to-win-mens-and-womens-fifa-world-cups-simultaneously-1820010724-1",
+   "date": "Wed, 22 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.8731418108337726,
+   "allSents": [
+    {
+     "text": "Spain secured its maiden 2023 Women's FIFA World Cup title on August 20, 2023.",
+     "entail": 0.9900809974897734,
+     "contradict": 0.00039574475210877994,
+     "sim": 0.8731418108337726
+    },
+    {
+     "text": "Spain won the 2026 Men's FIFA World Cup, defeating Argentina 1-0.",
+     "entail": 0.00010384824047180265,
+     "contradict": 0.2990806786524942,
+     "sim": 0.7942014671737545
+    },
+    {
+     "text": "Spain becomes the only Country to win Men’s and Women’s FIFA World Cups simultaneously.",
+     "entail": 0.00045484150181772484,
+     "contradict": 0.0064969100638756876,
+     "sim": 0.6539600036233575
+    }
+   ]
+  },
+  {
+   "support": 0.0003550476528723042,
+   "refute": 0.14343374873271525,
+   "stance": "neutral",
+   "quote": "FIFA World Cup 2026 | Method over madness: How Spain's collective brilliance conquered the world",
+   "quoteProb": 0.191244998310287,
+   "supQuote": "FIFA World Cup 2026 | Method over madness: How Spain's collective brilliance conquered the world",
+   "refQuote": "FIFA World Cup 2026 | Method over madness: How Spain's collective brilliance conquered the world",
+   "read": true,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "FIFA World Cup 2026 | Method over madness: How Spain's collective brilliance conquered the world",
+   "url": "https://timesofindia.indiatimes.com/sports/football/fifa-world-cup/fifa-world-cup-2026-method-over-madness-how-spains-collective-brilliance-conquered-the-world/articleshow/132526917.cms",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 516,
+   "maxSim": 0.6219691175267731,
+   "allSents": [
+    {
+     "text": "FIFA World Cup 2026 | Method over madness: How Spain's collective brilliance conquered the world",
+     "entail": 0.0004828445146087291,
+     "contradict": 0.2840706549380285,
+     "sim": 0.6219691175267731
+    },
+    {
+     "text": "The winners’ curse predictably struck Argentina again as the end to their title defence came with a more brutal image — Leandro Paredes inviting another red card after being involved in an ugly clash with Eric Garcia and Gavi following the full-time whistle.This is why Spain’s triumph looked so redemptive, almost dripping with poetic justice.",
+     "entail": 0.0005139072089492085,
+     "contradict": 0.008933919355155077,
+     "sim": 0.3597065903596064
+    }
+   ]
+  },
+  {
+   "support": 0.0007321444169029543,
+   "refute": 0.5102071413027341,
+   "stance": "refutes",
+   "quote": "Also through are five other teams that qualified for the 2023 World Cup – Italy, Netherlands, Portugal, Republic of Ireland and Switzerland, as well as Austria, Finland, Iceland, Scotland, Ukraine and Wales.Round 2 ties: RankingsNumber after each team is their position in the 2026 Women's European Qualifiers overall league rankings.The seven best-ranked round 2 play-off winners qualify directly for the 2027 Women's World Cup.",
+   "quoteProb": 0.6437422892144701,
+   "supQuote": "Also through are five other teams that qualified for the 2023 World Cup – Italy, Netherlands, Portugal, Republic of Ireland and Switzerland, as well as Austria, Finland, Iceland, Scotland, Ukraine and Wales.Round 2 ties: RankingsNumber after each team is their position in the 2026 Women's European Qualifiers overall league rankings.The seven best-ranked round 2 play-off winners qualify directly for the 2027 Women's World Cup.",
+   "refQuote": "Also through are five other teams that qualified for the 2023 World Cup – Italy, Netherlands, Portugal, Republic of Ireland and Switzerland, as well as Austria, Finland, Iceland, Scotland, Ukraine and Wales.Round 2 ties: RankingsNumber after each team is their position in the 2026 Women's European Qualifiers overall league rankings.The seven best-ranked round 2 play-off winners qualify directly for the 2027 Women's World Cup.",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "UEFA",
+   "title": "Women's European Qualifiers for 2027 FIFA Women's World Cup: Play-off second round starts 1 December",
+   "url": "https://www.uefa.com/womenseuropeanqualifiers/news/02a6-20e5c80e2800-0f6b47898506-1000--women-s-european-qualifiers-for-2027-fifa-women-s-world-cu/",
+   "date": "Wed, 11 Nov 2026 08:00:00 GMT",
+   "words": 912,
+   "maxSim": 0.6177332864279855,
+   "allSents": [
+    {
+     "text": "Also through are five other teams that qualified for the 2023 World Cup – Italy, Netherlands, Portugal, Republic of Ireland and Switzerland, as well as Austria, Finland, Iceland, Scotland, Ukraine and Wales.Round 2 ties: RankingsNumber after each team is their position in the 2026 Women's European Qualifiers overall league rankings.The seven best-ranked round 2 play-off winners qualify directly for the 2027 Women's World Cup.",
+     "entail": 0.0008146207007327314,
+     "contradict": 0.9766827338637104,
+     "sim": 0.6177332864279855
+    },
+    {
+     "text": "Women's European Qualifiers for 2027 FIFA Women's World Cup: Play-off second round starts 1 December",
+     "entail": 0.0008532365828636835,
+     "contradict": 0.0906390696998342,
+     "sim": 0.5912508105569598
+    },
+    {
+     "text": "The seven best-ranked round 2 play-off winners according to the 2026 Women's European Qualifiers overall league rankings qualify directly for the 2027 Women's World Cup.",
+     "entail": 0.0008447950351355208,
+     "contradict": 0.2776193328285734,
+     "sim": 0.5384373902755586
+    },
+    {
+     "text": "Also in 2023, Sweden finished third, the Netherlands were quarter-finalists, Norway and Switzerland made the last 16 and Italy, Portugal and Republic of Ireland also took part.",
+     "entail": 0.0005394249595261089,
+     "contradict": 0.09683040734304439,
+     "sim": 0.4609093922417924
+    },
+    {
+     "text": "The one remaining round 2 play-off winner qualifies for the World Cup inter-confederation play-offs.",
+     "entail": 0.0008037086142437164,
+     "contradict": 0.5551075573009392,
+     "sim": 0.3443373397344167
+    },
+    {
+     "text": "The one remaining round 2 play-off winner qualifies for the World Cup inter-confederation play-offs.",
+     "entail": 0.0008037086142437164,
+     "contradict": 0.5551075573009392,
+     "sim": 0.3443373397344167
+    }
+   ]
+  },
+  {
+   "support": 0.007447535575079554,
+   "refute": 0.13700414504388475,
+   "stance": "neutral",
+   "quote": "The men won the Nations League in 2023 and gold at the 2024 Olympics, while the women won the Nations League in both 2024 and 2025.\"It is a dominance,\" Spanish football expert Guillem Balague told BBC Sport.\"It's like the perfect storm.",
+   "quoteProb": 0.18267219339184634,
+   "supQuote": "The men won the Nations League in 2023 and gold at the 2024 Olympics, while the women won the Nations League in both 2024 and 2025.\"It is a dominance,\" Spanish football expert Guillem Balague told BBC Sport.\"It's like the perfect storm.",
+   "refQuote": "The men won the Nations League in 2023 and gold at the 2024 Olympics, while the women won the Nations League in both 2024 and 2025.\"It is a dominance,\" Spanish football expert Guillem Balague told BBC Sport.\"It's like the perfect storm.",
+   "read": true,
+   "aid": "A60",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Seventeen titles in five years - why Spain are a dominant force",
+   "url": "https://www.bbc.com/sport/football/articles/c39elvrye40o",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 1109,
+   "maxSim": 0.5723833229430508,
+   "allSents": [
+    {
+     "text": "The men won the Nations League in 2023 and gold at the 2024 Olympics, while the women won the Nations League in both 2024 and 2025.\"It is a dominance,\" Spanish football expert Guillem Balague told BBC Sport.\"It's like the perfect storm.",
+     "entail": 0.012734267905426208,
+     "contradict": 0.3596302860388111,
+     "sim": 0.5723833229430508
+    },
+    {
+     "text": "Seventeen titles in five years - why Spain are a dominant force",
+     "entail": 0.00034601160579044495,
+     "contradict": 0.00842698402911336,
+     "sim": 0.3599493854631971
+    }
+   ]
+  },
+  {
+   "support": 0.004809693642756347,
+   "refute": 0.2585792342617624,
+   "stance": "neutral",
+   "quote": "Spain Edges DPR Korea on Penalties in FIFA U-20 Women’s World Cup Win.",
+   "quoteProb": 0.3447723123490165,
+   "supQuote": "Spain Edges DPR Korea on Penalties in FIFA U-20 Women’s World Cup Win.",
+   "refQuote": "Spain Edges DPR Korea on Penalties in FIFA U-20 Women’s World Cup Win.",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Just Women's Sports",
+   "title": "Spain Edges DPR Korea on Penalties in FIFA U-20 Women’s World Cup Win",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRWhXWmtzM0pPN2hwczlyQlJxWEJna1V2czNFQWVraGtTOEJYeTI2VWI4SWJ2NjlhX0JiX3FYMDJsaUZGd05ydnlUU3lrdGtERWh4VUpETXdhZWx1TXJuUnpDRFhfdVViRDJ5TmswVWtBeG16TExaelB4Z0RnOTR5MUFYSmRuZWU4ODZ4cTJB?oc=5",
+   "date": "Tue, 29 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5730063088558979,
+   "allSents": [
+    {
+     "text": "Spain Edges DPR Korea on Penalties in FIFA U-20 Women’s World Cup Win.",
+     "entail": 0.008221508540807013,
+     "contradict": 0.6759962675925829,
+     "sim": 0.5730063088558979
+    }
+   ]
+  },
+  {
+   "support": 0.0008167387909412307,
+   "refute": 0.0746691631187955,
+   "stance": "neutral",
+   "quote": "The agreement with FIFA covers the centenary edition of the tournament, which will see Spain, the reigning world champion, co-host the competition alongside Morocco and Portugal.",
+   "quoteProb": 0.09057659049072524,
+   "supQuote": "The agreement with FIFA covers the centenary edition of the tournament, which will see Spain, the reigning world champion, co-host the competition alongside Morocco and Portugal.",
+   "refQuote": "The agreement with FIFA covers the centenary edition of the tournament, which will see Spain, the reigning world champion, co-host the competition alongside Morocco and Portugal.",
+   "read": true,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Variety",
+   "title": "Netflix Scores Exclusive 2030 FIFA World Cup Rights in Spain and Andorra in Landmark Deal",
+   "url": "https://variety.com/2026/tv/markets-festivals/netflix-2030-fifa-world-cup-rights-spain-andorra-1236910014/",
+   "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+   "words": 361,
+   "maxSim": 0.5556639135536934,
+   "allSents": [
+    {
+     "text": "“Our expanding partnership with FIFA, including the Women’s World Cup in 2027 and 2031 for the U.S. and Canada, reflects our continued commitment to bringing fans closer to the world’s biggest sports moments,” she added.",
+     "entail": 0.00035697240218638597,
+     "contradict": 0.0023623193518593874,
+     "sim": 0.5556639135536934
+    },
+    {
+     "text": "The agreement with FIFA covers the centenary edition of the tournament, which will see Spain, the reigning world champion, co-host the competition alongside Morocco and Portugal.",
+     "entail": 0.0015219548606360972,
+     "contradict": 0.2901785776631447,
+     "sim": 0.5136422576954025
+    },
+    {
+     "text": "Beyond securing U.S. and Canadian rights to the 2027 and 2031 Women’s World Cups, the companies collaborated on documentary series “Captains of the World” and the FIFA-licensed video game “FIFA World Cup: Launch Edition,” developed and published by Delphi Interactive for Netflix Games.",
+     "entail": 0.0004181138270351411,
+     "contradict": 0.013102574963130558,
+     "sim": 0.5056653950672729
+    },
+    {
+     "text": "Netflix has secured exclusive broadcasting rights to the 2030 FIFA World Cup in Spain and Andorra, giving the streaming giant all 104 matches of the tournament as it continues to expand its live sports portfolio.",
+     "entail": 0.0009370576925672605,
+     "contradict": 0.05381461328508262,
+     "sim": 0.4792554407692497
+    },
+    {
+     "text": "Netflix Scores Exclusive 2030 FIFA World Cup Rights in Spain and Andorra in Landmark Deal",
+     "entail": 0.000885858698189577,
+     "contradict": 0.20780753767074847,
+     "sim": 0.45890168947437476
+    },
+    {
+     "text": "The 2030 World Cup will also feature three centenary celebration matches in Argentina, Paraguay and Uruguay, commemorating the inaugural tournament held in Uruguay in 1930.",
+     "entail": 0.0008075119317649552,
+     "contradict": 0.1009015504375869,
+     "sim": 0.4175395163955311
+    }
+   ]
+  },
+  {
+   "support": 0.00012996501922051446,
+   "refute": 0.15484342214694297,
+   "stance": "neutral",
+   "quote": "Under-17 WNT Takes on Spain in Round of 16 at 2026 FIFA U-17 Women's World Cup.",
+   "quoteProb": 0.20645789619592397,
+   "supQuote": "Under-17 WNT Takes on Spain in Round of 16 at 2026 FIFA U-17 Women's World Cup.",
+   "refQuote": "Under-17 WNT Takes on Spain in Round of 16 at 2026 FIFA U-17 Women's World Cup.",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "US Soccer",
+   "title": "Tournament Notes: U.S. Under-17 WNT Takes on Spain in Round of 16 at 2026 FIFA U-17 Women's World Cup",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ0RzN1diTWpUZzhhMkdKVUlybjJPclpjQTA2OV9BTVpiVDZhOWJ6MWJUVHNqdmNSekNhZThVYlRKZG53N1l3d0IxaFQzc3poMG5VNU5FbGd5Y09jT3p2TGRQbmFoYjI3cXpJNmllS2ZfTUpDeXNZSERWSzU0aWZUMHV0MlFIZjhwbXhEUzg3STZJeWtsVVUycXBsMHV5VzVrLXhfM1lFRm9Zcm41YjZOMTZxOXY3TGVzcXI1OUtyQTdLQQ?oc=5",
+   "date": "Thu, 29 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6275815874516136,
+   "allSents": [
+    {
+     "text": "Under-17 WNT Takes on Spain in Round of 16 at 2026 FIFA U-17 Women's World Cup.",
+     "entail": 0.00018514576101401085,
+     "contradict": 0.29837602467133323,
+     "sim": 0.6275815874516136
+    }
+   ]
+  },
+  {
+   "support": 0.0006988984001277471,
+   "refute": 0.11684747413739588,
+   "stance": "neutral",
+   "quote": "The Indian women's team did the unthinkable with a 2-1 win over Thailand to cement their spot in the continental showpiece after 22 years, thanks to a brace from Sangita Basfore.In its 10th edition, the 2027 FIFA Women's World Cup will be held in Brazil with 32 teams across all confederations set to fight for the coveted trophy.",
+   "quoteProb": 0.12070470222239492,
+   "supQuote": "The 2026 AFC Women’s Asian Cup will serve as the final qualification for the FIFA Women's World Cup 2027.",
+   "refQuote": "The Indian women's team did the unthinkable with a 2-1 win over Thailand to cement their spot in the continental showpiece after 22 years, thanks to a brace from Sangita Basfore.In its 10th edition, the 2027 FIFA Women's World Cup will be held in Brazil with 32 teams across all confederations set to fight for the coveted trophy.",
+   "read": true,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "India's road to FIFA Women's World Cup 2027 qualification: What Blue Tigresses need to do? All you need to know",
+   "url": "https://www.livemint.com/sports/football-news/indias-road-to-fifa-womens-world-cup-2027-qualification-what-blue-tigresses-need-to-do-all-you-need-to-know-11754465922828.html",
+   "date": "Wed, 04 Mar 2026 08:00:00 GMT",
+   "words": 405,
+   "maxSim": 0.6311823013744996,
+   "allSents": [
+    {
+     "text": "The Indian women's team did the unthinkable with a 2-1 win over Thailand to cement their spot in the continental showpiece after 22 years, thanks to a brace from Sangita Basfore.In its 10th edition, the 2027 FIFA Women's World Cup will be held in Brazil with 32 teams across all confederations set to fight for the coveted trophy.",
+     "entail": 0.0005235619481140185,
+     "contradict": 0.17146991216135607,
+     "sim": 0.6311823013744996
+    },
+    {
+     "text": "The 2026 AFC Women’s Asian Cup will serve as the final qualification for the FIFA Women's World Cup 2027.",
+     "entail": 0.0009474424330491731,
+     "contradict": 0.09790870669434586,
+     "sim": 0.5638397793614753
+    },
+    {
+     "text": "The 2026 AFC Women’s Asian Cup will serve as a final qualification process for FIFA Women's World Cup and penultimate stage of Asian qualification for the 2028 Summer Olympics.India have never qualified for the senior FIFA Women's World Cup but competed in FIFA U-17 Women's World Cup in 2022 as hosts.",
+     "entail": 0.00046039548753053255,
+     "contradict": 0.2359974215617393,
+     "sim": 0.5380300660685104
+    },
+    {
+     "text": "(Indian Football - X)The Indian women's football team stand a chance to qualify for its first-ever FIFA Women's World Cup in 2027 after the Blue Tigresses booked a place in the main tournament of the 2026 AFC Women’s Asian Cup.",
+     "entail": 0.00024862768074432584,
+     "contradict": 0.2806716055467421,
+     "sim": 0.5325255862743834
+    },
+    {
+     "text": "The top two teams in each group and the two best third-placed teams will advance to the quarterfinals.In case India reach the quarterfinals, at the 2026 AFC Women’s Asian Cup, but lose in the last eight stage, the Blue Tigresses will still stand a chance to qualify for the World Cup in Brazil.In such a scenario, India will have to complete in the play-ins against each other with the winners qualifying for the FIFA main event.",
+     "entail": 0.001516684608508301,
+     "contradict": 0.0535260565003324,
+     "sim": 0.45068310934033956
+    },
+    {
+     "text": "A semifinal entry for India will seal their maiden spot in theFIFA Women's World Cup 2027 in Brazil.",
+     "entail": 0.0008380295897980569,
+     "contradict": 0.17246771668576416,
+     "sim": 0.44852097415942077
+    },
+    {
+     "text": "The jubilant Indian women's football team after winning defeating Thailand in AFC Asian Cup qualifiers.",
+     "entail": 0.0003296016445731246,
+     "contradict": 0.9848643532703061,
+     "sim": 0.40227816209150036
+    }
+   ]
+  },
+  {
+   "support": 0.0005184966315874322,
+   "refute": 0.16038240649240096,
+   "stance": "neutral",
+   "quote": "World Cup winner Spain has been beaten for the first time in more than two years after losing 3-2 at home to England in the Nations League.",
+   "quoteProb": 0.19119271225179263,
+   "supQuote": "World and European champion Spain loses first match since 2024 after 3-2 home defeat to England.",
+   "refQuote": "World Cup winner Spain has been beaten for the first time in more than two years after losing 3-2 at home to England in the Nations League.",
+   "read": false,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Associated Press News",
+   "title": "World and European champion Spain loses first match since 2024 after 3-2 home defeat to England",
+   "url": "https://apnews.com/article/spain-loses-england-nations-league-unbeaten-run-cb1b88f84630029141ff612897e0fc8e",
+   "date": "Tue, 19 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5480425856337858,
+   "allSents": [
+    {
+     "text": "World and European champion Spain loses first match since 2024 after 3-2 home defeat to England.",
+     "entail": 0.0008436006349037668,
+     "contradict": 0.1592083341910335,
+     "sim": 0.5480425856337858
+    },
+    {
+     "text": "World Cup winner Spain has been beaten for the first time in more than two years after losing 3-2 at home to England in the Nations League.",
+     "entail": 0.0004954591796446846,
+     "contradict": 0.7344497131591282,
+     "sim": 0.49809631163013396
+    }
+   ]
+  },
+  {
+   "support": 0.00022914061172711804,
+   "refute": 0.0010471798695468285,
+   "stance": "neutral",
+   "quote": "All FIFA Women’s World Cup winners – Complete list.",
+   "quoteProb": 0.001396239826062438,
+   "supQuote": "All FIFA Women’s World Cup winners – Complete list.",
+   "refQuote": "All FIFA Women’s World Cup winners – Complete list.",
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Olympics",
+   "title": "All FIFA Women’s World Cup winners – Complete list",
+   "url": "https://www.olympics.com/en/news/fifa-women-world-cup-all-winners-complete-list",
+   "date": "Thu, 04 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.566856513434446,
+   "allSents": [
+    {
+     "text": "All FIFA Women’s World Cup winners – Complete list.",
+     "entail": 0.00034857654715522203,
+     "contradict": 0.00285225311443682,
+     "sim": 0.566856513434446
+    },
+    {
+     "text": "The most prestigious international football competition has wrapped up in Australia and New Zealand with Spain winning their first ever world title.",
+     "entail": 0.0005021049031473458,
+     "contradict": 0.006672618599166365,
+     "sim": 0.38312424363865716
+    }
+   ]
+  },
+  {
+   "support": 0.00007525720368913087,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Spain: Opponent Profile, Recent Form & History.",
+   "quoteProb": 0.0001003429382521745,
+   "supQuote": "Spain: Opponent Profile, Recent Form & History.",
+   "refQuote": "Spain: Opponent Profile, Recent Form & History.",
+   "read": false,
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "US Soccer",
+   "title": "USWNT vs. Spain: Opponent Profile, Recent Form & History",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM19SRURQWnN0dWxvUDhjZmlCbUVVdjVSbUpPX2gzZXBiN19jejNvS2Jucm1vYXpPQ3JIa1o4OUxSU3BZeTd4aEIweHVOeHZsRzFSSlBOdTRSVWJadFVZWVB4SFlyc1luMXQtc09RUFpyNlBOeUI2RjhGc3VYM2dDOUtqVDB5dE9WZm1KZUJWWFBNdS1oTXBtX1JGdTJtemtP?oc=5",
+   "date": "Tue, 06 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3739307656036088,
+   "allSents": [
+    {
+     "text": "Spain: Opponent Profile, Recent Form & History.",
+     "entail": 0.0004750394250826852,
+     "contradict": 0.23068851930953702,
+     "sim": 0.3739307656036088
+    }
+   ]
+  },
+  {
+   "support": 0.0000699137130772074,
+   "refute": 0.06555187123296713,
+   "stance": "neutral",
+   "quote": "Threats to pull out of hosting World Cup 2030 have headlined Spain’s general election - The Athletic.",
+   "quoteProb": 0.0874024949772895,
+   "supQuote": "Threats to pull out of hosting World Cup 2030 have headlined Spain’s general election - The Athletic.",
+   "refQuote": "Threats to pull out of hosting World Cup 2030 have headlined Spain’s general election - The Athletic.",
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Threats to pull out of hosting World Cup 2030 have headlined Spain’s general election - The Athletic",
+   "url": "https://www.nytimes.com/athletic/7814416/2026/11/28/spain-election-world-cup-2030-fifa/",
+   "date": "Sat, 28 Nov 2026 05:28:33 GMT",
+   "words": 0,
+   "maxSim": 0.5100050787708401,
+   "allSents": [
+    {
+     "text": "Threats to pull out of hosting World Cup 2030 have headlined Spain’s general election - The Athletic.",
+     "entail": 0.0001553600495140044,
+     "contradict": 0.29132521021338026,
+     "sim": 0.5100050787708401
+    }
+   ]
+  },
+  {
+   "support": 0.00016283457530347206,
+   "refute": 0.01204164368642942,
+   "stance": "neutral",
+   "quote": "Spain vs England in women's World Cup qualifiers: Kick-off time, how to watch, stats, team news.",
+   "quoteProb": 0.016055524915239226,
+   "supQuote": "Spain vs England in women's World Cup qualifiers: Kick-off time, how to watch, stats, team news.",
+   "refQuote": "Spain vs England in women's World Cup qualifiers: Kick-off time, how to watch, stats, team news.",
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "Spain vs England in women's World Cup qualifiers: Kick-off time, how to watch, stats, team news",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGNqcHhfQkd3X3pfV29XN0FvVDE0dm02RE5wUHJjYWxPdGk3ZTkwb3Y5WktHbTVUVERiZ2U2REM5QVU1RzM1cGxTNUM0T21hRjRoVG8yeXBBckNUSlRFMVFaS2wzZDgzWGJvc2k1VlVsRGwwZ0dhc1BCQ0R3WVBLUzJ0amh1UHd6MDFaODRrMHlSYUUzV3RzeVdzT1dCVFpJUmVqS0k2emp1NERsUnhGWmZqdjN5NlhxMTRZU085R0pFdUxs?oc=5",
+   "date": "Fri, 05 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5720124571618033,
+   "allSents": [
+    {
+     "text": "Spain vs England in women's World Cup qualifiers: Kick-off time, how to watch, stats, team news.",
+     "entail": 0.00027936025161433037,
+     "contradict": 0.03168593919539685,
+     "sim": 0.5720124571618033
+    }
+   ]
+  },
+  {
+   "support": 0.0003071300448972028,
+   "refute": 0.1707331603643568,
+   "stance": "neutral",
+   "quote": "U.S U-17 Women's National Team Downs Spain, 2-1, in Round of 16 at 2026 FIFA U-17 Women's World Cup and Will Face Korea DPR in Quarterfinals.",
+   "quoteProb": 0.22764421381914238,
+   "supQuote": "U.S U-17 Women's National Team Downs Spain, 2-1, in Round of 16 at 2026 FIFA U-17 Women's World Cup and Will Face Korea DPR in Quarterfinals.",
+   "refQuote": "U.S U-17 Women's National Team Downs Spain, 2-1, in Round of 16 at 2026 FIFA U-17 Women's World Cup and Will Face Korea DPR in Quarterfinals.",
+   "read": false,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "US Soccer",
+   "title": "U.S U-17 Women's National Team Downs Spain, 2-1, in Round of 16 at 2026 FIFA U-17 Women's World Cup and Will Face Korea DPR in Quarterfinals",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSVozZkJua09vbnZ3cE9adkpVV0tQc2JsdUFuc2Q4cDliZkF3YXNYbkVTcWFrQjlGZzlPV0xKYmVuRDBkWGJhcmZMVHNFTzNQNHZwdTU4NUlPLWh5NFg4WE9TMU11TldJVVc3Y2Z3Q1FsUWlWV3R0VGVQU0p1bnVSWlNoamM0dnZLQUNNR3dubmtsTU11b1BlbXhrVk5OXzFmUUVfa1NpeGZqZTA0elhuUQ?oc=5",
+   "date": "Thu, 29 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6494157746883774,
+   "allSents": [
+    {
+     "text": "U.S U-17 Women's National Team Downs Spain, 2-1, in Round of 16 at 2026 FIFA U-17 Women's World Cup and Will Face Korea DPR in Quarterfinals.",
+     "entail": 0.0004101914242801036,
+     "contradict": 0.297683383971776,
+     "sim": 0.6494157746883774
+    }
+   ]
+  },
+  {
+   "support": 0.0007175557941026399,
+   "refute": 0.0021551457095801163,
+   "stance": "neutral",
+   "quote": "One year out from 2027 Women's World Cup: Power Ranking, burning questions, 10 top U23 prospects.",
+   "quoteProb": 0.002624471911664292,
+   "supQuote": "One year out from 2027 Women's World Cup: Power Ranking, burning questions, 10 top U23 prospects.",
+   "refQuote": "One year out from 2027 Women's World Cup: Power Ranking, burning questions, 10 top U23 prospects.",
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "One year out from 2027 Women's World Cup: Power Ranking, burning questions, 10 top U23 prospects",
+   "url": "https://www.espn.in/football/story/_/id/49151564/one-year-2027-women-world-cup-power-ranking-burning-questions-10-top-u23-prospects",
+   "date": "Wed, 24 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7259506054159188,
+   "allSents": [
+    {
+     "text": "Spain won the 2023 World Cup and are favorites to defend their title.",
+     "entail": 0.0006709813469871651,
+     "contradict": 0.00074716710332759,
+     "sim": 0.7259506054159188
+    },
+    {
+     "text": "One year out from 2027 Women's World Cup: Power Ranking, burning questions, 10 top U23 prospects.",
+     "entail": 0.001405220896769776,
+     "contradict": 0.012579503963648242,
+     "sim": 0.4825892384766932
+    },
+    {
+     "text": "With the men's edition of the FIFA World Cup underway, we are now a ...",
+     "entail": 0.0003783601004271227,
+     "contradict": 0.989802274941783,
+     "sim": 0.3771241850130343
+    }
+   ]
+  },
+  {
+   "support": 0.0005054017731154403,
+   "refute": 0.024328645872920412,
+   "stance": "neutral",
+   "quote": "Women's National Team Will Face World No.",
+   "quoteProb": 0.032438194497227214,
+   "supQuote": "Women's National Team Will Face World No.",
+   "refQuote": "Women's National Team Will Face World No.",
+   "read": false,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "US Soccer",
+   "title": "U.S. Women's National Team Will Face World No. 1 Spain in Two October Matches",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY0NvMG44U2Q3a21hSXpWWmdITGZzNHYtX3IwYlJMdFNXQkhucFhyOE5uenExOFAwNUU1d3FqTDBRa2ozVkp5VUtmMFhCdnV6bmg3TDJSMnl6TmtlTGhOaWpPOFhpbEZOTU1tZGJXMzBUbFVyeXg4TGhCbzIzNm5ib2I0RGtPTVp3bDEyaEpCNUMwRVh0ZnlqY1dzdDV3QWo3QTVNWTQwZFlPaUNIQnhBcFdYNUs5T3J4M0RnaA?oc=5",
+   "date": "Mon, 13 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4372369110556734,
+   "allSents": [
+    {
+     "text": "Women's National Team Will Face World No.",
+     "entail": 0.0017185912956866657,
+     "contradict": 0.5645708977517239,
+     "sim": 0.4372369110556734
+    }
+   ]
+  },
+  {
+   "support": 0.006127957832963576,
+   "refute": 0.24566781009194555,
+   "stance": "neutral",
+   "quote": "The triumph follows the historic success of the senior women's team, who lifted the 2023 Women's World Cup after a memorable victory against England.",
+   "quoteProb": 0.24575202300169977,
+   "supQuote": "The triumph follows the historic success of the senior women's team, who lifted the 2023 Women's World Cup after a memorable victory against England.",
+   "refQuote": "The triumph follows the historic success of the senior women's team, who lifted the 2023 Women's World Cup after a memorable victory against England.",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Spain continue global football dominance with penalty shoot-out win against North Korea in U-20 World Cup final",
+   "url": "https://www.goal.com/en-us/lists/spain-continue-global-football-dominance-penalty-shoot-out-win-against-north-korea-u-20-world-cup-final/blt226a8599e0852058",
+   "date": "Sun, 27 Sep 2026 13:38:00 GMT",
+   "words": 389,
+   "maxSim": 0.6260301071488692,
+   "allSents": [
+    {
+     "text": "This triumph cements Spain's absolute dominance in global football, adding to the recent unprecedented successes of their senior men's and women's teams.Match action and shoot-out dramaSpain have successfully claimed their second U-20 Women's World Cup title after an exhausting battle against North Korea today.",
+     "entail": 0.0010884432235351562,
+     "contradict": 0.10066826290629488,
+     "sim": 0.6260301071488692
+    },
+    {
+     "text": "The triumph follows the historic success of the senior women's team, who lifted the 2023 Women's World Cup after a memorable victory against England.",
+     "entail": 0.008866528184283594,
+     "contradict": 0.39905016316322756,
+     "sim": 0.6047527296219979
+    },
+    {
+     "text": "Looking ahead, global attention will soon turn to the senior stage and the FIFA Women's World Cup 2027™, where Brazil will proudly host the 10th edition of the tournament.",
+     "entail": 0.0008834880626156687,
+     "contradict": 0.024178617127346456,
+     "sim": 0.5552456107062371
+    },
+    {
+     "text": "Sep 27, 2026 15:29-04:00Spain have been crowned champions of the U-20 Women's World Cup following a tense penalty shoot-out victory over North Korea.",
+     "entail": 0.0018708107615517798,
+     "contradict": 0.296108756639075,
+     "sim": 0.5527486887366356
+    },
+    {
+     "text": "Spain continue global football dominance with penalty shoot-out win against North Korea in U-20 World Cup final",
+     "entail": 0.0008887878628299245,
+     "contradict": 0.8305670841138687,
+     "sim": 0.5086437144175474
+    },
+    {
+     "text": "Spain have firmly established themselves as the undisputed powerhouse, simultaneously holding global titles across both genders.ENJOYED THIS STORY?Add GOAL.com as a preferred source on Google to see more of our reportingFollow GOAL on GoogleWhat next for the champions?Following this historic triumph, the young Spanish champions will return home to celebrate.",
+     "entail": 0.0008562727910375643,
+     "contradict": 0.0015262896985786345,
+     "sim": 0.49133186277230906
+    },
+    {
+     "text": "North Korea, who secured the U-17 World Cup title against the Netherlands in 2025 with a dominant 3-0 victory, were ultimately unable to replicate that tournament-winning magic on this occasion.Breaking down a resilient defenceThroughout the 120 minutes, Spain dominated possession and continuously pressed the opposition, but they struggled to break down a resilient North Korean defence.",
+     "entail": 0.0016801928487886898,
+     "contradict": 0.008627463360661915,
+     "sim": 0.46076311120748575
+    }
+   ]
+  },
+  {
+   "support": 0.00015314064226041324,
+   "refute": 0.06160214923008579,
+   "stance": "neutral",
+   "quote": "Italy and Spain took different paths to the 2026 Davis Cup final, but now two of the most accomplished countries in men's tennis over the past few years will face off in the 2026 Davis Cup final.",
+   "quoteProb": 0.08213619897344772,
+   "supQuote": "Italy and Spain took different paths to the 2026 Davis Cup final, but now two of the most accomplished countries in men's tennis over the past few years will face off in the 2026 Davis Cup final.",
+   "refQuote": "Italy and Spain took different paths to the 2026 Davis Cup final, but now two of the most accomplished countries in men's tennis over the past few years will face off in the 2026 Davis Cup final.",
+   "read": false,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Yahoo! Sports",
+   "title": "Has Spain won the World Cup? History of La Roja's all-time record at FIFA tournament",
+   "url": "https://sports.yahoo.com/articles/spain-won-world-cup-la-093001743.html?ref=hyperfast",
+   "date": "Mon, 13 Jul 2026 04:55:00 GMT",
+   "words": 0,
+   "maxSim": 0.5035287791054907,
+   "allSents": [
+    {
+     "text": "Italy and Spain took different paths to the 2026 Davis Cup final, but now two of the most accomplished countries in men's tennis over the past few years will face off in the 2026 Davis Cup final.",
+     "entail": 0.00035113281457762924,
+     "contradict": 0.2949984419252044,
+     "sim": 0.5035287791054907
+    }
+   ]
+  },
+  {
+   "support": 0.0005427855999344347,
+   "refute": 0.2164243042046431,
+   "stance": "neutral",
+   "quote": "This is the second World Cup win for Spain after the first one in 2010 Jul 19, 2026 at 7:32 pm ET • 1 min read Getty Images Spain are the FIFA 2026 World Cup champions, winning 1-0 against Lionel Messi's Argentina after extra time. in the final played at the MetLife stadium.",
+   "quoteProb": 0.21777999283044874,
+   "supQuote": "Managed by Luis de la Fuente, La Roja captured their second World Cup title, adding to their historic triumph in 2010.",
+   "refQuote": "This is the second World Cup win for Spain after the first one in 2010 Jul 19, 2026 at 7:32 pm ET • 1 min read Getty Images Spain are the FIFA 2026 World Cup champions, winning 1-0 against Lionel Messi's Argentina after extra time. in the final played at the MetLife stadium.",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "CBSSports.com",
+   "title": "Spain defeat Argentina, win 2026 FIFA World Cup: Lionel Messi's side falls to Ferran Torres extra time goal",
+   "url": "https://www.cbssports.com/soccer/news/argentina-spain-world-cup-2026-final-live-updates-score-result/live/",
+   "date": "Sun, 19 Jul 2026 15:01:00 GMT",
+   "words": 1320,
+   "maxSim": 0.674758144532881,
+   "allSents": [
+    {
+     "text": "This is the second World Cup win for Spain after the first one in 2010 Jul 19, 2026 at 7:32 pm ET • 1 min read Getty Images Spain are the FIFA 2026 World Cup champions, winning 1-0 against Lionel Messi's Argentina after extra time. in the final played at the MetLife stadium.",
+     "entail": 0.0003951990399214476,
+     "contradict": 0.25645499172923253,
+     "sim": 0.674758144532881
+    },
+    {
+     "text": "Spain defeat Argentina, win 2026 FIFA World Cup: Lionel Messi's side falls to Ferran Torres extra time goal",
+     "entail": 0.0003308003505387234,
+     "contradict": 0.29823015321649965,
+     "sim": 0.6336174723148122
+    },
+    {
+     "text": "Will it be the second ever World Cup win for Spain or a back to back win for Lionel Messi's Argentina?",
+     "entail": 0.000861340521370867,
+     "contradict": 0.05819323919044355,
+     "sim": 0.4959575470332778
+    },
+    {
+     "text": "Both players had come off the bench earlier in the final, combining to deliver the moment that secured Spain's 2026 World Cup triumph.",
+     "entail": 0.0008217987504396229,
+     "contradict": 0.2748796188903937,
+     "sim": 0.4377357692716543
+    },
+    {
+     "text": "Managed by Luis de la Fuente, La Roja captured their second World Cup title, adding to their historic triumph in 2010.",
+     "entail": 0.0018125668647758137,
+     "contradict": 0.0342924742717058,
+     "sim": 0.4143093785972932
+    },
+    {
+     "text": "Together, they take part in the post-match trophy ceremony, presenting the players with their medals before handing the FIFA World Cup trophy to the Spanish captain.",
+     "entail": 0.0008611711500944668,
+     "contradict": 0.005619346930867647,
+     "sim": 0.39818309975304367
+    },
+    {
+     "text": "Spain dominated the game, both before and after the red card but couldn't find the breakthrough until the 106th minute, right after the start of the second half of extra time.",
+     "entail": 0.0003435298208305613,
+     "contradict": 0.010822043842166569,
+     "sim": 0.3967865001895057
+    }
+   ]
+  },
+  {
+   "support": 0.0004875864426987849,
+   "refute": 0.5758622942286403,
+   "stance": "refutes",
+   "quote": "Spain just won the FIFA World Cup over Argentina in epic fashion … needing every minute and then some to clinch a 1-0 win and spoil what was very likely Lionel Messi's last match in the tournament.",
+   "quoteProb": 0.6870670888328881,
+   "supQuote": "Spain Wins 2026 FIFA World Cup, Denying Argentina Back-to-Back Titles",
+   "refQuote": "Spain just won the FIFA World Cup over Argentina in epic fashion … needing every minute and then some to clinch a 1-0 win and spoil what was very likely Lionel Messi's last match in the tournament.",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TMZ",
+   "title": "Spain Wins 2026 FIFA World Cup, Denying Argentina Back-to-Back Titles",
+   "url": "https://www.tmz.com/2026/07/19/spain-beats-argentina-world-cup/",
+   "date": "Sun, 19 Jul 2026 15:13:00 GMT",
+   "words": 538,
+   "maxSim": 0.6779859424603152,
+   "allSents": [
+    {
+     "text": "Spain Wins 2026 FIFA World Cup, Denying Argentina Back-to-Back Titles",
+     "entail": 0.0004955348710031119,
+     "contradict": 0.2816989655781274,
+     "sim": 0.6779859424603152
+    },
+    {
+     "text": "Spain just won the FIFA World Cup over Argentina in epic fashion … needing every minute and then some to clinch a 1-0 win and spoil what was very likely Lionel Messi's last match in the tournament.",
+     "entail": 0.00042553761190086995,
+     "contradict": 0.920348110028793,
+     "sim": 0.6439588742605425
+    },
+    {
+     "text": "Spain last won the World Cup in 2010, the country’s sole victory in the tournament until Sunday.",
+     "entail": 0.00019616702128665586,
+     "contradict": 0.2864153228276663,
+     "sim": 0.593416098462296
+    },
+    {
+     "text": "Argentina has won three, including 2022 … but it certainly would have loved to have this one too, as Messi is 39 years old -- meaning this was likely his last World Cup match.",
+     "entail": 0.0008075731972841853,
+     "contradict": 0.2424248114738328,
+     "sim": 0.5009841408442813
+    },
+    {
+     "text": "Argentina couldn’t answer … and Spain won it all 1-0.",
+     "entail": 0.00037056208015213044,
+     "contradict": 0.002864779003504258,
+     "sim": 0.4793223371531903
+    },
+    {
+     "text": "Spain THOUGHT it finally broke through with a goal shortly into the first extra period, but it didn’t count.",
+     "entail": 0.0002927389667345244,
+     "contradict": 0.017843665839126638,
+     "sim": 0.3893749398220384
+    },
+    {
+     "text": "After Madonna, BTS, Justin Bieber and Shakira did their thing during halftime, the game picked right back up where it left off … with Spain knocking on Argentina’s door yet again to no avail.",
+     "entail": 0.0005563068044421483,
+     "contradict": 0.7687349880431681,
+     "sim": 0.38310354569504745
+    }
+   ]
+  },
+  {
+   "support": 0,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "",
+   "quoteProb": 0,
+   "supQuote": "",
+   "refQuote": "",
+   "read": false,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Netflix",
+   "title": "Who’s Qualified for the FIFA Women’s World Cup 2027? See Every Team So Far",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYklWTFJFWDZuM01JN3RnOUxNaUVYRENuRzR5X0l4THBIa1JZV2tlOWlIc0xKbjdPSkdTWE5WeHowb2Ntb2lLT2xkdVUwcXdwXzFhdlhRSnhHcmtVUThvdkdMb1k0OC1kNFRpMER1M1BqWXpUa3ppQ1lONzR2VFF5V1gzNHlTWkdh?oc=5",
+   "date": "Fri, 27 Nov 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6365579347967942,
+   "allSents": [
+    {
+     "text": "Who’s Qualified for the FIFA Women’s World Cup 2027?",
+     "entail": 0.0018166254759412327,
+     "contradict": 0.07672700081325025,
+     "sim": 0.6365579347967942
+    }
+   ]
+  },
+  {
+   "support": 0.0026062101612970004,
+   "refute": 0.32811456230447356,
+   "stance": "neutral",
+   "quote": "Infantino watches as Spain wins Women's Under-20 World Cup in penalty shootout with North Korea",
+   "quoteProb": 0.43399268862425,
+   "supQuote": "It’s the second Women’s Under-20 World Cup title for Spain after winning in 2022.Despite the shootout loss, North Korea became the first team not to concede a single goal at a Women’s Under-20 World Cup.FIFA President Gianni Infantino poses for photos with volunteers after the Women's U20 World Cup final soccer match between Spain and North Korea in Lodz, Poland, Sunday, Sept.",
+   "refQuote": "Infantino watches as Spain wins Women's Under-20 World Cup in penalty shootout with North Korea",
+   "read": true,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Newsday",
+   "title": "Infantino watches as Spain wins Women's Under-20 World Cup in penalty shootout with North Korea",
+   "url": "https://www.newsday.com/sports/soccer/spain-infantino-womens-u20-world-cup-f86152",
+   "date": "Mon, 28 Sep 2026 07:00:00 GMT",
+   "words": 230,
+   "maxSim": 0.6838897263745272,
+   "allSents": [
+    {
+     "text": "It’s the second Women’s Under-20 World Cup title for Spain after winning in 2022.Despite the shootout loss, North Korea became the first team not to concede a single goal at a Women’s Under-20 World Cup.FIFA President Gianni Infantino poses for photos with volunteers after the Women's U20 World Cup final soccer match between Spain and North Korea in Lodz, Poland, Sunday, Sept.",
+     "entail": 0.0031082492905341644,
+     "contradict": 0.011914275886136753,
+     "sim": 0.6838897263745272
+    },
+    {
+     "text": "“We’ve dreamed of being here and lifting this long-awaited trophy since we were little.”Spain’s senior women’s and men’s teams are also the current holders of their respective World Cup titles.",
+     "entail": 0.0004481465165165285,
+     "contradict": 0.004273522266236201,
+     "sim": 0.6077699010635969
+    },
+    {
+     "text": "Infantino watches as Spain wins Women's Under-20 World Cup in penalty shootout with North Korea",
+     "entail": 0.001518451111593268,
+     "contradict": 0.9747590218378441,
+     "sim": 0.5535692244651356
+    }
+   ]
+  },
+  {
+   "support": 0.0002392332092701562,
+   "refute": 0.00021013913511507264,
+   "stance": "neutral",
+   "quote": "Most Impressive Team Streaks Of The 21st Century: Where Does 2024-26 Spain Rank?.",
+   "quoteProb": 0.0003189776123602083,
+   "supQuote": "Most Impressive Team Streaks Of The 21st Century: Where Does 2024-26 Spain Rank?.",
+   "refQuote": "Most Impressive Team Streaks Of The 21st Century: Where Does 2024-26 Spain Rank?.",
+   "read": false,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "FOX Sports",
+   "title": "Most Impressive Team Streaks Of The 21st Century: Where Does 2024-26 Spain Rank?",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcWRDTnVMM0tmZXd4bkRvWTlsWGMxS3JHVFdfc1dIZ1pWdXllMEtrWWU0OEpJM1lhTjhKZ3VCUmZIT24tUGM4OFNzS1ZhM0ZCSmRSMzRWV2Z0alZ0Z3JtR05OdTg0SW03azFucTF6bmh4azFuMi16OTRFdGlJTUFxVlU5UndQNHBwdi1Xc09UeWpOQjlyeUNrLWlxZDBLTnhyUWY5VktDY9IBpwFBVV95cUxQSEU0cHVLWHFUd0h1LWdlZ1d4eFFsbHFQWHF0RkV3NnFMQVUzMk1NclRMWlRxd2FIOEdwUnlnQk1DYWdUZEgwLTJYNlJpNW1zZ1V4WE94ZFNSd044LXRjbHhvc2pFbUpGdUJWZ3hwOFM5VzUyRzRsUG9aTTlyaU13NVBlOWFvMTdoaE5qbDRlT0U2VS1xZF9iakE1WnY2MUMwZXFVbVowSQ?oc=5",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4487889856522673,
+   "allSents": [
+    {
+     "text": "Most Impressive Team Streaks Of The 21st Century: Where Does 2024-26 Spain Rank?.",
+     "entail": 0.0007503389033580096,
+     "contradict": 0.0029197157225790992,
+     "sim": 0.4487889856522673
+    }
+   ]
+  },
+  {
+   "support": 0.000307877177923839,
+   "refute": 0.21300848340503678,
+   "stance": "neutral",
+   "quote": "A MARTÍNEZ, HOST:The FIFA Women's World Cup is less than a year away.",
+   "quoteProb": 0.26457070708795555,
+   "supQuote": "USA prepares for Women's World Cup with matches against top team Spain",
+   "refQuote": "A MARTÍNEZ, HOST:The FIFA Women's World Cup is less than a year away.",
+   "read": true,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "WLRN",
+   "title": "USA prepares for Women's World Cup with matches against top team Spain",
+   "url": "https://www.wlrn.org/npr-breaking-news/2026-10-13/usa-prepares-for-womens-world-cup-with-matches-against-top-team-spain",
+   "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+   "words": 770,
+   "maxSim": 0.5594462395621326,
+   "allSents": [
+    {
+     "text": "USA prepares for Women's World Cup with matches against top team Spain",
+     "entail": 0.00044676320498751473,
+     "contradict": 0.12547160656195583,
+     "sim": 0.5594462395621326
+    },
+    {
+     "text": "A MARTÍNEZ, HOST:The FIFA Women's World Cup is less than a year away.",
+     "entail": 0.0004120501978838368,
+     "contradict": 0.966202732754673,
+     "sim": 0.502147575695731
+    },
+    {
+     "text": "Qualification for the Women's World Cup begins later this fall.Becky Sullivan, NPR News.(SOUNDBITE OF MUSIC) Transcript provided by NPR, Copyright NPR.NPR transcripts are created on a rush deadline by an NPR contractor.",
+     "entail": 0.000388572871581674,
+     "contradict": 0.07432822287664033,
+     "sim": 0.4381608708509517
+    },
+    {
+     "text": "At the last Women's World Cup, three years ago, the Americans were seriously humbled when they were knocked out before the quarterfinals.",
+     "entail": 0.00041133304255352803,
+     "contradict": 0.8772028384882651,
+     "sim": 0.426153626562448
+    }
+   ]
+  },
+  {
+   "support": 0.00045716913823802324,
+   "refute": 0.030650390359557248,
+   "stance": "neutral",
+   "quote": "Spain can claim global football dominance with unprecedented men’s and women’s World Cup double - The Athletic.",
+   "quoteProb": 0.04086718714607633,
+   "supQuote": "Spain can claim global football dominance with unprecedented men’s and women’s World Cup double - The Athletic.",
+   "refQuote": "Spain can claim global football dominance with unprecedented men’s and women’s World Cup double - The Athletic.",
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "Spain can claim global football dominance with unprecedented men’s and women’s World Cup double - The Athletic",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUZCV0FaNWc0UkxoZ2hSVW5DMUtQMkZtWHNTWDRuUmhQSXNlX2YxTExJUHZxS04zdXFMQTBoejQ2ZXN5REwzSmxZTTNDUnU2bVp0Wk9kMy1UbDRLQjVtWDlsYWx1bnJqNUoyTGlOZzgtZXZ2Z2hWX2kzbVNJUlVzVUx5UnpzZVR6MUw5ZnNnUTRDZHEzYzlXMEt6WDE4YW4zSHVjN2pGUU5TTm5tSEc5VjR6TQ?oc=5",
+   "date": "Tue, 21 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6177136212498102,
+   "allSents": [
+    {
+     "text": "Spain can claim global football dominance with unprecedented men’s and women’s World Cup double - The Athletic.",
+     "entail": 0.0006715028364385503,
+     "contradict": 0.06200966866279915,
+     "sim": 0.6177136212498102
+    }
+   ]
+  },
+  {
+   "support": 0.00006427041291687186,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "No longer the underdogs, Spain are proven winners going toe-to-toe with the USWNT.",
+   "quoteProb": 0.00008569388388916247,
+   "supQuote": "No longer the underdogs, Spain are proven winners going toe-to-toe with the USWNT.",
+   "refQuote": "No longer the underdogs, Spain are proven winners going toe-to-toe with the USWNT.",
+   "read": false,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "No longer the underdogs, Spain are proven winners going toe-to-toe with the USWNT",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdW9yOUwxc3BmZUp4UmZYUXZTREJoZzdWNi14YlVhNDYybFpiNGZpUjlWSEdyMUxBa2RtOEJ5aFBWcXBTeFdjSU9SQTcyMGtfcXMtX1p6R09NdXgzYVZTWE5fR2tDOFRsb1hZVExibk1tdGFHRkNXdlhRc0p5bTlyQlF3V193LU9jaUNwQnhCd0JmTHpVNlN4OG9n?oc=5",
+   "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37778105215757907,
+   "allSents": [
+    {
+     "text": "No longer the underdogs, Spain are proven winners going toe-to-toe with the USWNT.",
+     "entail": 0.0003856062437988546,
+     "contradict": 0.0027823493859506984,
+     "sim": 0.37778105215757907
+    }
+   ]
+  },
+  {
+   "support": 0.00011967960887152143,
+   "refute": 0.1959801252714295,
+   "stance": "neutral",
+   "quote": "5 reasons the USWNT will or won't be in the Women's World Cup final in one year.",
+   "quoteProb": 0.2613068336952393,
+   "supQuote": "5 reasons the USWNT will or won't be in the Women's World Cup final in one year.",
+   "refQuote": "5 reasons the USWNT will or won't be in the Women's World Cup final in one year.",
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "5 reasons the USWNT will or won't be in the Women's World Cup final in one year",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbnZzOFl4V3BCYUFtcV9IWS0wbmVCX0hrTGRMdm1IMlc1TkJYRmZpbG1RUVg3ekJmOTB0THloaTQ2RlN5RUFnekhUZjJwNlpqdmNGU3dUOV9UUkdKRHhLclpvQ0hmWUtwdk56djJneUxRUEUwa2NIVmpsRUxtbWFKQmZWeG90TVNRbzVMUGJPcjJiVXQ4ZGxhakhscENNdw?oc=5",
+   "date": "Fri, 24 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49905898855225816,
+   "allSents": [
+    {
+     "text": "5 reasons the USWNT will or won't be in the Women's World Cup final in one year.",
+     "entail": 0.00028057253051590343,
+     "contradict": 0.9915640402704425,
+     "sim": 0.49905898855225816
+    }
+   ]
+  },
+  {
+   "support": 0.0004823989428189842,
+   "refute": 0.01753828623211049,
+   "stance": "neutral",
+   "quote": "USWNT's 2-2 draw with Spain maps the work that's ahead of the 2027 World Cup for hungry USA soccer",
+   "quoteProb": 0.022247372907042328,
+   "supQuote": "USWNT's 2-2 draw with Spain maps the work that's ahead of the 2027 World Cup for hungry USA soccer",
+   "refQuote": "USWNT's 2-2 draw with Spain maps the work that's ahead of the 2027 World Cup for hungry USA soccer",
+   "read": true,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "CBSSports.com",
+   "title": "USWNT's 2-2 draw with Spain maps the work that's ahead of the 2027 World Cup for hungry USA soccer",
+   "url": "https://www.cbssports.com/soccer/news/uswnts-2-2-draw-with-spain-maps-work-ahead-of-the-2027-world-cup/",
+   "date": "Thu, 08 Oct 2026 07:00:00 GMT",
+   "words": 1006,
+   "maxSim": 0.47996900424890343,
+   "allSents": [
+    {
+     "text": "Spain are the team to beat, as no matter who Sonia Bermudez puts in the lineup, Spain will be compact in defense and pull you out of position to finish their own chances.",
+     "entail": 0.0004913284932636353,
+     "contradict": 0.01343848717688883,
+     "sim": 0.47996900424890343
+    },
+    {
+     "text": "USWNT's 2-2 draw with Spain maps the work that's ahead of the 2027 World Cup for hungry USA soccer",
+     "entail": 0.0012359645865912946,
+     "contradict": 0.2402719943505391,
+     "sim": 0.4477777353542732
+    },
+    {
+     "text": "The Americans proved that they can compete with the best team in the world, but there is work to do Oct 13, 2026 at 10:50 pm ET • 4 min read CHESTER, Pa. - From the moment the first ball was kicked, it felt like a game with high stakes between the United States and Spain as titans of the game clashed.",
+     "entail": 0.000896613915311555,
+     "contradict": 0.04629058148288962,
+     "sim": 0.44210617860941626
+    }
+   ]
+  },
+  {
+   "support": 0.008907144072935644,
+   "refute": 0.7787118174515179,
+   "stance": "refutes",
+   "quote": "Year Winner Runner-up 2023 Spain England 2019 USA Netherlands 2015 USA Japan 2011 Japan USA 2007 Germany Brazil 2003 Germany Sweden 1999 USA China 1995 Norway Germany 1991 USA Norway FIFA Women's World Cup trends Home advantage hasn't guaranteed a title: The USA in 1999 is the only host to win the Women's World Cup in nine editions.",
+   "quoteProb": 0.9604128784626422,
+   "supQuote": "Add us as a preferred source on your Google account Favorites to win the 2027 Women's World Cup Spain (28.9%) Spain has earned its place at the top.",
+   "refQuote": "Year Winner Runner-up 2023 Spain England 2019 USA Netherlands 2015 USA Japan 2011 Japan USA 2007 Germany Brazil 2003 Germany Sweden 1999 USA China 1995 Norway Germany 1991 USA Norway FIFA Women's World Cup trends Home advantage hasn't guaranteed a title: The USA in 1999 is the only host to win the Women's World Cup in nine editions.",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Covers.com",
+   "title": "2027 Women's World Cup Odds: Spain Favored Over USA Ahead of Draw",
+   "url": "https://www.covers.com/soccer/womens-world-cup-odds",
+   "date": "Wed, 22 Jul 2026 07:00:00 GMT",
+   "words": 1891,
+   "maxSim": 0.7720573041607979,
+   "allSents": [
+    {
+     "text": "Year Winner Runner-up 2023 Spain England 2019 USA Netherlands 2015 USA Japan 2011 Japan USA 2007 Germany Brazil 2003 Germany Sweden 1999 USA China 1995 Norway Germany 1991 USA Norway FIFA Women's World Cup trends Home advantage hasn't guaranteed a title: The USA in 1999 is the only host to win the Women's World Cup in nine editions.",
+     "entail": 0.0038112453945367245,
+     "contradict": 0.9604128784626422,
+     "sim": 0.7720573041607979
+    },
+    {
+     "text": "Add us as a preferred source on your Google account Favorites to win the 2027 Women's World Cup Spain (28.9%) Spain has earned its place at the top.",
+     "entail": 0.010246278757539593,
+     "contradict": 0.016816502394891783,
+     "sim": 0.7110646688903892
+    },
+    {
+     "text": "2027 Women's World Cup Odds: Spain Favored Over USA Ahead of Draw",
+     "entail": 0.004889740019123796,
+     "contradict": 0.26417336603540204,
+     "sim": 0.6852901440338672
+    },
+    {
+     "text": "Spain has the personnel to become just the third nation to win consecutive Women's World Cups.",
+     "entail": 0.0003746793952293756,
+     "contradict": 0.002561678283676947,
+     "sim": 0.6477403663794119
+    },
+    {
+     "text": "Spain is the reigning champion after beating England in the 2023 final.",
+     "entail": 0.0008138523826863393,
+     "contradict": 0.0021635412943543987,
+     "sim": 0.6215187001098441
+    },
+    {
+     "text": "Past FIFA Women's World Cup winners Five nations have won the Women's World Cup since the inaugural tournament in 1991.",
+     "entail": 0.0007675624557878722,
+     "contradict": 0.21110587476187342,
+     "sim": 0.5976259643776108
+    },
+    {
+     "text": "2027 Women's World Cup odds FAQ Who is favored to win the 2027 Women's World Cup?",
+     "entail": 0.002070725641249791,
+     "contradict": 0.15014879291340913,
+     "sim": 0.5824007349414528
+    }
+   ]
+  },
+  {
+   "support": 0.000381050589044518,
+   "refute": 0.18425883234311724,
+   "stance": "neutral",
+   "quote": "Who's made the final of the 2026 FIFA U-20 Women's World Cup?.",
+   "quoteProb": 0.22417750599059783,
+   "supQuote": "Who's made the final of the 2026 FIFA U-20 Women's World Cup?.",
+   "refQuote": "Who's made the final of the 2026 FIFA U-20 Women's World Cup?.",
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "DAZN",
+   "title": "Who's made the final of the 2026 FIFA U-20 Women's World Cup?",
+   "url": "https://www.dazn.com/en-US/news/soccer/fifa-womens-u20-world-cup-spain-north-korea/1f56hry2g0py4153bqnllc1544",
+   "date": "Fri, 25 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6464191911398247,
+   "allSents": [
+    {
+     "text": "Who's made the final of the 2026 FIFA U-20 Women's World Cup?.",
+     "entail": 0.00045090799231486766,
+     "contradict": 0.2970298209202913,
+     "sim": 0.6464191911398247
+    },
+    {
+     "text": "Following a month of international action in Poland, the field has been whittled down from 24 to two, with the final of the 2026 FIFA U-20 Women's World Cup now set.",
+     "entail": 0.0003188589457514202,
+     "contradict": 0.23197766450279228,
+     "sim": 0.5034168386929756
+    }
+   ]
+  },
+  {
+   "support": 0.00032819953892175156,
+   "refute": 0.08328789149436197,
+   "stance": "neutral",
+   "quote": "The 2027 FIFA Women’s World Cup is less than a year away: Key questions for the USWNT - The Athletic.",
+   "quoteProb": 0.11105052199248262,
+   "supQuote": "The 2027 FIFA Women’s World Cup is less than a year away: Key questions for the USWNT - The Athletic.",
+   "refQuote": "The 2027 FIFA Women’s World Cup is less than a year away: Key questions for the USWNT - The Athletic.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The New York Times",
+   "title": "The 2027 FIFA Women’s World Cup is less than a year away: Key questions for the USWNT - The Athletic",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNem1uOHU2amxUS1BzcldkeTVzbDJRX0xTcFdaUkkyNVQ0T3NSdDIyM2ZMcXJsVzh2STcxZHBwLWxKMEJaQWFjMVd2cVNrcDJFbjR2U1QxTkJrbm5yNERsbUF6b1JoNFFuWmdMVUVkTjctVG9kRUw1OW1ndFlMSVQ1YmNWRHl3NjJmWmNJb2NmdlZFVWhBMkptaE03ek9Eelpm?oc=5",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5440483505778797,
+   "allSents": [
+    {
+     "text": "The 2027 FIFA Women’s World Cup is less than a year away: Key questions for the USWNT - The Athletic.",
+     "entail": 0.0006275796761891041,
+     "contradict": 0.2685658974306873,
+     "sim": 0.5440483505778797
+    }
+   ]
+  },
+  {
+   "support": 0.0002051860693663501,
+   "refute": 0.06488182005826812,
+   "stance": "neutral",
+   "quote": "The U.S. women's national team won the first World Cup in 1991 and three more since, the most of any ...",
+   "quoteProb": 0.08636317124457217,
+   "supQuote": "What can the USWNT learn from World Cup champions Spain?.",
+   "refQuote": "The U.S. women's national team won the first World Cup in 1991 and three more since, the most of any ...",
+   "read": false,
+   "aid": "A50",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN",
+   "title": "What can the USWNT learn from World Cup champions Spain?",
+   "url": "https://www.espn.com/soccer/story/_/id/50136992/what-uswnt-learn-world-cup-champions-spain",
+   "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5071348503658699,
+   "allSents": [
+    {
+     "text": "The U.S. women's national team won the first World Cup in 1991 and three more since, the most of any ...",
+     "entail": 0.00019776008898757428,
+     "contradict": 0.2973431556327087,
+     "sim": 0.5071348503658699
+    },
+    {
+     "text": "What can the USWNT learn from World Cup champions Spain?.",
+     "entail": 0.00048574784552908113,
+     "contradict": 0.0026793275334678532,
+     "sim": 0.46901601172918445
+    }
+   ]
+  },
+  {
+   "support": 0.0004653953780339767,
+   "refute": 0.07646784537786323,
+   "stance": "neutral",
+   "quote": "2027 Women's World Cup: How do teams qualify via interconfederation playoffs?.",
+   "quoteProb": 0.09845308587612406,
+   "supQuote": "2027 Women's World Cup: How do teams qualify via interconfederation playoffs?.",
+   "refQuote": "2027 Women's World Cup: How do teams qualify via interconfederation playoffs?.",
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ESPN United Kingdom",
+   "title": "2027 Women's World Cup: How do teams qualify via interconfederation playoffs?",
+   "url": "https://www.espn.co.uk/football/story?_slug_=2027-womens-world-cup-interconfederation-playoffs&id=50594146",
+   "date": "Sun, 29 Nov 2026 02:11:23 GMT",
+   "words": 0,
+   "maxSim": 0.5253176572488807,
+   "allSents": [
+    {
+     "text": "2027 Women's World Cup: How do teams qualify via interconfederation playoffs?.",
+     "entail": 0.0008242330010354633,
+     "contradict": 0.28044609550172195,
+     "sim": 0.5253176572488807
+    },
+    {
+     "text": "The 2027 FIFA Women's World Cup in Brazil is fast approaching, so here is everything you need to know about the format and teams.",
+     "entail": 0.0004679955784507259,
+     "contradict": 0.03858398886524015,
+     "sim": 0.5017343477870764
+    }
+   ]
+  },
+  {
+   "support": 0.0012707450003591042,
+   "refute": 0.028194281964800803,
+   "stance": "neutral",
+   "quote": "Women’s World Cup to be held in UK in 2035 after Fifa approves bid",
+   "quoteProb": 0.03759237595306774,
+   "supQuote": "Women’s World Cup to be held in UK in 2035 after Fifa approves bid",
+   "refQuote": "Women’s World Cup to be held in UK in 2035 after Fifa approves bid",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "City A.M.",
+   "title": "Women’s World Cup to be held in UK in 2035 after Fifa approves bid",
+   "url": "https://www.cityam.com/womens-world-cup-2035-uk-fifa-approves-bid/",
+   "date": "Sun, 22 Nov 2026 13:44:37 GMT",
+   "words": 451,
+   "maxSim": 0.5825329894156817,
+   "allSents": [
+    {
+     "text": "Women’s World Cup to be held in UK in 2035 after Fifa approves bid",
+     "entail": 0.0020437082696923873,
+     "contradict": 0.06938722302754996,
+     "sim": 0.5825329894156817
+    },
+    {
+     "text": "“Our objective is making women’s football truly global and to build the future together with all member associations and stakeholders.”The UK’s 2035 bid was awarded by acclamation, in the absence of any challenges.",
+     "entail": 0.00045329508061517577,
+     "contradict": 0.2068742255128085,
+     "sim": 0.40323954905933274
+    }
+   ]
+  },
+  {
+   "support": 0.0005040133442082752,
+   "refute": 0.06304003220486643,
+   "stance": "neutral",
+   "quote": "Top four teams in Fifa rankings set to be kept apart until semi-finals at 2027 Women’s World Cup.",
+   "quoteProb": 0.08293291581828112,
+   "supQuote": "The top four-ranked sides will be separated until the semi-finals at 2027’s Women’s World Cup, provided they each win their group ...",
+   "refQuote": "Top four teams in Fifa rankings set to be kept apart until semi-finals at 2027 Women’s World Cup.",
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Top four teams in Fifa rankings set to be kept apart until semi-finals at 2027 Women’s World Cup",
+   "url": "https://www.theguardian.com/football/2026/nov/11/womens-world-cup-top-four-groups",
+   "date": "Wed, 11 Nov 2026 13:04:00 GMT",
+   "words": 0,
+   "maxSim": 0.5122282423291726,
+   "allSents": [
+    {
+     "text": "Top four teams in Fifa rankings set to be kept apart until semi-finals at 2027 Women’s World Cup.",
+     "entail": 0.0007921698577867202,
+     "contradict": 0.26976416461115404,
+     "sim": 0.5122282423291726
+    },
+    {
+     "text": "The top four-ranked sides will be separated until the semi-finals at 2027’s Women’s World Cup, provided they each win their group ...",
+     "entail": 0.000982447980240869,
+     "contradict": 0.016169074072459412,
+     "sim": 0.4823668618788954
+    }
+   ]
+  },
+  {
+   "support": 0.0012774294961479418,
+   "refute": 0.1728597176268711,
+   "stance": "neutral",
+   "quote": "Spain Women 4-0 England: Sarina Wiegman has urged her players to react as biggest loss in 17 years makes automatic World Cup qualification unlikely | Football News.",
+   "quoteProb": 0.23047962350249482,
+   "supQuote": "Spain Women 4-0 England: Sarina Wiegman has urged her players to react as biggest loss in 17 years makes automatic World Cup qualification unlikely | Football News.",
+   "refQuote": "Spain Women 4-0 England: Sarina Wiegman has urged her players to react as biggest loss in 17 years makes automatic World Cup qualification unlikely | Football News.",
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "Spain Women 4-0 England: Sarina Wiegman has urged her players to react as biggest loss in 17 years makes automatic World Cup qualification unlikely | Football News",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNOEpMaFRvQVJoNWxuWXZTUDFCcS1kN3p0NzdxbzVPOTl1alFqZUdVaDZpb25fWTU1TWl5emMxc1JUM3RMdFByZDlqX0JvYUd5azNqRE5wYTZYWE02NThVY1dNSlp0b2JrcWtPeEdDYVhqNF8xX2Qwckg1aDdyOXFoTGdLa3lXZEloY05sd0RCSmdGWlM1dzVjdzN2emloYlh5UkJRMldvaUdSaWp4MGFoNXRoVXZGd242SWROZ3FWdFloRUdxaG5oX3A1LU9HZ3ctUWFPODM2ejNVM0puZWVNY01UNUl1cHlWR0w0Sk5MeWVVYnB3NlloeUp4WEdnSmRWSzM2WTVwZzNOLWs4anByUmE3NFEzX1FGQzVUSW1EV0w?oc=5",
+   "date": "Sat, 06 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5846365365540582,
+   "allSents": [
+    {
+     "text": "Spain Women 4-0 England: Sarina Wiegman has urged her players to react as biggest loss in 17 years makes automatic World Cup qualification unlikely | Football News.",
+     "entail": 0.002094368390249934,
+     "contradict": 0.41997899432271596,
+     "sim": 0.5846365365540582
+    }
+   ]
+  },
+  {
+   "support": 0.00008800274161910127,
+   "refute": 0.1198661442497009,
+   "stance": "neutral",
+   "quote": "After struggles v Spain, the USWNT’s midfield puzzle won’t be easily solved | USA women's football team.",
+   "quoteProb": 0.15982152566626787,
+   "supQuote": "After struggles v Spain, the USWNT’s midfield puzzle won’t be easily solved | USA women's football team.",
+   "refQuote": "After struggles v Spain, the USWNT’s midfield puzzle won’t be easily solved | USA women's football team.",
+   "read": false,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "After struggles v Spain, the USWNT’s midfield puzzle won’t be easily solved | USA women's football team",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdlJvRC0wdEVaLWVpRFBmeEFFYkdvYUVsMUh3ZWlhcTBqQkw0Y08zaTk5VjViSU54ZzZkRkVwRVl2Smo1SEFqbUZ1bXd0aXFWZkRnS2wxT1ZuWVZjclpzeVVlZnh5cktqckxnUThfTnBfZ1pCMHVTRXFFYnQwU1JRZ1F5Mm54S1J0Q0dOWWlpcw?oc=5",
+   "date": "Thu, 15 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4684665268161466,
+   "allSents": [
+    {
+     "text": "After struggles v Spain, the USWNT’s midfield puzzle won’t be easily solved | USA women's football team.",
+     "entail": 0.0002437751098990294,
+     "contradict": 0.9892695195956772,
+     "sim": 0.4684665268161466
+    }
+   ]
+  },
+  {
+   "support": 0.024028333187665674,
+   "refute": 0.5653708210835365,
+   "stance": "refutes",
+   "quote": "The Philippines will hope to get some useful friendlies in the diary before flying to Brazil.Getty ImagesNew Zealand made history at the 2023 Women's World Cup with their first-ever win, beating a star-studded Norway side on home soilNew Zealand enjoyed an historic Women's World Cup in 2023 - and not just because they were co-hosts.",
+   "quoteProb": 0.5979993177179193,
+   "supQuote": "BackpagepixMorocco made the round of 16 on their Women's World Cup debut in 2023 and will be out to build on those foundations in 2027A lot of investment has gone into women's football in Morocco in recent years, leading to back-to-back AFCON finals in 2022 and 2024, a first Women's World Cup qualification in 2023 and a run to the knockout stages of that very tournament.",
+   "refQuote": "The Philippines will hope to get some useful friendlies in the diary before flying to Brazil.Getty ImagesNew Zealand made history at the 2023 Women's World Cup with their first-ever win, beating a star-studded Norway side on home soilNew Zealand enjoyed an historic Women's World Cup in 2023 - and not just because they were co-hosts.",
+   "read": true,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Goal",
+   "title": "Women's World Cup 2027 Power Rankings: Holders Spain make statement in USWNT double-header while England edge towards sealing qualification",
+   "url": "https://www.goal.com/en-us/originals/womens-world-cup-2027-power-rankings/bltb686ba32f12c488a",
+   "date": "Wed, 14 Oct 2026 07:00:00 GMT",
+   "words": 4435,
+   "maxSim": 0.6371941208534275,
+   "allSents": [
+    {
+     "text": "Women's World Cup 2027 Power Rankings: Holders Spain make statement in USWNT double-header while England edge towards sealing qualification",
+     "entail": 0.011728717596311139,
+     "contradict": 0.06688693270048642,
+     "sim": 0.6371941208534275
+    },
+    {
+     "text": "The Philippines will hope to get some useful friendlies in the diary before flying to Brazil.Getty ImagesNew Zealand made history at the 2023 Women's World Cup with their first-ever win, beating a star-studded Norway side on home soilNew Zealand enjoyed an historic Women's World Cup in 2023 - and not just because they were co-hosts.",
+     "entail": 0.0015253353638261026,
+     "contradict": 0.9693995166627918,
+     "sim": 0.6050628066464989
+    },
+    {
+     "text": "BackpagepixMorocco made the round of 16 on their Women's World Cup debut in 2023 and will be out to build on those foundations in 2027A lot of investment has gone into women's football in Morocco in recent years, leading to back-to-back AFCON finals in 2022 and 2024, a first Women's World Cup qualification in 2023 and a run to the knockout stages of that very tournament.",
+     "entail": 0.0339110427373195,
+     "contradict": 0.30957300197678533,
+     "sim": 0.5917910061927723
+    },
+    {
+     "text": "In those non-competitive arenas, the U.S. have largely impressed, beating the Netherlands, Brazil, Canada, Italy, Colombia and Japan to show why they should be considered among the front-runners to win the 2027 Women's World Cup.However, the two games against Spain this past week - one defeat, one draw - highlighted some of the weaknesses and areas that Hayes has to focus on if the USWNT want to win this tournament.",
+     "entail": 0.0006514039570222302,
+     "contradict": 0.29351085222661877,
+     "sim": 0.5723751947054523
+    },
+    {
+     "text": "That's got to change before they debut at a World Cup.Getty ImagesAfter reaching a first Women's World Cup in 2023, the Philippines will be back in 2027 after winning a play-off against UzbekistanBoosted by the recruitment of a lot of dual-nationals, the Philippines qualified for their first Women's World Cup in 2023 and marked it with a win on debut by beating co-hosts New Zealand 1-0.",
+     "entail": 0.0006752984896007454,
+     "contradict": 0.9622744562183593,
+     "sim": 0.5657438659499157
+    },
+    {
+     "text": "The Football Ferns are going to be pooled with some much tougher opponents this time around, and recent hammerings at the hands of Australia and the United States don't bode well in that regard.Indeed, New Zealand have only managed to win three of their 23 games against teams outside of their confederation since the 2023 Women's World Cup: beating Venezuela (42nd in the FIFA rankings), Costa Rica (43rd) and Thailand (49th).",
+     "entail": 0.0011178612780464298,
+     "contradict": 0.9563606515038495,
+     "sim": 0.5556074891602949
+    },
+    {
+     "text": "It's a dream that Spain realised in 2023, beating England in the final, and La Roja will be one of the big favourites to triumph again when the tournament gets underway at the iconic Maracana in Rio de Janeiro on June 24.",
+     "entail": 0.0013985855913432243,
+     "contradict": 0.0017332214196219688,
+     "sim": 0.5437653621500492
+    }
+   ]
+  },
+  {
+   "support": 0.00019484219099499,
+   "refute": 0.0007579958216877852,
+   "stance": "neutral",
+   "quote": "Spain beat Argentina to win World Cup: 5 things you need to know about the final",
+   "quoteProb": 0.0010106610955837136,
+   "supQuote": "Spain beat Argentina to win World Cup: 5 things you need to know about the final",
+   "refQuote": "Spain beat Argentina to win World Cup: 5 things you need to know about the final",
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Spain beat Argentina to win World Cup: 5 things you need to know about the final",
+   "url": "https://www.bbc.com/sport/football/articles/clyevp2n3gdo",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 124,
+   "maxSim": 0.5351836662045417,
+   "allSents": [
+    {
+     "text": "Spain beat Argentina to win World Cup: 5 things you need to know about the final",
+     "entail": 0.00038661849806602796,
+     "contradict": 0.0026323031612546367,
+     "sim": 0.5351836662045417
+    }
+   ]
+  },
+  {
+   "support": 0.00030189406656220175,
+   "refute": 0.14236913886277186,
+   "stance": "neutral",
+   "quote": "England Women in World Cup 2027 play-offs: Lionesses have obligation to prove themselves after Spain disappointment",
+   "quoteProb": 0.1898255184836958,
+   "supQuote": "England Women in World Cup 2027 play-offs: Lionesses have obligation to prove themselves after Spain disappointment",
+   "refQuote": "England Women in World Cup 2027 play-offs: Lionesses have obligation to prove themselves after Spain disappointment",
+   "read": true,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "England Women in World Cup 2027 play-offs: Lionesses have obligation to prove themselves after Spain disappointment",
+   "url": "https://www.skysports.com/football/news/13595760/england-women-in-world-cup-2027-play-offs-lionesses-have-obligation-to-prove-themselves-after-spain-disappointment",
+   "date": "Thu, 08 Oct 2026 07:00:00 GMT",
+   "words": 840,
+   "maxSim": 0.6113243720748859,
+   "allSents": [
+    {
+     "text": "England Women in World Cup 2027 play-offs: Lionesses have obligation to prove themselves after Spain disappointment",
+     "entail": 0.00040988908536424197,
+     "contradict": 0.2976497710538361,
+     "sim": 0.6113243720748859
+    },
+    {
+     "text": "Image: England were totally outclassed by Spain in June Perhaps this window presents an opportunity, then.",
+     "entail": 0.0007232838168128197,
+     "contradict": 0.04402693438823034,
+     "sim": 0.35506317976041946
+    }
+   ]
+  },
+  {
+   "support": 0.00015475754636645595,
+   "refute": 0.008212876575895135,
+   "stance": "neutral",
+   "quote": "Fifa increases preparation money for Women’s World Cup to match men’s teams.",
+   "quoteProb": 0.010950502101193513,
+   "supQuote": "Fifa increases preparation money for Women’s World Cup to match men’s teams.",
+   "refQuote": "Fifa increases preparation money for Women’s World Cup to match men’s teams.",
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Fifa increases preparation money for Women’s World Cup to match men’s teams",
+   "url": "https://www.theguardian.com/football/2026/nov/23/2031-womens-world-cup-projection-fifa-ussf",
+   "date": "Thu, 22 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.457112623904025,
+   "allSents": [
+    {
+     "text": "Fifa increases preparation money for Women’s World Cup to match men’s teams.",
+     "entail": 0.0004596714542076712,
+     "contradict": 0.08851841461960776,
+     "sim": 0.457112623904025
+    }
+   ]
+  },
+  {
+   "support": 0.0015247055110013772,
+   "refute": 0.11311753693966647,
+   "stance": "neutral",
+   "quote": "Now, we're watching as the U-20 Women's World Cup comes to a close.The U-20 Women's World Cup puts the sport's next generation of stars on the world stage, but only one team can take home the gold.",
+   "quoteProb": 0.11751352748998803,
+   "supQuote": "The group stage is as follows:Group A: Poland, Argentina, Mexico, BeninGroup B: Brazil, Tanzania, Canada, EnglandGroup C: France, South Korea, Ecuador, GhanaGroup D: Japan, New Zealand, United States, ItalyGroup E: North Korea, Portugal, Costa Rica, ColombiaGroup F: New Caledonia, China, Spain, NigeriaWhich Country Is Hosting 2026 FIFA U-20 Women's World Cup?The 2026 U-20 Women's World Cup tournament will be hosted by Poland.",
+   "refQuote": "Now, we're watching as the U-20 Women's World Cup comes to a close.The U-20 Women's World Cup puts the sport's next generation of stars on the world stage, but only one team can take home the gold.",
+   "read": true,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "PC Magazine",
+   "title": "How to Watch Italy vs. Colombia in the 2026 FIFA U-20 Women's World Cup Bronze Final Live Without Cable (Even for Free)",
+   "url": "https://uk.pcmag.com/video-streaming-services/167154/how-to-watch-italy-vs-colombia-u20-womens-world-cup-bronze-final-free",
+   "date": "Sun, 27 Sep 2026 07:00:00 GMT",
+   "words": 880,
+   "maxSim": 0.618729019049004,
+   "allSents": [
+    {
+     "text": "The group stage is as follows:Group A: Poland, Argentina, Mexico, BeninGroup B: Brazil, Tanzania, Canada, EnglandGroup C: France, South Korea, Ecuador, GhanaGroup D: Japan, New Zealand, United States, ItalyGroup E: North Korea, Portugal, Costa Rica, ColombiaGroup F: New Caledonia, China, Spain, NigeriaWhich Country Is Hosting 2026 FIFA U-20 Women's World Cup?The 2026 U-20 Women's World Cup tournament will be hosted by Poland.",
+     "entail": 0.002118304803129887,
+     "contradict": 0.01707303520924271,
+     "sim": 0.618729019049004
+    },
+    {
+     "text": "With only two matches left, here's how you can tune in to watch the finals, live.The 2026 FIFA U-20 Women's World Cup ScheduleThe U-20 Women's World Cup consisted of 52 matches that ran from September 5 through 27.",
+     "entail": 0.0002466955962190761,
+     "contradict": 0.29627001159551947,
+     "sim": 0.5198698246216176
+    },
+    {
+     "text": "Now, we're watching as the U-20 Women's World Cup comes to a close.The U-20 Women's World Cup puts the sport's next generation of stars on the world stage, but only one team can take home the gold.",
+     "entail": 0.0006233929734827082,
+     "contradict": 0.8640848171604427,
+     "sim": 0.4607993029698732
+    },
+    {
+     "text": "By signing up for a $1 trial to Walmart's service, you can also get 30 days of access to Peacock.DirecTV Free TrialFox OneFuboTV Free TrialHulu Free TrialYouTube TV Free TrialWhich Countries Qualified for the 2026 FIFA U-20 Women's World Cup?A total of 24 teams qualified for the U-20 World Cup.",
+     "entail": 0.0006853753589843598,
+     "contradict": 0.1762386307373568,
+     "sim": 0.4591712893186606
+    },
+    {
+     "text": "The U-20 US Women's National Team was eliminated in the Round of 16.U-20 Women's World Cup Finals Schedule:Bronze final: September 26 @ 12:00: Italy vs.",
+     "entail": 0.00032660226672181065,
+     "contradict": 0.9600416771839366,
+     "sim": 0.4512266334879822
+    },
+    {
+     "text": "DPR Korea – Stadion Miejski ŁKS ŁódźWhere Can You Stream the FIFA U-20 Women's World Cup?This year's U-20 Women's World Cup will be carried by Fox and NBC in the United States.",
+     "entail": 0.00007606921150782687,
+     "contradict": 0.9923075755969908,
+     "sim": 0.4295518046819716
+    },
+    {
+     "text": "How to Watch Italy vs. Colombia in the 2026 FIFA U-20 Women's World Cup Bronze Final Live Without Cable (Even for Free)",
+     "entail": 0.00004756268724607843,
+     "contradict": 0.29952820105107997,
+     "sim": 0.42654646688231085
+    }
+   ]
+  },
+  {
+   "support": 0.0003512274210685469,
+   "refute": 0.4451408837824949,
+   "stance": "neutral",
+   "quote": "England Women 3-0 Ukraine Women: Lionesses rue Spain defeat as they question how one defeat cost them automatic World Cup spot | Football News.",
+   "quoteProb": 0.5935211783766599,
+   "supQuote": "England Women 3-0 Ukraine Women: Lionesses rue Spain defeat as they question how one defeat cost them automatic World Cup spot | Football News.",
+   "refQuote": "England Women 3-0 Ukraine Women: Lionesses rue Spain defeat as they question how one defeat cost them automatic World Cup spot | Football News.",
+   "read": false,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "England Women 3-0 Ukraine Women: Lionesses rue Spain defeat as they question how one defeat cost them automatic World Cup spot | Football News",
+   "url": "https://www.skysports.com/football/news/13595760/england-women-in-world-cup-2027-play-offs-lionesses-have-obligation-to-prove-themselves-after-spain-disappointment",
+   "date": "Wed, 10 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6007739450813041,
+   "allSents": [
+    {
+     "text": "England Women 3-0 Ukraine Women: Lionesses rue Spain defeat as they question how one defeat cost them automatic World Cup spot | Football News.",
+     "entail": 0.0005449479002833242,
+     "contradict": 0.9849669067791604,
+     "sim": 0.6007739450813041
+    }
+   ]
+  },
+  {
+   "support": 0.000449079064289145,
+   "refute": 0.3194733667405586,
+   "stance": "neutral",
+   "quote": "Spain Women 4-0 England Women: Sarina Wiegman's heaviest Lionesses defeat leaves World Cup play-offs looming.",
+   "quoteProb": 0.42596448898741146,
+   "supQuote": "Spain Women 4-0 England Women: Sarina Wiegman's heaviest Lionesses defeat leaves World Cup play-offs looming.",
+   "refQuote": "Spain Women 4-0 England Women: Sarina Wiegman's heaviest Lionesses defeat leaves World Cup play-offs looming.",
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "Spain Women 4-0 England Women: Sarina Wiegman's heaviest Lionesses defeat leaves World Cup play-offs looming",
+   "url": "https://www.skysports.com/football/news/13595760/england-women-in-world-cup-2027-play-offs-lionesses-have-obligation-to-prove-themselves-after-spain-disappointment",
+   "date": "Fri, 05 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.56950016796083,
+   "allSents": [
+    {
+     "text": "Spain Women 4-0 England Women: Sarina Wiegman's heaviest Lionesses defeat leaves World Cup play-offs looming.",
+     "entail": 0.00077762560070857,
+     "contradict": 0.8547772784422892,
+     "sim": 0.56950016796083
+    }
+   ]
+  },
+  {
+   "support": 0.0008127386058242169,
+   "refute": 0.06890165244402767,
+   "stance": "neutral",
+   "quote": "Fifa to miss equal Women’s World Cup prize money ambition set by Infantino | OneFootball",
+   "quoteProb": 0.08266600683452821,
+   "supQuote": "Fifa is to fall short of gender equality with the prize money on offer at next year’s Women’s World Cup, despite making a record $15bn (£11.2bn) in revenue from this summer’s men’s tournament.Gianni Infantino, the Fifa president, said in 2023 that the organisation’s ambition was to have equality for the prize pot for 2027, saying: “Fifa is stepping up with actions, not just with words.”",
+   "refQuote": "Fifa to miss equal Women’s World Cup prize money ambition set by Infantino | OneFootball",
+   "read": true,
+   "aid": "A54",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "OneFootball",
+   "title": "Fifa to miss equal Women’s World Cup prize money ambition set by Infantino | OneFootball",
+   "url": "https://onefootball.com/en/news/fifa-to-miss-equal-womens-world-cup-prize-money-ambition-set-by-infantino-43696291",
+   "date": "Fri, 30 Oct 2026 07:00:00 GMT",
+   "words": 465,
+   "maxSim": 0.5370412127800114,
+   "allSents": [
+    {
+     "text": "Fifa is to fall short of gender equality with the prize money on offer at next year’s Women’s World Cup, despite making a record $15bn (£11.2bn) in revenue from this summer’s men’s tournament.Gianni Infantino, the Fifa president, said in 2023 that the organisation’s ambition was to have equality for the prize pot for 2027, saying: “Fifa is stepping up with actions, not just with words.”",
+     "entail": 0.0012506482830408503,
+     "contradict": 0.07076632739038344,
+     "sim": 0.5370412127800114
+    },
+    {
+     "text": "Fifa to miss equal Women’s World Cup prize money ambition set by Infantino | OneFootball",
+     "entail": 0.000451684059860676,
+     "contradict": 0.7853291636062462,
+     "sim": 0.4515788629782667
+    },
+    {
+     "text": "No decision is expected to be confirmed until December’s Fifa council meeting.Sky News, which revealed that Fifa would not match the men’s prize fund, has reported that the women’s pot is being targeted to double from $110m in 2023 to $220m, which would be a more than seven-fold increase on the 2019 women’s finals in France.",
+     "entail": 0.0018535480426635407,
+     "contradict": 0.18503543957345295,
+     "sim": 0.4340502027005078
+    },
+    {
+     "text": "There had, therefore, been widespread hope across the women’s game that 2027’s prize pot would match the men’s on at least a per-team basis.There were 48 teams at the men’s event and 32 women’s teams will participate in Brazil next summer, so a women’s pot two-thirds the size of the men’s $655m would have been regarded as parity, but it is understood the women’s prize money will be about a third of the men’s.That does mark a substantial increase.",
+     "entail": 0.000837962236209841,
+     "contradict": 0.031674192446092764,
+     "sim": 0.3997491539921411
+    }
+   ]
+  },
+  {
+   "support": 0.00018489598836136521,
+   "refute": 0.028250821721768286,
+   "stance": "neutral",
+   "quote": "England Women: Lauren James fit for Lionesses vs Spain as Sarina Wiegman's side target World Cup qualification.",
+   "quoteProb": 0.03766776229569105,
+   "supQuote": "England Women: Lauren James fit for Lionesses vs Spain as Sarina Wiegman's side target World Cup qualification.",
+   "refQuote": "England Women: Lauren James fit for Lionesses vs Spain as Sarina Wiegman's side target World Cup qualification.",
+   "read": false,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sky Sports",
+   "title": "England Women: Lauren James fit for Lionesses vs Spain as Sarina Wiegman's side target World Cup qualification",
+   "url": "https://www.skysports.com/football/news/13595760/england-women-in-world-cup-2027-play-offs-lionesses-have-obligation-to-prove-themselves-after-spain-disappointment",
+   "date": "Fri, 05 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5007702493814625,
+   "allSents": [
+    {
+     "text": "England Women: Lauren James fit for Lionesses vs Spain as Sarina Wiegman's side target World Cup qualification.",
+     "entail": 0.0004297688269774293,
+     "contradict": 0.139907066961475,
+     "sim": 0.5007702493814625
+    }
+   ]
+  },
+  {
+   "support": 0.00009981924359436719,
+   "refute": 0.055561501700027535,
+   "stance": "neutral",
+   "quote": "‘Celebrate, inspire, unite’: UK confirmed as host of 2035 Women’s World Cup.",
+   "quoteProb": 0.07408200226670338,
+   "supQuote": "‘Celebrate, inspire, unite’: UK confirmed as host of 2035 Women’s World Cup.",
+   "refQuote": "‘Celebrate, inspire, unite’: UK confirmed as host of 2035 Women’s World Cup.",
+   "read": false,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "‘Celebrate, inspire, unite’: UK confirmed as host of 2035 Women’s World Cup",
+   "url": "https://www.theguardian.com/football/2026/nov/23/uk-confirmed-hosts-2035-womens-world-cup-fifa",
+   "date": "Tue, 24 Nov 2026 09:51:00 GMT",
+   "words": 0,
+   "maxSim": 0.49589988820736847,
+   "allSents": [
+    {
+     "text": "‘Celebrate, inspire, unite’: UK confirmed as host of 2035 Women’s World Cup.",
+     "entail": 0.0002377863208786621,
+     "contradict": 0.2928146694931945,
+     "sim": 0.49589988820736847
+    }
+   ]
+  },
+  {
+   "support": 0.000053938061138620836,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Uefa maintains World Cup boycott still stands despite Fifa’s backing for Infantino.",
+   "quoteProb": 0.00007191741485149445,
+   "supQuote": "Uefa maintains World Cup boycott still stands despite Fifa’s backing for Infantino.",
+   "refQuote": "Uefa maintains World Cup boycott still stands despite Fifa’s backing for Infantino.",
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Uefa maintains World Cup boycott still stands despite Fifa’s backing for Infantino",
+   "url": "https://www.theguardian.com/football/2026/aug/06/uefa-world-cup-boycott-still-stands-gianni-infantino",
+   "date": "Thu, 30 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3524956490676405,
+   "allSents": [
+    {
+     "text": "Uefa maintains World Cup boycott still stands despite Fifa’s backing for Infantino.",
+     "entail": 0.00047948916996130766,
+     "contradict": 0.11153009351999885,
+     "sim": 0.3524956490676405
+    }
+   ]
+  },
+  {
+   "support": 0.00018107885633000473,
+   "refute": 0.0014851604856153373,
+   "stance": "neutral",
+   "quote": "Women's internationals | Codina named in Spain squad for December friendlies.",
+   "quoteProb": 0.00198021398082045,
+   "supQuote": "Women's internationals | Codina named in Spain squad for December friendlies.",
+   "refQuote": "Women's internationals | Codina named in Spain squad for December friendlies.",
+   "read": false,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "West Ham United",
+   "title": "Women's internationals | Codina named in Spain squad for December friendlies",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdkJ2RnNyemZJZXAxV281dmxsVEpHUlFZMUJDSG5UQ1BVQXl1LVpMZktRcy1GUm53cG1fTnVOY0N3WVQ3Q2JGMG9PUUxQMG9QUFhFODBJWlJaMklxazd6MkRRdkdoeUVNOEthM0VCd2g0M3JQOTJBRDl0bmtveEU5djF4bllxVS1RRUNJLXpCeTk2ampMOXNLNm5WSGl0RFhjLXdnQTZRWGowUQ?oc=5",
+   "date": "Sun, 22 Nov 2026 13:33:56 GMT",
+   "words": 0,
+   "maxSim": 0.4436903078286598,
+   "allSents": [
+    {
+     "text": "Women's internationals | Codina named in Spain squad for December friendlies.",
+     "entail": 0.00058809440639587,
+     "contradict": 0.025076254751213226,
+     "sim": 0.4436903078286598
+    }
+   ]
+  },
+  {
+   "support": 0.00031162129541336395,
+   "refute": 0.006295366296096974,
+   "stance": "neutral",
+   "quote": "Spain become first nation to hold men's and women's FIFA World Cup titles simultaneously.",
+   "quoteProb": 0.0083938217281293,
+   "supQuote": "Spain become first nation to hold men's and women's FIFA World Cup titles simultaneously.",
+   "refQuote": "Spain become first nation to hold men's and women's FIFA World Cup titles simultaneously.",
+   "read": false,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Sur in English",
+   "title": "Spain become first nation to hold men's and women's FIFA World Cup titles simultaneously",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR180Q1lkWngyLURkOGd1ZWlrQU9sNFFEZTFuSmdJVFZ4SjFIWV9aNkNrUTRLQ3BKUlpVbDBsWUlzNFZWeTdwalhiU1NDejFpOGZ2aUJuT3QzUUJCSHpvV2lxU0d6TldXc3prZ3Rhb1hVMV9scVJ0WE9xWVJ2NVdzTll4TmVZbUM4eEVMMXhDRW8xU2U5WlNEZmxzRXNiQQ?oc=5",
+   "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6500484358759034,
+   "allSents": [
+    {
+     "text": "Spain become first nation to hold men's and women's FIFA World Cup titles simultaneously.",
+     "entail": 0.0004154950605511519,
+     "contradict": 0.010946157963869704,
+     "sim": 0.6500484358759034
+    }
+   ]
+  },
+  {
+   "support": 0.014288165004226954,
+   "refute": 0.001162671129315241,
+   "stance": "neutral",
+   "quote": "Spain Beat England to Win FIFA Women's World Cup for First Time. * On Sunday, Spain defeated the reigning European champions and pre-match favorite, England, 1-0 in the final of the FIFA Women's World Cup 2023 at Stadium Australia in Sydney. [CNN (LR: 2 CP: 5)](https://edition.cnn.com/2023/08/19/football/womens-world-cup-final-spain-england-spt-intl/index.html) * Spanish captain and left-back Olga Carmona scored the winning goal in the 29th minu…",
+   "quoteProb": 0.019050886672302605,
+   "supQuote": "Spain Beat England to Win FIFA Women's World Cup for First Time. * On Sunday, Spain defeated the reigning European champions and pre-match favorite, England, 1-0 in the final of the FIFA Women's World Cup 2023 at Stadium Australia in Sydney. [CNN (LR: 2 CP: 5)](https://edition.cnn.com/2023/08/19/football/womens-world-cup-final-spain-england-spt-intl/index.html) * Spanish captain and left-back Olga Carmona scored the winning goal in the 29th minu…",
+   "refQuote": "Spain Beat England to Win FIFA Women's World Cup for First Time. * On Sunday, Spain defeated the reigning European champions and pre-match favorite, England, 1-0 in the final of the FIFA Women's World Cup 2023 at Stadium Australia in Sydney. [CNN (LR: 2 CP: 5)](https://edition.cnn.com/2023/08/19/football/womens-world-cup-final-spain-england-spt-intl/index.html) * Spanish captain and left-back Olga Carmona scored the winning goal in the 29th minu…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!ImproveTheNews",
+   "title": "Spain Beat England to Win FIFA Women's World Cup for First Time",
+   "url": "https://fedinews.net/m/ImproveTheNews/t/3833",
+   "date": "2023-08-21T14:18:13Z",
+   "score": 1,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.8016404735759484,
+   "allSents": [
+    {
+     "text": "Spain Beat England to Win FIFA Women's World Cup for First Time. * On Sunday, Spain defeated the reigning European champions and pre-match favorite, England, 1-0 in the final of the FIFA Women's World Cup 2023 at Stadium Australia in Sydney. [CNN (LR: 2 CP: 5)](https://edition.cnn.com/2023/08/19/football/womens-world-cup-final-spain-england-spt-intl/index.html) * Spanish captain and left-back Olga Carmona scored the winning goal in the 29th minu…",
+     "entail": 0.019050886672302605,
+     "contradict": 0.0015502281724203211,
+     "sim": 0.8016404735759484
+    }
+   ]
+  },
+  {
+   "support": 0.0016244278537819287,
+   "refute": 0.00028080561038986817,
+   "stance": "neutral",
+   "quote": "@nikolas@journa.host: Unfortunately, it seems the right has won in #Spain https://www.nytimes.com/live/2026/11/….",
+   "quoteProb": 0.0021659038050425715,
+   "supQuote": "@nikolas@journa.host: Unfortunately, it seems the right has won in #Spain https://www.nytimes.com/live/2026/11/….",
+   "refQuote": "@nikolas@journa.host: Unfortunately, it seems the right has won in #Spain https://www.nytimes.com/live/2026/11/….",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@nikolas@journa.host: Unfortunately, it seems the right has won in #Spain https://www.nytimes.com/live/2026/11/…",
+   "url": "https://journa.host/@nikolas/117701943101027501",
+   "date": "2026-11-29T21:52:02.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.4211480334310851,
+   "allSents": [
+    {
+     "text": "@nikolas@journa.host: Unfortunately, it seems the right has won in #Spain https://www.nytimes.com/live/2026/11/….",
+     "entail": 0.006257355652381473,
+     "contradict": 0.0978388269144583,
+     "sim": 0.4211480334310851
+    },
+    {
+     "text": "Unfortunately, it seems the right has won in #Spain https://www.nytimes.com/live/2026/11/29/world/spain-election-results What are the stakes for leftists?",
+     "entail": 0.0019925140662049815,
+     "contradict": 0.2662257129231912,
+     "sim": 0.3691309025520084
+    }
+   ]
+  },
+  {
+   "support": 0.00006509743513471652,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "4/n #espana #29n #Spain #Democracia #Democracyapproaching 90% of Congress votes tallied on 79.6% turnout.VOX adding to total. up 19 seats from 2023 while PP and PSOE each lose a handful.",
+   "quoteProb": 0.00008679658017962202,
+   "supQuote": "4/n #espana #29n #Spain #Democracia #Democracyapproaching 90% of Congress votes tallied on 79.6% turnout.VOX adding to total. up 19 seats from 2023 while PP and PSOE each lose a handful.",
+   "refQuote": "4/n #espana #29n #Spain #Democracia #Democracyapproaching 90% of Congress votes tallied on 79.6% turnout.VOX adding to total. up 19 seats from 2023 while PP and PSOE each lose a handful.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@chris@mstdn.chrisalemany.ca: 4/n #espana #29n #Spain #Democracia #Democracyapproaching 90% of Congress votes tallied o…",
+   "url": "https://mstdn.chrisalemany.ca/@chris/117701934669561121",
+   "date": "2026-11-29T21:49:53.000Z",
+   "score": 2,
+   "words": 0,
+   "maxSim": 0.333022999444858,
+   "allSents": [
+    {
+     "text": "4/n #espana #29n #Spain #Democracia #Democracyapproaching 90% of Congress votes tallied on 79.6% turnout.VOX adding to total. up 19 seats from 2023 while PP and PSOE each lose a handful.",
+     "entail": 0.0009199286428718984,
+     "contradict": 0.06281811361834977,
+     "sim": 0.333022999444858
+    }
+   ]
+  },
+  {
+   "support": 0.16127054651086956,
+   "refute": 0.0020730919036826,
+   "stance": "neutral",
+   "quote": "I never thought Jorge Vilda would get the sack after #spain won the #FIFAWomensWorldCup, but apparently it’s in the works:#mastodonfchttps://www.theguardian.com/football/2023/aug/31/jorge-vilda-spain-federation-rfef-luis-rubiales?CMP=Share_iOSApp_Other",
+   "quoteProb": 0.21486323382657513,
+   "supQuote": "I never thought Jorge Vilda would get the sack after #spain won the #FIFAWomensWorldCup, but apparently it’s in the works:#mastodonfchttps://www.theguardian.com/football/2023/aug/31/jorge-vilda-spain-federation-rfef-luis-rubiales?CMP=Share_iOSApp_Other",
+   "refQuote": "I never thought Jorge Vilda would get the sack after #spain won the #FIFAWomensWorldCup, but apparently it’s in the works:#mastodonfchttps://www.theguardian.com/football/2023/aug/31/jorge-vilda-spain-federation-rfef-luis-rubiales?CMP=Share_iOSApp_Other",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@erdanton@journa.host: I never thought Jorge Vilda would get the sack after #spain won the #FIFAWomensWorldCup, …",
+   "url": "https://journa.host/@erdanton/110985419549955229",
+   "date": "2023-08-31T17:31:45.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.435865618973393,
+   "allSents": [
+    {
+     "text": "I never thought Jorge Vilda would get the sack after #spain won the #FIFAWomensWorldCup, but apparently it’s in the works:#mastodonfchttps://www.theguardian.com/football/2023/aug/31/jorge-vilda-spain-federation-rfef-luis-rubiales?CMP=Share_iOSApp_Other",
+     "entail": 0.5535037664976036,
+     "contradict": 0.05226627230010304,
+     "sim": 0.435865618973393
+    },
+    {
+     "text": "@erdanton@journa.host: I never thought Jorge Vilda would get the sack after #spain won the #FIFAWomensWorldCup, ….",
+     "entail": 0.0016223838890667597,
+     "contradict": 0.009923842197069318,
+     "sim": 0.4062446431298431
+    }
+   ]
+  },
+  {
+   "support": 0.874217215062149,
+   "refute": 0.00040391778011938674,
+   "stance": "supports",
+   "quote": "ICY(somehow)MI, Spain won the 2023 #FIFAWomensWorldCup 🇪🇸‼️Our @bekki_morgan@twitter.com and @tayvincent6@twitter.com react to the game and provide commentary on the Spanish federation.",
+   "quoteProb": 0.9000251749301897,
+   "supQuote": "ICY(somehow)MI, Spain won the 2023 #FIFAWomensWorldCup 🇪🇸‼️Our @bekki_morgan@twitter.com and @tayvincent6@twitter.com react to the game and provide commentary on the Spanish federation.",
+   "refQuote": "ICY(somehow)MI, Spain won the 2023 #FIFAWomensWorldCup 🇪🇸‼️Our @bekki_morgan@twitter.com and @tayvincent6@twitter.com react to the game and provide commentary on the Spanish federation.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@EqualizerSoccer@sportsbots.xyz: ICY(somehow)MI, Spain won the 2023 #FIFAWomensWorldCup 🇪🇸‼️Our @bekki_morgan@twitter.co…",
+   "url": "https://twitter.com/EqualizerSoccer/status/1693416144428830789",
+   "date": "2023-08-21T00:14:05.000Z",
+   "score": 0,
+   "words": 0,
+   "maxSim": 0.6173620893205501,
+   "allSents": [
+    {
+     "text": "ICY(somehow)MI, Spain won the 2023 #FIFAWomensWorldCup 🇪🇸‼️Our @bekki_morgan@twitter.com and @tayvincent6@twitter.com react to the game and provide commentary on the Spanish federation.",
+     "entail": 0.9925848796243372,
+     "contradict": 0.0006693126869305021,
+     "sim": 0.6173620893205501
+    },
+    {
+     "text": "@EqualizerSoccer@sportsbots.xyz: ICY(somehow)MI, Spain won the 2023 #FIFAWomensWorldCup 🇪🇸‼️Our @bekki_morgan@twitter.co….",
+     "entail": 0.9940032499474247,
+     "contradict": 0.0005506378998420275,
+     "sim": 0.5805601163024968
+    }
+   ]
+  }
+ ]
+}

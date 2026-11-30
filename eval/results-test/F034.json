@@ -1,0 +1,591 @@
+{
+ "id": "F034",
+ "claim": "Do humans only use 10 percent of their brains?",
+ "label": false,
+ "cat": "science",
+ "type": "myth",
+ "ms": 48728,
+ "verdict": "MOSTLY_TRUE",
+ "truth_score": 67,
+ "confidence": 23,
+ "counts": {
+  "read": 6,
+  "words": 3212,
+  "sentences": 35,
+  "supports": 3,
+  "refutes": 0,
+  "neutral": 10
+ },
+ "statement": "humans only use 10 percent of their brains",
+ "units": [
+  {
+   "support": 0.2810892339542792,
+   "refute": 0.05697520019424878,
+   "stance": "neutral",
+   "quote": "The myth that humans only use 10% of their brains (where it came from).",
+   "quoteProb": 0.37430688020653685,
+   "supQuote": "The myth that humans only use 10% of their brains (where it came from).",
+   "refQuote": "The myth that humans only use 10% of their brains (where it came from).",
+   "read": false,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "The myth that humans only use 10% of their brains (where it came from)",
+   "url": "https://www.msn.com/en-us/science/biology/the-myth-that-humans-only-use-10-of-their-brains-where-it-came-from/vi-AA2cTs1t",
+   "date": "Wed, 23 Sep 2026 21:29:00 GMT",
+   "words": 0,
+   "maxSim": 0.8493532350294486,
+   "allSents": [
+    {
+     "text": "The myth that humans only use 10% of their brains (where it came from).",
+     "entail": 0.6238448003442281,
+     "contradict": 0.06940341209542181,
+     "sim": 0.8493532350294486
+    },
+    {
+     "text": "The popular idea that humans only use a small fraction of their brain power is a complete scientific myth.",
+     "entail": 0.002417985414693355,
+     "contradict": 0.02607988838896034,
+     "sim": 0.6465028614815478
+    }
+   ]
+  },
+  {
+   "support": 0.47903983583501025,
+   "refute": 0.04429430145922805,
+   "stance": "supports",
+   "quote": "We’ve All Heard That Humans Only Use 10% Of Their Brains, But That Myth Couldn’t Be Further From The Truth.",
+   "quoteProb": 0.5599296910273976,
+   "supQuote": "We’ve All Heard That Humans Only Use 10% Of Their Brains, But That Myth Couldn’t Be Further From The Truth.",
+   "refQuote": "The popular idea that humans only use 10% of their brains has been around for a long time, but it simply isn’t accurate.",
+   "read": false,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "We’ve All Heard That Humans Only Use 10% Of Their Brains, But That Myth Couldn’t Be Further From The Truth. We Use Nearly All Of It",
+   "url": "https://www.msn.com/en-ca/news/other/we-ve-all-heard-that-humans-only-use-10-of-their-brains-but-that-myth-couldn-t-be-further-from-the-truth-we-use-nearly-all-of-it/ar-AA1QmOzD",
+   "date": "Thu, 13 Nov 2025 04:53:00 GMT",
+   "words": 0,
+   "maxSim": 0.8586258916520647,
+   "allSents": [
+    {
+     "text": "The popular idea that humans only use 10% of their brains has been around for a long time, but it simply isn’t accurate.",
+     "entail": 0.23637027025784807,
+     "contradict": 0.058311599193345755,
+     "sim": 0.8586258916520647
+    },
+    {
+     "text": "We’ve All Heard That Humans Only Use 10% Of Their Brains, But That Myth Couldn’t Be Further From The Truth.",
+     "entail": 0.9332161517123294,
+     "contradict": 0.0022424082568749514,
+     "sim": 0.8560071111726997
+    }
+   ]
+  },
+  {
+   "support": 0.2700581183329213,
+   "refute": 0.011382042039975043,
+   "stance": "neutral",
+   "quote": "Using Only 10 Percent of Your Brain? Think Again!",
+   "quoteProb": 0.36007749111056175,
+   "supQuote": "Using Only 10 Percent of Your Brain? Think Again!",
+   "refQuote": "Using Only 10 Percent of Your Brain? Think Again!",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Psychology Today",
+   "title": "Using Only 10 Percent of Your Brain? Think Again!",
+   "url": "https://www.psychologytoday.com/ca/blog/the-fallible-mind/201211/using-only-10-percent-your-brain-think-again",
+   "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+   "words": 72,
+   "maxSim": 0.7130811323681937,
+   "allSents": [
+    {
+     "text": "Using Only 10 Percent of Your Brain? Think Again!",
+     "entail": 0.36007749111056175,
+     "contradict": 0.015534322456043933,
+     "sim": 0.7130811323681937
+    }
+   ]
+  },
+  {
+   "support": 0.7153961772723805,
+   "refute": 0.0008878360653563592,
+   "stance": "supports",
+   "quote": "Why Do We Only Use 10 Percent of the Brain?.",
+   "quoteProb": 0.9538615696965073,
+   "supQuote": "Why Do We Only Use 10 Percent of the Brain?.",
+   "refQuote": "Why Do We Only Use 10 Percent of the Brain?.",
+   "read": false,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Psychology Today",
+   "title": "Why Do We Only Use 10 Percent of the Brain?",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSlpnVG1QTHloc1NyN25jYTgzVGw1LVhtRS1YdS1fMWdvNlowcG9ibzNwQXg5dFN1SEJRcDlFZUwzRXpyRS1BOTZPSGJDaWNZaERjTi0zXzJtVzRteUlVUWF3eHJ5NS1MR2kySF81bVNrQzZmWEVzUVFSWFZnUGc4enUtV0FuWWlWRUIxX1cyc2tVcmRUWjdmWEhqc2JCb2tPb0ZSZA?oc=5",
+   "date": "Thu, 01 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.8124877818954828,
+   "allSents": [
+    {
+     "text": "Why Do We Only Use 10 Percent of the Brain?.",
+     "entail": 0.9538615696965073,
+     "contradict": 0.0011837814204751457,
+     "sim": 0.8124877818954828
+    }
+   ]
+  },
+  {
+   "support": 0.00010433315034611812,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Is AI Making Our Brains Weaker?.",
+   "quoteProb": 0.0001391108671281575,
+   "supQuote": "Is AI Making Our Brains Weaker?.",
+   "refQuote": "Is AI Making Our Brains Weaker?.",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Time Magazine",
+   "title": "Is AI Making Our Brains Weaker?",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5Y3lJMklNUkkydThxYUhtY2duN2NtV1R5dnFMVng4X2lBSGJTZGFfUEt6Z0lScmtvZk1LT0tKWlVfcnE4bno1SFhsUVBJMTJvVEZzSnQ2VWJwb2VUQ29pY2ZyTzdXbmFRQ1JkUGxfMVg2Q3gtQ0E?oc=5",
+   "date": "Tue, 19 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4013418702048086,
+   "allSents": [
+    {
+     "text": "Is AI Making Our Brains Weaker?.",
+     "entail": 0.00048044113845991423,
+     "contradict": 0.018470420417517595,
+     "sim": 0.4013418702048086
+    }
+   ]
+  },
+  {
+   "support": 0.057341255258689314,
+   "refute": 0.07768032921055071,
+   "stance": "neutral",
+   "quote": "If 90 percent of the brain were useless, a large portion of neurological damage should have little effect on behavior.",
+   "quoteProb": 0.07906392920086024,
+   "supQuote": "The idea that humans only use 10 percent of their brain is very widespread.",
+   "refQuote": "If 90 percent of the brain were useless, a large portion of neurological damage should have little effect on behavior.",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Techno-Science.net",
+   "title": "Is it true that we only use 10 percent of our brain?",
+   "url": "https://www.techno-science.net/en/news/is-it-true-that-we-only-use-10-percent-of-our-brain-28337",
+   "date": "Wed, 25 Feb 2026 23:00:00 GMT",
+   "words": 382,
+   "maxSim": 0.8682290855547413,
+   "allSents": [
+    {
+     "text": "The idea that humans only use 10 percent of their brain is very widespread.",
+     "entail": 0.07568196164692634,
+     "contradict": 0.07352952923962215,
+     "sim": 0.8682290855547413
+    },
+    {
+     "text": "Is it true that we only use 10 percent of our brain?",
+     "entail": 0.9630958002406456,
+     "contradict": 0.000940616063709845,
+     "sim": 0.7840086676280758
+    },
+    {
+     "text": "If 90 percent of the brain were useless, a large portion of neurological damage should have little effect on behavior.",
+     "entail": 0.0023980860097842626,
+     "contradict": 0.963633263971008,
+     "sim": 0.44461432128496103
+    },
+    {
+     "text": "The origin of the 10 percent myth is not clearly established.",
+     "entail": 0.014665732297015958,
+     "contradict": 0.06316594589502046,
+     "sim": 0.3922442439801824
+    },
+    {
+     "text": "This organ represents about 2 percent of body weight, but it consumes nearly 20 percent of the energy used by the body at rest.",
+     "entail": 0.010545144427145986,
+     "contradict": 0.3611398588766938,
+     "sim": 0.34090472762221524
+    }
+   ]
+  },
+  {
+   "support": 0.44561543303357526,
+   "refute": 0.007780010571270596,
+   "stance": "neutral",
+   "quote": "“We only use 10% of our brains”: How one of the most famous ‘health facts’ is a myth",
+   "quoteProb": 0.5940110205621856,
+   "supQuote": "“We only use 10% of our brains”: How one of the most famous ‘health facts’ is a myth",
+   "refQuote": "“The belief that humans use only a small portion of their brains is one of the most persistent health myths, but neurology teaches us that this is not the case.",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "“We only use 10% of our brains”: How one of the most famous ‘health facts’ is a myth",
+   "url": "https://timesofindia.indiatimes.com/health/we-only-use-10-of-our-brains-how-one-of-the-most-famous-health-facts-is-a-myth/photostory/133835925.cms",
+   "date": "Sun, 06 Sep 2026 19:35:00 GMT",
+   "words": 139,
+   "maxSim": 0.7244197196342985,
+   "allSents": [
+    {
+     "text": "“We only use 10% of our brains”: How one of the most famous ‘health facts’ is a myth",
+     "entail": 0.9900183676036426,
+     "contradict": 0.0005113373335148853,
+     "sim": 0.7244197196342985
+    },
+    {
+     "text": "“The belief that humans use only a small portion of their brains is one of the most persistent health myths, but neurology teaches us that this is not the case.",
+     "entail": 0.000714450746240676,
+     "contradict": 0.010202901650522499,
+     "sim": 0.722115247560893
+    }
+   ]
+  },
+  {
+   "support": 0.26595427262097354,
+   "refute": 0.2731439484897636,
+   "stance": "neutral",
+   "quote": "Even though scientists have shown we use various parts of our brains throughout the day, more than half of people (54%) think we use just 10%, a science fiction sometimes falsely attributed to Albert Einstein.Article continues belowTickets for New Scientist Live 2023 are on sale here.",
+   "quoteProb": 0.3641740502643764,
+   "supQuote": "It is highly unlikely that we’ll swallow a spider whilst sleeping but nearly half of us (46%) fear it to be true.Humans only use 10% of their brains – FALSE.",
+   "refQuote": "Even though scientists have shown we use various parts of our brains throughout the day, more than half of people (54%) think we use just 10%, a science fiction sometimes falsely attributed to Albert Einstein.Article continues belowTickets for New Scientist Live 2023 are on sale here.",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Wales Online",
+   "title": "How many of these 15 'facts' do you believe? Most people get the science wrong",
+   "url": "https://www.walesonline.co.uk/whats-on/whats-on-news/how-many-15-facts-you-27231218",
+   "date": "Thu, 29 Jun 2023 17:00:00 GMT",
+   "words": 1269,
+   "maxSim": 0.633876708681108,
+   "allSents": [
+    {
+     "text": "Even though scientists have shown we use various parts of our brains throughout the day, more than half of people (54%) think we use just 10%, a science fiction sometimes falsely attributed to Albert Einstein.Article continues belowTickets for New Scientist Live 2023 are on sale here.",
+     "entail": 0.028017035308964242,
+     "contradict": 0.5108186662915637,
+     "sim": 0.633876708681108
+    },
+    {
+     "text": "It is highly unlikely that we’ll swallow a spider whilst sleeping but nearly half of us (46%) fear it to be true.Humans only use 10% of their brains – FALSE.",
+     "entail": 0.9420762910324464,
+     "contradict": 0.0019082748342369273,
+     "sim": 0.4284332453003363
+    }
+   ]
+  },
+  {
+   "support": 0.06296037409224312,
+   "refute": 0.037166244352312326,
+   "stance": "neutral",
+   "quote": "And the consequence that somehow one would get supernatural powers by \"using the other 90 percent\" is silly.[0]https://en.wikipedia.org/wiki/Ten_percent_of_the_brain_myth",
+   "quoteProb": 0.0820477396788855,
+   "supQuote": "And the consequence that somehow one would get supernatural powers by \"using the other 90 percent\" is silly.[0]https://en.wikipedia.org/wiki/Ten_percent_of_the_brain_myth",
+   "refQuote": "And the consequence that somehow one would get supernatural powers by \"using the other 90 percent\" is silly.[0]https://en.wikipedia.org/wiki/Ten_percent_of_the_brain_myth",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Ask HN: Great science fiction movies?”",
+   "url": "https://news.ycombinator.com/item?id=16129682",
+   "date": "2018-01-12T01:23:26Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5102731750514918,
+   "allSents": [
+    {
+     "text": "And the consequence that somehow one would get supernatural powers by \"using the other 90 percent\" is silly.[0]https://en.wikipedia.org/wiki/Ten_percent_of_the_brain_myth",
+     "entail": 0.13656857980376125,
+     "contradict": 0.15809937796774862,
+     "sim": 0.5102731750514918
+    },
+    {
+     "text": "Comment on “Ask HN: Great science fiction movies?”. >they have unique plots, that in my opinion are a bit closer to what could actually happenBut the entire premise behind Lucy (that humans only use 10% of their brains) is a myth[0].",
+     "entail": 0.01741851482686903,
+     "contradict": 0.02517388050807532,
+     "sim": 0.4908311439612646
+    }
+   ]
+  },
+  {
+   "support": 0.0005893076516408096,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Why you thought this was a valid point to make escapes me.10 percent is not trivial if someone is trying to lose weight by counting calories while eating foods that are obesogenic.",
+   "quoteProb": 0.0007857435355210795,
+   "supQuote": "Why you thought this was a valid point to make escapes me.10 percent is not trivial if someone is trying to lose weight by counting calories while eating foods that are obesogenic.",
+   "refQuote": "Why you thought this was a valid point to make escapes me.10 percent is not trivial if someone is trying to lose weight by counting calories while eating foods that are obesogenic.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Stop Eating Sugar (2020)”",
+   "url": "https://news.ycombinator.com/item?id=39623149",
+   "date": "2024-03-06T23:30:29Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.3663934285276481,
+   "allSents": [
+    {
+     "text": "Why you thought this was a valid point to make escapes me.10 percent is not trivial if someone is trying to lose weight by counting calories while eating foods that are obesogenic.",
+     "entail": 0.004142130381440622,
+     "contradict": 0.9239937080907727,
+     "sim": 0.3663934285276481
+    }
+   ]
+  },
+  {
+   "support": 0.8533817664526997,
+   "refute": 0.45537523383637357,
+   "stance": "supports",
+   "quote": "Fact or Fiction: You Can Only Use 10 Percent of Your Brain",
+   "quoteProb": 0.866997227923504,
+   "supQuote": "Fact or Fiction: You Can Only Use 10 Percent of Your Brain",
+   "refQuote": "If only 10 percent of the brain were used, the remaining 90 percent would degenerate.",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "jagranjosh.com",
+   "title": "Fact or Fiction: You Can Only Use 10 Percent of Your Brain",
+   "url": "https://www.jagranjosh.com/general-knowledge/fact-or-fiction-you-can-only-use-10-percent-of-your-brain-1671011513-1",
+   "date": "Wed, 14 Dec 2022 02:01:00 GMT",
+   "words": 740,
+   "maxSim": 0.7588776685149519,
+   "allSents": [
+    {
+     "text": "Due to a misunderstanding of the brain’s functioning and many inexplicable occurrences, there are several unfounded theories circulating in the world.One widespread notion is that people can only use 10 percent of their brain in their lifetime.",
+     "entail": 0.812535382040287,
+     "contradict": 0.0024553195796993533,
+     "sim": 0.7588776685149519
+    },
+    {
+     "text": "Fact or Fiction: You Can Only Use 10 Percent of Your Brain",
+     "entail": 0.866997227923504,
+     "contradict": 0.002908715292567333,
+     "sim": 0.727598814301859
+    },
+    {
+     "text": "But it’s completely false that you can only use 10 percent of the brain.",
+     "entail": 0.32081600363877877,
+     "contradict": 0.14416784832458623,
+     "sim": 0.7256507475799947
+    },
+    {
+     "text": "If we only used 10 percent of our brains, our skulls would have shrunk over the years.",
+     "entail": 0.6534264474631121,
+     "contradict": 0.2263680742010435,
+     "sim": 0.7148848571579072
+    },
+    {
+     "text": "The film Limitless, based on the 2002 novel The Dark Fields, had a similar premise as well.Can humans Use More Than 10 percent of Their Brain?There is little consensus on the functioning of the brain in the scientific community.",
+     "entail": 0.5232416668913678,
+     "contradict": 0.04634365359504683,
+     "sim": 0.7047271244765169
+    },
+    {
+     "text": "Today, we find out.Read on to know whether the belief that humans can only use 10 percent of the brain is fact or fiction.Origin of the '10 percent of the Brain' TheoryThe belief that humans can only use 10 percent of the brain originated in the early 20th century.",
+     "entail": 0.004050753967100568,
+     "contradict": 0.001576252769743196,
+     "sim": 0.6950560279230127
+    },
+    {
+     "text": "If only 10 percent of the brain were used, the remaining 90 percent would degenerate.",
+     "entail": 0.08307778434057903,
+     "contradict": 0.6321270216174315,
+     "sim": 0.672954309800138
+    }
+   ]
+  },
+  {
+   "support": 0.4397895289019907,
+   "refute": 0.0019719120314541897,
+   "stance": "neutral",
+   "quote": "The notion that people use just 10 percent of their brains is one of the most enduring myths of pop science.",
+   "quoteProb": 0.5863660211229318,
+   "supQuote": "The notion that people use just 10 percent of their brains is one of the most enduring myths of pop science.",
+   "refQuote": "The notion that people use just 10 percent of their brains is one of the most enduring myths of pop science.",
+   "read": false,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TheHealthSite",
+   "title": "Do we really use only 10% of our brain? Neurologist busts one of the biggest myths about the human mind",
+   "url": "https://www.thehealthsite.com/diseases-conditions/do-we-really-use-only-10-of-our-brain-neurologist-busts-one-of-the-biggest-myths-about-the-human-mind-1334386/",
+   "date": "Tue, 21 Jul 2026 17:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.690193457518439,
+   "allSents": [
+    {
+     "text": "The notion that people use just 10 percent of their brains is one of the most enduring myths of pop science.",
+     "entail": 0.977276701871553,
+     "contradict": 0.0029192594810621853,
+     "sim": 0.690193457518439
+    },
+    {
+     "text": "Neurologist busts one of the biggest myths about the human mind.",
+     "entail": 0.0009521838919941271,
+     "contradict": 0.015655204477730313,
+     "sim": 0.33678960875325525
+    }
+   ]
+  },
+  {
+   "support": 0.4193153492330225,
+   "refute": 0.007278356873078481,
+   "stance": "neutral",
+   "quote": "Do we use only 10% of our brains? Top neurologist busts 4 myths about brain, shares facts",
+   "quoteProb": 0.45992759985362563,
+   "supQuote": "Do we use only 10% of our brains? Top neurologist busts 4 myths about brain, shares facts",
+   "refQuote": "In an interview with HT Lifestyle, Dr Vinit Banga, director-neurology, Fortis Escorts Hospital, Faridabad said, “From the myth that we use only 10% of our brain to the myth that left-brained people are analytical and right-brained people are creative, popular beliefs about the brain simply don't stand up to scientific scrutiny.”",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Do we use only 10% of our brains? Top neurologist busts 4 myths about brain, shares facts",
+   "url": "https://www.hindustantimes.com/lifestyle/health/do-we-use-only-10-of-our-brains-top-neurologist-busts-4-myths-about-brain-shares-facts-101751462555391.html",
+   "date": "Wed, 02 Jul 2025 07:17:00 GMT",
+   "words": 610,
+   "maxSim": 0.7567189714544911,
+   "allSents": [
+    {
+     "text": "Do we use only 10% of our brains? Top neurologist busts 4 myths about brain, shares facts",
+     "entail": 0.7665459997560428,
+     "contradict": 0.006257768004707474,
+     "sim": 0.7567189714544911
+    },
+    {
+     "text": "Add these 6 foods to your diet and know their benefitsMyth 1: We only use 10% of our brains.Fact: One of the longest standing myths is the 10% brain use myth.",
+     "entail": 0.04720279103021722,
+     "contradict": 0.0007484997200966603,
+     "sim": 0.6393470505929767
+    },
+    {
+     "text": "In an interview with HT Lifestyle, Dr Vinit Banga, director-neurology, Fortis Escorts Hospital, Faridabad said, “From the myth that we use only 10% of our brain to the myth that left-brained people are analytical and right-brained people are creative, popular beliefs about the brain simply don't stand up to scientific scrutiny.”",
+     "entail": 0.7191563832265623,
+     "contradict": 0.018842961208232985,
+     "sim": 0.541295475987183
+    }
+   ]
+  },
+  {
+   "support": 0.0001629620110217973,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Scientists find a human-only gene that may help explain our brainpower.",
+   "quoteProb": 0.0002172826813623964,
+   "supQuote": "Scientists find a human-only gene that may help explain our brainpower.",
+   "refQuote": "Scientists find a human-only gene that may help explain our brainpower.",
+   "read": false,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Science Daily",
+   "title": "Scientists find a human-only gene that may help explain our brainpower",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wMmZVUlZueW91YUc2QXo3cDJlWFlRZXU3eEpMZDNWSFZZMi1EdXZOSXAxeW9JRURZRGtscW5LdTNPUnhCZE04MGtobEZLZFE0cEk2YnBLdWtUMnBQYzlybmdCaGR3LXRHM0tUYWdORQ?oc=5",
+   "date": "Mon, 31 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4172591427602922,
+   "allSents": [
+    {
+     "text": "Scientists find a human-only gene that may help explain our brainpower.",
+     "entail": 0.000648554446899738,
+     "contradict": 0.007989336544288702,
+     "sim": 0.4172591427602922
+    }
+   ]
+  },
+  {
+   "support": 0.00004367196664028426,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The human advantage: Stronger brains in the age of AI.",
+   "quoteProb": 0.000058229288853712346,
+   "supQuote": "The human advantage: Stronger brains in the age of AI.",
+   "refQuote": "The human advantage: Stronger brains in the age of AI.",
+   "read": false,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "McKinsey & Company",
+   "title": "The human advantage: Stronger brains in the age of AI",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTkhhcGd2VGRnYVZBamRWUXpiNzJUR3A2dDFzUWNRY0x3X1FZLWNHMVh3UWxZdXBHS21BSm13emxjeWJneEgwZGxiUWxDdzROVmJYWENOeE5kZGczWmxGd1J2T0MtSVRRT0NBa3pTQlZ3dURfVGsyRDdSUnlBQW85ejkxRUQ1YktTb05sOGNDRW9pb2taWGtobVl3?oc=5",
+   "date": "Thu, 15 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.37040636196638893,
+   "allSents": [
+    {
+     "text": "The human advantage: Stronger brains in the age of AI.",
+     "entail": 0.00028946604439707564,
+     "contradict": 0.00524074023367652,
+     "sim": 0.37040636196638893
+    }
+   ]
+  },
+  {
+   "support": 0.0039062057531446173,
+   "refute": 0.003630749646602419,
+   "stance": "neutral",
+   "quote": "Anthropic researcher says AI has more than 10% chance of 'killing all humans' after colleague quits.",
+   "quoteProb": 0.005208274337526156,
+   "supQuote": "Anthropic researcher says AI has more than 10% chance of 'killing all humans' after colleague quits.",
+   "refQuote": "Anthropic researcher says AI has more than 10% chance of 'killing all humans' after colleague quits.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/news",
+   "title": "Anthropic researcher says AI has more than 10% chance of 'killing all humans' after colleague quits",
+   "url": "https://www.reddit.com/r/news/comments/1wbk869/anthropic_researcher_says_ai_has_more_than_10/",
+   "date": "2026-09-09T12:29:53.000Z",
+   "score": 765,
+   "numComments": 222,
+   "words": 0,
+   "maxSim": 0.4284684617052711,
+   "allSents": [
+    {
+     "text": "Anthropic researcher says AI has more than 10% chance of 'killing all humans' after colleague quits.",
+     "entail": 0.014189443805408004,
+     "contradict": 0.17149512026924552,
+     "sim": 0.4284684617052711
+    }
+   ]
+  },
+  {
+   "support": 0.001999107397622875,
+   "refute": 0.018348559597888794,
+   "stance": "neutral",
+   "quote": "Anthropic Researcher Says AI Has 10% Chance of Killing All Humans.",
+   "quoteProb": 0.02446474613051839,
+   "supQuote": "Anthropic Researcher Says AI Has 10% Chance of Killing All Humans.",
+   "refQuote": "Anthropic Researcher Says AI Has 10% Chance of Killing All Humans.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "r/news",
+   "title": "Anthropic Researcher Says AI Has 10% Chance of Killing All Humans",
+   "url": "https://www.reddit.com/r/news/comments/1wbivan/anthropic_researcher_says_ai_has_10_chance_of/",
+   "date": "2026-09-09T11:25:43.000Z",
+   "score": 0,
+   "numComments": 34,
+   "words": 0,
+   "maxSim": 0.45970977483933606,
+   "allSents": [
+    {
+     "text": "Anthropic Researcher Says AI Has 10% Chance of Killing All Humans.",
+     "entail": 0.005841325532490619,
+     "contradict": 0.18482662943445258,
+     "sim": 0.45970977483933606
+    }
+   ]
+  }
+ ]
+}

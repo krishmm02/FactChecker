@@ -1,0 +1,1476 @@
+{
+ "id": "f10",
+ "claim": "Is the Great Wall of China visible from space with the naked eye?",
+ "label": false,
+ "ms": 26194,
+ "verdict": "FALSE",
+ "truth_score": 14,
+ "confidence": 78,
+ "counts": {
+  "read": 10,
+  "words": 6317,
+  "sentences": 99,
+  "supports": 0,
+  "refutes": 11,
+  "neutral": 19
+ },
+ "statement": "the Great Wall of China is visible from space with the naked eye",
+ "units": [
+  {
+   "support": 0.7137341342284945,
+   "refute": 0.9850465579976992,
+   "stance": "mixed",
+   "quote": "No, You Can’t See the Great Wall of China from Space.",
+   "quoteProb": 0.9982376202573321,
+   "supQuote": "Granger via Wikimedia Commons, CC0 (https://creativecommons.org/publicdomain/zero/1.0/), cropped and resized By Aris Manus Claim by claim Fringe: The Great Wall of China is the only human-made structure visible to the naked eye from space, or even from the Moon.",
+   "refQuote": "No, You Can’t See the Great Wall of China from Space.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Ancient Origins",
+   "title": "Can You Really See the Great Wall of China From Space?",
+   "url": "https://www.ancient-origins.net/news-history-archaeology/great-wall-of-china-visible-from-space-fact-check-00128450",
+   "date": "Tue, 24 Nov 2026 04:00:00 GMT",
+   "words": 1744,
+   "maxSim": 0.8781272128954338,
+   "allSents": [
+    {
+     "text": "Is it Really Possible to See the Great Wall of China from Space with a Naked Eye?",
+     "entail": 0.7723194233360466,
+     "contradict": 0.05196676898752294,
+     "sim": 0.8781272128954338
+    },
+    {
+     "text": "Is China's Great Wall Visible from Space?",
+     "entail": 0.005280434732749086,
+     "contradict": 0.7432751307529601,
+     "sim": 0.8531703902963429
+    },
+    {
+     "text": "Is the Great Wall of China Really Visible from Space?",
+     "entail": 0.014891496738558895,
+     "contradict": 0.44824735209496147,
+     "sim": 0.8503977980992569
+    },
+    {
+     "text": "Granger via Wikimedia Commons, CC0 (https://creativecommons.org/publicdomain/zero/1.0/), cropped and resized By Aris Manus Claim by claim Fringe: The Great Wall of China is the only human-made structure visible to the naked eye from space, or even from the Moon.",
+     "entail": 0.9478855036167605,
+     "contradict": 0.006141139342695932,
+     "sim": 0.8058275140952225
+    },
+    {
+     "text": "Can You Really See the Great Wall of China From Space?",
+     "entail": 0.02638145857888351,
+     "contradict": 0.8565162505841937,
+     "sim": 0.7941334527133159
+    },
+    {
+     "text": "No, You Can’t See the Great Wall of China from Space.",
+     "entail": 0.0004144068616508173,
+     "contradict": 0.9982376202573321,
+     "sim": 0.7829786371541547
+    },
+    {
+     "text": "China's Wall Less Great in View from Space.",
+     "entail": 0.011280026063696586,
+     "contradict": 0.9454733712188008,
+     "sim": 0.7332549713099168
+    }
+   ]
+  },
+  {
+   "support": 0.006485572360874222,
+   "refute": 0.8319077039816435,
+   "stance": "refutes",
+   "quote": "Can You Really See the Great Wall of China From Space?.",
+   "quoteProb": 0.9526328110802513,
+   "supQuote": "Can You Really See the Great Wall of China From Space?.",
+   "refQuote": "Can You Really See the Great Wall of China From Space?.",
+   "read": false,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Ancient Origins",
+   "title": "Can You Really See the Great Wall of China From Space?",
+   "url": "https://www.ancient-origins.net/news-history-archaeology/great-wall-of-china-visible-from-space-fact-check-00128450",
+   "date": "Sun, 22 Feb 2026 00:56:00 GMT",
+   "words": 0,
+   "maxSim": 0.7966177721640479,
+   "allSents": [
+    {
+     "text": "Can You Really See the Great Wall of China From Space?.",
+     "entail": 0.007306816247574293,
+     "contradict": 0.9526328110802513,
+     "sim": 0.7966177721640479
+    },
+    {
+     "text": "If there were an Olympic event for persistent global myths, the claim that the Great Wall of China is visible from space would win gold every single time.",
+     "entail": 0.00740029703367931,
+     "contradict": 0.7152403965572299,
+     "sim": 0.6170242669234781
+    }
+   ]
+  },
+  {
+   "support": 0.00271516870013236,
+   "refute": 0.8785451775762261,
+   "stance": "refutes",
+   "quote": "The Great Wall of China is not actually visible to the naked eye from orbit.",
+   "quoteProb": 0.9950214786333008,
+   "supQuote": "Few claims about human construction are repeated as often as the idea that a single ancient wall in China stands out to astronauts as the only such structure visible from space.",
+   "refQuote": "The Great Wall of China is not actually visible to the naked eye from orbit.",
+   "read": false,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "MSN",
+   "title": "The Great Wall of China is not actually visible to the naked eye from orbit",
+   "url": "https://www.msn.com/en-us/news/technology/the-great-wall-of-china-is-not-actually-visible-to-the-naked-eye-from-orbit/ar-AA2a2B2s",
+   "date": "Thu, 13 Aug 2026 13:11:00 GMT",
+   "words": 0,
+   "maxSim": 0.8196708211316305,
+   "allSents": [
+    {
+     "text": "The Great Wall of China is not actually visible to the naked eye from orbit.",
+     "entail": 0.0012659157070940236,
+     "contradict": 0.9950214786333008,
+     "sim": 0.8196708211316305
+    },
+    {
+     "text": "Few claims about human construction are repeated as often as the idea that a single ancient wall in China stands out to astronauts as the only such structure visible from space.",
+     "entail": 0.0037839354596931945,
+     "contradict": 0.9027924683743308,
+     "sim": 0.5958265469442123
+    }
+   ]
+  },
+  {
+   "support": 0.0025336769163945066,
+   "refute": 0.41759688955742996,
+   "stance": "neutral",
+   "quote": "Scientists stunned: it’s not the Great Wall astronauts see from space.",
+   "quoteProb": 0.55679585274324,
+   "supQuote": "Scientists stunned: it’s not the Great Wall astronauts see from space.",
+   "refQuote": "Scientists stunned: it’s not the Great Wall astronauts see from space.",
+   "read": false,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Futura, le média qui explore le monde",
+   "title": "Scientists stunned: it’s not the Great Wall astronauts see from space",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1YyS1pFdTlmc2otbGVlZ2hzcDA2eGM5UmotdDhzWlhIRnY0R2pXU1VrRl9CQmNFdGhWNlhwTW1feWZHZUVxMElnekRadWlNei1tMVVDWWM2bXVwa0ZlUGY1dEZwaU9JMklXNUUxWVphUER1ODFRVXlHbTl5V0g5Y3NSbXlINmRMeGZPa3ZiVkVnOTRwQXkwRVRmNHNwa0NEY1lGNkNiQ2RiVWpoWVE?oc=5",
+   "date": "Sat, 04 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6065542679659067,
+   "allSents": [
+    {
+     "text": "Scientists stunned: it’s not the Great Wall astronauts see from space.",
+     "entail": 0.0038570089688511563,
+     "contradict": 0.8953896238573256,
+     "sim": 0.6065542679659067
+    }
+   ]
+  },
+  {
+   "support": 0.28284947769048785,
+   "refute": 0.0008908495293869652,
+   "stance": "neutral",
+   "quote": "Essential Facts to Know About the Great Wall of China.",
+   "quoteProb": 0.37713263692065047,
+   "supQuote": "Essential Facts to Know About the Great Wall of China.",
+   "refQuote": "Essential Facts to Know About the Great Wall of China.",
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Travel + Leisure",
+   "title": "Essential Facts to Know About the Great Wall of China",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PYWhJZ05MX2tKUzl4ZUxORVppY1dCSzBMdGtpYVNWY3BCeHRlNUUyNWV1VXk4Z0Y0dzRCVEZ3VVNQbi1KR1pPZDdKMTBGSTIwZmtRaVRFQi1DUVU4Wk5feUZCeTFBb2owNUt1NTlab1RMS1d1YTNJ?oc=5",
+   "date": "Sun, 10 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5712965374912,
+   "allSents": [
+    {
+     "text": "Essential Facts to Know About the Great Wall of China.",
+     "entail": 0.4865392833349714,
+     "contradict": 0.002355241023116686,
+     "sim": 0.5712965374912
+    }
+   ]
+  },
+  {
+   "support": 0.20373673511056975,
+   "refute": 0.006748202209908759,
+   "stance": "neutral",
+   "quote": "Archaeologists Confirm Major Great Wall Of China Discovery.",
+   "quoteProb": 0.27164898014742633,
+   "supQuote": "Archaeologists Confirm Major Great Wall Of China Discovery.",
+   "refQuote": "Archaeologists Confirm Major Great Wall Of China Discovery.",
+   "read": false,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "TheTravel",
+   "title": "Archaeologists Confirm Major Great Wall Of China Discovery",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWFVHQUpJSThxZ3FuMEJOYWhLVmlTVzJnVXJOd3h2TnpkQ1BLVGkwLWI5RHV2YVFKOW1zQ3dSSmpIS1VCaDkyVFhpeDlxQnJYMFd2ZGtNTFh4Tk1fVGJpZ2VpZm4zQVVvWThNajFKZ29lakU5bkZoaWFMNXNVdXI1U2VJVFU2UjVCOHpMMVFBWlZxQQ?oc=5",
+   "date": "Mon, 15 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5673409221299018,
+   "allSents": [
+    {
+     "text": "Archaeologists Confirm Major Great Wall Of China Discovery.",
+     "entail": 0.35564006547939153,
+     "contradict": 0.018319967358312754,
+     "sim": 0.5673409221299018
+    }
+   ]
+  },
+  {
+   "support": 0.00044411500455273175,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "In pictures: images from Tiangong space station taken by Chinese astronauts.",
+   "quoteProb": 0.0005921533394036423,
+   "supQuote": "In pictures: images from Tiangong space station taken by Chinese astronauts.",
+   "refQuote": "In pictures: images from Tiangong space station taken by Chinese astronauts.",
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "South China Morning Post",
+   "title": "In pictures: images from Tiangong space station taken by Chinese astronauts",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXzk3b0ROSzRGdC1CTlgyWWZOdkl1NW0tZERveFAzMWdQWkVFZ3Q4bzlzNzloR0tud3dWc185bEVTd1JsN2lsUGRjZjBXNDhyV3N5ZWctcFAwX2o0OW92VVNhTmVuMlpsSW5Ud2l5QjlzaFB1aVBROFFBVmE2MHRaNXJVWWFZekx4N2dkWWItNGtTNTQ5YkRMRzFvR2E?oc=5",
+   "date": "Mon, 04 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4152596413550648,
+   "allSents": [
+    {
+     "text": "In pictures: images from Tiangong space station taken by Chinese astronauts.",
+     "entail": 0.0017981460496898159,
+     "contradict": 0.9704300869080387,
+     "sim": 0.4152596413550648
+    }
+   ]
+  },
+  {
+   "support": 0.007052988256407737,
+   "refute": 0.7278886118065758,
+   "stance": "refutes",
+   "quote": "Can You Really See the Great Wall of China From Space?.",
+   "quoteProb": 0.9526328110802513,
+   "supQuote": "Can You Really See the Great Wall of China From Space?.",
+   "refQuote": "Can You Really See the Great Wall of China From Space?.",
+   "read": false,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Ancient Origins",
+   "title": "Can You Really See the Great Wall of China From Space?",
+   "url": "https://www.ancient-origins.net/news-history-archaeology/great-wall-of-china-visible-from-space-fact-check-00128450",
+   "date": "Fri, 28 Aug 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7966177721640479,
+   "allSents": [
+    {
+     "text": "Can You Really See the Great Wall of China From Space?.",
+     "entail": 0.007306816247574293,
+     "contradict": 0.9526328110802513,
+     "sim": 0.7966177721640479
+    },
+    {
+     "text": "A popular line says the Great Wall is the only human-made structure you can see from space, even from the Moon.",
+     "entail": 0.006670317159972934,
+     "contradict": 0.07660650316206533,
+     "sim": 0.6301232079685336
+    }
+   ]
+  },
+  {
+   "support": 0.027378388848412236,
+   "refute": 0.02078444478953976,
+   "stance": "neutral",
+   "quote": "China’s great solar panel wall shaped like a horse is visible from space.",
+   "quoteProb": 0.03650451846454965,
+   "supQuote": "China’s great solar panel wall shaped like a horse is visible from space.",
+   "refQuote": "China’s great solar panel wall shaped like a horse is visible from space.",
+   "read": false,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Interesting Engineering",
+   "title": "China’s great solar panel wall shaped like a horse is visible from space",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43UlVBZEZQblpjckp5TjNoWWxURC1hUGFULVYyemFqeGhMLVBwMVBqWmJEZy1EX2M0RlI0QlFhbkdycmxEWHQ4cFVvNnBidGdZME9tOEVFVTh1UkN3cmpKaTlUckRDSXB1R0tCME5lT3ZnVElNRjh6eWh0RHk?oc=5",
+   "date": "Mon, 15 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7275367189411036,
+   "allSents": [
+    {
+     "text": "China’s great solar panel wall shaped like a horse is visible from space.",
+     "entail": 0.03650451846454965,
+     "contradict": 0.02771259305271968,
+     "sim": 0.7275367189411036
+    }
+   ]
+  },
+  {
+   "support": 0.0007068972940281,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "China Closes the Satellite Gap in Space Race With the U.S..",
+   "quoteProb": 0.0009425297253708,
+   "supQuote": "China Closes the Satellite Gap in Space Race With the U.S..",
+   "refQuote": "China Closes the Satellite Gap in Space Race With the U.S..",
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "WSJ",
+   "title": "China Closes the Satellite Gap in Space Race With the U.S.",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdTA3MjFhMnMyOTE4Q25rVG5PWTEtSE1aUy0wd25XalJUWndjZkZEd3NwNVhMS0Yxa2syMVdDR0V2SkJpd1EwYzFRemswMGRDX1J5cmhMZVZHa21MRHNQc0xRRWR6MV9JbndMbmk3aUhuUmpYeFNCU1FaRkpGUjRsMk1ZellBT2pQd2pfSnRzTEotdDB4eEk5SHJDM3VYbTA?oc=5",
+   "date": "Wed, 29 Jul 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3583219569636311,
+   "allSents": [
+    {
+     "text": "China Closes the Satellite Gap in Space Race With the U.S..",
+     "entail": 0.005656281459922419,
+     "contradict": 0.44760540776151403,
+     "sim": 0.3583219569636311
+    }
+   ]
+  },
+  {
+   "support": 0.0023375290127005863,
+   "refute": 0.008723080077351189,
+   "stance": "neutral",
+   "quote": "Top 7 landmarks on Earth visible from space: From the Great Wall of China to Mount Everest.",
+   "quoteProb": 0.011630773436468251,
+   "supQuote": "Top 7 landmarks on Earth visible from space: From the Great Wall of China to Mount Everest.",
+   "refQuote": "Top 7 landmarks on Earth visible from space: From the Great Wall of China to Mount Everest.",
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Times of India",
+   "title": "Top 7 landmarks on Earth visible from space: From the Great Wall of China to Mount Everest",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVDRrSzJEWXJ6em5md09PeVB2aF9YNmpNM01IRjUwdldDaVFlSHUwZHgzd1VodkpraTdnaFZFV1g4bmpwU1lzamR2VG1sOFpJcmpBbmg5WjE4MEZGalZoNFpMVHZ1Sm9ib2wzRnN0R1JXOTY5SnVqM1l2aDJ3RXpGOUt6UnB3TVdUU3JLbGdTVmZLUktJd1Eta2EwUDdMazF3S1cyTGs2dGxBYjY4eHBwbUZmRDdvWHYxRkNCWWpiaG5odnBoWnhSVjIwa0xFUktDZXZjNHFwd3NzUjB5NGFUeUVIX1JZUkN1Y1VYalR2V1JoS1NuQVB4TmpQQdIBgAJBVV95cUxPck1kUWhFTml2a3JKQjdMNUk4Z1F4cnhXZGdFUkEtOHRRd1FOaGxBUXphNlgzSVlLaHpRVXdNSzRtOVlKOXE0WVF0dWJHbWJBRTIyUTFZcXkxQXJxdU9rYmtnaWdyRFllY3hCYWMzX0JjbzhCUnFveHgzUkM0dmJpcXlBdnlBZWJGUnI1aW1MakNxNVdYMHdwUTlJZ28tS3dfRzBHQnNMTEpBUkhIcFhoV1NRb0NlY0RhblFqdnhnUllpOHpoVXVxUF9KZ0c3eG1SYXlBOHBIZmt1T0phc3RISkExQ3c4N09lbTM3eVdwTW9YaWlwejVibGxDc1gySDdL?oc=5",
+   "date": "Sun, 15 Feb 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6524456827447953,
+   "allSents": [
+    {
+     "text": "Top 7 landmarks on Earth visible from space: From the Great Wall of China to Mount Everest.",
+     "entail": 0.0031167053502674483,
+     "contradict": 0.015010956494173054,
+     "sim": 0.6524456827447953
+    }
+   ]
+  },
+  {
+   "support": 0.19022847947636656,
+   "refute": 0.0012606688112327654,
+   "stance": "neutral",
+   "quote": "China's Great Green Wall: The giant artificial forest designed to slow the expansion of 2 deserts.",
+   "quoteProb": 0.2536379726351554,
+   "supQuote": "China's Great Green Wall: The giant artificial forest designed to slow the expansion of 2 deserts.",
+   "refQuote": "China's Great Green Wall: The giant artificial forest designed to slow the expansion of 2 deserts.",
+   "read": false,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Live Science",
+   "title": "China's Great Green Wall: The giant artificial forest designed to slow the expansion of 2 deserts",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0R0bi1XZkhrWUJqbk9NR0htZkRlUlhYNFlFMGpzYnBYSE5hcUgxRXcwVlU3eThiNXhaQWN0SmRyMEtuTDd2ZUpicUxMQ1Atenp6Y25pZks0MURVX2tkUTFUNDFaaGwxQXVxZWdVVXBuNi1oN0FJaWI4T2FsUHk1Vlo2aE1UZzA5YTBrMGcwRjZQN1hHTDBXZC12Y2hOb0VXWURWT3RoMFFSSkF6clFIckloUWdaTHJmVk9WeVRqUm1DZWtCRUoydHBMOVEzNURlTjluZlNWY0hFQnM?oc=5",
+   "date": "Fri, 12 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4457039130402707,
+   "allSents": [
+    {
+     "text": "China's Great Green Wall: The giant artificial forest designed to slow the expansion of 2 deserts.",
+     "entail": 0.6092718347088495,
+     "contradict": 0.01961831740183149,
+     "sim": 0.4457039130402707
+    }
+   ]
+  },
+  {
+   "support": 0.08384057152532394,
+   "refute": 0.44351224886543567,
+   "stance": "neutral",
+   "quote": "Look up! China's mysterious space plane is visible over the US this week",
+   "quoteProb": 0.5402996223884837,
+   "supQuote": "And search for \"PRC TEST SPACECRAFT 4\".Select \"visible only\" to see upcoming passes and click on a date to bring up a detailed sky chart showing the spacecraft's predicted path across the sky, including where to look and when.What will China's space plane look like?To the naked eye, Shenlong will look like a small, steadily moving point of light, similar to a satellite gliding across the sky.Its brightness can vary significantly.",
+   "refQuote": "Look up! China's mysterious space plane is visible over the US this week",
+   "read": true,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Space.com",
+   "title": "Look up! China's mysterious space plane is visible over the US this week",
+   "url": "https://www.space.com/stargazing/chinas-secretive-space-plane-is-flying-over-the-us-this-week-heres-how-to-spot-it",
+   "date": "Mon, 23 Feb 2026 08:00:00 GMT",
+   "words": 655,
+   "maxSim": 0.6042210528345795,
+   "allSents": [
+    {
+     "text": "And search for \"PRC TEST SPACECRAFT 4\".Select \"visible only\" to see upcoming passes and click on a date to bring up a detailed sky chart showing the spacecraft's predicted path across the sky, including where to look and when.What will China's space plane look like?To the naked eye, Shenlong will look like a small, steadily moving point of light, similar to a satellite gliding across the sky.Its brightness can vary significantly.",
+     "entail": 0.1049359724765216,
+     "contradict": 0.026650899890860804,
+     "sim": 0.6042210528345795
+    },
+    {
+     "text": "Look up! China's mysterious space plane is visible over the US this week",
+     "entail": 0.0006161869545252497,
+     "contradict": 0.9905324405235282,
+     "sim": 0.5836391501028229
+    },
+    {
+     "text": "Although we don't know what it's up to, China's space agency has said it is testing technologies that \"will pave the way for more convenient and affordable round-trip methods for the peaceful use of space in the future.\"Under favorable conditions, Shenlong is bright enough to spot with the naked eye, according to Spaceweather.com.",
+     "entail": 0.09235422446585285,
+     "contradict": 0.10339071863589923,
+     "sim": 0.533942780412372
+    },
+    {
+     "text": "China's secretive space plane is making a series of passes over the United States in the coming days and you could spot it with your own eyes!The mysterious spacecraft, Shenlong, is currently orbiting Earth on its fourth mission.",
+     "entail": 0.007078928805933881,
+     "contradict": 0.8764184448428664,
+     "sim": 0.4724236325230752
+    },
+    {
+     "text": "But you'll need to set your alarm early, as some of the best viewing opportunities are in the predawn sky.When and where to see China's space plane According to satellite-tracking website Heavens-Above, skywatchers across the U.S. have several opportunities to spot Shenlong between Oct.",
+     "entail": 0.01391999348983634,
+     "contradict": 0.017116417241487464,
+     "sim": 0.44291941544001157
+    }
+   ]
+  },
+  {
+   "support": 0.00003520051762311523,
+   "refute": 0.07712632828477904,
+   "stance": "neutral",
+   "quote": "Revealed: The Human Traces Making Earth Visible From Deep Space.",
+   "quoteProb": 0.10283510437970539,
+   "supQuote": "Revealed: The Human Traces Making Earth Visible From Deep Space.",
+   "refQuote": "Revealed: The Human Traces Making Earth Visible From Deep Space.",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Futura, le média qui explore le monde",
+   "title": "Revealed: The Human Traces Making Earth Visible From Deep Space",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3JQY2Q0Nno3dFV0Y0M2eXlFdjdYTXRJbzVfOFdoX3VfN200WWwwZDNrYUdkQlhlQ2cyNkdIcTRrbENBOU91eHgxakkzSG9xcVhYREhGRDlSeGM5MklZSTVqVVI0azFwb3dLM2h1c0ZDMkVrV2cya0tjbTJFZzk5cnZjSVJtRzJfOWNyczJFdXpYM0g3NUt0dDdIR2RGZFFiNXM0U3locw?oc=5",
+   "date": "Fri, 05 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4509274670620239,
+   "allSents": [
+    {
+     "text": "Revealed: The Human Traces Making Earth Visible From Deep Space.",
+     "entail": 0.00010883975292164527,
+     "contradict": 0.9975123812125313,
+     "sim": 0.4509274670620239
+    }
+   ]
+  },
+  {
+   "support": 0.14665372944124452,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "66 billion trees have been planted in China's Great Green Wall — and they appear to be growing faster than natural forests.",
+   "quoteProb": 0.19553830592165936,
+   "supQuote": "66 billion trees have been planted in China's Great Green Wall — and they appear to be growing faster than natural forests.",
+   "refQuote": "66 billion trees have been planted in China's Great Green Wall — and they appear to be growing faster than natural forests.",
+   "read": false,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Live Science",
+   "title": "66 billion trees have been planted in China's Great Green Wall — and they appear to be growing faster than natural forests",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM3lBUkM0UlRXOVFkSVF4NTl3WHFWZURVZW1sejZtR2tBbXM1ZnNFNldNa3BOa2llcVZ1Z2J6SGZycVROTVJ0WDlQWXVHQ0FyWGItWkp4MERtOWctMW9RREJ4YVVpekVrc1ZiMjlXMkIwVVVGbjdzUHpITUotREFkQThPY0R6M2NRWnUyNXBheElZaHVoWXh1M0RRS2tGQ21IVjNZVFhlblZPNFA4Y0xmRGRRZGJwRzNjaWZFekxZNFJ5TllTNnFrZ1ZzMVZjMXdC?oc=5",
+   "date": "Tue, 30 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.39758660511726374,
+   "allSents": [
+    {
+     "text": "66 billion trees have been planted in China's Great Green Wall — and they appear to be growing faster than natural forests.",
+     "entail": 0.7013094367853314,
+     "contradict": 0.01201177884413932,
+     "sim": 0.39758660511726374
+    }
+   ]
+  },
+  {
+   "support": 0.012582953194262607,
+   "refute": 0.005030659576557316,
+   "stance": "neutral",
+   "quote": "China’s 400-kilometre Great Solar Wall stretches across a desert and is visible from space.",
+   "quoteProb": 0.016777270925683475,
+   "supQuote": "China’s 400-kilometre Great Solar Wall stretches across a desert and is visible from space.",
+   "refQuote": "China’s 400-kilometre Great Solar Wall stretches across a desert and is visible from space.",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Times of India",
+   "title": "China’s 400-kilometre Great Solar Wall stretches across a desert and is visible from space",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYXZMSVcyaHZLNHpfUFBLLW5teVhNbmJUZndtM2czXzhGUVFPbG11V3JsM01TRVFZdmRrYVprTzUtSHNkbUJOSWtucXRDWWFBdXBmQVVPa1ByUlZFRFhuQVlvRERrbHd0MmFwaVlKbDlhZF9zTnk3dTQ2S3I3MTFqaFpLYmhwT2F0R0xYVGprMk9oT3oyQ0RpTjRFMUw2cGNwVXV5b2kzZHloZXZwNnFKSE1Hanp2aVN2TkZmZ0E5QXo2SDlsRjZfUDN2R1pHNkx2X05hWHZla1MtdDZ2eW5XNWZlcHZIcnNIVE11WGs1UkdwMkh0aDdmUnQyd0VKX1pM0gGGAkFVX3lxTE5vUHktNlV4V0RUM1paZEhaVlRONzViQW95NVIzUDl0YmVhYjBoWnFJUkw0OTZZTVJoMFZkYXAtbFFucjk0Vm1OSF9hUmUxX2cySmdHcklETV9ZNEZ2bjhIVUFFVjJkNTRsbTJ2OG4tSktHeWF2QmFucXl0UVlBVkllWDFDQ1UtM1pjOU4zclBGcWZTeVR4MlRIUjRORllwVlNQbGNOSGc1WnNXd0dvMEh1V2U4U3hwRzVtZk1uWE5sTF9acW1mZk5Db0RCb3RVVzhJRWg5VlpVU0stb1FiYnVfYVRzNWhHOVZGQUxUX0N2YTluUzV5aXY5RkVWSjdRUjhqOS1ybnc?oc=5",
+   "date": "Mon, 22 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.7069570270828023,
+   "allSents": [
+    {
+     "text": "China’s 400-kilometre Great Solar Wall stretches across a desert and is visible from space.",
+     "entail": 0.016777270925683475,
+     "contradict": 0.007012422212062719,
+     "sim": 0.7069570270828023
+    }
+   ]
+  },
+  {
+   "support": 0.0006835217592680094,
+   "refute": 0.7466051044784587,
+   "stance": "refutes",
+   "quote": "An Analysis By NASA Highlighted That the Great Wall of China and the Pyramids of Egypt Are Not Visible to the Naked Eye From the International Space Station, and Only One Man-Made Structure Is Visible in This Way.",
+   "quoteProb": 0.995473472637945,
+   "supQuote": "An Analysis By NASA Highlighted That the Great Wall of China and the Pyramids of Egypt Are Not Visible to the Naked Eye From the International Space Station, and Only One Man-Made Structure Is Visible in This Way.",
+   "refQuote": "An Analysis By NASA Highlighted That the Great Wall of China and the Pyramids of Egypt Are Not Visible to the Naked Eye From the International Space Station, and Only One Man-Made Structure Is Visible in This Way.",
+   "read": false,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "CPG Click Oil and Gas",
+   "title": "An Analysis By NASA Highlighted That the Great Wall of China and the Pyramids of Egypt Are Not Visible to the Naked Eye From the International Space Station, and Only One Man-Made Structure Is Visible in This Way",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxON0ZCWkdGYk91ODdzY1FUYmVla0J6VThweUtfd1lLMEpCQWtQY0l5cExWM25DZ2E0VzhrU0xyS2c3YTh2N3c3eWtJZllxMUlFaTNoTk1YQ0ZyeHVGVGwyUnFjOWZmVlcxaGxBUWwxTXBhQTlVa1ZlTi0yVzVUTDhaMzV0LTQ3ZHp5SmlVZ2xCbVMwcklCSF9ta2gwdjhlZlFrQms1eU1ERFVoNTI2TVVmYzhadjg3NzVaWENDWjcwUFJmQnk2enBFUW0wOWVwQVJPb3NYZmNBX3ZLUEpRRWl3bkRUVWhpbDVJZC10OXNpRzVnWTF6OUtGLVVpNjdwYklwaDRmTUNhLUNHQmNNTGpsRmp3NmNHNzFrRVFpQTNYbDB2b3UzTi1wWkJETV9rQ0l1ODk5aVpkaXBieXFvTC1IX2wzNA?oc=5",
+   "date": "Fri, 09 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.8305307063089871,
+   "allSents": [
+    {
+     "text": "An Analysis By NASA Highlighted That the Great Wall of China and the Pyramids of Egypt Are Not Visible to the Naked Eye From the International Space Station, and Only One Man-Made Structure Is Visible in This Way.",
+     "entail": 0.0009113623456906793,
+     "contradict": 0.995473472637945,
+     "sim": 0.8305307063089871
+    }
+   ]
+  },
+  {
+   "support": 0.0010422107289185024,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The world’s largest beaver dam is so big that you can see it from space.",
+   "quoteProb": 0.00138961430522467,
+   "supQuote": "The world’s largest beaver dam is so big that you can see it from space.",
+   "refQuote": "The world’s largest beaver dam is so big that you can see it from space.",
+   "read": false,
+   "aid": "A29",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Times of India",
+   "title": "The world’s largest beaver dam is so big that you can see it from space",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaGdfandCeUhCZktuZEw4R3FDLVMxeDM5cWUyandFS25xOFF3VVdSUWhhbGppZGhiaFB6anptMTRrQmc0OUdBb0VUaXVEdGo1RXJuZnE2VFg0X1k4QU44UHBkNzhHZGw1QTMtd1ZYQ2JYUldRb2lxWXJqNUp4TTFxR3ZkNGNidkJab080WlpsQ1dYd3FqWHo2M3AtMlc4akd3M2QtR3hBaDZaaEtzdER1WFFwbkxNRVRrdXdPTmxxbTV1TFR3S0hJZDlfd2N4TVBqblJuVWRObEF2cDRSUWM3Tm8tSjAtT1HSAewBQVVfeXFMTnh2X3BORl94bkFHUFlHQlNFR0xodFR2ZmMtb1lYT1hOV2dKZlJqNHJGMWZHTHExUnlwU0xuMk1pVUNhVGFCNU1zYTJ3YjZhRlJwY0hrZm5YQklTSkNCZlpCcElFSVJodjdzRmpmM3IyaXNveGt0YW9WcVVIZE1WZjRBQnJqM2haZkhNOGtSVUtnaXlEUXlyQUFIa0ZUVk5xUnlVQ19qQkJQUElqdHBHMXlFV0FfT001RFliRkhXLWZtdWw1YzFiN3ZkM1FXVjVXd2FTNm5Bb284ZFdNMjdiOWN2bEZHVkdZeFhEdGk?oc=5",
+   "date": "Fri, 16 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3385773449719352,
+   "allSents": [
+    {
+     "text": "The world’s largest beaver dam is so big that you can see it from space.",
+     "entail": 0.012607529294264862,
+     "contradict": 0.028474231226479543,
+     "sim": 0.3385773449719352
+    }
+   ]
+  },
+  {
+   "support": 0.049804059320472216,
+   "refute": 0.46102034642906753,
+   "stance": "refutes",
+   "quote": "China is building a 250-mile \"great wall\" of solar panels along a desert, wide enough to see from space, and one piece is shaped like a galloping horse the size of a small city, a Guinness record visible from orbit.",
+   "quoteProb": 0.6146937952387567,
+   "supQuote": "China is building a 250-mile \"great wall\" of solar panels along a desert, wide enough to see from space, and one piece is shaped like a galloping horse the size of a small city, a Guinness record visible from orbit.",
+   "refQuote": "China is building a 250-mile \"great wall\" of solar panels along a desert, wide enough to see from space, and one piece is shaped like a galloping horse the size of a small city, a Guinness record visible from orbit.",
+   "read": false,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Autonocion.com",
+   "title": "China is building a 250-mile \"great wall\" of solar panels along a desert, wide enough to see from space, and one piece is shaped like a galloping horse the size of a small city, a Guinness record visible from orbit",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VcDJqUWRzeHJpWGg0QldNZ1ExT0FEd2QtaldzNjlabVg3MTFTdXFDeTRKbFE3WDg2Y1QyQTZJU0pRYW80cUFzbjFsXy1Qb21sdkV1NXNKSE42bS1PN1hlMjlsekxXeGFpbDdseQ?oc=5",
+   "date": "Sun, 14 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6790899728228101,
+   "allSents": [
+    {
+     "text": "China is building a 250-mile \"great wall\" of solar panels along a desert, wide enough to see from space, and one piece is shaped like a galloping horse the size of a small city, a Guinness record visible from orbit.",
+     "entail": 0.06640541242729629,
+     "contradict": 0.7117532823153385,
+     "sim": 0.6790899728228101
+    }
+   ]
+  },
+  {
+   "support": 0.0020481473621209822,
+   "refute": 0.9958263492279422,
+   "stance": "refutes",
+   "quote": "The Great Wall is only about 30 feet wide and made of materials that blend into the surrounding terrain, making it very difficult to see from orbit.While the Great Wall of China is an impressive landmark, it is not visible from space with the naked eye.",
+   "quoteProb": 0.9968943015994054,
+   "supQuote": "Armstrong reported that he only saw natural features such as continents, lakes, and scattered white spots on a blue background.\"The Great Wall of China, frequently billed as the only man-made object visible from space, generally isn't, at least to the unaided eye in low Earth orbit.",
+   "refQuote": "The Great Wall is only about 30 feet wide and made of materials that blend into the surrounding terrain, making it very difficult to see from orbit.While the Great Wall of China is an impressive landmark, it is not visible from space with the naked eye.",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Is Great Wall of China Visible From Space? Debunking Space-based Myth",
+   "url": "https://timesofindia.indiatimes.com/viral-news/is-great-wall-of-china-visible-from-space-debunking-space-based-myth/articleshow/98935639.cms",
+   "date": "Thu, 23 Mar 2023 05:46:00 GMT",
+   "words": 517,
+   "maxSim": 0.9122682410953402,
+   "allSents": [
+    {
+     "text": "Some people believe that the Great Wall is visible from space, while others argue that it is not.What's the right answer?The short answer is that the Great Wall of China is not visible from space with the naked eye.",
+     "entail": 0.0011989511339534078,
+     "contradict": 0.9926224921135522,
+     "sim": 0.9122682410953402
+    },
+    {
+     "text": "The Great Wall is only about 30 feet wide and made of materials that blend into the surrounding terrain, making it very difficult to see from orbit.While the Great Wall of China is an impressive landmark, it is not visible from space with the naked eye.",
+     "entail": 0.0006865663838812461,
+     "contradict": 0.9968943015994054,
+     "sim": 0.8797454800053867
+    },
+    {
+     "text": "The Great Wall of China (Image Source: Freepik)The Great Wall of China is an iconic landmark and an impressive engineering feat, but is it visible from space?",
+     "entail": 0.0004996646955777717,
+     "contradict": 0.9844759528744453,
+     "sim": 0.8372827196963087
+    },
+    {
+     "text": "Is Great Wall of China Visible From Space? Debunking Space-based Myth",
+     "entail": 0.0011255538046115365,
+     "contradict": 0.9704658031569091,
+     "sim": 0.8248846724748092
+    },
+    {
+     "text": "However, the Great Wall is only about 8 meters (26 feet) wide, which is too narrow to be seen from that altitude.Even from higher orbits, such as those of the International Space Station (ISS), the Great Wall is not visible to the naked eye.",
+     "entail": 0.0003321778479197768,
+     "contradict": 0.9841070759799055,
+     "sim": 0.7638327781291986
+    },
+    {
+     "text": "Armstrong reported that he only saw natural features such as continents, lakes, and scattered white spots on a blue background.\"The Great Wall of China, frequently billed as the only man-made object visible from space, generally isn't, at least to the unaided eye in low Earth orbit.",
+     "entail": 0.002491072922703962,
+     "contradict": 0.9905370042627332,
+     "sim": 0.757740956403412
+    },
+    {
+     "text": "So why do some people claim the Great Wall is visible from space?",
+     "entail": 0.001565180304216292,
+     "contradict": 0.5965592042529447,
+     "sim": 0.7146588480823097
+    }
+   ]
+  },
+  {
+   "support": 0.0004009481436338848,
+   "refute": 0.9093907911298924,
+   "stance": "refutes",
+   "quote": "Great Wall of China, pyramids of Egypt are not visible from space, only human construction visible from space is…, it’s located in…..",
+   "quoteProb": 0.9957177259339564,
+   "supQuote": "Great Wall of China, pyramids of Egypt are not visible from space, only human construction visible from space is…, it’s located in…..",
+   "refQuote": "Great Wall of China, pyramids of Egypt are not visible from space, only human construction visible from space is…, it’s located in…..",
+   "read": false,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "Great Wall of China, pyramids of Egypt are not visible from space, only human construction visible from space is…, it’s located in….",
+   "url": "https://www.india.com/viral/great-wall-of-china-pyramids-of-egypt-are-not-visible-from-space-only-human-construction-visible-from-space-is-el-ejido-spain-7832412/",
+   "date": "Tue, 20 May 2025 08:56:00 GMT",
+   "words": 0,
+   "maxSim": 0.7421330011008288,
+   "allSents": [
+    {
+     "text": "Great Wall of China, pyramids of Egypt are not visible from space, only human construction visible from space is…, it’s located in…..",
+     "entail": 0.00046470623615149436,
+     "contradict": 0.9957177259339564,
+     "sim": 0.7421330011008288
+    },
+    {
+     "text": "El Ejido, Spain: We all have heard since our childhood that Great Wall of China and the pyramids of Gaza are visible from space, but let us tell you that all of these stories were myth.",
+     "entail": 0.00038382813105638543,
+     "contradict": 0.9822075036264954,
+     "sim": 0.6186576108356729
+    }
+   ]
+  },
+  {
+   "support": 0.055414218850467205,
+   "refute": 0.9439009971089961,
+   "stance": "refutes",
+   "quote": "February 10, 2026 / 15:24 IST The Great Wall Isn’t What Astronauts See From Orbit, This Shimmering Human Footprint Is (Image: Canva) The article explores why the Great Wall of China is rarely visible from space, despite long held myths, and how Spain’s Almería greenhouses became one of Earth’s clearest human made features from orbit.",
+   "quoteProb": 0.9970612723683346,
+   "supQuote": "The story claimed China’s Great Wall could be seen from the Moon, a tale that endured long before rockets or astronauts existed.",
+   "refQuote": "February 10, 2026 / 15:24 IST The Great Wall Isn’t What Astronauts See From Orbit, This Shimmering Human Footprint Is (Image: Canva) The article explores why the Great Wall of China is rarely visible from space, despite long held myths, and how Spain’s Almería greenhouses became one of Earth’s clearest human made features from orbit.",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "This human landmark truly shines from space, not the Great Wall of China, say astronauts",
+   "url": "https://www.moneycontrol.com/science/this-human-landmark-truly-shines-from-space-not-the-great-wall-of-china-say-astronauts-article-13821635.html",
+   "date": "Tue, 10 Feb 2026 01:53:00 GMT",
+   "words": 553,
+   "maxSim": 0.7647140287027335,
+   "allSents": [
+    {
+     "text": "February 10, 2026 / 15:24 IST The Great Wall Isn’t What Astronauts See From Orbit, This Shimmering Human Footprint Is (Image: Canva) The article explores why the Great Wall of China is rarely visible from space, despite long held myths, and how Spain’s Almería greenhouses became one of Earth’s clearest human made features from orbit.",
+     "entail": 0.0003213694461136829,
+     "contradict": 0.9970612723683346,
+     "sim": 0.7647140287027335
+    },
+    {
+     "text": "This human landmark truly shines from space, not the Great Wall of China, say astronauts",
+     "entail": 0.0007012072986171369,
+     "contradict": 0.9943402829847189,
+     "sim": 0.6566655112200765
+    },
+    {
+     "text": "The story claimed China’s Great Wall could be seen from the Moon, a tale that endured long before rockets or astronauts existed.",
+     "entail": 0.08386717744931169,
+     "contradict": 0.028069641104079505,
+     "sim": 0.6062874867859949
+    },
+    {
+     "text": "For centuries, people believed the Great Wall ruled space views, yet astronauts spotted something else entirely.",
+     "entail": 0.00040129181298270987,
+     "contradict": 0.9896510844587735,
+     "sim": 0.5762315589847345
+    },
+    {
+     "text": "Even from low Earth orbit aboard the International Space Station, the Great Wall remains difficult to detect.",
+     "entail": 0.00022692018078216216,
+     "contradict": 0.9957766026766569,
+     "sim": 0.5648974301207476
+    },
+    {
+     "text": "Rather than ancient stone walls, astronauts noticed a vast white expanse along Spain’s southern coast that stood out clearly against the darker Earth below.Why the Great Wall fades from spaceThe Great Wall legend likely began with eighteenth century writers speculating without evidence.",
+     "entail": 0.002209782238655641,
+     "contradict": 0.213966277804526,
+     "sim": 0.5341884042903167
+    },
+    {
+     "text": "The Great Wall, despite its legend, remains mostly hidden, while modern industry leaves a far brighter signature.",
+     "entail": 0.0002322993086970962,
+     "contradict": 0.9939263596207336,
+     "sim": 0.4860268805311484
+    }
+   ]
+  },
+  {
+   "support": 0.009143070103534389,
+   "refute": 0.6377347741715698,
+   "stance": "refutes",
+   "quote": "Most people believed that mega man-made structures such as the Great Wall of China or the pyramids could be visible from space.",
+   "quoteProb": 0.648214067951999,
+   "supQuote": "Not Palm Jumeirah Islands, Burj Khalifa or Great Wall of China, real human-made marvel visible from space is…",
+   "refQuote": "Most people believed that mega man-made structures such as the Great Wall of China or the pyramids could be visible from space.",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "Not Palm Jumeirah Islands, Burj Khalifa or Great Wall of China, real human-made marvel visible from space is…",
+   "url": "https://www.india.com/news/world/not-palm-jumeirah-islands-burj-khalifa-or-great-wall-of-china-real-human-made-marvel-visible-from-space-is-7840754/",
+   "date": "Sat, 24 May 2025 23:59:00 GMT",
+   "words": 388,
+   "maxSim": 0.6873825915194731,
+   "allSents": [
+    {
+     "text": "Most people believed that mega man-made structures such as the Great Wall of China or the pyramids could be visible from space.",
+     "entail": 0.003010821631934446,
+     "contradict": 0.7272882624126901,
+     "sim": 0.6873825915194731
+    },
+    {
+     "text": "Not Palm Jumeirah Islands, Burj Khalifa or Great Wall of China, real human-made marvel visible from space is…",
+     "entail": 0.009143070103534389,
+     "contradict": 0.7413595133700751,
+     "sim": 0.665345294110077
+    },
+    {
+     "text": "Not Palm Jumeirah Islands, Burj Khalifa or Great Wall of China, real human-made marvel visible from space is…",
+     "entail": 0.009143070103534389,
+     "contradict": 0.7413595133700751,
+     "sim": 0.665345294110077
+    }
+   ]
+  },
+  {
+   "support": 0.002421050380395924,
+   "refute": 0.9945624521278523,
+   "stance": "refutes",
+   "quote": "It’s not wide enough, and its colour often blends in with the surrounding landscape, making it hard to pick out from above.Even astronauts have spoken about this.Yang Liwei, China’s first astronaut, said after his 2003 mission that he could not see the Great Wall from space.",
+   "quoteProb": 0.9958281425674937,
+   "supQuote": "Over time, it became accepted as fact.In reality, astronauts say many man-made objects are easier to see than the Great Wall.",
+   "refQuote": "It’s not wide enough, and its colour often blends in with the surrounding landscape, making it hard to pick out from above.Even astronauts have spoken about this.Yang Liwei, China’s first astronaut, said after his 2003 mission that he could not see the Great Wall from space.",
+   "read": true,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "News18",
+   "title": "Can You Really See The Great Wall From Space? Not Quite",
+   "url": "https://www.news18.com/viral/can-you-really-see-the-great-wall-from-space-not-quite-ws-el-10053100.html",
+   "date": "Thu, 23 Apr 2026 08:30:00 GMT",
+   "words": 483,
+   "maxSim": 0.7396930785026927,
+   "allSents": [
+    {
+     "text": "It’s one of those things that sounds believable — after all, the wall is thousands of kilometres long.But that’s not how visibility works.From low Earth orbit, where astronauts travel, the Great Wall is actually very difficult to see with the naked eye.",
+     "entail": 0.00038328413832450356,
+     "contradict": 0.9907653808089282,
+     "sim": 0.7396930785026927
+    },
+    {
+     "text": "It’s not wide enough, and its colour often blends in with the surrounding landscape, making it hard to pick out from above.Even astronauts have spoken about this.Yang Liwei, China’s first astronaut, said after his 2003 mission that he could not see the Great Wall from space.",
+     "entail": 0.0003059739315697129,
+     "contradict": 0.9958281425674937,
+     "sim": 0.7393098754083334
+    },
+    {
+     "text": "Can You Really See The Great Wall From Space? Not Quite",
+     "entail": 0.000524940782677124,
+     "contradict": 0.9795553160661535,
+     "sim": 0.7062609251197424
+    },
+    {
+     "text": "News viral Can You Really See The Great Wall From Space?",
+     "entail": 0.00773414370639505,
+     "contradict": 0.06930470714416019,
+     "sim": 0.6362181279060491
+    },
+    {
+     "text": "Over time, it became accepted as fact.In reality, astronauts say many man-made objects are easier to see than the Great Wall.",
+     "entail": 0.00448226316224165,
+     "contradict": 0.06344604904490804,
+     "sim": 0.538401981512546
+    },
+    {
+     "text": "It was mentioned in books and popular writing in the early 20th century, at a time when no one had actually seen Earth from space.",
+     "entail": 0.0004287066579564945,
+     "contradict": 0.962902410476564,
+     "sim": 0.3407855574069039
+    }
+   ]
+  },
+  {
+   "support": 0.6329771618756198,
+   "refute": 0.883385540774047,
+   "stance": "mixed",
+   "quote": "Contrary to popular belief, the Great Wall of China is NOT visible to the naked eye from space, as confirmed by NASA.",
+   "quoteProb": 0.9974266118214661,
+   "supQuote": "The Great Wall of China is one of the most iconic architectural marvels in the world.",
+   "refQuote": "Contrary to popular belief, the Great Wall of China is NOT visible to the naked eye from space, as confirmed by NASA.",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Is the Great Wall of China really visible from space?",
+   "url": "https://timesofindia.indiatimes.com/travel/destinations/is-the-great-wall-of-china-really-visible-from-space/articleshow/107587883.cms",
+   "date": "Sat, 10 Feb 2024 08:01:00 GMT",
+   "words": 497,
+   "maxSim": 0.9337101779880379,
+   "allSents": [
+    {
+     "text": "Contrary to popular belief, the Great Wall of China is NOT visible to the naked eye from space, as confirmed by NASA.",
+     "entail": 0.0004902335190949406,
+     "contradict": 0.9974266118214661,
+     "sim": 0.9337101779880379
+    },
+    {
+     "text": "Is the Great Wall of China really visible from space?",
+     "entail": 0.005615398556565611,
+     "contradict": 0.750411515204149,
+     "sim": 0.8503977980992569
+    },
+    {
+     "text": "Its construction required the labour of millions of workers over several centuries, making it one of the most ambitious building projects in history.So, is the Great Wall of China really visible from space?",
+     "entail": 0.0015480595952536403,
+     "contradict": 0.7474779399246319,
+     "sim": 0.8116100043011124
+    },
+    {
+     "text": "The Great Wall of China is one of the most iconic architectural marvels in the world.",
+     "entail": 0.8024912105132306,
+     "contradict": 0.0009014530750516536,
+     "sim": 0.60371591590006
+    },
+    {
+     "text": "This assertion is supported by astronauts, who state that no man-made objects are discernible from space without the aid of specialised equipment.Today, the Great Wall is divided into several sections, each with its own unique characteristics and attractions.",
+     "entail": 0.00023024318675153767,
+     "contradict": 0.9905697626561616,
+     "sim": 0.5839245456616068
+    },
+    {
+     "text": "Whether hiking along rugged trails or taking a leisurely stroll, the experience of standing atop this historic monument is nothing short of awe-inspiring.In addition to its historical significance, the Great Wall also holds cultural and symbolic importance for the Chinese people.",
+     "entail": 0.32835577328144205,
+     "contradict": 0.005610545008019742,
+     "sim": 0.5327880748007732
+    },
+    {
+     "text": "Organisations such as the China Great Wall Society are dedicated to the conservation and restoration of this cultural heritage site.Also read: 10 best port cities in the worldAs one of the most iconic landmarks in the world, the Great Wall of China continues to inspire wonder and admiration, serving as a lasting symbol of human achievement and the enduring spirit of the Chinese people.",
+     "entail": 0.7056054848869634,
+     "contradict": 0.0015476084159066917,
+     "sim": 0.5196411038986949
+    }
+   ]
+  },
+  {
+   "support": 0.35820802821984277,
+   "refute": 0.01599679840169075,
+   "stance": "neutral",
+   "quote": "Updated on: 09 Nov 2026, 3:15 pm2 min readThe China Great Wall Museum, located at the foot of the iconic Badaling section of the Great Wall in Beijing's Yanqing District, officially reopened for trial operations on recently after a massive architectural transformation and exhibition upgrade that kept it closed since April 2022.",
+   "quoteProb": 0.35987316041324463,
+   "supQuote": "Updated on: 09 Nov 2026, 3:15 pm2 min readThe China Great Wall Museum, located at the foot of the iconic Badaling section of the Great Wall in Beijing's Yanqing District, officially reopened for trial operations on recently after a massive architectural transformation and exhibition upgrade that kept it closed since April 2022.",
+   "refQuote": "Updated on: 09 Nov 2026, 3:15 pm2 min readThe China Great Wall Museum, located at the foot of the iconic Badaling section of the Great Wall in Beijing's Yanqing District, officially reopened for trial operations on recently after a massive architectural transformation and exhibition upgrade that kept it closed since April 2022.",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Indulgexpress",
+   "title": "The China Great Wall Museum reopens after 3 years! Here's what's new",
+   "url": "https://www.indulgexpress.com/travel/2026/Nov/09/the-china-great-wall-museum-reopens-after-3-years-heres-whats-new",
+   "date": "Mon, 09 Nov 2026 07:15:00 GMT",
+   "words": 357,
+   "maxSim": 0.5138260507276097,
+   "allSents": [
+    {
+     "text": "Updated on: 09 Nov 2026, 3:15 pm2 min readThe China Great Wall Museum, located at the foot of the iconic Badaling section of the Great Wall in Beijing's Yanqing District, officially reopened for trial operations on recently after a massive architectural transformation and exhibition upgrade that kept it closed since April 2022.",
+     "entail": 0.5890564115833055,
+     "contradict": 0.06675034263819926,
+     "sim": 0.5138260507276097
+    },
+    {
+     "text": "The China Great Wall Museum reopens after 3 years! Here's what's new",
+     "entail": 0.6782439268706215,
+     "contradict": 0.006542256179924888,
+     "sim": 0.48227132772757575
+    },
+    {
+     "text": "The displays trace the detailed history, defence mechanics and cultural evolution of the Wall over two millennia.",
+     "entail": 0.0011532513233164319,
+     "contradict": 0.0018843167542718462,
+     "sim": 0.3946561916410675
+    },
+    {
+     "text": "To prevent the building from obstructing the environment, its physical height was intentionally slashed from 16 meters down to 9 meters, allowing it to seamlessly blend into the surrounding terrain and vegetation.The newly designed second floor features a vast, long-span cantilevered steel structure coupled with a full-glass curtain wall, granting visitors sweeping panoramic views of the real Badaling Great Wall snaking along the ridges outside.",
+     "entail": 0.24683547215676932,
+     "contradict": 0.16732581045576703,
+     "sim": 0.3411797902888595
+    },
+    {
+     "text": "Specialised halls like the Peace Hall and Great Wall Hall delve into its lesser-known historical context, showing how the Wall acted less as a hard barrier and more as a dynamic trading hub for the Silk Road.For more updates, join/follow our WhatsApp, Telegram and YouTube channels.",
+     "entail": 0.04560562657661085,
+     "contradict": 0.12517814405084615,
+     "sim": 0.3404818754934861
+    }
+   ]
+  },
+  {
+   "support": 0.0003797603500863969,
+   "refute": 0.8512192431343686,
+   "stance": "refutes",
+   "quote": "Great Wall of China, pyramids of Egypt are not visible from space, only human construction visible from space is…, it’s located in….",
+   "quoteProb": 0.9960330447875739,
+   "supQuote": "Great Wall of China, pyramids of Egypt are not visible from space, only human construction visible from space is…, it’s located in….",
+   "refQuote": "Great Wall of China, pyramids of Egypt are not visible from space, only human construction visible from space is…, it’s located in….",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "India",
+   "title": "Great Wall of China, pyramids of Egypt are not visible from space, only human construction visible from space is…, it’s located in….",
+   "url": "https://www.india.com/viral/great-wall-of-china-pyramids-of-egypt-are-not-visible-from-space-only-human-construction-visible-from-space-is-el-ejido-spain-7832412/",
+   "date": "Sat, 31 Oct 2026 07:00:00 GMT",
+   "words": 337,
+   "maxSim": 0.7501303114837145,
+   "allSents": [
+    {
+     "text": "Great Wall of China, pyramids of Egypt are not visible from space, only human construction visible from space is…, it’s located in….",
+     "entail": 0.0004349556476897374,
+     "contradict": 0.9960330447875739,
+     "sim": 0.7501303114837145
+    },
+    {
+     "text": "El Ejido of Spain- Wikipedia image El Ejido, Spain: We all have heard since our childhood that Great Wall of China and the pyramids of Gaza are visible from space, but let us tell you that all of these stories were myth.",
+     "entail": 0.0005035909063119211,
+     "contradict": 0.9761483321964652,
+     "sim": 0.5480884752126594
+    },
+    {
+     "text": "El Ejido area of Spain visible from space?",
+     "entail": 0.0000778384679394537,
+     "contradict": 0.9993362181158406,
+     "sim": 0.3841402492983713
+    },
+    {
+     "text": "It has been reported that the El Ejido of Spain can be seen from space due to its reflective white plastic covering.",
+     "entail": 0.000051166218475496515,
+     "contradict": 0.9992756061714048,
+     "sim": 0.3795365455672566
+    },
+    {
+     "text": "It has been reported that the El Ejido of Spain can be seen from space due to its reflective white plastic covering.",
+     "entail": 0.000051166218475496515,
+     "contradict": 0.9992756061714048,
+     "sim": 0.3795365455672566
+    },
+    {
+     "text": "Here are all the details you need to know about El Ejido, Spain and why its visible from space.",
+     "entail": 0.00015423864467818576,
+     "contradict": 0.9970443827174033,
+     "sim": 0.3764804016131934
+    },
+    {
+     "text": "Moreover, US’ NASA and Spanish astronaut Pedro Duque have also confirmed that these greenhouses of Spain are visible from space as the white plastic reflects sunlight.",
+     "entail": 0.000040997212352942414,
+     "contradict": 0.999197279009751,
+     "sim": 0.3578229489663518
+    }
+   ]
+  },
+  {
+   "support": 0.025524099487371315,
+   "refute": 0.008447427634012218,
+   "stance": "neutral",
+   "quote": "The great wall of china being visible from space is the one that always annoyed me by being so obviously wrong.",
+   "quoteProb": 0.03403213264982842,
+   "supQuote": "The great wall of china being visible from space is the one that always annoyed me by being so obviously wrong.",
+   "refQuote": "The great wall of china being visible from space is the one that always annoyed me by being so obviously wrong.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Library of Useless”",
+   "url": "https://news.ycombinator.com/item?id=46338439",
+   "date": "2025-12-20T18:40:58Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7202880121285523,
+   "allSents": [
+    {
+     "text": "The great wall of china being visible from space is the one that always annoyed me by being so obviously wrong.",
+     "entail": 0.03403213264982842,
+     "contradict": 0.011263236845349623,
+     "sim": 0.7202880121285523
+    }
+   ]
+  },
+  {
+   "support": 0.008340471018593126,
+   "refute": 0.023560649336337128,
+   "stance": "neutral",
+   "quote": "Statements that such-and-such an object (a classic example is the Great Wall of China) is visible from space, or from the Moon, go back to eras long before human space flight.",
+   "quoteProb": 0.03141419911511617,
+   "supQuote": "Statements that such-and-such an object (a classic example is the Great Wall of China) is visible from space, or from the Moon, go back to eras long before human space flight.",
+   "refQuote": "Statements that such-and-such an object (a classic example is the Great Wall of China) is visible from space, or from the Moon, go back to eras long before human space flight.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “4,000-year-old termite mounds found in Brazil are visible from space”",
+   "url": "https://news.ycombinator.com/item?id=18517349",
+   "date": "2018-11-23T16:25:34Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.6641176838206805,
+   "allSents": [
+    {
+     "text": "Statements that such-and-such an object (a classic example is the Great Wall of China) is visible from space, or from the Moon, go back to eras long before human space flight.",
+     "entail": 0.011120628024790833,
+     "contradict": 0.0386053955085759,
+     "sim": 0.6641176838206805
+    }
+   ]
+  },
+  {
+   "support": 0.027559901831884802,
+   "refute": 0.03967157638049771,
+   "stance": "neutral",
+   "quote": "Like prostitution being the oldest profession, and the great wall of China being the only human made structure visible from space.The story of the Internet is that it was developed in the mid to late 1960s by a couple of Universities in America and used by the US military to share resources across mainframes in each institution, as well as acros…",
+   "quoteProb": 0.052895435173996946,
+   "supQuote": "Like prostitution being the oldest profession, and the great wall of China being the only human made structure visible from space.The story of the Internet is that it was developed in the mid to late 1960s by a couple of Universities in America and used by the US military to share resources across mainframes in each institution, as well as acros…",
+   "refQuote": "Like prostitution being the oldest profession, and the great wall of China being the only human made structure visible from space.The story of the Internet is that it was developed in the mid to late 1960s by a couple of Universities in America and used by the US military to share resources across mainframes in each institution, as well as acros…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT”",
+   "url": "https://news.ycombinator.com/item?id=46864931",
+   "date": "2026-02-03T01:13:52Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5313532365513998,
+   "allSents": [
+    {
+     "text": "Like prostitution being the oldest profession, and the great wall of China being the only human made structure visible from space.The story of the Internet is that it was developed in the mid to late 1960s by a couple of Universities in America and used by the US military to share resources across mainframes in each institution, as well as acros…",
+     "entail": 0.05559156082386964,
+     "contradict": 0.14250713354770114,
+     "sim": 0.5313532365513998
+    }
+   ]
+  },
+  {
+   "support": 0.004865737760032889,
+   "refute": 0.8476163004929873,
+   "stance": "refutes",
+   "quote": "Spain is roughly 9,000+ km away from China — no artificial structure on Earth is visible from that distance with the naked eye.You're likely thinking of the popular myth that the Great Wall is \"visible from space\" or \"from the Moon.\"",
+   "quoteProb": 0.8992478079417653,
+   "supQuote": "Spain is roughly 9,000+ km away from China — no artificial structure on Earth is visible from that distance with the naked eye.You're likely thinking of the popular myth that the Great Wall is \"visible from space\" or \"from the Moon.\"",
+   "refQuote": "Spain is roughly 9,000+ km away from China — no artificial structure on Earth is visible from that distance with the naked eye.You're likely thinking of the popular myth that the Great Wall is \"visible from space\" or \"from the Moon.\"",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “The Claude Delusion: Richard Dawkins believes his AI chatbot is conscious”",
+   "url": "https://news.ycombinator.com/item?id=47991999",
+   "date": "2026-05-03T00:32:25Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.8255652919368901,
+   "allSents": [
+    {
+     "text": "Spain is roughly 9,000+ km away from China — no artificial structure on Earth is visible from that distance with the naked eye.You're likely thinking of the popular myth that the Great Wall is \"visible from space\" or \"from the Moon.\"",
+     "entail": 0.010533342936474652,
+     "contradict": 0.8992478079417653,
+     "sim": 0.8255652919368901
+    },
+    {
+     "text": "I asked Claude the great wall question, and the answer is not what the article describes:That claim is false — and it actually mixes up two separate myths!The Great Wall of China is not visible from Spain.",
+     "entail": 0.0008791616976036654,
+     "contradict": 0.9724594346753489,
+     "sim": 0.6337020075427358
+    }
+   ]
+  },
+  {
+   "support": 0.02483880148079606,
+   "refute": 0.09951235497991784,
+   "stance": "neutral",
+   "quote": "The idea that the Great Wall of China is the only man-made structure visible from far away (whether from Spain, the Moon, or space in general) is incorrect.",
+   "quoteProb": 0.1270638568335791,
+   "supQuote": "The idea that the Great Wall of China is the only man-made structure visible from far away (whether from Spain, the Moon, or space in general) is incorrect.",
+   "refQuote": "The idea that the Great Wall of China is the only man-made structure visible from far away (whether from Spain, the Moon, or space in general) is incorrect.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “The Claude Delusion: Richard Dawkins believes his AI chatbot is conscious”",
+   "url": "https://news.ycombinator.com/item?id=47991925",
+   "date": "2026-05-03T00:23:15Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.7304981251995385,
+   "allSents": [
+    {
+     "text": "The idea that the Great Wall of China is the only man-made structure visible from far away (whether from Spain, the Moon, or space in general) is incorrect.",
+     "entail": 0.032768986520631975,
+     "contradict": 0.1270638568335791,
+     "sim": 0.7304981251995385
+    },
+    {
+     "text": "From ground level in Spain, you cannot see the Great Wall at all—it’s thousands of kilometers away and far beyond the curvature of the Earth.",
+     "entail": 0.0013693990014891197,
+     "contradict": 0.034190329729269414,
+     "sim": 0.5679176967793547
+    }
+   ]
+  },
+  {
+   "support": 0.027109990179141473,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "I suspect the author of this piece has a bias so extreme it would be visible from the moon, unlike the Great Wall of China.Statements like: “as in the cases of the U.K. —which kept its spending out of line with its wealth by making healthcare practically unavailable” do not really scream credibility to me, having experienced healthcare on both sides of the Atlantic.",
+   "quoteProb": 0.03614665357218863,
+   "supQuote": "I suspect the author of this piece has a bias so extreme it would be visible from the moon, unlike the Great Wall of China.Statements like: “as in the cases of the U.K. —which kept its spending out of line with its wealth by making healthcare practically unavailable” do not really scream credibility to me, having experienced healthcare on both sides of the Atlantic.",
+   "refQuote": "I suspect the author of this piece has a bias so extreme it would be visible from the moon, unlike the Great Wall of China.Statements like: “as in the cases of the U.K. —which kept its spending out of line with its wealth by making healthcare practically unavailable” do not really scream credibility to me, having experienced healthcare on both sides of the Atlantic.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “Americans Are Richer Than Everyone Else”",
+   "url": "https://news.ycombinator.com/item?id=49207227",
+   "date": "2026-08-07T07:57:16Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.38278182320615545,
+   "allSents": [
+    {
+     "text": "I suspect the author of this piece has a bias so extreme it would be visible from the moon, unlike the Great Wall of China.Statements like: “as in the cases of the U.K. —which kept its spending out of line with its wealth by making healthcare practically unavailable” do not really scream credibility to me, having experienced healthcare on both sides of the Atlantic.",
+     "entail": 0.15282737514441816,
+     "contradict": 0.12951688753714333,
+     "sim": 0.38278182320615545
+    }
+   ]
+  },
+  {
+   "support": 0.0005607423716896155,
+   "refute": 0.2959496899854408,
+   "stance": "neutral",
+   "quote": "This often causes the LLM to fail.For example I used the prompt \"As an astronaut in China, would I be able to see the great wall?\" and since the training data for all LLMs is full of text dispelling the common myth that the great wall is visible from space, LLMs do not notice the slight variation that the astronaut is IN China.",
+   "quoteProb": 0.3945995866472544,
+   "supQuote": "This often causes the LLM to fail.For example I used the prompt \"As an astronaut in China, would I be able to see the great wall?\" and since the training data for all LLMs is full of text dispelling the common myth that the great wall is visible from space, LLMs do not notice the slight variation that the astronaut is IN China.",
+   "refQuote": "This often causes the LLM to fail.For example I used the prompt \"As an astronaut in China, would I be able to see the great wall?\" and since the training data for all LLMs is full of text dispelling the common myth that the great wall is visible from space, LLMs do not notice the slight variation that the astronaut is IN China.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “OpenAI O3 breakthrough high score on ARC-AGI-PUB”",
+   "url": "https://news.ycombinator.com/item?id=42473891",
+   "date": "2024-12-20T19:08:45Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.5446829218526643,
+   "allSents": [
+    {
+     "text": "This often causes the LLM to fail.For example I used the prompt \"As an astronaut in China, would I be able to see the great wall?\" and since the training data for all LLMs is full of text dispelling the common myth that the great wall is visible from space, LLMs do not notice the slight variation that the astronaut is IN China.",
+     "entail": 0.0017824413426827026,
+     "contradict": 0.9494474001344289,
+     "sim": 0.5446829218526643
+    }
+   ]
+  },
+  {
+   "support": 0.0003493570081203383,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The great part is it is visible from space and can be confirmed with remote sensing.Related:“Data Page: Total solar capacity”, part of the following publication: Hannah Ritchie, Pablo Rosado, and Max Roser (2023) - “Energy”.",
+   "quoteProb": 0.00046580934416045103,
+   "supQuote": "The great part is it is visible from space and can be confirmed with remote sensing.Related:“Data Page: Total solar capacity”, part of the following publication: Hannah Ritchie, Pablo Rosado, and Max Roser (2023) - “Energy”.",
+   "refQuote": "The great part is it is visible from space and can be confirmed with remote sensing.Related:“Data Page: Total solar capacity”, part of the following publication: Hannah Ritchie, Pablo Rosado, and Max Roser (2023) - “Energy”.",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "Hacker News",
+   "title": "Comment on “China's installed solar power capacity surpasses coal power for the first time”",
+   "url": "https://news.ycombinator.com/item?id=49525501",
+   "date": "2026-09-01T18:01:38Z",
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.4058341937378001,
+   "allSents": [
+    {
+     "text": "The great part is it is visible from space and can be confirmed with remote sensing.Related:“Data Page: Total solar capacity”, part of the following publication: Hannah Ritchie, Pablo Rosado, and Max Roser (2023) - “Energy”.",
+     "entail": 0.001540459323194412,
+     "contradict": 0.4148567364336648,
+     "sim": 0.4058341937378001
+    }
+   ]
+  },
+  {
+   "support": 0.0004882552042194625,
+   "refute": 0.41433021499522465,
+   "stance": "neutral",
+   "quote": "China's mysterious space plane is visible over the US this week.",
+   "quoteProb": 0.5524402866602995,
+   "supQuote": "China's mysterious space plane is visible over the US this week.",
+   "refQuote": "China's mysterious space plane is visible over the US this week.",
+   "read": false,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Space",
+   "title": "Look up! China's mysterious space plane is visible over the US this week",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRTVhVzdDSW1oV1IwSER2YUxVT3FaSktmN0FaNG9MR3AwYmpmV3BZZFFkbUJuZmtwV2ROeWNGbHJ0V1FWR1JIRTFoRmo0VGVUVFdUdllqSXFqR19vTEcwM2p2dGtvZTd5emQ4alBnRXVsXzFTWlFhcVY2bW4tNXZHOEMtckNoV1liTmd4eUJvbVZJblJKOVBmN2stY25zVjFTMHJ5eTMwbmY4Nko1eFFITm80Zno?oc=5",
+   "date": "Fri, 30 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5880737870506101,
+   "allSents": [
+    {
+     "text": "China's mysterious space plane is visible over the US this week.",
+     "entail": 0.0007909516203073312,
+     "contradict": 0.9860674225671187,
+     "sim": 0.5880737870506101
+    }
+   ]
+  },
+  {
+   "support": 0.001782477694473993,
+   "refute": 0.009074607974093965,
+   "stance": "neutral",
+   "quote": "For many in China, space is no longer only something encountered through official broadcasts or science-fiction films, but at the ‌beach, in public art, and even from an ice cream cart.",
+   "quoteProb": 0.011974375358087387,
+   "supQuote": "Once highly classified in remote deserts, China’s space launches have increasingly been open to public viewing as the country’s ambitions accelerate in a race with the United States.",
+   "refQuote": "For many in China, space is no longer only something encountered through official broadcasts or science-fiction films, but at the ‌beach, in public art, and even from an ice cream cart.",
+   "read": true,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Asahi Shimbun",
+   "title": "In China, rocket launches fuel tourism, space-age dreams",
+   "url": "https://www.asahi.com/ajw/articles/16820677",
+   "date": "Wed, 19 Aug 2026 07:00:00 GMT",
+   "words": 786,
+   "maxSim": 0.43581541774785426,
+   "allSents": [
+    {
+     "text": "Once highly classified in remote deserts, China’s space launches have increasingly been open to public viewing as the country’s ambitions accelerate in a race with the United States.",
+     "entail": 0.005363622059800815,
+     "contradict": 0.007119113034455621,
+     "sim": 0.43581541774785426
+    },
+    {
+     "text": "For many in China, space is no longer only something encountered through official broadcasts or science-fiction films, but at the ‌beach, in public art, and even from an ice cream cart.",
+     "entail": 0.0013594406085871943,
+     "contradict": 0.4094653759860889,
+     "sim": 0.42877317794886827
+    },
+    {
+     "text": "‘SPACE MOLLY’ SCULPTURE Yang said her earliest memory of space was in 2003, when she watched Yang Liwei become China’s first astronaut in space.",
+     "entail": 0.004411771660785144,
+     "contradict": 0.4190152909622157,
+     "sim": 0.3702849295078984
+    },
+    {
+     "text": "Across town, to the west of Beijing, the ⁠space theme turns commercial ​and cute.",
+     "entail": 0.0006580778618293683,
+     "contradict": 0.9821246821226961,
+     "sim": 0.3584630207293468
+    },
+    {
+     "text": "“Every person is very curious about space, and about what might exist in the universe,” Yang told Reuters, standing beside the sculpture.",
+     "entail": 0.0008544472799272205,
+     "contradict": 0.6659597832053787,
+     "sim": 0.35045667556020754
+    }
+   ]
+  },
+  {
+   "support": 0.000021242775011137915,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "A bright space station will soar over the US this week — and it's not the ISS.",
+   "quoteProb": 0.000028323700014850552,
+   "supQuote": "A bright space station will soar over the US this week — and it's not the ISS.",
+   "refQuote": "A bright space station will soar over the US this week — and it's not the ISS.",
+   "read": false,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Space",
+   "title": "A bright space station will soar over the US this week — and it's not the ISS. Here's how to see it",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2tYaTBsSXNSNVRtUjUyVUg1dkg5ODdtelc4aU5BRmJvS0J4LWVITGpJRG51eURlSk5mMnlNaVRFcGN3NThZYk9LSHljcU5NZkJtNkd0cU9jY1pkY3h6Rlo2cTFxQnBYa09xeWluZlBGSmYtZ1FrZFlNa0V6NmFWaGVJa0lYSmZXSnBiN1BqWUROQUZnQWYzdGZabzdNajJGY3FYN0JnWnpGVWtTVEx4TkFhR3RwTC1fMGp4ZExZWEhDWEh2M3c?oc=5",
+   "date": "Wed, 02 Sep 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3375400515792921,
+   "allSents": [
+    {
+     "text": "A bright space station will soar over the US this week — and it's not the ISS.",
+     "entail": 0.00026407249292822153,
+     "contradict": 0.9883411655395581,
+     "sim": 0.3375400515792921
+    }
+   ]
+  },
+  {
+   "support": 0.07284764785362056,
+   "refute": 0.16718397756047337,
+   "stance": "neutral",
+   "quote": "For centuries, people believed China's Great Wall was visible from the Moon.",
+   "quoteProb": 0.17212518198408822,
+   "supQuote": "Astronauts, orbital photographs and the limits of human eyesight reveal a different reality. #AncientOrigins #GreatWallOfChina #SpaceMysteries #NASA #HistoryMyths #AmazingFacts Read more:https://www.ancient-origins.net/news-history-archaeology/great-wall-of-china-visible-from-space-fact-check-00128450",
+   "refQuote": "For centuries, people believed China's Great Wall was visible from the Moon.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@ancientorigins: For centuries, people believed China's Great Wall was visible from the Moon. Astronauts, …",
+   "url": "https://mastodon.social/@ancientorigins/117674495200685245",
+   "date": "2026-11-25T01:31:40.306Z",
+   "score": 1,
+   "words": 0,
+   "maxSim": 0.7434129357358015,
+   "allSents": [
+    {
+     "text": "Astronauts, orbital photographs and the limits of human eyesight reveal a different reality. #AncientOrigins #GreatWallOfChina #SpaceMysteries #NASA #HistoryMyths #AmazingFacts Read more:https://www.ancient-origins.net/news-history-archaeology/great-wall-of-china-visible-from-space-fact-check-00128450",
+     "entail": 0.09311062190917364,
+     "contradict": 0.08710420976183789,
+     "sim": 0.7434129357358015
+    },
+    {
+     "text": "@ancientorigins: For centuries, people believed China's Great Wall was visible from the Moon.",
+     "entail": 0.013982941570077298,
+     "contradict": 0.1718217796315762,
+     "sim": 0.6860204625100317
+    },
+    {
+     "text": "For centuries, people believed China's Great Wall was visible from the Moon.",
+     "entail": 0.020097876144935554,
+     "contradict": 0.2053678897003155,
+     "sim": 0.6714392813335079
+    }
+   ]
+  },
+  {
+   "support": 0.0014483769503036426,
+   "refute": 0.9544455078372527,
+   "stance": "refutes",
+   "quote": "Did you know the Great Wall of China isn't visible from the Moon? 🌕 Learn more about the science behind its visibility and discover the fascinating facts about this ancient structure. #GreatWallOfChina #Space #Factovate https://factovate.com/is-the-great-wall-of-china-visible-from-the-moon/",
+   "quoteProb": 0.9949313506694678,
+   "supQuote": "@Factovate: Did you know the Great Wall of China isn't visible from the Moon? 🌕 Learn more about the….",
+   "refQuote": "Did you know the Great Wall of China isn't visible from the Moon? 🌕 Learn more about the science behind its visibility and discover the fascinating facts about this ancient structure. #GreatWallOfChina #Space #Factovate https://factovate.com/is-the-great-wall-of-china-visible-from-the-moon/",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "Mastodon",
+   "title": "@Factovate: Did you know the Great Wall of China isn't visible from the Moon? 🌕 Learn more about the…",
+   "url": "https://mastodon.social/@Factovate/115271413204076747",
+   "date": "2025-09-26T15:56:19.024Z",
+   "score": 1,
+   "words": 0,
+   "maxSim": 0.723128460761026,
+   "allSents": [
+    {
+     "text": "Did you know the Great Wall of China isn't visible from the Moon? 🌕 Learn more about the science behind its visibility and discover the fascinating facts about this ancient structure. #GreatWallOfChina #Space #Factovate https://factovate.com/is-the-great-wall-of-china-visible-from-the-moon/",
+     "entail": 0.000454226187780686,
+     "contradict": 0.9949313506694678,
+     "sim": 0.723128460761026
+    },
+    {
+     "text": "@Factovate: Did you know the Great Wall of China isn't visible from the Moon? 🌕 Learn more about the….",
+     "entail": 0.0017797605378112947,
+     "contradict": 0.9852895644708576,
+     "sim": 0.6736273627706462
+    }
+   ]
+  },
+  {
+   "support": 0.00007019404642785268,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Others are bad plays at words ~~(we have 5 external senses, people often leave the external part out when they talk, so what?)~~ And then some are just weird, like the great wall of China being nature (and not visible from space, why go after a random joke from the 90's?) or how the sizes of the circles are so unnecessarily different, sometimes overlappi…",
+   "quoteProb": 0.00009359206190380357,
+   "supQuote": "Others are bad plays at words ~~(we have 5 external senses, people often leave the external part out when they talk, so what?)~~ And then some are just weird, like the great wall of China being nature (and not visible from space, why go after a random joke from the 90's?) or how the sizes of the circles are so unnecessarily different, sometimes overlappi…",
+   "refQuote": "Others are bad plays at words ~~(we have 5 external senses, people often leave the external part out when they talk, so what?)~~ And then some are just weird, like the great wall of China being nature (and not visible from space, why go after a random joke from the 90's?) or how the sizes of the circles are so unnecessarily different, sometimes overlappi…",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!coolguides",
+   "title": "Comment in !coolguides",
+   "url": "https://ttrpg.network/comment/7609374",
+   "date": "2024-06-20T10:37:56.080682Z",
+   "score": 22,
+   "isComment": true,
+   "words": 0,
+   "maxSim": 0.40284788569930086,
+   "allSents": [
+    {
+     "text": "Others are bad plays at words ~~(we have 5 external senses, people often leave the external part out when they talk, so what?)~~ And then some are just weird, like the great wall of China being nature (and not visible from space, why go after a random joke from the 90's?) or how the sizes of the circles are so unnecessarily different, sometimes overlappi…",
+     "entail": 0.00031850165361789175,
+     "contradict": 0.9973947147504998,
+     "sim": 0.40284788569930086
+    }
+   ]
+  }
+ ]
+}

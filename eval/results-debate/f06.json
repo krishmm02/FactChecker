@@ -1,0 +1,2553 @@
+{
+ "id": "f06",
+ "claim": "Did Pope Francis endorse Donald Trump for president?",
+ "label": false,
+ "ms": 37055,
+ "verdict": "FALSE",
+ "truth_score": 15,
+ "confidence": 80,
+ "counts": {
+  "read": 32,
+  "words": 24572,
+  "sentences": 205,
+  "supports": 1,
+  "refutes": 12,
+  "neutral": 46
+ },
+ "statement": "Pope Francis endorsed Donald Trump for president",
+ "units": [
+  {
+   "support": 0.47046627437209004,
+   "refute": 0.12008548963982947,
+   "stance": "supports",
+   "quote": "Donald Trump Inauguration: Pope Francis wishes President-elect – ‘where there’s no room for hatred, discrimination'",
+   "quoteProb": 0.6231933114356027,
+   "supQuote": "Donald Trump Inauguration: Pope Francis wishes President-elect – ‘where there’s no room for hatred, discrimination'",
+   "refQuote": "Donald Trump Inauguration: As Donald Trump prepares for his inauguration, Pope Francis prays for wisdom and strength, urging a society free from hatred and discrimination.Donald Trump Inauguration: Pope Francis attends the Jubilee audience in Paul VI hall at the Vatican, January 11, 2025.",
+   "read": true,
+   "aid": "A2",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Donald Trump Inauguration: Pope Francis wishes President-elect – ‘where there’s no room for hatred, discrimination'",
+   "url": "https://www.livemint.com/news/donald-trump-inauguration-pope-francis-message-there-s-no-room-for-hatred-discrimination-us-president-ivanka-trump-11737382042670.html",
+   "date": "Mon, 20 Jan 2025 06:37:00 GMT",
+   "words": 582,
+   "maxSim": 0.7707291463021407,
+   "allSents": [
+    {
+     "text": "Donald Trump Inauguration: Pope Francis wishes President-elect – ‘where there’s no room for hatred, discrimination'",
+     "entail": 0.6231933114356027,
+     "contradict": 0.043790696168129764,
+     "sim": 0.7707291463021407
+    },
+    {
+     "text": "Donald Trump Inauguration: As Donald Trump prepares for his inauguration, Pope Francis prays for wisdom and strength, urging a society free from hatred and discrimination.Donald Trump Inauguration: Pope Francis attends the Jubilee audience in Paul VI hall at the Vatican, January 11, 2025.",
+     "entail": 0.011126738287464452,
+     "contradict": 0.18012158580313242,
+     "sim": 0.6623647673568263
+    },
+    {
+     "text": "This is not the way to solve things,” Francis said during the interview, as reported by CNN.The pontiff made these remarks during a video link from his Vatican residence with the Che Tempo Che Fa programme on Italy's Channel 9.Trump has vowed to begin enacting the largest mass deportation operation in US history on Day 1 of his presidency.",
+     "entail": 0.0026827889263601207,
+     "contradict": 0.21767482411600858,
+     "sim": 0.4334798946273425
+    },
+    {
+     "text": "His congratulatory note comes a day after criticised Trump's reported plans to intensify immigration enforcement actions across the United States in the days after his inauguration.Francis said in an interview with an Italian news channel on Sunday that it would be a ‘disgrace’ if Trump went forward with the plan.\"If it is true, it will be a disgrace, because it makes the poor wretches who have nothing to pay the unpaid bill.",
+     "entail": 0.0421505402618301,
+     "contradict": 0.05106301931328617,
+     "sim": 0.40201072363091167
+    }
+   ]
+  },
+  {
+   "support": 0.025158599870202886,
+   "refute": 0.9781900318175112,
+   "stance": "refutes",
+   "quote": "Donald Trump Inauguration: Pope Francis condemns President-elect Donald Trump's proposed immigration enforcement, labelling it a 'disgrace.' As the Catholic Church's leader, Francis emphasises compassion for migrants, criticising policies that target the vulnerable.",
+   "quoteProb": 0.9898074069106887,
+   "supQuote": "Trump will officially be inaugurated as the 47th President of the United States of America on Monday, January 20.Pope Francis said in an interview with an Italian news channel on Sunday that it would be a ‘disgrace’ if Trump went forward with the plan, news agency Reuters reported.\"If it is true, it will be a disgrace, because it makes the poor wretches who have nothing to pay the unpaid bill.",
+   "refQuote": "Donald Trump Inauguration: Pope Francis condemns President-elect Donald Trump's proposed immigration enforcement, labelling it a 'disgrace.' As the Catholic Church's leader, Francis emphasises compassion for migrants, criticising policies that target the vulnerable.",
+   "read": true,
+   "aid": "A6",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Pope Francis condemns Donald Trump’s deportations of immigrants plan – ‘it will be a disgrace’",
+   "url": "https://www.livemint.com/news/pope-francis-condemns-donald-trump-s-deportations-of-immigrants-plan-calls-it-a-disgrace-inauguration-day-one-11737354270658.html",
+   "date": "Sun, 19 Jan 2025 22:55:00 GMT",
+   "words": 453,
+   "maxSim": 0.7524423839528918,
+   "allSents": [
+    {
+     "text": "Donald Trump Inauguration: Pope Francis condemns President-elect Donald Trump's proposed immigration enforcement, labelling it a 'disgrace.' As the Catholic Church's leader, Francis emphasises compassion for migrants, criticising policies that target the vulnerable.",
+     "entail": 0.001276457605118823,
+     "contradict": 0.9898074069106887,
+     "sim": 0.7524423839528918
+    },
+    {
+     "text": "Donald Trump Inauguration: Pope Francis leads the Angelus prayer from his window at the Vatican, following a ceasefire between Israel and Hamas, January 19, 2025.(via REUTERS)Pope Francis has criticised President-elect Donald Trump's reported plans to intensify immigration enforcement actions across the United States in the days after his inauguration.",
+     "entail": 0.0005023713452877412,
+     "contradict": 0.9924236923345278,
+     "sim": 0.7051618458399308
+    },
+    {
+     "text": "Pope Francis condemns Donald Trump’s deportations of immigrants plan – ‘it will be a disgrace’",
+     "entail": 0.00013163101370366922,
+     "contradict": 0.9982265761012307,
+     "sim": 0.6279121499107171
+    },
+    {
+     "text": "In 2016, Pope Francis suggested that the then-presidential candidate Trump was ‘not Christian’ for his anti-immigration views.Francis has also signalled he is ready to take a critical approach to the new Trump administration with his appointment of Cardinal Robert McElroy as the next archbishop of Washington, DC, CNN said.",
+     "entail": 0.000796017769371014,
+     "contradict": 0.9886034692259852,
+     "sim": 0.627793126254795
+    },
+    {
+     "text": "Trump will officially be inaugurated as the 47th President of the United States of America on Monday, January 20.Pope Francis said in an interview with an Italian news channel on Sunday that it would be a ‘disgrace’ if Trump went forward with the plan, news agency Reuters reported.\"If it is true, it will be a disgrace, because it makes the poor wretches who have nothing to pay the unpaid bill.",
+     "entail": 0.04089144082504225,
+     "contradict": 0.03233862545413183,
+     "sim": 0.5834764354499975
+    },
+    {
+     "text": "McElroy has described mass deportations of immigrants as “incompatible with Catholic doctrine.”Mass deportations of immigrants are incompatible with Catholic doctrine.Trump has vowed to begin enacting the largest mass deportation operation in US history on Day 1 of his presidency.",
+     "entail": 0.0007092446513508822,
+     "contradict": 0.113370407472069,
+     "sim": 0.3356062774473092
+    }
+   ]
+  },
+  {
+   "support": 0.023687098722362916,
+   "refute": 0.719128137042355,
+   "stance": "refutes",
+   "quote": "Pope Francis and Trump have differences over ideology.",
+   "quoteProb": 0.7617992588894928,
+   "supQuote": "Trump called the comment \"disgraceful.\"Despite Pope Francis’ emphasis on humility, inclusivity and progressive stances on issues like immigration and climate change – Trump has managed to garner increasing support among American Catholics.",
+   "refQuote": "Pope Francis and Trump have differences over ideology.",
+   "read": true,
+   "aid": "A1",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "US President Donald Trump to pay tribute to Pope Francis's funeral despite ideological differences",
+   "url": "https://timesofindia.indiatimes.com/world/us/us-president-donald-trump-to-pay-tribute-to-pope-franciss-funeral-despite-ideological-differences/articleshow/120612803.cms",
+   "date": "Fri, 25 Apr 2025 07:00:00 GMT",
+   "words": 953,
+   "maxSim": 0.785269211151684,
+   "allSents": [
+    {
+     "text": "US President Donald Trump to pay tribute to Pope Francis's funeral despite ideological differences",
+     "entail": 0.0013764713955509902,
+     "contradict": 0.01614946504795163,
+     "sim": 0.785269211151684
+    },
+    {
+     "text": "Pope Francis meets with President Donald Trump, left, on the occasion of their private audience, at the Vatican, May 24, 2017 (Image: AP) US President Donald Trump, who has differences with Pope Francis over ideologies, will attend his funeral on Saturday.",
+     "entail": 0.00280031109692584,
+     "contradict": 0.06832765596581916,
+     "sim": 0.7121297642687348
+    },
+    {
+     "text": "Pope Francis and Trump have differences over ideology.",
+     "entail": 0.001457970310974196,
+     "contradict": 0.9436916416136921,
+     "sim": 0.6621763292043679
+    },
+    {
+     "text": "In 2020, the Catholic vote was evenly split between Joe Biden, but in 2024, 54 per cent of Catholic voters supported Trump and 44 per cent supported Kamala Harris.Despite Catholic support, Trump failed to garner Pope Francis’ approval:Trump may have secured the Catholic vote; however, he failed to win over Pope Francis.",
+     "entail": 0.004389604772254715,
+     "contradict": 0.8109544415482087,
+     "sim": 0.6386737285903876
+    },
+    {
+     "text": "I'm not going to soil the man's legacy by talking about politics.\"Although Trump and Pope Francis had an amicable meeting at the Vatican in 2017, yet their disagreements persisted.",
+     "entail": 0.002790455253998079,
+     "contradict": 0.7962651543133384,
+     "sim": 0.578097323925759
+    },
+    {
+     "text": "They include the new archbishop of Washington, Cardinal Robert McElroy.Although they have a difference, Trump still chose to pay his tribute to Pope Francis in Rome.",
+     "entail": 0.005878837019609571,
+     "contradict": 0.032787271059197154,
+     "sim": 0.5752736195164738
+    },
+    {
+     "text": "Trump called the comment \"disgraceful.\"Despite Pope Francis’ emphasis on humility, inclusivity and progressive stances on issues like immigration and climate change – Trump has managed to garner increasing support among American Catholics.",
+     "entail": 0.038372771285627376,
+     "contradict": 0.03394855154947107,
+     "sim": 0.5740106974255073
+    }
+   ]
+  },
+  {
+   "support": 0.013389509949702585,
+   "refute": 0.3023729181379507,
+   "stance": "neutral",
+   "quote": "\"The one person they're not going to get crosswise with is the pope.\"CatholicVote is known for being closely allied with Republican politics.In 2020, the group sent a guide to voters in swing states, describing Trump as aligned with Catholic teaching on issues such as abortion, religious freedom and healthcare.",
+   "quoteProb": 0.3398037142322074,
+   "supQuote": "Pope Francis will not veto Trump's Vatican ambassador pick, officials say",
+   "refQuote": "\"The one person they're not going to get crosswise with is the pope.\"CatholicVote is known for being closely allied with Republican politics.In 2020, the group sent a guide to voters in swing states, describing Trump as aligned with Catholic teaching on issues such as abortion, religious freedom and healthcare.",
+   "read": true,
+   "aid": "A5",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Deccan Herald",
+   "title": "Pope Francis will not veto Trump's Vatican ambassador pick, officials say",
+   "url": "https://www.deccanherald.com/world/pope-francis-will-not-veto-trumps-vatican-ambassador-pick-officials-say-3368582",
+   "date": "Wed, 22 Jan 2025 15:04:00 GMT",
+   "words": 641,
+   "maxSim": 0.5848843221971491,
+   "allSents": [
+    {
+     "text": "Pope Francis will not veto Trump's Vatican ambassador pick, officials say",
+     "entail": 0.020483421457069037,
+     "contradict": 0.20611976879673025,
+     "sim": 0.5848843221971491
+    },
+    {
+     "text": "\"The one person they're not going to get crosswise with is the pope.\"CatholicVote is known for being closely allied with Republican politics.In 2020, the group sent a guide to voters in swing states, describing Trump as aligned with Catholic teaching on issues such as abortion, religious freedom and healthcare.",
+     "entail": 0.0002468056524212708,
+     "contradict": 0.9931740253502598,
+     "sim": 0.5226417442136698
+    },
+    {
+     "text": "The guide did not mention Francis' criticisms of Trump.CatholicVote also collected data from people's cellphones as they attended Mass.",
+     "entail": 0.0005260800435961202,
+     "contradict": 0.9906196333802454,
+     "sim": 0.4775641316152531
+    },
+    {
+     "text": "On the eve of Trump's inauguration, the pope called the deportation program a \"disgrace\".Burch has been part of CatholicVote since 2005.",
+     "entail": 0.012049480713582061,
+     "contradict": 0.011066696368490152,
+     "sim": 0.402834059393112
+    }
+   ]
+  },
+  {
+   "support": 0.18249483196606126,
+   "refute": 0.6672139131931695,
+   "stance": "refutes",
+   "quote": "On January 19, Pope Francis criticised Trump's plans to deport millions of undocumented immigrants, terming the US President-elect's proposal a \"disgrace,\" Politico reported.",
+   "quoteProb": 0.6938976386577986,
+   "supQuote": "Pope Francis extends wishes to Donald Trump, expresses hope Americans under his leadership will \"strive to build more just society\"",
+   "refQuote": "On January 19, Pope Francis criticised Trump's plans to deport millions of undocumented immigrants, terming the US President-elect's proposal a \"disgrace,\" Politico reported.",
+   "read": true,
+   "aid": "A23",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Asian News International",
+   "title": "Pope Francis extends wishes to Donald Trump, expresses hope Americans under his leadership will \"strive to build more just society\"",
+   "url": "https://www.aninews.in/news/world/europe/pope-francis-extends-wishes-to-donald-trump-expresses-hope-americans-under-his-leadership-will-strive-to-build-more-just-society20250120184218/",
+   "date": "Mon, 20 Jan 2025 05:11:00 GMT",
+   "words": 505,
+   "maxSim": 0.7008000479287786,
+   "allSents": [
+    {
+     "text": "Pope Francis extends wishes to Donald Trump, expresses hope Americans under his leadership will \"strive to build more just society\"",
+     "entail": 0.18799949490158396,
+     "contradict": 0.0009535690050381929,
+     "sim": 0.7008000479287786
+    },
+    {
+     "text": "Updated: Jan 20, 2025 18:42 IST Vatican City [Italy], January 20 (ANI): Pope Francis on Monday offered wishes to US President-elect Donald Trump in a message sent ahead of the presidential inauguration ceremony in Washington, DC.",
+     "entail": 0.05257883412788965,
+     "contradict": 0.003409377039450871,
+     "sim": 0.6885643942331922
+    },
+    {
+     "text": "On January 19, Pope Francis criticised Trump's plans to deport millions of undocumented immigrants, terming the US President-elect's proposal a \"disgrace,\" Politico reported.",
+     "entail": 0.00014433061723181413,
+     "contradict": 0.9977070179900931,
+     "sim": 0.6286477170589639
+    },
+    {
+     "text": "However, things between them turned better in 2017 when Trump visited the Vatican and he called it the \"honor of a lifetime.\"On Sunday, Pope Francis said he has not spoken to Trump since he won the presidential election in November.",
+     "entail": 0.012456652638573693,
+     "contradict": 0.2635486339160637,
+     "sim": 0.5997426178301299
+    },
+    {
+     "text": "In response, Trump called Pope Francis \"disgraceful\" and a \"very political prson.\"",
+     "entail": 0.00031468891492626515,
+     "contradict": 0.9881538516250825,
+     "sim": 0.5982605216283845
+    },
+    {
+     "text": "In 2016, Pope Francis called Trump \"not Christian\" over his plans to build a wall on the US-Mexico border, according to Politico report.",
+     "entail": 0.00023532431897748128,
+     "contradict": 0.9950379040215248,
+     "sim": 0.5883865064930189
+    },
+    {
+     "text": "In a message written to Trump, Pope Francis stated, \"On the occasion of your inauguration as the forty-seventh President of the United States of America, I offer cordial greetings and the assurance of my prayers that Almighty God will grant you wisdom, strength and protection in the exercise of your high duties.",
+     "entail": 0.20147202917751397,
+     "contradict": 0.11480686259304451,
+     "sim": 0.5883442200040457
+    }
+   ]
+  },
+  {
+   "support": 0.002577584466833165,
+   "refute": 0.5468473435528813,
+   "stance": "refutes",
+   "quote": "Will Donald Trump attend his critic Pope Francis' funeral? ‘We’re going to be…’",
+   "quoteProb": 0.592583637242381,
+   "supQuote": "Will Donald Trump attend his critic Pope Francis' funeral? ‘We’re going to be…’",
+   "refQuote": "Will Donald Trump attend his critic Pope Francis' funeral? ‘We’re going to be…’",
+   "read": true,
+   "aid": "A8",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Will Donald Trump attend his critic Pope Francis' funeral? ‘We’re going to be…’",
+   "url": "https://www.hindustantimes.com/world-news/us-news/will-donald-trump-attend-his-critic-pope-francis-funeral-we-re-going-to-be-101745258963612.html",
+   "date": "Mon, 21 Apr 2025 11:48:00 GMT",
+   "words": 782,
+   "maxSim": 0.7217378433797371,
+   "allSents": [
+    {
+     "text": "President Donald Trump is anticipated to attend Pope Francis' funeral in Vatican City later this week, reported The New York Post, citing people involved with the arrangements.",
+     "entail": 0.0017441409358927241,
+     "contradict": 0.014255289553902742,
+     "sim": 0.7217378433797371
+    },
+    {
+     "text": "Trending NewsPresident Donald Trump is anticipated to attend Pope Francis' funeral in Vatican City later this week, reported The New York Post.",
+     "entail": 0.0014429325215630968,
+     "contradict": 0.013086738595360156,
+     "sim": 0.6592651954557411
+    },
+    {
+     "text": "Will Donald Trump attend his critic Pope Francis' funeral? ‘We’re going to be…’",
+     "entail": 0.003068574189314403,
+     "contradict": 0.8643060670959934,
+     "sim": 0.6256853445099904
+    },
+    {
+     "text": "Monday, Trump also claimed to have issued an order for flags to fly at half-staff nationwide in observance of Francis, though the directives are yet to be made public.The most recent pope to die in office, Pope John Paul II, was buried in 2005, and then-President George W.",
+     "entail": 0.0018099941611254482,
+     "contradict": 0.872374191083161,
+     "sim": 0.560870213724147
+    },
+    {
+     "text": "During his pontificate, Francis has made helping migrants a priority.When Pope criticised Trump's immigration policies, US Border Czar Tom Homan accused him of hypocrisy, adding that “they have a wall around the Vatican.”In a televised interview in January, Homan added: “If you illegally enter the Vatican, the crime is serious.",
+     "entail": 0.00042175813059106194,
+     "contradict": 0.9618017487743363,
+     "sim": 0.4987029915615425
+    },
+    {
+     "text": "I just have to look at the timing,” he informed the reporters.In response to a question about his memories of Francis, whom he met during his first term in 2017, Trump said, “He was a very good man who loved the world, and he especially loved people that were having a hard time, and that's good with me.”As of 1 p.m.",
+     "entail": 0.0019748503785550413,
+     "contradict": 0.20166275353444016,
+     "sim": 0.43854874220350576
+    },
+    {
+     "text": "He can build a wall where he lives, but the American people are not allowed that.”Homan went further, calling on the pope to focus on addressing issues within the Catholic Church.",
+     "entail": 0.00027681126887314257,
+     "contradict": 0.9908541439840067,
+     "sim": 0.38039355326411023
+    }
+   ]
+  },
+  {
+   "support": 0.0029339763654341808,
+   "refute": 0.5124260404207318,
+   "stance": "refutes",
+   "quote": "On being asked about his thoughts on who should be leading the Catholic Church now that Francis is dead, Trump quipped, as seen in a video, “I'd like to be Pope.",
+   "quoteProb": 0.5344059701541566,
+   "supQuote": "“I was excited to hear that President Trump is open to the idea of being the next Pope.",
+   "refQuote": "On being asked about his thoughts on who should be leading the Catholic Church now that Francis is dead, Trump quipped, as seen in a video, “I'd like to be Pope.",
+   "read": true,
+   "aid": "A4",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Trump as next pope? US President drops hint in viral video, ‘That would be my number one…’ | Watch",
+   "url": "https://www.hindustantimes.com/trending/trump-as-next-pope-us-president-drops-hint-in-viral-video-that-would-be-my-number-one-watch-101745998163672.html",
+   "date": "Wed, 30 Apr 2025 00:38:00 GMT",
+   "words": 595,
+   "maxSim": 0.6837223064649015,
+   "allSents": [
+    {
+     "text": "Shortly after attending Pope Francis’ funeral in Rome, Donald Trump opened up about the pontiff's potential successors.Prefer HTon Google Shortly after attending Pope Francis’ funeral in Rome, Donald Trump suggested he would be happy to be the next pope.",
+     "entail": 0.002606672798741733,
+     "contradict": 0.017054653500357994,
+     "sim": 0.6837223064649015
+    },
+    {
+     "text": "On being asked about his thoughts on who should be leading the Catholic Church now that Francis is dead, Trump quipped, as seen in a video, “I'd like to be Pope.",
+     "entail": 0.0010930306159844991,
+     "contradict": 0.8015879401701689,
+     "sim": 0.6200052433575938
+    },
+    {
+     "text": "“I was excited to hear that President Trump is open to the idea of being the next Pope.",
+     "entail": 0.003804197214929874,
+     "contradict": 0.20686002045737187,
+     "sim": 0.579974218959023
+    },
+    {
+     "text": "Trump as next pope? US President drops hint in viral video, ‘That would be my number one…’ | Watch",
+     "entail": 0.0006621366550440541,
+     "contradict": 0.9768762105208054,
+     "sim": 0.5571165291196171
+    },
+    {
+     "text": "That would be my number one choice.\"Trump as next pope?",
+     "entail": 0.00456736017222188,
+     "contradict": 0.15167825900802176,
+     "sim": 0.5227446688261889
+    },
+    {
+     "text": "US President drops hint in viral video (AP Photo/Jose Luis Magana) (AP)Trump later spoke in a more serious manner, opening up about Francis’ potential successors.",
+     "entail": 0.0016380349118590952,
+     "contradict": 0.47933298082983,
+     "sim": 0.4744681455878278
+    },
+    {
+     "text": "So we'll see what happens,\" Trump said.‘I would ask the papal conclave and Catholic faithful to keep an open mind’Republican Senator Lindsey Graham later came up with a suggestion for the College of Cardinals.",
+     "entail": 0.002051811981980859,
+     "contradict": 0.4717875513485034,
+     "sim": 0.40094929884222796
+    }
+   ]
+  },
+  {
+   "support": 0.011184117744784266,
+   "refute": 0.07667079447437355,
+   "stance": "neutral",
+   "quote": "'He Was A Good Man...': Donald Trump Pays Tribute To Pope Francis, Orders US Flags Lowered At Half-Mast In Honor (VIDEO)",
+   "quoteProb": 0.07858145788825081,
+   "supQuote": "'He Was A Good Man...': Donald Trump Pays Tribute To Pope Francis, Orders US Flags Lowered At Half-Mast In Honor (VIDEO)",
+   "refQuote": "'He Was A Good Man...': Donald Trump Pays Tribute To Pope Francis, Orders US Flags Lowered At Half-Mast In Honor (VIDEO)",
+   "read": true,
+   "aid": "A9",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Free Press Journal",
+   "title": "'He Was A Good Man...': Donald Trump Pays Tribute To Pope Francis, Orders US Flags Lowered At Half-Mast In Honor (VIDEO)",
+   "url": "https://www.freepressjournal.in/world/he-was-a-good-man-donald-trump-pays-tribute-to-pope-francis-orders-us-flags-lowered-at-half-mast-in-honor-video",
+   "date": "Mon, 21 Apr 2025 10:07:00 GMT",
+   "words": 298,
+   "maxSim": 0.6076195608018743,
+   "allSents": [
+    {
+     "text": "'He Was A Good Man...': Donald Trump Pays Tribute To Pope Francis, Orders US Flags Lowered At Half-Mast In Honor (VIDEO)",
+     "entail": 0.016192003933476116,
+     "contradict": 0.1256502108080819,
+     "sim": 0.6076195608018743
+    },
+    {
+     "text": "Washington: Paying tribute to Pope Francis, U.S.",
+     "entail": 0.0028950831792485957,
+     "contradict": 0.16768696281970194,
+     "sim": 0.5469129150648682
+    },
+    {
+     "text": "Reportedly, a senior member of the Royal Family will attend Pope Francis's funeral at the Vatican.",
+     "entail": 0.0001453529785464544,
+     "contradict": 0.9934686384318588,
+     "sim": 0.4207125507819204
+    },
+    {
+     "text": "\"I just signed an executive order putting the flags of our country all of them at half-mast in honor of Pope Francis.",
+     "entail": 0.000373319789913545,
+     "contradict": 0.9567528959467652,
+     "sim": 0.4025613166442327
+    },
+    {
+     "text": "President Donald Trump on Monday signed an executive order, directing all American flags to fly at half-mast.",
+     "entail": 0.0005347093599037935,
+     "contradict": 0.6426879629681616,
+     "sim": 0.3589778664731994
+    },
+    {
+     "text": "Between 15-20 days after the pope's death, voting will commence for the selection of the new Pope, as the Cardinal Electors of the papal conclave isolate themselves from the world and begin the centuries-old process of choosing the next pope.",
+     "entail": 0.00015260454446871795,
+     "contradict": 0.9906652989812528,
+     "sim": 0.34415906832901383
+    }
+   ]
+  },
+  {
+   "support": 0.0011749906411555639,
+   "refute": 0.5988407334824517,
+   "stance": "refutes",
+   "quote": "Andrea Arcangeli, the head of the Vatican’s health department, said in a statement reported by multiple news outlets.PollDo you believe Donald Trump's religious identification has shifted significantly over the years?No, it has remained the sameYes, it has changed a lotPresident Donald Trump said he will attend the funeral of Pope Francis in what would be the president’s first foreign trip in his second administration.",
+   "quoteProb": 0.6846202645020704,
+   "supQuote": "Trump posted on Truth Social Monday afternoon, “Melania and I will be going to the funeral of Pope Francis, in Rome.",
+   "refQuote": "Andrea Arcangeli, the head of the Vatican’s health department, said in a statement reported by multiple news outlets.PollDo you believe Donald Trump's religious identification has shifted significantly over the years?No, it has remained the sameYes, it has changed a lotPresident Donald Trump said he will attend the funeral of Pope Francis in what would be the president’s first foreign trip in his second administration.",
+   "read": true,
+   "aid": "A3",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Donald Trump to attend Pope Francis' funeral; What religious faith does the President belong to?",
+   "url": "https://timesofindia.indiatimes.com/etimes/trending/donald-trump-to-attend-pope-francis-funeral-what-religious-faith-does-the-president-belong-to/articleshow/120502380.cms",
+   "date": "Tue, 22 Apr 2025 07:12:00 GMT",
+   "words": 603,
+   "maxSim": 0.7442428354437706,
+   "allSents": [
+    {
+     "text": "Donald Trump to attend Pope Francis' funeral; What religious faith does the President belong to?",
+     "entail": 0.004721264361286644,
+     "contradict": 0.08635459217488563,
+     "sim": 0.7442428354437706
+    },
+    {
+     "text": "Andrea Arcangeli, the head of the Vatican’s health department, said in a statement reported by multiple news outlets.PollDo you believe Donald Trump's religious identification has shifted significantly over the years?No, it has remained the sameYes, it has changed a lotPresident Donald Trump said he will attend the funeral of Pope Francis in what would be the president’s first foreign trip in his second administration.",
+     "entail": 0.0008307118129520569,
+     "contradict": 0.839524716738166,
+     "sim": 0.664645661117179
+    },
+    {
+     "text": "During the National Prayer Breakfast in February of this year, he declared, “God was watching me.”Is Trump a Catholic?In recent years, former President Donald Trump has increasingly utilized public religious rhetoric, despite not being a Catholic.",
+     "entail": 0.0009429680236327332,
+     "contradict": 0.6855914174536255,
+     "sim": 0.5694339624431027
+    },
+    {
+     "text": "What religion does the President belong to?Let’s take a look at Trump’s religious alignment.Trump’s faith while growing up:Donald Trump was raised in his Scottish-born mother's Presbyterian faith, and publicly identified with it for most of his adult life, including during his 2016 presidential campaign.",
+     "entail": 0.0004191224344547838,
+     "contradict": 0.019265007553266236,
+     "sim": 0.49748216183676097
+    },
+    {
+     "text": "Trump posted on Truth Social Monday afternoon, “Melania and I will be going to the funeral of Pope Francis, in Rome.",
+     "entail": 0.0027521123129559564,
+     "contradict": 0.17781667695058645,
+     "sim": 0.4684668754257511
+    },
+    {
+     "text": "The late head of the Catholic Church and sovereign of the Vatican City State, who was since 2013, passed away on April 21, following long battles with respiratory illnesses, kidney failure, and declining health.Pope Francis died of a cerebral stroke and irreversible heart failure, the Vatican's top doctor said Monday.",
+     "entail": 0.00013797081218429246,
+     "contradict": 0.9076189569452555,
+     "sim": 0.42081975612352535
+    },
+    {
+     "text": "The whole world is mourning the loss of Pope Francis.Pope Francis, the first Latin American pontiff, passed away at 88 after a critical health battle.",
+     "entail": 0.0001444617476376169,
+     "contradict": 0.9679602166612329,
+     "sim": 0.3938393181103366
+    }
+   ]
+  },
+  {
+   "support": 0.013558364629987621,
+   "refute": 0.4270441845936475,
+   "stance": "neutral",
+   "quote": "Throughout his presidency, Trump often found himself at odds with Pope Francis on issues such as immigration, the treatment of migrants, and climate change.",
+   "quoteProb": 0.5376898780424841,
+   "supQuote": "A complex relationship between Trump and Francis Throughout his presidency, Trump often found himself at odds with Pope Francis on issues such as immigration, the treatment of migrants, and climate change.",
+   "refQuote": "Throughout his presidency, Trump often found himself at odds with Pope Francis on issues such as immigration, the treatment of migrants, and climate change.",
+   "read": true,
+   "aid": "A7",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Financial Express",
+   "title": "Trump pays respects at Pope Francis’ funeral, meets briefly with Zelenskyy amid diplomatic push",
+   "url": "https://www.financialexpress.com/world-news/trump-pays-respects-at-pope-francis-funeral-meets-briefly-with-zelenskyy-amid-diplomatic-push/3821962/",
+   "date": "Sat, 26 Apr 2025 02:19:00 GMT",
+   "words": 546,
+   "maxSim": 0.6767185312761593,
+   "allSents": [
+    {
+     "text": "(Image Source/Reuters) President Donald Trump was among more than 50 heads of state and dignitaries attending the funeral of Pope Francis on Saturday.",
+     "entail": 0.0019037056168938824,
+     "contradict": 0.027485516345252956,
+     "sim": 0.6767185312761593
+    },
+    {
+     "text": "A complex relationship between Trump and Francis Throughout his presidency, Trump often found himself at odds with Pope Francis on issues such as immigration, the treatment of migrants, and climate change.",
+     "entail": 0.015904858938979045,
+     "contradict": 0.03158873200096435,
+     "sim": 0.632141677134201
+    },
+    {
+     "text": "Throughout his presidency, Trump often found himself at odds with Pope Francis on issues such as immigration, the treatment of migrants, and climate change.",
+     "entail": 0.005285998808448607,
+     "contradict": 0.9095335566285856,
+     "sim": 0.5973513052236027
+    },
+    {
+     "text": "Trump pays respects at Pope Francis’ funeral, meets briefly with Zelenskyy amid diplomatic push",
+     "entail": 0.0015638932051963116,
+     "contradict": 0.0967997356520828,
+     "sim": 0.5234719585785913
+    },
+    {
+     "text": "Trump pays respects at Pope Francis' funeral, meets briefly with Zelenskyy amid diplomatic push.",
+     "entail": 0.003027816178042761,
+     "contradict": 0.0500321890896725,
+     "sim": 0.48745748449700793
+    },
+    {
+     "text": "Their differences became especially visible during the 2016 election when Francis, referencing Trump’s proposed border wall, remarked that “anyone who builds a wall is not Christian.”",
+     "entail": 0.001215155068489982,
+     "contradict": 0.9695041796860016,
+     "sim": 0.4494296114157879
+    },
+    {
+     "text": "ALSO READ Despite these past tensions, Trump praised Francis after his death, calling him a “good man” who “worked hard” and “loved the world.”",
+     "entail": 0.021067353865199666,
+     "contradict": 0.030338552822919633,
+     "sim": 0.4487472481977414
+    }
+   ]
+  },
+  {
+   "support": 0.0015840880071736584,
+   "refute": 0.13970038700993753,
+   "stance": "neutral",
+   "quote": "US flags to fly at half-staff until Pope Francis’ burial, Trump announces",
+   "quoteProb": 0.1853048077635222,
+   "supQuote": "US flags to fly at half-staff until Pope Francis’ burial, Trump announces",
+   "refQuote": "US flags to fly at half-staff until Pope Francis’ burial, Trump announces",
+   "read": true,
+   "aid": "A27",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "moneycontrol.com",
+   "title": "US flags to fly at half-staff until Pope Francis’ burial, Trump announces",
+   "url": "https://www.moneycontrol.com/world/us-flags-to-fly-at-half-staff-until-pope-francis-burial-trump-announces-article-13000295.html",
+   "date": "Mon, 21 Apr 2025 09:22:00 GMT",
+   "words": 299,
+   "maxSim": 0.6185975517142843,
+   "allSents": [
+    {
+     "text": "April 21, 2025 / 21:52 IST Pope Francis - File Photo In a solemn tribute to the late Pope Francis, US President Donald Trump has directed that the American flag be flown at half-staff across the United States and at all US government facilities worldwide.Sharing the proclamation on his Truth Social platform, Trump said the decision was made “as a mark of respect for the memory of His Holiness Pope Francis.”",
+     "entail": 0.0008706055499321026,
+     "contradict": 0.004361269397727156,
+     "sim": 0.6185975517142843
+    },
+    {
+     "text": "US flags to fly at half-staff until Pope Francis’ burial, Trump announces",
+     "entail": 0.0028294662921096556,
+     "contradict": 0.519173564152226,
+     "sim": 0.5270767969856739
+    },
+    {
+     "text": "The directive applies to the White House, all public buildings, military posts and naval stations, as well as U.S. embassies, consular offices, and facilities abroad.The order will remain in effect until sunset on the day of Pope Francis’s interment.Trump’s post comes hours after he shared a brief condolence message, writing: “Rest in Peace Pope Francis!",
+     "entail": 0.0023583832909904465,
+     "contradict": 0.1823402095395657,
+     "sim": 0.4230524244206586
+    }
+   ]
+  },
+  {
+   "support": 0.004124215528902797,
+   "refute": 0.3230541375940649,
+   "stance": "neutral",
+   "quote": "In a post on Truth Social, the US President said, \"Rest in Peace, Pope Francis!",
+   "quoteProb": 0.3997948691724231,
+   "supQuote": "Home / World / US President Donald Trump, First Lady Melania to attend Pope Francis' funeral in RomeANIUpdated At : 02:51 AM Apr 22, 2025 ISTWashington DC [US], April 22 (ANI): United States President Donald Trump and First Lady Melania Trump will attend the funeral of Pope Francis, who passed away on Monday at the age of 88.\"Melania and I will be going to the funeral of Pope Francis, in Rome.",
+   "refQuote": "In a post on Truth Social, the US President said, \"Rest in Peace, Pope Francis!",
+   "read": true,
+   "aid": "A36",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Tribune",
+   "title": "US President Donald Trump, First Lady Melania to attend Pope Francis' funeral in Rome",
+   "url": "https://www.tribuneindia.com/news/world/us-president-donald-trump-first-lady-melania-to-attend-pope-francis-funeral-in-rome/",
+   "date": "Mon, 21 Apr 2025 14:21:00 GMT",
+   "words": 437,
+   "maxSim": 0.6763823636695412,
+   "allSents": [
+    {
+     "text": "US President Donald Trump, First Lady Melania to attend Pope Francis' funeral in Rome",
+     "entail": 0.0025146619457823783,
+     "contradict": 0.020827275551790647,
+     "sim": 0.6763823636695412
+    },
+    {
+     "text": "Home / World / US President Donald Trump, First Lady Melania to attend Pope Francis' funeral in RomeANIUpdated At : 02:51 AM Apr 22, 2025 ISTWashington DC [US], April 22 (ANI): United States President Donald Trump and First Lady Melania Trump will attend the funeral of Pope Francis, who passed away on Monday at the age of 88.\"Melania and I will be going to the funeral of Pope Francis, in Rome.",
+     "entail": 0.00513848787613937,
+     "contradict": 0.0019436705931830593,
+     "sim": 0.6174585064323665
+    },
+    {
+     "text": "In a post on Truth Social, the US President said, \"Rest in Peace, Pope Francis!",
+     "entail": 0.0006784818621718931,
+     "contradict": 0.9613234102651369,
+     "sim": 0.544763903043459
+    },
+    {
+     "text": "After the mourning period, the Cardinals will be called into Conclave to elect the next Vicar of Christ.Earlier, Trump offered condolences on Pope Francis's passing.",
+     "entail": 0.0016506384775797486,
+     "contradict": 0.6935651309465773,
+     "sim": 0.44889362441476843
+    },
+    {
+     "text": "Trump wrote on the social media platform Truth Social.The pope died of a stroke followed by heart failure on Monday at his residence in the Vatican's Casa Santa Marta.",
+     "entail": 0.00023541471123016057,
+     "contradict": 0.9856324192074288,
+     "sim": 0.4482555467078606
+    },
+    {
+     "text": "Pope Francis will always be remembered as a beacon of compassion, humility and spiritual courage by millions across the world.",
+     "entail": 0.00018207377246313224,
+     "contradict": 0.981743400117465,
+     "sim": 0.43152345715404045
+    },
+    {
+     "text": "May God Bless him and all who loved him!\"Prime Minister Narendra Modi also condoled the death of Pope Francis, stating that the Pontiff's \"affection for the people of India will always be cherished.\"\"Deeply pained by the passing of His Holiness Pope Francis.",
+     "entail": 0.000511230957413817,
+     "contradict": 0.8813026186036073,
+     "sim": 0.37042339840409555
+    }
+   ]
+  },
+  {
+   "support": 0.00021049595458665156,
+   "refute": 0.2546227164259695,
+   "stance": "neutral",
+   "quote": "Trump’s rift with Pope is playing out in public - it’s costing him valuable support.",
+   "quoteProb": 0.33949695523462603,
+   "supQuote": "Trump’s rift with Pope is playing out in public - it’s costing him valuable support.",
+   "refQuote": "Trump’s rift with Pope is playing out in public - it’s costing him valuable support.",
+   "read": false,
+   "aid": "A31",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Trump’s rift with Pope is playing out in public - it’s costing him valuable support",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XYzVCMnRwTmRka0puR1pLZ3pGck1MazdYRDZKMVVDdm9DM2ZxQUVpblJHMkR2YnVhWWY2d2ItYzNZZVpyVnc1ejVydHFFWWtITGtYRUlqMkJLZw?oc=5",
+   "date": "Wed, 15 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5236869384250459,
+   "allSents": [
+    {
+     "text": "Trump’s rift with Pope is playing out in public - it’s costing him valuable support.",
+     "entail": 0.00043914698893644425,
+     "contradict": 0.9822749915989982,
+     "sim": 0.5236869384250459
+    }
+   ]
+  },
+  {
+   "support": 0.0004577739189716727,
+   "refute": 0.09289778649407435,
+   "stance": "neutral",
+   "quote": "‘A pope who uses his brain’: Vatican locals and visitors take sides in Leo v Trump spat.",
+   "quoteProb": 0.12386371532543247,
+   "supQuote": "‘A pope who uses his brain’: Vatican locals and visitors take sides in Leo v Trump spat.",
+   "refQuote": "‘A pope who uses his brain’: Vatican locals and visitors take sides in Leo v Trump spat.",
+   "read": false,
+   "aid": "A48",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "‘A pope who uses his brain’: Vatican locals and visitors take sides in Leo v Trump spat",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObVktdHV5UGJvei1KOXQ2TVpleFlfSjlGOWlVNXp1NWtsb3Zwd0RDQW9LSm1BNDREQ29NbTBEMTU0YThFMy1CRm1XOGo5T3hheEctX2RMTGZOYWpKOWJrUkxISnplaG5lc00xa2h6MnJMeHZVRDJjSEl1MG1mRWlfX0ZBckhJY3FCZF9SemRDM1JSV1JCU2ZseTVuRkJRMVRTMGNObUE1X0s2azFyYmJNdTdOb19RMlpvVy1iMWx1YzFtVHZwdnZlRVFR?oc=5",
+   "date": "Tue, 14 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.46008647879930015,
+   "allSents": [
+    {
+     "text": "‘A pope who uses his brain’: Vatican locals and visitors take sides in Leo v Trump spat.",
+     "entail": 0.0013344526686808553,
+     "contradict": 0.9269737754636227,
+     "sim": 0.46008647879930015
+    }
+   ]
+  },
+  {
+   "support": 0.0013311503067877954,
+   "refute": 0.4818228865842821,
+   "stance": "refutes",
+   "quote": "He wasn’t on any list to be Pope, and was only put there by the Church because he was an American, and they thought that would be the best way to deal with President Donald J.",
+   "quoteProb": 0.5587945122461297,
+   "supQuote": "And I don’t want a Pope who criticizes the President of the United States because I’m doing exactly what I was elected, IN A LANDSLIDE, to do, setting Record Low Numbers in Crime, and creating the Greatest Stock Market in History.",
+   "refQuote": "He wasn’t on any list to be Pope, and was only put there by the Church because he was an American, and they thought that would be the best way to deal with President Donald J.",
+   "read": true,
+   "aid": "A21",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "'Pope Leo is WEAK': Trump launches unprecedented attack on Pope over Iran War; posts image depicting himself as Jesus",
+   "url": "https://www.livemint.com/news/world/pope-leo-is-weak-trump-launches-unprecedented-attack-on-first-american-pope-catholic-church-over-iran-war-11776043266411.html",
+   "date": "Mon, 13 Apr 2026 07:00:00 GMT",
+   "words": 1373,
+   "maxSim": 0.590192610539624,
+   "allSents": [
+    {
+     "text": "He wasn’t on any list to be Pope, and was only put there by the Church because he was an American, and they thought that would be the best way to deal with President Donald J.",
+     "entail": 0.000612483291983693,
+     "contradict": 0.9849919637657216,
+     "sim": 0.590192610539624
+    },
+    {
+     "text": "'Pope Leo is WEAK': Trump launches unprecedented attack on Pope over Iran War; posts image depicting himself as Jesus",
+     "entail": 0.001771342244975635,
+     "contradict": 0.7004685589714558,
+     "sim": 0.5274600735686825
+    },
+    {
+     "text": "In both instances, the president was unsparing.\"Pope Leo is WEAK on Crime, and terrible for Foreign Policy,\" Trump wrote, in what became the defining line of a tirade that ran to several hundred words and touched on immigration, nuclear weapons, Venezuela, COVID-era church closures and the pope's brother.Speaking to reporters shortly afterwards, Trump was equally blunt.",
+     "entail": 0.0004753685379208777,
+     "contradict": 0.05097958343007583,
+     "sim": 0.5017055238543813
+    },
+    {
+     "text": "And I don’t want a Pope who criticizes the President of the United States because I’m doing exactly what I was elected, IN A LANDSLIDE, to do, setting Record Low Numbers in Crime, and creating the Greatest Stock Market in History.",
+     "entail": 0.002670089750116603,
+     "contradict": 0.8234792279019372,
+     "sim": 0.4823535197748379
+    },
+    {
+     "text": "I don’t want a Pope who thinks it’s terrible that America attacked Venezuela, a Country that was sending massive amounts of Drugs into the United States and, even worse, emptying their prisons, including murderers, drug dealers, and killers, into our Country.",
+     "entail": 0.00021485728335958465,
+     "contradict": 0.9848979098909695,
+     "sim": 0.4116595610889412
+    },
+    {
+     "text": "It's hurting him very badly and, more importantly, it's hurting the Catholic Church.\"READ THE FULL TEXT OF DONALD TRUMP'S POSTPope Leo is WEAK on Crime, and terrible for Foreign Policy.",
+     "entail": 0.0015074972373429055,
+     "contradict": 0.9739684983146302,
+     "sim": 0.4043484223615287
+    },
+    {
+     "text": "Leo should get his act together as Pope, use Common Sense, stop catering to the Radical Left, and focus on being a Great Pope, not a Politician.",
+     "entail": 0.00016646100710666534,
+     "contradict": 0.9796998589728237,
+     "sim": 0.3802409147250422
+    }
+   ]
+  },
+  {
+   "support": 0.0013405422587719844,
+   "refute": 0.3465461405644371,
+   "stance": "neutral",
+   "quote": "Yet in his second presidency, Trump's most influential American critic doesn't live in the country but at the Vatican.It's an unprecedented situation, with the first American pope directly assailing the American president over the war in Iran, where a fragile ceasefire took hold this week.",
+   "quoteProb": 0.356422548980848,
+   "supQuote": "The announcement came after Pope Leo XIV declared that Trump's belligerence was \"truly unacceptable.\"Never before has the relationship between Washington and the Vatican revolved around two Americans — specifically, a 79-year-old politician from Queens and a 70-year-old pontiff from Chicago.",
+   "refQuote": "Yet in his second presidency, Trump's most influential American critic doesn't live in the country but at the Vatican.It's an unprecedented situation, with the first American pope directly assailing the American president over the war in Iran, where a fragile ceasefire took hold this week.",
+   "read": true,
+   "aid": "A47",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "A president and a pope: The world's most influential Americans are at odds over Iran",
+   "url": "https://www.newindianexpress.com/world/2026/Apr/10/a-president-and-a-pope-the-worlds-most-influential-americans-are-at-odds-over-iran",
+   "date": "Sun, 12 Apr 2026 07:00:00 GMT",
+   "words": 1227,
+   "maxSim": 0.527940396281018,
+   "allSents": [
+    {
+     "text": "Yet in his second presidency, Trump's most influential American critic doesn't live in the country but at the Vatican.It's an unprecedented situation, with the first American pope directly assailing the American president over the war in Iran, where a fragile ceasefire took hold this week.",
+     "entail": 0.0002527829501480095,
+     "contradict": 0.990609339768175,
+     "sim": 0.527940396281018
+    },
+    {
+     "text": "For example, Pope Francis urged US bishops to defend migrants without specifically mentioning Trump or his deportation agenda.",
+     "entail": 0.00038798678047272307,
+     "contradict": 0.9919320046382981,
+     "sim": 0.5158483788707169
+    },
+    {
+     "text": "The announcement came after Pope Leo XIV declared that Trump's belligerence was \"truly unacceptable.\"Never before has the relationship between Washington and the Vatican revolved around two Americans — specifically, a 79-year-old politician from Queens and a 70-year-old pontiff from Chicago.",
+     "entail": 0.00236262356853655,
+     "contradict": 0.9289005594818994,
+     "sim": 0.5094508136092176
+    },
+    {
+     "text": "Trump's 'transactional' politicsLeo spent much of his pre-papal ministry, including all his time as a bishop and cardinal, outside the US.He was educated in Rome as a canon lawyer within the church.",
+     "entail": 0.002344928653729605,
+     "contradict": 0.09926983607348455,
+     "sim": 0.46725407641298833
+    },
+    {
+     "text": "A president and a pope: The world's most influential Americans are at odds over Iran",
+     "entail": 0.0012500772523706932,
+     "contradict": 0.5613706691984093,
+     "sim": 0.4563245945238906
+    },
+    {
+     "text": "\"It is a very long-standing tradition rooted in Scripture and theology and philosophy.\"Yet the US administration, which has close ties to conservative evangelical Protestant leaders, has claimed heavenly endorsement for Trump's war on Iran.Defense Secretary Pete Hegseth urged Americans to pray for victory \"in the name of Jesus Christ.\"",
+     "entail": 0.00022992561608605087,
+     "contradict": 0.9400710375970861,
+     "sim": 0.3495587708604159
+    }
+   ]
+  },
+  {
+   "support": 0.017902198299965817,
+   "refute": 0.4357639767483973,
+   "stance": "neutral",
+   "quote": "\" The other introduced himself to the world with his first public word as pope: \" Peace.\"The contrast between US President Donald Trump and Chicago-born Pope Leo XIV couldn't be more stark — politically, personally or in their world views.",
+   "quoteProb": 0.4812524219217217,
+   "supQuote": "American Catholics chose Trump over his Democratic rival, Kamala Harris.In one apparent appeal to them, Trump posted an AI-generated image of himself dressed as a pope during the days of mourning for Pope Francis, who died April 21.",
+   "refQuote": "\" The other introduced himself to the world with his first public word as pope: \" Peace.\"The contrast between US President Donald Trump and Chicago-born Pope Leo XIV couldn't be more stark — politically, personally or in their world views.",
+   "read": true,
+   "aid": "A35",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "Trump and Pope Leo are among Earth's most powerful Americans. They lead in different roles and realms",
+   "url": "https://www.newindianexpress.com/world/2025/May/13/trump-and-pope-leo-are-among-earths-most-powerful-americans-they-lead-in-different-roles-and-realms",
+   "date": "Wed, 15 Apr 2026 07:00:00 GMT",
+   "words": 1337,
+   "maxSim": 0.6455907446411228,
+   "allSents": [
+    {
+     "text": "American Catholics chose Trump over his Democratic rival, Kamala Harris.In one apparent appeal to them, Trump posted an AI-generated image of himself dressed as a pope during the days of mourning for Pope Francis, who died April 21.",
+     "entail": 0.02019664633967653,
+     "contradict": 0.015974319405982436,
+     "sim": 0.6455907446411228
+    },
+    {
+     "text": "\" The other introduced himself to the world with his first public word as pope: \" Peace.\"The contrast between US President Donald Trump and Chicago-born Pope Leo XIV couldn't be more stark — politically, personally or in their world views.",
+     "entail": 0.0026335971798904247,
+     "contradict": 0.9475716841167191,
+     "sim": 0.572363909766992
+    },
+    {
+     "text": "Trump and Pope Leo are among Earth's most powerful Americans. They lead in different roles and realms",
+     "entail": 0.018660893665787364,
+     "contradict": 0.08165534056600679,
+     "sim": 0.5209838151623963
+    },
+    {
+     "text": "He insisted that \"the Catholics loved it.\"Even so, Trump wished Leo well and called it a \"great honor\" that the new pope was American.Pope Leo, meanwhile, is in some senses a politician as well, with a calm manner and the approach of talking to his fellow cardinals in small groups before the conclave, they said.",
+     "entail": 0.004953259948621949,
+     "contradict": 0.1582023698683919,
+     "sim": 0.5169525969047188
+    },
+    {
+     "text": "\"That's not Trump's lane as a president, a reality TV star or a businessman.\"How American is Pope Leo's world view, anyway?Leo's decades in Peru — he is a citizen of both countries — can give him a broader view of humanity and power, and religion and politics, scholars say.",
+     "entail": 0.0003902310913723151,
+     "contradict": 0.9890048286656463,
+     "sim": 0.5107878200045497
+    },
+    {
+     "text": "They lead in different roles and realms.But Leo's historic election last week to lead the world's 1.4 billion Catholics as the first US-born pope means that the two most powerful people on the planet are Americans.",
+     "entail": 0.00022601877680608458,
+     "contradict": 0.9926963114802816,
+     "sim": 0.471517915649126
+    },
+    {
+     "text": "Though he was born in Chicago, Leo — then Prevost — spent two decades as a missionary in Peru before being appointed by Pope Francis in 2023 to lead the Vatican's powerful office that vets bishops around the world.He wouldn't be the first pope to wade into world politics.",
+     "entail": 0.000411478287813446,
+     "contradict": 0.807540490963093,
+     "sim": 0.43624419438463796
+    }
+   ]
+  },
+  {
+   "support": 0.0035149038745872032,
+   "refute": 0.1396670525284873,
+   "stance": "neutral",
+   "quote": "But with Trump and Pope Leo it's different.",
+   "quoteProb": 0.18622273670464973,
+   "supQuote": "But with Trump and Pope Leo it's different.",
+   "refQuote": "But with Trump and Pope Leo it's different.",
+   "read": false,
+   "aid": "A22",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "NPR",
+   "title": "Popes have spoken out on politics before. But with Trump and Pope Leo it's different",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTy16b2kwcmk0aXY1QlU4YTZmVHlmTzNGM0g3UkFIejI4M1VXOEJHSWpaQ0RQcmJkbnFhRzllMG9ndTlrM184aFdsOUZqZmJaUWE5VWRYVGx3SjUycDh1dmxWR005RDFvRjBTNm9ZTzdnbnJLV3llRlBGcUFDby1FWlRZQnVnVHlJa2c4SGNvWWdTN3c?oc=5",
+   "date": "Wed, 15 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49507560172560555,
+   "allSents": [
+    {
+     "text": "But with Trump and Pope Leo it's different.",
+     "entail": 0.008215388358233983,
+     "contradict": 0.7441408357349305,
+     "sim": 0.49507560172560555
+    },
+    {
+     "text": "Popes have spoken out on politics before.",
+     "entail": 0.00107907956662981,
+     "contradict": 0.31366522996398494,
+     "sim": 0.40471882309746626
+    }
+   ]
+  },
+  {
+   "support": 0.00048744896486713066,
+   "refute": 0.13274180950571823,
+   "stance": "neutral",
+   "quote": "No, President Trump: ‘The Catholics’ do not love this..",
+   "quoteProb": 0.17698907934095764,
+   "supQuote": "No, President Trump: ‘The Catholics’ do not love this..",
+   "refQuote": "No, President Trump: ‘The Catholics’ do not love this..",
+   "read": false,
+   "aid": "A44",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Hill",
+   "title": "No, President Trump: ‘The Catholics’ do not love this.",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NT1A3SjVHZlJHMV8zYklsX3RCdnJrbVE1MGlxenYtSHhKeFNaVVVSQ2wzaVNsYjNKTnZOUHhnYjVJX1o2YllpRU96cjZaZEdNcnFYb1haWVZEdFZVZGJ4czhtT25ZVFE0VnQ2SDN3RjltMGRkYndGSDJ1b9IBgAFBVV95cUxQZTJJb2pmZGp5ZkQyTnFQaF95M3doRkhSdkw5Wkd3MXVUeVRLclBDa0k0U25ZNDd5MlJtN2lOYy1NVTYwSHBpZ21SMUtmdHp0dGNGb1l6djhrdmxWaFFrS2dPZ3JvUzZJOXg5NEFZMm4wcGFrRmZncDJSUWZzOGgwNw?oc=5",
+   "date": "Fri, 17 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.47576682262146935,
+   "allSents": [
+    {
+     "text": "No, President Trump: ‘The Catholics’ do not love this..",
+     "entail": 0.0012941929552572765,
+     "contradict": 0.9521202985275671,
+     "sim": 0.47576682262146935
+    }
+   ]
+  },
+  {
+   "support": 0.0011132511544120036,
+   "refute": 0.19704801930771548,
+   "stance": "neutral",
+   "quote": "The Trump-Meloni clash follows Italian PM’s strong condemnation of US President’s comments about Pope Leo XIV.",
+   "quoteProb": 0.2627306924102873,
+   "supQuote": "I was wrong.”He also revealed a growing difference between the two leaders, claiming: “I have not spoken with her for a long time,” and describing her as “very different from what I thought.”Meloni condemns remarks on the PopeThe clash follows Meloni’s strong condemnation of Trump’s comments about Pope Leo XIV.",
+   "refQuote": "The Trump-Meloni clash follows Italian PM’s strong condemnation of US President’s comments about Pope Leo XIV.",
+   "read": true,
+   "aid": "A51",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Mint",
+   "title": "Trump attacks Giorgia Meloni, says ‘I thought she had courage’ after she calls his Pope remarks ‘unacceptable’",
+   "url": "https://www.livemint.com/news/us-news/trump-attacks-giorgia-meloni-says-i-thought-she-had-courage-after-she-calls-his-pope-remarks-unacceptable/amp-11776190317960.html",
+   "date": "Mon, 13 Apr 2026 07:00:00 GMT",
+   "words": 532,
+   "maxSim": 0.49973869295163204,
+   "allSents": [
+    {
+     "text": "The Trump-Meloni clash follows Italian PM’s strong condemnation of US President’s comments about Pope Leo XIV.",
+     "entail": 0.00026718819369174934,
+     "contradict": 0.9884687697464064,
+     "sim": 0.49973869295163204
+    },
+    {
+     "text": "I was wrong.”He also revealed a growing difference between the two leaders, claiming: “I have not spoken with her for a long time,” and describing her as “very different from what I thought.”Meloni condemns remarks on the PopeThe clash follows Meloni’s strong condemnation of Trump’s comments about Pope Leo XIV.",
+     "entail": 0.007988390974221557,
+     "contradict": 0.4301590406531616,
+     "sim": 0.3623734483134916
+    },
+    {
+     "text": "Trump attacks Giorgia Meloni, says ‘I thought she had courage’ after she calls his Pope remarks ‘unacceptable’",
+     "entail": 0.001084903996953328,
+     "contradict": 0.9625993031550643,
+     "sim": 0.35877122928862615
+    }
+   ]
+  },
+  {
+   "support": 0.0004072840825231955,
+   "refute": 0.22097312938282898,
+   "stance": "neutral",
+   "quote": "Currently, over 1.5 million Venezuelans have relocated to Peru, fleeing their homeland's crisis.Pope Francis has been a staunch advocate for migrants, demonstrating his solidarity through various communications, including a poignant letter to U.S. bishops amidst a politically charged environment under President Donald Trump’s second term.",
+   "quoteProb": 0.2886089150614232,
+   "supQuote": "Currently, over 1.5 million Venezuelans have relocated to Peru, fleeing their homeland's crisis.Pope Francis has been a staunch advocate for migrants, demonstrating his solidarity through various communications, including a poignant letter to U.S. bishops amidst a politically charged environment under President Donald Trump’s second term.",
+   "refQuote": "Currently, over 1.5 million Venezuelans have relocated to Peru, fleeing their homeland's crisis.Pope Francis has been a staunch advocate for migrants, demonstrating his solidarity through various communications, including a poignant letter to U.S. bishops amidst a politically charged environment under President Donald Trump’s second term.",
+   "read": true,
+   "aid": "A57",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Indiatimes",
+   "title": "Era of American Pope begins: Will the ‘American’ issues be finally resolved?",
+   "url": "https://timesofindia.indiatimes.com/etimes/trending/era-of-american-pope-begins-will-the-american-issues-be-finally-resolved/articleshow/121045005.cms",
+   "date": "Wed, 24 Dec 2025 08:00:00 GMT",
+   "words": 2144,
+   "maxSim": 0.5097523620019863,
+   "allSents": [
+    {
+     "text": "Currently, over 1.5 million Venezuelans have relocated to Peru, fleeing their homeland's crisis.Pope Francis has been a staunch advocate for migrants, demonstrating his solidarity through various communications, including a poignant letter to U.S. bishops amidst a politically charged environment under President Donald Trump’s second term.",
+     "entail": 0.0007466739637114883,
+     "contradict": 0.9646840772447954,
+     "sim": 0.5097523620019863
+    },
+    {
+     "text": "As CNN’s Vatican correspondent Christopher Lamb quoted, the late pontiff “respected him and thought of him very highly,” saying, “Clearly Pope Francis saw in him something – he saw him as a capable leader.”Did the late Pope measure him right?Here’s to waiting for the answer to unfold.St.",
+     "entail": 0.0005081571686902493,
+     "contradict": 0.9083779691064725,
+     "sim": 0.42596638391554675
+    },
+    {
+     "text": "The world (especially the marginalized communities) awaits to see.The Migrant Matter:Unlike the issue of the LGBTQ community, Pope Leo's perspective on migration aligns closely with that of his predecessor, the late Pope Francis.Jesus Leon Angeles, a coordinator of a Catholic group in Peru with personal ties to Prevost, remarked on the new pope's genuine concern for Venezuelan migrants seeking refuge in Peru amid severe economic turmoil.",
+     "entail": 0.00011366126025625473,
+     "contradict": 0.987246847924207,
+     "sim": 0.42377534577026926
+    },
+    {
+     "text": "Era of American Pope begins: Will the ‘American’ issues be finally resolved?",
+     "entail": 0.000585254884988538,
+     "contradict": 0.9151221827184693,
+     "sim": 0.40210634570445525
+    },
+    {
+     "text": "He didn’t want the cardinal, but that’s what he’s asked to do, so that’s what he did.”Not just that, John holds the new Pope to the highest expectations, as he thinks his brother “will be a second Pope Francis,” and “will follow right in his footsteps working for the underprivileged.”John might not be wrong to expect that, as Pope Leo XIV was reportedly well regarded by the late Pope Francis himself.",
+     "entail": 0.0009883484532289249,
+     "contradict": 0.6130105535074625,
+     "sim": 0.40153082407629426
+    },
+    {
+     "text": "However, in a notable shift, a letter from Pope Francis that surfaced in October 2023 advocated for the blessings of same-sex unions on a case-by-case basis.",
+     "entail": 0.00007973101616838138,
+     "contradict": 0.9969343997582157,
+     "sim": 0.37491905317058444
+    },
+    {
+     "text": "A landmark moment occurred in 2024 when Francis washed the feet of female inmates from a Roman prison, marking an unprecedented gesture as the first pope to perform this act solely for women.Addressing climate change:As an advocate for environmental stewardship, it is expected that Pope Leo will continue the legacy of Francis in addressing climate change.",
+     "entail": 0.00018645361172369036,
+     "contradict": 0.9880983639114306,
+     "sim": 0.3628180106475812
+    }
+   ]
+  },
+  {
+   "support": 0.002682897012152111,
+   "refute": 0.19593145528588596,
+   "stance": "neutral",
+   "quote": "Marco Rubio lands in Vatican to mend ties with Pope Leo amidst Trump's attacks",
+   "quoteProb": 0.26124194038118126,
+   "supQuote": "Marco Rubio lands in Vatican to mend ties with Pope Leo amidst Trump's attacks",
+   "refQuote": "Marco Rubio lands in Vatican to mend ties with Pope Leo amidst Trump's attacks",
+   "read": true,
+   "aid": "A42",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Deccan Herald",
+   "title": "Marco Rubio lands in Vatican to mend ties with Pope Leo amidst Trump's attacks",
+   "url": "https://www.deccanherald.com/world/europe/marco-rubio-lands-in-vatican-to-mend-ties-with-pope-leo-amidst-trumps-attacks-3994396",
+   "date": "Thu, 07 May 2026 07:00:00 GMT",
+   "words": 538,
+   "maxSim": 0.5172312821768735,
+   "allSents": [
+    {
+     "text": "Marco Rubio lands in Vatican to mend ties with Pope Leo amidst Trump's attacks",
+     "entail": 0.005728374912740863,
+     "contradict": 0.8060428738539795,
+     "sim": 0.5172312821768735
+    },
+    {
+     "text": "He is due to meet Italian Prime Minister Giorgia Meloni, who has defended the pope from ​Trump, on Friday.",
+     "entail": 0.00036179066420022826,
+     "contradict": 0.9951858709336909,
+     "sim": 0.3633215227098138
+    }
+   ]
+  },
+  {
+   "support": 0.1206442700085594,
+   "refute": 0.1993540417903552,
+   "stance": "neutral",
+   "quote": "Pope Leo Appoints a Pro-Migrant NY Archbishop Amid Trump Crackdown",
+   "quoteProb": 0.20148402467055007,
+   "supQuote": "And I think what you're going to see is that I love all people.\"Read more: Pope Leo Is Becoming Increasingly Vocal About Defending Immigrants From Trump's CrackdownDolan, who received Trump's praise as a potential candidate for the papacy earlier this year, has been a prominent conservative in the country's Catholic leadership and supportive of the President.",
+   "refQuote": "Pope Leo Appoints a Pro-Migrant NY Archbishop Amid Trump Crackdown",
+   "read": true,
+   "aid": "A45",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL.co.uk",
+   "title": "Pope Leo Appoints a Pro-Migrant NY Archbishop Amid Trump Crackdown",
+   "url": "https://www.aol.co.uk/articles/pope-leo-appoints-pro-migrant-203446650.html",
+   "date": "Thu, 18 Dec 2025 08:00:00 GMT",
+   "words": 1176,
+   "maxSim": 0.5997500151572348,
+   "allSents": [
+    {
+     "text": "And I think what you're going to see is that I love all people.\"Read more: Pope Leo Is Becoming Increasingly Vocal About Defending Immigrants From Trump's CrackdownDolan, who received Trump's praise as a potential candidate for the papacy earlier this year, has been a prominent conservative in the country's Catholic leadership and supportive of the President.",
+     "entail": 0.1875712541319506,
+     "contradict": 0.322054092147325,
+     "sim": 0.5997500151572348
+    },
+    {
+     "text": "Pope Leo Appoints a Pro-Migrant NY Archbishop Amid Trump Crackdown",
+     "entail": 0.0007044217491799659,
+     "contradict": 0.9946713447090445,
+     "sim": 0.480769024585549
+    },
+    {
+     "text": "In 2020, Pope Francis named him bishop of Joliet, Illinois, where he served roughly 520,000 Catholics in seven counties.Hicks has been less vocal about politics than Dolan.",
+     "entail": 0.00026978438419476494,
+     "contradict": 0.9672404849693291,
+     "sim": 0.4311430084088275
+    },
+    {
+     "text": "Catholic Bishop's conference, from 2010 to 2013, and was named a cardinal in 2012, participating in the papal conclaves in which both Pope Francis and Pope Leo were selected.Dolan has been vocal on politics, becoming known for his conservative views.",
+     "entail": 0.0003940687291585091,
+     "contradict": 0.8972605451917249,
+     "sim": 0.4191581818366233
+    },
+    {
+     "text": "Please, no!\"Who is Ronald Hicks?Like Pope Leo, a Chicago native who this year became the first American to lead the Catholic church, Hicks is from Illinois.",
+     "entail": 0.0003532693342105413,
+     "contradict": 0.9914236440594055,
+     "sim": 0.39229701286352414
+    },
+    {
+     "text": "Trump referred to Dolan during a conference call with other Catholic leaders in 2020 as a \"great gentleman\" and \"a great friend of mine,\" sentiments the archbishop said were \"mutual.\"",
+     "entail": 0.0037994896903773456,
+     "contradict": 0.17121021633811676,
+     "sim": 0.3601447097542296
+    },
+    {
+     "text": "He delivered an invocation at Trump's second inauguration and was appointed by the President to his Religious Liberty Commission this spring.",
+     "entail": 0.0008546724012074383,
+     "contradict": 0.7504288083354658,
+     "sim": 0.3409875014732963
+    }
+   ]
+  },
+  {
+   "support": 0.0004277700496904635,
+   "refute": 0.26246283199745146,
+   "stance": "neutral",
+   "quote": "JD Vance Downplays Donald Trump’s Pope Attack as ‘Joke’ as Feud With Pope Leo XIV Grows.",
+   "quoteProb": 0.2832807994235584,
+   "supQuote": "JD Vance Downplays Donald Trump’s Pope Attack as ‘Joke’ as Feud With Pope Leo XIV Grows.",
+   "refQuote": "JD Vance Downplays Donald Trump’s Pope Attack as ‘Joke’ as Feud With Pope Leo XIV Grows.",
+   "read": false,
+   "aid": "A38",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AOL.co.uk",
+   "title": "JD Vance Downplays Donald Trump’s Pope Attack as ‘Joke’ as Feud With Pope Leo XIV Grows",
+   "url": "https://www.aol.co.uk/articles/jd-vance-downplays-donald-trump-090400763.html",
+   "date": "Mon, 13 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5062275944724122,
+   "allSents": [
+    {
+     "text": "JD Vance Downplays Donald Trump’s Pope Attack as ‘Joke’ as Feud With Pope Leo XIV Grows.",
+     "entail": 0.0008746594403166149,
+     "contradict": 0.985580548164979,
+     "sim": 0.5062275944724122
+    },
+    {
+     "text": "Vice President JD Vance faced questions during a recent appearance when he was asked about President Donald Trump's attack on Pope Leo XIV.",
+     "entail": 0.00031898991892705483,
+     "contradict": 0.9834403680769808,
+     "sim": 0.4810130322726821
+    }
+   ]
+  },
+  {
+   "support": 0.00010586311818064641,
+   "refute": 0.24142169822859622,
+   "stance": "neutral",
+   "quote": "Pope Leo's critiques of Trump policies hold more weight as a fellow American, priest says.",
+   "quoteProb": 0.3218955976381283,
+   "supQuote": "Pope Leo's critiques of Trump policies hold more weight as a fellow American, priest says.",
+   "refQuote": "Pope Leo's critiques of Trump policies hold more weight as a fellow American, priest says.",
+   "read": false,
+   "aid": "A33",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "PBS",
+   "title": "Pope Leo's critiques of Trump policies hold more weight as a fellow American, priest says",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSDMtOEpsMVhEVWJVcDMxOWpKdUNMeUx0VmRJUDhzYjRrMlVuQ1JWLVVCSEZNNVQ1SEhfcF84ZlczaWltRkVHaGtVTm1VM3V0clN4R255WUZZQU1Pd2d1OU1LWThtZjY2TGtQRzBPbTRUQ1ZMNW9ReGd3QV9tS0ozanVfbUVIN1pPUHhSc1RnLUJMRmI2VktWc21zVEdPbTUtbjdhbFRfWlJSdDF4TmEtS0ZxM2dJZjY0Z2dGNGdR?oc=5",
+   "date": "Wed, 15 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5168569746672061,
+   "allSents": [
+    {
+     "text": "Pope Leo's critiques of Trump policies hold more weight as a fellow American, priest says.",
+     "entail": 0.00022781277180554762,
+     "contradict": 0.9970234939016189,
+     "sim": 0.5168569746672061
+    }
+   ]
+  },
+  {
+   "support": 0.005176220495895864,
+   "refute": 0.00621976788885268,
+   "stance": "neutral",
+   "quote": "US Catholic cardinals urge Trump administration to embrace moral compass in foreign policy",
+   "quoteProb": 0.008293023851803574,
+   "supQuote": "US Catholic cardinals urge Trump administration to embrace moral compass in foreign policy",
+   "refQuote": "US Catholic cardinals urge Trump administration to embrace moral compass in foreign policy",
+   "read": true,
+   "aid": "A53",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The New Indian Express",
+   "title": "US Catholic cardinals urge Trump administration to embrace moral compass in foreign policy",
+   "url": "https://www.newindianexpress.com/world/2026/Jan/19/us-catholic-cardinals-urge-trump-administration-to-embrace-moral-compass-in-foreign-policy-2",
+   "date": "Mon, 19 Jan 2026 08:00:00 GMT",
+   "words": 871,
+   "maxSim": 0.4258204884263717,
+   "allSents": [
+    {
+     "text": "US Catholic cardinals urge Trump administration to embrace moral compass in foreign policy",
+     "entail": 0.01917062520120889,
+     "contradict": 0.4274395846693469,
+     "sim": 0.4258204884263717
+    },
+    {
+     "text": "\"I still believe the United States has a tremendous impact upon the world.\"The statement was unusual and marked the second time in as many months that members of the US Catholic hierarchy have asserted their voice against a Trump administration many believe isn't upholding the basic tenets of human dignity.",
+     "entail": 0.00042054027437123944,
+     "contradict": 0.9901508871479053,
+     "sim": 0.3417574571382103
+    },
+    {
+     "text": "In November, the entire US conference of Catholic bishops condemned the administration's mass deportation of migrants and \"vilification\" of them in the public discourse.The three cardinals, who are prominent figures in the more progressive wing of the US church, took as a starting point a major foreign policy address that Pope Leo XIV delivered Jan.",
+     "entail": 0.0001314379170874781,
+     "contradict": 0.9959349039798323,
+     "sim": 0.3400205829549027
+    }
+   ]
+  },
+  {
+   "support": 0.007837701030329089,
+   "refute": 0.12224034543349685,
+   "stance": "neutral",
+   "quote": "The first pope from the US is pressing Trump — and getting little in return.",
+   "quoteProb": 0.16298712724466247,
+   "supQuote": "The first pope from the US is pressing Trump — and getting little in return.",
+   "refQuote": "The first pope from the US is pressing Trump — and getting little in return.",
+   "read": false,
+   "aid": "A32",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Politico",
+   "title": "The first pope from the US is pressing Trump — and getting little in return",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRmlEWXBsNHJLWUdKTEVscHIzckpNOXdYVkpyVlBNdVNfWklnTHFyaHFWWlRmV0xPakc4X0tSZDU1MmhwQ3J0QXI1bE5jRWl2SDV3X19lSHhQQ0RnZU1PTTdDUDQ3S1pWTE13SzJGck83TEFvSEN5bmJhY0Yta0ZncEVyRDZsUFU?oc=5",
+   "date": "Tue, 20 Jan 2026 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5221245392763245,
+   "allSents": [
+    {
+     "text": "The first pope from the US is pressing Trump — and getting little in return.",
+     "entail": 0.01646641035731537,
+     "contradict": 0.47878931469250013,
+     "sim": 0.5221245392763245
+    }
+   ]
+  },
+  {
+   "support": 0.0018829057536883908,
+   "refute": 0.8215671821420574,
+   "stance": "refutes",
+   "quote": "Following Prevost's election, Trump had congratulated the Pope, and also took credit for it.“He wasn’t on any list to be Pope, and was only put there by the Church because he was an American, and they thought that would be the best way to deal with President Donald J.",
+   "quoteProb": 0.9813983099139268,
+   "supQuote": "“I don’t want a Pope who criticizes the President of the United States because I’m doing exactly what I was elected, IN A LANDSLIDE, to do,” he said in a post on Truth Social.",
+   "refQuote": "Following Prevost's election, Trump had congratulated the Pope, and also took credit for it.“He wasn’t on any list to be Pope, and was only put there by the Church because he was an American, and they thought that would be the best way to deal with President Donald J.",
+   "read": true,
+   "aid": "A37",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Hindustan Times",
+   "title": "Tensions between Pope Leo and Donald Trump widen amid US-Iran war? Row explained",
+   "url": "https://www.hindustantimes.com/world-news/tensions-between-pope-leo-and-donald-trump-widen-amid-us-iran-war-row-explained-101776264908004.html",
+   "date": "Sun, 19 Apr 2026 07:00:00 GMT",
+   "words": 541,
+   "maxSim": 0.7279442875313323,
+   "allSents": [
+    {
+     "text": "Following Prevost's election, Trump had congratulated the Pope, and also took credit for it.“He wasn’t on any list to be Pope, and was only put there by the Church because he was an American, and they thought that would be the best way to deal with President Donald J.",
+     "entail": 0.001751205352240448,
+     "contradict": 0.9813983099139268,
+     "sim": 0.7279442875313323
+    },
+    {
+     "text": "Tensions between Pope Leo and Donald Trump widen amid US-Iran war? Row explained",
+     "entail": 0.00040867644611445323,
+     "contradict": 0.9860683853751985,
+     "sim": 0.5240720310781357
+    },
+    {
+     "text": "“I don’t want a Pope who criticizes the President of the United States because I’m doing exactly what I was elected, IN A LANDSLIDE, to do,” he said in a post on Truth Social.",
+     "entail": 0.0032162057508667496,
+     "contradict": 0.7024161375608144,
+     "sim": 0.5096824994622274
+    },
+    {
+     "text": "(Reuters/ AFP)Leo, who was headed to Cameroon as part of his Africa visit, did not mention Trump and US Vice President JD Vance's remarks on him, and took no questions.Speaking to journalists onboard the papal plane, the Pope spoke about his recently concluded Algeria visit and the teachings of St.",
+     "entail": 0.0002136041251715723,
+     "contradict": 0.9963997749813686,
+     "sim": 0.4824873662715599
+    },
+    {
+     "text": "Amid the ongoing row between the United States President Donald Trump and Pope Leo XIV, the latter on Wednesday maintained his stance of peace and dialogue as the West Asia conflict continues.The disagreement escalated as the pope declared the US President's threats of eliminating the “whole civilisation” of Iran as “truly unacceptable.”",
+     "entail": 0.0003505909775788931,
+     "contradict": 0.9916738518933949,
+     "sim": 0.47870423199167145
+    },
+    {
+     "text": "He further said that Leo should focus on “being a Great Pope, not a Politician.”Meanwhile, Pope Leo said his message was rooted in the Gospel, and said he does not fear the Trump administration.",
+     "entail": 0.0002189313533588999,
+     "contradict": 0.996408438349249,
+     "sim": 0.47556939564938194
+    }
+   ]
+  },
+  {
+   "support": 0.00029317455603892063,
+   "refute": 0.44817129780333,
+   "stance": "neutral",
+   "quote": "The Pope v the president: How Leo became Trump’s fearless foe.",
+   "quoteProb": 0.5975617304044399,
+   "supQuote": "The Pope v the president: How Leo became Trump’s fearless foe.",
+   "refQuote": "The Pope v the president: How Leo became Trump’s fearless foe.",
+   "read": false,
+   "aid": "A17",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "AFR",
+   "title": "The Pope v the president: How Leo became Trump’s fearless foe",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUJRdG9rSVN5VVJGNDFKaE82aEdBVWF3OHBrOHdyRElPU2l2a054MTVWSnRrY0JLby1peUpJWHp1UXc3M2FpZmppYzhidTFaUGphUW5OTnVFa1lhUzlsU3UwUS1zY3pLd1pDeU14NzNTT1NQamE0TG1GaXo1NGJjTmZpUjhSb2ZaNnM1LVVUdVNaZTB1dGdVUDRDTXh1VEpGbTZjX3czelBneFlGVEJRNExn?oc=5",
+   "date": "Fri, 17 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.600933739981228,
+   "allSents": [
+    {
+     "text": "The Pope v the president: How Leo became Trump’s fearless foe.",
+     "entail": 0.0004546342753946345,
+     "contradict": 0.9907965155638256,
+     "sim": 0.600933739981228
+    }
+   ]
+  },
+  {
+   "support": 0.0004481017251598482,
+   "refute": 0.3539016227024381,
+   "stance": "neutral",
+   "quote": "Trump's attacks on Pope Leo are hurting recent GOP gains with Catholic Americans: Experts.",
+   "quoteProb": 0.47186883026991744,
+   "supQuote": "Trump's attacks on Pope Leo are hurting recent GOP gains with Catholic Americans: Experts.",
+   "refQuote": "Trump's attacks on Pope Leo are hurting recent GOP gains with Catholic Americans: Experts.",
+   "read": false,
+   "aid": "A24",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "ABC News - Breaking News, Latest News and Videos",
+   "title": "Trump's attacks on Pope Leo are hurting recent GOP gains with Catholic Americans: Experts",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNXzh6bjd0dzlNczZIUmp4RHZ2Q3ZXUHg5YkE5WVhQQThaSGhwNjBaMWp0Rm13dXBqMV9FbWprTnlWdTlTdzRMcDhkZHhsQU16YlcxUjU1eWJhaU0wYWpBWDdBOFFka21Gem1OOWlFOEl2eE9VMjFVTTZDVUtnaHJ6T1BsOHp3R3pTd0hDUkRrM1BlS3VuVHR0aVQ1eE7SAaIBQVVfeXFMTmRSYUx0c3JONWxEQTRvRDIzUmhndy1pWDRZZ01ZaU1MeEhremhVMFlPVzczU0JlQmhETlduc2l3c2dKZnBGMGZrbFFheVJkWk9fV185UVpVM1U4U1FUT0QzUlFRZUZNam5JaTJQNlFFYkZjTzZNUTA1MHZqNndpOUkxeGtGRTQxeWQ1dlYtT0s2UGZ3X2RmaVBKNjc0MGo0SVB3?oc=5",
+   "date": "Sun, 29 Nov 2026 14:45:19 GMT",
+   "words": 0,
+   "maxSim": 0.5723583628562403,
+   "allSents": [
+    {
+     "text": "Trump's attacks on Pope Leo are hurting recent GOP gains with Catholic Americans: Experts.",
+     "entail": 0.0007677904075165352,
+     "contradict": 0.9291294972403095,
+     "sim": 0.5723583628562403
+    }
+   ]
+  },
+  {
+   "support": 0.0007401156008857114,
+   "refute": 0.041910551323443415,
+   "stance": "neutral",
+   "quote": "Is the Honeymoon Between President Trump and the American Catholics Truly Over?.",
+   "quoteProb": 0.05588073509792455,
+   "supQuote": "Is the Honeymoon Between President Trump and the American Catholics Truly Over?.",
+   "refQuote": "Is the Honeymoon Between President Trump and the American Catholics Truly Over?.",
+   "read": false,
+   "aid": "A46",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Daily Signal",
+   "title": "Is the Honeymoon Between President Trump and the American Catholics Truly Over?",
+   "url": "https://www.dailysignal.com/2026/11/29/is-the-honeymoon-between-president-trump-and-the-american-catholics-truly-over/",
+   "date": "Sun, 29 Nov 2026 12:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.4431452257300867,
+   "allSents": [
+    {
+     "text": "Is the Honeymoon Between President Trump and the American Catholics Truly Over?.",
+     "entail": 0.002412845267117682,
+     "contradict": 0.7243057693572369,
+     "sim": 0.4431452257300867
+    }
+   ]
+  },
+  {
+   "support": 0.0016742484339789224,
+   "refute": 0.4488841987203872,
+   "stance": "neutral",
+   "quote": "The American Pope Leo IV has repeatedly shadow-boxed with President Donald Trump on issues of public morality.",
+   "quoteProb": 0.5985122649605162,
+   "supQuote": "The American Pope Leo IV has repeatedly shadow-boxed with President Donald Trump on issues of public morality.",
+   "refQuote": "The American Pope Leo IV has repeatedly shadow-boxed with President Donald Trump on issues of public morality.",
+   "read": false,
+   "aid": "A15",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "CounterPunch",
+   "title": "The Pontiff and the POTUS",
+   "url": "https://www.counterpunch.org/2026/11/26/the-pontiff-and-the-potus/",
+   "date": "Wed, 25 Nov 2026 16:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.6020221495984389,
+   "allSents": [
+    {
+     "text": "The American Pope Leo IV has repeatedly shadow-boxed with President Donald Trump on issues of public morality.",
+     "entail": 0.0025869491257367993,
+     "contradict": 0.9864386278497985,
+     "sim": 0.6020221495984389
+    }
+   ]
+  },
+  {
+   "support": 0.0038321376451779473,
+   "refute": 0.14591886582239738,
+   "stance": "neutral",
+   "quote": "Pope Leo, Donald Trump both use sports for messaging—but the focus differs.",
+   "quoteProb": 0.1937612516651089,
+   "supQuote": "Pope Leo, Donald Trump both use sports for messaging—but the focus differs.",
+   "refQuote": "Pope Leo, Donald Trump both use sports for messaging—but the focus differs.",
+   "read": false,
+   "aid": "A28",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "Newsweek on MSN",
+   "title": "Pope Leo, Donald Trump both use sports for messaging—but the focus differs",
+   "url": "https://www.msn.com/en-us/news/other/pope-leo-donald-trump-both-use-sports-for-messaging-but-the-focus-differs/ar-AA2i587Q",
+   "date": "Mon, 23 Nov 2026 15:52:39 GMT",
+   "words": 0,
+   "maxSim": 0.5380631493820324,
+   "allSents": [
+    {
+     "text": "Pope Leo, Donald Trump both use sports for messaging—but the focus differs.",
+     "entail": 0.006573530181588516,
+     "contradict": 0.49234986364321925,
+     "sim": 0.5380631493820324
+    },
+    {
+     "text": "From Vatican meetings with cyclists to UFC fights at the White House, Pope Leo and Trump both use sports to spread their message.",
+     "entail": 0.004392761251786738,
+     "contradict": 0.022023204552068514,
+     "sim": 0.45257984034895815
+    }
+   ]
+  },
+  {
+   "support": 0.000015092601537532597,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "President Trump appears to endorse new Democratic senator Abdul El-Sayed's 'TrumpCare' plan to give all Americans healthcare",
+   "quoteProb": 0.00002012346871671013,
+   "supQuote": "President Trump appears to endorse new Democratic senator Abdul El-Sayed's 'TrumpCare' plan to give all Americans healthcare",
+   "refQuote": "President Trump appears to endorse new Democratic senator Abdul El-Sayed's 'TrumpCare' plan to give all Americans healthcare",
+   "read": true,
+   "aid": "A56",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Daily Mail",
+   "title": "President Trump appears to endorse new Democratic senator Abdul El-Sayed's 'TrumpCare' plan to give all Americans healthcare",
+   "url": "https://www.dailymail.com/news/us-politics/article-16312237/trump-abdul-el-sayed-healthcare-plan.html",
+   "date": "Sat, 21 Nov 2026 15:37:00 GMT",
+   "words": 663,
+   "maxSim": 0.3384659965074235,
+   "allSents": [
+    {
+     "text": "President Trump appears to endorse new Democratic senator Abdul El-Sayed's 'TrumpCare' plan to give all Americans healthcare",
+     "entail": 0.00018310234207735357,
+     "contradict": 0.9958362261129248,
+     "sim": 0.3384659965074235
+    }
+   ]
+  },
+  {
+   "support": 0.00044167624483177584,
+   "refute": 0.21815429770283384,
+   "stance": "neutral",
+   "quote": "Poll: Trump trails Pope Leo by 54 points in favorability rating.",
+   "quoteProb": 0.2908723969371118,
+   "supQuote": "Poll: Trump trails Pope Leo by 54 points in favorability rating.",
+   "refQuote": "Poll: Trump trails Pope Leo by 54 points in favorability rating.",
+   "read": false,
+   "aid": "A34",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "America Magazine",
+   "title": "Poll: Trump trails Pope Leo by 54 points in favorability rating",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1FLTFdhQ01YaDhJbjNJalp0S1JzalpHblBwMGhPdy1SLVhvVDAzMklja2JUa3RfMGJ3OFVpbGVkLU9ET0JPSGozRDRWdkpvOWxnc0w2SlotNzd4eGtKbzZET2VDSkFSWHVzX1pjU0FKTXJCdzlFSHJ1SFAxdDFCTkJDdEtfMHdsbUxoYUhjSUlKMzFXVXZPQk1jWk04WDNLMGpkQ2h3V1NJSUZpUWpSZA?oc=5",
+   "date": "Thu, 04 Jun 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5133101531180991,
+   "allSents": [
+    {
+     "text": "Poll: Trump trails Pope Leo by 54 points in favorability rating.",
+     "entail": 0.0009662717780122709,
+     "contradict": 0.9351792507583785,
+     "sim": 0.5133101531180991
+    }
+   ]
+  },
+  {
+   "support": 0.0003907546652224277,
+   "refute": 0.399445821245064,
+   "stance": "neutral",
+   "quote": "US Catholics Back Pope Leo as Trump Loses Support.",
+   "quoteProb": 0.532594428326752,
+   "supQuote": "US Catholics Back Pope Leo as Trump Loses Support.",
+   "refQuote": "US Catholics Back Pope Leo as Trump Loses Support.",
+   "read": false,
+   "aid": "A19",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Newsweek",
+   "title": "US Catholics Back Pope Leo as Trump Loses Support",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUVBLbE9NdWlaOHZMUWViM2FITUF6OWkxTy1FT2hqa0gya1VaOWFmU2FsS0xFZ1VFYW5fTG82VDZQN19NdjFPZkdhZ0JUWktMUGFHeHhUdFlNVFI5cFJLLUxNd0dDMC1mLTl2Qk84eVV4OUFQVlBSeWUwT04wRkJhbkxZTjBNSHd1aF9R?oc=5",
+   "date": "Thu, 09 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5803982046043101,
+   "allSents": [
+    {
+     "text": "US Catholics Back Pope Leo as Trump Loses Support.",
+     "entail": 0.0006503328983904505,
+     "contradict": 0.9961353924888763,
+     "sim": 0.5803982046043101
+    }
+   ]
+  },
+  {
+   "support": 0.005570887634299785,
+   "refute": 0.6312401334549813,
+   "stance": "refutes",
+   "quote": "Troubled relations: Pope Leo XIV and President Donald Trump",
+   "quoteProb": 0.7451072598431688,
+   "supQuote": "Troubled relations: Pope Leo XIV and President Donald Trump",
+   "refQuote": "Troubled relations: Pope Leo XIV and President Donald Trump",
+   "read": true,
+   "aid": "A13",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Middle East Monitor",
+   "title": "Troubled relations: Pope Leo XIV and President Donald Trump",
+   "url": "https://www.middleeastmonitor.com/20260421-troubled-relations-pope-leo-xiv-and-president-donald-trump/",
+   "date": "Tue, 21 Apr 2026 02:09:00 GMT",
+   "words": 1138,
+   "maxSim": 0.6883929592214337,
+   "allSents": [
+    {
+     "text": "Troubled relations: Pope Leo XIV and President Donald Trump",
+     "entail": 0.007357894019376995,
+     "contradict": 0.832854105418349,
+     "sim": 0.6883929592214337
+    },
+    {
+     "text": "Pope Leo XIV, for his part, has become increasingly perturbed by President Donald Trump’s metamorphosis from an alleged eschewer of war to that of a spluttering warlord.",
+     "entail": 0.0002813004068887204,
+     "contradict": 0.9967016686790044,
+     "sim": 0.5071791720809385
+    },
+    {
+     "text": "José Casanova, senior fellow at Georgetown University’s Berkley Center for Religion, Peace and World Affairs, recalled the tensions between Trump and Francis I on immigration in remarks made to the National Catholic Reporter.",
+     "entail": 0.0003884470398741054,
+     "contradict": 0.9820932109413872,
+     "sim": 0.3997666122686541
+    },
+    {
+     "text": "Trump’s intemperate behaviour towards the Vatican was already simmering even as a presidential candidate, notably on the issue of immigration.",
+     "entail": 0.0009205224145878089,
+     "contradict": 0.9208723247639786,
+     "sim": 0.37979595771901536
+    },
+    {
+     "text": "He made little secret about his dissatisfaction at the decision by Pope Francis to celebrate Mass in Ciudad Juarez near the US-Mexican border, claiming that it enlisted him as a political pawn of the Mexican state.",
+     "entail": 0.00022704227558432551,
+     "contradict": 0.9680645247535642,
+     "sim": 0.3751403544027112
+    },
+    {
+     "text": "The response from Francis, delivered on his papal plane, was suitably calm and dismissive: “Thank God that he said I am political because Aristotle defines the human person as animal politicus (political animal).",
+     "entail": 0.0003494444621500294,
+     "contradict": 0.9219417983260044,
+     "sim": 0.34379950871234505
+    },
+    {
+     "text": "Vatican watchers have various suggestions as to why Trump seemed to unmoor himself from calm waters in attacking Leo.",
+     "entail": 0.0005215630668143514,
+     "contradict": 0.9742529618152842,
+     "sim": 0.3358099851832003
+    }
+   ]
+  },
+  {
+   "support": 0.008318331159895902,
+   "refute": 0.45777138104735826,
+   "stance": "refutes",
+   "quote": "Don’t build the wall While dealing with Trump during his first term in the White House, Leo XIV’s immediate predecessor, Pope Francis (2013-2025), opted to attack the policies rather than the president.",
+   "quoteProb": 0.5284980894395054,
+   "supQuote": "Ahead of Trump’s 2017 inauguration, Francis declared “a person who thinks only about building walls … is not Christian.”",
+   "refQuote": "Don’t build the wall While dealing with Trump during his first term in the White House, Leo XIV’s immediate predecessor, Pope Francis (2013-2025), opted to attack the policies rather than the president.",
+   "read": true,
+   "aid": "A10",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Politico Europe",
+   "title": "From Attila the Hun to Donald J. Trump: A brief history of popes battling world leaders",
+   "url": "https://www.politico.eu/article/pope-leo-attila-the-hun-donald-j-trump-brief-history-popes-fighting-world-leaders/",
+   "date": "Mon, 20 Apr 2026 20:00:00 GMT",
+   "words": 1229,
+   "maxSim": 0.5801145999533325,
+   "allSents": [
+    {
+     "text": "Don’t build the wall While dealing with Trump during his first term in the White House, Leo XIV’s immediate predecessor, Pope Francis (2013-2025), opted to attack the policies rather than the president.",
+     "entail": 0.0007161423426204194,
+     "contradict": 0.9902246695683151,
+     "sim": 0.5801145999533325
+    },
+    {
+     "text": "From Attila the Hun to Donald J. Trump: A brief history of popes battling world leaders",
+     "entail": 0.000995987987427547,
+     "contradict": 0.7411871325464248,
+     "sim": 0.519404554566603
+    },
+    {
+     "text": "The U.S. president’s simmering feud with Pope Leo XIV is just the latest in a millennia-spanning tradition of world leaders beefing with the head of the Catholic Church.",
+     "entail": 0.00017422342583478805,
+     "contradict": 0.9945758049950997,
+     "sim": 0.4752777741410044
+    },
+    {
+     "text": "Ahead of Trump’s 2017 inauguration, Francis declared “a person who thinks only about building walls … is not Christian.”",
+     "entail": 0.022810159070793888,
+     "contradict": 0.46370940290131835,
+     "sim": 0.4669890345445586
+    },
+    {
+     "text": "The spat between the pope and the president may be raising eyebrows, but it’s hardly a novelty for the Catholic Church.",
+     "entail": 0.0009518861145471997,
+     "contradict": 0.8925757123818987,
+     "sim": 0.4567028683390687
+    },
+    {
+     "text": "Trump hit back by saying the pope is “WEAK on Crime, and terrible for Foreign Policy” — and having members of his administration insist the conflict in the Middle East is a “just war” being waged “in the name of Jesus Christ.”",
+     "entail": 0.0006612548564344144,
+     "contradict": 0.9767943059841847,
+     "sim": 0.439951848932417
+    },
+    {
+     "text": "Leo The first Pope Leo (440-461) is famous for having clashed with a figure who was undeniably feistier than Trump: Attila the Hun.",
+     "entail": 0.0007064146334954284,
+     "contradict": 0.9851446291401007,
+     "sim": 0.426833053697998
+    }
+   ]
+  },
+  {
+   "support": 0.016123205581875414,
+   "refute": 0.41789187385679377,
+   "stance": "neutral",
+   "quote": "It’s no surprise Trump has met his match in Pope Leo – the US president represents the polar opposite of Christianity.",
+   "quoteProb": 0.5571891651423917,
+   "supQuote": "It’s no surprise Trump has met his match in Pope Leo – the US president represents the polar opposite of Christianity.",
+   "refQuote": "It’s no surprise Trump has met his match in Pope Leo – the US president represents the polar opposite of Christianity.",
+   "read": false,
+   "aid": "A12",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "It’s no surprise Trump has met his match in Pope Leo – the US president represents the polar opposite of Christianity",
+   "url": "https://www.theguardian.com/commentisfree/2026/apr/24/donald-trump-pope-leo-xiv-catholics-christianity",
+   "date": "Fri, 24 Apr 2026 09:14:00 GMT",
+   "words": 0,
+   "maxSim": 0.6062235361797657,
+   "allSents": [
+    {
+     "text": "It’s no surprise Trump has met his match in Pope Leo – the US president represents the polar opposite of Christianity.",
+     "entail": 0.02457081744513003,
+     "contradict": 0.89761344334777,
+     "sim": 0.6062235361797657
+    }
+   ]
+  },
+  {
+   "support": 0.0005779200882246476,
+   "refute": 0.43828276848015707,
+   "stance": "neutral",
+   "quote": "US President Trump unequivocally admitted that he is not a fan of Pope Leo and does not think the Chicago-born pontiff was doing a very good job, while also suggesting he should stop catering to the ...",
+   "quoteProb": 0.5273982034820147,
+   "supQuote": "US President Trump unequivocally admitted that he is not a fan of Pope Leo and does not think the Chicago-born pontiff was doing a very good job, while also suggesting he should stop catering to the ...",
+   "refQuote": "US President Trump unequivocally admitted that he is not a fan of Pope Leo and does not think the Chicago-born pontiff was doing a very good job, while also suggesting he should stop catering to the ...",
+   "read": false,
+   "aid": "A25",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "The Malta Independent",
+   "title": "Trump vs Pope Leo: An unusually pronounced rupture",
+   "url": "https://www.independent.com.mt/articles/2026-08-20/blogs-opinions/Trump-vs-Pope-Leo-An-unusually-pronounced-rupture-6736292217",
+   "date": "Thu, 20 Aug 2026 00:57:00 GMT",
+   "words": 0,
+   "maxSim": 0.5931268070980533,
+   "allSents": [
+    {
+     "text": "US President Trump unequivocally admitted that he is not a fan of Pope Leo and does not think the Chicago-born pontiff was doing a very good job, while also suggesting he should stop catering to the ...",
+     "entail": 0.0007549773286293593,
+     "contradict": 0.9138934847622651,
+     "sim": 0.5931268070980533
+    },
+    {
+     "text": "Trump vs Pope Leo: An unusually pronounced rupture.",
+     "entail": 0.0008439063305820141,
+     "contradict": 0.9856339024438656,
+     "sim": 0.47202838388089613
+    }
+   ]
+  },
+  {
+   "support": 0.0002803149505369991,
+   "refute": 0.18261884901251652,
+   "stance": "neutral",
+   "quote": "Pope says 'tyrants' speech was not aimed at Trump",
+   "quoteProb": 0.24349179868335535,
+   "supQuote": "Pope says 'tyrants' speech was not aimed at Trump",
+   "refQuote": "Pope says 'tyrants' speech was not aimed at Trump",
+   "read": true,
+   "aid": "A11",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Pope says 'tyrants' speech was not aimed at Trump",
+   "url": "https://www.bbc.com/news/articles/ce84j261kj1o",
+   "date": "Sun, 19 Apr 2026 00:46:00 GMT",
+   "words": 499,
+   "maxSim": 0.49392398718257674,
+   "allSents": [
+    {
+     "text": "Pope says 'tyrants' speech was not aimed at Trump",
+     "entail": 0.000597776064265385,
+     "contradict": 0.9881439352641315,
+     "sim": 0.49392398718257674
+    },
+    {
+     "text": "Trump also posted an AI-generated image of himself as a Jesus-like figure, which he later removed.The Catholic leader's Africa tour includes stops in 11 cities across four countries.",
+     "entail": 0.0006824568581617694,
+     "contradict": 0.319035773123153,
+     "sim": 0.3654569981143844
+    }
+   ]
+  },
+  {
+   "support": 0.00012478218268399728,
+   "refute": 0.04173792602957717,
+   "stance": "neutral",
+   "quote": "When it comes to theology, Donald Trump’s vice-president clearly knows best.",
+   "quoteProb": 0.05565056803943623,
+   "supQuote": "When it comes to theology, Donald Trump’s vice-president clearly knows best.",
+   "refQuote": "When it comes to theology, Donald Trump’s vice-president clearly knows best.",
+   "read": false,
+   "aid": "A14",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Is the pope Catholic? JD Vance thinks he has an answer",
+   "url": "https://www.theguardian.com/commentisfree/2026/apr/17/pope-leo-jd-vance-donald-trump-catholicism",
+   "date": "Fri, 17 Apr 2026 07:04:00 GMT",
+   "words": 0,
+   "maxSim": 0.43714465107906625,
+   "allSents": [
+    {
+     "text": "When it comes to theology, Donald Trump’s vice-president clearly knows best.",
+     "entail": 0.00042460048419212863,
+     "contradict": 0.9737830379187935,
+     "sim": 0.43714465107906625
+    }
+   ]
+  },
+  {
+   "support": 0.0011958843533747322,
+   "refute": 0.08152076592279182,
+   "stance": "neutral",
+   "quote": "Pope moves to clarify when wars are justified. Trump probably won’t like the answer.",
+   "quoteProb": 0.10869435456372244,
+   "supQuote": "Pope moves to clarify when wars are justified. Trump probably won’t like the answer.",
+   "refQuote": "Pope moves to clarify when wars are justified. Trump probably won’t like the answer.",
+   "read": true,
+   "aid": "A20",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Politico Europe",
+   "title": "Pope moves to clarify when wars are justified. Trump probably won’t like the answer.",
+   "url": "https://www.politico.eu/article/pope-moves-to-clarify-when-wars-are-justified-trump-probably-wont-like-the-answer/",
+   "date": "Thu, 25 Jun 2026 20:00:00 GMT",
+   "words": 137,
+   "maxSim": 0.46583017963605194,
+   "allSents": [
+    {
+     "text": "Pope moves to clarify when wars are justified. Trump probably won’t like the answer.",
+     "entail": 0.0033653667030514407,
+     "contradict": 0.7115029141946817,
+     "sim": 0.46583017963605194
+    }
+   ]
+  },
+  {
+   "support": 0.0009913747893568101,
+   "refute": 0.6391526418752368,
+   "stance": "refutes",
+   "quote": "Pope Leo XIV publicly pushed back at Donald Trump from Italy on Wednesday after the US president claimed the pontiff was effectively backing a nuclear armed Iran and 'endangering Catholics'.",
+   "quoteProb": 0.7478841669290955,
+   "supQuote": "The clash came just days before Pope Leo XIV was due to meet US Secretary of State Marco Rubio at the Vatican on Thursday.Trump has repeatedly attacked the pope over his anti war stance on Iran, casting the Vatican's calls for de escalation as naive and dangerous.",
+   "refQuote": "Pope Leo XIV publicly pushed back at Donald Trump from Italy on Wednesday after the US president claimed the pontiff was effectively backing a nuclear armed Iran and 'endangering Catholics'.",
+   "read": true,
+   "aid": "A16",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "IBTimes UK",
+   "title": "'Tell The Truth!': Pope Leo XIV Rejects Donald Trump's Claim He Supports Nuclear Iran",
+   "url": "https://www.ibtimes.co.uk/pope-leo-xiv-rebukes-trump-iran-nuclear-claims-1795482",
+   "date": "Wed, 06 May 2026 17:07:00 GMT",
+   "words": 970,
+   "maxSim": 0.6449796586101266,
+   "allSents": [
+    {
+     "text": "Pope Leo XIV publicly pushed back at Donald Trump from Italy on Wednesday after the US president claimed the pontiff was effectively backing a nuclear armed Iran and 'endangering Catholics'.",
+     "entail": 0.0002651868891598637,
+     "contradict": 0.9972690485211255,
+     "sim": 0.6449796586101266
+    },
+    {
+     "text": "Asked at a press conference about the president accusing the pope of 'endangering Catholics', the secretary of state replied: 'Well, I don't think that's an accurate description of what he said.' He argued that Trump's remarks had been misconstrued, though he did not offer a fuller explanation in the excerpts available.US Ambassador to the Vatican Brian Burch also signalled that the disagreement would be addressed directly.",
+     "entail": 0.0012269080137251255,
+     "contradict": 0.3873910794701518,
+     "sim": 0.5262605287788826
+    },
+    {
+     "text": "'Tell The Truth!': Pope Leo XIV Rejects Donald Trump's Claim He Supports Nuclear Iran",
+     "entail": 0.0003903917640311484,
+     "contradict": 0.9970263184305341,
+     "sim": 0.5141674440067848
+    },
+    {
+     "text": "The clash came just days before Pope Leo XIV was due to meet US Secretary of State Marco Rubio at the Vatican on Thursday.Trump has repeatedly attacked the pope over his anti war stance on Iran, casting the Vatican's calls for de escalation as naive and dangerous.",
+     "entail": 0.0022078769393135997,
+     "contradict": 0.33620539150103884,
+     "sim": 0.46665370154791413
+    },
+    {
+     "text": "The pope has now rejected that claim in unusually blunt on camera remarks.Pope Denies Iran ClaimSpeaking to Salem News Network host Hugh Hewitt, Trump claimed the pontiff was effectively siding with Iran's nuclear ambitions. 'The pope would rather talk about the fact that it's OK for Iran to have a nuclear weapon, and I don't think that's very good,' Trump said. 'I think he's endangering a lot of Catholics and a lot of people.",
+     "entail": 0.00205830062435955,
+     "contradict": 0.5971875004070442,
+     "sim": 0.4380129356426017
+    },
+    {
+     "text": "US Vice President JD Vance, a convert to Catholicism, has publicly clashed with Pope Leo XIV and last month warned that the pontiff should be 'careful when he talks about matters of theology'.",
+     "entail": 0.00016161387988927547,
+     "contradict": 0.9917656346512964,
+     "sim": 0.3749423857945114
+    },
+    {
+     "text": "He did not mention Trump by name, but the target was clear. 'The mission of the Church is to proclaim the Gospel, to preach peace.",
+     "entail": 0.0002725177717316975,
+     "contradict": 0.9876354898189417,
+     "sim": 0.3366754266587059
+    }
+   ]
+  },
+  {
+   "support": 0.003525879212438029,
+   "refute": 0.5711656364441331,
+   "stance": "refutes",
+   "quote": "Trump answered the statements from the first US-born pontiff by calling the Pope \"WEAK on crime\" and \"terrible for Foreign Policy\".\"He wasn't on any list to be Pope, and was only put there by the Church because he was an American, and they thought that would be the best way to deal with President Donald Trump,\" Trump wrote on social media.",
+   "quoteProb": 0.735956641117124,
+   "supQuote": "The Pope has not said he supports Iran having a nuclear weapon.",
+   "refQuote": "Trump answered the statements from the first US-born pontiff by calling the Pope \"WEAK on crime\" and \"terrible for Foreign Policy\".\"He wasn't on any list to be Pope, and was only put there by the Church because he was an American, and they thought that would be the best way to deal with President Donald Trump,\" Trump wrote on social media.",
+   "read": true,
+   "aid": "A49",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "BBC",
+   "title": "Mission is to preach peace, says Pope in response to Trump attacks",
+   "url": "https://www.bbc.com/news/articles/c2023gne5p1o",
+   "date": "Tue, 05 May 2026 12:52:00 GMT",
+   "words": 657,
+   "maxSim": 0.6474078480501712,
+   "allSents": [
+    {
+     "text": "Trump answered the statements from the first US-born pontiff by calling the Pope \"WEAK on crime\" and \"terrible for Foreign Policy\".\"He wasn't on any list to be Pope, and was only put there by the Church because he was an American, and they thought that would be the best way to deal with President Donald Trump,\" Trump wrote on social media.",
+     "entail": 0.0012890302945239526,
+     "contradict": 0.9708855443125549,
+     "sim": 0.6474078480501712
+    },
+    {
+     "text": "His stance has angered Trump, prompting the US president to lash out repeatedly.The latest exchange comes as US Secretary of State Marco Rubio heads to the Vatican for a two-day visit this week.",
+     "entail": 0.0004854920926262931,
+     "contradict": 0.9499316881081331,
+     "sim": 0.4442520457164975
+    },
+    {
+     "text": "Mission is to preach peace, says Pope in response to Trump attacks",
+     "entail": 0.0002832620734417208,
+     "contradict": 0.9951989548297723,
+     "sim": 0.43305228213622937
+    },
+    {
+     "text": "Trump acknowledged posting the picture, telling reporters he thought it was \"me as a doctor\".Vice-President JD Vance – who converted to Catholicism – has also come to Trump's defence, saying the Vatican should \"stick to matters of morality\".",
+     "entail": 0.004112128525403267,
+     "contradict": 0.8009694776465661,
+     "sim": 0.4302185585144239
+    },
+    {
+     "text": "\"If I wasn't in the White House, Leo wouldn't be in the Vatican.\"Trump also drew backlash when, just an hour later after making that statement, he posted an image depicting him as a Jesus-like figure, which was later removed.",
+     "entail": 0.000580076532696322,
+     "contradict": 0.9723722762896385,
+     "sim": 0.3915720071215765
+    },
+    {
+     "text": "The Pope has not said he supports Iran having a nuclear weapon.",
+     "entail": 0.02520105595815882,
+     "contradict": 0.025698215119935603,
+     "sim": 0.35820861178351326
+    },
+    {
+     "text": "I hope simply to be listened to because of the value of God's words.\"Most recently, this week, Trump told conservative radio talkshow host Hugh Hewitt that the Pope was \"endangering a lot of Catholics and a lot of people\" because he \"thinks it's fine for Iran to have a nuclear weapon\".",
+     "entail": 0.0002869484369258139,
+     "contradict": 0.9656962440147194,
+     "sim": 0.34676767939663494
+    }
+   ]
+  },
+  {
+   "support": 0.0015019905388618602,
+   "refute": 0.21424428241392102,
+   "stance": "neutral",
+   "quote": "Archbishop of Canterbury risks Donald Trump's wrath after praising Pope Leo's anti-war stance",
+   "quoteProb": 0.28565904321856134,
+   "supQuote": "It sparked a backlash from the US President, who accused the Pope of being \"weak on crime and terrible for foreign policy\".",
+   "refQuote": "Archbishop of Canterbury risks Donald Trump's wrath after praising Pope Leo's anti-war stance",
+   "read": true,
+   "aid": "A41",
+   "kind": "news",
+   "credibility": "low",
+   "outlet": "The Mirror",
+   "title": "Archbishop of Canterbury risks Donald Trump's wrath after praising Pope Leo's anti-war stance",
+   "url": "https://www.mirror.co.uk/news/uk-news/archbishop-canterbury-trump-pope-war-37075756",
+   "date": "Mon, 27 Apr 2026 06:35:00 GMT",
+   "words": 663,
+   "maxSim": 0.5067975255879936,
+   "allSents": [
+    {
+     "text": "Archbishop of Canterbury risks Donald Trump's wrath after praising Pope Leo's anti-war stance",
+     "entail": 0.0008217690016583125,
+     "contradict": 0.9873289864546856,
+     "sim": 0.5067975255879936
+    },
+    {
+     "text": "It sparked a backlash from the US President, who accused the Pope of being \"weak on crime and terrible for foreign policy\".",
+     "entail": 0.005396118966740948,
+     "contradict": 0.45888281022993355,
+     "sim": 0.41939735268822387
+    },
+    {
+     "text": "Dame Sarah told the Pope: \"Please be assured of a warm welcome from the Church of England should you honour the United Kingdom with a visit.\"‌Pope Leo, the first American-born man to lead the Catholic Church, has recently returned from a trip to Africa, where he visited four nations.",
+     "entail": 0.00013633700804698462,
+     "contradict": 0.9890218828393741,
+     "sim": 0.3833851576487411
+    },
+    {
+     "text": "Today Pope Leo also called for Anglicans and Catholics to work to overcome differences, as he welcomed Dame Sarah.While she made history as first woman to hold the high office of Archbishop of Canterbury in its 1,400-year history, the Catholic Church does not allow women to be ordained priests.",
+     "entail": 0.00013184191866208298,
+     "contradict": 0.9922596665977648,
+     "sim": 0.3322649241421904
+    }
+   ]
+  },
+  {
+   "support": 0.00529476901793654,
+   "refute": 0.05167733411756327,
+   "stance": "neutral",
+   "quote": "Pope: It is not in my interest to debate Trump.",
+   "quoteProb": 0.06890311215675103,
+   "supQuote": "Pope: It is not in my interest to debate Trump.",
+   "refQuote": "Pope: It is not in my interest to debate Trump.",
+   "read": false,
+   "aid": "A40",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Daily Telegraph",
+   "title": "Pope: It is not in my interest to debate Trump",
+   "url": "https://www.telegraph.co.uk/world-news/2026/04/18/pope-it-is-not-in-my-interest-to-debate-trump/",
+   "date": "Sat, 18 Apr 2026 12:49:00 GMT",
+   "words": 0,
+   "maxSim": 0.4967644809717156,
+   "allSents": [
+    {
+     "text": "Pope: It is not in my interest to debate Trump.",
+     "entail": 0.012557613021252394,
+     "contradict": 0.2692773192154019,
+     "sim": 0.4967644809717156
+    }
+   ]
+  },
+  {
+   "support": 0.0015961710215542345,
+   "refute": 0.44672276701856206,
+   "stance": "neutral",
+   "quote": "Pope takes aim at Trump over AI as pontiff and president reignite feud",
+   "quoteProb": 0.5118025488271188,
+   "supQuote": "The pope appeared to allude to Trump who described fears about the dangers to humanity from AI as a \"hoax\"28 Sep 2026, 23:41 | Updated: 28 Sept 2026 The swipe marks a return to the war of words which erupted between Trump and the first US pope earlier this year. .",
+   "refQuote": "Pope takes aim at Trump over AI as pontiff and president reignite feud",
+   "read": true,
+   "aid": "A26",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "LBC",
+   "title": "Pope takes aim at Trump over AI as pontiff and president reignite feud",
+   "url": "https://www.lbc.co.uk/article/pope-trump-ai-feud-5HjdjBC_2/",
+   "date": "Mon, 28 Sep 2026 16:41:00 GMT",
+   "words": 620,
+   "maxSim": 0.5744227326551413,
+   "allSents": [
+    {
+     "text": "Pope takes aim at Trump over AI as pontiff and president reignite feud",
+     "entail": 0.0003308078877049277,
+     "contradict": 0.9942886128755711,
+     "sim": 0.5744227326551413
+    },
+    {
+     "text": "Read more: LBC callers react to Trump's war of words with the PopeRead more: Pope versus President: Pontiff vows to keep speaking out against war after Trump posts bizarre AI Jesus image Speaking at the conclusion of a four-day trip to France, Pope Leo said: \"I do think that the concerns raised by many of the experts, specialists in AI, should be taken seriously.\".",
+     "entail": 0.0003626357585486833,
+     "contradict": 0.9950148393208792,
+     "sim": 0.49582301639778603
+    },
+    {
+     "text": "The pope appeared to allude to Trump who described fears about the dangers to humanity from AI as a \"hoax\"28 Sep 2026, 23:41 | Updated: 28 Sept 2026 The swipe marks a return to the war of words which erupted between Trump and the first US pope earlier this year. .",
+     "entail": 0.0067186668753228896,
+     "contradict": 0.577856046662856,
+     "sim": 0.4772721240216304
+    },
+    {
+     "text": "Picture: Alamy/Reuters By Issy Clarke Pope Leo has said concerns that AI could destroy the world are not \"fake news\" in an apparent swipe at the US President.",
+     "entail": 0.0005602275257841722,
+     "contradict": 0.9872154873775483,
+     "sim": 0.33452302361069247
+    }
+   ]
+  },
+  {
+   "support": 0.02476292893128065,
+   "refute": 0.16228016275725846,
+   "stance": "neutral",
+   "quote": "Donald Trump Responds to Pope Leo XIV's Cancer Diagnosis by Bragging That Pontiff's Brother Is MAGA",
+   "quoteProb": 0.2032046092037282,
+   "supQuote": "He claimed Leo would not have become pope without Trump's presence in the White House, but offered no evidence.",
+   "refQuote": "Donald Trump Responds to Pope Leo XIV's Cancer Diagnosis by Bragging That Pontiff's Brother Is MAGA",
+   "read": true,
+   "aid": "A18",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "IBTimes UK",
+   "title": "Donald Trump Responds to Pope Leo XIV's Cancer Diagnosis by Bragging That Pontiff's Brother Is MAGA",
+   "url": "https://www.ibtimes.co.uk/donald-trump-responds-pope-leo-xivs-cancer-diagnosis-bragging-that-pontiffs-brother-maga-1825852",
+   "date": "Thu, 15 Oct 2026 06:09:00 GMT",
+   "words": 722,
+   "maxSim": 0.5401957213586379,
+   "allSents": [
+    {
+     "text": "Donald Trump Responds to Pope Leo XIV's Cancer Diagnosis by Bragging That Pontiff's Brother Is MAGA",
+     "entail": 0.012186806536818721,
+     "contradict": 0.50718429967422,
+     "sim": 0.5401957213586379
+    },
+    {
+     "text": "Their disagreements have centred on the pope's calls for peace and his objections to the treatment of migrants.Donald Trump's April Attack on Pope Leo Highlighted Their Political DivideOn 12 April 2026, Trump called Leo 'WEAK on Crime' and 'terrible for Foreign Policy' in a Truth Social post.",
+     "entail": 0.0017804697972118118,
+     "contradict": 0.11256938355208086,
+     "sim": 0.5252865943773364
+    },
+    {
+     "text": "He claimed Leo would not have become pope without Trump's presence in the White House, but offered no evidence.",
+     "entail": 0.0597403260234649,
+     "contradict": 0.07876140417439481,
+     "sim": 0.47710472322138725
+    },
+    {
+     "text": "Vatican doctors have reported satisfactory early postoperative findings but have not issued a definitive prognosis.The president then turned to Louis Prevost, the pope's older brother, who lives in Florida and openly supports Trump's Make America Great Again movement.",
+     "entail": 0.014897079081099168,
+     "contradict": 0.04023336731475015,
+     "sim": 0.44414647380028827
+    },
+    {
+     "text": "Trump and Vice President JD Vance met Louis and Deborah at the White House on 20 May 2025, shortly after Leo became the first US-born pope.",
+     "entail": 0.0023816519824267366,
+     "contradict": 0.8914041229539243,
+     "sim": 0.4315217166984511
+    },
+    {
+     "text": "He also wrote, 'I like his brother Louis much better than I like him, because Louis is all MAGA.'Trump objected to the pope's stance on the war involving the United States, Israel and Iran.",
+     "entail": 0.0014636006515011484,
+     "contradict": 0.966814485003911,
+     "sim": 0.42616473720697007
+    },
+    {
+     "text": "Catholic cardinals elected Leo in May 2025.The pope has criticised the war separately from his concerns about immigration enforcement.",
+     "entail": 0.00018645622389476603,
+     "contradict": 0.9947904240289792,
+     "sim": 0.4014696750690256
+    }
+   ]
+  },
+  {
+   "support": 0.000023538102876484902,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "The inside story of how a visit by Pope Francis helped lead to the crushing defeat of Viktor Orban.",
+   "quoteProb": 0.000031384137168646534,
+   "supQuote": "The inside story of how a visit by Pope Francis helped lead to the crushing defeat of Viktor Orban.",
+   "refQuote": "The inside story of how a visit by Pope Francis helped lead to the crushing defeat of Viktor Orban.",
+   "read": false,
+   "aid": "A58",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Independent",
+   "title": "The inside story of how a visit by Pope Francis helped lead to the crushing defeat of Viktor Orban",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSC1PSWNxZlUtMXBta1FsSXNrVWpabl9HYTRJVVFYTUVraFhqbV9XeTVvTDV4RHVxbVVOdW5VakZYaVhBcE9GNHV3eGZKdGRUSmk0ZWwtMFhrdndtUDlWV29McWJRcGtzUDFzbVpwZ3VrbGtWZXd0WnR1R0tWZGtDYURYTkVCYkV0Z21ZR0RRWVh0ellhWjN5a2xwMjBkZmpIQmxLQ2YySQ?oc=5",
+   "date": "Mon, 13 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3838677718301424,
+   "allSents": [
+    {
+     "text": "The inside story of how a visit by Pope Francis helped lead to the crushing defeat of Viktor Orban.",
+     "entail": 0.00013097340932430052,
+     "contradict": 0.976671308967924,
+     "sim": 0.3838677718301424
+    }
+   ]
+  },
+  {
+   "support": 0.000017208781828197247,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "As Trump Attacks Pope Leo XIV and ICE Raids Catholic Parishes, Bishop Barron Tells Fox News the Real Threat Is Wokeism.",
+   "quoteProb": 0.00002294504243759633,
+   "supQuote": "As Trump Attacks Pope Leo XIV and ICE Raids Catholic Parishes, Bishop Barron Tells Fox News the Real Threat Is Wokeism.",
+   "refQuote": "As Trump Attacks Pope Leo XIV and ICE Raids Catholic Parishes, Bishop Barron Tells Fox News the Real Threat Is Wokeism.",
+   "read": false,
+   "aid": "A59",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Letters from Leo",
+   "title": "As Trump Attacks Pope Leo XIV and ICE Raids Catholic Parishes, Bishop Barron Tells Fox News the Real Threat Is Wokeism",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16NUNFOVRqSktBZzZBS1ZsRldtODI2S2RqbDBvV3pQa1h1RGNuR3dxeENjU0l5cVZzY0E2d2Q4SUI3VWlUSUhQeTMtSlZqS3RMVTRaX2tab1piMVB2N0h2amRIS3VQZnJmLU82SXpxbzQzZDNsNVR4dA?oc=5",
+   "date": "Sun, 17 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.3630388731620652,
+   "allSents": [
+    {
+     "text": "As Trump Attacks Pope Leo XIV and ICE Raids Catholic Parishes, Bishop Barron Tells Fox News the Real Threat Is Wokeism.",
+     "entail": 0.0001273938516082387,
+     "contradict": 0.989984575078207,
+     "sim": 0.3630388731620652
+    }
+   ]
+  },
+  {
+   "support": 0.0001485338147363858,
+   "refute": 0.23972540703134948,
+   "stance": "neutral",
+   "quote": "Catholic leaders criticize Trump for ‘disparaging words’ about the pope as Vatican clash risks alienating Catholic voters.",
+   "quoteProb": 0.3196338760417993,
+   "supQuote": "Catholic leaders criticize Trump for ‘disparaging words’ about the pope as Vatican clash risks alienating Catholic voters.",
+   "refQuote": "Catholic leaders criticize Trump for ‘disparaging words’ about the pope as Vatican clash risks alienating Catholic voters.",
+   "read": false,
+   "aid": "A30",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "Fortune",
+   "title": "U.S. Catholic leaders criticize Trump for ‘disparaging words’ about the pope as Vatican clash risks alienating Catholic voters",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1I4MkRGcTdnbGc0VUZraldobFRIMEtIbXJuUmNUU3JZVm52NFdoSEJoQTJYUUt5QTRVUW5WTVFCaGdSTVY2N25tVVk0enVpcFZobFFWc1VkdGZSRnBrTnN5X3JLajAzOXNzN2UtREVqX2NaVlB3NGFjR0VqUEJ6UHNfaVdPbzdmY1FWR1hn?oc=5",
+   "date": "Thu, 16 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.5167549663518176,
+   "allSents": [
+    {
+     "text": "Catholic leaders criticize Trump for ‘disparaging words’ about the pope as Vatican clash risks alienating Catholic voters.",
+     "entail": 0.00031978865987230057,
+     "contradict": 0.9910619209340299,
+     "sim": 0.5167549663518176
+    }
+   ]
+  },
+  {
+   "support": 0.0001684182300899308,
+   "refute": 0.1813244114517277,
+   "stance": "neutral",
+   "quote": "US citizen Leo, who has clashed with Donald Trump over several issues, submits his vote by post in Chicago Pope Leo has voted in the US midterm elections – the first time a sitting pontiff is known to ...",
+   "quoteProb": 0.24176588193563694,
+   "supQuote": "US citizen Leo, who has clashed with Donald Trump over several issues, submits his vote by post in Chicago Pope Leo has voted in the US midterm elections – the first time a sitting pontiff is known to ...",
+   "refQuote": "US citizen Leo, who has clashed with Donald Trump over several issues, submits his vote by post in Chicago Pope Leo has voted in the US midterm elections – the first time a sitting pontiff is known to ...",
+   "read": false,
+   "aid": "A52",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Pope Leo votes in US midterms in first known political ballot for any pontiff",
+   "url": "https://www.theguardian.com/world/2026/oct/30/pope-leo-votes-us-midterms-first-political-ballot-pontiff",
+   "date": "Wed, 06 May 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.49330118964639635,
+   "allSents": [
+    {
+     "text": "US citizen Leo, who has clashed with Donald Trump over several issues, submits his vote by post in Chicago Pope Leo has voted in the US midterm elections – the first time a sitting pontiff is known to ...",
+     "entail": 0.000339893704929277,
+     "contradict": 0.9894759543545387,
+     "sim": 0.49330118964639635
+    },
+    {
+     "text": "Pope Leo votes in US midterms in first known political ballot for any pontiff.",
+     "entail": 0.0003685519292772298,
+     "contradict": 0.9809639851157436,
+     "sim": 0.40495115207592935
+    }
+   ]
+  },
+  {
+   "support": 0.00015779779857194603,
+   "refute": 0.17135049549875314,
+   "stance": "neutral",
+   "quote": "Pope’s naming of New York archbishop signals continued challenge to Trump on immigration.",
+   "quoteProb": 0.22846732733167086,
+   "supQuote": "Pope’s naming of New York archbishop signals continued challenge to Trump on immigration.",
+   "refQuote": "Pope’s naming of New York archbishop signals continued challenge to Trump on immigration.",
+   "read": false,
+   "aid": "A39",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "The Guardian",
+   "title": "Pope’s naming of New York archbishop signals continued challenge to Trump on immigration",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMU51aC16ckNfN0ZYRFJ5MGhJN3N0c3drWVBQTU91Mm9KX1k0c3Q3TXRTWEZCOGNDVEw3SU93MUV1Mjl1cWxneXpjMXBSOTUzdlNMR01GLWN5QnVwVzJRUVF3dmJ2SGk1ZDN5ZTM3NzlMSmNHcWVKLW8xcHc3d2NmSmprNWdKNHVSb0N0WUxWZW9DWHhB?oc=5",
+   "date": "Thu, 18 Dec 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.488896991714816,
+   "allSents": [
+    {
+     "text": "Pope’s naming of New York archbishop signals continued challenge to Trump on immigration.",
+     "entail": 0.00038983666176157703,
+     "contradict": 0.9948213484154487,
+     "sim": 0.488896991714816
+    }
+   ]
+  },
+  {
+   "support": 0.0006516518760087212,
+   "refute": 0.14057359051496335,
+   "stance": "neutral",
+   "quote": "Johnson backs Trump, Vance in criticism of pope.",
+   "quoteProb": 0.18743145401995112,
+   "supQuote": "Johnson backs Trump, Vance in criticism of pope.",
+   "refQuote": "Johnson backs Trump, Vance in criticism of pope.",
+   "read": false,
+   "aid": "A43",
+   "kind": "news",
+   "credibility": "high",
+   "outlet": "Politico",
+   "title": "Johnson backs Trump, Vance in criticism of pope",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS2s3WjBqOWZ4anlsWlE3NzRhWERiaVdmR3FKMC1BUlU2NnEtb2JtbEdZODA5RWR2bU9uQVA3R0xBT290LWtUM3phU2RUb2M5NXBqXy1KNXVOdEpEcy1vZVZXZE1sUkF5NmlYZFh2X1NDN1o2LU01a3hSMk5ub0RlRFpSeXA4Z3BxN0dBeTVSdlpma3M?oc=5",
+   "date": "Wed, 15 Apr 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.47838501333399747,
+   "allSents": [
+    {
+     "text": "Johnson backs Trump, Vance in criticism of pope.",
+     "entail": 0.0017047632148037195,
+     "contradict": 0.9630799582817434,
+     "sim": 0.47838501333399747
+    }
+   ]
+  },
+  {
+   "support": 0.0008687146105242988,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Catholic bishops pray over Trump days before midterms.",
+   "quoteProb": 0.0011582861473657317,
+   "supQuote": "Catholic bishops pray over Trump days before midterms.",
+   "refQuote": "Catholic bishops pray over Trump days before midterms.",
+   "read": false,
+   "aid": "A55",
+   "kind": "news",
+   "credibility": "medium",
+   "outlet": "America Magazine",
+   "title": "Catholic bishops pray over Trump days before midterms",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdVFXTVZuOFF2YWZqMmVvY0pCN2ZkTmJnUEVBOWIzREx0a05YMmRLeHB2LVhQR2QwSTFtOXhHSW10ZkRtaWVQeFA2UERyTE1BY2xGczR0TFQ5UHpCSVBFaVBkNHgxV2hCbk5SRThNQjlSZUdPZTk2UHlFeU53ZkRWZXB3?oc=5",
+   "date": "Fri, 23 Oct 2026 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.40962935370065906,
+   "allSents": [
+    {
+     "text": "Catholic bishops pray over Trump days before midterms.",
+     "entail": 0.0036979160954003594,
+     "contradict": 0.044702540413469785,
+     "sim": 0.40962935370065906
+    }
+   ]
+  },
+  {
+   "support": 0.00002606611693487019,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Pope Francis defended truth as misinformation trailed him.",
+   "quoteProb": 0.00003475482257982692,
+   "supQuote": "Pope Francis defended truth as misinformation trailed him.",
+   "refQuote": "Pope Francis defended truth as misinformation trailed him.",
+   "read": false,
+   "aid": "A54",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "PolitiFact",
+   "title": "Pope Francis defended truth as misinformation trailed him",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzVNWmp0ZVpLQ0dfako3WV84cGthbzFRWi0zVmxEOVRuN3Y3aVVXSkdiMHk4YjdtWnUyRm5KS0NjZUV4M0VTdlNPWGZvWnREa1VsTER5VEtrTmhfREd6SzlGR00xRzItWlo1cG1DSVUxeUw3YVpDT3cwSldIQlBuTWhGUXc4X2NYNzgxczdSeFVEb09aYVE0?oc=5",
+   "date": "Thu, 24 Apr 2025 07:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.41064984054940007,
+   "allSents": [
+    {
+     "text": "Pope Francis defended truth as misinformation trailed him.",
+     "entail": 0.0001832234588340666,
+     "contradict": 0.9911268457874972,
+     "sim": 0.41064984054940007
+    }
+   ]
+  },
+  {
+   "support": 0.00005896228880034303,
+   "refute": 0.05019308399394423,
+   "stance": "neutral",
+   "quote": "24 rumors we've investigated about Pope Francis.",
+   "quoteProb": 0.06692411199192565,
+   "supQuote": "24 rumors we've investigated about Pope Francis.",
+   "refQuote": "24 rumors we've investigated about Pope Francis.",
+   "read": false,
+   "aid": "A50",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "24 rumors we've investigated about Pope Francis",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PWEJJVmY4c183UXUtdGw0UFgxQjJlSzhBa1FTRWdjVHJ4aFQtMkt0eW40UWloWTgyVG14MEpySl9wd2FZVkdMUVRZRk1FWjhiQnZ0OXVESGU1RUdYM0N2LXdfcWhIQQ?oc=5",
+   "date": "Sun, 09 Mar 2025 08:00:00 GMT",
+   "words": 0,
+   "maxSim": 0.44122117282130846,
+   "allSents": [
+    {
+     "text": "24 rumors we've investigated about Pope Francis.",
+     "entail": 0.0003247357109393921,
+     "contradict": 0.9460944391074306,
+     "sim": 0.44122117282130846
+    }
+   ]
+  },
+  {
+   "support": 0.00003380051248222047,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "16, 2026 Claim: President Donald Trump plans to “revive” the 1952 McCarran-Walter Act to bar Muslims from holding public office in the United States.",
+   "quoteProb": 0.00003669073937522614,
+   "supQuote": "16, 2026 Claim: President Donald Trump plans to “revive” the 1952 McCarran-Walter Act to bar Muslims from holding public office in the United States.",
+   "refQuote": "In November, a claim spread that President Donald Trump was planning to \"revive\" immigration and nationality legislation from 1952 in order to bar Muslims from holding public office in the United States.",
+   "read": true,
+   "aid": "A60",
+   "kind": "factcheck",
+   "credibility": "high",
+   "outlet": "Snopes",
+   "title": "Is Trump planning to use 1950s immigration act to ban Muslims from public office?",
+   "url": "https://www.snopes.com/fact-check/trump-ban-muslims-public-office/",
+   "date": "Mon, 16 Nov 2026 03:00:00 GMT",
+   "words": 841,
+   "maxSim": 0.40171442744697233,
+   "allSents": [
+    {
+     "text": "In November, a claim spread that President Donald Trump was planning to \"revive\" immigration and nationality legislation from 1952 in order to bar Muslims from holding public office in the United States.",
+     "entail": 0.00008647191309911873,
+     "contradict": 0.9818547224197182,
+     "sim": 0.40171442744697233
+    },
+    {
+     "text": "16, 2026 Claim: President Donald Trump plans to “revive” the 1952 McCarran-Walter Act to bar Muslims from holding public office in the United States.",
+     "entail": 0.00036218591017816147,
+     "contradict": 0.8766685232224632,
+     "sim": 0.33545626271052953
+    }
+   ]
+  },
+  {
+   "support": 0.000023085145266119985,
+   "refute": 0,
+   "stance": "neutral",
+   "quote": "Pope Francis, who died on April 21 at the age of 88, was lauded by his supporters as a reformer who infused the church with compassion and humanity — but his legacy in Ukraine is far more [complex](https://kyivindependent.com/pope-francis-dies-at-88-vatican-says/).",
+   "quoteProb": 0.00003078019368815998,
+   "supQuote": "Pope Francis, who died on April 21 at the age of 88, was lauded by his supporters as a reformer who infused the church with compassion and humanity — but his legacy in Ukraine is far more [complex](https://kyivindependent.com/pope-francis-dies-at-88-vatican-says/).",
+   "refQuote": "Pope Francis, who died on April 21 at the age of 88, was lauded by his supporters as a reformer who infused the church with compassion and humanity — but his legacy in Ukraine is far more [complex](https://kyivindependent.com/pope-francis-dies-at-88-vatican-says/).",
+   "read": false,
+   "kind": "forum",
+   "credibility": "crowd",
+   "outlet": "!kyivindependent",
+   "title": "From Ukraine envoy to Orban's ally: Who will sit on papal throne",
+   "url": "https://rss.ponder.cat/post/167707",
+   "date": "2025-04-27T08:15:42.578224Z",
+   "score": 2,
+   "numComments": 0,
+   "words": 0,
+   "maxSim": 0.40029366625156054,
+   "allSents": [
+    {
+     "text": "Pope Francis, who died on April 21 at the age of 88, was lauded by his supporters as a reformer who infused the church with compassion and humanity — but his legacy in Ukraine is far more [complex](https://kyivindependent.com/pope-francis-dies-at-88-vatican-says/).",
+     "entail": 0.00010741523561253167,
+     "contradict": 0.9846928812002078,
+     "sim": 0.40029366625156054
+    }
+   ]
+  },
+  {
+   "support": 0.004886757320141566,
+   "refute": 0.02894011145700338,
+   "stance": "neutral",
+   "quote": "President Trump: \"I just signed an executive order putting the flags of our country... all of them... at half-mast in honor of Pope Francis.",
+   "quoteProb": 0.03858681527600451,
+   "supQuote": "President Trump: \"I just signed an executive order putting the flags of our country... all of them... at half-mast in honor of Pope Francis.",
+   "refQuote": "President Trump: \"I just signed an executive order putting the flags of our country... all of them... at half-mast in honor of Pope Francis.",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@DOGE__news: President Trump: \"I just signed an executive order putting the flags of our country... al…",
+   "url": "https://x.com/DOGE__news/status/1914337397522805211",
+   "date": "",
+   "foundIn": "The Free Press Journal",
+   "words": 0,
+   "maxSim": 0.5614151642677441,
+   "allSents": [
+    {
+     "text": "President Trump: \"I just signed an executive order putting the flags of our country... all of them... at half-mast in honor of Pope Francis.",
+     "entail": 0.008723620742458917,
+     "contradict": 0.08185858032087846,
+     "sim": 0.5614151642677441
+    }
+   ]
+  },
+  {
+   "support": 0.0007529321661086203,
+   "refute": 0.37178263495872865,
+   "stance": "neutral",
+   "quote": "Donald Trump’s long post on Pope Leo. pic.twitter.com/gVDHDTdgXd",
+   "quoteProb": 0.3739776901862264,
+   "supQuote": "Donald Trump’s long post on Pope Leo. pic.twitter.com/gVDHDTdgXd",
+   "refQuote": "Donald Trump’s long post on Pope Leo. pic.twitter.com/gVDHDTdgXd",
+   "read": false,
+   "kind": "social",
+   "credibility": "crowd",
+   "outlet": "X",
+   "title": "@NewsWire_US: Donald Trump’s long post on Pope Leo. pic.twitter.com/gVDHDTdgXd",
+   "url": "https://x.com/NewsWire_US/status/2043496154986394004",
+   "date": "",
+   "foundIn": "IBTimes UK",
+   "words": 0,
+   "maxSim": 0.5390928345291857,
+   "allSents": [
+    {
+     "text": "Donald Trump’s long post on Pope Leo. pic.twitter.com/gVDHDTdgXd",
+     "entail": 0.0012093294896617355,
+     "contradict": 0.9420659731494853,
+     "sim": 0.5390928345291857
+    },
+    {
+     "text": "@NewsWire_US: Donald Trump’s long post on Pope Leo. pic.twitter.com/gVDHDTdgXd.",
+     "entail": 0.0007861485939515706,
+     "contradict": 0.9327351761974791,
+     "sim": 0.5374601790290738
+    }
+   ]
+  }
+ ]
+}
