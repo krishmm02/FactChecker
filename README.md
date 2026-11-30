@@ -3,8 +3,10 @@ title: TruthRadar
 emoji: 📡
 colorFrom: indigo
 colorTo: blue
-sdk: docker
-app_port: 7860
+sdk: gradio
+sdk_version: 5.9.1
+python_version: "3.12"
+app_file: app.py
 pinned: false
 short_description: Free AI fact-checker that reads the news for you
 ---
@@ -91,11 +93,11 @@ What's different on Vercel:
 - The AI models (~110 MB) download into `/tmp` on each cold start, which adds a few seconds to the first check.
 - `vercel deploy --temporary` (no login) does **not** work. It caps requests at 60 s and builds on your own machine, so it bundles the wrong native binaries.
 
-**Permanent and free: Hugging Face Spaces** (Docker, 16 GB RAM free tier; the app needs about 0.8 GB):
-1. Sign up at huggingface.co, then go to **New Space**, choose the **Docker** SDK and the **Blank** template, and set it to Public.
-2. Push this folder to the Space: `git init && git add . && git commit -m init && git remote add space https://huggingface.co/spaces/<you>/truthradar && git push space HEAD:main`. Use an access token with write rights as the password.
-3. In Space **Settings → Variables and secrets**, add `GOOGLE_FACTCHECK_API_KEY` as a **secret**. `.env` is never uploaded.
-4. The Space builds the Dockerfile, with the models baked in, and goes live at `https://<you>-truthradar.hf.space`.
+**Permanent and free: Hugging Face Spaces (Gradio SDK)** (free CPU tier: 2 vCPU, 16 GB RAM; the app needs about 1 GB):
+1. Sign up at huggingface.co, then go to **New Space**, choose the **Gradio** SDK and the **Blank** template, and set it to Public.
+2. Push this repo to the Space: `git remote add space https://huggingface.co/spaces/<you>/truthradar && git push space main`. Use an access token with write rights as the password.
+3. In Space **Settings → Variables and secrets**, add `GOOGLE_FACTCHECK_API_KEY` (and optionally `GEMINI_API_KEY`) as **secrets**. `.env` is never uploaded.
+4. The Space runs `app.py`, which downloads a checksum-verified Node.js 24 runtime, installs the npm packages, starts the app and proxies port 7860 to it. The first boot takes a few minutes; then it's live at `https://<you>-truthradar.hf.space`.
 
 The same Dockerfile also runs on Render, Railway, Fly.io or any VPS: `docker build -t truthradar . && docker run -p 7860:7860 -e GOOGLE_FACTCHECK_API_KEY=… truthradar`.
 Note that the 512 MB free tiers are too small for the local AI models.
