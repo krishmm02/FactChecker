@@ -33,6 +33,46 @@ What runs on the server:
 > If you must, the **VM.Standard.E2.1.Micro** (AMD, always free) shape also works: the setup script adds swap
 > memory automatically, but checks will be slower.
 
+### Getting an A1 machine when it keeps saying "Out of capacity"
+
+**A. Upgrade to Pay As You Go, with a $1 safety alert (5 min).** Upgraded accounts get priority for A1
+capacity, and you still pay **$0** as long as you only use Always Free resources (Ampere A1 up to 4 OCPU /
+24 GB in total, up to 2 E2.1.Micro VMs, 200 GB of disk in total).
+1. **☰ → Billing & Cost Management → Upgrade and Manage Payment → Upgrade to Pay As You Go.** Oracle may place a temporary authorization on your card; it's released afterwards.
+2. Set the alert: **☰ → Billing & Cost Management → Budgets → Create Budget**:
+   - **Name:** `safety`, **Compartment:** your root compartment, **Monthly budget amount:** `1`
+   - **Budget alert rule:** Type **Actual Spend**, Threshold metric **Percentage of budget**, Threshold **1** (emails you at the first cent), plus your email.
+3. Wait for the upgrade email, then try **Create instance** again with the A1 shape. Often that's enough.
+
+**B. If it still says "Out of capacity", let a script keep trying for you.** `deploy/oci-grab-a1.ps1` asks
+Oracle for the A1 machine every minute (4/24, then 2/12, then 1/6, in every availability domain) and stops by
+itself once one is created. One-time setup on your Windows PC:
+
+1. **Install the OCI CLI.** Open PowerShell and run Oracle's official installer, accepting the defaults:
+   ```powershell
+   powershell -NoProfile -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/oracle/oci-cli/master/scripts/install/install.ps1'))"
+   ```
+   Then close PowerShell and open a new one, so `oci` is on the PATH.
+2. **Collect two IDs** from the Oracle console (each has a **Copy** link):
+   - **User OCID:** profile icon (top right) → **My profile**.
+   - **Tenancy OCID:** profile icon → **Tenancy: <name>**.
+3. **Connect the CLI to your account:** run `oci setup config`. Press Enter for the default config location, paste the two OCIDs, choose your region, answer **Y** to generating a new API key, and press Enter for the remaining questions (no passphrase).
+4. **Upload the API key:** profile icon → **My profile → API keys → Add API key → Paste a public key**. Paste the contents of `C:\Users\<you>\.oci\oci_api_key_public.pem` (open it in Notepad), then click **Add**.
+5. **Test:** `oci iam region list` should print a list of regions, not an error.
+6. **Make sure a public subnet exists.** If you never finished creating an instance: **☰ → Networking → Virtual Cloud Networks → Start VCN Wizard → Create VCN with Internet Connectivity**, keep the defaults, and click **Create**.
+
+Then run it from the project folder and leave the window open:
+```powershell
+powershell -ExecutionPolicy Bypass -File deploy\oci-grab-a1.ps1
+```
+It creates its own SSH key (`C:\Users\<you>\.ssh\truthradar`) and, when it succeeds, beeps and prints the new
+machine's public IP and the exact `ssh` command to connect. If you only want to try smaller machines, use
+`-Sizes 2:12,1:6`.
+
+**Moving from a temporary E2.1.Micro to the A1 machine later:** run step 6 (the setup script) on the A1
+machine, copy your keys into its `/etc/truthradar.env`, point your DuckDNS domain at the new IP, then
+terminate the Micro instance.
+
 ## Step 3: Open the web ports in Oracle's network firewall (3 min)
 
 Oracle blocks all traffic except SSH by default, at two levels. The setup script opens the server's own
