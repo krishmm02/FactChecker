@@ -1,9 +1,9 @@
-// Loads Transformers.js once, pointing its model cache somewhere writable.
-// Serverless hosts (Vercel, AWS Lambda) only allow writes under /tmp.
+// Loads Transformers.js once. MODEL_CACHE (optional) sets where the downloaded AI models are kept;
+// by default they go in node_modules/@huggingface/transformers/.cache.
 let mod;
 export function transformers() {
   mod ??= import("@huggingface/transformers").then((m) => {
-    if (process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME) m.env.cacheDir = "/tmp/transformers-cache";
+    if (process.env.MODEL_CACHE) m.env.cacheDir = process.env.MODEL_CACHE;
     return m;
   });
   return mod;

@@ -10,7 +10,8 @@ import { REGIONS } from "./src/sources.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
-app.set("trust proxy", 1); // behind Cloudflare / a host's proxy: use the real client IP
+app.set("trust proxy", 1); // behind a reverse proxy (Caddy/Nginx): use the real client IP for rate limits
+app.disable("x-powered-by");
 
 // Public-hosting guards: each check is CPU-heavy (two neural models), so run a few at a time and queue the rest.
 const MAX_CONCURRENT = +process.env.MAX_CONCURRENT || 2;
@@ -34,7 +35,10 @@ function release() {
   queue.forEach((e, i) => e.onPosition(i + 1));
 }
 
-app.use(express.static(path.join(here, "public")));
+app.use(express.static(path.join(here, "public"), { maxAge: "1h" }));
+
+let modelsReady = false;
+app.get("/healthz", (_req, res) => res.status(modelsReady ? 200 : 503).json({ ok: modelsReady, running, queued: queue.length }));
 
 app.get("/api/status", (_req, res) => {
   const has = (...k) => k.every((x) => process.env[x]);
@@ -98,17 +102,21 @@ data: {"type":"end"}
   }
 });
 
-const PORT = process.env.PORT || 3000;
-if (process.env.VERCEL) {
-  // Serverless: Vercel calls the exported app; start loading the models as soon as the instance boots.
-  Promise.all([warmupEmbeddings(), warmupNLI()]).catch(() => {});
-} else {
-  app.listen(PORT, async () => {
-    console.log(`\n  ▸ TruthRadar running at http://localhost:${PORT}`);
-    console.log("  ▸ Loading local AI models (first run downloads ~100 MB, then cached)…");
-    await Promise.all([warmupEmbeddings(), warmupNLI()]);
-    console.log("  ▸ Models ready.\n");
+const PORT = +process.env.PORT || 3000;
+const HOST = process.env.HOST || "0.0.0.0"; // set HOST=127.0.0.1 behind a reverse proxy
+const server = app.listen(PORT, HOST, async () => {
+  console.log(`\n  ▸ TruthRadar running at http://${HOST === "0.0.0.0" ? "localhost" : HOST}:${PORT}`);
+  console.log("  ▸ Loading local AI models (first run downloads ~100 MB, then cached)…");
+  await Promise.all([warmupEmbeddings(), warmupNLI()]);
+  modelsReady = true;
+  console.log("  ▸ Models ready.\n");
+});
+
+// Clean shutdown on restart/deploy: stop accepting new checks, give running ones a moment, then exit.
+for (const sig of ["SIGTERM", "SIGINT"]) {
+  process.on(sig, () => {
+    console.log(`  ▸ ${sig} received, shutting down…`);
+    server.close(() => process.exit(0));
+    setTimeout(() => process.exit(0), 10_000).unref();
   });
 }
-
-export default app;

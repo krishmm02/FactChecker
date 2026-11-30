@@ -8,11 +8,10 @@ import { debate } from "./debate.js";
 import { fetchText, readArticle, sentences, mapLimit, credibilityOf, domainOf, clip } from "./util.js";
 
 const MAX_READ = 60;
-// Serverless hosts cap a request's run time (Vercel free: 300 s on 1 vCPU), so there a check works to a time
-// budget: it stops starting new articles, stops waiting for slow sources, and judges the most relevant sentences.
-const SERVERLESS = !!(process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME);
-const BUDGET_MS = +process.env.CHECK_BUDGET_MS || (SERVERLESS ? 210_000 : 0);
-const MAX_SENTENCES = +process.env.MAX_SENTENCES || (SERVERLESS ? 450 : Infinity);
+// Optional limits for slow machines: CHECK_BUDGET_MS makes a check work to a time budget (stop starting new
+// articles, stop waiting for slow sources); MAX_SENTENCES caps how many sentences the NLI model judges.
+const BUDGET_MS = +process.env.CHECK_BUDGET_MS || 0;
+const MAX_SENTENCES = +process.env.MAX_SENTENCES || Infinity;
 const SENTS_PER_ARTICLE = 7;
 
 export async function runCheck(input, region, days, rawEmit, opts = {}) {
