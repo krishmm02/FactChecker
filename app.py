@@ -131,6 +131,18 @@ async def proxy(path: str, request: Request):
     return Response(data, status_code=resp.status_code, headers=out_headers)
 
 
+# ZeroGPU hardware refuses to start a Space with no @spaces.GPU function. TruthRadar runs entirely on CPU,
+# so declare a no-op one; on CPU hardware (or locally) the `spaces` package is absent and this is skipped.
+try:
+    import spaces
+
+    @spaces.GPU
+    def _zerogpu_placeholder():
+        return None
+except Exception:
+    pass
+
+
 if __name__ == "__main__":
     node = start_node()
     try:
