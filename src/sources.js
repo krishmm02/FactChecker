@@ -72,6 +72,42 @@ async function bingNews(query, region, limit = 25) {
   });
 }
 
+/**
+ * Decode a Google News RSS link (news.google.com/rss/articles/<id>) to the publisher's URL, asking Google
+ * itself: the article page carries a signature and timestamp, which Google's own redirect lookup
+ * (batchexecute "garturlreq") exchanges for the real URL. Works from data-centre hosts where Bing refuses.
+ */
+export async function decodeGoogleNews(link) {
+  const m = /news\.google\.com\/(?:rss\/)?articles\/([^?/#]+)/.exec(link || "");
+  if (!m) return null;
+  const id = m[1];
+  // older links embed the URL directly in the base64 id
+  try {
+    const raw = Buffer.from(id.replace(/-/g, "+").replace(/_/g, "/"), "base64").toString("latin1");
+    const direct = /https?:\/\/[\x21-\x7e]+/.exec(raw);
+    if (direct && !raw.includes("AU_yqL")) return direct[0];
+  } catch {}
+  const page = await fetchText(`https://news.google.com/articles/${id}`, { timeout: 8000 });
+  const sig = /data-n-a-sg="([^"]+)"/.exec(page)?.[1], ts = /data-n-a-ts="([^"]+)"/.exec(page)?.[1];
+  if (!sig || !ts) return null;
+  const inner = JSON.stringify(["garturlreq", [["X", "X", ["X", "X"], null, null, 1, 1, "US:en", null, 1, null, null, null, null, null, 0, 1], "X", "X", 1, [1, 1, 1], 1, 1, null, 0, 0, null, 0], id, +ts, sig]);
+  const body = "f.req=" + encodeURIComponent(JSON.stringify([[["Fbv4je", inner, null, "generic"]]]));
+  const res = await fetchText("https://news.google.com/_/DotsSplashUi/data/batchexecute", {
+    method: "POST", body, timeout: 8000, headers: { "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" },
+  });
+  const url = /\[\\"garturlres\\",\\"(https?:[^"\\]+)/.exec(res)?.[1];
+  return url ? url.replace(/\\u003d/g, "=").replace(/\\u0026/g, "&") : null;
+}
+
+/** Find a readable publisher URL for a syndicated/Google News item: decode Google's link, else ask Bing. */
+export async function resolveArticle(item) {
+  if (/news\.google\.com/.test(item.url)) {
+    const url = await decodeGoogleNews(item.url).catch(() => null);
+    if (url && !SYNDICATORS.some((s) => domainOf(url).endsWith(s))) return { url, outlet: item.outlet, title: item.title, snippet: item.snippet || "" };
+  }
+  return resolveViaBing(item);
+}
+
 /** Find the publisher URL for a Google News headline by looking the headline up on Bing News. */
 export const SYNDICATORS = ["msn.com", "yahoo.com", "news.google.com", "flipboard.com", "newsbreak.com"];
 export async function resolveViaBing(item) {

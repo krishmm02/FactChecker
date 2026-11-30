@@ -1,4 +1,4 @@
-import { buildSources, withinWindow, resolveViaBing, SYNDICATORS } from "./sources.js";
+import { buildSources, withinWindow, resolveArticle, SYNDICATORS } from "./sources.js";
 import { buildPlan } from "./claim.js";
 import { relevance, tokenize, semanticMode } from "./semantic.js";
 import { nliClaim, claimLinks } from "./nli.js";
@@ -130,7 +130,7 @@ export async function runCheck(input, region, days, rawEmit, opts = {}) {
     if (!it.needsResolve && SYNDICATORS.some((s) => domainOf(it.url).endsWith(s))) it.needsResolve = true;
     if (it.needsResolve) {
       emit({ type: "article", id: it.aid, status: "resolving" });
-      const r = await resolveViaBing(it).catch(() => null);
+      const r = await resolveArticle(it).catch(() => null);
       if (!r) return emit({ type: "article", id: it.aid, status: "failed", msg: "couldn't locate original" });
       it.url = r.url;
       it.snippet ||= r.snippet;
