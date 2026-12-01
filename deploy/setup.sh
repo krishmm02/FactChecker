@@ -34,8 +34,8 @@ else
 fi
 
 step "3/9  Redis cache (local only)"
-# Listens on localhost only; evicts the least-used entries when full. A quarter of RAM, between 128 and 1024 MB.
-redis_mb=$(( mem_mb / 4 )); [ "$redis_mb" -lt 128 ] && redis_mb=128; [ "$redis_mb" -gt 1024 ] && redis_mb=1024
+# Listens on localhost only; evicts the least-used entries when full. A quarter of RAM (max 1 GB; 128 MB on small VMs).
+redis_mb=$(( mem_mb / 4 )); [ "$redis_mb" -gt 1024 ] && redis_mb=1024; [ "$mem_mb" -lt 3000 ] && redis_mb=128   # small Micro VM: keep RAM for the AI models
 printf 'bind 127.0.0.1 -::1\nprotected-mode yes\nmaxmemory %smb\nmaxmemory-policy allkeys-lru\n' "$redis_mb" | sudo tee /etc/redis/truthradar.conf >/dev/null
 grep -q 'truthradar.conf' /etc/redis/redis.conf || echo 'include /etc/redis/truthradar.conf' | sudo tee -a /etc/redis/redis.conf >/dev/null
 sudo systemctl enable redis-server >/dev/null 2>&1

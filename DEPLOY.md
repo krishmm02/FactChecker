@@ -31,8 +31,7 @@ What runs on the server:
 
 > **"Out of capacity" error?** Free ARM machines are popular. Try another **Availability domain** in the
 > Placement section, try again at a different time of day, or use fewer resources (2 OCPU / 12 GB is plenty).
-> If you must, the **VM.Standard.E2.1.Micro** (AMD, always free) shape also works: the setup script adds swap
-> memory automatically, but checks will be slower.
+> If every domain is full, see below: go live on the free Micro machine now and let it fetch the A1 for you.
 
 ### Getting an A1 machine when it keeps saying "Out of capacity"
 
@@ -45,34 +44,52 @@ capacity, and you still pay **$0** as long as you only use Always Free resources
    - **Budget alert rule:** Type **Actual Spend**, Threshold metric **Percentage of budget**, Threshold **1** (emails you at the first cent), plus your email.
 3. Wait for the upgrade email, then try **Create instance** again with the A1 shape. Often that's enough.
 
-**B. If it still says "Out of capacity", let a script keep trying for you.** `deploy/oci-grab-a1.ps1` asks
-Oracle for the A1 machine every minute (4/24, then 2/12, then 1/6, in every availability domain) and stops by
-itself once one is created. One-time setup on your Windows PC:
+**B. Still "Out of capacity" everywhere? Go live on the Micro now, and let it fetch the A1 for you.**
 
-1. **Install the OCI CLI.** Open PowerShell and run Oracle's official installer, accepting the defaults:
-   ```powershell
-   powershell -NoProfile -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/oracle/oci-cli/master/scripts/install/install.ps1'))"
+1. **Create a Micro instance instead** (always free, available almost everywhere): same settings as above, but
+   **Shape → Change shape → Specialty and previous generation → VM.Standard.E2.1.Micro** (1 OCPU, 1 GB). Then do
+   steps 3–7 below with it, and the site is live. Checks are slower on 1 GB, and the setup script adds swap automatically.
+2. **On that server, start the A1 retry loop.** It runs on the server, so your laptop can be off. Connect with `ssh`
+   (step 5), then:
+   ```bash
+   sudo apt-get install -y jq
+   bash -c "$(curl -fsSL https://raw.githubusercontent.com/oracle/oci-cli/master/scripts/install/install.sh)" -- --accept-all-defaults
+   exec -l $SHELL          # reload the shell so the `oci` command is found
+   oci setup config
    ```
-   Then close PowerShell and open a new one, so `oci` is on the PATH.
-2. **Collect two IDs** from the Oracle console (each has a **Copy** link):
-   - **User OCID:** profile icon (top right) → **My profile**.
-   - **Tenancy OCID:** profile icon → **Tenancy: <name>**.
-3. **Connect the CLI to your account:** run `oci setup config`. Press Enter for the default config location, paste the two OCIDs, choose your region, answer **Y** to generating a new API key, and press Enter for the remaining questions (no passphrase).
-4. **Upload the API key:** profile icon → **My profile → API keys → Add API key → Paste a public key**. Paste the contents of `C:\Users\<you>\.oci\oci_api_key_public.pem` (open it in Notepad), then click **Add**.
-5. **Test:** `oci iam region list` should print a list of regions, not an error.
-6. **Make sure a public subnet exists.** If you never finished creating an instance: **☰ → Networking → Virtual Cloud Networks → Start VCN Wizard → Create VCN with Internet Connectivity**, keep the defaults, and click **Create**.
+   `oci setup config` asks for:
+   - **Location:** press Enter.
+   - **User OCID:** profile icon (top right) → **My profile** → OCID → **Copy**.
+   - **Tenancy OCID:** profile icon → **Tenancy: <name>** → OCID → **Copy**.
+   - **Region:** type the number of your home region.
+   - **Generate a new API signing RSA key pair?** `Y`. Then press Enter for every other question (no passphrase).
+3. **Give that key access:** run `cat ~/.oci/oci_api_key_public.pem`, copy everything it prints (including the
+   BEGIN/END lines), then in the console: profile icon → **My profile → API keys → Add API key → Paste a public key**
+   → paste → **Add**.
+4. **Test:** `oci iam region list --output table` should print a table of regions.
+5. **Start the loop in the background:**
+   ```bash
+   curl -fsSL https://raw.githubusercontent.com/krishmm02/FactChecker/main/deploy/oci-grab-a1.sh -o ~/oci-grab-a1.sh
+   nohup bash ~/oci-grab-a1.sh > ~/grab.log 2>&1 &
+   tail -f ~/grab.log      # watch it; Ctrl+C stops watching, the loop keeps going
+   ```
+   You can log out; it keeps trying every minute (4/24, then 2/12, then 1/6, in every availability domain). Check on
+   it any time with `tail ~/grab.log`. When it succeeds, the log says **"Your A1 machine is running. Public IP: …"**,
+   and the new machine also appears under **Compute → Instances** as `truthradar-a1`. It uses the same SSH key as the Micro.
+   - *Optional phone alert:* install the free **ntfy** app, subscribe to a hard-to-guess topic name, and start the
+     loop with `NOTIFY_URL=https://ntfy.sh/<that-topic> nohup bash ~/oci-grab-a1.sh > ~/grab.log 2>&1 &`.
 
-Then run it from the project folder and leave the window open:
-```powershell
-powershell -ExecutionPolicy Bypass -File deploy\oci-grab-a1.ps1
-```
-It creates its own SSH key (`C:\Users\<you>\.ssh\truthradar`) and, when it succeeds, beeps and prints the new
-machine's public IP and the exact `ssh` command to connect. If you only want to try smaller machines, use
-`-Sizes 2:12,1:6`.
+(The same loop exists for Windows as `deploy\oci-grab-a1.ps1`, which runs on your PC while it's on. It needs the
+OCI CLI installed and configured on Windows as above, and creates its own key at `C:\Users\<you>\.ssh\truthradar`.)
 
-**Moving from a temporary E2.1.Micro to the A1 machine later:** run step 6 (the setup script) on the A1
-machine, copy your keys into its `/etc/truthradar.env`, point your DuckDNS domain at the new IP, then
-terminate the Micro instance.
+### Moving from the Micro to the A1 machine
+
+1. **Allow web traffic:** the A1 is in the same subnet, so the step 3 rule already covers it.
+2. **Point the domain at it:** on duckdns.org, put the A1's IP in **current ip** → **update ip**. Wait 1–2 minutes.
+3. **Connect to the A1** (same key as the Micro): `ssh -i "C:\Users\<you>\.ssh\truthradar.key" ubuntu@<A1_IP>`
+4. **Run step 6** (the setup script) on it, with the same domain. Then **step 7**: copy your keys into its `/etc/truthradar.env`.
+5. Open the site and check it works. Then in the console, open the **Micro** instance → **More actions → Terminate**
+   (tick *permanently delete the boot volume*). Do this only after the A1 works.
 
 ## Step 3: Open the web ports in Oracle's network firewall (3 min)
 
