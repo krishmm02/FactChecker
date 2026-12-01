@@ -33,7 +33,7 @@ for (const c of claims) {
     await runCheck(c.claim, c.region || region, days, (ev) => {
       if (ev.type === "result") result = ev.result;
       if (ev.type === "error") error = ev.message;
-    }, { includeUnits: true });
+    }, { includeUnits: true, noCache: true }); // measure the method, not the cache
   } catch (e) {
     error = e.message;
   }

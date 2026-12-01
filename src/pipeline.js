@@ -1,11 +1,16 @@
 import { buildSources, withinWindow, resolveArticle, SYNDICATORS } from "./sources.js";
 import { buildPlan } from "./claim.js";
 import { relevance, tokenize, semanticMode } from "./semantic.js";
-import { nliClaim, claimLinks } from "./nli.js";
+import { nliClaim, claimLinks, DEFAULT_NLI } from "./nli.js";
 import { judgeUnit, ratingValue, ratingApplies } from "./verdict.js";
 import { hasGemini, explainWithGemini, judgeDebateWithGemini } from "./llm.js";
 import { debate } from "./debate.js";
-import { fetchText, readArticle, sentences, mapLimit, credibilityOf, domainOf, clip } from "./util.js";
+import { fetchText, readArticle, sentences, mapLimit, credibilityOf, domainOf, clip, sleep } from "./util.js";
+import { cached, cacheMGet, cacheMSet, hashKey } from "./cache.js";
+import { findCachedVerdict, saveVerdict } from "./checkcache.js";
+
+// Cache lifetimes (seconds). Search results go stale fast; an article's text and a sentence's NLI score don't.
+const TTL = { search: 10 * 60, article: 24 * 3600, resolve: 7 * 86400, nli: 30 * 86400 };
 
 const MAX_READ = 60;
 // Optional limits for slow machines: CHECK_BUDGET_MS makes a check work to a time budget (stop starting new
@@ -17,7 +22,9 @@ const SENTS_PER_ARTICLE = 7;
 export async function runCheck(input, region, days, rawEmit, opts = {}) {
   const t0 = Date.now();
   let lastStage = t0;
+  const recorded = []; // every event of this check, so the verdict cache can replay it
   const emit = (ev) => {
+    recorded.push(ev);
     if (ev.type === "stage") {
       const now = Date.now();
       if (ev.stage !== "plan") console.log(`  [${((now - t0) / 1000).toFixed(1)}s] previous stage took ${((now - lastStage) / 1000).toFixed(1)}s → ${ev.stage}`);
@@ -35,6 +42,12 @@ export async function runCheck(input, region, days, rawEmit, opts = {}) {
   emit({ type: "plan", plan });
   log(`Testing statement: “${plan.claim}” · topic: ${plan.topic}`);
   log(`Search queries: ${plan.queries.map((q) => `“${q}”`).join(", ")}`);
+
+  // 1b. Asked recently (same keywords or a close paraphrase)? Replay that check instead of crawling again.
+  if (!opts.fresh && !opts.noCache) {
+    const hit = await findCachedVerdict(plan, region, days);
+    if (hit) return replayCached(hit, plan, rawEmit);
+  }
 
   // 2. Crawl ---------------------------------------------------------------------
   emit({ type: "stage", stage: "crawl", label: `Crawling news, fact-checkers, Reddit & social (${days ? `past ${days} days` : "any time"})…` });
@@ -55,8 +68,11 @@ export async function runCheck(input, region, days, rawEmit, opts = {}) {
       const start = Date.now();
       emit({ type: "source", id: job.id, status: "running" });
       try {
+        // same search (same source, queries, region and window) in the last few minutes: reuse its results
+        const p = plan, srcKey = hashKey(job.id, region, days, JSON.stringify([p.queries, p.entities, p.keywords, p.hashtags, p.topic, job.id === "gfactcheck" ? p.claim : ""]));
+        const runIt = () => job.run({ log });
         const items = await Promise.race([
-          job.run({ log }),
+          opts.fresh || opts.noCache ? runIt() : cached("search", srcKey, TTL.search, runIt),
           new Promise((_, rej) => setTimeout(() => rej(new Error(`timed out after ${(job.timeout || 25000) / 1000}s`)), job.timeout || 25000)),
         ]);
         const fresh = (items || []).filter((i) => i && i.title && i.url);
@@ -129,7 +145,7 @@ export async function runCheck(input, region, days, rawEmit, opts = {}) {
     if (!it.needsResolve && SYNDICATORS.some((s) => domainOf(it.url).endsWith(s))) it.needsResolve = true;
     if (it.needsResolve) {
       emit({ type: "article", id: it.aid, status: "resolving" });
-      const r = await resolveArticle(it).catch(() => null);
+      const r = await cached("resolve", hashKey(it.url), TTL.resolve, () => resolveArticle(it).catch(() => null));
       if (!r) return emit({ type: "article", id: it.aid, status: "failed", msg: "couldn't locate original" });
       it.url = r.url;
       it.snippet ||= r.snippet;
@@ -144,8 +160,10 @@ export async function runCheck(input, region, days, rawEmit, opts = {}) {
     if (readUrls.has(it.url)) return emit({ type: "article", id: it.aid, status: "failed", msg: "duplicate" });
     readUrls.add(it.url);
     try {
-      const html = await fetchText(it.url, { timeout: 10000 });
-      const a = readArticle(html, it.url);
+      const a = await cached("article", hashKey(it.url), TTL.article, async () => {
+        const r = readArticle(await fetchText(it.url, { timeout: 10000 }), it.url);
+        return { text: r.text.slice(0, 40000), published: r.published, tweets: r.tweets };
+      }, { keep: (r) => r.text.length >= 400 });
       if (a.text.length < 400) return emit({ type: "article", id: it.aid, status: "failed", msg: "paywall / no text" });
       it.body = a.text.slice(0, 40000);
       it.read = true;
@@ -218,7 +236,17 @@ export async function runCheck(input, region, days, rawEmit, opts = {}) {
   emit({ type: "stage", stage: "judge", label: `Checking ${premises.length} sentences: does each support or contradict the claim?` });
   let scores;
   try {
-    scores = await nliClaim(premises.map((p) => p.text), plan.claim, (done, total) => emit({ type: "nli", done, total }));
+    // a sentence judged against the same statement before has the same score: only run the model on new ones
+    const nliModel = process.env.NLI_MODEL || DEFAULT_NLI; // scores from a different model are never mixed
+    const keys = premises.map((p) => hashKey(nliModel, plan.claim, p.text));
+    scores = opts.noCache ? keys.map(() => null) : await cacheMGet("nli", keys);
+    const todo = scores.map((s, i) => (s ? -1 : i)).filter((i) => i >= 0);
+    const reused = premises.length - todo.length;
+    if (reused) log(`${reused} of ${premises.length} sentences were judged in an earlier check (cached)`);
+    const fresh = await nliClaim(todo.map((i) => premises[i].text), plan.claim, (done) => emit({ type: "nli", done: reused + done, total: premises.length }));
+    todo.forEach((i, k) => (scores[i] = fresh[k]));
+    emit({ type: "nli", done: premises.length, total: premises.length });
+    if (!opts.noCache) await cacheMSet("nli", todo.map((i, k) => [keys[i], fresh[k]]), TTL.nli);
   } catch (e) {
     return emit({ type: "error", message: `The local reasoning model failed to load: ${e.message}` });
   }
@@ -387,6 +415,22 @@ export async function runCheck(input, region, days, rawEmit, opts = {}) {
     stats,
     ms: Date.now() - t0,
   });
+  emit({ type: "stage", stage: "done", label: "Done" });
+  if (!opts.noCache) await saveVerdict(plan, region, days, recorded.slice(2)); // skip the live "plan" stage + event
+}
+
+/** Replay a cached check's events quickly (about 2 s), so the page animates as if it were live. */
+async function replayCached({ entry, how, sim }, plan, emit) {
+  const ageMin = Math.max(1, Math.round((Date.now() - entry.at) / 60000));
+  const age = ageMin < 90 ? `${ageMin} min` : `${Math.round(ageMin / 60)} h`;
+  emit({ type: "log", msg: `Checked ${age} ago${how === "paraphrase" ? ` as “${entry.claim}” (${Math.round(sim * 100)}% same meaning)` : ""}: showing that result from the cache` });
+  const events = entry.events.filter((e) => e.type !== "stage" || e.stage !== "done");
+  const pause = Math.max(1, Math.min(25, 2000 / events.length));
+  for (let i = 0; i < events.length; i++) {
+    emit(events[i]);
+    if (i % 4 === 3) await sleep(pause * 4);
+  }
+  emit({ type: "cached", at: entry.at, how, claim: entry.claim, sim });
   emit({ type: "stage", stage: "done", label: "Done" });
 }
 

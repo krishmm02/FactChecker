@@ -308,3 +308,7 @@ main { max-width: 1320px; margin: 0 auto; padding: 0 24px 40px; }
 .srcs .src.people { border-color: color-mix(in srgb, var(--forum) 50%, transparent); }
 .split-warn { margin-top: 14px; padding: 12px 16px; border-radius: 14px; background: rgba(255,193,69,.08); border: 1px solid rgba(255,193,69,.35); color: #ffe3a3; font-size: 14px; line-height: 1.6; }
 .split-warn b { color: var(--mixed); }
+.cache-note { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; padding: 10px 16px; border-radius: 14px; background: rgba(120,160,255,.08); border: 1px solid rgba(120,160,255,.3); font-size: 14px; }
+.cache-note span { flex: 1; min-width: 200px; }
+.cache-note button { padding: 7px 14px; border-radius: 10px; border: 1px solid rgba(120,160,255,.5); background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.cache-note button:hover { background: rgba(120,160,255,.15); }

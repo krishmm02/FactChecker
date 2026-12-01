@@ -310,7 +310,9 @@ setInterval(() => {
   }
 }, 50);
 
-function start(q, region) {
+let lastQuery = null;
+function start(q, region, fresh = false) {
+  lastQuery = { q, region };
   es?.close();
   $("#hero").classList.add("hidden");
   $("#result").classList.add("hidden");
@@ -331,7 +333,7 @@ function start(q, region) {
   window.scrollTo({ top: 0 });
   radar.init();
   feed("SYSTEM", "Investigation started", { cls: "sys" });
-  es = new EventSource(`/api/check?q=${encodeURIComponent(q)}&region=${encodeURIComponent(region)}&days=${days}`);
+  es = new EventSource(`/api/check?q=${encodeURIComponent(q)}&region=${encodeURIComponent(region)}&days=${days}${fresh ? "&fresh=1" : ""}`);
   es.onmessage = (m) => handle(JSON.parse(m.data));
   es.onerror = () => (es.close(), $(".live").classList.add("off"));
 }
@@ -402,6 +404,17 @@ function handle(ev) {
       target = { ...ev.stats };
       renderResult(ev);
       break;
+    case "cached": {
+      const mins = Math.max(1, Math.round((Date.now() - ev.at) / 60000));
+      const ago = mins < 90 ? `${mins} min` : `${Math.round(mins / 60)} h`;
+      const box = document.createElement("div");
+      box.className = "cache-note";
+      box.innerHTML = `<span>⚡ Instant answer from a check done <b>${ago} ago</b>${ev.how === "paraphrase" ? ` for “${esc(ev.claim)}”` : ""}.</span><button type="button">Re-check live</button>`;
+      box.querySelector("button").onclick = () => lastQuery && start(lastQuery.q, lastQuery.region, true);
+      $("#result").prepend(box);
+      feed("CACHE", `Served from cache (checked ${ago} ago)`, { color: COLORS.accent, cls: "sys" });
+      break;
+    }
     case "error":
       $("#result").classList.remove("hidden");
       $("#result").innerHTML = `<div class="error-box">⚠ ${esc(ev.message)}</div>`;

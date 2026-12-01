@@ -7,6 +7,7 @@ import { warmupEmbeddings } from "./src/semantic.js";
 import { warmupNLI } from "./src/nli.js";
 import { hasGemini } from "./src/llm.js";
 import { REGIONS } from "./src/sources.js";
+import { initCache, cacheInfo } from "./src/cache.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
@@ -38,7 +39,7 @@ function release() {
 app.use(express.static(path.join(here, "public"), { maxAge: "1h" }));
 
 let modelsReady = false;
-app.get("/healthz", (_req, res) => res.status(modelsReady ? 200 : 503).json({ ok: modelsReady, running, queued: queue.length }));
+app.get("/healthz", async (_req, res) => res.status(modelsReady ? 200 : 503).json({ ok: modelsReady, running, queued: queue.length, cache: await cacheInfo() }));
 
 app.get("/api/status", (_req, res) => {
   const has = (...k) => k.every((x) => process.env[x]);
@@ -60,6 +61,7 @@ app.get("/api/check", async (req, res) => {
   const q = String(req.query.q || "").trim().slice(0, 500);
   const region = String(req.query.region || "US").toUpperCase();
   const days = Math.max(0, Math.min(3650, parseInt(req.query.days ?? "30", 10) || 0));
+  const fresh = req.query.fresh === "1"; // "Re-check live": skip the verdict and search caches
   if (q.length < 6) return res.status(400).json({ error: "Please describe the claim in a few more words." });
   const ip = req.ip;
   const now = Date.now();
@@ -89,7 +91,7 @@ data: {"type":"end"}
     await acquire((pos) => emit({ type: "log", msg: `Server busy: you are #${pos} in the queue…` }));
     acquired = true;
     if (closed) return;
-    await runCheck(q, region, days, emit);
+    await runCheck(q, region, days, emit, { fresh });
   } catch (e) {
     console.error(e);
     emit({ type: "error", message: e.message || "Something went wrong" });
@@ -104,6 +106,7 @@ data: {"type":"end"}
 
 const PORT = +process.env.PORT || 3000;
 const HOST = process.env.HOST || "0.0.0.0"; // set HOST=127.0.0.1 behind a reverse proxy
+await initCache();
 const server = app.listen(PORT, HOST, async () => {
   console.log(`\n  ▸ TruthRadar running at http://${HOST === "0.0.0.0" ? "localhost" : HOST}:${PORT}`);
   console.log("  ▸ Loading local AI models (first run downloads ~100 MB, then cached)…");

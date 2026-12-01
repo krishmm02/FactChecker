@@ -24,7 +24,8 @@ Requires Node.js 22.22 or newer. To put it online, see **[DEPLOY.md](DEPLOY.md)*
    - Arguments for and against the same point face off; a later, credible correction beats an earlier report.
    - People's total influence is capped, so a flood of comments can't decide the verdict alone.
    - The page shows the strongest arguments on each side and flags when news and public discussion disagree.
-7. **Optional:** with a free `GEMINI_API_KEY`, Gemini also judges the final debate and counts for half the score.
+7. **Cache.** With Redis (`REDIS_URL`), a claim asked again, in the same words or reworded, is answered from the earlier check in about 2 seconds (verdicts are kept 20 minutes for 24-hour checks up to 12 hours for "any time"). A different number, year, name or a negation always triggers a fresh check, and **Re-check live** forces one. Search results, article text and sentence scores are cached too, so even fresh checks on overlapping topics run faster.
+8. **Optional:** with a free `GEMINI_API_KEY`, Gemini also judges the final debate and counts for half the score.
 
 ## Sources
 | Source | Key? |

@@ -4,6 +4,7 @@ You end up with TruthRadar running 24/7 at `https://<your-name>.duckdns.org`, wi
 restarts and one-command updates. Cost: $0. Total time: about 30–45 minutes.
 
 What runs on the server:
+- **Redis** (local only) caching verdicts, searches, articles and sentence scores, so a repeated or reworded claim answers in about 2 seconds.
 - **Node.js 24** running the app as a background service (`truthradar`) that restarts itself if it crashes or the server reboots.
 - **Caddy** in front: it gets and renews the HTTPS certificate automatically, and passes the live progress of each check straight through.
 - The app only listens on `127.0.0.1`, so visitors can reach it only through Caddy.
@@ -120,7 +121,7 @@ curl -fsSL https://raw.githubusercontent.com/krishmm02/FactChecker/main/deploy/s
 bash setup.sh truthradar.duckdns.org
 ```
 
-It runs 8 steps and ends with **"TruthRadar is live at https://truthradar.duckdns.org"**. Open that link. 🎉
+It runs 9 steps and ends with **"TruthRadar is live at https://truthradar.duckdns.org"**. Open that link. 🎉
 
 ## Step 7: Add your API keys (2 min)
 
@@ -148,11 +149,12 @@ The keys stay on the server only; they're never in the GitHub repo.
 | Live logs (Ctrl+C to stop) | `sudo journalctl -u truthradar -f` |
 | Restart | `sudo systemctl restart truthradar` |
 | Change settings or keys | `sudo nano /etc/truthradar.env`, then restart |
-| Health check | `curl http://127.0.0.1:3000/healthz` |
+| Health check (also shows the cache) | `curl http://127.0.0.1:3000/healthz` |
+| Clear the cache | `redis-cli --scan --pattern 'tr:*' \| xargs -r redis-cli del` |
 
 **Settings** in `/etc/truthradar.env`: `MAX_CONCURRENT` (checks that run at once; the setup picks one less
 than your CPU count), `MAX_QUEUE` (waiting checks, default 20) and `PER_IP_HOUR` (checks per visitor per
-hour, default 15).
+hour, default 15) and `CACHE_TTL_SCALE` (how long verdicts are reused; 2 doubles it).
 
 ## Troubleshooting
 
