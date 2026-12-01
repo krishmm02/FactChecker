@@ -16,7 +16,7 @@ step() { printf '\n\033[1;36m==> %s\033[0m\n' "$*"; }
 fail() { printf '\n\033[1;31mERROR: %s\033[0m\n' "$*" >&2; exit 1; }
 
 [ "$(id -u)" -ne 0 ] || fail "Run this as the normal 'ubuntu' user (it uses sudo where needed), not as root."
-sudo -v
+sudo -n true 2>/dev/null || sudo -v   # cloud images have passwordless sudo; otherwise ask once
 
 step "1/9  System packages"
 sudo apt-get update -y
