@@ -392,17 +392,20 @@ async function bluesky(plan, days) {
   }));
 }
 
+// Wikimedia blocks scripts that pretend to be a browser (HTTP 429), so identify ourselves as a tool, as its policy asks.
+const WIKI_UA = "TruthRadar/1.0 (https://github.com/krishmm02/FactChecker; fact-checking tool)";
+const wikiApi = (params) => fetchJson(`https://en.wikipedia.org/w/api.php?format=json&formatversion=2&${params}`, { headers: { "User-Agent": WIKI_UA } });
+
 async function wikipedia(plan) {
-  const q = plan.entities[0] || plan.queries[0];
-  const s = await fetchJson(`https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(q)}&format=json&srlimit=2&origin=*`);
-  const titles = arr(s.query?.search).map((r) => r.title);
-  if (!titles.length) return [];
-  const e = await fetchJson(
-    `https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&origin=*&titles=${encodeURIComponent(titles.join("|"))}`
-  );
-  return Object.values(e.query?.pages || {}).map((p) => ({
+  // search both the main name and the claim's keywords: "Argentina" alone finds the country, not the 2018 final
+  const qs = [...new Set([plan.queries[0], plan.entities[0]].filter(Boolean))];
+  const found = await Promise.all(qs.map((q) => wikiApi(`action=query&list=search&srlimit=3&srsearch=${encodeURIComponent(q)}`).catch(() => null)));
+  const titles = [...new Set(found.flatMap((s) => arr(s?.query?.search).map((r) => r.title)))].slice(0, 4);
+  // the whole article, not just the intro: the pipeline keeps only the sentences that address the claim
+  const pages = await Promise.all(titles.map((t) => wikiApi(`action=query&prop=extracts&explaintext=1&exsectionformat=plain&redirects=1&titles=${encodeURIComponent(t)}`).catch(() => null)));
+  return pages.flatMap((e) => arr(e?.query?.pages)).filter((p) => p.extract).map((p) => ({
     title: p.title, url: `https://en.wikipedia.org/wiki/${encodeURIComponent(p.title.replace(/ /g, "_"))}`,
-    snippet: clip(p.extract || "", 1500), outlet: "Wikipedia", kind: "reference",
+    snippet: clip(p.extract, 1500), body: p.extract.slice(0, 60000), outlet: "Wikipedia", kind: "reference",
   }));
 }
 

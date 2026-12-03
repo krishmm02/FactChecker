@@ -138,7 +138,7 @@ export async function runCheck(input, region, days, rawEmit, opts = {}) {
   await mapLimit(candidates, 8, async (it) => {
     if (overBudget(0.5)) return emit({ type: "article", id: it.aid, status: "failed", msg: "skipped (time limit)" });
     if (it.kind === "reference") {
-      it.body = it.snippet;
+      it.body ||= it.snippet;
       it.read = true;
       return emit({ type: "article", id: it.aid, status: "read", words: it.body.split(/\s+/).length });
     }
