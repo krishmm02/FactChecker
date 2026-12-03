@@ -45,30 +45,32 @@ Put keys in a `.env` file locally (see `.env.example`), or in `/etc/truthradar.e
 ## Accuracy
 Measured on a **held-out set of 100 claims** (50 true, 50 false; 8 topics; real events, "near-miss" variants
 with the wrong year/person/winner, and popular myths). The method was tuned on a separate 32-claim dev set and
-frozen before the test set was run. Full report with 95% confidence intervals, significance tests,
-calibration and ablations: **[eval/REPORT.md](eval/REPORT.md)**.
+frozen before the test set was run. The whole benchmark was crawled twice, independently. Full report with 95%
+confidence intervals, significance tests, calibration, ablations and a model-size comparison:
+**[eval/REPORT.md](eval/REPORT.md)**.
 
-| Held-out test (n = 100) | News-only (original) | Both-sides debate |
+| Held-out test (n = 100) | News-only baseline (run 1 / run 2) | Both-sides debate (run 1 / run 2) |
 |---|---|---|
-| Accuracy (abstain counts as wrong) | 70.0% | **74.0%** |
-| Accuracy when it commits to a verdict | 92.1% | **94.9%** |
-| Wrong-way verdicts | 6 | **4** |
-| Macro-F1 | 77.9% | **82.4%** |
-| ROC AUC of truth score | 96.1% | **96.8%** |
-| Myths | 35% | **60%** |
+| Accuracy (abstain counts as wrong) | 70% / 73% | **74% / 73%** |
+| Accuracy when it commits to a verdict | 92.1% / 90.1% | **94.9% / 93.6%** |
+| Wrong-way verdicts | 6 / 8 | **4 / 5** |
+| ROC AUC of truth score | 96.1% / 95.4% | **96.8% / 96.2%** |
+| Myths | 35% / 50% | **60% / 60%** |
 
-The gain is consistent but not statistically significant at n = 100 (McNemar p = 0.22). The most-confident
-half of verdicts is 98% accurate. The main weakness is near-miss claims (60%): the model treats "the same
-event" as "the same claim" and can miss a wrong year or winner.
+Across both runs the debate makes fewer wrong-way calls and ranks claims better, but its overall accuracy is
+not reliably higher than the baseline at n = 100. The main weakness is near-miss claims (60%): the model treats
+"the same event" as "the same claim". Bigger NLI models (DeBERTa-v3 base/large) make this worse (27% and 13%),
+so the small model stays. The "Chance it's true" figure on the site is calibrated on the dev set (calibration
+error on the test set 0.173 → 0.085).
 
 To re-measure (each crawl takes about a minute per claim; the saved runs are not kept in the repo):
 ```bash
 node eval/run.js --claims test-claims.json --out results-test    # crawl the 100 held-out claims
-node eval/run.js --claims claims.json --out results-debate        # crawl the 32 dev claims
-node eval/research.js --set "Held-out test=results-test:test-claims.json" --set "Dev (tuning)=results-debate:claims.json" --calibrate-on "Dev (tuning)"
+node eval/run.js --claims claims.json --out results-dev           # crawl the 32 dev claims
+node eval/research.js --set "Held-out test=results-test:test-claims.json" --set "Dev (tuning)=results-dev:claims.json" --calibrate-on "Dev (tuning)"
 ```
 `node eval/metrics.js --dir <results> [--debate]` gives a quick summary, and `node eval/renli.js <model> <tag>`
-re-judges saved sentences with a different NLI model.
+re-judges saved sentences with a different NLI model (`node eval/renli.js Xenova/nli-deberta-v3-base test-base results-test`).
 
 ## Limits
 - Paywalled and JavaScript-only pages can't be read. Their headline and snippet still count, at lower weight.

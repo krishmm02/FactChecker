@@ -580,7 +580,8 @@ function renderResult({ result: r, stats, ms }) {
       <div class="gauge-wrap">
         ${gaugeSVG()}
         <div class="verdict-pill">${v.label}</div>
-        <div class="conf">Confidence ${r.confidence}%<div class="bar"><i style="width:${r.confidence}%"></i></div></div>
+        <div class="conf" title="How much evidence was found and how one-sided it is (not the chance the claim is true)">Evidence strength ${r.confidence}%<div class="bar"><i style="width:${r.confidence}%"></i></div></div>
+        ${r.p_true != null ? `<div class="ptrue" title="Calibrated on a benchmark of known true and false claims: of claims that got this score, about this share were actually true.">Chance it's true: <b>${r.p_true <= 3 ? "under 3" : r.p_true >= 97 ? "over 97" : r.p_true}%</b></div>` : ""}
       </div>
       <div class="v-body">
         <div class="eyebrow">Statement tested</div>

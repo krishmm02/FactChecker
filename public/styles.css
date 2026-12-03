@@ -312,3 +312,5 @@ main { max-width: 1320px; margin: 0 auto; padding: 0 24px 40px; }
 .cache-note span { flex: 1; min-width: 200px; }
 .cache-note button { padding: 7px 14px; border-radius: 10px; border: 1px solid rgba(120,160,255,.5); background: transparent; color: inherit; font: inherit; cursor: pointer; }
 .cache-note button:hover { background: rgba(120,160,255,.15); }
+.ptrue { margin-top: 8px; font-size: 13px; color: var(--muted, #9aa6c4); cursor: help; }
+.ptrue b { color: var(--vc, inherit); }

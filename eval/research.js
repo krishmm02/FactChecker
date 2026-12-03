@@ -1,7 +1,7 @@
 // Research-grade evaluation report for TruthRadar.
 // Re-scores saved pipeline runs (eval/run.js output) under several methods/ablations and reports
 // accuracy, macro-F1, ROC AUC, Brier, ECE, AURC with 95% bootstrap CIs, paired tests, and breakdowns.
-//   node eval/research.js --set "Held-out test=results-test:test-claims.json" --set "Dev (tuning)=results-debate:claims.json" [--out REPORT.md]
+//   node eval/research.js --set "Held-out test=results-test:test-claims.json" --set "Dev (tuning)=results-dev:claims.json" [--out REPORT.md]
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";

@@ -5,6 +5,7 @@ import { nliClaim, claimLinks, DEFAULT_NLI } from "./nli.js";
 import { judgeUnit, ratingValue, ratingApplies } from "./verdict.js";
 import { hasGemini, explainWithGemini, judgeDebateWithGemini } from "./llm.js";
 import { debate } from "./debate.js";
+import { pTrue } from "./calibration.js";
 import { fetchText, readArticle, sentences, mapLimit, credibilityOf, domainOf, clip, sleep } from "./util.js";
 import { cached, cacheMGet, cacheMSet, hashKey } from "./cache.js";
 import { findCachedVerdict, saveVerdict } from "./checkcache.js";
@@ -390,6 +391,8 @@ export async function runCheck(input, region, days, rawEmit, opts = {}) {
       summary: summaryParts.join(" "),
       aiSummary,
       judge,
+      // calibrated from the local evidence score (the part that was benchmarked), not the Gemini blend
+      p_true: Math.round(100 * pTrue(d.truth_score)),
       debate: { arguments: d.arguments, nArguments: d.nArguments, exchanges: d.exchanges, voices: d.voices, local_truth: d.truth_score },
       counts,
       supporting,

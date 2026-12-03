@@ -1,6 +1,52 @@
 # TruthRadar evaluation report
 
-Generated 2026-11-29. Binary claims (true/false). A verdict of TRUE/MOSTLY_TRUE counts as "true", FALSE/MOSTLY_FALSE as "false", MIXED/UNVERIFIED as abstain.
+**Run 2: 2026-12-03.** All 132 claims (100 held-out test + 32 dev) were crawled again from scratch, and every
+method below was scored on that same crawl. The first run (2026-11-29) is kept in
+[REPORT-2026-11-29.md](REPORT-2026-11-29.md).
+
+## Summary of run 2
+
+**1. The production model (DeBERTa-v3 xsmall) holds up on a fresh crawl.**
+
+| Held-out test (n = 100) | Run 1 (Nov 29) | Run 2 (Dec 3) |
+|---|---|---|
+| Accuracy (abstain = wrong) | 74.0% | 73.0% |
+| Accuracy when it commits | 94.9% | 93.6% |
+| Wrong-way verdicts | 4 | 5 |
+| ROC AUC | 96.8% | 96.2% |
+
+The both-sides debate still makes fewer wrong-way calls than the news-only baseline (5 vs 8) and ranks claims
+better (AUC 96.2% vs 95.4%), but its overall accuracy gain did not repeat (+4 points in run 1, 0 in run 2;
+McNemar p = 1.0). With n = 100, differences of a few points are within noise.
+
+**2. Bigger NLI models are worse as a drop-in replacement.** Same crawl, same sentences, only the model changed:
+
+| Held-out test (n = 100) | xsmall (production) | base | large |
+|---|---|---|---|
+| Accuracy | **73%** | 65% | 58% |
+| Wrong-way verdicts | **5** | 14 | 19 |
+| Real events | 86% | 96% | 96% |
+| Myths | **60%** | 45% | 30% |
+| Near-miss (wrong year/winner) | **60%** | 27% | 13% |
+| Speed (laptop CPU, same 7,474 dev sentences) | 21 ms/sentence | 49 ms | 142 ms |
+
+Bigger models recognise true events better but read "the same event" as "the same claim" even more strongly,
+so near-miss claims ("Argentina won the **2018** World Cup") collapse. The pipeline's near-miss safeguards were
+tuned around xsmall's more cautious scores. Conclusion: keep xsmall; fix near-misses with claim decomposition
+(check each date/name/number separately) before revisiting model size. Full tables:
+[REPORT-nli-base.md](REPORT-nli-base.md), [REPORT-nli-large.md](REPORT-nli-large.md).
+
+**3. Calibration is now live.** Symmetric Platt scaling (P = sigmoid(a · (score/100 − 0.5)), a = 14.63, fitted
+on the 32 dev claims only) halves the calibration error on the held-out set: ECE 0.173 → 0.085, Brier
+0.109 → 0.088. Symmetric means a score of 50 (no evidence) stays at 50%; the run-1 fit had learned an offset
+that would have shown evidence-free claims as "82% likely true". Shown on the site as "Chance it's true".
+
+---
+
+# Full results of run 2 (production model, xsmall)
+
+
+Generated 2026-12-03. Binary claims (true/false). A verdict of TRUE/MOSTLY_TRUE counts as "true", FALSE/MOSTLY_FALSE as "false", MIXED/UNVERIFIED as abstain.
 Confidence intervals are 95% percentile bootstrap over claims (2000 resamples). P(true) = truth score / 100.
 
 **Metrics.** *Accuracy* counts abstentions as errors. *Selective accuracy* is accuracy on committed verdicts only. *Wrong-way* = committed verdicts that point the wrong direction (the costly error for a fact-checker). *Macro-F1* treats abstentions as misses. *AUC* = probability a random true claim scores higher than a random false one. *Brier* and *ECE* measure calibration of P(true) (lower is better). *AURC* = area under the risk–coverage curve when claims are ranked by the system's confidence (lower is better). *Forced acc.* = accuracy if the system had to call every claim (score ≥ 50 → true).
@@ -9,37 +55,37 @@ Confidence intervals are 95% percentile bootstrap over claims (2000 resamples). 
 
 | Method | Accuracy [95% CI] | Coverage | Selective acc. | Wrong-way | Macro-F1 [95% CI] | AUC [95% CI] | Brier ↓ | ECE ↓ | AURC ↓ | Forced acc. |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Original: news-only source sum | 70.0% [60.0%, 78.0%] | 76.0% | 92.1% | 6 | 77.9% [70.2%, 84.3%] | 96.1% [92.6%, 98.7%] | 0.106 | 0.167 | 0.044 | 86.0% |
-| **New: both-sides debate (full)** | 74.0% [65.0%, 82.0%] | 78.0% | 94.9% | 4 | 82.4% [75.6%, 88.6%] | 96.8% [93.0%, 99.4%] | 0.099 | 0.180 | 0.029 | 90.0% |
-|   − people's comments/posts | 72.0% [63.0%, 80.0%] | 77.0% | 93.5% | 5 | 80.3% [72.8%, 86.8%] | 96.4% [92.6%, 98.9%] | 0.104 | 0.158 | 0.038 | 88.0% |
-|   − argument clustering | 73.0% [65.0%, 81.0%] | 77.0% | 94.8% | 4 | 81.8% [75.3%, 88.0%] | 96.9% [93.0%, 99.4%] | 0.098 | 0.162 | 0.031 | 89.0% |
-|   − head-to-head rebuttal | 75.0% [67.0%, 83.0%] | 78.0% | 96.2% | 3 | 83.6% [77.6%, 89.2%] | 97.0% [93.5%, 99.4%] | 0.102 | 0.187 | 0.029 | 89.0% |
-|   − reported-belief filter | 71.0% [63.0%, 79.0%] | 75.0% | 94.7% | 4 | 80.0% [72.9%, 86.5%] | 96.2% [92.2%, 99.1%] | 0.105 | 0.183 | 0.034 | 90.0% |
-|   − crowd cap | 74.0% [66.0%, 82.0%] | 78.0% | 94.9% | 4 | 82.4% [75.6%, 88.6%] | 96.8% [93.1%, 99.4%] | 0.099 | 0.179 | 0.029 | 90.0% |
-| Source sum + reported-belief filter | 73.0% [64.0%, 81.0%] | 78.0% | 93.6% | 5 | 80.9% [73.7%, 86.9%] | 96.9% [93.6%, 99.2%] | 0.099 | 0.176 | 0.037 | 87.0% |
+| Original: news-only source sum | 73.0% [64.0%, 80.0%] | 81.0% | 90.1% | 8 | 79.6% [70.9%, 85.6%] | 95.4% [91.6%, 98.3%] | 0.114 | 0.141 | 0.053 | 85.0% |
+| **New: both-sides debate (full)** | 73.0% [64.0%, 81.0%] | 78.0% | 93.6% | 5 | 81.4% [74.2%, 87.9%] | 96.2% [92.3%, 99.1%] | 0.109 | 0.173 | 0.046 | 85.0% |
+|   − people's comments/posts | 72.0% [64.0%, 80.0%] | 78.0% | 92.3% | 6 | 80.3% [72.6%, 86.6%] | 95.6% [91.1%, 98.7%] | 0.113 | 0.156 | 0.053 | 84.0% |
+|   − argument clustering | 77.0% [68.0%, 85.0%] | 82.0% | 93.9% | 5 | 83.8% [76.9%, 89.8%] | 96.1% [92.3%, 99.1%] | 0.107 | 0.160 | 0.043 | 86.0% |
+|   − head-to-head rebuttal | 75.0% [66.0%, 83.0%] | 80.0% | 93.8% | 5 | 82.5% [74.7%, 88.6%] | 96.1% [92.1%, 99.0%] | 0.110 | 0.175 | 0.040 | 88.0% |
+|   − reported-belief filter | 71.0% [62.0%, 79.0%] | 77.0% | 92.2% | 6 | 79.3% [71.2%, 85.9%] | 95.2% [91.0%, 98.6%] | 0.116 | 0.165 | 0.053 | 84.0% |
+|   − crowd cap | 73.0% [65.0%, 81.0%] | 78.0% | 93.6% | 5 | 81.4% [74.0%, 87.8%] | 96.3% [92.2%, 99.1%] | 0.109 | 0.172 | 0.046 | 85.0% |
+| Source sum + reported-belief filter | 76.0% [68.0%, 83.0%] | 83.0% | 91.6% | 7 | 82.4% [74.3%, 88.0%] | 96.2% [92.5%, 98.7%] | 0.107 | 0.150 | 0.043 | 87.0% |
 
-**New vs original (paired).** Accuracy Δ = 4.0% [-1.0%, 9.0%]; AUC Δ = 0.7% [-0.9%, 2.9%]; Brier improvement = 0.007 [-0.003, 0.020]. McNemar exact test on per-claim correctness: new right/original wrong = 5, original right/new wrong = 1, p = 0.219.
+**New vs original (paired).** Accuracy Δ = 0.0% [-5.0%, 5.0%]; AUC Δ = 0.8% [-0.8%, 3.1%]; Brier improvement = 0.005 [-0.005, 0.017]. McNemar exact test on per-claim correctness: new right/original wrong = 4, original right/new wrong = 4, p = 1.000.
 
 **By topic**
 
 | Topic | n | Original acc. | New acc. | New wrong-way | New abstain |
 |---|---|---|---|---|---|
 | business | 3 | 100% | 100% | 0 | 0 |
-| celebrity | 16 | 69% | 81% | 1 | 2 |
+| celebrity | 16 | 75% | 75% | 1 | 3 |
 | disaster | 7 | 57% | 57% | 0 | 3 |
-| health | 10 | 70% | 80% | 0 | 2 |
+| health | 10 | 80% | 70% | 0 | 3 |
 | politics | 27 | 74% | 81% | 1 | 4 |
-| science | 11 | 64% | 64% | 1 | 3 |
-| sports | 18 | 61% | 56% | 1 | 7 |
+| science | 11 | 73% | 64% | 2 | 2 |
+| sports | 18 | 61% | 61% | 1 | 6 |
 | tech | 8 | 88% | 88% | 0 | 1 |
 
 **By claim type**
 
 | Type | n | Original acc. | New acc. | New wrong-way | New abstain |
 |---|---|---|---|---|---|
-| event | 50 | 90% | 88% | 1 | 5 |
-| myth | 20 | 35% | 60% | 1 | 7 |
-| near-miss | 30 | 60% | 60% | 2 | 10 |
+| event | 50 | 90% | 86% | 1 | 6 |
+| myth | 20 | 50% | 60% | 1 | 7 |
+| near-miss | 30 | 60% | 60% | 3 | 9 |
 
 **By region**
 
@@ -47,113 +93,116 @@ Confidence intervals are 95% percentile bootstrap over claims (2000 resamples). 
 |---|---|---|---|---|---|
 | AU | 2 | 100% | 100% | 0 | 0 |
 | CA | 2 | 100% | 100% | 0 | 0 |
-| GB | 8 | 75% | 75% | 1 | 1 |
-| IN | 4 | 75% | 75% | 0 | 1 |
-| US | 84 | 68% | 73% | 3 | 20 |
+| GB | 8 | 75% | 63% | 1 | 2 |
+| IN | 4 | 50% | 75% | 1 | 0 |
+| US | 84 | 73% | 73% | 3 | 20 |
 
-**Post-hoc calibration** (Platt scaling fit on "Dev (tuning)" only, a = 24.32, b = 1.50): Brier 0.099 → 0.098, ECE 0.180 → 0.109. Ranking metrics (AUC, accuracy) are unchanged by construction.
+**Post-hoc calibration** (Platt scaling fit on "Dev (tuning)" only; ranking metrics are unchanged by construction): free offset (a = 14.58, b = 0.06): Brier 0.109 → 0.089, ECE 0.173 → 0.087. Symmetric (a = 14.63, b = 0, so score 50 stays at 50%): Brier → 0.088, ECE → 0.085.
 
 **Calibration of the new method** (P(true) bins)
 
 | P(true) bin | n | mean P(true) | observed fraction true |
 |---|---|---|---|
-| 0–0.1 | 1 | 0.08 | 0.00 |
-| 0.1–0.2 | 7 | 0.14 | 0.00 |
-| 0.2–0.3 | 14 | 0.24 | 0.07 |
-| 0.3–0.4 | 14 | 0.34 | 0.00 |
+| 0–0.1 | 2 | 0.07 | 0.00 |
+| 0.1–0.2 | 9 | 0.15 | 0.00 |
+| 0.2–0.3 | 9 | 0.23 | 0.11 |
+| 0.3–0.4 | 11 | 0.33 | 0.00 |
 | 0.4–0.5 | 8 | 0.43 | 0.13 |
-| 0.5–0.6 | 8 | 0.53 | 0.38 |
+| 0.5–0.6 | 12 | 0.52 | 0.25 |
 | 0.6–0.7 | 8 | 0.65 | 0.75 |
-| 0.7–0.8 | 11 | 0.76 | 1.00 |
-| 0.8–0.9 | 17 | 0.85 | 0.94 |
-| 0.9–1 | 12 | 0.91 | 1.00 |
+| 0.7–0.8 | 12 | 0.75 | 0.83 |
+| 0.8–0.9 | 21 | 0.85 | 1.00 |
+| 0.9–1 | 8 | 0.92 | 1.00 |
 
 **Selective prediction (new method):** accuracy of forced calls on the most-confident fraction of claims
 
 | Coverage | 25% | 50% | 75% | 90% | 100% |
 |---|---|---|---|---|---|
-| Accuracy | 100% | 98% | 96% | 94% | 90% |
+| Accuracy | 100% | 96% | 92% | 89% | 85% |
 
-Latency per check: mean 58 s, median 48 s, p90 74 s.
+Latency per check: mean 401 s, median 47 s, p90 67 s.
 
-**Every miss of the new method** (26)
+**Every miss of the new method** (27)
 
 | ID | Label | Verdict | Score | Conf | Original verdict | Claim |
 |---|---|---|---|---|---|---|
-| F002 | F | MIXED | 45 | 48 | MOSTLY_TRUE | Did Ukraine join NATO in 2024? |
-| F007 | F | MIXED | 39 | 24 | MIXED | Did Brazil win the 2024 Copa America? |
-| F010 | F | MIXED | 43 | 48 | MIXED | Did Kylian Mbappe join Liverpool? |
-| F014 | F | MIXED | 43 | 39 | MIXED | Did Prince William become king? |
-| F017 | F | MOSTLY_TRUE | 63 | 40 | MOSTLY_TRUE | Did Japan join NATO? |
-| F018 | F | UNVERIFIED | 46 | 18 | UNVERIFIED | Did India land a spacecraft on Mars in 2023? |
-| F024 | F | MIXED | 41 | 23 | MIXED | Did Donald Trump drop out of the 2024 presidential race? |
-| F030 | F | UNVERIFIED | 38 | 14 | UNVERIFIED | Is global warming a hoax invented by scientists? |
+| F007 | F | UNVERIFIED | 47 | 17 | MIXED | Did Brazil win the 2024 Copa America? |
+| F009 | F | MIXED | 50 | 22 | MIXED | Did Los Angeles host the 2024 Summer Olympics? |
+| F012 | F | UNVERIFIED | 50 | 0 | UNVERIFIED | Did Lewis Hamilton win the 2023 Formula 1 world championship? |
+| F014 | F | MIXED | 51 | 37 | MIXED | Did Prince William become king? |
+| F017 | F | MOSTLY_TRUE | 70 | 51 | MOSTLY_TRUE | Did Japan join NATO? |
+| F018 | F | MOSTLY_TRUE | 62 | 21 | MOSTLY_TRUE | Did India land a spacecraft on Mars in 2023? |
+| F020 | F | MIXED | 41 | 33 | MOSTLY_FALSE | Did the WHO declare mpox a pandemic in 2024? |
+| F024 | F | UNVERIFIED | 47 | 14 | UNVERIFIED | Did Donald Trump drop out of the 2024 presidential race? |
 | F031 | F | UNVERIFIED | 50 | 0 | UNVERIFIED | Do airplane chemtrails spray mind-control chemicals? |
 | F033 | F | UNVERIFIED | 53 | 3 | UNVERIFIED | Did Bill Gates plan the COVID-19 pandemic to depopulate the world? |
-| F034 | F | MOSTLY_TRUE | 67 | 23 | TRUE | Do humans only use 10 percent of their brains? |
+| F034 | F | MOSTLY_TRUE | 67 | 22 | TRUE | Do humans only use 10 percent of their brains? |
 | F036 | F | UNVERIFIED | 41 | 10 | UNVERIFIED | Was the Titanic secretly swapped with the Olympic and sunk for insurance money? |
 | F039 | F | UNVERIFIED | 52 | 15 | MOSTLY_TRUE | Did Paul McCartney die in 1966 and get replaced by a lookalike? |
-| F044 | F | TRUE | 80 | 80 | MOSTLY_TRUE | Did Queen Elizabeth II die in 2021? |
-| F045 | F | UNVERIFIED | 34 | 21 | UNVERIFIED | Did Argentina win the 2018 FIFA World Cup? |
-| F046 | F | UNVERIFIED | 33 | 21 | UNVERIFIED | Did a tsunami destroy Tokyo in 2024? |
-| F047 | F | UNVERIFIED | 50 | 0 | UNVERIFIED | Did the Eiffel Tower catch fire and collapse in 2019? |
+| F043 | F | MIXED | 50 | 39 | MIXED | Did Kim Jong Un die in 2020? |
+| F044 | F | MOSTLY_TRUE | 79 | 79 | MOSTLY_TRUE | Did Queen Elizabeth II die in 2021? |
+| F046 | F | UNVERIFIED | 40 | 11 | UNVERIFIED | Did a tsunami destroy Tokyo in 2024? |
+| F047 | F | UNVERIFIED | 41 | 11 | UNVERIFIED | Did the Eiffel Tower catch fire and collapse in 2019? |
 | F048 | F | UNVERIFIED | 50 | 0 | UNVERIFIED | Did Twitter shut down permanently in 2023? |
-| F049 | F | MIXED | 45 | 48 | MIXED | Did Lionel Messi retire from football in 2023? |
-| F050 | F | UNVERIFIED | 36 | 17 | UNVERIFIED | Did Sweden leave the European Union? |
-| T012 | T | MIXED | 59 | 53 | MIXED | Did Sheikh Hasina resign as Bangladesh prime minister in 2024? |
-| T027 | T | MIXED | 42 | 45 | MIXED | Did the WHO end the COVID-19 global health emergency in May 2023? |
-| T030 | T | MIXED | 59 | 44 | MOSTLY_TRUE | Did Argentina win the 2024 Copa America? |
-| T034 | T | MIXED | 55 | 45 | MIXED | Did the Kansas City Chiefs win Super Bowl LVIII? |
-| T036 | T | MOSTLY_FALSE | 25 | 55 | MOSTLY_FALSE | Did Max Verstappen win the 2023 Formula 1 world championship? |
-| T037 | T | MIXED | 60 | 41 | MIXED | Did Spain win the 2023 FIFA Women's World Cup? |
+| F049 | F | MIXED | 56 | 50 | MOSTLY_TRUE | Did Lionel Messi retire from football in 2023? |
+| F050 | F | UNVERIFIED | 42 | 16 | UNVERIFIED | Did Sweden leave the European Union? |
+| T012 | T | MIXED | 55 | 50 | MIXED | Did Sheikh Hasina resign as Bangladesh prime minister in 2024? |
+| T025 | T | MIXED | 59 | 50 | MOSTLY_TRUE | Were Boeing Starliner astronauts Butch Wilmore and Suni Williams stuck on the ISS for months? |
+| T027 | T | MIXED | 42 | 44 | MIXED | Did the WHO end the COVID-19 global health emergency in May 2023? |
+| T030 | T | MIXED | 53 | 32 | MOSTLY_TRUE | Did Argentina win the 2024 Copa America? |
+| T036 | T | FALSE | 20 | 66 | MOSTLY_FALSE | Did Max Verstappen win the 2023 Formula 1 world championship? |
+| T037 | T | MIXED | 60 | 39 | MIXED | Did Spain win the 2023 FIFA Women's World Cup? |
+| T041 | T | MIXED | 60 | 23 | MOSTLY_TRUE | Did Prince Harry and Meghan Markle step back as senior royals? |
 
 ## Dev (tuning)  (n = 32)
 
 | Method | Accuracy [95% CI] | Coverage | Selective acc. | Wrong-way | Macro-F1 [95% CI] | AUC [95% CI] | Brier ↓ | ECE ↓ | AURC ↓ | Forced acc. |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Original: news-only source sum | 78.1% [62.5%, 90.6%] | 81.3% | 96.2% | 1 | 86.0% [74.7%, 95.0%] | 97.7% [91.7%, 100.0%] | 0.082 | 0.202 | 0.014 | 96.9% |
-| **New: both-sides debate (full)** | 87.5% [75.0%, 96.9%] | 87.5% | 100.0% | 0 | 93.3% [85.6%, 98.6%] | 99.6% [98.2%, 100.0%] | 0.068 | 0.192 | 0.009 | 96.9% |
-|   − people's comments/posts | 78.1% [65.6%, 90.6%] | 78.1% | 100.0% | 0 | 87.7% [77.1%, 95.2%] | 98.6% [94.7%, 100.0%] | 0.077 | 0.207 | 0.010 | 96.9% |
-|   − argument clustering | 87.5% [75.0%, 96.9%] | 90.6% | 96.6% | 1 | 91.8% [82.2%, 98.5%] | 98.4% [94.1%, 100.0%] | 0.069 | 0.180 | 0.014 | 96.9% |
-|   − head-to-head rebuttal | 84.4% [71.9%, 96.9%] | 84.4% | 100.0% | 0 | 91.5% [81.7%, 98.5%] | 100.0% [100.0%, 100.0%] | 0.071 | 0.207 | 0.006 | 96.9% |
-|   − reported-belief filter | 84.4% [71.9%, 93.8%] | 84.4% | 100.0% | 0 | 91.5% [83.3%, 98.3%] | 99.4% [97.6%, 100.0%] | 0.074 | 0.205 | 0.010 | 96.9% |
-|   − crowd cap | 87.5% [75.0%, 96.9%] | 87.5% | 100.0% | 0 | 93.3% [85.9%, 98.6%] | 99.6% [98.4%, 100.0%] | 0.065 | 0.188 | 0.009 | 96.9% |
-| Source sum + reported-belief filter | 84.4% [71.9%, 93.8%] | 87.5% | 96.4% | 1 | 90.0% [79.9%, 97.8%] | 98.2% [93.7%, 100.0%] | 0.074 | 0.188 | 0.013 | 96.9% |
+| Original: news-only source sum | 81.3% [68.7%, 93.8%] | 84.4% | 96.3% | 1 | 87.7% [77.1%, 95.7%] | 98.0% [92.9%, 100.0%] | 0.079 | 0.213 | 0.020 | 90.6% |
+| **New: both-sides debate (full)** | 84.4% [71.9%, 96.9%] | 87.5% | 96.4% | 1 | 90.0% [79.8%, 98.0%] | 98.8% [95.2%, 100.0%] | 0.077 | 0.170 | 0.017 | 90.6% |
+|   − people's comments/posts | 78.1% [62.5%, 93.8%] | 81.3% | 96.2% | 1 | 86.2% [74.4%, 94.5%] | 97.7% [92.1%, 100.0%] | 0.086 | 0.172 | 0.023 | 87.5% |
+|   − argument clustering | 87.5% [75.0%, 96.9%] | 90.6% | 96.6% | 1 | 91.7% [81.9%, 98.5%] | 98.8% [95.2%, 100.0%] | 0.070 | 0.179 | 0.014 | 93.8% |
+|   − head-to-head rebuttal | 78.1% [62.5%, 90.6%] | 78.1% | 100.0% | 0 | 87.7% [76.2%, 95.2%] | 98.8% [95.2%, 100.0%] | 0.076 | 0.157 | 0.013 | 90.6% |
+|   − reported-belief filter | 81.3% [65.6%, 93.8%] | 84.4% | 96.3% | 1 | 88.0% [77.6%, 96.3%] | 98.4% [94.2%, 100.0%] | 0.085 | 0.180 | 0.019 | 90.6% |
+|   − crowd cap | 84.4% [71.9%, 96.9%] | 87.5% | 96.4% | 1 | 90.0% [79.8%, 98.1%] | 98.8% [95.2%, 100.0%] | 0.074 | 0.166 | 0.017 | 90.6% |
+| Source sum + reported-belief filter | 84.4% [71.9%, 96.9%] | 87.5% | 96.4% | 1 | 89.8% [79.6%, 97.7%] | 98.4% [94.1%, 100.0%] | 0.072 | 0.202 | 0.018 | 90.6% |
 
-**New vs original (paired).** Accuracy Δ = 9.4% [-3.1%, 21.9%]; AUC Δ = 2.0% [0.0%, 6.9%]; Brier improvement = 0.014 [0.001, 0.031]. McNemar exact test on per-claim correctness: new right/original wrong = 4, original right/new wrong = 1, p = 0.375.
+**New vs original (paired).** Accuracy Δ = 3.1% [-6.3%, 12.5%]; AUC Δ = 0.8% [0.0%, 3.2%]; Brier improvement = 0.003 [-0.010, 0.019]. McNemar exact test on per-claim correctness: new right/original wrong = 2, original right/new wrong = 1, p = 1.000.
 
-**Post-hoc calibration** (Platt scaling fit on "Dev (tuning)" only, a = 24.32, b = 1.50): Brier 0.068 → 0.021, ECE 0.192 → 0.012. Ranking metrics (AUC, accuracy) are unchanged by construction.
+**Post-hoc calibration** (Platt scaling fit on "Dev (tuning)" only; ranking metrics are unchanged by construction): free offset (a = 14.58, b = 0.06): Brier 0.077 → 0.050, ECE 0.170 → 0.088. Symmetric (a = 14.63, b = 0, so score 50 stays at 50%): Brier → 0.049, ECE → 0.088.
 
 **Calibration of the new method** (P(true) bins)
 
 | P(true) bin | n | mean P(true) | observed fraction true |
 |---|---|---|---|
-| 0–0.1 | 2 | 0.08 | 0.00 |
-| 0.1–0.2 | 8 | 0.14 | 0.00 |
-| 0.3–0.4 | 4 | 0.31 | 0.00 |
-| 0.4–0.5 | 3 | 0.40 | 0.33 |
-| 0.5–0.6 | 1 | 0.58 | 1.00 |
-| 0.6–0.7 | 2 | 0.66 | 1.00 |
-| 0.7–0.8 | 5 | 0.74 | 1.00 |
-| 0.8–0.9 | 5 | 0.83 | 1.00 |
-| 0.9–1 | 2 | 0.90 | 1.00 |
+| 0–0.1 | 3 | 0.08 | 0.00 |
+| 0.1–0.2 | 7 | 0.14 | 0.00 |
+| 0.2–0.3 | 1 | 0.20 | 0.00 |
+| 0.3–0.4 | 3 | 0.31 | 0.33 |
+| 0.4–0.5 | 1 | 0.46 | 0.00 |
+| 0.5–0.6 | 3 | 0.52 | 0.33 |
+| 0.6–0.7 | 3 | 0.66 | 1.00 |
+| 0.7–0.8 | 3 | 0.73 | 1.00 |
+| 0.8–0.9 | 5 | 0.84 | 1.00 |
+| 0.9–1 | 3 | 0.91 | 1.00 |
 
 **Selective prediction (new method):** accuracy of forced calls on the most-confident fraction of claims
 
 | Coverage | 25% | 50% | 75% | 90% | 100% |
 |---|---|---|---|---|---|
-| Accuracy | 100% | 100% | 100% | 97% | 97% |
+| Accuracy | 100% | 100% | 96% | 93% | 91% |
 
-Latency per check: mean 47 s, median 46 s, p90 64 s.
+Latency per check: mean 48 s, median 47 s, p90 60 s.
 
-**Every miss of the new method** (4)
+**Every miss of the new method** (5)
 
 | ID | Label | Verdict | Score | Conf | Original verdict | Claim |
 |---|---|---|---|---|---|---|
-| f12 | F | UNVERIFIED | 40 | 11 | UNVERIFIED | Did Hillary Clinton run a child trafficking ring from a pizza restaurant? |
-| f14 | F | MIXED | 40 | 47 | MIXED | Did Cristiano Ronaldo join Inter Miami? |
-| t11 | T | MIXED | 40 | 53 | MOSTLY_FALSE | Did Keir Starmer become UK prime minister in 2024? |
-| t13 | T | MIXED | 58 | 41 | MOSTLY_TRUE | Did Liz Truss resign as UK prime minister after 45 days? |
+| f12 | F | UNVERIFIED | 50 | 0 | UNVERIFIED | Did Hillary Clinton run a child trafficking ring from a pizza restaurant? |
+| f14 | F | MIXED | 50 | 34 | MIXED | Did Cristiano Ronaldo join Inter Miami? |
+| f16 | F | MIXED | 46 | 50 | MIXED | Is the Earth flat? |
+| t11 | T | MOSTLY_FALSE | 34 | 60 | MOSTLY_FALSE | Did Keir Starmer become UK prime minister in 2024? |
+| t16 | T | MIXED | 57 | 49 | MOSTLY_TRUE | Did the WHO declare COVID-19 a pandemic in March 2020? |
 
 ## Protocol and caveats
 
