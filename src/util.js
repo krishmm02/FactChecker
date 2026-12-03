@@ -1,5 +1,11 @@
-import * as cheerio from "cheerio";
+import * as cheerio from "cheerio/slim"; // the full build pulls in its own HTTP client, which we never use
 import { JSDOM, VirtualConsole } from "jsdom";
+
+// jsdom (and cheerio's full build) install their own bundled copy of undici as Node's global fetch dispatcher
+// when imported. A bug in that copy crashed the whole process on some websites (assert(!this.paused) when a
+// server closes the connection mid-response). We only parse HTML with them, so give fetch() back to Node's
+// own built-in client: with the slot empty, Node installs its own client on the first fetch().
+for (const s of [Symbol.for("undici.globalDispatcher.1"), Symbol.for("undici.globalDispatcher.2")]) if (globalThis[s]) globalThis[s] = undefined;
 import { Readability } from "@mozilla/readability";
 
 export const UA =

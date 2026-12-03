@@ -154,9 +154,9 @@ P(`**Metrics.** *Accuracy* counts abstentions as errors. *Selective accuracy* is
 const scored = [];
 for (const set of sets) scored.push(await scoreSet(set));
 const calName = args.includes("--calibrate-on") ? args[args.indexOf("--calibrate-on") + 1] : null;
-let platt = null;
-if (calName) {
-  const cal = scored.find((s) => s.name === calName).byMethod.new;
+// The symmetric fit (b = 0) keeps "no evidence" (score 50) at P = 0.5; the free offset can learn the benchmark's
+// base rate instead, which would not transfer to real rumours.
+function fitPlatt(cal, fixB) {
   let a = 1, b = 0;
   for (let it = 0; it < 20000; it++) {
     let ga = 0, gb = 0;
@@ -166,9 +166,16 @@ if (calName) {
       gb += q - r.label;
     }
     a -= (0.5 * ga) / cal.length + 1e-3 * a * 0.01; // tiny L2 keeps a finite on separable data
-    b -= (0.5 * gb) / cal.length;
+    if (!fixB) b -= (0.5 * gb) / cal.length;
   }
-  platt = { a, b };
+  return { a, b };
+}
+let platt = null, plattSym = null;
+if (calName) {
+  const cal = scored.find((s) => s.name === calName).byMethod.new;
+  platt = fitPlatt(cal, false);
+  plattSym = fitPlatt(cal, true);
+  fs.writeFileSync(path.join(dir, "calibration.json"), JSON.stringify({ fittedOn: calName, n: cal.length, free: platt, symmetric: plattSym }, null, 2));
 }
 
 for (const s of scored) {
@@ -208,10 +215,10 @@ for (const s of scored) {
   }
 
   if (platt) {
-    const cal = b.map((r) => ({ ...r, p: 1 / (1 + Math.exp(-(platt.a * (r.p - 0.5) + platt.b))) }));
-    const m0 = metrics(b), m1 = metrics(cal);
+    const apply = (pl) => b.map((r) => ({ ...r, p: 1 / (1 + Math.exp(-(pl.a * (r.p - 0.5) + pl.b))) }));
+    const m0 = metrics(b), m1 = metrics(apply(platt)), m2 = metrics(apply(plattSym));
     P();
-    P(`**Post-hoc calibration** (Platt scaling fit on "${calName}" only, a = ${platt.a.toFixed(2)}, b = ${platt.b.toFixed(2)}): Brier ${num(m0.brier)} → ${num(m1.brier)}, ECE ${num(m0.ece)} → ${num(m1.ece)}. Ranking metrics (AUC, accuracy) are unchanged by construction.`);
+    P(`**Post-hoc calibration** (Platt scaling fit on "${calName}" only; ranking metrics are unchanged by construction): free offset (a = ${platt.a.toFixed(2)}, b = ${platt.b.toFixed(2)}): Brier ${num(m0.brier)} → ${num(m1.brier)}, ECE ${num(m0.ece)} → ${num(m1.ece)}. Symmetric (a = ${plattSym.a.toFixed(2)}, b = 0, so score 50 stays at 50%): Brier → ${num(m2.brier)}, ECE → ${num(m2.ece)}.`);
   }
 
   // reliability table

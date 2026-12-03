@@ -1,5 +1,5 @@
 // Re-judges the saved sentences with a different NLI model (no re-crawling) and writes eval/results-<tag>/.
-//   node eval/renli.js <hf-model-id> <tag>
+//   node eval/renli.js <hf-model-id> <tag> [source-results-dir, default results-baseline]   -> eval/results-<tag>/
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -7,9 +7,9 @@ import { nliClaim, claimLinks } from "../src/nli.js";
 import { toStatement } from "../src/claim.js";
 import { ratingValue, ratingApplies } from "../src/verdict.js";
 
-const [modelId, tag] = process.argv.slice(2);
+const [modelId, tag, srcDir = "results-baseline"] = process.argv.slice(2);
 const dir = path.dirname(fileURLToPath(import.meta.url));
-const src = path.join(dir, "results-baseline"), out = path.join(dir, `results-${tag}`);
+const src = path.join(dir, srcDir), out = path.join(dir, `results-${tag}`);
 fs.mkdirSync(out, { recursive: true });
 const t0 = Date.now();
 let n = 0;
