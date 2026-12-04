@@ -57,15 +57,18 @@ function fmtDate(iso) {
 }
 const year = (iso) => (/^\+?(\d{4})/.exec(iso || "") || [])[1];
 
+// "France men's national association football team" -> "France": how news (and claims) name a national team
+const short = (l = "") => l.replace(/\s+(men's |women's )?(national )?(association )?(football|soccer|cricket|rugby union|rugby league|basketball|ice hockey|handball|volleyball) team$/i, "");
+
 function render(r) {
   const tpl = PROPS[r.pid];
-  const v = r.valLabel || "";
+  const v = short(r.valLabel || "");
   if (!tpl || /^Q\d+$/.test(v) || (tpl.includes("{v}") && !v)) return null;
   const start = year(r.start), end = year(r.end), when1 = year(r.when);
   const past = Boolean(end);
   const when = start && end ? ` from ${start} to ${end}` : end ? ` until ${end}` : start ? ` since ${start}` : when1 ? ` in ${when1}` : "";
   return tpl
-    .replace("{s}", r.itemLabel).replace("{v}", v).replace("{date}", fmtDate(r.val))
+    .replace("{s}", short(r.itemLabel)).replace("{v}", v).replace("{date}", fmtDate(r.val))
     .replace("{is}", past ? "was" : "is").replace("{plays}", past ? "played" : "plays").replace("{when}", when)
     .replace(/^The The /, "The ") + ".";
 }

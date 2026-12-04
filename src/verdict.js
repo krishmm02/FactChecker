@@ -10,7 +10,7 @@ const relWc = (sim) => Math.max(0, Math.min(1, (sim - 0.42) / 0.3)); // stricter
  * -> { support, refute, stance, quote, quoteProb }
  */
 // Tunable knobs (measured with eval/metrics.js).
-export const TUNE = { denyless: 1, skipQuestions: true, fcRule: "weak", weakW: 0.5, fcArticleRule: true, supersede: true, reportedW: 0.6, details: true, otherYearKeep: 0.25 };
+export const TUNE = { denyless: 1, skipQuestions: true, fcRule: "weak", weakW: 0.5, fcArticleRule: true, supersede: true, reportedW: 0.6, details: true, otherYearKeep: 0.25, pubDate: true, questions2: true };
 // Reported belief is not assertion: "my father believes the Earth is flat", "conspiracy theorists claim X"
 // mention the claim without endorsing it, but a small NLI model reads them as support.
 const REPORTED = /\b(believes?|believed|believing|believers?|convinced|insists?|insisted|conspirac\w*|theorists?|myths?|hoax\w*|rumou?r\w*|allegedly|so-called|baseless|debunk\w*|misinformation|disinformation|false(ly)? claim\w*|why (do )?(people|some|they)|how to (help|talk|deal|respond)|bans? me)\b/i;
@@ -22,26 +22,43 @@ const DENY = /\b(not|no|never|none|false|fake|hoax|myth|debunk\w*|den(y|ies|ied)
  * Detail check on dates. A small NLI model treats "Argentina won the 2022 World Cup" as support for "Argentina won
  * the 2018 World Cup": same event type, different event. Support only counts if the sentence is about the claim's
  * year: one that names only other years, or (with no year) was published before the claim's year, keeps
- * TUNE.otherYearKeep of its support. Contradictions are already handled in nliClaim.
+ * TUNE.otherYearKeep of its support.
+ * Most news sentences name no year, so the article's date stands in where it is safe to:
+ *  - breaking-news wording ("died Thursday", "dies at 96", "today") is about the day it was published, so in an
+ *    article from 2022 it can't support "died in 2021";
+ *  - for a named edition ("the 2023 F1 championship"), a year-less contradiction in an article from a later year
+ *    is about some other season ("Antonelli became world champion"), so it keeps TUNE.otherYearKeep.
+ * (Contradictions that name another year are already discounted in nliClaim.)
  */
+const BREAKING = /\b(today|tonight|yesterday|this (morning|afternoon|evening|week)|(on )?(monday|tuesday|wednesday|thursday|friday|saturday|sunday)|has died|dies|dead at|passed away at)\b/i;
 export function checkDetails(sents, claim, date) {
   if (!TUNE.details || !claim) return sents;
   const { quals, eventYears } = claimParts(claim);
   const years = new Set([...eventYears, ...quals.flatMap((q) => q.years)]);
   if (!years.size) return sents;
   const first = Math.min(...[...years].map(Number));
+  const lastEdition = eventYears.length ? Math.max(...eventYears.map(Number)) : 0;
   const published = +(String(date || "").match(/\b(19|20)\d{2}\b/) || [])[0] || 0;
+  const k = TUNE.otherYearKeep;
   return sents.map((s) => {
     const sy = [...s.text.matchAll(/\b(19|20)\d{2}\b/g)].map((m) => m[0]);
-    const wrongYear = sy.length ? !sy.some((y) => years.has(y)) : published > 0 && published < first;
-    return wrongYear ? { ...s, entail: s.entail * TUNE.otherYearKeep, yearMismatch: true } : s;
+    if (sy.length) return sy.some((y) => years.has(y)) ? s : { ...s, entail: s.entail * k, yearMismatch: true };
+    if (!published) return s;
+    let { entail, contradict } = s;
+    if (published < first || (TUNE.pubDate && BREAKING.test(s.text) && !years.has(String(published)))) entail *= k;
+    if (TUNE.pubDate && lastEdition && published > lastEdition) contradict *= k;
+    return entail === s.entail && contradict === s.contradict ? s : { ...s, entail, contradict, yearMismatch: true };
   });
 }
+
+// Questions assert nothing, including headlines like "Why Do We Only Use 10 Percent of the Brain?." and "Fact or
+// Fiction: ...".
+const QUESTION = /\?["”’)]?\.?\s*$|^(fact or fiction|myth or (fact|truth|reality)|true or false|is it true|fact check)\b/i;
 
 export function judgeUnit(sents) {
   let sup = [], ref = [];
   for (const s of sents) {
-    if (TUNE.skipQuestions && /\?["”’)]?\s*$/.test(s.text)) continue; // questions assert nothing
+    if (TUNE.skipQuestions && (TUNE.questions2 ? QUESTION : /\?["”’)]?\s*$/).test(s.text)) continue;
     sup.push({ v: s.entail * relW(s.sim) * (REPORTED.test(s.text) ? TUNE.reportedW : 1), s });
     ref.push({ v: s.contradict * relWc(s.sim) * (DENY.test(s.text) ? 1 : TUNE.denyless), s });
   }
