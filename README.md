@@ -64,9 +64,17 @@ so the small model stays. The "Chance it's true" figure on the site is calibrate
 error on the test set 0.173 → 0.085).
 
 **Since run 2:** Wikipedia had been silently blocked (it contributed nothing to either crawl); it is fixed, and
-Wikidata facts plus a date check on supporting sentences were added. On the run-2 crawl this gives 78% accuracy
-(95.1% when committing, 4 wrong-way) with 5 claims fixed and none broken. These fixes were designed after
-seeing the test set's error types, so treat that as provisional until it is confirmed on unseen claims.
+Wikidata facts and date checks were added. Because those fixes were designed after seeing the test set, 60 fresh
+claims were written first and scored once with the code frozen:
+
+| Fresh unseen claims (n = 60) | Local model only | With the Gemini judge (live site) |
+|---|---|---|
+| Accuracy | 58.3% | **90.0%** |
+| Wrong-way verdicts | 7 | **2** |
+
+The local model alone is much weaker on unseen claims than the old test set suggested, mainly because old events
+get drowned out by newer news. The Gemini blend is strong, but Gemini also knows many facts from training; see
+the report for details and caveats.
 
 To re-measure (each crawl takes about a minute per claim; the saved runs are not kept in the repo):
 ```bash

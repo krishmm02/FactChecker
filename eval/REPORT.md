@@ -4,6 +4,48 @@
 method below was scored on that same crawl. The first run (2026-11-29) is kept in
 [REPORT-2026-11-29.md](REPORT-2026-11-29.md).
 
+## Update (2026-12-04): a fresh unseen test set, and the Gemini judge measured
+
+Every change since run 1 was designed after seeing the old test set's error types, so its numbers are optimistic.
+To get an honest number, 60 new claims (30 true, 30 false: 30 events, 20 near-misses, 10 myths) were written and
+committed before any further change ([fresh-claims.json](fresh-claims.json), commit 588ed09), crawled once, and
+the code was frozen ([frozen-config-fresh.md5](frozen-config-fresh.md5)) before their results were looked at.
+
+**Local model only (no LLM):**
+
+| Fresh claims (n = 60) | Before Dec 3 | + Wikidata/Wikipedia + date check | + publication-date rule + question filter |
+|---|---|---|---|
+| Accuracy (abstain = wrong) | 58.3% | 58.3% | 58.3% |
+| Accuracy when it commits | 77.8% | 79.5% | **83.3%** |
+| Wrong-way verdicts | 10 | 9 | **7** |
+| ROC AUC | 79.8% | 82.2% | **85.4%** |
+
+The changes make the system more careful (fewer confident mistakes, better ranking) but not right more often,
+and on unseen claims the local model is much weaker than the old test set suggested (58% vs 73-79%).
+The main new failure: **old events drowned out by newer news.** The benchmark is crawled in late 2026 with a
+10-year window, so "Alcaraz won Wimbledon in 2024" meets 2026 headlines ("Alcaraz withdraws from Wimbledon") and
+"Real Madrid won the 2024 Champions League" meets 2025 reports of their elimination. Wikidata had the right
+answer for the latter but was outvoted. Myths with little debunking coverage stay undecided.
+
+**With the Gemini debate judge (as deployed: half local score, half Gemini's verdict on the top arguments):**
+
+| | Local only | Gemini alone | Blend (live site) |
+|---|---|---|---|
+| Fresh, n = 60: accuracy | 58.3% | 91.7% | **90.0%** |
+| Fresh: wrong-way | 7 | 3 | **2** |
+| Old test, n = 100: accuracy | 79.0% | 96.0% | **98.0%** |
+| Old test: wrong-way | 4 | 0 | **0** |
+| Dev, n = 32: accuracy | 84.4% | 96.9% | **96.9%** |
+
+(Gemini 3.8 Flash, free tier; 2-4 claims per set got no answer when the daily quota ran out and fall back to the
+local score.) Caveat: Gemini already knows many of these facts from its training, so this measures the judge as
+deployed, not only how well it reads the arguments. A closed-book run (Gemini with no evidence) is needed to
+separate the two. When the free quota runs out, the site silently falls back to the local score.
+
+**Calibration:** on the fresh claims "Chance it's true" is overconfident on the false side (claims shown as ~5%
+likely were true 20% of the time; ECE 0.133 vs 0.069 on the old test). Refitting on all 192 claims did not help
+on average across held-out sets (leave-one-set-out ECE ~0.100 vs ~0.095), so the fit was left unchanged.
+
 ## Update (2026-12-03, later): reference facts and a date check
 
 Two changes, measured on the run-2 crawl without re-crawling the news (`eval/addrefs.js` fetches the reference
