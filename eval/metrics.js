@@ -4,7 +4,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { judgeUnit, scoreVerdict, ratingApplies, ratingValue, TUNE } from "../src/verdict.js";
+import { toStatement } from "../src/claim.js";
+import { judgeUnit, checkDetails, scoreVerdict, ratingApplies, ratingValue, TUNE } from "../src/verdict.js";
 import { debate, DEBATE } from "../src/debate.js";
 if (process.env.TUNE) Object.assign(TUNE, JSON.parse(process.env.TUNE));
 if (process.env.DEBATE) Object.assign(DEBATE, JSON.parse(process.env.DEBATE));
@@ -58,7 +59,7 @@ const errors = [];
 for (const run of runs) {
   const units = run.units.map((u) => {
     if (u.fcLink) u = { ...u, fcValue: ratingValue(u.rating), fcDirection: ratingApplies(ratingValue(u.rating), u.fcLink) };
-    return u.allSents ? { ...u, ...judgeUnit(u.allSents) } : u;
+    return u.allSents ? { ...u, ...judgeUnit(checkDetails(u.allSents, toStatement(run.claim), u.date)) } : u;
   });
   const v = useDebate ? await debate(units, { vecCache }) : scoreVerdict(units);
   const pred = v.verdict === "TRUE" || v.verdict === "MOSTLY_TRUE" ? true : v.verdict === "FALSE" || v.verdict === "MOSTLY_FALSE" ? false : null;

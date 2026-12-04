@@ -1,5 +1,6 @@
 import { XMLParser } from "fast-xml-parser";
-import { fetchText, fetchJson, stripHtml, clip, domainOf, HttpError, sleep, toDate } from "./util.js";
+import { fetchText, fetchJson, stripHtml, clip, domainOf, HttpError, sleep, toDate, WIKI_UA } from "./util.js";
+import { wikidataFacts } from "./wikidata.js";
 import { tokenize } from "./semantic.js";
 import { subredditsFor } from "./claim.js";
 
@@ -392,8 +393,6 @@ async function bluesky(plan, days) {
   }));
 }
 
-// Wikimedia blocks scripts that pretend to be a browser (HTTP 429), so identify ourselves as a tool, as its policy asks.
-const WIKI_UA = "TruthRadar/1.0 (https://github.com/krishmm02/FactChecker; fact-checking tool)";
 const wikiApi = (params) => fetchJson(`https://en.wikipedia.org/w/api.php?format=json&formatversion=2&${params}`, { headers: { "User-Agent": WIKI_UA } });
 
 async function wikipedia(plan) {
@@ -438,7 +437,8 @@ export function buildSources(plan, region, days) {
     { id: "mastodon", name: "Mastodon", group: "social", run: () => mastodon(plan) },
     { id: "bluesky", name: "Bluesky", group: "social", needs: ["BSKY_HANDLE", "BSKY_APP_PASSWORD"], run: () => bluesky(plan, days) },
     { id: "x", name: "X posts", group: "social", label: "tweets embedded in news articles", passive: true, run: async () => [] },
-    { id: "wiki", name: "Wikipedia", group: "reference", run: () => wikipedia(plan) }
+    { id: "wiki", name: "Wikipedia", group: "reference", run: () => wikipedia(plan) },
+    { id: "wikidata", name: "Wikidata", group: "reference", label: "structured facts: winners, dates, office holders", run: () => wikidataFacts(plan) }
   );
   return jobs;
 }

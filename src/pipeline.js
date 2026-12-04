@@ -2,7 +2,7 @@ import { buildSources, withinWindow, resolveArticle, SYNDICATORS } from "./sourc
 import { buildPlan } from "./claim.js";
 import { relevance, tokenize, semanticMode } from "./semantic.js";
 import { nliClaim, claimLinks, DEFAULT_NLI } from "./nli.js";
-import { judgeUnit, ratingValue, ratingApplies } from "./verdict.js";
+import { judgeUnit, checkDetails, ratingValue, ratingApplies } from "./verdict.js";
 import { hasGemini, explainWithGemini, judgeDebateWithGemini } from "./llm.js";
 import { debate } from "./debate.js";
 import { pTrue } from "./calibration.js";
@@ -269,8 +269,8 @@ export async function runCheck(input, region, days, rawEmit, opts = {}) {
   const judged = units
     .filter((u) => u.sents.length || u.item.fcDirection)
     .map((u) => {
-      const j = judgeUnit(u.sents);
       const it = u.item;
+      const j = judgeUnit(checkDetails(u.sents, plan.claim, it.date));
       return {
         ...j,
         read: u.read,

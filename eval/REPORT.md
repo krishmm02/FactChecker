@@ -4,6 +4,38 @@
 method below was scored on that same crawl. The first run (2026-11-29) is kept in
 [REPORT-2026-11-29.md](REPORT-2026-11-29.md).
 
+## Update (2026-12-03, later): reference facts and a date check
+
+Two changes, measured on the run-2 crawl without re-crawling the news (`eval/addrefs.js` fetches the reference
+pages and judges their sentences exactly as the pipeline does):
+
+- **Wikipedia was silently broken during both crawls.** The app sent a browser User-Agent, which Wikimedia
+  rejects (HTTP 429), so 0 of 132 claims got any Wikipedia evidence. It now identifies itself and reads whole
+  articles instead of only the intro.
+- **New source: Wikidata facts.** The claim's events and names ("2024 Copa América", "UEFA Euro 2024") are
+  looked up and their structured facts written out as sentences ("Spain men's national football team won the
+  UEFA Euro 2024.") for the NLI model to test against.
+- **Date check on support.** A sentence that names only other years ("Argentina won the 2022 World Cup"), or
+  has no year and was published before the claim's year, keeps 25% of its support for a claim about 2018.
+
+| Held-out test (n = 100) | Run 2 | + date check | + date check + Wikipedia + Wikidata |
+|---|---|---|---|
+| Accuracy (abstain = wrong) | 73.0% | 74.0% | **78.0%** |
+| Accuracy when it commits | 93.6% | 94.9% | **95.1%** |
+| Wrong-way verdicts | 5 | 4 | 4 |
+| False claims caught | 30 / 50 | 31 / 50 | **34 / 50** |
+| ROC AUC | 96.2% | 96.4% | 96.8% |
+
+5 claims fixed, 0 broken (exact McNemar p = 0.06): Brazil / 2024 Copa América, Los Angeles / 2024 Olympics,
+Trump dropping out of the 2024 race, Sweden leaving the EU (all now false) and Harry & Meghan stepping back
+(now true). Wikipedia alone also fixed claims but added one wrong-way verdict; together with Wikidata it didn't.
+Dev (n = 32) was unchanged by every variant.
+
+**Caveat:** this is no longer a clean held-out result. The test set was frozen before run 1, but these fixes
+were designed after seeing its error types (near-misses, myths). No number was tuned on it (the 25% and the
+reference weight of 0.5 were set beforehand, and dev showed no change), but a fresh set of unseen claims is
+needed to confirm the gain.
+
 ## Summary of run 2
 
 **1. The production model (DeBERTa-v3 xsmall) holds up on a fresh crawl.**

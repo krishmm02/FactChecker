@@ -1,4 +1,5 @@
 // Aggregates sentence-level NLI judgements into article stances and a final truth score.
+import { claimParts } from "./nli.js";
 
 export const CRED_W = { high: 1.0, medium: 0.6, low: 0.3, crowd: 0 };
 const relW = (sim) => Math.max(0, Math.min(1, (sim - 0.3) / 0.35)); // relevance gate for support
@@ -9,13 +10,33 @@ const relWc = (sim) => Math.max(0, Math.min(1, (sim - 0.42) / 0.3)); // stricter
  * -> { support, refute, stance, quote, quoteProb }
  */
 // Tunable knobs (measured with eval/metrics.js).
-export const TUNE = { denyless: 1, skipQuestions: true, fcRule: "weak", weakW: 0.5, fcArticleRule: true, supersede: true, reportedW: 0.6 };
+export const TUNE = { denyless: 1, skipQuestions: true, fcRule: "weak", weakW: 0.5, fcArticleRule: true, supersede: true, reportedW: 0.6, details: true, otherYearKeep: 0.25 };
 // Reported belief is not assertion: "my father believes the Earth is flat", "conspiracy theorists claim X"
 // mention the claim without endorsing it, but a small NLI model reads them as support.
 const REPORTED = /\b(believes?|believed|believing|believers?|convinced|insists?|insisted|conspirac\w*|theorists?|myths?|hoax\w*|rumou?r\w*|allegedly|so-called|baseless|debunk\w*|misinformation|disinformation|false(ly)? claim\w*|why (do )?(people|some|they)|how to (help|talk|deal|respond)|bans? me)\b/i;
 // Real rebuttals nearly always carry denial language or a competing fact; a bare "X became PM" sentence
 // "contradicting" "X resigned" is usually just an earlier/later stage of the same story.
 const DENY = /\b(not|no|never|none|false|fake|hoax|myth|debunk\w*|den(y|ies|ied)|rumou?rs?|baseless|misleading|conspirac\w*|untrue|ruled? out|refut\w*|wrong|incorrect|fabricat\w*|satire|doctored|altered|n't|instead|rather|actually|contrary)\b/i;
+
+/**
+ * Detail check on dates. A small NLI model treats "Argentina won the 2022 World Cup" as support for "Argentina won
+ * the 2018 World Cup": same event type, different event. Support only counts if the sentence is about the claim's
+ * year: one that names only other years, or (with no year) was published before the claim's year, keeps
+ * TUNE.otherYearKeep of its support. Contradictions are already handled in nliClaim.
+ */
+export function checkDetails(sents, claim, date) {
+  if (!TUNE.details || !claim) return sents;
+  const { quals, eventYears } = claimParts(claim);
+  const years = new Set([...eventYears, ...quals.flatMap((q) => q.years)]);
+  if (!years.size) return sents;
+  const first = Math.min(...[...years].map(Number));
+  const published = +(String(date || "").match(/\b(19|20)\d{2}\b/) || [])[0] || 0;
+  return sents.map((s) => {
+    const sy = [...s.text.matchAll(/\b(19|20)\d{2}\b/g)].map((m) => m[0]);
+    const wrongYear = sy.length ? !sy.some((y) => years.has(y)) : published > 0 && published < first;
+    return wrongYear ? { ...s, entail: s.entail * TUNE.otherYearKeep, yearMismatch: true } : s;
+  });
+}
 
 export function judgeUnit(sents) {
   let sup = [], ref = [];

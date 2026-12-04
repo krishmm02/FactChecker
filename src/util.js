@@ -11,6 +11,9 @@ import { Readability } from "@mozilla/readability";
 export const UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
 
+// Wikimedia blocks scripts that pretend to be a browser (HTTP 429), so identify ourselves as a tool, as its policy asks.
+export const WIKI_UA = "TruthRadar/1.0 (https://github.com/krishmm02/FactChecker; fact-checking tool)";
+
 export class HttpError extends Error {
   constructor(status, url) {
     super(`HTTP ${status}`);
@@ -169,7 +172,7 @@ const HIGH = [
   "politico.com", "pbs.org", "altnews.in", "boomlive.in", "theverge.com", "variety.com",
   "hollywoodreporter.com", "deadline.com", "cnbc.com", "france24.com", "dw.com", "abc.net.au",
   "cbc.ca", "hindustantimes.com", "timesofindia.indiatimes.com", "ndtv.com", "scmp.com",
-  "wikipedia.org", "nasa.gov", "who.int", "gov.uk", "leadstories.com", "news.sky.com", "sky.com",
+  "wikipedia.org", "wikidata.org", "nasa.gov", "who.int", "gov.uk", "leadstories.com", "news.sky.com", "sky.com",
   "independent.co.uk", "telegraph.co.uk", "theatlantic.com", "newsweek.com", "forbes.com",
   "livemint.com", "business-standard.com", "thequint.com", "scroll.in", "theprint.in", "smh.com.au",
 ];

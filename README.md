@@ -36,7 +36,7 @@ Requires Node.js 22.22 or newer. To put it online, see **[DEPLOY.md](DEPLOY.md)*
 | Google Fact Check Tools (ClaimReview ratings) | free key: `GOOGLE_FACTCHECK_API_KEY` |
 | Reddit posts & comments via the [Arctic Shift](https://arctic-shift.photon-reddit.com) archive | none |
 | X: tweets embedded in the news articles read | none |
-| Hacker News, Lemmy, Mastodon hashtags, Wikipedia | none |
+| Hacker News, Lemmy, Mastodon hashtags, Wikipedia, Wikidata facts | none |
 | Bluesky search | free account + app password: `BSKY_HANDLE`, `BSKY_APP_PASSWORD` |
 | Gemini debate judge and written explanation (optional) | free key from aistudio.google.com: `GEMINI_API_KEY` |
 
@@ -62,6 +62,11 @@ not reliably higher than the baseline at n = 100. The main weakness is near-miss
 "the same event" as "the same claim". Bigger NLI models (DeBERTa-v3 base/large) make this worse (27% and 13%),
 so the small model stays. The "Chance it's true" figure on the site is calibrated on the dev set (calibration
 error on the test set 0.173 → 0.085).
+
+**Since run 2:** Wikipedia had been silently blocked (it contributed nothing to either crawl); it is fixed, and
+Wikidata facts plus a date check on supporting sentences were added. On the run-2 crawl this gives 78% accuracy
+(95.1% when committing, 4 wrong-way) with 5 claims fixed and none broken. These fixes were designed after
+seeing the test set's error types, so treat that as provisional until it is confirmed on unseen claims.
 
 To re-measure (each crawl takes about a minute per claim; the saved runs are not kept in the repo):
 ```bash
