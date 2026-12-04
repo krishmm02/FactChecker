@@ -6,6 +6,19 @@ import { JSDOM, VirtualConsole } from "jsdom";
 // server closes the connection mid-response). We only parse HTML with them, so give fetch() back to Node's
 // own built-in client: with the slot empty, Node installs its own client on the first fetch().
 for (const s of [Symbol.for("undici.globalDispatcher.1"), Symbol.for("undici.globalDispatcher.2")]) if (globalThis[s]) globalThis[s] = undefined;
+// Node's built-in client has the same bug (seen on Node 24.19): when a server hangs up while a response is
+// paused, it throws assert(!this.paused) from a socket event, outside any request's promise, which would kill
+// the process and every check in it. That connection is finished anyway (its request fails or times out on its
+// own), so this one error is logged and skipped. Anything else still crashes as usual.
+const isUndiciPauseBug = (e) => e?.code === "ERR_ASSERTION" && /undici/.test(e.stack || "") && /paused/.test(`${e.message} ${e.stack}`);
+if (!globalThis.__truthradarUndiciGuard) {
+  globalThis.__truthradarUndiciGuard = true;
+  process.on("uncaughtException", (e, origin) => {
+    if (isUndiciPauseBug(e)) return console.warn("[http] ignored a known Node HTTP client bug (server hung up mid-response)");
+    console.error(origin === "unhandledRejection" ? "Unhandled rejection:" : "Uncaught exception:", e);
+    process.exit(1);
+  });
+}
 import { Readability } from "@mozilla/readability";
 
 export const UA =
@@ -13,6 +26,18 @@ export const UA =
 
 // Wikimedia blocks scripts that pretend to be a browser (HTTP 429), so identify ourselves as a tool, as its policy asks.
 export const WIKI_UA = "TruthRadar/1.0 (https://github.com/krishmm02/FactChecker; fact-checking tool)";
+
+/** Wikimedia API call with its required User-Agent; when it is throttling (429/5xx) or slow, wait and try again. */
+export async function wikiJson(url, opts = {}) {
+  for (let i = 0; ; i++) {
+    try {
+      return await fetchJson(url, { ...opts, headers: { "User-Agent": WIKI_UA, ...(opts.headers || {}) } });
+    } catch (e) {
+      if (i >= 2 || (e.status && e.status !== 429 && e.status < 500)) throw e;
+      await new Promise((r) => setTimeout(r, 1500 * (i + 1)));
+    }
+  }
+}
 
 export class HttpError extends Error {
   constructor(status, url) {

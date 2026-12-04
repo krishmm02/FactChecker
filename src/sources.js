@@ -1,6 +1,6 @@
 import { XMLParser } from "fast-xml-parser";
-import { fetchText, fetchJson, stripHtml, clip, domainOf, HttpError, sleep, toDate, WIKI_UA } from "./util.js";
-import { wikidataFacts } from "./wikidata.js";
+import { fetchText, fetchJson, stripHtml, clip, domainOf, HttpError, sleep, toDate, wikiJson } from "./util.js";
+import { wikidataFacts, lookupSpans } from "./wikidata.js";
 import { tokenize } from "./semantic.js";
 import { subredditsFor } from "./claim.js";
 
@@ -393,13 +393,13 @@ async function bluesky(plan, days) {
   }));
 }
 
-const wikiApi = (params) => fetchJson(`https://en.wikipedia.org/w/api.php?format=json&formatversion=2&${params}`, { headers: { "User-Agent": WIKI_UA } });
+const wikiApi = (params) => wikiJson(`https://en.wikipedia.org/w/api.php?format=json&formatversion=2&${params}`);
 
 async function wikipedia(plan) {
-  // search both the main name and the claim's keywords: "Argentina" alone finds the country, not the 2018 final
-  const qs = [...new Set([plan.queries[0], plan.entities[0]].filter(Boolean))];
+  // the event's own page ("2018 FIFA World Cup") first, then the claim's keywords and the main name
+  const qs = [...new Set([...lookupSpans(plan.claim, []), plan.queries[0], plan.entities[0]].filter(Boolean))].slice(0, 4);
   const found = await Promise.all(qs.map((q) => wikiApi(`action=query&list=search&srlimit=3&srsearch=${encodeURIComponent(q)}`).catch(() => null)));
-  const titles = [...new Set(found.flatMap((s) => arr(s?.query?.search).map((r) => r.title)))].slice(0, 4);
+  const titles = [...new Set(found.flatMap((s) => arr(s?.query?.search).slice(0, 2).map((r) => r.title)))].slice(0, 5);
   // the whole article, not just the intro: the pipeline keeps only the sentences that address the claim
   const pages = await Promise.all(titles.map((t) => wikiApi(`action=query&prop=extracts&explaintext=1&exsectionformat=plain&redirects=1&titles=${encodeURIComponent(t)}`).catch(() => null)));
   return pages.flatMap((e) => arr(e?.query?.pages)).filter((p) => p.extract).map((p) => ({

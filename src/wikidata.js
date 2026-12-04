@@ -2,7 +2,7 @@
 // News and Wikipedia prose say "Argentina won the World Cup" without always saying which one; Wikidata says
 // "UEFA Euro 2024 - winner: Spain" and "2018 FIFA World Cup - winner: France", which is exactly what a near-miss
 // claim ("Did France win Euro 2024?", "Did Argentina win the 2018 World Cup?") gets wrong.
-import { fetchJson, WIKI_UA } from "./util.js";
+import { wikiJson } from "./util.js";
 
 const STOP = new Set("did does do is are was were has have had will would can could should the a an to in on at of for from with by during after before into over about that this and or as win won beat lose lost join joined leave left become became die died buy bought host hosted land landed declare declared resign resigned step down really".split(" "));
 const isNum = (w) => /^\d[\d,.]*s?$|^[IVXLC]{2,}$/.test(w);
@@ -77,19 +77,19 @@ async function sparql(ids) {
     ?item ?p ?st . ?st ?ps ?val . ?st wikibase:rank ?rank . FILTER(?rank != wikibase:DeprecatedRank)
     OPTIONAL { ?st pq:P580 ?start } OPTIONAL { ?st pq:P582 ?end } OPTIONAL { ?st pq:P585 ?when }
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } } LIMIT 1500`;
-  const j = await fetchJson(`https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(q)}`, { headers: { "User-Agent": WIKI_UA, Accept: "application/sparql-results+json" }, timeout: 20000 });
+  const j = await wikiJson(`https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(q)}`, { headers: { Accept: "application/sparql-results+json" }, timeout: 20000 });
   return j.results.bindings.map((b) => Object.fromEntries(Object.entries(b).map(([k, x]) => [k, x.value]))).map((r) => ({ ...r, item: r.item.split("/").pop() }));
 }
 
 /** Search Wikidata for the claim's names/events and return one evidence item per entity, its facts as sentences. */
 export async function wikidataFacts(plan) {
   const spans = lookupSpans(plan.claim, plan.entities);
-  const api = (q) => fetchJson(`https://www.wikidata.org/w/api.php?format=json&${q}`, { headers: { "User-Agent": WIKI_UA } });
+  const api = (q) => wikiJson(`https://www.wikidata.org/w/api.php?format=json&${q}`);
   // Wikipedia's search is best at names ("Queen Elizabeth II" is the person, not a medal named after her); its
   // article links to the Wikidata item. Wikidata's own search covers what has no article title of that shape.
   const found = await Promise.all(
     spans.map(async (s) => {
-      const wp = await fetchJson(`https://en.wikipedia.org/w/api.php?format=json&formatversion=2&action=query&generator=search&gsrlimit=1&prop=pageprops&ppprop=wikibase_item&redirects=1&gsrsearch=${encodeURIComponent(s)}`, { headers: { "User-Agent": WIKI_UA } }).catch(() => null);
+      const wp = await wikiJson(`https://en.wikipedia.org/w/api.php?format=json&formatversion=2&action=query&generator=search&gsrlimit=1&prop=pageprops&ppprop=wikibase_item&redirects=1&gsrsearch=${encodeURIComponent(s)}`).catch(() => null);
       const viaWp = wp?.query?.pages?.[0]?.pageprops?.wikibase_item;
       if (viaWp) return viaWp;
       const ft = await api(`action=query&list=search&srlimit=1&srsearch=${encodeURIComponent(s)}`).catch(() => null);
